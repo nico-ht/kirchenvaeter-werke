@@ -1,0 +1,45 @@
+# 4. Katechetische Vorlesung
+
+Kyrill von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/4-katechetische-vorlesung) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Weil das Böse sich als Gutes tarnt, lehrt die Kirche, beides zu unterscheiden](kapitel-001.md)
+- [Kapitel 2: Frömmigkeit verlangt rechte Lehre und gute Werke – das Glaubensbekenntnis schützt vor Irrlehren](kapitel-002.md)
+- [Kapitel 3: Ein Überblick über die Grundlehren führt Anfänger ein und frischt das Wissen der Fortgeschrittenen auf](kapitel-003.md)
+- [Kapitel 4: Ein und derselbe Gott ist gut und gerecht und hat Seele und Leib erschaffen](kapitel-004.md)
+- [Kapitel 5: Gott umfasst Himmel und Erde, ist keinem Schicksal unterworfen und bleibt in seiner Vollkommenheit unverändert](kapitel-005.md)
+- [Kapitel 6: Der Glaube an den einen Gott ist das Fundament, das Götzendienst und Irrlehren die Wurzel entzieht](kapitel-006.md)
+- [Kapitel 7: Der Sohn ist ewig vom Vater gezeugt und teilt dessen Herrschaft nicht erst seit seinem Leiden](kapitel-007.md)
+- [Kapitel 8: Gottes einziggezeugter Sohn ist nicht bloß ein gesprochenes Wort, sondern das ewige Wort, das hört und spricht](kapitel-008.md)
+- [Kapitel 9: Christus bleibt Gott und wird wahrhaft Mensch, denn ohne wirkliche Menschwerdung wäre auch das Heil nur Schein](kapitel-009.md)
+- [Kapitel 10: Christus wurde gekreuzigt, um uns von unseren Sünden zu befreien, und die Schöpfung erkannte ihn am Kreuz als Gott](kapitel-010.md)
+- [Kapitel 11: Christus steigt zu den Toten hinab, um auch die seit Adam gefangenen Gerechten zu befreien](kapitel-011.md)
+- [Kapitel 12: Zwölf Jünger bezeugen Christi Auferstehung am dritten Tag und halten unter Folter bis in den Tod daran fest](kapitel-012.md)
+- [Kapitel 13: Der Gekreuzigte steigt zum Himmel auf, und seine fortdauernde Macht bezeugt die Himmelfahrt](kapitel-013.md)
+- [Kapitel 14: Das Kreuzzeichen gehört offen auf die Stirn, denn der Gekreuzigte sitzt zur Rechten des Vaters](kapitel-014.md)
+- [Kapitel 15: Anders als die falschen Christusse kommt der wahre Christus vom Himmel, hält Gericht und herrscht ewig](kapitel-015.md)
+- [Kapitel 16: Der Heilige Geist wirkt vielfältig, bleibt ungeteilt und wird mit dem Vater und dem Sohn als Gott geehrt](kapitel-016.md)
+- [Kapitel 17: Glaubenslehren bedürfen des Schriftbeweises, denn unser Heilsglaube gründet auf Offenbarung, nicht auf Redekunst](kapitel-017.md)
+- [Kapitel 18: Weil Gott der Seele einen freien Willen gegeben hat, trägt der Mensch selbst die Schuld an seinen Sünden](kapitel-018.md)
+- [Kapitel 19: Die Seele kommt sündlos zur Welt, und die Schrift bezeugt, dass wir aus freiem Willen sündigen](kapitel-019.md)
+- [Kapitel 20: Die Seelen von Männern und Frauen sind von gleicher Natur: Sünde und Gerechtigkeit entspringen freier Wahl](kapitel-020.md)
+- [Kapitel 21: Der Teufel kann zur Sünde verleiten, aber nicht zwingen – Gottes Lohn und Strafe setzen freie Wahl voraus](kapitel-021.md)
+- [Kapitel 22: Der kunstvolle Bau des menschlichen Körpers bezeugt, dass er Gottes Werk ist](kapitel-022.md)
+- [Kapitel 23: Die Seele sündigt durch den Leib, den sie als Tempel des Heiligen Geistes rein halten soll](kapitel-023.md)
+- [Kapitel 24: Einsiedler und Jungfrauen gehen in der Keuschheit voran und sollen ihre Krone nicht für kurzes Vergnügen verspielen](kapitel-024.md)
+- [Kapitel 25: Wer enthaltsam lebt, soll die Ehe nicht verachten, wenn sie nach Gottes Ordnung geführt wird](kapitel-025.md)
+- [Kapitel 26: Eine zweite Ehe ist erlaubt, um Unzucht zu vermeiden; der Leib soll rein bleiben und dem Herrn dienen](kapitel-026.md)
+- [Kapitel 27: Wer fastet, verzichtet um geistlicher Güter willen auf gute Speisen und verachtet die Essenden nicht](kapitel-027.md)
+- [Kapitel 28: Ehrfurcht beim Essen heißt, sich nach apostolischem Gebot von Götzenopfern, Blut und Ersticktem fernzuhalten](kapitel-028.md)
+- [Kapitel 29: Kleidung soll schlicht bleiben, wärmen und den Leib bedecken, statt der Eitelkeit zu dienen](kapitel-029.md)
+- [Kapitel 30: Wer den Leib aus dem Nichts ins Dasein gerufen hat, kann ihn auch nach dem Tod wieder auferwecken](kapitel-030.md)
+- [Kapitel 31: Alle empfangen einen ewigen Leib: die Gerechten zum Leben, die Sünder zu ewiger Qual](kapitel-031.md)
+- [Kapitel 32: In der Taufe gewährt der Herr Buße: Wir legen alle Sünden ab und erben das ewige Leben durch das Siegel des Geistes](kapitel-032.md)
+- [Kapitel 33: Der eine Gott führt durch Gesetz und Propheten zu Christus – die Kirche lehrt, welche Schriften dazugehören](kapitel-033.md)
+- [Kapitel 34: Die wörtliche Übereinstimmung der getrennt entstandenen Übersetzungen bezeugt das Wirken des Heiligen Geistes](kapitel-034.md)
+- [Kapitel 35: Für das Studium des Alten Testaments gelten die 22 in der Kirche gelesenen Bücher, nicht die Apokryphen](kapitel-035.md)
+- [Kapitel 36: Zum Neuen Testament gehören vier Evangelien, die Apostelgeschichte und die in der Kirche gelesenen Briefe](kapitel-036.md)
+- [Kapitel 37: Wer Verführungen meidet und ein frommes Leben führt, bewahrt das Heil aus der Taufe](kapitel-037.md)
