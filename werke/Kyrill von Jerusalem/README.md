@@ -6,4 +6,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Katechetische Vorlesungen](Katechetische%20Vorlesungen/) · 2 Werke
+- [Katechetische Vorlesungen](Katechetische%20Vorlesungen/) · 11 Werke

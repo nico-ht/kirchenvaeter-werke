@@ -77,6 +77,13 @@
     "contentRevision": "sha256:c47ba526058c0e8947538fc5ec05bd4feaa922e5dbdf171aac730a68b0f29ea6"
   },
   {
+    "workId": "9187067d-500c-4131-26b2-08df4a002bf7",
+    "authorName": "Ambrosiaster",
+    "title": "Kommentar zum Titusbrief",
+    "directory": "werke/Ambrosiaster/Kommentar zum Titusbrief",
+    "contentRevision": "sha256:e02d4de2d0b430505386d028420163247df5eb11a6581c08c1640301f5ec858f"
+  },
+  {
     "workId": "fed8c38b-5513-460a-c39b-08df346fe1ab",
     "authorName": "Ambrosius von Mailand",
     "title": "1. Schrift über Abraham",
@@ -166,6 +173,13 @@
     "title": "Kommentar zu Lukas, Buch 1",
     "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 1",
     "contentRevision": "sha256:5d895e3306592d78ebad32edc7a8bb696b7cc46b89110433fcee79822b8de80b"
+  },
+  {
+    "workId": "2c82ca41-ea08-4bd4-d644-08deae1634d4",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 2",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 2",
+    "contentRevision": "sha256:976effa09082cc98e2775b8bca0cb2ed2364f4a7f2cb30ccf6175ef7d8af35cb"
   },
   {
     "workId": "7a9c7d00-d3c4-4ba5-26b4-08df4a002bf7",
@@ -1572,7 +1586,7 @@
     "authorName": "Bede Venerabilis",
     "title": "16. Evangelienhomilie",
     "directory": "werke/Bede Venerabilis/Evangelienhomilien, Buch 1/16. Evangelienhomilie",
-    "contentRevision": "sha256:8f66b832e31978241a5bd0a64bc422a5c37763cdca1ef6b69133a3f1aaffc666"
+    "contentRevision": "sha256:b3886d4fd6469f46592e0fb43dbc2c41be2f36cfee40bd9184e2ff9f7870477a"
   },
   {
     "workId": "b14c0aff-6f37-4a65-79e9-08df4b3a3495",
@@ -1642,7 +1656,7 @@
     "authorName": "Bede Venerabilis",
     "title": "20. Evangelienhomilie",
     "directory": "werke/Bede Venerabilis/Evangelienhomilien, Buch 1/20. Evangelienhomilie",
-    "contentRevision": "sha256:1a0e881face05bc427b18a3eae6910cd6b1dce935a46e330225071391e6d04ad"
+    "contentRevision": "sha256:be751292fd4c249c56aa9dddb1563c77915036a3feb5abafbc013f6cb6663361"
   },
   {
     "workId": "0836db63-0296-43b0-79ed-08df4b3a3495",
@@ -1803,7 +1817,7 @@
     "authorName": "Bede Venerabilis",
     "title": "9. Evangelienhomilie",
     "directory": "werke/Bede Venerabilis/Evangelienhomilien, Buch 1/9. Evangelienhomilie",
-    "contentRevision": "sha256:e32899af9e029de599ed100511769428544c545722c0ad149a58ebf61e47ba0a"
+    "contentRevision": "sha256:757ad52316112bbaeca27aa36492809631e60fa3d6fcfeff70ab2a6a992c30dd"
   },
   {
     "workId": "1f5dc93f-ba05-495c-79e2-08df4b3a3495",
@@ -3115,6 +3129,13 @@
     "contentRevision": "sha256:eaef660349fd0186fea89fcd86a74397ca28b30fa352364ea96c3a651070142d"
   },
   {
+    "workId": "51c0bdf7-2e6c-497f-ccff-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 7",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 7",
+    "contentRevision": "sha256:6d33d189c258b9004e0d13efc869f53aeb4e97d29da7c14e0aac3fb15362c22c"
+  },
+  {
     "workId": "f25ea879-690d-4151-1244-08df46eb831d",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Vorwort",
@@ -4088,6 +4109,13 @@
     "contentRevision": "sha256:759245088baee34e42cab052de23ae9c0b85fb9a830f3c0a4532095daf5d1f10"
   },
   {
+    "workId": "411ae4fc-c9e7-4cda-b605-08df4da0463f",
+    "authorName": "Johannes Chrysostomus",
+    "title": "2. Predigt über den Teufel",
+    "directory": "werke/Johannes Chrysostomus/Predigten über den Teufel/2. Predigt über den Teufel",
+    "contentRevision": "sha256:ee4e1aac150fd22ff40df4354af59de96bffd3ff140faf97e743c689f40a2dc7"
+  },
+  {
     "workId": "e277d710-7cda-49f2-3058-08ddd34ea3d6",
     "authorName": "Johannes Chrysostomus",
     "title": "2. Taufunterweisung ",
@@ -4345,6 +4373,13 @@
     "title": "3. Predigt über Genesis",
     "directory": "werke/Johannes Chrysostomus/Predigten über Genesis/3. Predigt über Genesis",
     "contentRevision": "sha256:62953e00ad64776413194e60463c74c12bf80a923aa7525545b184043a8b0a66"
+  },
+  {
+    "workId": "37102ad5-87a2-4989-b606-08df4da0463f",
+    "authorName": "Johannes Chrysostomus",
+    "title": "3. Predigt über den Teufel",
+    "directory": "werke/Johannes Chrysostomus/Predigten über den Teufel/3. Predigt über den Teufel",
+    "contentRevision": "sha256:2eff6c0cc82c96a118964fe509c49a22961b21de57121ff8cbfeec995873f884"
   },
   {
     "workId": "09fced08-ed32-4445-1d53-08ddd437301e",
@@ -5817,6 +5852,69 @@
     "contentRevision": "sha256:41712489b7d5cf5bfc2f0c267501091804875d6a17700058337a687f48ac9d45"
   },
   {
+    "workId": "5f7f23ac-6ae9-4ee7-c244-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "20. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/20. Katechetische Vorlesung",
+    "contentRevision": "sha256:09aed96de894246c8078097b5f984a8ed32ba6c78b008f4c647af151280633a1"
+  },
+  {
+    "workId": "2b1ea2e9-861e-43fa-c245-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "21. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/21. Katechetische Vorlesung",
+    "contentRevision": "sha256:b27c8fe42d1bbbf893fb9d0cb4f56e55a6056d0ea18be5866d83a0e1a797cbf6"
+  },
+  {
+    "workId": "d3aaef2a-c8a0-4482-c246-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "22. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/22. Katechetische Vorlesung",
+    "contentRevision": "sha256:8b822419d24724d9589ee71bd8ccc42b3f568553bed6957eaf13c1effd819e4a"
+  },
+  {
+    "workId": "3535851a-ddf0-452e-c247-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "23. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/23. Katechetische Vorlesung",
+    "contentRevision": "sha256:d665195be958830df3424ad29e729bff70ac488ce1b62ea7469f4e28eccacf89"
+  },
+  {
+    "workId": "b02e498d-2acc-4583-f929-08dd1e8b9370",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "3. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/3. Katechetische Vorlesung",
+    "contentRevision": "sha256:b290c7210f397672c47368e3a084511eb3a375a8475bad5d73dac849bf82965b"
+  },
+  {
+    "workId": "757e7afa-ccda-4932-dfe3-08dd5845f721",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "4. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/4. Katechetische Vorlesung",
+    "contentRevision": "sha256:4e9127dca5dca73f34f458198c2d8d023b675fc5b04766da1083542e72f2d856"
+  },
+  {
+    "workId": "272a9ef8-0422-4183-d14e-08dd5c1897ec",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "5. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/5. Katechetische Vorlesung",
+    "contentRevision": "sha256:9ae1efe140a956d4c160350c3a9ace8c0a2828b7d1951fd0e171a553bbbed0e1"
+  },
+  {
+    "workId": "47fb8205-8376-47df-c240-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "8. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/8. Katechetische Vorlesung",
+    "contentRevision": "sha256:abd6c58a37c11dbc5a1b31fd218034c92807f9857831b282325713f057aa96cd"
+  },
+  {
+    "workId": "5824d268-9fc0-4bac-c241-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "9. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/9. Katechetische Vorlesung",
+    "contentRevision": "sha256:aa89cc5b3057781c38da8e3ab69bf9161bbc7839971591f87356395bffd00567"
+  },
+  {
     "workId": "515db142-374a-42be-916f-08df200aaa32",
     "authorName": "Laktanz",
     "title": "Göttliche Unterweisungen, Buch 1",
@@ -5871,6 +5969,13 @@
     "title": "Über den Zorn Gottes (De ira Dei)",
     "directory": "werke/Laktanz/Über den Zorn Gottes (De ira Dei)",
     "contentRevision": "sha256:394face3df92ef289b4d809e9d7da5ea4d171501dc619351ec8a3822b2afc42e"
+  },
+  {
+    "workId": "d6f1ae98-6b29-4b0c-2391-08debeedc93b",
+    "authorName": "Laktanz",
+    "title": "Über die Todesarten der Verfolger",
+    "directory": "werke/Laktanz/Über die Todesarten der Verfolger",
+    "contentRevision": "sha256:bb89d9dd67ea268b9688aa51e136b237aafc1303a309d55019d8d0c4633b7c48"
   },
   {
     "workId": "8574fa1e-cd27-45b0-9fed-08dedab9088e",
@@ -7672,6 +7777,13 @@
     "contentRevision": "sha256:a8e740416b5c3e608dc6056789bf46925ab83b505569536171b112f3c1474e44"
   },
   {
+    "workId": "08a9d405-81c7-4852-c356-08df4acadc83",
+    "authorName": "Pachomius",
+    "title": "Regel des Pachomius (lateinische Übersetzung des Hieronymus)",
+    "directory": "werke/Pachomius/Regel des Pachomius (lateinische Übersetzung des Hieronymus)",
+    "contentRevision": "sha256:ab9e014306cf5b8bb702e95d621468fcbfb0531dc1f618fc6f24d38833f96442"
+  },
+  {
     "workId": "1d743c25-7884-4cfa-35bb-08df28a55220",
     "authorName": "Pacian von Barcelona",
     "title": "Ermahnung zur Buße",
@@ -8397,7 +8509,14 @@
     "authorName": "Salvian von Marseille",
     "title": "Über die Weltregierung Gottes, Buch 7",
     "directory": "werke/Salvian von Marseille/Über die Weltregierung Gottes/Über die Weltregierung Gottes, Buch 7",
-    "contentRevision": "sha256:0134c81b46cd9c5b340939a8d555be4acbc62bf82972cce1ecb05a0d6b80c939"
+    "contentRevision": "sha256:c1447930722f754a376f626ff781941b9177d9b1884735238d2ee9959e453706"
+  },
+  {
+    "workId": "74b15afd-a91f-45f1-19b5-08df47d17bd6",
+    "authorName": "Salvian von Marseille",
+    "title": "Über die Weltregierung Gottes, Buch 8",
+    "directory": "werke/Salvian von Marseille/Über die Weltregierung Gottes/Über die Weltregierung Gottes, Buch 8",
+    "contentRevision": "sha256:01e8f88d8ce600bddafe38eb610d7d5e6b5506c15aea2ef244011a9775164d0b"
   },
   {
     "workId": "62f6137d-5226-4ec4-e830-08de248cd454",
