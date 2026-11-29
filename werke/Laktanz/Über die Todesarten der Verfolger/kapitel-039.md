@@ -1,0 +1,10 @@
+# Über die Todesarten der Verfolger – Kapitel 39: Weil Valeria seinen Heiratsantrag zurückweist, beraubt der Herrscher sie ihres Vermögens und verbannt sie
+
+Autor: Laktanz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/laktanz/ueber-die-todesarten-der-verfolger#kapitel-22c9e3c9-f973-421a-5d33-08df4a733352).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Schließlich hatte er seinen Begierden dieses Gesetz gegeben: Was immer er begehrte, galt ihm als recht\. So konnte er sich nicht einmal gegenüber der Augusta zügeln, die er noch vor Kurzem Mutter genannt hatte\. Nach Maximians Tod war Valeria zu ihm gekommen, weil sie glaubte, in seinem Herrschaftsgebiet sicherer leben zu können, vor allem, weil er verheiratet war\. Doch das ruchlose Tier entbrannte sofort vor Begierde\. Die Frau trug noch Schwarz, denn die Trauerzeit war noch nicht vorüber\. Da ließ er schon durch Gesandte um ihre Hand anhalten\. Sollte er damit Erfolg haben, wollte er seine Frau verstoßen\. Valeria antwortete mit einem Freimut, den nur sie sich erlauben konnte: Erstens könne sie in diesem Trauergewand nicht über eine Hochzeit sprechen, solange die Asche ihres Mannes, seines Vaters, noch warm sei\. Zweitens handle er gewissenlos, wenn er seine Frau verstoße, die ihm doch treu sei; ihr selbst werde er gewiss dasselbe antun\. Und schließlich sei es ein Frevel, wenn eine Frau ihres Namens und Ranges sich auf einen zweiten Ehemann einlasse, wo es dafür weder Brauch noch Beispiel gebe\. Man meldete ihm, was sie gewagt hatte\. Seine Begierde schlug in Zorn und Raserei um\. Sofort ächtete er die Frau, riss ihr Vermögen an sich, nahm ihr das Gefolge und folterte ihre Eunuchen zu Tode\. Sie selbst verbannte er zusammen mit ihrer Mutter, doch nicht an einen festen Ort: Er hetzte sie unter Hohn bald hierhin, bald dorthin\. Ihre Freundinnen verurteilte er unter dem erfundenen Vorwurf des Ehebruchs\.

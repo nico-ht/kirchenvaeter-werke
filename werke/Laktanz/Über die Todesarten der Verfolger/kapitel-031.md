@@ -1,0 +1,12 @@
+# Über die Todesarten der Verfolger – Kapitel 31: Für ein Jubiläum, das er nie feiern wird, treibt Maximian die Provinzen mit Abgaben in den Ruin
+
+Autor: Laktanz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/laktanz/ueber-die-todesarten-der-verfolger#kapitel-bd6c8afd-5df3-41b3-5d2b-08df4a733352).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Von ihm wandte Gott, der für seine Religion und sein Volk Vergeltung übte, den Blick auf den anderen Maximian, den Urheber der ruchlosen Verfolgung, um auch an ihm die Macht seiner Majestät zu zeigen\. Maximian dachte bereits daran, seinerseits das zwanzigjährige Regierungsjubiläum zu feiern\. Schon lange zuvor hatte er die Provinzen schwer getroffen, indem er ihnen Abgaben in Gold und Silber auferlegte\. Nun schlug er im Namen des Jubiläums ein zweites Mal mit der Axt zu, um einzulösen, was er versprochen hatte\. Wer kann angemessen schildern, wie sehr die Menschen bei der Eintreibung der Abgaben, vor allem der Lebensmittelabgaben, gequält wurden? Die Soldaten aller Amtsstellen, oder vielmehr ihre Henker, saßen jedem Einzelnen im Nacken\. Man wusste nicht, wessen Forderungen man zuerst erfüllen sollte, und wer nichts hatte, dem gewährte man keine Nachsicht\. Wer nicht sofort herbeischaffte, was gar nicht da war, musste Qualen aller Art erdulden\. Von vielen Wachen umstellt, konnte man nicht einmal Atem holen; zu keiner Jahreszeit gab es auch nur eine kurze Ruhepause\. Immer wieder gerieten die Statthalter selbst oder ihre Soldaten über dieselben Leute aneinander\. Es gab keine Tenne ohne Eintreiber, keine Weinlese ohne Wächter, und denen, die sich abmühten, ließ man nichts zum Leben\.
+
+Das alles ist unerträglich: Man reißt den Menschen die Nahrung aus dem Mund, die sie sich mit ihrer Arbeit erworben haben\. Und doch lässt sich selbst das irgendwie ertragen, und sei es nur in der Hoffnung auf die Zukunft\. Aber was ist mit der Kleidung aller Art? Was mit dem Gold? Was mit dem Silber? Muss man all das nicht mit dem Geld beschaffen, das der Verkauf der Ernte einbringt? Woher also soll ich das aufbringen, du völlig wahnsinniger Tyrann, wenn du mir den ganzen Ertrag wegnimmst und mit Gewalt alles an dich reißt, was wächst? Wer wurde also nicht um sein Hab und Gut gebracht, damit man die Reichtümer seines Herrschaftsgebiets für die Gelübdefeier zusammenraffen konnte, die er nie begehen würde?

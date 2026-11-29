@@ -1,0 +1,10 @@
+# Über die Todesarten der Verfolger – Kapitel 8: Maximianus ist weniger habgierig als Diokletian, lässt aber seiner Gier und Wollust in der Herrschaft freien Lauf
+
+Autor: Laktanz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/laktanz/ueber-die-todesarten-der-verfolger#kapitel-06e0c2e8-3ac8-4c60-5d16-08df4a733352).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und sein Bruder Maximianus, genannt Herculius? Er war ihm nicht unähnlich\. Denn eine so treue Freundschaft hätte die beiden nicht verbinden können, wenn sie nicht dieselbe Gesinnung, dieselben Gedanken, denselben Willen und dieselben Ansichten gehabt hätten\. Nur darin unterschieden sie sich: Der eine war habgieriger, aber auch ängstlicher; der andere war weniger habgierig, hatte dafür aber mehr Mut, nicht zum Guten, sondern zum Bösen\. Denn er beherrschte Italien, den Sitz des Reiches selbst, und ihm unterstanden überaus reiche Provinzen wie Africa und Hispanien\. Bei solchem Überfluss hütete er seine Reichtümer nicht so sorgfältig\. Und wenn er Geld brauchte, fehlte es nicht an schwerreichen Senatoren, denen man mit fingierten Beweisen unterstellte, sie hätten nach der Kaiserherrschaft getrachtet\. So stach man dem Senat immer wieder die Augen aus\. Die bluttriefende Kaiserkasse quoll über von unrechtmäßig erworbenem Gut\. Die Wollust dieses Unmenschen trieb ihn nicht nur dazu, Männer zu verderben, was abscheulich und verwerflich ist, sondern auch dazu, die Töchter der vornehmsten Männer zu schänden\. Denn wohin er auch reiste, überall standen sofort Jungfrauen für ihn bereit, die man ihren Eltern aus den Armen gerissen hatte\. Darin sah er sein Glück, und darauf beruhte für ihn auch das Glück seiner Herrschaft: dass er seiner Wollust und seiner üblen Gier nichts versagte\. Constantius übergehe ich, weil er anders war als die übrigen und würdig war, allein über die Welt zu herrschen\.

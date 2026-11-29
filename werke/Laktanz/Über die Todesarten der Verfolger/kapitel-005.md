@@ -1,0 +1,12 @@
+# Über die Todesarten der Verfolger – Kapitel 5: Gott straft Valerianus für die Verfolgung der Gerechten mit schmachvoller Knechtschaft bei den Persern
+
+Autor: Laktanz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/laktanz/ueber-die-todesarten-der-verfolger#kapitel-c348bc69-bb0b-4ede-5d13-08df4a733352).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nicht lange danach packte auch Valerianus ein ähnlicher Wahn\. Er erhob seine frevelhaften Hände gegen Gott und vergoss in kurzer Zeit viel Blut von Gerechten\. Doch Gott verhängte über ihn eine neuartige und beispiellose Strafe\. An ihm sollten spätere Generationen erkennen, dass Gottes Widersacher stets den Lohn erhalten, den sie für ihr Verbrechen verdienen\. Die Perser nahmen ihn gefangen\. So verlor er nicht nur die Herrschaft, die er so anmaßend ausgeübt hatte, sondern auch die Freiheit, die er anderen genommen hatte, und lebte in tiefster Schande als Sklave\. Denn sooft der Perserkönig Sapor, der ihn gefangen genommen hatte, einen Wagen oder ein Pferd besteigen wollte, befahl er dem Römer, sich vor ihm zu bücken und ihm den Rücken hinzuhalten\. Dann setzte er ihm den Fuß auf den Rücken und hielt ihm lachend vor, das hier sei die Wirklichkeit, nicht das, was die Römer auf Tafeln oder an Wände malten\. So lebte Valerianus, über den man nur zu Recht triumphiert hatte, noch eine Weile weiter, sodass der römische Name den Barbaren lange Anlass zu Spott und Gelächter gab\. Zu seiner Strafe kam noch dies hinzu: Obwohl sein Sohn Kaiser war, fand sich niemand, der seine Gefangenschaft und seine erbärmliche Knechtschaft gerächt hätte\. Überhaupt forderte ihn niemand zurück\.
+
+Als dann sein schändliches Leben in dieser Schmach endete, zog man ihm die Haut ab, befreite sie vom Fleisch und färbte sie rot, um sie zur Erinnerung an den höchst ruhmreichen Triumph im Tempel der Götter der Barbaren auszustellen und sie unseren Gesandten stets vor Augen zu führen\. So sollten die Römer beim Anblick der abgezogenen Haut ihres gefangenen Kaisers bei diesen Göttern nicht allzu sehr auf ihre eigene Stärke vertrauen\. Gott hat also solche Strafen an den Frevlern vollzogen\. Ist es da nicht erstaunlich, dass es danach noch jemand wagte, sich nicht nur mit Taten, sondern selbst in Gedanken gegen die Majestät des einzigen Gottes zu stellen, der alles lenkt und zusammenhält?

@@ -1,0 +1,12 @@
+# Über die Todesarten der Verfolger – Kapitel 34: Das Edikt erlaubt christliche Versammlungen unter Auflagen und verlangt Gebete für Kaiser und Reich
+
+Autor: Laktanz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/laktanz/ueber-die-todesarten-der-verfolger#kapitel-aaf08eac-4298-45b3-5d2e-08df4a733352).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Bei unseren Anordnungen, die stets dem Wohl und Nutzen des Staates dienen, hatten wir bisher unter anderem die Absicht, alles wieder mit den alten Gesetzen und der öffentlichen Ordnung der Römer in Einklang zu bringen\. Wir wollten auch dafür sorgen, dass die Christen, die sich vom Glauben ihrer Vorfahren abgewandt hatten, wieder zur Vernunft kämen\. Denn aus irgendeinem Grund hatte diese Christen ein solcher Eigensinn gepackt und eine solche Dummheit erfasst, dass sie sich nicht an die Bräuche der Alten hielten, die vielleicht ihre eigenen Vorfahren zuerst eingeführt hatten\. Stattdessen gaben sie sich nach eigenem Gutdünken und Belieben Gesetze, nach denen sie sich richten sollten, und versammelten an verschiedenen Orten Menschen aus unterschiedlichen Völkern\. Als dann unser Befehl erging, sie sollten zu den Bräuchen der Alten zurückkehren, zwang die Gefahr viele in die Knie; viele wurden sogar zu Fall gebracht\. Sehr viele aber hielten an ihrem Entschluss fest, und wir sahen, dass sie weder den Göttern den gebührenden Dienst und die gebührende Ehrfurcht erwiesen noch den Gott der Christen verehrten\. Von unserer außerordentlichen Milde geleitet und im Bewusstsein, dass es seit jeher unser Brauch ist, allen Menschen Verzeihung zu gewähren, hielten wir es daher für richtig, auch ihnen ohne Zögern Nachsicht zu gewähren\.
+
+Sie dürfen wieder Christen sein und ihre Versammlungen wieder abhalten, sofern sie nichts tun, was gegen die Ordnung verstößt\. Was die Richter zu beachten haben, werden wir ihnen jedoch in einem weiteren Schreiben mitteilen\. Nach Maßgabe der Nachsicht, die wir ihnen hiermit gewähren, haben die Christen daher für unser Wohl, für das Wohl des Staates und für ihr eigenes Wohl zu ihrem Gott zu beten, damit der Staat in jeder Hinsicht unversehrt bleibt und sie an ihren Wohnorten in Sicherheit leben können\.“

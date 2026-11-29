@@ -1,0 +1,12 @@
+# Über die Todesarten der Verfolger – Kapitel 19: Das Heer erwartet Konstantin als Caesar, doch der unerfahrene Viehhirte Daia erhält den Osten
+
+Autor: Laktanz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/laktanz/ueber-die-todesarten-der-verfolger#kapitel-52f074c8-a765-4ebc-5d1f-08df4a733352).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nachdem das beschlossen war, schritt man am 1\. Mai zur Tat\. Alle blickten auf Konstantin; niemand hatte einen Zweifel\. Die anwesenden Soldaten und die führenden Männer des Heeres, die man aus den Legionen ausgewählt und herbeigerufen hatte, hatten nur ihn im Sinn\. Sie freuten sich, hofften und legten Gelübde ab\. Ungefähr drei Meilen vor der Stadt lag eine Anhöhe\. Dort oben hatte Maximian selbst den Purpur angelegt, und dort hatte man eine Säule mit einem Standbild Jupiters errichtet\. Dorthin zog man nun und rief die Soldaten zur Versammlung\. Unter Tränen begann der alte Mann zu ihnen zu sprechen: Er sei nicht mehr bei Kräften, suche nach seinen Mühen Ruhe, übergebe die Herrschaft an Stärkere und setze neue Caesaren ein\. Alle waren aufs Höchste gespannt, was er vorbringen würde\. Da rief er plötzlich Severus und Maximinus zu Caesaren aus\. Alle erstarrten\. Konstantin stand oben auf der Tribüne\. Sie rätselten noch miteinander, ob man Konstantins Namen geändert hatte, als Maximian vor aller Augen die Hand nach hinten ausstreckte und Daia hinter sich hervorzog\. Konstantin wurde beiseitegedrängt, und Maximian stellte Daia, dem man die Zivilkleidung ausgezogen hatte, in die Mitte\.
+
+Alle fragten sich verwundert, wer er sei und woher er komme\. Doch keiner wagte zu widersprechen, so sehr hatte diese unerwartete Wendung alle aus der Fassung gebracht\. Diokletian legte Daia den eigenen Purpur um, den er gerade abgelegt hatte, und wurde wieder Diokles\. Dann stieg man hinab\. Der ausgediente König wurde in einem Reisewagen durch die Stadt hinausgefahren und in seine Heimat entlassen\. Daia dagegen, den man erst vor Kurzem vom Vieh und aus den Wäldern weggeholt hatte, wurde sofort Schildträger, gleich darauf Leibwächter, bald darauf Tribun und am nächsten Tag Caesar\. Er bekam den Osten zum Zertreten und Zermalmen, verstand er doch weder etwas vom Militärdienst noch von der Staatsführung\. Nun war er kein Viehhirte mehr, sondern ein Hirte von Soldaten\.

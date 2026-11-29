@@ -1,0 +1,12 @@
+# Über die Todesarten der Verfolger – Kapitel 49: Das Gift verlängert die Qualen des Tyrannen, bis er blind Gottes Gericht erkennt und Christus um Erbarmen bittet
+
+Autor: Laktanz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/laktanz/ueber-die-todesarten-der-verfolger#kapitel-3306b7c4-c3e1-4f21-5d3d-08df4a733352).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Licinius aber mit seinem Heer dem Tyrannen nachsetzte, wich dieser vor ihm zurück und floh erneut in die Pässe des Taurusgebirges\. Dort errichtete er Befestigungen und Türme und versuchte, den Durchgang zu sperren\. Doch die Sieger durchbrachen alle Sperren und vertrieben ihn von dort, sodass er schließlich nach Tarsus floh\. Als er dort nun zu Land und zur See bedrängt wurde und nirgends mehr auf Zuflucht hoffen konnte, suchte er in seiner inneren Not und Angst Zuflucht im Tod, als könnte der ihn von dem Unheil befreien, das Gott über ihn gebracht hatte\. Doch zuvor stopfte er sich mit Essen voll und goss Wein in sich hinein, wie es Menschen tun, die glauben, zum letzten Mal zu essen und zu trinken\. Erst dann trank er das Gift\. An seinem vollen Magen brach sich die Kraft des Gifts, sodass es nicht sofort wirken konnte\. Stattdessen stürzte es ihn in ein schweres Siechtum, als hätte ihn eine Seuche befallen\. So blieb er länger am Leben und bekam die Qualen zu spüren\. Schon hatte das Gift in ihm zu wüten begonnen\. Es brachte seine Eingeweide so zum Toben, dass ihn der unerträgliche Schmerz bis zum Wahnsinn trieb\. Vier Tage lang schöpfte er, vom Wahn getrieben, mit den Händen Erde auf und verschlang sie wie ein Hungriger\.
+
+Als er dann nach vielen schweren Qualen mit dem Kopf gegen die Wände schlug, sprangen ihm die Augen aus den Höhlen\. Erst jetzt, da er sein Augenlicht verloren hatte, begann er Gott zu sehen, der in Begleitung weiß gekleideter Diener über ihn zu Gericht saß\. Da schrie er, wie Menschen unter der Folter schreien, und sagte, nicht er habe es getan, sondern andere\. Dann gestand er, als hätte ihn die Folter dazu gezwungen\. Dabei bat er Christus immer wieder um Erbarmen und flehte ihn darum an\. So starb er einen abscheulichen Tod: Er stöhnte, als würde er verbrannt, und hauchte dabei seine schuldbeladene Seele aus\.
