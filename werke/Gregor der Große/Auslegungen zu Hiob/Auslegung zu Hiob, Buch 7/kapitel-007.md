@@ -1,0 +1,22 @@
+# Auslegung zu Hiob, Buch 7 – Kapitel 7: Die Menschwerdung des Erlösers stillt den Hunger der Heiden und Israels, den Hiob in Wildesel und Ochse verbildlicht
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-7#kapitel-50f27b1e-82d6-4969-0d3c-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Schreit der Wildesel etwa, wenn er Gras hat? Oder brüllt der Ochse, wenn er vor einer vollen Krippe steht?[^bible-b89b85d4-a3d2-4dfc-bb9e-a010c064d2ce]“
+
+Wofür steht denn der Wildesel, der Esel in freier Wildbahn, wenn nicht für das Heidenvolk? Die Natur brachte es außerhalb der Ställe der Zucht zur Welt, und so streifte es weiter auf dem Feld seiner Vergnügungen umher\. Und wofür steht der Ochse, wenn nicht für das jüdische Volk? Unter das Joch der himmlischen Herrschaft gespannt, gewann es Proselyten für die Hoffnung und zog die Pflugschar des Gesetzes durch die Herzen, die es erreichen konnte\. Doch das Leben des seligen Hiob gibt uns Grund zu glauben, dass auch viele aus den Heidenvölkern die Ankunft des Erlösers erwartet haben\. Zur Zeit der Geburt des Herrn kam Simeon, vom Geist geführt, in den Tempel[^bible-aca0db06-ceba-4997-a8cf-c7548bcb9ed1]\. Daran haben wir erkannt, wie sehr sich heilige Männer aus dem Volk Israel danach sehnten, das Geheimnis seiner Menschwerdung zu sehen\. Darum sagt derselbe Erlöser auch zu seinen Jüngern: „Viele Gerechte und Propheten, sage ich euch, sehnten sich danach, zu sehen, was ihr seht, und haben es nicht gesehen\.[^bible-29ba70f4-1b8b-4b1c-bb98-a56962ca8b97]“ Eben diese Menschwerdung des Mittlers ist also das Gras des Wildesels und das Heu des Ochsen: Durch sie werden die Heidenwelt und Judäa zugleich satt\. Weil es nämlich beim Propheten heißt: „Alles Fleisch ist Heu[^bible-f7909e3a-acc4-400f-b4a8-59c07f618bf2]“, wollte der Schöpfer des Alls, der Fleisch aus unserer Substanz annahm, Heu werden, damit unser Fleisch nicht für immer Heu bliebe\. Der Wildesel fand also sein Gras[^bible-b89b85d4-a3d2-4dfc-bb9e-a010c064d2ce], als das Heidenvolk die Gnade der göttlichen Menschwerdung empfing\. Da war auch die Krippe des Ochsen nicht mehr leer[^bible-b89b85d4-a3d2-4dfc-bb9e-a010c064d2ce]: Das Gesetz zeigte dem jüdischen Volk, das auf das Fleisch des Mittlers wartete, den, den es ihm in der langen Zeit des Wartens angekündigt hatte\. Darum wird der Herr nach seiner Geburt in eine Krippe gelegt[^bible-fd26efb9-11cb-4ba8-a0e7-ef96d36b9a02]\. Das sollte ein Zeichen dafür sein, dass die heiligen Tiere, die man beim Gesetz lange hungernd antraf, vom Heu seiner Menschwerdung satt werden\. Denn er, der als Neugeborener die Krippe füllte[^bible-fd26efb9-11cb-4ba8-a0e7-ef96d36b9a02], gab sich selbst dem Geist der Sterblichen zur Speise und sagte: „Wer mein Fleisch isst und mein Blut trinkt, bleibt in mir und ich in ihm\.[^bible-e3a40217-8206-4c97-bc6a-79903f78c589]“ Doch die Wünsche der Erwählten aus den Heidenvölkern blieben lange unerfüllt, und alle Heiligen aus dem hebräischen Volk seufzten lange, während sie auf ihre Erlösung warteten[^bible-5f2aaf9d-c867-4bf8-8b0e-9129fe2bbc43]\. Deshalb lässt der selige Hiob, der die Geheimnisse der Prophetie treffend entfaltet, die Gründe für das Leid beider Völker erkennen, wenn er sagt: „Schreit der Wildesel etwa, wenn er Gras hat? Oder brüllt der Ochse, wenn er vor einer vollen Krippe steht?[^bible-b89b85d4-a3d2-4dfc-bb9e-a010c064d2ce]“ Das ist, als sagte er ganz offen: „Darum seufzt die Heidenwelt: Die Gnade ihres Erlösers stärkt sie noch nicht\. Und darum brüllt Judäa weiter: Es steht hungernd vor der Krippe, denn es hält sich an das Gesetz, sieht aber den Urheber des Gesetzes nicht\.“ Weil man sich vor der Ankunft des Mittlers keineswegs auf geistliche, sondern auf fleischliche Weise an dieses Gesetz hielt, heißt es gleich darauf zu Recht:
+
+## Bibelverweise
+
+[^bible-29ba70f4-1b8b-4b1c-bb98-a56962ca8b97]: Lk 10,24
+[^bible-5f2aaf9d-c867-4bf8-8b0e-9129fe2bbc43]: Lk 2,38
+[^bible-aca0db06-ceba-4997-a8cf-c7548bcb9ed1]: Lk 2,27
+[^bible-b89b85d4-a3d2-4dfc-bb9e-a010c064d2ce]: Hi 6,5
+[^bible-e3a40217-8206-4c97-bc6a-79903f78c589]: Joh 6,56
+[^bible-f7909e3a-acc4-400f-b4a8-59c07f618bf2]: Jes 40,6
+[^bible-fd26efb9-11cb-4ba8-a0e7-ef96d36b9a02]: Lk 2,7

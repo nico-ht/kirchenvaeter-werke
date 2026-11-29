@@ -1,0 +1,18 @@
+# Auslegung zu Hiob, Buch 7 – Kapitel 40: Wer um Gottes willen die fleischliche Zuneigung zu seinen Angehörigen zurückstellt, liebt sie wahrer
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-7#kapitel-a04474fe-b048-4557-0d5d-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wer nämlich mit strengem Eifer dem Lohn der ewigen Verheißung entgegengeht und dabei keinen nachlässigen Schritt tut, verachtet aus Liebe zu Gott sich selbst und stellt ebenso alles zurück, was ihn, wie er merkt, aufhält\. Und obwohl er um Gottes willen allen dienen muss, denen er dienen kann, verweigert er um Gottes willen selbst seinen Verwandten persönliche Dienste\. Deshalb hörte einer, als er bat: „Lass mich zuerst gehen und meinen Vater begraben[^bible-5854ef7d-cdba-4352-954b-a797e276afb3]“, sogleich aus dem Mund der Wahrheit die Antwort: „Lass die Toten ihre Toten begraben; du aber geh und verkünde das Reich Gottes\.[^bible-22ae1642-0960-4032-aab7-d38cddbed6d6]“ Hier ist zu beachten: Der erwählte Jünger wird davon abgehalten, seinen Vater zu begraben[^bible-8ee4a30b-5ae5-4eb0-b584-800c27906849]\. Wer dem Herrn ergeben ist, darf also um seinetwillen seinem toten Vater nicht aus fleischlicher Zuneigung den Dienst erweisen, den er um des Herrn willen auch Fremden schuldet\. Darum sagt die Wahrheit auch: „Wenn jemand zu mir kommt und seinen Vater und seine Mutter, seine Frau und seine Kinder, seine Brüder und seine Schwestern, ja sogar seine eigene Seele nicht hasst, kann er nicht mein Jünger sein\.[^bible-e51de6c4-91f5-4ed3-9a41-8edaff97c54a]“ Dass dort zum Hass auf die Verwandten auch der Hass auf die eigene Seele[^bible-e51de6c4-91f5-4ed3-9a41-8edaff97c54a] hinzukommt, zeigt deutlich: Uns ist geboten, unsere Verwandten ebenso zu hassen wie uns selbst[^bible-e51de6c4-91f5-4ed3-9a41-8edaff97c54a]\. Indem wir sie zum Ewigen mitreißen und die Zuneigung, die uns nach dem Fleisch mit ihnen verbindet, zurückstellen, wenn sie uns aufhält, sollen wir mit besonnener Unterscheidung lernen, sie so zu lieben, wie es angemessen ist, und so zu hassen, wie es heilsam ist\. So soll der Hass aus der Liebe erwachsen, damit wir sie durch den Hass wahrer lieben können\. Darum heißt es auch durch Mose: „Wer zu seinem Vater und seiner Mutter gesagt hat: ‚Ich kenne euch nicht‘, und zu seinen Brüdern: ‚Von ihnen weiß ich nichts‘, wer seine Kinder nicht gekannt hat: Solche Menschen haben dein Wort und deinen Bund bewahrt und deine Rechtssprüche befolgt\.[^bible-f118c854-c983-42a6-be46-62cdff78155f]“ Denn wer aus Liebe zur Frömmigkeit die nicht mehr kennen will, die er nach dem Fleisch kannte, sucht Gott näher kennenzulernen\. Die Erkenntnis Gottes nimmt nämlich schweren Schaden, wenn sie sich ihren Platz mit der Vertrautheit nach dem Fleisch teilt\. Wer also wahrer mit dem Vater aller verbunden sein will, muss aus dem Kreis seiner Verwandten und Nächsten heraustreten\. So kann er gerade die, die er um Gottes willen auf heilsame Weise zurücksetzt, umso beständiger lieben, je weniger er bei ihnen von der unbeständigen Zuneigung wissen will, die aus den Banden des Fleisches erwächst\.
+
+## Bibelverweise
+
+[^bible-22ae1642-0960-4032-aab7-d38cddbed6d6]: Lk 9,60
+[^bible-5854ef7d-cdba-4352-954b-a797e276afb3]: Mt 8,21
+[^bible-8ee4a30b-5ae5-4eb0-b584-800c27906849]: Mt 8,21–Mt 8,22
+[^bible-e51de6c4-91f5-4ed3-9a41-8edaff97c54a]: Lk 14,26
+[^bible-f118c854-c983-42a6-be46-62cdff78155f]: Dtn 33,9
