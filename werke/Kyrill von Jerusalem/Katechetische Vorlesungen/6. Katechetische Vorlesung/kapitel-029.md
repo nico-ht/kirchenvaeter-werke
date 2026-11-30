@@ -1,0 +1,15 @@
+# 6\. Katechetische Vorlesung – Kapitel 29: Alle dürfen das Evangelium hören, doch seine Herrlichkeit erschließt sich nur den Gläubigen
+
+Autor: Kyrill von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/6-katechetische-vorlesung#kapitel-4c82a844-37a9-4bbd-7452-08df4d69fbe4).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn aber einige mit ihrer Auslegung recht haben, müssen wir Folgendes sagen \(denn das ist keine unwürdige Ausdrucksweise\): Wenn er tatsächlich die Gedanken derer verblendet hat, die nicht glauben[^bible-cd4f019e-36e9-4c27-93ae-51223f8ab07b], dann hat er sie zu einem guten Zweck verblendet, damit sie das Gute mit neuen Augen sehen\. Denn er sagte nicht: ‚Er hat ihre Seele verblendet‘, sondern: ‚die Gedanken derer, die nicht glauben[^bible-cd4f019e-36e9-4c27-93ae-51223f8ab07b]‘\. Gemeint ist etwa dies: ‚Verblende die lüsternen Gedanken des Lüsternen, und der Mensch ist gerettet\. Verblende den habgierigen und räuberischen Gedanken des Räubers, und der Mensch ist gerettet\.‘ Willst du es aber nicht so verstehen? Dann gibt es noch eine andere Auslegung\. Auch die Sonne blendet Menschen, die schlecht sehen: Wer kranke Augen hat, leidet unter ihrem Licht und wird davon geblendet\. Nicht dass es in der Natur der Sonne läge, zu blenden; vielmehr sind diese Augen so beschaffen, dass sie nicht sehen können\. Ebenso können die Ungläubigen, deren Herz krank ist, den Glanz der Gottheit nicht schauen\. Er hat auch nicht gesagt: ‚Er hat ihre Gedanken verblendet[^bible-cd4f019e-36e9-4c27-93ae-51223f8ab07b], damit sie das Evangelium nicht hören‘, sondern: ‚damit ihnen das Licht der Herrlichkeit des Evangeliums unseres Herrn Jesus Christus nicht aufleuchtet[^bible-cd4f019e-36e9-4c27-93ae-51223f8ab07b]‘\. Denn das Evangelium dürfen alle hören; doch die Herrlichkeit des Evangeliums ist allein den wahren Kindern Christi vorbehalten\. Darum sprach der Herr in Gleichnissen zu denen, die nicht hören konnten; seinen Jüngern aber erklärte er die Gleichnisse, wenn er mit ihnen allein war[^bible-03893e13-0c2f-4e6b-bb05-48693898a672]\. Denn der Glanz der Herrlichkeit ist für die bestimmt, die erleuchtet worden sind, die Verblendung für die, die nicht glauben[^bible-cd4f019e-36e9-4c27-93ae-51223f8ab07b]\.“ Diese Geheimnisse, die dir die Kirche jetzt erklärt, da du den Kreis der Katechumenen verlässt, pflegt man den Heiden nicht zu erklären\. Denn einem Heiden erklären wir die Geheimnisse, die den Vater, den Sohn und den Heiligen Geist betreffen, nicht, und auch vor Katechumenen sprechen wir nicht offen über die Geheimnisse\. Stattdessen sprechen wir oft in verhüllter Form über vieles, damit die Gläubigen, die darum wissen, es verstehen und diejenigen, die nichts davon wissen, keinen Schaden nehmen\.
+
+## Bibelverweise
+
+[^bible-03893e13-0c2f-4e6b-bb05-48693898a672]: Mk 4,33–Mk 4,34
+[^bible-cd4f019e-36e9-4c27-93ae-51223f8ab07b]: 2Kor 4,4
