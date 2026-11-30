@@ -1,0 +1,10 @@
+# 18\. Katechetische Vorlesung – Kapitel 1: Die Hoffnung auf Auferstehung spornt zu guten Werken an und hält dazu an, den Leib vor Sünde zu bewahren
+
+Autor: Kyrill von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/18-katechetische-vorlesung#kapitel-57b1f36b-e0bb-446f-74f4-08df4d69fbe4).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu den Worten: Und an die eine heilige katholische Kirche und an die Auferstehung des Fleisches und das ewige Leben\. Hesekiel 37,1: „Die Hand des Herrn kam über mich und führte mich im Geist des Herrn hinaus und setzte mich mitten in das Tal, das voller Gebeine war\.“ Die Wurzel aller guten Werke ist die Hoffnung auf die Auferstehung; denn die Erwartung der Vergeltung stählt die Seele zu guten Werken\. Jeder Arbeiter ist nämlich bereit, die Mühen zu ertragen, wenn er ihren Lohn vor Augen sieht; mühen sich die Menschen aber umsonst ab, sinkt ihnen bald das Herz ebenso wie der Leib\. Ein Soldat, der einen Siegespreis erwartet, ist zum Krieg bereit, aber niemand ist willig, für einen König zu sterben, dem die gleichgültig sind, die unter ihm dienen, und der ihre Anstrengungen nicht mit Ehren belohnt\. Ebenso ist jede Seele, die an eine Auferstehung glaubt, natürlicherweise um sich besorgt; glaubt sie aber nicht daran, gibt sie sich dem Verderben preis\. Wer glaubt, dass sein Leib bleiben wird, um aufzuerstehen, gibt auf sein Gewand acht und befleckt es nicht durch Unzucht; wer aber die Auferstehung nicht glaubt, ergibt sich der Unzucht und missbraucht seinen eigenen Leib, als gehöre er ihm nicht\. Der Glaube an die Auferstehung der Toten ist daher ein großes Gebot und eine große Lehre der heiligen katholischen Kirche; groß und höchst notwendig, von vielen zwar bestritten, aber gewiss durch die Wahrheit beglaubigt\. Die Griechen widersprechen ihr, die Samariter glauben nicht daran, die Häretiker verstümmeln sie; der Widerspruch ist vielfältig, die Wahrheit aber ist einheitlich\.
