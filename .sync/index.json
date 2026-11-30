@@ -70,6 +70,13 @@
     "contentRevision": "sha256:200493cb96feb9702393d90e258159afcec472338a3aaf67b6d9d8f8d54cd7a9"
   },
   {
+    "workId": "756d3eae-51c7-4385-26b3-08df4a002bf7",
+    "authorName": "Ambrosiaster",
+    "title": "Kommentar zum Philemonbrief",
+    "directory": "werke/Ambrosiaster/Kommentar zum Philemonbrief",
+    "contentRevision": "sha256:67047e473d81f71ea78b36fd36152cd512cdd190a2ac5df10eb886ff9f9f7182"
+  },
+  {
     "workId": "12223e68-c75d-41bc-bccc-08df20c6ce7a",
     "authorName": "Ambrosiaster",
     "title": "Kommentar zum Philipperbrief",
@@ -179,7 +186,14 @@
     "authorName": "Ambrosius von Mailand",
     "title": "Kommentar zu Lukas, Buch 2",
     "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 2",
-    "contentRevision": "sha256:976effa09082cc98e2775b8bca0cb2ed2364f4a7f2cb30ccf6175ef7d8af35cb"
+    "contentRevision": "sha256:b3199791ed5be67a5cd89f68c65ed85d234da37518d36bf7032d8a5509d505fd"
+  },
+  {
+    "workId": "e9ea6c12-f34f-4bd0-26b5-08df4a002bf7",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 3",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 3",
+    "contentRevision": "sha256:15ecfad0a086bdc29c5efbc7d5ebb6097b6f78f4c66bd83a40a6371604b70d5a"
   },
   {
     "workId": "7a9c7d00-d3c4-4ba5-26b4-08df4a002bf7",
@@ -3192,6 +3206,13 @@
     "contentRevision": "sha256:23f6ca0142687f090a9a9c2291306aa847a1287688ba0a9e3d9f05e79aabbc5b"
   },
   {
+    "workId": "73ab3256-72cc-4e55-19b8-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 2",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 2",
+    "contentRevision": "sha256:f352b1ca0663997fb8ef90b22f6487173a4690a46fb7a5bbb69223f4b19ded69"
+  },
+  {
     "workId": "feb4be0a-cb3c-4fec-ef76-08df374b6d26",
     "authorName": "Gregor von Nazianz",
     "title": "1. Rede",
@@ -3834,6 +3855,13 @@
     "title": "1. Predigt über Genesis",
     "directory": "werke/Johannes Chrysostomus/Predigten über Genesis/1. Predigt über Genesis",
     "contentRevision": "sha256:90f44c9732bafd3601ebf5e743c5fcf5ae2daffc1eafed0403390f77bc5eae8e"
+  },
+  {
+    "workId": "1f2a84b5-3e84-4862-b607-08df4da0463f",
+    "authorName": "Johannes Chrysostomus",
+    "title": "1. Predigt über den Teufel",
+    "directory": "werke/Johannes Chrysostomus/Predigten über den Teufel/1. Predigt über den Teufel",
+    "contentRevision": "sha256:8e0b4022d2c7d49fed3b91d2bc42418c46cb863ca4b3a737134552344bbce276"
   },
   {
     "workId": "9aeb0f29-09b0-4c64-9dd6-08ddd080acda",
@@ -5845,6 +5873,76 @@
     "contentRevision": "sha256:70f5a1e4798d6f36775b8e9e0d28f23df689c31358aae36224a3a071725aafc9"
   },
   {
+    "workId": "6876dbb0-fc7c-48e0-2114-08df1d49e638",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "10. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/10. Katechetische Vorlesung",
+    "contentRevision": "sha256:0e6f415dbefce0879761ab5a993b7655c72e6d93f4020bbdd7e0f7642a65b3c1"
+  },
+  {
+    "workId": "f6ed9fb1-2884-4297-9e99-08df40e2b485",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "11. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/11. Katechetische Vorlesung",
+    "contentRevision": "sha256:f1ed1b4138e2dcbd127eccee2108deb38c6cdbdca463d94c3bc749b8ae871c5d"
+  },
+  {
+    "workId": "a8004cfe-3a56-4ff7-9142-08df200aaa32",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "12. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/12. Katechetische Vorlesung",
+    "contentRevision": "sha256:4a254bcc668c3ae5aace69b8d4a3799585c126d875b78a0b9a947bab37df4f01"
+  },
+  {
+    "workId": "57dae26a-8e75-41a9-238e-08debeedc93b",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "13. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/13. Katechetische Vorlesung",
+    "contentRevision": "sha256:50765631703fbb829181d10be1f7b2e26d62d1e276bd4001b7c71ea9fd66405f"
+  },
+  {
+    "workId": "da380690-db40-453b-c242-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "14. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/14. Katechetische Vorlesung",
+    "contentRevision": "sha256:3ace560453c89d42b154c48f326a87dc3955d8b843ee84136742edd928f00ed9"
+  },
+  {
+    "workId": "b7ac198c-56ab-4316-97d3-08df1efbfc61",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "15. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/15. Katechetische Vorlesung",
+    "contentRevision": "sha256:0a84853dc235e88e1407dc8eb3b9c0e99ec00d2cd1b62371af6507af835d7715"
+  },
+  {
+    "workId": "af126800-cc95-4d19-c243-08df4d69fb77",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "16. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/16. Katechetische Vorlesung",
+    "contentRevision": "sha256:95e82f681aeb757b5246b3b27975005858000a3b1d72d86bd098b227a4c62149"
+  },
+  {
+    "workId": "6aa36fab-237d-4dd4-decd-08deb44c216c",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "17. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/17. Katechetische Vorlesung",
+    "contentRevision": "sha256:67e87cfa1a3dc545123541a7d06789ebfa0f32ba2c2f35a8aa5037afb1bdf417"
+  },
+  {
+    "workId": "f5171db5-f889-4db0-aed7-08df1be82190",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "18. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/18. Katechetische Vorlesung",
+    "contentRevision": "sha256:bdca07ba90a3bd50c77da3a6b16ac097d6e53fdfa52eccf6d36f5758915d00ce"
+  },
+  {
+    "workId": "e60a04c5-4a84-4ad7-a27f-08dee664dc0b",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "19. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/19. Katechetische Vorlesung",
+    "contentRevision": "sha256:57dea970cf67c26a6a9441893ae0d7ffc2e4fe7d035651c50c3ebeda4efd1f9e"
+  },
+  {
     "workId": "75e814e2-afd8-4c48-8a4e-08dd149b6b1e",
     "authorName": "Kyrill von Jerusalem",
     "title": "2. Katechetische Vorlesung",
@@ -5901,11 +5999,25 @@
     "contentRevision": "sha256:9ae1efe140a956d4c160350c3a9ace8c0a2828b7d1951fd0e171a553bbbed0e1"
   },
   {
+    "workId": "e398faa1-4e2c-4d9b-0ebe-08dd5ef3e196",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "6. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/6. Katechetische Vorlesung",
+    "contentRevision": "sha256:8c87b3036aba480a91ebf8d6015b78353e2959bf318aef56a69ca4237fb9bd69"
+  },
+  {
+    "workId": "4bfe04f1-5245-45b7-9141-08df200aaa32",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "7. Katechetische Vorlesung",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/7. Katechetische Vorlesung",
+    "contentRevision": "sha256:28d1697e8e3b28dbd24cab3fdf1659ea41f73c6f77a4c753280a1c10bb288c47"
+  },
+  {
     "workId": "47fb8205-8376-47df-c240-08df4d69fb77",
     "authorName": "Kyrill von Jerusalem",
     "title": "8. Katechetische Vorlesung",
     "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/8. Katechetische Vorlesung",
-    "contentRevision": "sha256:abd6c58a37c11dbc5a1b31fd218034c92807f9857831b282325713f057aa96cd"
+    "contentRevision": "sha256:4eba350e809b167a75e26b096fd04ab7ddfc8a82ca59976e71db36a7596e7363"
   },
   {
     "workId": "5824d268-9fc0-4bac-c241-08df4d69fb77",
@@ -5913,6 +6025,13 @@
     "title": "9. Katechetische Vorlesung",
     "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/9. Katechetische Vorlesung",
     "contentRevision": "sha256:aa89cc5b3057781c38da8e3ab69bf9161bbc7839971591f87356395bffd00567"
+  },
+  {
+    "workId": "dd5f3028-218e-4ee6-1fb8-08dd130de378",
+    "authorName": "Kyrill von Jerusalem",
+    "title": "Vorkatechese",
+    "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/Vorkatechese",
+    "contentRevision": "sha256:e7580a074b38ef63cf848af596a36167fc2478cf2b2096a95ba34f12fe78f5e6"
   },
   {
     "workId": "515db142-374a-42be-916f-08df200aaa32",

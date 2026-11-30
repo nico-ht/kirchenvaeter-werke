@@ -1,0 +1,10 @@
+# Vorkatechese – Kapitel 6: Der Geist macht den Sinn zum Tempel Gottes, doch dem empfangenen Gottesnamen muss der Wille treu bleiben
+
+Autor: Kyrill von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/vorkatechese#kapitel-e8c251a0-b7fd-43de-54eb-08dd130c175e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sieh, wie großen Wert Jesus dir beimisst\. Zuvor, als Katechumene, wurde nur von außen zu dir gesprochen – du hörtest von Hoffnung, ohne sie zu verstehen, du hörtest von Geheimnissen, ohne sie zu erfassen, du hörtest die Schriften, ohne ihre Tiefe zu kennen\. Nun aber wird nicht mehr nur von außen zu dir gesprochen, sondern von innen – denn der einwohnende Geist formt jetzt deinen Sinn zu einem Tempel Gottes\. Wenn du hörst, was über die Mysterien geschrieben steht, dann wirst du verstehen, was du vorher nicht wusstest\. Und glaube nicht, dass das, was du empfängst, etwas Geringes sei\. Obwohl du ein elender Mensch bist, empfängst du den Namen Gottes\. Höre Paulus sagen: „Gott ist treu“ \(1\. Korinther 1,9\)\. Höre eine andere Schriftstelle sagen: „Gott ist treu und gerecht“ \(1\. Johannes 1,9\)\. Im Voraus sah das der Psalmist und sprach in der Person Gottes, weil die Menschen den Namen Gottes empfangen sollten: „Ich habe gesagt: Ihr seid Götter, und ihr alle seid Söhne des Höchsten“ \(Psalm 82,6\)\. Aber gib acht – lass nicht den Namen den eines Treuen sein, während dein Wille der eines Untreuen ist\. Du bist in den Wettkampf eingetreten – lauf das Rennen\. Eine solche Zeit wirst du nicht wieder haben\. Wenn dir der Tag eines Hochzeitsmahls nahte, würdest du nicht alles andere beiseitelassen und dich auf die Vorbereitung des Festmahls konzentrieren? Und jetzt, da du im Begriff bist, deine Seele dem himmlischen Bräutigam zu weihen, willst du nicht das Leibliche beiseitelegen, um das Geistliche zu ergreifen?

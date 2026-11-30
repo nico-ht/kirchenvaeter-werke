@@ -14,7 +14,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Homilien über die Apostelgeschichte](Homilien%20%C3%BCber%20die%20Apostelgeschichte/) · 50 Werke
 - [Predigten zu Titus](Predigten%20zu%20Titus/) · 6 Werke
 - [Predigten über Genesis](Predigten%20%C3%BCber%20Genesis/) · 9 Werke
-- [Predigten über den Teufel](Predigten%20%C3%BCber%20den%20Teufel/) · 2 Werke
+- [Predigten über den Teufel](Predigten%20%C3%BCber%20den%20Teufel/) · 3 Werke
 - [Psalme](Psalme/) · 1 Werk
 - [Taufunterweisung](Taufunterweisung/) · 12 Werke
 

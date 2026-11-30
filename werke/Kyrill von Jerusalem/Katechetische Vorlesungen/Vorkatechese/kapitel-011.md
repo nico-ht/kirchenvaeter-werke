@@ -1,0 +1,10 @@
+# Vorkatechese – Kapitel 11: Die Tauflehre wird zum festen Bau, wenn der Hörer ihre Teile der Reihe nach aufnimmt und zusammenfügt
+
+Autor: Kyrill von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/vorkatechese#kapitel-bbc40a47-e6d4-499c-54f0-08dd130c175e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Auch diese Mahnung will ich dir geben: Studiere unsere Lehren und bewahre sie für immer\. Halte sie nicht für gewöhnliche Predigten; denn obwohl auch diese gut und vertrauenswürdig sind, können wir sie, wenn wir sie heute vernachlässigen, morgen noch studieren\. Wird aber die Lehre vom Bad der Wiedergeburt, die in zusammenhängender Reihenfolge vorgetragen wird, heute vernachlässigt, wann soll sie dann wieder in Ordnung gebracht werden? Angenommen, es ist die Zeit, Bäume zu pflanzen: Wenn wir nicht graben, und zwar tief graben, wann sonst kann das richtig gepflanzt werden, was einmal schlecht gepflanzt wurde? Stell dir vor, die Katechese sei eine Art Bauwerk: Wenn wir das Haus nicht durch regelmäßige Verbände beim Bauen zusammenfügen, damit sich nirgends eine Lücke findet und das Gebäude nicht unsicher wird, nützt auch unsere frühere Mühe nichts\. Vielmehr muss Stein auf Stein der Reihe nach folgen und Ecke zu Ecke passen, und indem wir Unebenheiten glätten, muss so das Gebäude gleichmäßig emporwachsen\. Ebenso bringen wir dir gleichsam Steine der Erkenntnis\. Du musst vom lebendigen Gott hören, du musst vom Gericht hören, von Christus und von der Auferstehung\. Und vieles ist der Reihe nach zu besprechen, was jetzt zwar einzeln herabfällt, später aber in harmonischem Zusammenhang dargeboten werden soll\. Wenn du es aber nicht zu dem einen Ganzen zusammenfügst und dir nicht merkst, was das Erste und was das Zweite ist, so mag der Baumeister bauen, du aber wirst das Gebäude unsicher finden\.
