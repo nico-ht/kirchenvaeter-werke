@@ -1,0 +1,10 @@
+# 19\. Katechetische Vorlesung – Kapitel 8: Wer nach der Absage an Satan zu Götzendienst und Zauberei zurückkehrt, verliert Christus
+
+Autor: Kyrill von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/19-katechetische-vorlesung#kapitel-026ecb2b-a4ca-4957-3ccb-08df40e2d03a).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+8\. Danach sagst du: „und all deinem Dienst\.“ Der Dienst des Teufels aber ist das Gebet in Götzentempeln; was zu Ehren lebloser Götzen geschieht; das Anzünden von Lampen oder das Verbrennen von Weihrauch an Quellen oder Flüssen, wie manche es tun, die von Träumen oder bösen Geistern getäuscht sind und meinen, so sogar Heilung für ihre leiblichen Gebrechen zu finden\. Lauf solchen Dingen nicht nach\. Vogelschau, Wahrsagerei, Vorzeichen, Amulette, auf Blätter geschriebene Zaubersprüche, Zaubereien und andere böse Künste und alles dergleichen sind Dienste des Teufels; darum meide sie\. Denn wenn du, nachdem du Satan entsagt und dich Christus angeschlossen hast, unter ihren Einfluss gerätst, wirst du den Tyrannen bitterer finden – vielleicht weil er dich einst als den Seinen behandelte und dich von seiner harten Knechtschaft entlastete, jetzt aber durch dich schwer erbittert ist\. So wirst du Christus verlieren und den anderen zu spüren bekommen\. Hast du nicht die alte Geschichte gehört, die uns von Lot und seinen Töchtern erzählt? Wurde er nicht selbst mit seinen Töchtern gerettet, als er den Berg erreicht hatte, während seine Frau zur Salzsäule wurde, aufgestellt als ewiges Denkmal zur Erinnerung an ihren verkehrten Willen und ihr Zurückwenden? Hab also acht auf dich selbst und wende dich nicht wieder dem zu, was hinter dir liegt, indem du die Hand an den Pflug legst und dich dann zum salzigen Geschmack der Geschäfte dieses Lebens zurückwendest; sondern flieh auf den Berg, zu Jesus Christus, jenem Stein, der ohne Hände losgehauen wurde und die Welt erfüllt hat \(Daniel 2,35\.45\)\.
