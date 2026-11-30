@@ -1,0 +1,46 @@
+# 17. Katechetische Vorlesung
+
+Kyrill von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/17-katechetische-vorlesung) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Die Lehre vom Heiligen Geist folgt allein der Schrift und kann deren Zeugnisse nur in Auswahl behandeln](kapitel-001.md)
+- [Kapitel 2: Die Vorlesungen sind geteilt, doch der Glaube bleibt ungeteilt, weil der Heilige Geist ein und derselbe ist](kapitel-002.md)
+- [Kapitel 3: Das Glaubensbekenntnis beugt dem Irrtum vor, die vielen Namen bezeichneten verschiedene Geister](kapitel-003.md)
+- [Kapitel 4: Wie die Schrift den Tröster mit dem Geist der Wahrheit gleichsetzt und ihn Geist des Vaters und Christi nennt](kapitel-004.md)
+- [Kapitel 5: Der Heilige Geist wirkt mit Vater und Sohn und spricht im Alten wie im Neuen Testament](kapitel-005.md)
+- [Kapitel 6: Der Heilige Geist heiligt Maria zur Empfängnis des Sohnes Gottes, die Gabriel nur ankündigt](kapitel-006.md)
+- [Kapitel 7: Der Heilige Geist lässt Christus erkennen und durch Weissagung und Zeugnis bekannt werden](kapitel-007.md)
+- [Kapitel 8: Johannes tauft mit Wasser, doch Christus tauft mit dem Heiligen Geist, der in Feuerzungen herabkommt](kapitel-008.md)
+- [Kapitel 9: Bei Jesu Taufe kommt der Geist wie eine Taube herab und offenbart die Würde des Getauften](kapitel-009.md)
+- [Kapitel 10: Manche sehen in Noahs Taube ein Vorausbild des Geistes, der auf den durch das Kreuz rettenden Christus herabkommt](kapitel-010.md)
+- [Kapitel 11: Christus selbst lehrt, dass der Vater den Heiligen Geist gibt und dieser seine Jünger in die ganze Wahrheit führt](kapitel-011.md)
+- [Kapitel 12: Der Auferstandene gibt den Aposteln die Gnade erst zum Teil und dann in Fülle, doch der Geist bleibt ungeteilt](kapitel-012.md)
+- [Kapitel 13: Zu Pfingsten erfüllt sich Jesu Verheißung: Der Tröster kommt in Jerusalem herab und hütet und heiligt die Kirche](kapitel-013.md)
+- [Kapitel 14: Das Taufwasser umspült den Menschen nur von außen, die Geisttaufe durchdringt auch die Seele ganz](kapitel-014.md)
+- [Kapitel 15: Das Feuer des Geistes verbrennt nicht die Menschen, sondern tilgt ihre Sünden und lässt ihre Seelen erstrahlen](kapitel-015.md)
+- [Kapitel 16: Die göttliche Macht des Geistes zeigt sich darin, dass die Apostel auf Anhieb viele ihnen fremde Sprachen beherrschen](kapitel-016.md)
+- [Kapitel 17: Die Sprachen einen, was Babel trennte, doch die hörbare Stimme des Geistes enthüllt sein Wesen nicht](kapitel-017.md)
+- [Kapitel 18: Der „neue Wein“ ist die Gnade desselben Geistes, der schon in den Propheten wirkte und nun in Fülle gegeben wird](kapitel-018.md)
+- [Kapitel 19: Petrus deutet die nüchterne Trunkenheit mit Joel: Christus gießt den Geist reichlich und ohne Ansehen der Person aus](kapitel-019.md)
+- [Kapitel 20: Aus Zeitmangel kommen nur wenige neutestamentliche Zeugnisse für das Wirken des Heiligen Geistes zur Sprache](kapitel-020.md)
+- [Kapitel 21: In der Kraft des Heiligen Geistes gewinnen die Apostel viele zum Glauben, und die Gläubigen teilen ihre Güter](kapitel-021.md)
+- [Kapitel 22: Durch die Apostel wirkt der Heilige Geist Zeichen und heilt alle, die man nach Jerusalem bringt](kapitel-022.md)
+- [Kapitel 23: Trotz Geißelung verkünden die Apostel weiter Christus: Gott gibt den Heiligen Geist denen, die ihm gehorchen](kapitel-023.md)
+- [Kapitel 24: Der Heilige Geist wirkt auch in den sieben Diakonen und lässt Stephanus Jesus zur Rechten Gottes sehen](kapitel-024.md)
+- [Kapitel 25: Der Heilige Geist wirkt durch Philippus in Samaria und führt ihn zu einem Verkünder Christi für Äthiopien](kapitel-025.md)
+- [Kapitel 26: Der Heilige Geist gibt Paulus das Augenlicht zurück und macht aus dem Verfolger einen Gesandten Christi](kapitel-026.md)
+- [Kapitel 27: Bei Kornelius erfährt Petrus, dass auch die Heiden, die zum Glauben kommen, den Heiligen Geist empfangen](kapitel-027.md)
+- [Kapitel 28: In Antiochien zeigt sich der Heilige Geist als lebendig: Er spricht und sendet Barnabas und Saulus aus](kapitel-028.md)
+- [Kapitel 29: Durch den Beschluss der Apostel in Jerusalem befreit der Heilige Geist von den Lasten des mosaischen Gesetzes](kapitel-029.md)
+- [Kapitel 30: Wie der Heilige Geist auf Paulus’ Reisen im Namen Christi wirkt und in Ephesus durch Lehre und Zeichen bekannt wird](kapitel-030.md)
+- [Kapitel 31: Der Heilige Geist gibt Paulus vor Gericht Weisheit und führt ihn als Verkünder Christi bis nach Rom](kapitel-031.md)
+- [Kapitel 32: Paulus bezeugt in seinen Briefen, dass der Heilige Geist in seiner Verkündigung wirkt und in den Gläubigen wohnt](kapitel-032.md)
+- [Kapitel 33: Dass der Heilige Geist lebt, zeigen die Paulusworte, in denen er spricht und den Glaubensabfall vorhersagt](kapitel-033.md)
+- [Kapitel 34: Obwohl die Schrift alle drei „Geist“ nennt, unterscheidet das Glaubensbekenntnis Vater, Sohn und Heiligen Geist](kapitel-034.md)
+- [Kapitel 35: Wer im Glauben zur Taufe tritt, empfängt durch Menschen die Gnade Gottes: Der Heilige Geist versiegelt die Seele](kapitel-035.md)
+- [Kapitel 36: Nur im Glauben empfängt man das Taufsiegel, das vor bösen Geistern schützt, solange man es bewahrt](kapitel-036.md)
+- [Kapitel 37: Der Tröster bleibt den Glaubenden als Beschützer und schenkt ihnen Gaben, wenn sie ihn nicht durch Sünde betrüben](kapitel-037.md)
+- [Kapitel 38: Gott möge den Geist wie zu Pfingsten herabsenden, damit alle in Christus seine Früchte darbringen](kapitel-038.md)
