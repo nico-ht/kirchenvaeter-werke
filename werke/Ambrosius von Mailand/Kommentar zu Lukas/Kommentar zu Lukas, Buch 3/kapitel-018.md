@@ -1,0 +1,21 @@
+# Kommentar zu Lukas, Buch 3 – Kapitel 18: Tamar erweist sich als gerechter als Juda: Sie sucht durch ihre List Nachkommen, er gibt seiner Lust nach
+
+Autor: Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/kommentar-zu-lukas-buch-3#kapitel-911bd4e5-c6fb-4218-1883-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn du nämlich zunächst darauf achtest, wie es sich wirklich verhielt, wirst du sehen: Diese Frau war eher gerecht als verrufen[^bible-15cbfa38-c143-4ba5-8ab2-29d16033ebcc]\. Denn sie suchte nicht die Befriedigung einer flüchtigen Lust, sondern sehnte sich nach dem Segen der Nachkommenschaft\. Kinderlos zu sein galt nämlich als Schande; sogar die staatlichen Gesetze ahndeten es\. Judas hatte sie seinem Sohn versprochen und die vereinbarte Hochzeit lange hinausgeschoben\.[^bible-aa9dad00-49e2-4f05-8e55-8c86c2b58c6e] Während sich die Einlösung des Versprechens hinzog, starb ihr Verlobter\. Vor dem Kommen Christi war die Gnade der Jungfräulichkeit noch nicht aufgeblüht, noch nicht die Gnade des Witwenstandes\. Es schmerzte sie, ohne Söhne geblieben zu sein\. So ersann sie eine List, um Nachkommen zu bekommen, und kam Judas mit ihrem Plan zuvor: Nachdem sie vom Tod seiner Frau erfahren hatte, machte sie sich zurecht und bot sich ihm an\.[^bible-b6ece0f9-5d34-409d-aae0-19ae1a36b10c] Du siehst also, dass ihre Lebensführung für sie spricht: Sie hat sich nicht eines fremden Ehebetts bemächtigt\. Sie „machte sich zwar wie eine Hure zurecht[^bible-fed176c4-78e0-4cae-ae1c-887e487e5195]“, aber nicht aus den Beweggründen einer Hure\. Denn sie war nicht auf wahllose Lust aus\. Vielmehr wollte sie, nachdem ihr Schwiegervater sie so lange mit seinen Versprechungen hingehalten hatte[^bible-aa9dad00-49e2-4f05-8e55-8c86c2b58c6e], nun mit einer Gegenlist aus der Familie, die sie sich gewählt hatte, die Frucht der Nachkommenschaft gewinnen\. Wer war also keuscher: sie, die so lange auf das Versprochene wartete[^bible-aa9dad00-49e2-4f05-8e55-8c86c2b58c6e], oder er, der der ihm angebotenen Liebe nicht widerstehen konnte? Sie, die der Familie ihres Verlobten nicht den Rücken kehrte, oder er, der sie für eine Hure hielt[^bible-b24b8083-e5c5-46e5-a2e0-6979e5892aeb]? Sie, die ihren Körper denen, die sie begehrten, nicht einmal für eine Stunde zur Vereinigung überließ, oder er, der aus fehlgeleitetem Verlangen begann, was er dank der Keuschheit dieser Frau zum Segen der Nachkommenschaft vollendete? Sie, die keine Söhne hatte und fürchtete, der Aufschub der Ehe könnte ihr die Zeit nehmen, in der sie noch empfangen konnte, sie, die sich für die Würde eines reiferen Mannes entschied, oder er, der sich in die Jugend einer Jüngeren verliebte? Schließlich gab er es selbst zu: „Tamar ist mehr im Recht als ich, denn ich habe sie meinem Sohn Schela nicht gegeben\.[^bible-15cbfa38-c143-4ba5-8ab2-29d16033ebcc]“ So wollte sie ausgerechnet den Mann auf die Probe stellen, der ihr Keuschheit abverlangte\. Tatsächlich hat sie danach nie wieder mit einem Mann geschlafen[^bible-15cbfa38-c143-4ba5-8ab2-29d16033ebcc]; gleich nach dem Beischlaf legte sie ihr Witwengewand wieder an\.[^bible-8fdba76c-aa13-4920-a6fc-a45fbf89411f] Er dagegen, der der jungen Frau Jahre der Keuschheit abverlangt hatte, konnte sich keine einzige Stunde gedulden: Er legte die Trauer ab[^bible-727ac1be-80e3-4b1b-91d5-73341793a705], wechselte sein Gewand, schor sich das Haar, verließ den Scheiterhaufen und stieg als Liebhaber ins Bett[^bible-d2a76cc4-6ca5-425d-bf89-1735c471120a]\.
+
+## Bibelverweise
+
+[^bible-15cbfa38-c143-4ba5-8ab2-29d16033ebcc]: Gen 38,26
+[^bible-727ac1be-80e3-4b1b-91d5-73341793a705]: Gen 38,12
+[^bible-8fdba76c-aa13-4920-a6fc-a45fbf89411f]: Gen 38,19
+[^bible-aa9dad00-49e2-4f05-8e55-8c86c2b58c6e]: Gen 38,11–Gen 38,14
+[^bible-b24b8083-e5c5-46e5-a2e0-6979e5892aeb]: Gen 38,15
+[^bible-b6ece0f9-5d34-409d-aae0-19ae1a36b10c]: Gen 38,12–Gen 38,16
+[^bible-d2a76cc4-6ca5-425d-bf89-1735c471120a]: Gen 38,16–Gen 38,18
+[^bible-fed176c4-78e0-4cae-ae1c-887e487e5195]: Gen 38,14–Gen 38,15
