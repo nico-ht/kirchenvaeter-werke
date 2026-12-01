@@ -1,0 +1,48 @@
+# Kirchengeschichte, Buch 1
+
+Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-1) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Die Kirchengeschichte setzt bei Konstantins Hinwendung zum Christentum ein und führt Eusebius quellengeleitet fort](kapitel-001.md)
+- [Kapitel 2: Konstantin siegt im Zeichen des Kreuzes über Maxentius und beendet aus Dank die Christenverfolgung](kapitel-002.md)
+- [Kapitel 3: Licinius täuscht Konstantin mit Freundschaftsschwüren und setzt die örtlich begrenzte Christenverfolgung fort](kapitel-003.md)
+- [Kapitel 4: Nach Licinius’ Sturz sichert Konstantins Alleinherrschaft den Christen Frieden, doch unter ihnen bricht Bürgerkrieg aus](kapitel-004.md)
+- [Kapitel 5: Arius widerspricht Alexanders Trinitätslehre und folgert aus der Zeugung des Sohnes, dass dieser einst nicht existierte](kapitel-005.md)
+- [Kapitel 6: Wie Alexanders Bann gegen Arius und Eusebius’ Widerstand den Streit um Gottes Sohn verschärfen](kapitel-006.md)
+- [Kapitel 7: Konstantin mahnt Alexander und Arius zur Versöhnung, weil ihr Streit den gemeinsamen Glauben nicht berührt](kapitel-007.md)
+- [Kapitel 8: Die Synode von Nicäa bekennt den Sohn als dem Vater wesensgleich und belegt Arius mit dem Bann](kapitel-008.md)
+- [Kapitel 9: Wie Synode und Kaiser nach Nicäa die Beschlüsse verkünden und die kirchliche Einheit festigen wollen](kapitel-009.md)
+- [Kapitel 10: Konstantin hält Akesius die Trennung von der Kirche vor, obwohl er Glauben und Ostertermin mit ihr teilt](kapitel-010.md)
+- [Kapitel 11: Paphnutius verteidigt die vor der Weihe geschlossene Ehe und wendet die Enthaltsamkeitspflicht für Geistliche ab](kapitel-011.md)
+- [Kapitel 12: Spyridon bleibt als Bischof Schafhirte, und Gottes Hilfe wird in seinen Wundern sichtbar](kapitel-012.md)
+- [Kapitel 13: An Eutychians Rettung eines Gefangenen zeigt sich Gottes Gnade auch bei den Novatianern](kapitel-013.md)
+- [Kapitel 14: Eusebius und Theognis kehren nach ihrem Widerruf im Streit um Arius auf ihre Bischofssitze zurück](kapitel-014.md)
+- [Kapitel 15: Im Kinderspiel erkennt Alexander einen Hinweis auf Athanasius’ späteres Bischofsamt](kapitel-015.md)
+- [Kapitel 16: Konstantin baut Konstantinopel zum zweiten Rom aus und fördert den Aufschwung des Christentums](kapitel-016.md)
+- [Kapitel 17: Helena findet Christi Grab und Kreuz und lässt an den Stätten seines Lebens Kirchen errichten](kapitel-017.md)
+- [Kapitel 18: Konstantin drängt heidnische Kulte zurück und hält auch im Krieg an der Förderung der Kirchen fest](kapitel-018.md)
+- [Kapitel 19: Wie Frumentius am Königshof Fuß fasst und als Bischof das Christentum im inneren Indien verbreitet](kapitel-019.md)
+- [Kapitel 20: Durch die Gebete einer Gefangenen findet das iberische Königshaus zu Christus und führt sein Volk zum Glauben](kapitel-020.md)
+- [Kapitel 21: Antonius, dessen Leben Athanasius beschrieben hat, steht für die reichen geistlichen Früchte der Zeit Konstantins](kapitel-021.md)
+- [Kapitel 22: Die Lehre der Manichäer entsteht, indem Manes heidnische Lehren als christlich ausgibt](kapitel-022.md)
+- [Kapitel 23: Die Bischöfe entzweien sich über das Wort „wesensgleich“, obwohl beide Seiten einen Gott in drei Hypostasen bekennen](kapitel-023.md)
+- [Kapitel 24: Eustathius’ Absetzung unter fragwürdigem Vorwand stürzt Antiochien in einen Streit um seine Nachfolge](kapitel-024.md)
+- [Kapitel 25: Auf das Wort eines Presbyters hin empfängt Konstantin Arius und verlangt ein schriftliches Glaubensbekenntnis](kapitel-025.md)
+- [Kapitel 26: Mit ihrem Bekenntnis zum Glauben der Kirche bitten Arius und Euzoius Konstantin um Wiederaufnahme](kapitel-026.md)
+- [Kapitel 27: Athanasius verweigert Arius die Aufnahme, worauf Eusebius und seine Anhänger ihn mit falschen Anklagen stürzen wollen](kapitel-027.md)
+- [Kapitel 28: Vor der Kirchweihe in Jerusalem zwingt Konstantin Athanasius, zur Untersuchung seines Falls in Tyrus zu erscheinen](kapitel-028.md)
+- [Kapitel 29: Gottes Vorsehung führt Arsenius nach Tyrus, wo Athanasius mit dessen beiden Händen die Anklage widerlegt](kapitel-029.md)
+- [Kapitel 30: Weil Arsenius lebt, braucht Athanasius keinen Verfahrenseinwand, um die Anklage abzuwehren](kapitel-030.md)
+- [Kapitel 31: Trotz Athanasius’ Protest stellen befangene Richter in der Mareotis Makarius’ Schuld einseitig als erwiesen dar](kapitel-031.md)
+- [Kapitel 32: Die Synode setzt Athanasius mit der Unterschrift des Arsenius ab, den er ermordet haben soll](kapitel-032.md)
+- [Kapitel 33: Die Synode nimmt Arius in Jerusalem auf, doch Athanasius’ Vorsprache beim Kaiser führt zur Vorladung der Bischöfe](kapitel-033.md)
+- [Kapitel 34: Konstantin bezweifelt die Unparteilichkeit der Synode von Tyrus und fordert von den Bischöfen Rechenschaft](kapitel-034.md)
+- [Kapitel 35: Auf die falsche Beschuldigung hin, Athanasius habe mit einem Getreidestopp gedroht, verbannt ihn Konstantin nach Trier](kapitel-035.md)
+- [Kapitel 36: Marcellus nennt Christus im Streit mit Asterius einen bloßen Menschen und verliert sein Bischofsamt](kapitel-036.md)
+- [Kapitel 37: Zur Aufnahme des Arius gedrängt, bittet Alexander Gott im Gebet um eine Entscheidung über den Glauben von Nicäa](kapitel-037.md)
+- [Kapitel 38: Arius stirbt vor seiner Wiederaufnahme, und Konstantin sieht darin Gottes Zeugnis für den Glauben von Nicäa](kapitel-038.md)
+- [Kapitel 39: Wenige Tage vor seinem Tod lässt sich Konstantin taufen und setzt seine drei Söhne als Erben der Kaiserherrschaft ein](kapitel-039.md)
+- [Kapitel 40: Constantius lässt Konstantin mit kaiserlichen Ehren bei den Reliquien der Apostel beisetzen](kapitel-040.md)

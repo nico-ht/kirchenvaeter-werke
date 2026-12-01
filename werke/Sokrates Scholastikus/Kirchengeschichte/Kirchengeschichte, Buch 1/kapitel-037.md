@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 1 – Kapitel 37: Zur Aufnahme des Arius gedrängt, bittet Alexander Gott im Gebet um eine Entscheidung über den Glauben von Nicäa
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-1#kapitel-906dea3c-ad26-4684-1029-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Während sich dies zutrug, ging das dreißigste Regierungsjahr Konstantins zu Ende\. Arius traf mit seinen Anhängern in Alexandria ein und versetzte erneut die ganze Stadt in Unruhe\. Die Bevölkerung war über die Rückkehr des Arius und seiner Anhänger aufgebracht und darüber, dass ihr Bischof Athanasius in die Verbannung geschickt worden war\. Als der Kaiser von der verkehrten Gesinnung des Arius erfuhr, ließ er ihn erneut nach Konstantinopel kommen\. Er sollte Rechenschaft darüber ablegen, was er abermals aufzurühren versuchte\. Der Kirche von Konstantinopel stand damals Alexander vor, der schon lange zuvor die Nachfolge des Metrophanes angetreten hatte\.
+
+Im damaligen Streit mit Arius zeigte sich, dass Alexander ein Mann war, den Gott liebte\. Denn als Arius eintraf, spaltete sich das Volk erneut in zwei Lager, und in der Stadt kam es zu Unruhen\. Die einen erklärten, am Glauben von Nicäa dürfe man keinesfalls rütteln; die anderen beharrten darauf, Arius bringe vernünftige Gründe vor\. So geriet Alexander in einen überaus schweren Kampf, zumal Eusebius von Nikomedia ihm heftig drohte, ihn schon in Kürze abzusetzen, wenn er Arius und dessen Anhänger nicht in die Gemeinschaft aufnehme\. Die drohende Absetzung kümmerte Alexander jedoch weniger; er fürchtete vielmehr um die Glaubenslehre, die man mit Nachdruck außer Kraft zu setzen suchte\. Denn er sah sich als Hüter der Beschlüsse der Synode und tat alles, damit ihre Festlegungen unangetastet blieben\.
+
+In dieser Bedrängnis kehrte Alexander der Kunst des Streitgesprächs ganz den Rücken und suchte Zuflucht bei Gott\. Er fastete beständig und versäumte es nie, zu beten\. Was er sich nun vornahm, führte er im Verborgenen aus\. Er schloss sich allein in der Kirche ein, die den Namen Eirene trug\. Dort betrat er den Altarraum, streckte sich unter dem heiligen Tisch mit dem Gesicht zum Boden aus und betete unter Tränen\. Das tat er viele Nächte und Tage hintereinander, denn er bat Gott und erhielt, worum er bat\. Seine Bitte war diese: Wenn die Auffassung des Arius wahr sei, möge er selbst den für das Streitgespräch festgesetzten Tag nicht erleben\. Wenn aber der Glaube wahr sei, an dem er selbst festhalte, dann möge Arius, der Urheber all dieses Unheils, für seine Gottlosigkeit büßen\.

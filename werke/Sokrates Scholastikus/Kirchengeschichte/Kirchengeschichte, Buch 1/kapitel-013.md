@@ -1,0 +1,23 @@
+# Kirchengeschichte, Buch 1 – Kapitel 13: An Eutychians Rettung eines Gefangenen zeigt sich Gottes Gnade auch bei den Novatianern
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-1#kapitel-63471594-647d-4bbb-1011-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich habe auch von Eutychian gehört, einem Mann, der Gott lieb war und zur selben Zeit in der Blüte seines Lebens stand\. Er gehörte der Kirche der Novatianer an; auch er vollbrachte ähnliche Taten und wurde dafür bewundert\. Ich werde genau angeben, wer mir von ihm erzählt hat, und es nicht verschweigen, auch wenn ich mich damit bei manchen unbeliebt machen sollte\. Ein Presbyter der Novatianer namens Auxanon erreichte ein ungewöhnlich hohes Alter\. Schon als kleines Kind war er mit Akesios zur Synode von Nicäa gekommen, und er war es, der mir von Akesios erzählte\. Er lebte von damals bis in die Regierungszeit des jüngeren Theodosius\. Als ich selbst noch sehr jung war, erzählte er mir von Eutychian\. Er berichtete ausführlich von der göttlichen Gnade, die Eutychian zuteil war, und erzählte auch diese denkwürdige Begebenheit aus der Zeit des Kaisers: Einer der Leibwächter, die der Kaiser seine „Hausleute“ nennt, geriet in den Verdacht, nach der Herrschaft zu greifen, und floh\. Der Kaiser aber drohte, ihn töten zu lassen, wo immer man ihn finden würde\.
+
+Man griff den Mann in der Gegend des bithynischen Olymps auf, legte ihn in außerordentlich schwere und schmerzhafte eiserne Fesseln und sperrte ihn dort ins Gefängnis\. Eutychian führte in jener Gegend ein Leben in der Einsamkeit und heilte viele an Leib und Seele\. Bei ihm war auch Auxanon, der damals noch sehr jung war und von ihm in der mönchischen Lebensweise unterwiesen wurde\. Viele kamen zu Eutychian und baten ihn, sich beim Kaiser für den Gefangenen einzusetzen und ihn so zu retten\. Denn die Wunder, die Eutychian wirkte, waren auch dem Kaiser zu Ohren gekommen\. Eutychian versprach bereitwillig, zum Kaiser zu gehen\. Da der Gefangene aber durch die Fesseln unheilbare Verletzungen erlitten hatte, sagten seine Fürsprecher, der Tod, der ihm durch die Fesseln drohe, werde der Strafe des Kaisers ebenso zuvorkommen wie den Bitten für ihn\. Daraufhin ließ Eutychian die Gefängniswärter bitten, den Mann von seinen Fesseln zu lösen\.
+
+Als die Wärter einwandten, es bringe sie in Gefahr, den Gefangenen von seinen Fesseln zu lösen, ging Eutychian selbst mit Auxanon zum Gefängnis\. Weil die Wärter das Gefängnis nicht öffnen wollten, wurde die Gnade, die auf Eutychian ruhte, umso deutlicher sichtbar\. Denn die Tore des Gefängnisses öffneten sich von selbst[^bible-3f95974c-4137-4c90-ac14-e95c15baee1c], obwohl die Wärter die Schlüssel noch bei sich hatten\. Eutychian trat mit Auxanon ein, und zum Staunen der Anwesenden fielen dem Gefangenen die Fesseln von selbst ab[^bible-7372de73-759d-409e-bf0c-88500887a0ad]\. Danach reiste Eutychian mit Auxanon nach Byzanz, dem späteren Konstantinopel\. Er wurde im Kaiserpalast empfangen und rettete den Mann vor dem Tod, denn der Kaiser achtete Eutychian und gab seiner Bitte bereitwillig statt\. Das aber geschah erst später\.
+
+Auf der Synode selbst hielten die Bischöfe noch weitere Bestimmungen schriftlich fest, die man gewöhnlich Kanones nennt\. Dann kehrten sie in ihre jeweiligen Städte zurück\. Ich halte es für aufschlussreich, auch die Namen der in Nicäa versammelten Bischöfe anzuführen, soweit wir sie ermitteln konnten, und anzugeben, aus welcher Provinz und aus welcher Stadt jeder von ihnen kam und wann sie zusammentraten\. „Hosius, Bischof von Córdoba in Spanien: ‚Ich glaube so, wie es oben geschrieben steht\.‘ Aus Rom die Presbyter Vito und Vicentinus; Alexander; Eustathius aus dem großen Antiochien; Makarius; Harpokration aus Kynopolis\.“ Die Namen der übrigen sind im Synodikon des Bischofs Athanasius vollständig verzeichnet\. Nach der Datierung, die wir gefunden haben, trat die Synode im Mai zusammen, als Paulinus und Julianus Konsuln waren\. Das war in den Dreißigerjahren des siebten Jahrhunderts, von der Herrschaft Alexanders des Makedonen an gerechnet\.
+
+Damit war die Synode abgeschlossen\. Festzuhalten ist noch, dass der Kaiser nach der Synode in den Westen reiste\.
+
+## Bibelverweise
+
+[^bible-3f95974c-4137-4c90-ac14-e95c15baee1c]: Apg 12,10
+[^bible-7372de73-759d-409e-bf0c-88500887a0ad]: Apg 12,7
