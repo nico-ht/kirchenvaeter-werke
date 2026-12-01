@@ -9,6 +9,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Einzelne Predigten](Einzelne%20Predigten/) · 12 Werke
 - [Gegen die Gegner des Mönchslebens](Gegen%20die%20Gegner%20des%20M%C3%B6nchslebens/) · 1 Werk
 - [Homilien über Genesis](Homilien%20%C3%BCber%20Genesis/) · 67 Werke
+- [Homilien über Johannes](Homilien%20%C3%BCber%20Johannes/) · 1 Werk
 - [Homilien über Matthäus](Homilien%20%C3%BCber%20Matth%C3%A4us/) · 90 Werke
 - [Homilien über Philemon](Homilien%20%C3%BCber%20Philemon/) · 4 Werke
 - [Homilien über die Apostelgeschichte](Homilien%20%C3%BCber%20die%20Apostelgeschichte/) · 50 Werke

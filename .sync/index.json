@@ -196,6 +196,13 @@
     "contentRevision": "sha256:15ecfad0a086bdc29c5efbc7d5ebb6097b6f78f4c66bd83a40a6371604b70d5a"
   },
   {
+    "workId": "a54e8ebb-2465-42a4-040c-08df342ae31e",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 4",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 4",
+    "contentRevision": "sha256:ef90f153e660e274de07bb44627dae2f1374f26dd370fcc2d7a90b968bb0540c"
+  },
+  {
     "workId": "7a9c7d00-d3c4-4ba5-26b4-08df4a002bf7",
     "authorName": "Ambrosius von Mailand",
     "title": "Kommentar zu Lukas, Prolog",
@@ -3150,6 +3157,13 @@
     "contentRevision": "sha256:6d33d189c258b9004e0d13efc869f53aeb4e97d29da7c14e0aac3fb15362c22c"
   },
   {
+    "workId": "43fc2259-2e99-4ab8-cd00-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 8",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 8",
+    "contentRevision": "sha256:279281085b602974475869919cb76528625797cbf3f0529778aeb165b1e4c44f"
+  },
+  {
     "workId": "f25ea879-690d-4151-1244-08df46eb831d",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Vorwort",
@@ -4177,6 +4191,13 @@
     "title": "21. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/21. Homilie über Genesis",
     "contentRevision": "sha256:0fe246e922ab4d15f35ce036b8b20efcdd004bf5452ae518ad80669155b7b7d4"
+  },
+  {
+    "workId": "9dbfa023-1188-451b-60d1-08deaec1b344",
+    "authorName": "Johannes Chrysostomus",
+    "title": "21. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/21. Homilie über Johannes",
+    "contentRevision": "sha256:cd8cb437bd1532fb91683bc0f265982ac9c8b6213f9c13c4b994409109192011"
   },
   {
     "workId": "575cda99-eae9-4829-5591-08deedfb48dc",
@@ -6032,6 +6053,13 @@
     "title": "Vorkatechese",
     "directory": "werke/Kyrill von Jerusalem/Katechetische Vorlesungen/Vorkatechese",
     "contentRevision": "sha256:e7580a074b38ef63cf848af596a36167fc2478cf2b2096a95ba34f12fe78f5e6"
+  },
+  {
+    "workId": "2943a185-8d85-4762-67d2-08dea123868a",
+    "authorName": "Laktanz",
+    "title": "Gottes Schöpfung",
+    "directory": "werke/Laktanz/Gottes Schöpfung",
+    "contentRevision": "sha256:12559c65b1828a41ce3a62e0467f7bde397ea7f2dde6c1b7026a4e9872b43d48"
   },
   {
     "workId": "515db142-374a-42be-916f-08df200aaa32",
@@ -8666,6 +8694,83 @@
     "contentRevision": "sha256:38e4b1fea551fc1a5906a5837f3485f34f4223cb8d2090c4847e788498745bce"
   },
   {
+    "workId": "6c52c2b4-61cf-4429-0895-08df4e280a78",
+    "authorName": "Sokrates Scholastikus",
+    "title": "Kirchengeschichte, Buch 1",
+    "directory": "werke/Sokrates Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 1",
+    "contentRevision": "sha256:e86b32273c12534452dab83970daf506662e0a82488c31d4ac13c450b95ee0fe"
+  },
+  {
+    "workId": "95222394-6e85-40b8-0896-08df4e280a78",
+    "authorName": "Sokrates Scholastikus",
+    "title": "Kirchengeschichte, Buch 2",
+    "directory": "werke/Sokrates Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 2",
+    "contentRevision": "sha256:9dfeaa2283ed7451dfea3b24ef8d2fda0ae5ff45d4da43a4563e8aba90c730f5"
+  },
+  {
+    "workId": "93763ec2-f019-49b9-0897-08df4e280a78",
+    "authorName": "Sokrates Scholastikus",
+    "title": "Kirchengeschichte, Buch 3",
+    "directory": "werke/Sokrates Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 3",
+    "contentRevision": "sha256:f789bcf2ba8731fe771d2e6cf6a892393adc331a9cef4f95338b6d2dec2dbba9"
+  },
+  {
+    "workId": "d6ba63a4-bf80-466b-9b8f-08dde272d07e",
+    "authorName": "Sokrates Scholastikus",
+    "title": "Kirchengeschichte, Buch 4",
+    "directory": "werke/Sokrates Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 4",
+    "contentRevision": "sha256:811517d11fc62c0c8cfe85c2593b8f0cb005310b7569376879de33f52b0016aa"
+  },
+  {
+    "workId": "1591360a-414c-4855-0898-08df4e280a78",
+    "authorName": "Sokrates Scholastikus",
+    "title": "Kirchengeschichte, Buch 7",
+    "directory": "werke/Sokrates Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 7",
+    "contentRevision": "sha256:24754eb8cdff6e98fd89a861cb55c9ebeb674e5730058a2c6ec32c7361066a12"
+  },
+  {
+    "workId": "12b57851-d54b-4160-90d2-08df4e310087",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 1",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 1",
+    "contentRevision": "sha256:ac087f54c85c681fcb682b856ad094a0f968415b84e2d150ff009885038c6842"
+  },
+  {
+    "workId": "59dfe783-f8c7-4abd-034d-08df3f4e04ff",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 4",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 4",
+    "contentRevision": "sha256:30ec6c4e6bea78d35f11ad3795957ee41a15fcba68ec6cdaa215c7142880e9f1"
+  },
+  {
+    "workId": "4525325d-975a-4e7d-3059-08dee4f5be62",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 5",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 5",
+    "contentRevision": "sha256:a7aa972d5aaa9fe86db8b330a23e2c1284c870c2ea304555437f66ddf55b1f90"
+  },
+  {
+    "workId": "ae915eb0-674c-464a-b884-08df3e3756d6",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 7",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 7",
+    "contentRevision": "sha256:4b4a163a053bd7a2e79e9a2bd109bff5b60d6ac5f8ee7f4694c2b066fe28741f"
+  },
+  {
+    "workId": "67fa0838-7f95-4131-e9e9-08ddd77ed12d",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 8",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 8",
+    "contentRevision": "sha256:c5dfc3da3d3e90f898596305446f21b0a30f72db075e8b9bc97a0cf962e4915d"
+  },
+  {
+    "workId": "ed9efec0-e852-4d1c-034e-08df3f4e04ff",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 9",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 9",
+    "contentRevision": "sha256:63b5889e28e00cebc9a46ae1db90e91bfef2f40cd87104dcc5726f7a701589f5"
+  },
+  {
     "workId": "456a2a46-8e49-4b50-dfc0-08df218848c7",
     "authorName": "Sulpicius Severus",
     "title": "Brief an Aurelius (Epistula II)",
@@ -8965,6 +9070,13 @@
     "title": "Fragen zur Genesis",
     "directory": "werke/Theodoret von Kyrrhos/Fragen zum Oktateuch/Fragen zur Genesis",
     "contentRevision": "sha256:3005acbe41dcabfb6d16eb4e13f408b287e062a2c76c6b8bf2835b45ee044f26"
+  },
+  {
+    "workId": "3b568275-29b8-499d-90d4-08df4e310087",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Kirchengeschichte, Buch 1",
+    "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 1",
+    "contentRevision": "sha256:9adeeaff51d1ec3564186719225e53fa4375fed7297b1fcf92aa4cc6aaacccec"
   },
   {
     "workId": "1e32d4ff-1e16-4d26-9f1c-08dd829729ab",
