@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 8 – Kapitel 16: Die Kaiserin drängt auf eine Synode, weil sie Johannes’ Rede als Angriff auf sich versteht
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-8#kapitel-88008183-f139-4e8c-751e-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nachdem Epiphanius in See gestochen war, hielt Johannes vor der versammelten Gemeinde eine Rede, in der er Frauen ganz allgemein tadelte\. Die Menge verstand die Rede als verhüllten Angriff auf die Frau des Kaisers\. Die Gegner des Bischofs verschafften sich sogar den Wortlaut der Rede und übermittelten ihn der Kaiserin\. Sie beklagte sich bei ihrem Mann über die Beleidigung und drängte darauf, dass Theophilus möglichst bald komme und eine Synode abhalte\. Auch Severian von Gabala, der die frühere Kränkung noch nicht verwunden hatte, wirkte dabei mit und half bei den Vorbereitungen\. Ob Johannes aber nur zufällig auf dieses Thema zu sprechen kam oder ob ihn, wie manche sagen, der Verdacht dazu bewog, die Kaiserin habe Epiphanius zu Ränken gegen ihn angestiftet, kann ich nicht mit Sicherheit sagen\. Kurz darauf traf auch Theophilus im bithynischen Chalkedon ein, ebenso weitere Bischöfe aus vielen Städten\. Die einen hatte Theophilus zum Kommen bewogen, die anderen waren auf Befehl des Kaisers einbestellt worden\.
+
+Mit besonderem Eifer fanden sich die von Johannes abgesetzten Bischöfe aus Asia ein und alle, die aus jeweils anderen Gründen mit ihm verfeindet waren\. Inzwischen waren auch die Schiffe aus Ägypten, auf die Theophilus gewartet hatte, in Chalkedon eingetroffen\. Als sich dort alle versammelt hatten und berieten, wie ihr Vorgehen gegen Johannes nach Wunsch verlaufen könnte, überschüttete Kyrinus, der damals die Kirche in Chalkedon leitete, Johannes mit Beschimpfungen\. Vielleicht tat er das seinem Landsmann Theophilus zuliebe \(Kyrinus war nämlich Ägypter\); mit Johannes lag er ohnehin im Streit\. Doch die Strafe für diese Schmähungen schien ihn rasch zu ereilen\. Maruthas aus Mesopotamien, der sich bei den Bischöfen aufhielt, trat ihm nämlich versehentlich auf einen Fuß\. Die Schmerzen hielten ihn davon ab, noch mit den übrigen Geistlichen nach Konstantinopel überzusetzen, obwohl er für die Ränke gegen Johannes als unentbehrlich galt\. Später verschlimmerte sich sein Zustand, und die Ärzte sägten ihm das Bein in mehreren Eingriffen ab\.
+
+Denn es hatte sich eine Fäulnis gebildet, die sich über den ganzen Körper ausbreitete\. Das Leiden griff auch auf den anderen Fuß über, sodass ihn dasselbe Schicksal traf\. Kyrinus aber starb wenig später unter Schmerzen\.

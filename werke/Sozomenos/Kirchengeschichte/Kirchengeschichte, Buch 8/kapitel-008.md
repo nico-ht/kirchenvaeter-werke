@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 8 – Kapitel 8: Johannes begegnet arianischen Hymnen mit katholischem Wechselgesang, der nach dem Verbot der arianischen Umzüge bleibt
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-8#kapitel-c393ffa2-e865-42bf-7557-08ddd7820e47).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Den Anhängern der Häresie des Arius waren nämlich unter Kaiser Theodosius die Kirchen in der Stadt entzogen worden, sodass sie ihre Gottesdienste vor den Stadtmauern abhielten\. Nachts versammelten sie sich zunächst in den öffentlichen Säulenhallen, teilten sich in Gruppen und sangen im Wechsel\. Dazu dichteten sie Schlussverse, die ihrer Lehre entsprachen\. Gegen Morgen zogen sie zu den Orten, an denen sie ihre Gottesdienste hielten, und sangen dabei diese Lieder in aller Öffentlichkeit\. So verfuhren sie an den hohen Festen sowie am ersten und am letzten Tag der Woche\. Schließlich dichteten sie ihre Lieder auch, um Streit zu provozieren\. „Wo sind die, die sagen, die drei seien eine Macht?“ Diese Frage und ähnliche Wendungen flochten sie in ihre Hymnen ein\. Johannes fürchtete, einige von denen, die bei ihm zum Gottesdienst kamen, könnten sich dadurch auf ihre Seite ziehen lassen, und rief deshalb seine Gemeinde dazu auf, auf dieselbe Weise zu singen\. Binnen Kurzem erregten die Seinen mehr Aufsehen und übertrafen die Anhänger der gegnerischen Häresie an Zahl und Aufwand\.
+
+Denn im Schein brennender Kerzen trug man ihnen sogar silberne Kreuzzeichen voran\. Ein Eunuch der Kaisergemahlin war eigens damit betraut, das Geld dafür bereitzustellen und die Hymnen vorzubereiten\. Daraufhin ließen sich die Anhänger der Häresie des Arius auf einen Kampf mit den Angehörigen der katholischen Kirche ein, sei es aus Eifersucht, sei es, weil sie sich zur Wehr setzten\. Auf beiden Seiten wurden dabei einige getötet\. Brison \(so hieß der kaiserliche Eunuch\) wurde von einem Stein an der Stirn getroffen\. Der Kaiser geriet darüber in Zorn und unterband solche Zusammenkünfte der Anhänger der Kirche des Arius\. Die Angehörigen der katholischen Kirche aber, die aus diesem Anlass begonnen hatten, ihre Hymnen auf die beschriebene Weise zu singen, haben diesen Brauch bis heute beibehalten\. All dies und seine Predigten in der Kirche ließen die Zuneigung des Volkes zu Johannes wachsen\. Bei den Mächtigen und den Klerikern hingegen wuchs der Hass auf ihn, weil er so freimütig gegen sie sprach\.
+
+Denn wenn er sah, dass jemand Unrecht tat, wies er ihn zurecht; wer durch Reichtum, Ausschweifung und schändliche Vergnügungen verdorben war, den führte er zur Tugend hin\.

@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 8 – Kapitel 13: Johannes nimmt die Mönche ohne Kommunion auf; ein falsches Gerücht darüber lässt Theophilos seine Absetzung erwägen
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-8#kapitel-f9de101a-9c8c-42d7-edc7-08dddd805d67).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Dioskoros, Ammonios und ihre Gefährten von der Intrige gegen sie erfuhren, zogen sie sich nach Jerusalem zurück\. Von dort zogen sie weiter nach Skythopolis, das ihnen wegen der vielen Palmen zum Wohnen geeignet schien: Die Palmblätter verwendeten sie für die bei Mönchen üblichen Arbeiten\. Ihnen folgten nämlich etwa achtzig Männer\. Unterdessen schickte Theophilus einige Leute nach Konstantinopel\. Sie sollten dort Verleumdungen gegen die Mönche vorbereiten und ihnen entgegentreten, falls diese den Kaiser um etwas bitten sollten\. Als Ammonios und seine Gefährten davon erfuhren, segelten sie nach Konstantinopel; auch Isidor fuhr mit\. Gemeinsam bemühten sie sich darum, dass die Intrigen gegen sie vor dem Kaiser als Richter und vor Bischof Johannes aufgedeckt würden\. Sie glaubten nämlich, Johannes könne ihnen zu ihrem Recht verhelfen, weil er darauf bedacht war, freimütig für das Recht einzutreten\.
+
+Johannes nahm die Männer, als sie zu ihm kamen, freundlich auf und behandelte sie mit Achtung\. Er hinderte sie nicht daran, in der Kirche zu beten; an den Mysterien ließ er sie aber nicht teilhaben, weil er das vor einer Entscheidung in ihrem Fall nicht für zulässig hielt\. Er schrieb an Theophilus, er solle sie wieder in die Kirchengemeinschaft aufnehmen, da ihre Auffassung von Gott richtig sei\. Falls ihre Sache jedoch gerichtlich entschieden werden müsse, solle er jemanden seiner Wahl als Richter entsenden\. Theophilus gab keine Antwort\. Als viel Zeit vergangen war, traten Ammonios und seine Gefährten an die Frau des Kaisers heran, als sie gerade vorbeifuhr, und beklagten sich über das, was Theophilus gegen sie geplant hatte\. Sie erkannte, dass man gegen die Männer intrigiert hatte, und hielt aus Achtung vor ihnen an\. Sie beugte sich aus dem kaiserlichen Wagen, nickte ihnen zu und sagte: „Sprecht den Segen und betet für den Kaiser, für mich, für unsere Kinder und für das Reich\. Ich aber werde mich bald darum kümmern, dass eine Synode zusammentritt und Theophilus kommt\.“ Dafür setzte sie sich ein\.
+
+In Alexandria war jedoch das falsche Gerücht verbreitet, Johannes habe Dioskoros und seine Gefährten zur Kommunion zugelassen und sei bereit, ihnen in allem beizustehen\. Daraufhin erwog Theophilus, ob er nicht einen Weg finden könnte, auch Johannes selbst als Bischof abzusetzen\.
