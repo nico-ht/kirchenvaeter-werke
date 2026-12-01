@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 2 – Kapitel 32: Magnentius nimmt sich nach seinen Niederlagen das Leben, doch mit Silvanus erhebt sich ein neuer Usurpator
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-2#kapitel-d7857b98-2211-47f3-104c-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Magnentius nahm nun die Kaiserstadt Rom ein und tötete viele Senatoren\. Auch viele aus dem Volk brachte er ums Leben\. Als aber die Feldherren des Constantius die römischen Truppen zusammengezogen hatten und gegen ihn vorrückten, zog er sich aus Rom zurück und besetzte Gallien\. Dort folgte ein Gefecht auf das andere, und bald hatte die eine, bald die andere Seite die Oberhand\. Schließlich wurde Magnentius bei Mursa, einer Festung in Gallien, geschlagen und in der Festung eingeschlossen\. Dort soll sich folgendes Wunder ereignet haben: Magnentius bestieg ein hohes Podium, um seine Soldaten, die durch die Niederlage den Mut verloren hatten, wieder aufzurichten\. Sie wollten den üblichen Jubelruf für den Kaiser anstimmen, doch ihr Ruf galt ungewollt Constantius\. Denn sie riefen alle wie aus einem Mund nicht „Magnentius“, sondern „Constantius Augustus\!“ Magnentius sah darin für sich ein böses Vorzeichen, verließ sofort die Festung und floh weiter ins Innere Galliens\.
+
+Die Feldherren des Constantius blieben ihm auf den Fersen\. Bei einem Ort namens Miltoseleukos kam es erneut zum Gefecht\. Magnentius erlitt dort eine vernichtende Niederlage und floh allein in die gallische Stadt Lugdunum, die drei Tagesreisen von der Festung Mursa entfernt liegt\. In Lugdunum angekommen, tötete Magnentius seine Mutter und dann auch seinen Bruder, den er zu seinem Caesar gemacht hatte\. Zuletzt erstach er sich selbst\. Das geschah um den 15\. August, im sechsten Konsulat des Constantius und im zweiten des Constantius Gallus\. Bald darauf erhängte sich auch der andere Bruder des Magnentius, der Decentius hieß\. So endete die Geschichte des Magnentius\. Im Reich aber kehrte noch keine völlige Ruhe ein\. Denn gleich darauf erhob sich ein weiterer Usurpator namens Silvanus\. Er stiftete in Gallien Unruhe, doch auch ihn stürzten die Feldherren des Constantius rasch\.

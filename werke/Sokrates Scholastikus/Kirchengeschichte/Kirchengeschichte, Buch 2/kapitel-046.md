@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 2 – Kapitel 46: Nach dem Bruch mit Georgios lehrt Apolinarios, dass das göttliche Wort in Christus den menschlichen Geist ersetzt
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-2#kapitel-4b954967-141e-475b-105a-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+In Laodikeia in Syrien lebten zwei Männer gleichen Namens, Vater und Sohn\. Beide hießen Apolinarios\. Dem Vater war in der Kirche das Amt eines Presbyters anvertraut, der Sohn hatte den Rang eines Lektors\. Beide lehrten griechische Sprachkunst: der Vater Grammatik, der Sohn Rhetorik\. Der Vater stammte aus Alexandria und hatte zuvor in Beirut unterrichtet\. Dann zog er nach Laodikeia, wo er heiratete und sein Sohn Apolinarios zur Welt kam\. Vater und Sohn standen damals jedoch ebenso wie der Sophist Epiphanios in der Blüte ihres Wirkens und spendeten ihm als treue Freunde Beifall\. Theodotos, der Bischof von Laodikeia, fürchtete, sie könnten sich durch den ständigen Umgang mit Epiphanios dem Heidentum zuwenden, und suchte sie davon abzuhalten, weiter bei ihm zu verkehren\. Sie kümmerten sich jedoch wenig um den Bischof und hielten an ihrer Freundschaft mit Epiphanios fest\. Später drängte Georgios, der Nachfolger des Theodotos, sie, den Umgang mit Epiphanios aufzugeben\. Da er sie auf keine Weise dazu bewegen konnte, schloss er beide aus der Kirchengemeinschaft aus\.
+
+Apolinarios, der Sohn, empfand das Geschehene als Kränkung\. Im Vertrauen auf seine Kenntnis der sophistischen Redekunst begründete auch er eine neue Häresie, die heute weit verbreitet ist und den Namen ihres Urhebers trägt\. Manche sagen allerdings, Vater und Sohn hätten sich mit Georgios weniger aus dem eben genannten Grund überworfen als vielmehr deshalb, weil sie sahen, dass er sonderbare Lehren vertrat: Bald bekannte er, der Sohn sei dem Vater ähnlich, wie er es in Seleukeia vereinbart hatte, bald neigte er der arianischen Auffassung zu\. So fanden sie einen brauchbaren Vorwand und zogen sich zurück\. Da ihnen aber niemand Beachtung schenkte, führten sie unter der Hand eine Glaubensform ein\. Zunächst lehrten sie, Gott, das Wort, habe im Heilswerk der Menschwerdung den Menschen ohne Seele angenommen\. Dann berichtigten sie ihre Lehre, als hätten sie es sich anders überlegt, und fügten hinzu, er habe zwar eine Seele angenommen, diese habe aber keinen Geist\. Vielmehr nehme Gott, das Wort, in dem angenommenen Menschen die Stelle des Geistes ein\.
+
+Diejenigen, die heute nach ihnen benannt sind, sagen, sie wichen nur in diesem einen Punkt ab\. Denn sie lehren, die Dreieinigkeit sei eines Wesens\. Auf die beiden Apolinarios werden wir an gegebener Stelle noch einmal zurückkommen\.

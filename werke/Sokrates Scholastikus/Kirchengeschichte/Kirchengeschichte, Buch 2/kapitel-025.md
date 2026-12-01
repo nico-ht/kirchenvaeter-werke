@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 2 – Kapitel 25: Magnentius lässt Constans töten, löst einen Bürgerkrieg aus und bringt den Westen unter seine Herrschaft
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-2#kapitel-9792e685-32e4-47c6-1045-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Unterdessen wurde das Reich von nicht geringen Unruhen erfasst\. Die wichtigsten Ereignisse wollen wir nicht übergehen, sondern kurz schildern\. Denn nach dem Tod des Gründers von Konstantinopel übernahmen seine drei Söhne die Herrschaft, wie wir im vorigen Buch erwähnt haben\. Dabei ist zu beachten, dass auch ihr Vetter Dalmatius mit ihnen regierte\. Er trug denselben Namen wie sein Vater\. Schon nach kurzer Zeit töteten ihn die Soldaten\. Constantius hatte die Tötung nicht befohlen, schritt aber auch nicht dagegen ein\. Wie Konstantin der Jüngere in das Gebiet seines Bruders einfiel und dort im Kampf ebenfalls von den Soldaten getötet wurde, ist schon mehrfach berichtet worden\. Nach seinem gewaltsamen Tod brach der Krieg der Perser gegen die Römer aus, in dem Constantius nichts gelang\. Denn nach einer nächtlichen Schlacht im Grenzgebiet zwischen Römern und Persern schienen die Perser für kurze Zeit die Oberhand zu gewinnen\.
+
+Auch unter den Christen gab es zu jener Zeit keine Ruhe: Wegen Athanasius und des Ausdrucks „Wesensgleichheit“ herrschte in den Kirchen Krieg\. So standen die Dinge, als im Westen der Usurpator Magnentius auftrat\. Durch eine Verschwörung brachte er Constans um, der über die westlichen Reichsteile herrschte und sich gerade in Gallien aufhielt\. Daraufhin entbrannte ein gewaltiger Bürgerkrieg\. Der Usurpator Magnentius beherrschte nämlich ganz Italien, hatte sich Afrika und Libyen unterworfen und sogar Gallien in seine Gewalt gebracht\. In der illyrischen Stadt Sirmium wiederum erhoben die Soldaten einen anderen Mann zum Gegenkaiser: Vetranio\. Auch Rom war von Unruhen erfasst: Nepotianus, ein Neffe des Constantius, erhob Anspruch auf die Kaiserherrschaft, und eine Schar Gladiatoren diente ihm dabei als Leibwache\. Die Heerführer des Magnentius töteten Nepotianus; Magnentius selbst rückte vor und unterwarf sich den ganzen Westen\.

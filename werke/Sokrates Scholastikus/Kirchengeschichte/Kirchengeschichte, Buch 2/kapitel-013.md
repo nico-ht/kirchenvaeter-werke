@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 2 – Kapitel 13: Nach Hermogenes’ Tötung verbannt Constantius Paulus, kürzt die Getreidezuteilung und schiebt Macedonius’ Einsetzung auf
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-2#kapitel-64c2153a-c9da-47b2-1039-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Kaiser Constantius, der sich in Antiochien aufhielt, erfuhr von den Vorgängen\. Daraufhin befahl er dem Heermeister Hermogenes, der nach Thrakien entsandt wurde, auf dem Weg dorthin auch Paulus aus der Kirche zu vertreiben\. Als Hermogenes in Konstantinopel eintraf, versuchte er, den Bischof mit Gewalt hinauszutreiben, und brachte damit die ganze Stadt in Aufruhr\. Denn sofort erhob sich das Volk und war bereit, sich zur Wehr zu setzen\. Als Hermogenes aber weiterhin versuchte, Paulus mit militärischer Gewalt zu vertreiben, brachte das die Menge so auf, dass sie, wie es in solchen Fällen oft geschieht, immer unbesonnener gegen ihn vorging: Sie steckte sein Haus in Brand, zerrte ihn fort und tötete ihn\. Das geschah, als die beiden Augusti das Konsulat innehatten: Constantius zum dritten und Constans zum zweiten Mal\. In jener Zeit besiegte Constans das Volk der Franken und band es durch einen Friedensvertrag an die Römer\.
+
+Als Kaiser Constantius von der Tötung des Hermogenes erfuhr, ritt er von Antiochien nach Konstantinopel\. Er vertrieb Paulus aus der Stadt und bestrafte Konstantinopel, indem er die tägliche Getreidezuteilung, die sein Vater der Stadt gewährt hatte, um mehr als vierzigtausend Rationen kürzte\. Denn zuvor hatte man von dem aus Alexandria herangeschafften Getreide täglich knapp achtzigtausend Rationen ausgegeben\. Die Einsetzung des Macedonius zum Bischof der Stadt schob er jedoch auf\. Denn er war über Macedonius nicht nur deshalb erzürnt, weil dieser gegen den Willen des Kaisers geweiht worden war, sondern auch, weil infolge der Unruhen zwischen Macedonius und Paulus neben vielen anderen auch der Heermeister Hermogenes getötet worden war\. So gestattete er Macedonius, die Gemeinde in der Kirche zu versammeln, in der er geweiht worden war, und kehrte nach Antiochien zurück\.

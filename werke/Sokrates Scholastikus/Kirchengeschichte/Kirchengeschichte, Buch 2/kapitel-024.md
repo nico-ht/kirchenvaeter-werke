@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 2 – Kapitel 24: Maximus nimmt Athanasius wieder auf, Ursacius und Valens bekennen sich zur Wesensgleichheit
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-2#kapitel-8ee21b77-57b0-4d86-1044-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Durch diese Briefe gestärkt zog Bischof Athanasius durch Syrien nach Palästina\. In Jerusalem legte er Bischof Maximus die Beschlüsse der Synode von Sardika dar und zeigte ihm, dass Kaiser Constantius sich ihrem Urteil angeschlossen hatte\. So veranlasste er, dass die Bischöfe der Gegend zu einer Synode zusammenkamen\. Maximus ließ unverzüglich einige Bischöfe aus Syrien und Palästina zu sich rufen\. Er trat mit ihnen zur Beratung zusammen, nahm Athanasius seinerseits wieder in die Kirchengemeinschaft auf und gab ihm seine Bischofswürde zurück\. Die Synode selbst teilte den Gläubigen in Alexandria und allen Bischöfen in Ägypten und Libyen schriftlich mit, wie sie im Fall des Athanasius geurteilt und was sie beschlossen hatte\. Das trug Maximus den heftigen Spott derer ein, die Athanasius feindlich gesinnt waren: Zuvor hatte er ihn abgesetzt, nun aber stimmte er aus Reue für Athanasius, als wäre nichts geschehen, und sprach ihm damit die Kirchengemeinschaft und die Bischofswürde wieder zu\.
+
+Als Ursacius und Valens davon erfuhren, verurteilten sie den glühenden Eifer, mit dem sie sich zuvor für die arianische Lehre eingesetzt hatten, und reisten nach Rom\. Sie übergaben Bischof Julius eine schriftliche Reueerklärung, stimmten der Lehre von der Wesensgleichheit zu und erklärten Athanasius in einem Brief, dass sie fortan mit ihm in Gemeinschaft stehen würden\. So beugten sich Ursacius und Valens damals dem Gang der Ereignisse im Fall des Athanasius und stimmten, wie gesagt, der Lehre von der Wesensgleichheit zu\. Athanasius aber zog über Pelusium nach Alexandria\. In den Städten, durch die er kam, lehrte er, man solle die Anhänger der arianischen Lehre meiden und diejenigen willkommen heißen, die sich zur Wesensgleichheit bekannten\. In einigen Gemeinden nahm er auch Weihen vor\. Das gab Anlass zu einem weiteren Vorwurf gegen ihn: Er habe es unternommen, in den Amtsbezirken anderer Bischöfe Weihen zu erteilen\. So entwickelten sich damals die Dinge um Athanasius\.

@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 2 – Kapitel 3: Konstantins Sohn beruft Athanasius zurück, doch Eusebius’ Partei erwirkt mit Verleumdungen seine erneute Vertreibung
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-2#kapitel-f8146a57-b2e1-45fd-102f-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Konstantin Caesar an das Volk der katholischen Kirche von Alexandria\. Ich glaube, auch eurem frommen Sinn ist nicht entgangen, warum Athanasius, der Ausleger des verehrungswürdigen Gesetzes, für einige Zeit nach Gallien geschickt wurde: Die Grausamkeit seiner blutdürstigen und erbitterten Feinde bedrohte sein heiliges Haupt unablässig\. Man wollte verhindern, dass er durch die Verderbtheit dieser niederträchtigen Menschen einen Schaden erlitt, der sich nicht wiedergutmachen ließe\. Um ihr Treiben zu durchkreuzen, entriss man ihn also dem Rachen der Männer, die ihn bedrängten\. Er erhielt den Befehl, unter meiner Obhut zu leben, und zwar so, dass ihm in der Stadt, in der er sich aufhielt, alles Nötige im Überfluss zur Verfügung stand, obwohl seine vielgerühmte Tugend im Vertrauen auf göttlichen Beistand selbst die Lasten eines härteren Schicksals gering achtet\.
+
+Unser Herr, Konstantin Augustus, mein Vater seligen Angedenkens, hatte sich zwar vorgenommen, um eurer so hoch geschätzten Gottesfurcht willen ebendiesem Bischof seinen Platz zurückzugeben\. Doch das Los aller Menschen ereilte ihn, und er entschlief, ehe er seinen Wunsch erfüllen konnte\. So hielt ich es für richtig, als sein Nachfolger den Entschluss des Kaisers göttlichen Angedenkens auszuführen\. Sobald Athanasius vor euch tritt, werdet ihr erkennen, wie viel Achtung ich ihm erwiesen habe\. Was immer ich für ihn getan habe, braucht euch ja nicht zu verwundern\. Denn das Bild eurer Sehnsucht und die Erscheinung eines so bedeutenden Mannes bewegten meine Seele und drängten mich dazu\. Möge die göttliche Vorsehung euch behüten, geliebte Brüder\.“
+
+Im Vertrauen auf dieses Schreiben kehrte Athanasius nach Alexandria zurück, und das Volk der Stadt nahm ihn mit größter Freude auf\. Die arianisch Gesinnten in der Stadt aber schlossen sich gegen ihn zu Parteien zusammen, und so kam es immer wieder zu Unruhen\. Das gab dem Kreis um Eusebius einen Vorwand, ihn beim Kaiser zu verleumden: Er habe die Kirche eigenmächtig wieder in Besitz genommen, ohne dass die gemeinsame Versammlung der Bischöfe darüber entschieden habe\. Sie trieben ihre Verleumdungen so weit, dass der Kaiser zornig wurde und ihn aus Alexandria vertrieb\. Wie es dazu kam, werde ich etwas später berichten\.
