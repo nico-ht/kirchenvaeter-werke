@@ -1,0 +1,46 @@
+# Kirchengeschichte, Buch 4
+
+Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-4) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Valentinian stärkt die Nizäner und duldet die Arianer, sein Mitkaiser Valens dagegen verfolgt Andersgläubige](kapitel-001.md)
+- [Kapitel 2: Valens gestattet den Makedonianern eine Synode und nutzt die Ruhe an der Persergrenze zur Verfolgung der Nizäner](kapitel-002.md)
+- [Kapitel 3: Prokopios’ Aufstand bremst Valens’ Verfolgungseifer kurzzeitig, während Erdbeben und Meeresfluten das Reich treffen](kapitel-003.md)
+- [Kapitel 4: Wie die Synode von Lampsakos den Makedonianern am Hellespont mehr Anhänger verschafft](kapitel-004.md)
+- [Kapitel 5: Nach seiner Niederlage nimmt Valens Prokopios dank Verrat gefangen und lässt ihn und die Verräter hinrichten](kapitel-005.md)
+- [Kapitel 6: Der Kaiser erzwingt Eleusios’ Zustimmung zur arianischen Lehre, doch Kyzikos hält an Bischof und Bekenntnis fest](kapitel-006.md)
+- [Kapitel 7: Eunomios soll Kyzikos mit seiner Redekunst gewinnen, wird aber wegen seiner Spitzfindigkeiten vertrieben](kapitel-007.md)
+- [Kapitel 8: Valens lässt Chalkedons Mauer aus Rache abtragen und bringt so einen verborgenen Orakelspruch ans Licht](kapitel-008.md)
+- [Kapitel 9: Aus Achtung vor Markian öffnet Valens die Novatianerkirchen wieder, doch die Arianer bleiben den Novatianern feind](kapitel-009.md)
+- [Kapitel 10: Valentinians gleichnamiger Sohn kommt während seiner Herrschaft zur Welt, Gratian schon vor dem Regierungsantritt](kapitel-010.md)
+- [Kapitel 11: Hagel und Erdbeben gelten als Warnzeichen, doch Valens und Eudoxius verfolgen Andersgläubige weiter](kapitel-011.md)
+- [Kapitel 12: Liberius nimmt die Makedonianer nach ihrem schriftlichen Bekenntnis zum Glauben von Nicäa in die Kirchengemeinschaft auf](kapitel-012.md)
+- [Kapitel 13: Eudoxius nimmt Aëtius nicht auf und verliert Eunomius; Alexandrias Unruhe bewegt den Kaiser zur Rückkehr des Athanasius](kapitel-013.md)
+- [Kapitel 14: Nach Eudoxius’ Tod setzen die Arianer in Konstantinopel Demophilus ein, die Nizäner stellen Evagrius auf](kapitel-014.md)
+- [Kapitel 15: Der Kaiser verbannt Eustathius und Evagrius und gewährt den nun härter verfolgten Nizänern keinen Schutz](kapitel-015.md)
+- [Kapitel 16: Achtzig Kleriker bitten den Kaiser um Schutz, doch er lässt sie unter dem Vorwand der Verbannung töten](kapitel-016.md)
+- [Kapitel 17: Von Antiochien aus verschärft Valens die Verfolgung: Auf die Vertreibung aus den Kirchen folgen vermehrt Tötungen](kapitel-017.md)
+- [Kapitel 18: Wie die Bereitschaft zum Martyrium die Gläubigen von Edessa vor Valens’ Angriff bewahrt](kapitel-018.md)
+- [Kapitel 19: Ein dämonischer Spruch über die Thronfolge verleitet Valens dazu, Männer wegen ihrer Namen töten zu lassen](kapitel-019.md)
+- [Kapitel 20: Aus Furcht vor Athanasius’ Anhängern schont der Kaiser Ägypten bis zu dessen Tod; Petrus folgt ihm als Bischof](kapitel-020.md)
+- [Kapitel 21: Mit kaiserlicher Hilfe lässt Euzoius Petrus festsetzen und macht den Arianer Lucius zum Bischof von Alexandria](kapitel-021.md)
+- [Kapitel 22: Petrus enthüllt Lucius’ Gewalttaten; mit kaiserlicher Hilfe greift die Verfolgung auf die Wüstenklöster über](kapitel-022.md)
+- [Kapitel 23: Ammons Vorbild lässt Ägyptens Mönchtum wachsen, und die Wüstenväter lehren Askese in Wort und Tat](kapitel-023.md)
+- [Kapitel 24: Die Verbannung der beiden Makarii bewährt ihren Glauben und führt eine ganze Insel zum Christentum](kapitel-024.md)
+- [Kapitel 25: Mit den Augen des Geistes erlangt der blinde Didymus Gelehrsamkeit und widerlegt die Arianer](kapitel-025.md)
+- [Kapitel 26: An Origenes geschult, treten Basilius und Gregor von Nazianz den Arianern entgegen und stärken den nizänischen Glauben](kapitel-026.md)
+- [Kapitel 27: Gregor von Neocäsarea ist der ältere Gregor, der bei Origenes das römische Recht gegen die Schriftauslegung tauscht](kapitel-027.md)
+- [Kapitel 28: Die Phryger folgen Novatus in der Bußstrenge, doch die Synode von Pazos weicht von seinem Passahtermin ab](kapitel-028.md)
+- [Kapitel 29: Ursinus’ Gegenweihe spaltet Rom: Nicht der Glaube, sondern der Bischofsstuhl ist Anlass der tödlichen Unruhen](kapitel-029.md)
+- [Kapitel 30: Wie Ambrosius den Mailänder Wahlstreit schlichtet und die Stadt als Bischof eint](kapitel-030.md)
+- [Kapitel 31: Valentinian stirbt im Zorn über die Sarmaten; ihm folgt der Sohn aus seiner Ehe mit Justina neben Severa](kapitel-031.md)
+- [Kapitel 32: Themistios verteidigt die Vielfalt im Glauben und bewegt Valens, Geistliche zu verbannen statt zu töten](kapitel-032.md)
+- [Kapitel 33: Valens’ Hilfe bewegt Fritigerns Goten zum Arianismus; Wulfila verbreitet den Glauben auch unter Athanarichs Goten](kapitel-033.md)
+- [Kapitel 34: Valens setzt auf die vor den Hunnen geflohenen Goten und vernachlässigt darüber das römische Heer](kapitel-034.md)
+- [Kapitel 35: Die Verwüstung Thrakiens ruft Valens nach Konstantinopel und lässt die Verfolgung in Antiochien abflauen](kapitel-035.md)
+- [Kapitel 36: Moses Bischofsweihe durch die Verbannten statt durch Lucius besiegelt Mavias Frieden mit Rom](kapitel-036.md)
+- [Kapitel 37: Damasus’ Schreiben ermutigt die Alexandriner, Lucius zu vertreiben und Petrus wieder als Bischof einzusetzen](kapitel-037.md)
+- [Kapitel 38: Konstantinopels Spott treibt Valens zum Feldzug gegen die Goten, auf dem er bei Adrianopel umkommt](kapitel-038.md)

@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 4 – Kapitel 16: Achtzig Kleriker bitten den Kaiser um Schutz, doch er lässt sie unter dem Vorwand der Verbannung töten
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-4#kapitel-75e3627e-618a-4475-467e-08dde27074b1).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn man hatte achtzig gottesfürchtige Männer aus dem Klerus ausgewählt\. Unter der Führung von Urbanus, Theodor und Menedemus kamen sie nach Nikomedia\. Dort flehten sie den Kaiser um Hilfe an und berichteten ihm von der Gewalt und von allem, was sie zu ertragen hatten\. Der Kaiser geriet darüber in heftigen Zorn, doch er hielt ihn verborgen: Nur im Geheimen befahl er dem Präfekten Modestus, die Männer festzunehmen und hinzurichten\. Die Art, wie sie zu Tode kamen, war ungewöhnlich; deshalb soll sie hier festgehalten werden\. Der Präfekt fürchtete einen unbesonnenen Aufruhr im Volk, wenn er die Männer vor aller Augen töten ließe\. Deshalb gab er vor, sie in die Verbannung zu schicken\. Die Männer nahmen das mit Würde hin\. Darauf befahl der Präfekt, sie an Bord eines Schiffes zu bringen und fortzuschaffen, angeblich in die Verbannung\. Den Seeleuten trug er auf, das Schiff in Brand zu setzen, sobald sie mitten auf dem Meer wären\. So sollten die Männer umkommen, ohne dass jemand sie bestattete\.
+
+So geschah es\. Die Seeleute stachen in See, und mitten im Golf von Astakos führten sie den Befehl aus: Sie setzten das Schiff in Brand, stiegen in ein kleines Begleitboot um und fuhren davon\. Nun kam ein heftiger Ostwind auf und trieb das brennende Schiff weit vor sich her\. So kam es schneller voran und erreichte noch den Hafen namens Dakidizos\. Erst dort wurde es mitsamt den Männern ganz von den Flammen verzehrt\. Viele sagten, das sei nicht ungestraft geblieben\. Denn danach brach unter den phrygischen Völkern eine schwere Hungersnot aus, sodass die meisten Bewohner das Land für kurze Zeit verlassen und teils in Konstantinopel, teils in anderen Provinzen Zuflucht suchen mussten\. Denn Konstantinopel ist trotz der zahllosen Menschen, die es ernährt, fast immer reichlich versorgt: Von überallher gelangen Lebensmittel auf dem Seeweg in die Stadt, und das nahe Schwarze Meer liefert ihr Getreide im Überfluss, sooft sie mehr davon braucht\.
