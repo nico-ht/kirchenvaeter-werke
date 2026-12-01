@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 3 – Kapitel 19: Julian lässt Psalmsänger festnehmen, doch Gott stärkt Theodor in der Folter und rettet ihn
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-3#kapitel-542cdaea-1cf2-4afb-106e-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da trat auch das bislang verborgene Wesen des Kaisers zutage\. Denn er, der zuvor von sich behauptet hatte, wie ein Philosoph zu leben, hielt sich nicht länger im Zaum\. Vielmehr geriet er über die Spottgesänge leicht in Zorn und war bereit, den Christen dasselbe anzutun wie einst Diokletian und die Seinen\. Da ihm aber die Vorbereitungen für den Feldzug gegen die Perser keine Gelegenheit ließen, seinen Plan auszuführen, befahl er dem Präfekten Sallustius, die eifrigsten unter den Psalmsängern festzunehmen, um sie zu bestrafen\. Obwohl der Präfekt selbst der Religion der Griechen anhing, nahm er den Befehl nur ungern entgegen\. Da er aber nicht widersprechen konnte, nahm er viele Christen fest und ließ einige von ihnen einsperren\. Einen jungen Mann namens Theodor, den ihm Anhänger der griechischen Religion vorführten, ließ er foltern und auf verschiedene Weise bestrafen\. Er befahl, ihm den ganzen Leib zu zerfleischen, und ließ die Folter erst beenden, als er glaubte, Theodor werde nicht überleben\.
+
+Doch Gott war es, der den Mann rettete; denn nach jenem Bekenntnis lebte er noch lange\. Rufinus, der seine Kirchengeschichte auf Latein verfasst hat, berichtet, er sei diesem Theodor lange danach begegnet und habe ihn gefragt, ob er bei den Schlägen und auf der Streckbank heftigste Schmerzen empfunden habe\. Theodor habe geantwortet, die Schmerzen der Folter seien für ihn sehr gering gewesen: Ein junger Mann sei ihm zur Seite getreten, habe ihm den Schweiß des Kampfes abgewischt und seine Seele gestärkt\. So habe er ihm die Zeit der Folter eher zu einer Freude als zu einem Kampf gemacht\. So viel zu dem bewundernswerten Theodor\. Damals trafen persische Gesandte ein und baten darum, den Krieg zu klar benannten Bedingungen zu beenden\. Der Kaiser schickte sie mit den Worten fort: „Ihr werdet mich bald in Person sehen, und ich werde keine Gesandtschaft brauchen\.“

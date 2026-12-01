@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 3 – Kapitel 22: Jovian nimmt nach dem christlichen Bekenntnis des Heeres die Kaiserwürde an und schließt aus Not Frieden mit Persien
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-3#kapitel-cb9dad6f-2679-4d98-1071-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Soldaten aber gerieten in äußerste Bedrängnis\. Ohne zu zögern, riefen sie schon am nächsten Tag Jovian zum Kaiser aus, einen tapferen Mann von vornehmer Herkunft\. Jovian war Militärtribun, als Julian die Soldaten per Gesetz vor die Wahl stellte, entweder zu opfern oder aus dem Heer auszuscheiden\. Er wollte lieber den Soldatengürtel ablegen, als den Befehl eines gottlosen Kaisers auszuführen\. Der drohende Krieg zwang Julian jedoch, ihn unter seinen Heerführern zu behalten\. Als man Jovian nun zum Kaiser wählte, lehnte er ab\. Während die Soldaten ihn gewaltsam mit sich zogen, rief er, er sei selbst Christ und wolle nicht über Menschen herrschen, die den heidnischen Kult vorzogen\. Erst als alle wie aus einem Mund bekannten, auch sie seien Christen, nahm er die Kaiserwürde an\. Als er aber im Land der Perser plötzlich in die Enge geriet und seine Soldaten vor Hunger zugrunde gingen, beendete er den Krieg durch einen Friedensvertrag\. Dessen Bedingungen waren des römischen Ansehens unwürdig, unter den gegebenen Umständen aber notwendig\.
+
+Denn Jovian verlor die Herrschaft über die Syrer und übergab den Persern die Stadt Nisibis in Mesopotamien, ehe er von dort abzog\. Als dies bekannt wurde, fassten die Christen wieder Mut\. Die Anhänger des heidnischen Kultes dagegen betrauerten Julians Tod\. Im ganzen Heer aber warf man Julian seinen unbedachten Eifer vor und gab ihm die Schuld am Verlust der Grenzgebiete\. Denn er hatte sich von einem persischen Überläufer täuschen lassen und die Schiffe verbrannt, die auf den Flüssen Getreide heranbrachten\. So geriet das Heer in eine Hungersnot\. Damals verfasste auch der Sophist Libanios eine Totenklage auf Julian, die er „Rede auf Julian oder Grabrede“ nannte\. Darin schilderte er fast alles, was Julian betraf, in lobenden Worten\. Er erwähnte auch die Bücher, die Julian gegen die Christen verfasst hatte, und behauptete, Julian habe darin gezeigt, dass die Schriften der Christen lächerlich und nichts als Geschwätz seien\. Hätte sich der Sophist darauf beschränkt, den Kaiser für alles andere zu rühmen, wäre ich ohne Weiteres zum nächsten Teil meiner Darstellung übergegangen\.
+
+Doch der gewandte Redner greift mit dem Hinweis auf Julians Bücher das Christentum an\. Deshalb wollen auch wir kurz darauf eingehen und zunächst seine eigenen Worte anführen\.

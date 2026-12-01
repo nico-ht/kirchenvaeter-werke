@@ -1,0 +1,18 @@
+# Kirchengeschichte, Buch 3 – Kapitel 13: Wer das Götteropfer verweigert, verliert unter Julian sein Amt oder muss für den Perserkrieg zahlen
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-3#kapitel-761ec5d6-925a-4547-1068-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Er verfügte außerdem, dass alle, die nicht bereit waren, das Christentum aufzugeben und stattdessen den Götterbildern zu opfern, keinen Militärdienst am Kaiserhof leisten durften\. Auch durften Christen keine Provinzen regieren\. Zur Begründung führte er an, das Gesetz verbiete ihnen, das Schwert gegen Menschen zu gebrauchen, die sich todeswürdiger Vergehen schuldig gemacht hatten\. Viele suchte er auch mit Schmeicheleien und Geschenken zum Opfern zu bewegen\. So zeigte sich sogleich wie in einem Schmelztiegel vor aller Augen, wer wirklich Christ war und wer nur dafür gehalten wurde\. Denn wer aus aufrichtiger Überzeugung Christ war, legte umso freudiger seinen Dienstgürtel ab und nahm lieber alles auf sich, als Christus zu verleugnen\. Zu ihnen gehörten Jovian, Valentinian und Valens, die später selbst Kaiser wurden\. Wer dagegen nicht aus aufrichtiger Überzeugung Christ war oder Geld und Ansehen in dieser Welt dem wahren Glück vorzog, entschied sich ohne Zögern dafür, zu opfern\.
+
+Einer von ihnen war der Konstantinopler Sophist Ekebolios\. Er richtete sich nach der Gesinnung des jeweiligen Kaisers: Unter Constantius spielte er den glühenden Christen, unter Julian trat er als eifriger Heide auf, und nach Julian wollte er wieder Christ sein\. So warf er sich vor dem Tor des Bethauses mit dem Gesicht nach unten auf den Boden\. „Tretet auf mich[^bible-2442899a-7798-4373-bb97-542fe1cc5752]“, rief er, „das schale Salz[^bible-2442899a-7798-4373-bb97-542fe1cc5752]\!“ So leichtfertig und bedenkenlos war Ekebolios, früher wie später\. Damals wollte sich der Kaiser an den Persern dafür rächen, dass sie unter Constantius in römisches Gebiet eingefallen waren, und zog in Eile durch Kleinasien nach Osten\. Er wusste, wie viele Übel ein Krieg mit sich bringt, wie viel Geld er erfordert und dass er sich ohne dieses Geld nicht erfolgreich führen lässt\. So ersann er eine List, um sich das Geld bei den Christen zu beschaffen\. Er belegte nämlich alle, die nicht opfern wollten, mit einer Geldstrafe\. Bei denen, die wirklich Christen waren, wurde sie mit aller Strenge eingetrieben, denn jeder musste entsprechend seinem Vermögen zahlen\.
+
+Durch die ungerechte Eintreibung dieser unrechtmäßigen Gelder wurde der Kaiser rasch reich\. Er wandte das Gesetz nämlich sowohl dort an, wo er nicht selbst zugegen war, als auch in den Gegenden, durch die er zog\. Zu dieser Zeit setzten auch die Heiden den Christen zu, und die Leute, die sich Philosophen nannten, strömten zusammen\. Sie veranstalteten gewisse Riten und gingen dabei so weit, dass sie zur Eingeweideschau sogar unberührte Kinder, Jungen wie Mädchen, opferten und von deren Fleisch kosteten\. Das taten sie in den anderen Städten ebenso wie in Athen und Alexandria\. In Alexandria zettelten sie auch eine Intrige gegen Bischof Athanasius an und meldeten dem Kaiser, der Bischof richte die Stadt und ganz Ägypten zugrunde und müsse aus der Stadt fort\. Auch der Präfekt von Alexandria war auf kaiserlichen Befehl bereits gegen ihn tätig geworden\.
+
+## Bibelverweise
+
+[^bible-2442899a-7798-4373-bb97-542fe1cc5752]: Mt 5,13
