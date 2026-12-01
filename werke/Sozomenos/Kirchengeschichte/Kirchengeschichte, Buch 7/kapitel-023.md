@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 7 – Kapitel 23: Nach Antiochiens Aufstand wendet Flavian mit den Bußgesängen der Stadt ein Blutvergießen ab
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-7#kapitel-d9d7db93-28b4-40a6-7540-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Weil der Krieg mehr Mittel erforderte, beschlossen die zuständigen Amtsträger unterdessen, von den Abgabepflichtigen etwas mehr als die üblichen Steuern zu erheben\. Daraufhin erhob sich das Volk im syrischen Antiochien, stürzte die Standbilder des Kaisers und seiner Frau, band sie an ein Seil und schleifte sie hinter sich her\. Dabei stieß es Schmährufe aus, wie man sie von einer aufgebrachten Menge erwarten kann\. Als der Kaiser aber erwog, viele Einwohner Antiochiens töten zu lassen, versetzte schon das bloße Gerücht davon die Menge in Schrecken\. Die Menschen hörten auf zu wüten und bereuten, was sie getan hatten\. Sie stöhnten und weinten, als wäre das angekündigte Unheil bereits eingetreten, und flehten Gott in klagenden Gesängen an, dem Zorn des Herrschers ein Ende zu setzen\. Da trat Flavian, der Bischof von Antiochien, als Gesandter für die Bürger ein\. Während der Kaiser noch immer zornig war, bewog Flavian die jungen Männer, die gewöhnlich an der kaiserlichen Tafel sangen, dazu, die Psalmgesänge aus den Bittgebeten der Antiochener vorzutragen\.
+
+Daraufhin, so heißt es, wurde der Kaiser von menschlicher Anteilnahme erweicht und vom Mitleid überwältigt\. Sogleich legte er seinen Zorn ab und schloss Frieden mit der Stadt; seine Tränen benetzten die Schale, die er gerade in der Hand hielt\. In der Nacht vor dem Aufstand, der gleich am nächsten Morgen ausbrach, soll man eine Erscheinung in Frauengestalt gesehen haben, von ungeheurer Größe und furchterregendem Aussehen\. Sie sei über den Straßen der Stadt dahingeeilt und habe mit einer schrill knallenden Peitsche die Luft gegeißelt\. Mit solchen Peitschen reizen die Leute, die bei derartigen Schauspielen mitwirken, die wilden Tiere zur Wut\. So löste einer der unheilbringenden Dämonen mit einer List den Aufstand aus\. Es wäre noch zu einem großen Blutvergießen gekommen, wenn der Kaiser nicht aus Frömmigkeit der priesterlichen Fürbitte Gehör geschenkt und seinem Zorn ein Ende gesetzt hätte\.

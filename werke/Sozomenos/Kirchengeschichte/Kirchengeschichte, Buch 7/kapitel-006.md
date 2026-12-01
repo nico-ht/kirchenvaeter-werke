@@ -1,0 +1,18 @@
+# Kirchengeschichte, Buch 7 – Kapitel 6: Ein Priester verteidigt die gleiche Ehre von Vater und Sohn, worauf der Kaiser öffentliche Glaubensdebatten verbietet
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-7#kapitel-c74220bf-efb4-4fe6-7530-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dank der Gunst, die Constantius und Valens ihnen erwiesen hatten, waren die Anhänger des Arius noch immer zahlreich\. Sie versammelten sich mit weniger Scheu, diskutierten öffentlich über Gott und sein Wesen und suchten ihre Gleichgesinnten am Hof dazu zu bewegen, beim Kaiser vorzufühlen\. Was unter Constantius geschehen war, ließ sie hoffen, dass ihr Vorhaben gelingen würde\. Eben das weckte bei den Angehörigen der katholischen Kirche Sorge und Angst\. Besonders bange wurde ihnen bei dem Gedanken daran, wie gewandt Eunomius im Streitgespräch war\. Denn erst vor Kurzem hatte er sich von den Anhängern des Arius getrennt, weil er unter der Herrschaft des Valens in Kyzikos mit seinen eigenen Klerikern in Streit geraten war\. Seitdem lebte er für sich in Bithynien, Konstantinopel gegenüber\. Viele setzten zu ihm über, und auch von anderswo kamen Menschen zu ihm\. Die einen wollten ihn auf die Probe stellen, die anderen hören, was er zu sagen hatte\. Das sprach sich bis zum Kaiser herum, der bereit war, Eunomius zu empfangen\. Doch die Kaiserin Plakilla hielt ihn mit eindringlichen Bitten davon ab\.
+
+Denn sie wachte mit größter Treue über die Lehre des Konzils von Nicäa und fürchtete, ihr Mann könnte sich im Gespräch nur zu leicht von Eunomius irreführen lassen und dessen Auffassung übernehmen\. Als beide Seiten ihre Sache noch mit größtem Eifer vertraten, kamen die Bischöfe, die sich in Konstantinopel aufhielten, wie es sich gehörte, zur Begrüßung des Kaisers in den Palast\. Unter ihnen, so heißt es, war ein alter Priester aus einer unbedeutenden Stadt, ein schlichter Mann, unerfahren in weltlichen Angelegenheiten, doch mit Verständnis für die göttlichen Dinge\. Die anderen begrüßten den Kaiser mit großer Würde und Ehrerbietung\. Der alte Priester begrüßte ihn ebenso, erwies aber dem Sohn des Kaisers, der neben seinem Vater saß, nicht dieselbe Ehre\. Er ging auf ihn zu wie auf ein kleines Kind, sagte: „Sei gegrüßt, mein Kind“, und streichelte ihn mit dem Finger\. Der Kaiser geriet in Zorn\. Er sah es als Beleidigung seines Sohnes an, dass der Priester ihn nicht derselben Ehre für würdig gehalten hatte, und befahl, den alten Mann in Schimpf und Schande hinauszuwerfen\. Der aber wandte sich um und erwiderte schlagfertig:
+
+„Bedenke also, Kaiser: Genauso empört sich auch der himmlische Vater über die, die dem Sohn nicht die gleiche Ehre erweisen[^bible-163197ce-3a13-413e-80f4-e02c3c25bb42] und es wagen, ihn geringer zu nennen als den, der ihn gezeugt hat\.“ Beeindruckt von diesen Worten ließ der Kaiser den Priester zurückrufen, bat ihn um Verzeihung und erkannte an, dass der Priester die Wahrheit gesagt hatte\. Fortan war er vorsichtiger und ließ diejenigen, die eine gegenteilige Auffassung vertraten, nicht mehr zu sich\. Er verbot die Streitgespräche und Zusammenkünfte auf dem Marktplatz\. Auch war es nicht mehr ungefährlich, in solcher Weise über die Natur oder das Wesen Gottes zu diskutieren: Der Kaiser erließ darüber ein Gesetz und setzte eine Strafe fest\.
+
+## Bibelverweise
+
+[^bible-163197ce-3a13-413e-80f4-e02c3c25bb42]: Joh 5,23
