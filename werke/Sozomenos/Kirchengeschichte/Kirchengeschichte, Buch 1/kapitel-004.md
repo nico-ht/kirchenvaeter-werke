@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 1 – Kapitel 4: Konstantin macht das Labarum zum Zeichen Christi, um die Verehrung seiner Untertanen auf Christus zu lenken
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-1#kapitel-895c3374-8f76-49a9-7483-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als ihm die Priester dies erläuterten, staunte der Kaiser über die Weissagungen, die von Christus handelten, und beauftragte kundige Handwerker, das Feldzeichen, das die Römer Labarum nannten, mit Gold und Edelsteinen zu einem Sinnbild des Kreuzes umzugestalten\. Dieses Feldzeichen stand höher in Ehren als alle anderen, denn es war seit jeher Brauch, dass es dem Kaiser vorangetragen wurde und die Soldaten sich davor niederwarfen\. Vor allem deshalb, denke ich, machte Konstantin das augenfälligste Wahrzeichen der römischen Herrschaft zum Zeichen Christi\. Durch den ständigen Anblick und die Verehrung des Zeichens sollten die Untertanen von ihren angestammten Bräuchen abkommen und allein den als Gott anerkennen, den auch der Kaiser verehrte und auf den er im Kampf gegen seine Feinde als Führer und Verbündeten setzte\. Denn dieses Zeichen wurde seinen eigenen Truppen stets vorangetragen, und er befahl, es in der Schlacht zu den Abteilungen zu bringen, deren Kräfte nachließen\. Damit betraute er angesehene Männer seiner Leibwache\. Sie hatten das Zeichen abwechselnd auf den Schultern zu tragen und damit die Reihen abzuschreiten\.
+
+So soll einmal der Träger des Zeichens, als die Feinde in Scharen heranstürmten, es aus Angst einem anderen übergeben und sich aus der Schlacht zurückgezogen haben\. Als er schon außer Reichweite der Pfeile war, sei er plötzlich tödlich getroffen zu Boden gestürzt\. Der Mann dagegen, der das göttliche Sinnbild übernommen hatte, sei unverletzt geblieben, obwohl viele mit Pfeilen auf ihn schossen\. Denn die Pfeile der Feinde blieben auf wunderbare Weise im Zeichen stecken, wie von einer göttlichen Macht gelenkt\. Am Träger aber flogen sie vorbei, obwohl er mitten in der Gefahr war\. Auch soll kein anderer, der an diesem Zeichen Dienst tat, je das Unglück erlitten haben, verwundet zu werden oder in Gefangenschaft zu geraten, wie es einem Soldaten im Krieg geschehen kann\.

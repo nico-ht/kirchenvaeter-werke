@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 1 – Kapitel 7: Konstantins Sieg über Licinius vor der drohenden Christenverfolgung bezeugt Gottes Vorsehung
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-1#kapitel-4b22c869-a436-48d7-7486-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Licinius aber, der sich zuvor für die Sache der Christen eingesetzt hatte, änderte nach seiner Niederlage dort seine Haltung\. Er setzte damals vielen Priestern in seinem Herrschaftsgebiet schwer zu, ebenso vielen anderen, vor allem aus den Reihen der Soldaten\. Wegen seines Zerwürfnisses mit Konstantin war er den Christen nämlich zutiefst feindlich gesinnt\. Er glaubte, Konstantin damit zu treffen, dass er die christliche Religion in Bedrängnis brachte\. Zugleich nahm er an, die Kirchen beteten darum und setzten sich dafür ein, allein von Konstantin regiert zu werden\. Da ihm eine weitere Schlacht gegen Konstantin bevorstand, traf er überdies, wie es in solchen Fällen üblich ist, mit Tieropfern und Orakelbefragungen Vorsorge für den erwarteten Krieg\. Einige versprachen ihm den Sieg und verleiteten ihn so dazu, sich der griechischen Religion zuzuwenden\. Tatsächlich berichten auch die Griechen, er habe sich damals an das Orakel des didymäischen Apollon in Milet gewandt\. Auf seine Frage nach dem Krieg habe ihm der Dämon mit diesen Versen Homers geantwortet:
+
+„Alter Mann, junge Kämpfer setzen dir wahrlich hart zu\. Deine Kraft ist dahin, und das beschwerliche Alter holt dich ein\.“ Aus vielem anderen also, nicht zuletzt aber aus den damaligen Ereignissen, schließe ich, dass die Lehre der Christen durch Gottes Vorsehung besteht und sich so weit ausgebreitet hat\. Licinius war nämlich gerade im Begriff, alle Kirchen in seinem Herrschaftsgebiet zu verfolgen, als in Bithynien der letzte Krieg zwischen ihm und Konstantin ausbrach\. Konstantin fand so mächtigen göttlichen Beistand, dass er zu Land und zur See über seine Gegner siegte\. Licinius verlor dabei sein Landheer und seine Flotte und ergab sich in Nikomedia\. Eine Zeit lang lebte er als Privatmann in Thessaloniki, wo er schließlich getötet wurde\. Das war das Ende eines Mannes, der zu Beginn seiner Herrschaft in Kriegen wie auch sonst höchstes Ansehen gewonnen hatte und durch die Ehe mit Konstantins Schwester geehrt worden war\.
