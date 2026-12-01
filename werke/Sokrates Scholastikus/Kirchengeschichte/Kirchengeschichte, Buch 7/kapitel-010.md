@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 7 – Kapitel 10: Alarich verwüstet Rom und verhöhnt das Kaisertum, flieht aber vor dem heranrückenden Heer des Theodosius
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-7#kapitel-b05bdeea-0500-44d7-107f-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Um eben diese Zeit fiel auch Rom in die Hände von Barbaren\. Alarich nämlich, ein Barbar, der durch einen Vertrag mit den Römern verbündet war, hatte Kaiser Theodosius im Krieg gegen den Usurpator Eugenius beigestanden und war dafür mit einem römischen Rang ausgezeichnet worden\. Doch er war seinem Glück nicht gewachsen\. Er wollte zwar nicht selbst Kaiser werden, verließ aber Konstantinopel und zog nach Westen\. Als er ins Gebiet der Illyrer kam, stürzte er dort sogleich alles ins Chaos\. Auf seinem weiteren Zug stellten sich ihm die Thessalier an der Mündung des Peneios entgegen\. Von dort kann man über das Pindosgebirge nach Nikopolis in Epirus gelangen\. Im Kampf töteten die Thessalier etwa dreitausend Mann\. Danach vernichteten Alarichs Leute alles, was ihnen in den Weg kam, und nahmen schließlich auch Rom ein\. Sie verwüsteten die Stadt, brannten den größten Teil dessen nieder, was es dort zu bestaunen gab, und raubten ihre Schätze\. Viele Senatoren stellten sie unter verschiedenen Anklagen vor Gericht und töteten sie\.
+
+Alarich trieb seinen Spott mit dem Kaisertum und erhob einen Mann namens Attalus zum Kaiser\. Am einen Tag befahl er ihm, als Kaiser mit einer Leibwache aufzutreten; am anderen ließ er ihn in der Rolle eines Sklaven erscheinen\. Nach all dem ergriff Alarich die Flucht\. Das Gerücht, Kaiser Theodosius habe ein Heer gegen ihn ausgesandt, hatte ihn in Angst versetzt\. Das Gerücht war nicht erfunden, denn das Heer war tatsächlich unterwegs\. Alarich aber wartete nicht ab, sondern floh, wie ich schon sagte, auf das Gerücht hin\. Es heißt, auf dem Weg nach Rom habe ihn ein frommer Mann, der als Mönch lebte, ermahnt, sich nicht über so großes Unheil zu freuen und an Mord und Blutvergießen kein Gefallen zu finden\. Alarich erwiderte: „Ich ziehe nicht aus freien Stücken dorthin\. Aber jeden Tag bedrängt und quält mich jemand und sagt: ‚Zieh los und verwüste die Stadt der Römer\!‘“ So viel auch hierzu\.

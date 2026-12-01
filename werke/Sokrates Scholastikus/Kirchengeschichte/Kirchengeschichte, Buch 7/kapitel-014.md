@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 7 – Kapitel 14: Ammonios stirbt nach seinem Angriff auf Orestes unter der Folter, doch Kyrill ehrt ihn vergeblich als Märtyrer
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-7#kapitel-6b9c0328-f9fc-47c6-1083-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Einige Mönche aus den Bergen von Nitria waren schon seit der Zeit des Theophilos von hitzigem Kampfgeist erfüllt\. Damals hatte er sie zu Unrecht gegen Dioskoros und seine Gefährten bewaffnet\. Mit dem Eifer, den sie dabei entwickelt hatten, waren sie nun entschlossen, auch für Kyrill zu kämpfen\. Etwa fünfhundert Mann verließen also ihre Klöster, zogen in die Stadt und lauerten dort dem Präfekten auf, der in seinem Wagen unterwegs war\. Sie traten an ihn heran, warfen ihm vor, den Göttern zu opfern und ein Heide zu sein, und überhäuften ihn mit vielen weiteren Schmähungen\. Er vermutete dahinter eine Intrige Kyrills und rief laut, er sei Christ und in Konstantinopel von Bischof Attikos getauft worden\. Die Mönche aber schenkten seinen Worten keine Beachtung, und einer von ihnen namens Ammonios traf Orestes mit einem Stein am Kopf\. Das Blut aus der Wunde bedeckte ihn von Kopf bis Fuß\. Bis auf wenige wichen seine Amtsdiener zurück und tauchten nach allen Seiten in der Menge unter, um nicht durch die Steinwürfe ums Leben zu kommen\.
+
+Unterdessen strömten die Alexandriner zusammen, entschlossen, dem Präfekten gegen die Mönche beizustehen\. Sie schlugen alle übrigen Mönche in die Flucht, packten aber Ammonios und brachten ihn vor den Präfekten\. Der verhörte ihn öffentlich nach den geltenden Gesetzen und folterte ihn dabei so schwer, dass Ammonios starb\. Bald darauf unterrichtete er auch die Herrscher über das Geschehene\. Kyrill seinerseits berichtete dem Kaiser das Gegenteil\. Er nahm den Leichnam des Ammonios an sich und setzte ihn in einer der Kirchen bei\. Er gab ihm den neuen Namen Thaumasios und ordnete an, ihn als Märtyrer zu bezeichnen\. Vor der Gemeinde pries er die Entschlossenheit des Ammonios, der den Kampf für den Glauben auf sich genommen habe\. Die Besonnenen aber billigten Kyrills Eifer in dieser Sache nicht, obwohl sie Christen waren\.
+
+Sie wussten nämlich, dass Ammonios für sein unbesonnenes Handeln gebüßt hatte und nicht etwa deshalb unter der Folter gestorben war, weil man ihn zwingen wollte, Christus zu verleugnen\. Deshalb schwieg auch Kyrill darüber und ließ die Sache so allmählich in Vergessenheit geraten\. Doch der erbitterte Streit zwischen Kyrill und Orestes nahm damit noch kein Ende\. Erst ein weiterer Vorfall, der dem bisherigen Geschehen ähnelte, brachte ihn zum Erlöschen\.

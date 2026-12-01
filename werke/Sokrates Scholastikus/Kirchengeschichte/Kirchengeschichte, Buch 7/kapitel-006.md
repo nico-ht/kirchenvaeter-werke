@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 7 – Kapitel 6: Georg und Timotheus bleiben Arianer, korrigieren aber mit Platon und Origenes Lehren des Arius
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-7#kapitel-d0f93afd-0e2f-4418-107b-08df4e280eb9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dorotheus stand an der Spitze der arianischen Glaubensgemeinschaft\. Wie bereits erwähnt, hatten ihn die Arianer von Antiochien nach Konstantinopel geholt\. Er starb im Alter von 119 Jahren am 6\. November, im siebten Konsulat des Honorius und im zweiten des Kaisers Theodosius\. Nach ihm übernahm Barbas die Leitung der arianischen Glaubensgemeinschaft\. Unter Barbas hatte die Gemeinschaft das Glück, zwei angesehene Männer als Presbyter zu haben: Der eine hieß Timotheus, der andere Georg\. Georg zeichnete sich eher durch seine griechische Bildung aus, Timotheus dagegen widmete sich dem Studium der heiligen Schriften\. Georg hatte denn auch ständig die Werke des Aristoteles und Platons zur Hand; Timotheus dagegen atmete Origenes\. Er legte die heiligen Schriften öffentlich aus, und auch das Hebräische war ihm nicht fremd\. Timotheus gehörte schon zuvor der Glaubensgemeinschaft der Psathyrianer an; Georg dagegen war von Barbas ordiniert worden\.
+
+Timotheus bin ich selbst begegnet\. Ich erlebte, wie bereitwillig er auf Fragen antwortete und dabei alles erklärte, was in den göttlichen Worten unklar war\. Stets berief er sich auf Origenes als wahrhaftigen Zeugen für das, was er selbst sagte\. Da frage ich mich verwundert, wie diese Männer beim arianischen Glauben bleiben konnten, wo doch der eine ständig Platon zur Hand hatte und der andere Origenes atmete\. Denn Platon sagt ja nicht, dass die zweite und die dritte Ursache, wie er sie zu nennen pflegt, einen Anfang ihres Daseins gehabt hätten\. Und Origenes bekennt überall, dass der Sohn ebenso ewig ist wie der Vater\. Obwohl sie in ihrer eigenen Kirche blieben, veränderten sie den arianischen Glauben doch unbemerkt zum Besseren: Mit ihren eigenen Lehren beseitigten sie viele der Lästerungen des Arius\. So viel dazu\. Nicht lange danach starb im selben Konsulat auch Sisinnius, der Bischof der Novatianer\. Darauf wurde Chrysanthus zum Bischof geweiht\. Von ihm werden wir etwas später erzählen\.
