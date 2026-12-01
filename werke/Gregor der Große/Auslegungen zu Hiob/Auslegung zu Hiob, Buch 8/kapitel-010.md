@@ -1,0 +1,14 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 10: Ohne Tugenden bleibt der himmlische Lohn unerreichbar, doch geistliche Gaben können zum tieferen Sturz führen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-27274f64-2013-4616-0d7b-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu Recht heißt es also: „Das Leben des Menschen auf Erden ist eine Versuchung\.[^bible-b5fcac35-696c-4f09-ad35-401642959e84]“ Denn selbst dort, wo der Mensch meinte, im Aufstieg vorangekommen zu sein, findet er sich mit der Schuld des Abstiegs belastet\. Der Geist gerät gerade durch das in Verwirrung, wodurch er sich aus der Verwirrung zu erheben suchte\. Eben das, wodurch er, schon gesammelt und geeint, über sich selbst hinausging, wirft ihn nun zerrissen auf sich selbst zurück\. Dem einen ist die Unterweisung im göttlichen Gesetz fremd\. Seine Unwissenheit drückt ihn nieder, sodass er nichts tut, um das Heil zu erlangen\. Der andere kennt das göttliche Gesetz und freut sich, dass er mehr Einsicht hat als die anderen\. Weil er aber für sich allein darüber jubelt, macht er in sich die Gaben der empfangenen Einsicht zunichte\. So lässt ihn eben das im Gericht schlechter dastehen als die anderen, was ihn eine Zeit lang heller erscheinen lässt als sie\. Weil den einen die Gaben der Tugenden nicht emporheben, weicht er sogar vom einfachen Weg der Rechtschaffenheit ab\. Er hält sich für einen, der an der himmlischen Gabe keinen Anteil hat, und tut Böses, als könne er dabei umso unbesorgter sein, weil er die erhabenen Gaben von oben nicht empfangen hat\. Den anderen erfüllt der Geist der Prophetie, hebt ihn zum Vorauswissen empor und führt ihm alles Kommende als schon gegenwärtig vor Augen\. Doch da er oft und in vielen Dingen über sich selbst hinausgehoben wird, um das Künftige so zu schauen, wie es wirklich kommen wird, lässt sich sein Geist dazu verleiten, auf sich selbst zu vertrauen\. Nun meint er, der Geist der Prophetie sei immer bei ihm, obwohl er ihn nicht immer haben kann\. So hält er alles, was er wahrnimmt, für Prophetie\. Weil er sie sich auch dann zuschreibt, wenn er sie nicht hat, verliert er sie selbst in dem Maß, in dem er sie haben konnte\. So fällt er betrübt hinter die Verdienste der anderen zurück, gerade dort, wo er in den Augen aller zuvor freudig voranging\. Darum gilt: „Das Leben des Menschen auf Erden ist eine Versuchung\.[^bible-b5fcac35-696c-4f09-ad35-401642959e84]“ Entweder kann sich dieses Leben ohne Tugenden nicht zum himmlischen Lohn erheben, oder es ist reich an geistlichen Gaben, und gerade die Tugenden geben mitunter Anlass zu einem umso tieferen Sturz\.
+
+## Bibelverweise
+
+[^bible-b5fcac35-696c-4f09-ad35-401642959e84]: Hi 7,1

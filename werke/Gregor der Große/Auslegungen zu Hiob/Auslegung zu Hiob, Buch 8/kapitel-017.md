@@ -1,0 +1,18 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 17: Je mehr sich der Büßende nach dem Ewigen sehnt, desto schmerzlicher erkennt er die Vergeblichkeit seiner früheren Mühen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-452abc90-531c-4dbb-0d82-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch in der Heiligen Schrift steht die Nacht bisweilen für Unwissenheit\. Das bezeugt Paulus, wenn er zu den Jüngern, die um das kommende Leben wissen, sagt: „Ihr alle seid Kinder des Lichts und Kinder des Tages\. Wir gehören weder der Nacht noch der Finsternis\.[^bible-c33f96f2-2626-47c8-acb0-a6c6345ff30f]“ Zuvor hatte er ihnen gesagt: „Ihr aber, Brüder, seid nicht in der Finsternis, sodass euch jener Tag nicht wie ein Dieb überfallen kann\.[^bible-c53ff91b-795f-492f-a896-8eb0230d8ddc]“ Daher lässt sich die Stimme der heiligen Kirche an dieser Stelle als Stimme jener verstehen, die nach dem Dunkel ihrer Unwissenheit wieder lieben, was recht ist\. Von den Strahlen der Wahrheit erhellt, waschen sie ihre Verfehlungen mit Tränen ab\. Denn wer erleuchtet ist, erkennt im Rückblick, wie schändlich es war, sich aus Liebe zum gegenwärtigen Leben abzumühen\. In diesen Menschen, in denen sie zum Leben zurückkehrt, vergleicht die heilige Kirche also ihre Mühe mit der eines Sklaven, der unter der Hitze leidet, und eines Tagelöhners, der sich nach dem Ende sehnt[^bible-8257a8f8-fe4c-4697-9225-b5019a5bbf03]\. Sie sagt: „Wie ein Sklave sich nach Schatten sehnt und wie ein Tagelöhner auf das Ende seiner Arbeit wartet, so hatte auch ich leere Monate und zählte für mich die mühevollen Nächte\.[^bible-9b819a76-4722-4cf1-bc1c-a40ed124da13]“ Sie stellt im Vergleich nämlich zwei Bilder voran und bringt gleich darauf mit zwei Aussagen ihre Erschöpfung zum Ausdruck\. Dem Sklaven in der Hitze[^bible-8257a8f8-fe4c-4697-9225-b5019a5bbf03] ordnet sie die leeren Monate[^bible-ed3f43ad-409f-4aa3-a72e-1070dae83301] zu\. Denn je mehr man nach ewiger Kühle sucht, desto deutlicher sieht man, wie sehr die Mühe für dieses Leben ins Leere geht\. Dem Wartenden[^bible-8257a8f8-fe4c-4697-9225-b5019a5bbf03] dagegen ordnet sie die mühevollen Nächte[^bible-ed3f43ad-409f-4aa3-a72e-1070dae83301] zu\. Denn je deutlicher wir vom Ende der Arbeit[^bible-8257a8f8-fe4c-4697-9225-b5019a5bbf03] her den Lohn vor Augen haben, den wir erlangen können, desto tiefer seufzen wir darüber, dass wir so lange nicht wussten, wonach wir suchen\. Darum bringt der Wortlaut mit Bedacht auch die Sorgfalt des Büßenden zum Ausdruck: Es heißt, er habe für sich die mühevollen Nächte gezählt[^bible-ed3f43ad-409f-4aa3-a72e-1070dae83301]\. Denn je aufrichtiger wir zu Gott zurückkehren, desto genauer wägen wir mit Schmerz die Mühen ab, die wir aus Unwissenheit in dieser Welt ertragen haben\. Denn je süßer einem das Ewige wird, nach dem man sich sehnt, desto schwerer erscheint einem, was man aus Liebe zum Gegenwärtigen ertragen hat\. Betrachtet man die folgenden Worte dagegen nur in ihrem wörtlichen Sinn, so zeigen sie ohne Zweifel, wie das Gemüt des Leidenden, vom Kummer getrieben, zwischen den wechselnden Regungen seines Verlangens schwankt\. Denn es heißt weiter:
+
+## Bibelverweise
+
+[^bible-8257a8f8-fe4c-4697-9225-b5019a5bbf03]: Hi 7,2
+[^bible-9b819a76-4722-4cf1-bc1c-a40ed124da13]: Hi 7,2–Hi 7,3
+[^bible-c33f96f2-2626-47c8-acb0-a6c6345ff30f]: 1Thess 5,5
+[^bible-c53ff91b-795f-492f-a896-8eb0230d8ddc]: 1Thess 5,4
+[^bible-ed3f43ad-409f-4aa3-a72e-1070dae83301]: Hi 7,3

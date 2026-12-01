@@ -1,0 +1,15 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 67: Weil der Heuchler nur als heilig gelten will, greift er den an, der ihn zurechtweist, und wird noch schlimmer
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-70b38dcf-2882-487b-0db4-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Treffend heißt es weiter: „Noch steht sie in Blüte und wird von keiner Hand gepflückt, da verdorrt sie schon vor allen anderen Gräsern\.[^bible-d53f57f9-1db7-4a9c-ac47-768f630dfb79]“ Die Binse in Blüte, das ist der Heuchler, der Lob empfängt\. Die Segge dagegen wächst mit scharfen Kanten empor und wird von keiner Hand gepflückt[^bible-d53f57f9-1db7-4a9c-ac47-768f630dfb79]\. Denn der Hochmut hat den Heuchler innerlich so schroff gemacht, dass es ihm unter seiner Würde erscheint, sich wegen seiner Bosheit zurechtweisen zu lassen\. In ihrer Blüte schneidet die Segge dem, der sie pflückt, in die Hand\. Denn wenn der Heuchler gelobt wird, schneidet er mit seiner Schroffheit sogleich in das Leben dessen, der ihn zurechtweist, damit niemand es wagt, ihn zurechtzuweisen\. Er will nämlich nicht heilig sein, sondern heilig genannt werden\. Wird er doch einmal zurechtgewiesen, ist es, als würde man ihm mit dem Glanz seines Ansehens ein Stück seiner selbst abschlagen\. Er gerät in Zorn, wenn man ihn bei seinem bösen Tun ertappt, und verbietet dem, der ihn zur Rede stellt, mit ihm zu sprechen: Es schmerzt ihn, als hätte man ihn an einer verborgenen Wunde berührt\. Wie ihn die Ahnungslosen kennengelernt haben, so will er in den Augen aller dastehen\. Lieber würde er sterben, als sich zurechtweisen zu lassen, und durch den Tadel wird er noch schlimmer, denn das lautere Wort erscheint ihm wie ein Pfeil, der ihn furchtbar trifft\. So gereizt fährt er sogleich mit Beschimpfungen los und sucht im Leben dessen, der ihn zurechtweist, nach Verfehlungen, die er aufbauschen und gegen ihn wenden kann\. Er will den, der ihn tadelt, als ungleich schuldiger hinstellen, um sich selbst als unschuldig zu erweisen, nicht durch seine eigenen Taten, sondern durch die Vergehen des anderen\. So kommt es oft, dass einer bereut, überhaupt ein Wort des Tadels gesagt zu haben\. Und wie aus der Hand dessen, der pflückt, so fließt aus dem Herzen dessen, der zurechtweist, eine Art Blut der Trauer, wenn ich so sagen darf\. Deshalb heißt es treffend bei Salomo: „Weise einen Spötter nicht zurecht, damit er dich nicht hasst\.[^bible-94453fd3-d39d-411d-86d8-7ac2fef9e9dc]“ Denn der Gerechte hat nicht zu fürchten, dass der Spötter auf die Zurechtweisung mit Beschimpfungen antwortet, sondern dass er, zum Hass getrieben, noch schlimmer wird\.
+
+## Bibelverweise
+
+[^bible-94453fd3-d39d-411d-86d8-7ac2fef9e9dc]: Spr 9,8
+[^bible-d53f57f9-1db7-4a9c-ac47-768f630dfb79]: Hi 8,12

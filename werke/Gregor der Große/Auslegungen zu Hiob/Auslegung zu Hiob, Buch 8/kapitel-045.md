@@ -1,0 +1,23 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 45: Hiob gibt die Hoffnung auf irdische Güter auf, weil er nach dem ewigen Leben strebt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-a4442967-f68c-4a69-0d9e-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Ich habe die Hoffnung aufgegeben; ich werde nun gewiss nicht weiterleben\.[^bible-98dde708-040d-475e-963e-ab07c34e392e]“
+
+Manche Gerechte streben nach dem Himmlischen, ohne deshalb ihre Hoffnung auf das Irdische aufzugeben\. Sie behalten das Vermögen, das Gott ihnen geschenkt hat, um damit für ihren Unterhalt zu sorgen, und behalten auch die Ehren, die ihnen auf Zeit verliehen sind\. Sie trachten nicht nach fremdem Gut und nutzen ihr eigenes, wie es ihnen erlaubt ist\. Und doch bleiben sie dem, was sie besitzen, fremd, weil kein Verlangen sie daran bindet\. Andere Gerechte dagegen rüsten sich, den Gipfel der Vollkommenheit zu erreichen\. Während sie innerlich nach Höherem streben, lassen sie äußerlich alles zurück: Sie entledigen sich ihres Besitzes und streifen den Glanz ihrer Ehren ab\. Aus Sehnsucht nach dem Inneren geben sie sich beständig einer Trauer hin, die ihnen eine Freundin ist, und wollen keinen Trost aus äußeren Dingen schöpfen\. Während sie sich im Geist den inneren Freuden nähern, töten sie in sich das Leben der leiblichen Lust ganz und gar\. Denn durch Paulus ergeht an solche Menschen das Wort: „Denn ihr seid gestorben, und euer Leben ist mit Christus in Gott verborgen\.[^bible-5d501439-dc45-49f5-b647-187499e6f2a1]“ Schon der Psalmist hatte für sie gesprochen: „Meine Seele sehnt sich nach den Vorhöfen des Herrn und vergeht vor Sehnsucht\.[^bible-3f6df862-157e-48fa-b467-df434e948eb4]“ Denn wer schon nach dem Himmlischen strebt, aber der irdischen Freuden noch keineswegs müde ist, der sehnt sich zwar, vergeht aber nicht vor Sehnsucht[^bible-633eeeeb-bc3a-4d26-9fef-2165437194ea]\. Nach Gottes Vorhöfen aber sehnt sich und vergeht vor Sehnsucht[^bible-3f6df862-157e-48fa-b467-df434e948eb4], wer nach dem Ewigen verlangt und nicht in seiner Liebe zum Zeitlichen verharrt\. Darum sagt der Psalmist auch: „Meine Seele vergeht vor Sehnsucht nach deinem Heil\.[^bible-58d17ee7-c19d-4738-8246-f2b89720f4c3]“ Darum mahnt die Wahrheit selbst: „Wer mir nachfolgen will, soll sich selbst verleugnen\.[^bible-1fb67a18-5f96-4f51-ac04-2bbbd5400637]“ Und weiter: „Wer nicht auf alles verzichtet, was er besitzt, kann nicht mein Jünger sein\.[^bible-67dddb16-e8cd-44ca-bfd7-04849e40cc85]“ Der heilige Mann hat sich im Geist von den irdischen Begierden gelöst und reiht sich also unter diese Menschen ein, wenn er sagt: „Ich habe die Hoffnung aufgegeben; ich werde nun gewiss nicht weiterleben\.[^bible-98dde708-040d-475e-963e-ab07c34e392e]“ Für einen Gerechten bedeutet es nämlich, die Hoffnung aufzugeben[^bible-98dde708-040d-475e-963e-ab07c34e392e]: sich für die Ewigkeit zu entscheiden und darum die Güter des gegenwärtigen Lebens zurückzulassen, zu suchen, was bleiben wird, und nicht auf Zeitliches zu vertrauen\. Indem er so handelt, versichert er, dass er keineswegs weiterlebt[^bible-98dde708-040d-475e-963e-ab07c34e392e]\. Denn er tötet sich täglich[^bible-69d2bd4d-5967-4c5e-9c35-6265b5ddd9ab] mit einem Tod, der lebendig macht, und scheidet so aus dem Leben der Leidenschaft\. Fern sei dabei der Gedanke, der heilige Mann könne die Hoffnung auf Gottes reiche Barmherzigkeit aufgeben, sein Herz daran hindern, auf dem inneren Weg weiterzuschreiten, oder die Liebe zum Schöpfer preisgeben und auf dem Weg zurückbleiben, als hätte ihn sein Führer verlassen, und schließlich zu Boden stürzen, durchbohrt vom Schwert der Verzweiflung, die ihn wie ein Räuber überfällt\. Damit es aber nicht so aussieht, als würden wir seine Worte gewaltsam nach unserem eigenen Verständnis zurechtbiegen, müssen wir das Gesagte an dem messen, was folgt\. In welchem Sinn er das gesagt hat, zeigt er gleich selbst mit den nächsten Worten:
+
+## Bibelverweise
+
+[^bible-1fb67a18-5f96-4f51-ac04-2bbbd5400637]: Lk 9,23
+[^bible-3f6df862-157e-48fa-b467-df434e948eb4]: Ps 83,3
+[^bible-58d17ee7-c19d-4738-8246-f2b89720f4c3]: Ps 118,81
+[^bible-5d501439-dc45-49f5-b647-187499e6f2a1]: Kol 3,3
+[^bible-633eeeeb-bc3a-4d26-9fef-2165437194ea]: Ps 84,3
+[^bible-67dddb16-e8cd-44ca-bfd7-04849e40cc85]: Lk 14,33
+[^bible-69d2bd4d-5967-4c5e-9c35-6265b5ddd9ab]: 1Kor 15,31
+[^bible-98dde708-040d-475e-963e-ab07c34e392e]: Hi 7,16

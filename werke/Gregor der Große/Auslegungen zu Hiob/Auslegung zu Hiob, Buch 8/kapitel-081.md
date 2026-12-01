@@ -1,0 +1,21 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 81: Der Heuchler sinnt vor und nach der Tat auf Beifall und bringt sich damit um den inneren Lohn
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-5e8d21f6-0d38-43a2-0dc2-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Auf einem Haufen Felsbrocken werden ihre Wurzeln dicht an dicht wachsen, und sie wird zwischen Steinen verweilen\.[^bible-d280f874-4727-46b7-bb6b-0155c275218d]“
+
+Was verstehen wir denn unter den Wurzeln anderes als die verborgenen Gedanken, die im Verborgenen sprießen, aber offen emporwachsen, wenn die Werke sichtbar werden? So spricht auch der Prophet vom Samen des Wortes: „Und was aus dem Haus Judas gerettet wird und was übrig bleibt, wird eine Wurzel nach unten treiben und nach oben Frucht tragen\.[^bible-4fef5807-c1c4-4dbd-a8ad-685767beefe0]“ Eine Wurzel nach unten zu treiben[^bible-4fef5807-c1c4-4dbd-a8ad-685767beefe0] heißt nämlich, gute Gedanken im Verborgenen zu mehren\. Nach oben Frucht zu tragen[^bible-4fef5807-c1c4-4dbd-a8ad-685767beefe0] heißt dagegen, durch die Wirkung des Werks zu zeigen, was man Rechtes gedacht hat\. Mit Steinen wiederum bezeichnet die Heilige Schrift Menschen\. So heißt es bei Jesaja zur heiligen Kirche: „Ich werde deine Bollwerke zu Jaspis machen und deine Tore zu behauenen Steinen\.[^bible-bd5f1a66-eba7-4392-b1e4-beb39e6260f4]“ Wen er mit diesen Steinen meinte, machte er deutlich, als er hinzufügte: „Alle deine Söhne, vom Herrn unterwiesen\.[^bible-657af145-588f-4c88-a8fb-da107822aa44]“ So mahnt auch Petrus: „Lasst auch ihr euch wie lebendige Steine zu geistlichen Häusern aufbauen\.[^bible-7d458633-f8a5-4fce-8672-0808ec9f8e4f]“ Da hier nun von Steinen die Rede ist, ohne dass sie lebendig genannt werden, können mit der bloßen Bezeichnung „Steine“ Verworfene und Erwählte in ihrer Vermischung dargestellt sein\. Diese Binse also, die zwischen Steinen verweilt, schlägt auf einem Haufen Felsbrocken dicht an dicht Wurzeln[^bible-d280f874-4727-46b7-bb6b-0155c275218d], weil jeder Heuchler seine Gedanken mehrt, wenn er nach der Bewunderung der Menschen trachtet\. Denn bei allem, was die Heuchler tun, suchen sie in ihren verborgenen Gedanken das Lob der Menschen und treiben so gleichsam die Wurzeln einer Binse in einen Haufen Felsbrocken[^bible-d280f874-4727-46b7-bb6b-0155c275218d]\. Bevor sie ans Werk gehen, denken sie schon an das Lob, und wenn sie gelobt worden sind, sinnen sie im Stillen darüber nach\. Sie freuen sich, dass sie sich in den Augen der Menschen hervorgetan haben\. Wenn der Beifall sie aufbläht und sie in ihren eigenen Augen immer größer werden, staunen sie oft im Stillen sogar selbst darüber, was sie sind\. Tag für Tag wollen sie größer erscheinen, als sie sind, und mit erstaunlichen Einfällen wachsen sie in ihrem Tun über sich hinaus\. Denn wie die Tugenden jedes Laster schwächen, so stärkt die Überheblichkeit jedes Laster\. Sie zwingt nämlich den Geist, jung zu werden und über seine Kräfte hinaus etwas zu leisten; denn selbst was die körperliche Kraft verwehrt, gebietet die Liebe zum Lob\. Darum suchen sie, wie gesagt, Zuschauer für ihre Taten\. Finden sich aber einmal keine Zeugen für ihr Werk, erzählen sie selbst, was sie getan haben\. Sobald der Beifall sie emporhebt, dichten sie ihren Taten, von denen sie berichten, oft noch etwas hinzu\. Doch selbst wenn sie die Wahrheit sagen, machen sie ihre Taten durch das Erzählen zu etwas, das ihnen nicht mehr gehört\. Denn mit dem Beifall, den sie gesucht haben, sind sie schon entlohnt, und so bleibt ihnen der innere Lohn für diese Taten versagt[^bible-1409e48d-2add-44d0-a188-872ba5ed4b5e]\.
+
+## Bibelverweise
+
+[^bible-1409e48d-2add-44d0-a188-872ba5ed4b5e]: Mt 6,2
+[^bible-4fef5807-c1c4-4dbd-a8ad-685767beefe0]: Jes 37,31
+[^bible-657af145-588f-4c88-a8fb-da107822aa44]: Jes 54,13
+[^bible-7d458633-f8a5-4fce-8672-0808ec9f8e4f]: 1Petr 2,5
+[^bible-bd5f1a66-eba7-4392-b1e4-beb39e6260f4]: Jes 54,12
+[^bible-d280f874-4727-46b7-bb6b-0155c275218d]: Hi 8,17

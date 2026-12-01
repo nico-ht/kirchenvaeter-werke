@@ -1,0 +1,14 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 43: Der böse Geist bedrängt die Gerechten im Traum, doch Gott lässt ihnen auch dieses Leiden zum Lohn werden
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-a102f69c-bf54-46b8-0d9c-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch gerade weil Träume unter so verschiedenen Einflüssen bald so, bald anders ausfallen, darf man ihnen nicht leichthin Glauben schenken, umso weniger, als sich nicht ohne Weiteres erkennen lässt, was sie ausgelöst hat\. Denn oft verspricht der böse Geist denen, die er im Wachen durch ihre Liebe zum gegenwärtigen Leben einfängt, auch im Schlaf Glück\. Merkt er aber, dass Menschen sich vor Unglück fürchten, so droht er ihnen in Traumbildern umso heftiger damit\. So will er auf einen Geist, der nicht zu unterscheiden weiß, auf verschiedene Weise einwirken und ihn verwirren, indem er ihn entweder mit Hoffnung aufrichtet oder mit Furcht niederdrückt\. Oft versucht er aber auch, mit Träumen auf die Herzen der Heiligen einzuwirken, um sie wenigstens für kurze Zeit, und sei es nur für einen Augenblick, von der festen Ausrichtung ihrer Gedanken abzubringen, obwohl sie ihren Geist sogleich von dem Trugbild befreien\. Doch gerade weil der Feind, der ihnen auflauert, sie im Wachen nicht überwinden kann, setzt er ihnen im Schlaf umso härter zu\. Was er aber in böser Absicht tut, lässt die göttliche Vorsehung in ihrer Güte zu, damit in den Herzen der Erwählten selbst der Schlaf nicht ohne den Lohn des Leidens bleibt\. Zu Recht richtet sich daher dieses Wort an den, der alles lenkt: „Wenn ich sage: ‚Mein Bett wird mich trösten und ich werde Erleichterung finden, wenn ich auf meinem Lager mit mir selbst rede‘, dann wirst du mich durch Träume erschrecken und mich durch Visionen vor Entsetzen beben lassen\.[^bible-99ff9512-f309-4d3c-b6be-57c3e12bd9e4]“ Denn Gott fügt alles auf wunderbare Weise: Er selbst tut, was der böse Geist zu Unrecht zu tun sucht, und lässt es doch nur mit Recht geschehen\. Das Leben der Gerechten aber wird im Wachen von Versuchungen erschüttert und im Schlaf von Trugbildern geplagt\. Äußerlich leiden sie unter den Beschwerden ihrer Vergänglichkeit, innerlich tragen sie schwer an unerlaubten Gedanken\. Was sollen sie da tun, um den Fuß ihres Herzens aus all den Schlingen zu reißen, die sie zu Fall bringen können? Sieh, seliger Mann, wir haben erfahren, wie sehr dich die Unruhe von allen Seiten bedrängt\. Doch hören wir nun, wie du dir dagegen zu helfen weißt\. Es folgt:
+
+## Bibelverweise
+
+[^bible-99ff9512-f309-4d3c-b6be-57c3e12bd9e4]: Hi 7,13–Hi 7,14

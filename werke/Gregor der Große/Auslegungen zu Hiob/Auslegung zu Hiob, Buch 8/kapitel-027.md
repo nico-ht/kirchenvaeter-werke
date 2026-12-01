@@ -1,0 +1,16 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 27: Die Verworfenen hoffen selbst im Sterben auf ein Weiterleben, die Gerechten richten den Blick auf die Ewigkeit
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-46ccea1a-bcd2-4e8a-0d8c-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und sie sind zu Ende gegangen, ohne jede Hoffnung\.[^bible-f5dff5cf-1548-49de-a2a6-f25476553b5c]“
+
+Das Herz der Verworfenen hängt mit solcher Liebe an den Tagen des gegenwärtigen Lebens, dass sie für immer hier leben wollen: Stünde es in ihrer Macht, ließen sie den Lauf ihres Lebens niemals enden\. Denn sie verschmähen es, an das Kommende zu denken, setzen ihre ganze Hoffnung auf das Vergängliche und wollen nichts besitzen als das, was vergeht\. Weil sie allzu viel an das Vergängliche denken und überhaupt nicht auf das Bleibende hoffen, verschließt eine Blindheit, die sie selbst nicht spüren, das Auge ihres Herzens, sodass es sich dem ewigen Licht gar nicht zuwendet\. So kommt es, dass oft schon ein Leiden ihren Körper erschüttert und der nahe Tod die Kraft ihres Lebensgeistes bricht, sie aber dennoch nicht aufhören, sich um die Dinge dieser Welt zu kümmern\. Schon zerrt der Rächer sie vor Gericht, und doch sind sie voller Sorge damit beschäftigt, das Vergängliche zu ordnen, und denken an nichts anderes als daran, wie sie in dieser Welt weiterleben können\. Während sie alles zurücklassen, verfügen sie darüber, als gehörte es ihnen noch; denn ihre Hoffnung, weiterzuleben, bleibt selbst dann ungebrochen, wenn das Leben zu Ende geht\. Schon zieht sie der Richterspruch vor Gericht, und doch klammern sie sich voller Sorge noch an das, was sie besitzen wollen\. Denn ein verhärtetes Herz wähnt den Tod noch in weiter Ferne, selbst wenn es ihn schon spürt\. So löst sich die Seele vom Fleisch, doch sie hält mit maßloser Liebe am Gegenwärtigen fest und weiß, während sie zur ewigen Strafe geführt wird, nicht einmal, wohin man sie führt\. Sie lässt zurück, was sie lieben wollte, ohne dieser Liebe je ein Ende zu setzen, und findet plötzlich vor, was kein Ende nimmt und was sie nie vorausgesehen hat\. Das Herz der Rechtschaffenen dagegen richtet sich auf die Ewigkeit, auch wenn ihnen das gegenwärtige Leben Glück bringt\. Sie erfreuen sich bester körperlicher Gesundheit, doch das Vertrauen darauf hält ihren Geist nicht zurück\. Noch ist die Todesstunde für sie nicht angebrochen, und doch sehen sie den Tod täglich vor sich, als wäre er schon da\. Denn weil das Leben unaufhörlich verrinnt, ist ihnen alle Hoffnung abgeschnitten, hier weiterzuleben\. Mit Recht heißt es also von den Tagen, die vergehen: „Sie sind zu Ende gegangen, ohne jede Hoffnung\.[^bible-f5dff5cf-1548-49de-a2a6-f25476553b5c]“ Das ist, als sagte er ausdrücklich: „Ich habe mein Vertrauen nicht auf das gegenwärtige Leben gesetzt\. Denn alles, was vergeht, habe ich mit Füßen getreten und so jede Hoffnung darauf preisgegeben\.“ Daher heißt es gleich darauf treffend:
+
+## Bibelverweise
+
+[^bible-f5dff5cf-1548-49de-a2a6-f25476553b5c]: Hi 7,6

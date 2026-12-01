@@ -1,0 +1,22 @@
+# Auslegung zu Hiob, Buch 8 – Kapitel 12: Wie Tagelöhner mühen sich die Erwählten in fremder Arbeit und hoffen für ihre Treue auf himmlischen Lohn
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-8#kapitel-39efe6fb-5282-4053-0d7d-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und seine Tage sind wie die eines Tagelöhners\.[^bible-37c72ddd-7ae1-4249-b9bc-a5ce74740850]“
+
+Ein Tagelöhner wünscht sich sehnlich, dass seine Tage rascher vergehen, damit er ohne Verzug den Lohn für seine Mühe erhält\. Zu Recht werden darum die Tage eines Menschen, der auf das Wahre und Ewige bedacht ist, mit den Tagen eines Tagelöhners[^bible-37c72ddd-7ae1-4249-b9bc-a5ce74740850] verglichen\. Denn für ihn ist das gegenwärtige Leben der Weg, nicht die Heimat, der Kriegsdienst, nicht die Siegespalme\. Und er sieht sich umso weiter vom Lohn entfernt, je langsamer er dem Ende näherkommt\. Auch das ist zu bedenken: Der Tagelöhner vergießt seinen Schweiß bei der Arbeit für andere und erarbeitet sich doch seinen eigenen Lohn\. Unser Erlöser sagt: „Mein Reich ist nicht von dieser Welt\.[^bible-4fbb68f2-e29c-4c9b-a3eb-73b2204bbea6]“ Wir alle also, die wir auf die himmlischen Güter hoffen und von den Mühen des gegenwärtigen Lebens aufgerieben werden, arbeiten an dem, was uns nicht gehört\. Denn oft sind wir sogar gezwungen, den Verworfenen zu dienen, und müssen der Welt geben, was der Welt gehört[^bible-38294dcc-4fed-4fa8-b5af-3bfbec7610f9]\. Wir erschöpfen uns zwar in fremder Arbeit, empfangen aber unseren eigenen Lohn\. Gerade indem wir das, was anderen gehört, redlich verwalten, gelangen wir zu dem, was uns selbst gehört[^bible-0ee5703d-ed84-4a25-a62b-74e24b934d38]\. Dagegen sagt die Wahrheit zu manchen: „Wenn ihr mit dem, was anderen gehört, nicht treu umgegangen seid, wer wird euch dann geben, was euch gehört?[^bible-0ee5703d-ed84-4a25-a62b-74e24b934d38]“ Ein Tagelöhner achtet auch sorgsam darauf, dass nie ein Tag ohne Arbeit verstreicht und dass der Lohn am ersehnten Ende der Frist nicht ausbleibt\. Denn an seinem Arbeitseifer erkennt er, was er am Zahltag erwarten kann\. Je weiter die Arbeit vorankommt, desto zuversichtlicher rechnet er mit seinem Lohn\. Stockt aber die Arbeit, erlahmt auch die Hoffnung darauf\. Darum wägt auch jeder Erwählte sein Leben ab, als wären es die Tage eines Tagelöhners[^bible-37c72ddd-7ae1-4249-b9bc-a5ce74740850]\. Er strebt mit umso größerer Zuversicht dem Lohn entgegen, je standhafter er jetzt darin ausharrt, seine Arbeit voranzubringen\. Er bedenkt, wie die gegenwärtige Zeit dahingeht, zählt die Tage mitsamt ihren Werken und fürchtet, dass auch nur ein Augenblick seines Lebens ohne Arbeit verstreicht\. Er freut sich über Widrigkeiten, das Leiden stärkt ihn, die Trauer richtet ihn wieder auf\. Denn er sieht, dass er im kommenden Leben umso reicher belohnt wird, je wahrhaftiger er sich aus Liebe zu jenem Leben dem täglichen Sterben[^bible-9f3466dd-58d6-4066-aaa2-9ab4632f4670] hingibt\. Deshalb sagen die Bürger der himmlischen Heimat mit den Worten des Psalmisten zu deren Schöpfer: „Um deinetwillen werden wir den ganzen Tag getötet\.[^bible-add78a56-b609-4bf4-abde-c16f00c11fc9]“ Deshalb sagt Paulus: „Um eures Ruhmes willen sterbe ich täglich, Brüder\.[^bible-9f3466dd-58d6-4066-aaa2-9ab4632f4670]“ Und deshalb sagt er auch: „Darum erleide ich das, schäme mich aber nicht\. Denn ich weiß, wem ich mein Vertrauen geschenkt habe, und bin gewiss, dass er bis zu jenem Tag bewahren kann, was ich ihm anvertraut habe\.[^bible-29fdfb5c-b61a-47b8-a1e1-23b580ee5a7a]“ Für jede Mühe also, die heilige Männer jetzt auf sich nehmen und der Wahrheit anvertrauen, halten sie schon ein Pfand ihres Lohnes in der Kammer der Hoffnung unter Verschluss\. Doch jetzt spürt man bei der Arbeit die drückende Hitze, damit man einst in der Ruhe Kühlung findet\. Darum heißt es gleich darauf treffend:
+
+## Bibelverweise
+
+[^bible-0ee5703d-ed84-4a25-a62b-74e24b934d38]: Lk 16,12
+[^bible-29fdfb5c-b61a-47b8-a1e1-23b580ee5a7a]: 2Tim 1,12
+[^bible-37c72ddd-7ae1-4249-b9bc-a5ce74740850]: Hi 7,1
+[^bible-38294dcc-4fed-4fa8-b5af-3bfbec7610f9]: Mt 22,21
+[^bible-4fbb68f2-e29c-4c9b-a3eb-73b2204bbea6]: Joh 18,36
+[^bible-9f3466dd-58d6-4066-aaa2-9ab4632f4670]: 1Kor 15,31
+[^bible-add78a56-b609-4bf4-abde-c16f00c11fc9]: Ps 43,22
