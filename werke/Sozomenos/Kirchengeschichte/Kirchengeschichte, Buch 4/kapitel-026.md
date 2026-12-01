@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 4 – Kapitel 26: Eudoxius und Akakios setzen die Formel von Rimini durch Verbannung durch und lösen eine Verfolgung in der Kirche aus
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-4#kapitel-f8ccc09d-86ea-4d86-74b2-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nachdem Makedonius die Kirche von Konstantinopel entzogen worden war, hielt er sich in einer Ortschaft bei Pylai in Bithynien auf, wo er auch starb\. Eudoxius übernahm die Kirche\. Als Constantius zum zehnten und der Caesar Julian zum dritten Mal das Konsulat innehatten, hielt Eudoxius bei der Weihe der großen Kirche, die man Sophia nennt, zum ersten Mal Gottesdienst\. Dabei soll er die Kanzel des Priesters bestiegen und, als wollte er das Volk unterweisen, seine Predigt mit den Worten eröffnet haben: „Der Vater ist gottlos, der Sohn aber fromm\.“ Als es in der Menge laut wurde, sagte er: „Seid ruhig\! Der Vater ist gottlos, weil er niemanden verehrt\. Der Sohn aber ist fromm, weil er den Vater verehrt\.“ Damit brachte er seine Zuhörer zum Lachen\.
+
+Gemeinsam aber setzten Eudoxius und Akakios alles daran, die Beschlüsse von Nikaia aus dem Gedächtnis aller zu tilgen\. Sie schickten die in Ariminum verlesene Schrift durch das ganze Reich, samt den Zusätzen, die sie selbst vorgenommen hatten, um den Text zu berichtigen\. Auf Befehl des Kaisers ordneten sie an, jeden, der die Schrift nicht unterzeichnete, zur Strafe außer Landes zu verbannen\. Sie gingen so eifrig zu Werke, weil sie glaubten, auf diese Weise kampflos ans Ziel zu kommen\. Doch das war der Anfang schwersten Unheils\. Im ganzen Reich herrschten ähnliche Unruhen wie die bereits geschilderten, und überall erlebten die Kirchen so etwas wie eine Verfolgung, ähnlich den früheren unter den heidnischen Kaisern\. An den körperlichen Strafen gemessen mochte sie milder erscheinen\. Doch wer die Sache recht beurteilte, dem musste sie wegen der damit verbundenen Schande schlimmer erscheinen\. Denn Verfolger und Verfolgte kamen beide aus der Kirche\.
+
+So schändlich war dieses Unheil: Man tat den Menschen des eigenen Volkes an, was Feinde tun, obwohl das priesterliche Gesetz ein solches Verhalten selbst gegenüber Menschen aus anderen Völkern verbot\. Die Neuerung aber fand Beifall, griff umso weiter um sich und lief schleichend auf einen Umsturz hinaus\. Selbstherrlich verachtete sie das Erbe der Väter und erließ eigene Gesetze\. Sie hielt es nicht für ihrer würdig, über Gott so zu denken wie die Menschen vor ihr\. Stattdessen ersann sie immer wieder fremdartige Lehren und gab keine Ruhe in ihrem Eifer, das Neue durch noch Neueres zu überbieten\. So geschah es auch diesmal\.

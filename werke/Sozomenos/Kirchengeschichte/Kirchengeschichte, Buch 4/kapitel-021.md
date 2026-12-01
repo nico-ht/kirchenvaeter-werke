@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 4 – Kapitel 21: Nach dem Blutvergießen in Mantineion und bei der Umbettung Konstantins wendet sich Constantius von Macedonius ab
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-4#kapitel-c3524d35-6e0f-432e-74ad-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Um diese Zeit ließ auch Eleusius die Kirche der Novatianer in Kyzikos vollständig abreißen\. Diese Drangsale trafen die Einwohner von Mantineion und andere Paphlagonier besonders hart\. Denn als Macedonius erfuhr, dass dort die meisten der Lehre des Novatus folgten und die Angehörigen der Kirche sie ohne Hilfe nicht vertreiben konnten, bewog er den Kaiser, zu diesem Zweck vier Truppenverbände zu entsenden\. Er rechnete nämlich damit, dass Menschen, die im Umgang mit Waffen ungeübt waren, beim Anblick bewaffneter Soldaten aus Furcht sofort zu seiner Lehre übergehen würden\. Doch es kam anders\. Die Einwohner von Mantineion versammelten sich in großer Zahl, bewaffneten sich mit Sicheln, Äxten und allem, was jeder sonst gerade zur Hand hatte, und nahmen den Kampf mit den Soldaten auf\. In dem erbitterten Kampf fielen sehr viele Paphlagonier, von den Soldaten aber fast alle\. Daraufhin warfen viele seiner Vertrauten Macedonius vor, so großes Unheil verursacht zu haben\. Auch der Kaiser wandte sich von ihm ab und war ihm nicht länger wohlgesinnt\.
+
+Denn ein weiterer Vorfall verstärkte die Abneigung des Kaisers noch: Macedonius wollte den Sarg des verstorbenen Kaisers Konstantin an einen anderen Ort bringen, weil das Gebäude, in dem er stand, einzustürzen drohte\. Ein Teil des Volkes war damit einverstanden, andere widersetzten sich\. In ihren Augen war es ein Frevel und kam dem Ausgraben eines Toten gleich\. Ihnen schlossen sich auch die Verfechter der Lehre des Konzils von Nizäa an\. Sie wollten nicht dulden, dass man Konstantins Leichnam schändete, denn er hatte ihren Glauben geteilt\. Außerdem waren sie, wie ich meine, darauf aus, sich Macedonius zu widersetzen\. Doch der brachte den Sarg ohne Zögern in die Kirche, in der sich das Grab des Märtyrers Akakios befindet\. Im Volk lobten die einen, was geschehen war, die anderen tadelten es\. Noch in der Kirche gingen sie aufeinander los, und am Ende hatten sie das Bethaus selbst und den Platz ringsum mit Blut und Toten gefüllt\.
+
+Als der Kaiser, der sich noch im Westen des Reiches aufhielt, davon erfuhr, war er empört\. Er warf Macedonius vor, seinen Vater geschändet und das Unglück verschuldet zu haben, das das Volk getroffen hatte, und zürnte ihm\. Er beschloss, in den Osten zu reisen, und machte sich auf den Weg\. Seinen Vetter Julian ließ er zu sich rufen, ernannte ihn zum Caesar und schickte ihn zu den Galliern im Westen\.

@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 4 – Kapitel 7: Mit Magnentius’ Niederlage enden die Unruhen nicht: Auch Silvanus und Gallus greifen nach der Kaiserherrschaft
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-4#kapitel-886ae7ce-abaf-4d48-749f-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Inzwischen nahm Magnentius das ältere Rom ein und tötete viele aus dem Senat und aus dem Volk\. Als er erfuhr, dass die Heerführer des Constantius gegen ihn vorrückten und schon nahe waren, zog er sich zu den Galliern im Westen zurück\. Dort stießen beide Seiten immer wieder aufeinander\. Mal behielten die einen die Oberhand, mal die anderen, bis Magnentius schließlich unterlag und nach Mursa floh, einer Festung der Gallier\. Als er sah, wie verzagt seine Soldaten nach der Niederlage waren, stellte er sich auf eine Anhöhe und versuchte, ihnen wieder Mut zu machen\. Als er sich zeigte, wollten sie ihm zujubeln, wie sie es bei den Kaisern gewohnt waren\. Doch ohne es zu wollen oder zu merken, ließen sie nicht Magnentius, sondern Constantius als Augustus hochleben\. Magnentius schloss daraus, dass Gott ihm die Kaiserherrschaft nicht verliehen hatte\. Deshalb verließ er die Festung und versuchte, sich noch weiter zurückzuziehen\.
+
+Das Heer des Constantius verfolgte ihn\. Bei einem Ort namens Montioseleukon lieferte sich Magnentius mit seinen Verfolgern eine Schlacht und entkam allein nach Lugdunum\. Dort tötete er seine Mutter und seinen Bruder, den er zum Caesar ernannt hatte\. Zuletzt erstach er sich selbst\. Nicht lange danach erhängte sich auch ein anderer seiner Brüder, Decentius\. Doch auch damit waren die Unruhen im Reich nicht zu Ende\. Schon bald riss bei den Galliern im Westen ein gewisser Silvanus die Herrschaft an sich, doch die Heerführer des Constantius stürzten ihn sofort\. Die Juden in Diokaisareia wiederum suchten Palästina und die Bewohner der umliegenden Gegenden mit Überfällen heim\. Sie griffen zu den Waffen und weigerten sich, den Römern zu gehorchen\. Als Caesar Gallus, der sich in Antiochien aufhielt, davon erfuhr, schickte er ein Heer, unterwarf sie und zerstörte Diokaisareia\. Er glaubte, alles laufe gut für ihn\. Doch er war seinem Glück nicht gewachsen: Er wollte die Kaiserherrschaft an sich reißen\.
+
+Gallus ließ den Quästor Magnus und Domitianus, den Präfekten des Ostens, töten, weil sie dem Kaiser seine Umsturzbestrebungen gemeldet hatten\. Darüber empört, ließ Constantius ihn zu sich rufen\. Gallus wagte aus Furcht nicht, sich zu widersetzen, und machte sich auf den Weg\. Als er bereits bei der Insel Flavon angelangt war, wurde er auf Befehl des Kaisers getötet\. Gallus war damals zum dritten Mal Konsul, Constantius zum siebten Mal\.
