@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 6 – Kapitel 12: Theotimus widerspricht Epiphanius’ Verurteilung des Origenes und belegt mit Zitaten dessen Rechtgläubigkeit
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-6#kapitel-b53a334a-4dc3-4700-7576-08ddd7820e47).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nicht lange nach diesem Ereignis kam auf Anregung des Theophilus der Bischof Epiphanius erneut von Zypern nach Konstantinopel\. Er versammelte daraufhin die Bischöfe, die sich zu diesem Zeitpunkt in der Hauptstadt aufhielten, und legte ihnen sein Exemplar des synodalen Dekrets vor, das die Werke des Origenes verurteilte, und trug es vor ihnen vor\. Er konnte jedoch keinen Grund für dieses Urteil angeben, außer dass es ihm und Theophilus passend erschien, diese abzulehnen\. Einige, aus ehrfurchtsvollem Respekt gegenüber Epiphanius, unterzeichneten das Dekret; viele jedoch weigerten sich, darunter auch Theotimus, der Bischof von Skytien, der Epiphanius folgendermaßen ansprach: „Ich möchte weder, Epiphanius,“ sagte er, „das Andenken eines Mannes beleidigen, der sein Leben vor langer Zeit fromm beendet hat, noch wage ich es, eine so gottlose Tat zu begehen, wie das Verurteilen dessen, was unsere Vorgänger nicht verworfen haben; insbesondere da ich keine bösen Lehren in den Büchern des Origenes erkennen kann\.“ Nachdem er dies gesagt hatte, brachte er ein Werk dieses Autors vor und las einige Passagen daraus vor, um zu zeigen, dass die darin enthaltenen Gedanken in vollkommener Übereinstimmung mit dem orthodoxen Glauben standen\. Er fügte dann hinzu: „Diejenigen, die schlecht über diese Schriften sprechen, verleihen unbewusst dem heiligen Buch, aus dem ihre Prinzipien stammen, Schande\.“ So lautete die Antwort, die Theotimus, ein Bischof, der für seine Frömmigkeit und Rechtschaffenheit bekannt war, Epiphanius gab\.

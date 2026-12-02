@@ -1,0 +1,16 @@
+# Kirchengeschichte, Buch 6 – Kapitel 2: Klerus und Volk wählen Johannes, doch erst Eutropius’ Druck bringt Theophilus dazu, ihn zum Bischof zu weihen
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-6#kapitel-5ca1839e-25a2-4da1-755d-08ddd7820e47).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenig später starb auch Nektarius, der Bischof von Konstantinopel, um den 27\. September im Konsulatsjahr des Caesarius und des Atticus\. Sogleich bemühte man sich um die Weihe eines neuen Bischofs\. Die einen wollten diesen, die anderen jenen\. Nach wiederholten Beratungen hielt man es schließlich für ratsam, Johannes, den Presbyter von Antiochien, von dort kommen zu lassen\. Es hieß nämlich weithin, er verstehe zu lehren und genieße zugleich hohes Ansehen\. So ließ ihn Kaiser Arcadius wenig später auf gemeinsamen Beschluss aller, des Klerus wie des Volkes, zu sich rufen\.
+
+Um der Weihe Glaubwürdigkeit zu verleihen, waren auf kaiserlichen Befehl zahlreiche andere Bischöfe zugegen, darunter auch Theophilus von Alexandria\. Er bemühte sich, Johannes in Verruf zu bringen und stattdessen Isidor, einen ihm unterstellten Presbyter, für das Bischofsamt durchzusetzen\. Isidor lag ihm sehr am Herzen, weil dieser einst für ihn einen gefährlichen Auftrag übernommen hatte\. Was es damit auf sich hat, muss ich erzählen\. Als Kaiser Theodosius mit dem Usurpator Maximus im Kampf lag, schickte Theophilus durch Isidor Geschenke an den Kaiser\. Er gab ihm zwei Briefe mit und wies ihn an, dem Sieger sowohl die Geschenke als auch die Briefe zu überreichen\. Mit diesem Auftrag reiste Isidor nach Rom und wartete dort ab, wer siegen würde\. Die Sache blieb jedoch nicht lange geheim, denn der Lektor, der ihn begleitete, entwendete die Briefe\. Daraufhin bekam Isidor Angst und floh, wie er gerade war, nach Alexandria\.
+
+Das war der Grund, weshalb sich Theophilus so für Isidor einsetzte\. Am Kaiserhof aber gab man Johannes den Vorzug\. Viele brachten nun Anschuldigungen gegen Theophilus vor und übergaben den anwesenden Bischöfen Schriftstücke gegen ihn, der eine aus diesem, der andere aus jenem Grund\. Darauf nahm Eutropius, der kaiserliche Oberkämmerer, die schriftlichen Anklagen entgegen und zeigte sie Theophilus\. Er erklärte ihm, er habe die Wahl: Entweder weihe er Johannes, oder die Anschuldigungen gegen ihn würden geprüft\. Aus Angst davor weihte Theophilus Johannes\. Nach seiner Weihe zum Bischof wurde Johannes am 26\. Februar des folgenden Konsulatsjahres auf den Bischofsstuhl erhoben\. Das Konsulat bekleideten in Rom Kaiser Honorius und in Konstantinopel Eutychianus, der damalige Präfekt der Kaiser\.
+
+Der Mann ist durch die Schriften bekannt geworden, die er hinterließ, aber auch durch die vielen schweren Nöte, in die er geriet\. Deshalb halte ich es für richtig, nicht über ihn zu schweigen\. Ich will vielmehr, soweit es möglich ist, in Kürze sagen, was sich weit ausführlicher erzählen ließe: woher er stammte und wer seine Eltern waren, wie er zum Bischofsamt berufen wurde, wie es ihm entzogen wurde und wie man ihn nach seinem Tod mehr ehrte als zu Lebzeiten\.

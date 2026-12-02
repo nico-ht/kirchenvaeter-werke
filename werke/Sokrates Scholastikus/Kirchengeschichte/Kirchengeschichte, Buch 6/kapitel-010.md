@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 6 – Kapitel 10: Theophilus gewinnt Epiphanius für das Origenesverbot, während Johannes’ Gegner eine Synode vorbereiten
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-6#kapitel-06775b0e-7b88-42e5-7565-08ddd7820e47).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Theophilus schloss nun auch Freundschaft mit Epiphanius, dem Bischof von Konstantia auf Zypern, mit dem er zuvor im Streit gelegen hatte\. Er hatte ihm nämlich vorgeworfen, zu gering von Gott zu denken, weil Epiphanius meinte, Gott habe Menschengestalt\. Obwohl Theophilus diese Auffassung von Gott ablehnte und diejenigen tadelte, die dem Göttlichen Menschengestalt zuschrieben, verleugnete er aus Feindschaft gegen andere öffentlich seine eigene Überzeugung\. Den mit ihm zerstrittenen Epiphanius gewann er nun zum Freund, indem er vorgab, seine Meinung geändert zu haben und jetzt dessen Auffassung von Gott zu teilen\. Er brachte ihn auch dazu, eine Synode der Bischöfe auf Zypern einzuberufen, um die Bücher des Origenes in Verruf zu bringen\. Epiphanius aber war in seiner übergroßen Frömmigkeit arglos und ließ sich durch die Briefe des Theophilus rasch auf dessen Seite ziehen\.
+
+Epiphanius berief eine Versammlung der Bischöfe der Insel ein und verbot, die Bücher des Origenes zu lesen\. Er schrieb auch an Johannes und riet ihm, von der Lektüre der Schriften des Origenes abzusehen, seinerseits eine Versammlung einzuberufen und sich dem Beschluss anzuschließen\. Als Theophilus den für seine Frömmigkeit weithin bekannten Epiphanius auf seine Seite gezogen hatte und erkannte, dass sein Plan vorankam, fasste er Mut und versammelte seinerseits viele Bischöfe\. Ähnlich wie Epiphanius erhob er Anschuldigungen gegen die Bücher des Origenes, der seit rund zweihundert Jahren tot war\. Darauf kam es ihm aber nicht in erster Linie an; vielmehr drängte es ihn, sich an Dioskorus und seinen Gefährten zu rächen\. Johannes schenkte dem, was ihm Epiphanius wie auch Theophilus selbst mitgeteilt hatten, wenig Beachtung und widmete sich der Unterweisung der Gemeinden\. Darin tat er sich hervor; der Intrige, die man gegen ihn angezettelt hatte, maß er keine Bedeutung bei\.
+
+Als für viele offenkundig wurde, dass Theophilus darauf aus war, Johannes als Bischof abzusetzen, schalteten sich auch diejenigen in die Intrige gegen ihn ein, die ihm feindlich gesinnt waren\. Viele aus dem Klerus und viele Amtsträger, die am Kaiserhof außerordentlichen Einfluss hatten, glaubten, nun sei die Gelegenheit gekommen, sich an Johannes zu rächen\. Sie trafen Vorbereitungen für eine sehr große Synode in Konstantinopel, indem sie teils Briefe sandten, teils mündliche Botschaften übermitteln ließen\.
