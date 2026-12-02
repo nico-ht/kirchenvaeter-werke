@@ -1,0 +1,14 @@
+# Kirchengeschichte des englischen Volkes, Buch 3 – Kapitel 6: Auf dem Gipfel seiner Macht bleibt Osuald den Armen zugewandt, und seine gebende Hand bleibt unverwest
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/kirchengeschichte-des-englischen-volkes-buch-3#kapitel-219fbc3e-1788-4ca3-fd10-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Durch die Lehre dieses Bischofs lernte König Osuald also zusammen mit dem Volk der Angeln, über das er herrschte, nicht nur auf die Reiche des Himmels zu hoffen, die seinen Vorfahren unbekannt gewesen waren, sondern empfing von demselben einen Gott, der Himmel und Erde geschaffen hat, auch mehr Reiche auf Erden als irgendeiner seiner Vorfahren\. So kamen alle Völker und Landesteile Britanniens unter seine Herrschaft\. Sie gliedern sich nach den vier Sprachen der Briten, Pikten, Skoten und Angeln\.
+
+Obwohl er damit auf den Gipfel königlicher Macht gelangt war, blieb er, so erstaunlich das klingt, den Armen und Fremden gegenüber stets demütig, gütig und großzügig\. Man erzählt, dass er einmal am heiligen Ostertag mit dem erwähnten Bischof zum Mahl am Tisch saß\. Vor ihm stand eine silberne Schüssel voller königlicher Speisen\. Gerade wollten sie die Hände ausstrecken, um das Brot zu segnen, da trat unvermittelt einer seiner Diener ein, dem die Aufnahme der Bedürftigen anvertraut war\. Er meldete dem König, dass draußen auf den Straßen eine gewaltige Schar Armer saß, die von überallher gekommen waren und den König um ein Almosen baten\. Der König befahl sogleich, die Speisen, die man ihm aufgetragen hatte, den Armen zu bringen, die Schüssel zu zerschlagen und die kleinen Stücke unter ihnen zu verteilen\. Als der Bischof, der mit am Tisch saß, das sah, freute er sich über diese fromme Tat, ergriff die rechte Hand des Königs und sagte: „Möge diese Hand niemals altern\.“ Sein Segenswunsch ging tatsächlich in Erfüllung\. Nachdem der König in einer Schlacht gefallen war, trennte man ihm die Hand samt dem Arm vom übrigen Körper ab, und beide sind bis heute unverwest geblieben\. In der Königsstadt, die nach einer einstigen Königin namens Bebba benannt ist, werden sie in der Kirche des heiligen Petrus in einem silbernen Schrein aufbewahrt und von allen gebührend verehrt\.
+
+Dank der Tatkraft dieses Königs wurden die Gebiete der Deirer und Bernicier, die bis dahin miteinander im Streit gelegen hatten, im Frieden geeint und gleichsam zu einem einzigen Volk zusammengefügt\. Osuald war der Neffe König Aeduins, der Sohn von dessen Schwester Acha\. Es war nur angemessen, dass ein so großer Vorgänger in einem Mann seines eigenen Blutes einen solchen Erben hatte, im Glauben wie in der Königsherrschaft\.

@@ -1,0 +1,14 @@
+# Kirchengeschichte des englischen Volkes, Buch 3 – Kapitel 18: Sigberct tauscht die Königsherrschaft gegen das Kloster und trägt selbst in der erzwungenen Schlacht nur einen Stab
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/kirchengeschichte-des-englischen-volkes-buch-3#kapitel-95af0ab2-f5a6-4ed5-fd1c-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu dieser Zeit regierte Sigberct, ein guter und frommer Mann, das Reich der Ostangeln\. Er war der Nachfolger seines Bruders Erpuald, der seinerseits auf Reduald gefolgt war\. Einst war Sigberct vor Redualds Feindschaft nach Gallien geflohen und hatte dort im Exil das Bad der Taufe empfangen\. Als er in seine Heimat zurückgekehrt war und die Königsherrschaft erlangt hatte, wollte er dem Beispiel dessen folgen, was er in Gallien so gut eingerichtet gesehen hatte\. So gründete er sogleich eine Schule, in der Jungen lesen und schreiben lernen sollten\. Dabei half ihm Bischof Felix, den er aus Kent zu sich genommen hatte und der den Jungen nach der in Kent üblichen Weise Erzieher und Lehrer zur Seite stellte\.
+
+Dieser König gewann das Himmelreich so lieb, dass er schließlich die Regierungsgeschäfte niederlegte und sie seinem Verwandten Ecgrice anvertraute, der schon zuvor über einen Teil des Reiches geherrscht hatte\. Er selbst trat in das Kloster ein, das er für sich hatte errichten lassen, empfing die Tonsur und widmete sich nun lieber dem Kampf für das ewige Reich\. Er lebte schon lange so, als die Mercier unter der Führung ihres Königs Penda gegen die Ostangeln in den Krieg zogen\. Als die Ostangeln sahen, dass sie dem Feind im Kampf unterlegen waren, baten sie Sigberct, mit ihnen in die Schlacht zu ziehen, um ihren Kriegern Mut zu machen\. Er weigerte sich und widersprach, doch sie rissen ihn gegen seinen Willen aus dem Kloster und führten ihn in den Kampf\. Sie hofften, die Krieger würden in Gegenwart ihres einst so tatkräftigen und herausragenden Anführers weniger verzagen und weniger leicht an Flucht denken\. Doch Sigberct vergaß nicht, wozu er sich als Mönch verpflichtet hatte: Obwohl ihn ein starkes Heer umgab, wollte er nichts als einen Stab in der Hand halten\. Er wurde zusammen mit König Ecgrice getötet, und als die Heiden nachsetzten, wurde ihr ganzes Heer niedergemacht oder zerstreut\.
+
+Die Königsherrschaft über die Ostangeln ging darauf an Anna über, den Sohn Enis\. Er stammte aus königlichem Geschlecht, war ein vortrefflicher Mann und der Vater ebenso vortrefflicher Kinder, von denen später an gegebener Stelle die Rede sein wird\. Auch er wurde später von demselben heidnischen Anführer der Mercier getötet, der schon seine Vorgänger getötet hatte\.
