@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 5 – Kapitel 12: Sophia bewegt Chosrau zu einem dreijährigen Waffenstillstand im Osten, der Armenien ausnimmt
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/kirchengeschichte-buch-5#kapitel-ab11bab1-2773-48c4-fcc4-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So ergreift Tiberius eine Maßnahme, die zur rechten Zeit kommt, der Lage angemessen ist und die Folgen des Unglücks vollständig behebt\. Er entsendet Trajan zu Chosrau, einen hochgebildeten Senator, der wegen seines Alters und seiner Klugheit allseits geschätzt wird\. Trajan reist jedoch weder als Vertreter der kaiserlichen Gewalt noch als Gesandter des Gemeinwesens, sondern einzig, um im Namen der Kaiserin Sophia zu verhandeln\. Auch Sophia selbst schreibt an Chosrau\. Sie beklagt die Schicksalsschläge, die ihren Mann getroffen haben, und den Verlust, den das Gemeinwesen erlitten hat, als es sein Oberhaupt verlor\. Sie führt Chosrau vor Augen, wie unziemlich es wäre, eine verwitwete Frau, einen am Boden liegenden Herrscher und ein verlassenes Reich mit Füßen zu treten\. Zugleich erinnert sie ihn daran, dass er selbst während seiner Krankheit nicht nur ähnliche Schonung erfahren hatte, sondern dass die römische Regierung ihm sogar die allerbesten Ärzte geschickt hatte, die ihn von seiner Krankheit geheilt hatten\. Chosrau lässt sich durch diese Bitte bewegen: Als er unmittelbar davorsteht, das Reich anzugreifen, schließt er einen dreijährigen Waffenstillstand für die östlichen Gebiete, allerdings unter der Bedingung, dass Armenien davon ausgenommen bleibt, sodass dort die Kämpfe weitergehen können, sofern der Osten unbehelligt bleibt\. Während sich dies im Osten abspielt, nehmen die Barbaren Sirmium ein\. Die Stadt war einige Zeit zuvor in die Hände der Gepiden gefallen, die sie später Justin zurückgegeben hatten\.
