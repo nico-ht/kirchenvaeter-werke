@@ -1,0 +1,18 @@
+# Kirchengeschichte des englischen Volkes, Buch 5 – Kapitel 1: Wie der Sturm auf Oidilualds Gebet hin nachließ, bis die Brüder sicher an Land waren
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/kirchengeschichte-des-englischen-volkes-buch-5#kapitel-9ac5392a-c783-4c61-fd49-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Auf der Insel Farne folgte der ehrwürdige Oidiluald dem Mann des Herrn Cudberct im Einsiedlerleben nach, das dieser dort vor seiner Zeit als Bischof geführt hatte\. Im Kloster, das Inhrypum heißt, hatte er das Amt eines Presbyters empfangen und es dort viele Jahre lang selbst durch Taten geheiligt, die seines Ranges würdig waren\. Damit deutlicher wird, worin sein Verdienst lag und wie er lebte, erzähle ich eines seiner Wunder\. Einer der Brüder, für die und an denen es geschah, hat es mir selbst erzählt: Gudfrid, ein ehrwürdiger Diener Christi und Presbyter\. Später stand er auch als Abt den Brüdern derselben Kirche von Lindisfarne vor, in der er aufgewachsen war\.
+
+„Ich kam“, erzählte er, „mit zwei anderen Brüdern auf die Insel Farne, weil ich mit dem hochverehrten Vater Oidiluald sprechen wollte\. Seine Worte stärkten uns, und wir baten ihn um seinen Segen, ehe wir uns auf den Heimweg machten\. Da schlug mitten auf dem Meer das ruhige Wetter, bei dem wir bis dahin gefahren waren, plötzlich um\. Ein Sturm brach über uns herein, so gewaltig und wild, dass wir weder unter Segeln noch mit den Rudern auch nur ein Stück vorankamen und mit nichts als dem Tod rechnen konnten\. Lange und hart hatten wir vergeblich gegen Wind und Meer angekämpft\. Schließlich blickten wir zurück, um zu sehen, ob wir uns vielleicht wenigstens bis zu der Insel zurückkämpfen könnten, von der wir aufgebrochen waren\. Doch ringsum tobte der Sturm mit gleicher Gewalt und schnitt uns jeden Weg ab\. Wir hatten keine Hoffnung mehr, uns aus eigener Kraft zu retten\. Als wir aber den Blick hoben und weiter in die Ferne sahen, erblickten wir auf der Insel Farne selbst den Vater Oidiluald, den Gott so sehr liebte\. Er war aus seiner Einsiedelei getreten und beobachtete unsere Fahrt\. Er hatte nämlich das Brausen des Sturms und das Tosen der aufgewühlten See gehört und war hinausgegangen, um zu sehen, was uns widerfuhr\. Als er sah, wie wir uns abmühten und schon verzweifelten, beugte er die Knie vor dem Vater unseres Herrn Jesus Christus[^bible-24eb4fa3-c759-4aaa-a399-62076dd73913], um für unser Leben und unsere Rettung zu beten\. Als er sein Gebet beendete, besänftigte er zugleich die hochgehenden Wogen\. Der Sturm hörte ganz auf zu wüten, und günstige Winde begleiteten uns über die glatte Meeresfläche bis ans Land\. Kaum hatten wir uns an Land gerettet und auch unser kleines Boot aus den Wellen gezogen, da kehrte derselbe Sturm zurück, der um unseretwillen kurz verstummt war\. Den ganzen Tag hörte er nicht mehr auf, heftig zu wüten\. Daran war klar zu erkennen, dass uns diese kurze Zeit der Ruhe auf das Gebet des Mannes Gottes hin vom Himmel geschenkt worden war, damit wir uns retten konnten\.“
+
+Dieser Mann Gottes blieb zwölf Jahre auf der Insel Farne und starb dort\. Begraben wurde er jedoch auf der Insel Lindisfarne, in der Kirche des seligen Apostels Petrus, neben den sterblichen Überresten der bereits genannten Bischöfe\. All dies geschah zur Zeit König Aldfrids, der nach seinem Bruder Ecgfrid neunzehn Jahre lang über das Volk der Northumbrier herrschte\.
+
+## Bibelverweise
+
+[^bible-24eb4fa3-c759-4aaa-a399-62076dd73913]: Eph 3,14
