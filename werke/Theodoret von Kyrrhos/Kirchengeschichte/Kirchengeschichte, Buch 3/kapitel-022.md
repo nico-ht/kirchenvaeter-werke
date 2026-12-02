@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 3 – Kapitel 22: Der Freimut eines Vaters in Beroia zeigt, wie wenig viele die Macht Julians fürchteten
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-3#kapitel-97fcb4f3-ac80-4618-7594-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Mit diesen Drohungen zog er los, doch in Beroia musste er sich einem einzigen Mann geschlagen geben\. Dieser Mann war ohnehin schon angesehen \(er war der führende Mann im dortigen Stadtrat\), doch sein Eifer verschaffte ihm noch größeres Ansehen\. Als er nämlich sah, dass sein Sohn in die damals herrschende Gottlosigkeit abgeglitten war, jagte er ihn aus dem Haus und verstieß ihn öffentlich\. Der Sohn suchte den Kaiser in seinem Lager nahe der Stadt auf, legte ihm seine eigene Überzeugung dar und berichtete, dass sein Vater ihn verstoßen hatte\. Der Kaiser gebot dem jungen Mann, sich ruhig zu halten, und versprach, seinen Vater mit ihm zu versöhnen\. Als der Kaiser nach Beroia kam, lud er die Amtsträger und die angesehensten Männer zu einem Gastmahl\. Unter ihnen war auch der Vater des jungen Mannes\. Der Kaiser befahl dem Vater, mit seinem Sohn auf der kaiserlichen Liege Platz zu nehmen\. Mitten beim Mittagessen wandte er sich an den Vater: „Ich halte es nicht für recht, Zwang auf jemanden auszuüben, der einer anderen Überzeugung zuneigt, und ihn gegen seinen Willen umzustimmen\.
+
+Zwing also deinen Sohn nicht, deinen Lehren zu folgen, wenn er nicht will\. Ich zwinge dich ja auch nicht, meinen zu folgen, obwohl ich dich mit Leichtigkeit dazu nötigen könnte\.“ Der Vater aber schärfte seinen Verstand am Glauben an das Göttliche und erwiderte: „Sprichst du, Kaiser, von diesem gottverhassten Frevler, der die Lüge der Wahrheit vorgezogen hat?“ Der Kaiser setzte wieder die Maske der Sanftmut auf und sagte: „Mensch, hör auf mit den Beschimpfungen\.“ Dann wandte er dem jungen Mann das Gesicht zu: „Ich werde mich um dich kümmern, da ich deinen Vater nicht dazu bewegen konnte\.“ Diese Geschichte habe ich aber nicht ohne Grund erwähnt: Ich wollte nicht nur den bewundernswerten Freimut dieses außergewöhnlichen Mannes zeigen, sondern auch, dass sehr viele die Macht des Kaisers verachteten\.

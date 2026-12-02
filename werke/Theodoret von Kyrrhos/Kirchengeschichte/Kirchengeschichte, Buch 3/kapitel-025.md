@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 3 – Kapitel 25: Julian führt sein Heer unbedacht in die Wüste und fällt durch einen Schlag auf Gottes Geheiß
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-3#kapitel-440406c6-e61a-4a3d-7597-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sein Tod aber zeigte noch deutlicher, wie unüberlegt er gehandelt hatte\. Denn nachdem er den Fluss überquert hatte, der das Römische Reich vom Perserreich trennte, und auch sein Heer hatte übersetzen lassen, steckte er sofort die Schiffe in Brand\. So zwang er seine Soldaten zum Kampf, statt sie dafür zu gewinnen\. Die besten Feldherren pflegen ihre Leute für den Kampf zu begeistern\. Sehen sie, dass ihnen der Mut sinkt, sprechen sie ihnen zu und richten sie mit neuer Hoffnung auf\. Er dagegen nahm ihnen gleich die Hoffnung auf eine Rückkehr: Indem er die Schiffe verbrannte, schnitt er ihnen den Rückweg über den Fluss ab\. Zudem hätte er seinen Soldaten von überallher die nötige Nahrung beschaffen müssen\. Doch er gab weder den Befehl, Vorräte aus dem eigenen Land heranzuschaffen, noch versorgte er sie durch Plünderungen im Feindesland mit reichlich Nahrung\. Er ließ nämlich das bewohnte Land hinter sich und zog durch die Wüste\. Als es den Soldaten dort an Essen und Trinken fehlte und sie ohne Wegführer in der Einöde umherirrten, erkannten sie, wie unüberlegt ihr überaus weiser Kaiser gehandelt hatte\.
+
+Mitten in ihrem Klagen und Stöhnen fanden sie plötzlich den Mann am Boden liegen, der gegen seinen Schöpfer gewütet hatte\. Da zeigte sich: Ares, der die Schlachten entfacht, war ihm entgegen der Zusage nicht zu Hilfe gekommen, Loxias hatte Falsches geweissagt, und der Blitzfrohe hatte seine Blitze nicht gegen den geschleudert, der den Kaiser getötet hatte\. Mit ihm lagen auch seine prahlerischen Drohungen am Boden\. Wer ihm aber jenen gerechten Schlag versetzt hat, weiß bis heute niemand\. Die einen sagen, einer der Unsichtbaren habe den Schlag geführt; andere meinen, es sei einer der Nomaden gewesen, die man Ismaeliten nennt, wieder andere, es sei ein Soldat gewesen, den der Hunger und die Wüste erbittert hatten\. Doch ob nun ein Mensch oder ein Engel mit dem Schwert zustieß, eines ist klar: Er tat es auf Gottes Wink hin, als Diener seines Willens\. Vom Kaiser aber erzählt man, er habe, kaum dass ihn der Schlag getroffen hatte, die Hand mit seinem Blut gefüllt, es in die Luft geschleudert und gesagt: „Du hast gesiegt, Galiläer\!“ Damit habe er im selben Atemzug den Sieg eingestanden und es gewagt, Gott zu lästern\.
+
+So sehr war er von Sinnen\.

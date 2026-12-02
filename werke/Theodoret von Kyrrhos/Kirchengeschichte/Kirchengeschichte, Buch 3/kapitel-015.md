@@ -1,0 +1,19 @@
+# Kirchengeschichte, Buch 3 – Kapitel 15: Zwei Soldaten prangern Julians Opfer an und sterben unter dem Vorwand der Kaiserbeleidigung als Märtyrer
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-3#kapitel-746f738b-b399-49ad-758d-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Julian aber rüstete sich nun offener zum Kampf gegen den Glauben, oder vielmehr: dreister\. Er trug die Maske der Milde, stellte aber Fallen und legte Schlingen, um die Menschen, die sich täuschen ließen, zu fangen und ins Verderben der Gottlosigkeit zu ziehen\. Zuerst verunreinigte er die Quellen in der Stadt und in Daphne mit seinen abscheulichen Opfern, damit jeder, der von dem Wasser trank, auch an der Unreinheit teilhatte\. Dann befleckte er auch die Waren, die auf dem Markt auslagen: Brot und Fleisch, Obst und Gemüse und alles andere Essbare wurden damit besprengt\. Die Menschen, die den Namen dessen trugen, der sie gerettet hatte, sahen mit Abscheu, was da geschah, und seufzten und klagten\. Dennoch aßen sie davon, weil sie sich an die apostolische Weisung hielten: „Esst alles, was auf dem Fleischmarkt verkauft wird[^bible-22e22d11-3d60-416d-bc0d-f00ecd80e01c]“, sagt der Apostel ja, „ohne aus Gewissensgründen nachzufragen[^bible-22e22d11-3d60-416d-bc0d-f00ecd80e01c]\.“
+
+Zwei Männer, die sich im Militärdienst hervortaten \(sie waren Schildträger und gehörten zu den Fußsoldaten im Gefolge des Kaisers\), beklagten bei einem Gastmahl besonders leidenschaftlich die Unreinheit dessen, was vor sich ging\. Dabei griffen sie auf die eindrucksvollen Worte jener jungen Männer zurück, die sich in Babylon ausgezeichnet hatten: „Du hast uns[^bible-0624baff-f59f-4429-bce7-301254566a76]“, sagten sie nämlich, „einem gesetzlosen König ausgeliefert, der abtrünniger ist als alle Völker auf Erden[^bible-0624baff-f59f-4429-bce7-301254566a76]\.“ Einer der Tischgenossen hinterbrachte das dem Kaiser\. Der ließ die beiden vortrefflichen Männer sofort vor sich bringen und fragte sie, was sie gesagt hätten\. Sie nahmen seine Frage zum Anlass, offen zu reden\. Ihr lobenswerter Eifer flammte auf, und sie sagten: „Kaiser, wir sind im Glauben erzogen worden und haben lobenswerten Gesetzen gehorcht“ \(es waren die Gesetze Konstantins und seiner Söhne\), „und nun klagen wir, weil wir sehen, dass alles voller Unreinheit ist und die fluchwürdigen Opfer selbst Speisen und Getränke verunreinigen\. Das haben wir schon zu Hause beklagt, und das beklagen wir auch vor dir\.
+
+Denn das allein missfällt uns an deiner Herrschaft\.“ Als er das hörte, legte der Mann, den seinesgleichen den sanftmütigsten Menschen und den größten Philosophen nannten, die Maske der Milde ab und enthüllte das Gesicht seiner Gottlosigkeit\. Er befahl, die beiden mit grausamer Härte zu foltern, und nahm ihnen das Leben in dieser Welt\. Oder vielmehr: Er befreite sie aus jener elenden Zeit und verhalf ihnen zu den Siegeskränzen\. Als Grund für die Strafe führte er nicht den Glauben an, für den sie getötet worden waren, sondern einen Ausfall beim Trinkgelage\. Er behauptete nämlich, er habe sie bestraft, weil sie den Kaiser beleidigt hätten\. Er ordnete an, das zu verbreiten, denn er gönnte den Kämpfern für die Wahrheit weder den Namen noch die Ehre von Märtyrern\. Der eine hieß Juventinus, der andere Maximinus\. Die Stadt Antiochien ehrte sie als Kämpfer für den Glauben und setzte sie in einem kostbaren Grab bei\. Bis heute werden sie jedes Jahr mit einem öffentlichen Festmahl geehrt\.
+
+## Bibelverweise
+
+[^bible-0624baff-f59f-4429-bce7-301254566a76]: Dan 3,32
+[^bible-22e22d11-3d60-416d-bc0d-f00ecd80e01c]: 1Kor 10,25
