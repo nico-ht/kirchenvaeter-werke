@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 6 – Kapitel 3: Aus Julians Schicksal zieht Jovian die Lehre, das kirchliche Leben wieder zu fördern und zu schützen
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-6#kapitel-5c54c100-afb9-49e8-7632-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nach Julian übernahm Jovian auf einhelligen Beschluss des Heeres die Kaiserherrschaft\. Als ihn die Truppen im Feindesland zum Kaiser ausriefen, lehnte er die Herrschaft mit der Begründung ab, er sei Christ\. Er nahm die kaiserlichen Insignien erst an, als die Soldaten den Grund für seine Weigerung erfuhren und ausriefen, auch sie seien Christen\. Julians Feldzug hatte eine gefährliche und verworrene Lage hinterlassen, und das Heer litt unter dem Mangel an Verpflegung\. Daher hielt Jovian ein Abkommen für unumgänglich und trat den Persern dabei einige Gebiete ab, die zuvor den Römern unterstanden hatten\. Die Erfahrung hatte ihn gelehrt, wie schwer die Untertanen unter Gottes Zorn gegen seinen Vorgänger gelitten hatten\. Darum schrieb er unverzüglich an die Statthalter der Provinzen, man solle sich ohne Furcht in den Kirchen versammeln und Gott mit Eifer dienen; die Untertanen sollten allein den Glauben der Christen in Ehren halten\.
+
+Er stellte auch die Abgabenbefreiungen für die Kirchen und den Klerus, für die Witwen und Jungfrauen wieder her, ebenso alles, was Konstantin und seine Söhne zur Förderung und zu Ehren der Religion gewährt oder gesetzlich verfügt hatten und was später unter Julian aufgehoben worden war\. An Sekundus, den damaligen Prätorianerpräfekten, richtete er außerdem ein allgemein geltendes Gesetz\. Danach sollte mit dem Tod bestraft werden, wer um die Hand einer geweihten Jungfrau zu werben versuchte oder sie auch nur mit unzüchtigem Blick ansah, erst recht, wer sie zu entführen versuchte\. Er erließ dieses Gesetz, weil unter Julians Herrschaft einige niederträchtige Männer solche Jungfrauen durch Zwang oder auch durch Überredung zum Nachgeben gebracht und geheiratet hatten\. So etwas geschieht gewöhnlich, wenn die Religion in Bedrängnis ist und die schändliche Begierde einem eingibt, man könne dergleichen gefahrlos wagen\.

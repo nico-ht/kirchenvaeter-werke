@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 6 – Kapitel 40: Valens gibt den Nizäatreuen die Kirchen nicht zurück und kommt bei Adrianopel um, wie Isaakios vorausgesagt hat
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-6#kapitel-02dc9d83-e9d2-409b-7657-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Valens Konstantinopel verließ, trat der Mönch Isaakios zu ihm, ein Mann, der nicht nur rechtschaffen war, sondern auch um Gottes willen Gefahren verachtete\. „Kaiser“, sagte er, „gib denen, die am rechten Glauben festhalten und die Überlieferung der in Nizäa Versammelten bewahren, die Kirchen zurück, die man ihnen genommen hat\. Dann wirst du den Krieg gewinnen\.“ Der Kaiser geriet in Zorn und befahl, Isaakios festzunehmen und in Fesseln zu halten, bis er selbst zurück sei und ihn für diese Dreistigkeit bestrafen könne\. Isaakios erwiderte: „Doch du wirst nicht zurückkehren, wenn du die Kirchen nicht zurückgibst\.“ Und so kam es\. Als Valens nämlich mit seinem Heer gegen die Goten auszog, wichen diese vor ihren Verfolgern zurück\. Der Kaiser aber zog weiter durch Thrakien und gelangte bis nach Adrianopel\. Als er in die Nähe der Barbaren kam, die an einem geschützten Ort lagerten, ließ er sich zu früh auf den Kampf ein, ohne sein Heer zuvor in der richtigen Ordnung und am richtigen Ort aufgestellt zu haben\.
+
+Seine Reiterei wurde auseinandergetrieben, sein Fußvolk in die Flucht geschlagen, und die Feinde setzten ihm nach\. Er stieg vom Pferd und schlüpfte mit einigen wenigen, die ihm auf der Flucht folgten, in ein kleines Haus oder einen Turm\. Dort blieb er unentdeckt\. Die Barbaren eilten ihm nach, um ihn zu fassen, stürmten aber an seinem Versteck vorbei, denn sie ahnten nicht, dass er sich dort verborgen hielt\. Als die meisten Barbaren schon vorüber waren und nur noch wenige folgten, schossen einige seiner Begleiter vom Dach aus Pfeile auf die Vorübergehenden\. Darauf schrien die Beschossenen: „Hier ist Valens\!“ Wer den Ruf in der Nähe hörte, ob weiter vorn oder weiter hinten, gab ihn laut an die Nächsten weiter\. So hörten ihn bald auch die weiter entfernten Feinde, und alle kamen rasch an derselben Stelle zusammen\. Sie umstellten das Haus, häuften ringsum eine gewaltige Menge Brennmaterial auf und steckten es in Brand\. Sogleich trieb der Wind, der gerade in diese Richtung wehte, die Flammen durch den ganzen Haufen\.
+
+Zugleich geriet auch das, was im Haus gelagert war, in Brand, und der Kaiser selbst verbrannte mit seinen Begleitern\. Er starb mit etwa fünfzig Jahren\. Dreizehn Jahre hatte er zusammen mit seinem Bruder regiert, danach noch drei\.

@@ -1,0 +1,48 @@
+# Kirchengeschichte, Buch 6
+
+Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-6) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Wie Julian sein Heer in Persien in Bedrängnis brachte und auf dem Rückzug von unbekannter Hand fiel](kapitel-001.md)
+- [Kapitel 2: Visionen, Weissagung und Heimsuchungen bezeugen Gottes Zorn über Julians Vorgehen gegen die Kirchen](kapitel-002.md)
+- [Kapitel 3: Aus Julians Schicksal zieht Jovian die Lehre, das kirchliche Leben wieder zu fördern und zu schützen](kapitel-003.md)
+- [Kapitel 4: Als der Glaubensstreit neu entbrennt, bekräftigt die Synode von Antiochien die Wesensgleichheit von Sohn und Vater](kapitel-004.md)
+- [Kapitel 5: Jovian weist die Anklagen gegen Athanasius zurück und verhilft dem Bekenntnis von Nizäa erneut zur Geltung](kapitel-005.md)
+- [Kapitel 6: Valentinian folgt auf Jovian und überlässt den Osten seinem Bruder Valens, der den arianischen Glauben erzwingen will](kapitel-006.md)
+- [Kapitel 7: Lampsakos bekräftigt die Wesensähnlichkeit von Sohn und Vater, doch Valens verbannt die Gesandten zugunsten des Eudoxius](kapitel-007.md)
+- [Kapitel 8: Nach dem Sieg über Prokopius erzwingt Valens Eleusius’ Zustimmung, doch dessen Gemeinde hält an ihm fest](kapitel-008.md)
+- [Kapitel 9: Dank Marcianus erhalten in Konstantinopel allein die Novatianer ihre Kirchen zurück](kapitel-009.md)
+- [Kapitel 10: Von Valens und Eudoxius verfolgt, suchen die Anhänger des Macedonius Kirchengemeinschaft mit Rom](kapitel-010.md)
+- [Kapitel 11: Die Gesandten bekennen sich vor Liberius zu Nizäa und verwerfen die damit unvereinbaren Beschlüsse von Rimini](kapitel-011.md)
+- [Kapitel 12: Valens verhindert die Synode von Tarsus und lässt Bischöfe vertreiben, doch Athanasius darf seine Kirche behalten](kapitel-012.md)
+- [Kapitel 13: Evagrius’ Weihe zum Gegenbischof in Konstantinopel löst Verfolgungen aus und ruft Valens auf den Plan](kapitel-013.md)
+- [Kapitel 14: Achtzig Geistliche bitten Valens um Schutz vor Verfolgung, doch er lässt sie unter dem Vorwand der Verbannung töten](kapitel-014.md)
+- [Kapitel 15: Basilius kehrt zurück und vereitelt durch die Versöhnung mit Eusebius die Übergabe der Kirchen an die Arianer](kapitel-015.md)
+- [Kapitel 16: Basilius bleibt trotz Todesdrohung standhaft, und nach dem Tod seines Sohnes lässt Valens von ihm ab](kapitel-016.md)
+- [Kapitel 17: Basilius und Gregor verteidigen die Lehre von Nizäa am Pontos und in Konstantinopel](kapitel-017.md)
+- [Kapitel 18: Wie der Mut einer Frau Modestus bewegt, bei Valens die versammelten Gläubigen von Edessa vor dem Tod zu bewahren](kapitel-018.md)
+- [Kapitel 19: Nach Athanasius’ Tod besetzt Lucius Alexandrias Kirchen und lässt mit kaiserlicher Vollmacht Nizäatreue vertreiben](kapitel-019.md)
+- [Kapitel 20: Lucius scheitert an der Standhaftigkeit der ägyptischen Mönche, deren Wunder den Glauben von Nizäa bezeugen](kapitel-020.md)
+- [Kapitel 21: Standhafte Bischöfe trotzen Valens’ Druck, während Valentinian die Kirchen im Westen unbehelligt lässt](kapitel-021.md)
+- [Kapitel 22: Roms Bekenntnis zur Wesensgleichheit in der Dreieinigkeit scheint den Streit um den Heiligen Geist zu beenden](kapitel-022.md)
+- [Kapitel 23: Die römische Synode schließt Auxentius aus und spricht Rimini gegen Nizäa jede bindende Kraft ab](kapitel-023.md)
+- [Kapitel 24: Ambrosius eint Mailands Kirche, während eine neue Passahregel die Novatianer entzweit](kapitel-024.md)
+- [Kapitel 25: Wie persönliche Kränkungen unter Klerikern zur Entstehung und Ausbreitung der Lehre des Apolinarios beitrugen](kapitel-025.md)
+- [Kapitel 26: Eunomios belebt Aëtios’ Lehre neu, doch wer die Taufneuerung einführte, bleibt umstritten](kapitel-026.md)
+- [Kapitel 27: Das Ansehen nizäatreuer Mönche hemmt die Ausbreitung der Lehren des Apolinarios und des Eunomios](kapitel-027.md)
+- [Kapitel 28: Wie Ägyptens Asketen durch strenge Lebensführung, Wundergaben und die Leitung ihrer Gemeinschaften hervorragen](kapitel-028.md)
+- [Kapitel 29: Ägyptens Mönche üben Selbstbeherrschung und dienen anderen durch Fürsorge und Gebet](kapitel-029.md)
+- [Kapitel 30: In der Sketis widersteht Ammonios der Bischofsweihe, und Evagrios findet nach einem göttlichen Traum zur Askese](kapitel-030.md)
+- [Kapitel 31: In Kellia suchen erfahrene Asketen die Stille, in Rhinokorura prägt die Askese das gemeinsame Leben der Kleriker](kapitel-031.md)
+- [Kapitel 32: Erfahrene Asketen fördern den Nachwuchs und mehren so das Ansehen der palästinischen Klöster](kapitel-032.md)
+- [Kapitel 33: In Syrien und im Perserland gewinnen Asketen an Zahl und wetteifern mit denen in Ägypten](kapitel-033.md)
+- [Kapitel 34: Das lange Leben der Asketen dient nach Ansicht des Autors der Ausbreitung des christlichen Glaubens](kapitel-034.md)
+- [Kapitel 35: Die Philosophen befragen voreilig das Orakel zur Thronfolge, Valens reagiert mit maßloser Grausamkeit](kapitel-035.md)
+- [Kapitel 36: Nach Valentinians Tod mahnt Themistios den verfolgenden Valens, kirchlichen Lehrstreit nicht zu verurteilen](kapitel-036.md)
+- [Kapitel 37: Warum die Goten nach ihrer Flucht ins Römerreich durch Fritigern und Ulfila der Lehre des Arius folgten](kapitel-037.md)
+- [Kapitel 38: Mavia knüpft den Frieden an Moses Bischofsweihe, und Asketen gewinnen Sarazenen für den christlichen Glauben](kapitel-038.md)
+- [Kapitel 39: Petrus erhält Alexandrias Kirchen zurück, während Konstantinopels Bürger Valens zum Feldzug drängen](kapitel-039.md)
+- [Kapitel 40: Valens gibt den Nizäatreuen die Kirchen nicht zurück und kommt bei Adrianopel um, wie Isaakios vorausgesagt hat](kapitel-040.md)

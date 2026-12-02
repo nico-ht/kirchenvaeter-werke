@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 6 – Kapitel 19: Nach Athanasius’ Tod besetzt Lucius Alexandrias Kirchen und lässt mit kaiserlicher Vollmacht Nizäatreue vertreiben
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-6#kapitel-659580c9-cff2-4e89-7642-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Um diese Zeit starb Athanasius, der die Kirche von Alexandria rund sechsundvierzig Jahre lang als Bischof geleitet hatte\. Die Anhänger der Lehre des Arius meldeten seinen Tod umgehend, und bald darauf traf Euzoius ein, der in Antiochien die arianische Sekte anführte\. Mit ihm kam Magnus, der Verwalter der Schatzkammern, den der Kaiser entsandt hatte\. Sie nahmen Petrus, dem Athanasius das Bischofsamt anvertraut hatte, fest und warfen ihn ins Gefängnis; die Kirche von Alexandria übergaben sie Lucius\. Von da an erging es den Christen in Ägypten schlimmer als anderswo: Ein Unglück nach dem anderen setzte den Gläubigen der katholischen Kirche zu\. Denn kaum war Lucius in Alexandria eingetroffen, da versuchte er schon, die Kirchen in seine Gewalt zu bringen\. Als sich die Menge widersetzte, nahm man das zum Anlass, die Kleriker und die geweihten Jungfrauen des Aufruhrs zu bezichtigen\.
+
+Es war, als hätten Feinde die Stadt überfallen: Die einen flohen, die anderen wurden verfolgt, gefasst und in Haft gehalten\. Man führte sie aus dem Gefängnis und bestrafte sie: Die einen wurden mit Folterkrallen und Rindslederpeitschen gequält, die anderen mit brennenden Fackeln versengt\. Es war erstaunlich, wenn jemand diese Strafen überlebte\. Als beneidenswert galt dagegen, wer starb, bevor er sie erleiden musste, oder zur Verbannung verurteilt wurde\. So ging es dort zu\. Bischof Petrus aber entkam aus dem Gefängnis, fand ein Schiff und segelte zum Bischof von Rom, mit dem ihn derselbe Glaube verband\. Die Anhänger des Arius brachten die Kirchen in ihre Gewalt, obwohl sie nicht zahlreich waren\. Zur selben Zeit erging auch ein kaiserlicher Erlass\. Von denen, die den Glauben der in Nizäa Versammelten teilten, wurden alle, deren Ausweisung Lucius anordnete, aus Alexandria und aus Ägypten selbst vertrieben\. So lautete nämlich die Weisung an den Statthalter\. Nun war erreicht, worauf Euzoius hingearbeitet hatte, und er kehrte nach Antiochien zurück\.
