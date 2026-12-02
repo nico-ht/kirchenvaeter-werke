@@ -1,0 +1,20 @@
+# Auslegung zu Hiob, Buch 9 – Kapitel 11: Die Wogen der Verfolgung brechen an den Wundern und der Demut derer, die Gott erwählt hat
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-9#kapitel-d37b9245-9727-4f04-0dd8-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und er schreitet über die Wogen des Meeres\.[^bible-b62f6819-44c5-4b13-9fee-aecde1389dd5]“
+
+Was ist denn mit dem Meer anderes gemeint als die Bitterkeit dieser Welt, die sich im Töten der Guten austobt? Von diesem Meer spricht auch der Psalmist: „Er sammelt die Wasser des Meeres wie in einem Schlauch\.[^bible-07afce9a-30c4-4a0f-8bd8-862337d9a9f3]“ Denn der Herr sammelt die Wasser des Meeres wie in einem Schlauch[^bible-07afce9a-30c4-4a0f-8bd8-862337d9a9f3], wenn er in wunderbarer Weise alles lenkt und die Drohungen der fleischlich Gesinnten zügelt, die in deren eigenen Herzen eingeschlossen sind\. So schreitet der Herr über die Wogen des Meeres[^bible-b62f6819-44c5-4b13-9fee-aecde1389dd5]: Wenn sich die Stürme der Verfolgung erheben, brechen sie am Staunen über seine Wunder\. Denn indem er den aufschäumenden Wahn der Menschen besänftigt, tritt er gleichsam auf hoch aufgetürmte Wellen\. Als nämlich die Heiden sahen, dass die Predigt von einer neuen Lebensweise ihre Sitten zerstörte, als die Reichen dieser Welt sahen, dass die Taten der Armen ihrem Hochmut zuwiderliefen, und als die Weisen dieser Welt bedachten, dass die Worte der Ungelehrten ihnen widersprachen, da schwollen sie sogleich zu einem Sturm der Verfolgung an\. Doch wer sich, vom Widerspruch dieser Worte aufgebracht, in die Stürme der Verfolgung stürzt, wird, wie gesagt, durch das Staunen über die Zeichen besänftigt\. Also tat der Herr auf diesen Wogen so viele Schritte, wie es hochmütige Verfolger gab, denen er Wunder zeigte\. Darum heißt es wiederum treffend beim Psalmisten: „Wunderbar türmt sich das Meer auf, wunderbar ist der Herr in der Höhe\.[^bible-495e5094-96ed-4001-8f2f-4fde4425e0cb]“ Denn auf wunderbare Weise erhob sich die Welt in den Wogen der Verfolgung gegen das Leben der Erwählten\. Doch der Schöpfer der himmlischen Welt warf diese Wogen auf noch wunderbarere Weise nieder, indem er den Predigern mehr Kraft verlieh\. Denn er zeigte, dass seine Diener durch Wunder mehr vermochten als die irdischen Machthaber, so sehr diese sich auch in ihrem Zorn aufgebläht hatten\. Auch durch Jeremia bringt der Herr das treffend zum Ausdruck, indem er das Äußere schildert und das Innere zu erkennen gibt: „Ich habe dem Meer den Sand als Grenze gesetzt, als ewige Anordnung, die es nicht übertreten wird\. Seine Wogen werden in Bewegung geraten und nichts ausrichten; sie werden anschwellen und die Grenze nicht überschreiten\.[^bible-5a1245e8-0d72-4304-b605-dc4e325c981b]“ Denn der Herr hat dem Meer den Sand als Grenze gesetzt[^bible-5a1245e8-0d72-4304-b605-dc4e325c981b], weil er die Geringen und die Armen erwählt hat, um die Herrlichkeit der Welt zu brechen[^bible-3de6c658-2db7-45f0-8dec-a5fa10402b1e]\. Die Wogen dieses Meeres schwellen ja an[^bible-5a1245e8-0d72-4304-b605-dc4e325c981b], wenn sich die Mächte dieser Welt zur Verfolgung erheben\. Doch sie können den Sand nicht überschreiten[^bible-5a1245e8-0d72-4304-b605-dc4e325c981b], denn sie brechen an den Wundern und an der Demut der Verachteten\. Doch während das Meer wütet und sich in den Wogen seines Wahns auftürmt, wird es dennoch niedergetreten, indem sich die innere Kraft offenbart\. Darum schreitet die heilige Kirche voran und wächst im Lauf der Zeit zur festen Gestalt ihrer Ordnung heran\. Daher folgt gleich darauf treffend:
+
+## Bibelverweise
+
+[^bible-07afce9a-30c4-4a0f-8bd8-862337d9a9f3]: Ps 32,7
+[^bible-3de6c658-2db7-45f0-8dec-a5fa10402b1e]: 1Kor 1,27–1Kor 1,29
+[^bible-495e5094-96ed-4001-8f2f-4fde4425e0cb]: Ps 92,4
+[^bible-5a1245e8-0d72-4304-b605-dc4e325c981b]: Jer 5,22
+[^bible-b62f6819-44c5-4b13-9fee-aecde1389dd5]: Hi 9,8

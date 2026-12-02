@@ -1,0 +1,18 @@
+# Auslegung zu Hiob, Buch 9 – Kapitel 54: Auch vergebene Sünde bleibt nicht ungestraft: Der Mensch büßt sie in der Reue oder Gott ahndet sie durch Leid
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-9#kapitel-60af773c-4b8f-4df7-0e03-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch was er darauf folgen lässt, versetzt das Herz in tiefe Unruhe: „Im Wissen, dass du den, der sich verfehlt, nicht verschonen würdest\.[^bible-86a1b2eb-fbdd-4766-9af2-6028d9635891]“ Denn wenn der, der sich verfehlt, nicht verschont wird[^bible-86a1b2eb-fbdd-4766-9af2-6028d9635891], wer wird dann dem ewigen Tod entrissen, da doch niemand frei von Verfehlung ist? Oder verschont er den, der bereut, nicht aber den, der sich verfehlt?[^bible-86a1b2eb-fbdd-4766-9af2-6028d9635891] Denn wenn wir unsere Verfehlungen beweinen, gehören wir nicht mehr zu denen, die sich verfehlen\. Wie kommt es aber, dass der Erlöser Petrus ansieht, als dieser ihn verleugnet, und der Blick dessen, den er verleugnet hat, ihn zu Tränen bewegt[^bible-03331bf8-6b34-45c9-b0e9-8a7e03b61e07]? Und wie kommt es, dass Paulus, als er den Namen des Erlösers auf Erden auszulöschen suchte, dessen Worte vom Himmel her hören durfte[^bible-f209d776-5145-4997-9f8f-6d2a82903223]? Und doch wurde bei beiden die Schuld bestraft\. Denn von Petrus steht geschrieben, wie das Evangelium bezeugt: „Petrus erinnerte sich an das Wort Jesu, ging hinaus und weinte bitterlich\.[^bible-03331bf8-6b34-45c9-b0e9-8a7e03b61e07]“ Und über Paulus sagt dieselbe Wahrheit, die ihn gerufen hat: „Ich werde ihm zeigen, wie viel er für meinen Namen leiden muss\.[^bible-d376541c-26f9-46e2-b14e-d115006581f9]“ Der Herr verschont also den, der sich verfehlt, keineswegs[^bible-86a1b2eb-fbdd-4766-9af2-6028d9635891], denn er lässt keine Verfehlung ungestraft\. Entweder bestraft der Mensch in seiner Reue die Verfehlung an sich selbst, oder Gott ahndet sie und trifft dabei auch den Menschen\. Die Sünde wird also keineswegs verschont, denn sie wird nie ohne Strafe vergeben\. So durfte David nach seinem Bekenntnis hören: „Der Herr hat deine Sünde weggenommen\.[^bible-f694bbd6-54e3-4b4c-a466-2a9356a138d2]“ Und doch wurde er danach von vielen Qualen heimgesucht und war auf der Flucht\. So trug er die Last der Schuld ab, die er durch seine Tat auf sich geladen hatte\. So werden auch wir durch das Wasser des Heils von der Schuld des ersten Stammvaters befreit\. Doch auch nach dieser Befreiung sterben wir noch den leiblichen Tod und tragen damit die Last eben dieser Schuld ab\. Zu Recht heißt es also: „Im Wissen, dass du den, der sich verfehlt, nicht verschonen würdest\.“ Denn auch wenn er unsere Verfehlungen vergibt, schneidet er sie weg, sei es durch uns, sei es durch sich selbst\. Er sucht nämlich seinen Erwählten durch zeitliches Leid die Flecken des Unrechts abzuwischen, die er nicht für immer an ihnen sehen will\. Doch wenn der Geist sich über Gebühr fürchtet, wenn ihn Angst erschüttert und düstere Befürchtungen ihn bedrängen, wird ihm oft das Leben leid: Er zweifelt, ob er überhaupt durch Mühen zum Leben gelangen kann\. Darum heißt es gleich darauf:
+
+## Bibelverweise
+
+[^bible-03331bf8-6b34-45c9-b0e9-8a7e03b61e07]: Lk 22,61–Lk 22,62
+[^bible-86a1b2eb-fbdd-4766-9af2-6028d9635891]: Hi 9,28
+[^bible-d376541c-26f9-46e2-b14e-d115006581f9]: Apg 9,16
+[^bible-f209d776-5145-4997-9f8f-6d2a82903223]: Apg 9,1–Apg 9,5
+[^bible-f694bbd6-54e3-4b4c-a466-2a9356a138d2]: 2Sam 12,13
