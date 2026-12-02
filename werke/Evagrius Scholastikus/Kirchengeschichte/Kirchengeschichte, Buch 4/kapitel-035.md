@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 4 – Kapitel 35: Gott bezeugt Thomas’ Heiligkeit im Grab; die Überführung seines Leichnams beendet die Seuche in Antiochien
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/kirchengeschichte-buch-4#kapitel-8b83e80d-990c-4cf1-fcb2-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu jener Zeit lebte auch Thomas, der in Koilesyrien dieselbe Lebensweise pflegte\. Er kam nach Antiochien, um die jährliche Zuwendung entgegenzunehmen, die aus den Einkünften der dortigen Kirche für den Unterhalt seines Klosters bestimmt war\. Bei diesem Besuch schlug ihm Anastasius, der Verwalter der Kirche, mit der Hand auf den Kopf, weil Thomas ihn immer wieder behelligte\. Als sich die Umstehenden darüber empörten, sagte Thomas, weder werde er selbst das Geld noch einmal entgegennehmen, noch werde Anastasius es auszahlen\. Beides trat ein: Anastasius starb einen Tag später, und Thomas ging auf der Rückreise im Krankenhaus der Vorstadt Daphne in das unvergängliche Leben ein\. Man bestattete seinen Leichnam in dem Grab, das für Fremde bestimmt war\. Doch nachdem dort zwei weitere Tote beigesetzt worden waren, fand man seinen Leichnam über ihnen\. Gott hatte dieses außergewöhnliche Wunder gewirkt und damit noch nach Thomas’ Tod für ihn Zeugnis abgelegt: Die beiden anderen Leichname waren nämlich weit fortgeschleudert worden\. Voller Bewunderung für den Heiligen berichtet man Ephraemius davon\. Daraufhin wird sein heiliger Leib mit einer öffentlichen Feier und einer Prozession nach Antiochien überführt, und man erweist ihm die Ehre, ihn auf dem Friedhof beizusetzen\. Denn die Überführung seines Leibes hat der Seuche ein Ende gesetzt, die damals die Stadt heimsuchte\. Das jährliche Fest zu seinen Ehren feiern die Nachkommen der Antiochener bis in unsere Zeit mit großer Pracht\. Doch nun will ich zu meinem Thema zurückkehren\.

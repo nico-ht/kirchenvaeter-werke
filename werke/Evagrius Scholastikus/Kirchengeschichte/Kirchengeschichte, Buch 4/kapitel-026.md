@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 4 – Kapitel 26: Ein Feuer, das nichts verzehrt, kündigt bei der Zeigung des Kreuzes Apameias Bewahrung an
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/kirchengeschichte-buch-4#kapitel-be62fd3f-f020-4ef6-fca9-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nun, da ich in meiner Erzählung an diesem Punkt angelangt bin, will ich von einem Wunder berichten, das sich in Apameia ereignete und in dieser Geschichte einen Platz verdient\. Als die Söhne der Apameer erfuhren, dass Antiochien niedergebrannt war, baten sie den bereits erwähnten Thomas inständig, von der geltenden Regel abzuweichen und das rettende und lebenspendende Holz des Kreuzes hervorzuholen und zu zeigen\. Sie wollten zum letzten Mal das einzige Heil des Menschen sehen und küssen und für den Übergang in ein anderes Leben vorsorgen: Das kostbare Kreuz sollte sie zu einem besseren Los hinübertragen\. Thomas erfüllt ihre Bitte: Er holt das lebenspendende Holz hervor und gibt die Tage bekannt, die für seine Zeigung festgesetzt sind, damit alle Menschen aus der Umgebung zusammenkommen und an dem Heil teilhaben können, das von ihm ausgeht\. So kamen auch meine Eltern mit den anderen zum Kreuz, und ich, damals noch ein Schuljunge, begleitete sie\. Als wir also darum baten, das kostbare Kreuz verehren und küssen zu dürfen, hob Thomas beide Hände und zeigte das Holz, das den alten Fluch getilgt hatte\. Dabei machte er einen vollständigen Rundgang durch das Heiligtum, wie es an den gewöhnlichen Tagen der Verehrung üblich war\. Wo Thomas auch hinging, folgte ihm ein mächtiges Feuer, das loderte, aber nichts verzehrte[^bible-b287924d-47d0-45e1-8920-7e10c36dd974]\. So schien der ganze Bereich, in dem er jeweils stand und das kostbare Kreuz zeigte, in Flammen zu stehen\. Das geschah nicht nur ein\- oder zweimal, sondern immer wieder, während der Priester seine Runde machte und die versammelten Menschen ihn inständig darum baten\. Darin kündigte sich die Bewahrung an, die den Apameern zuteilwurde\. Deshalb hängte man am Dach des Heiligtums ein Bild auf, das den Vorgang auch denen vor Augen führte, die nichts davon wussten\. Es blieb erhalten, bis Adaarmanes und die Perser einfielen\. Als damals die ganze Stadt in Flammen aufging, verbrannte das Bild zusammen mit der heiligen Kirche\. So trug sich das zu\. Chosrau aber handelte auf seinem Rückzug den Abmachungen geradewegs zuwider, denn auch diesmal hatte man sich auf Bedingungen geeinigt\. Das entsprach seiner rastlosen und wankelmütigen Art, war aber eines vernünftigen Menschen völlig unwürdig, erst recht eines Königs, der erklärte, Verträge zu achten\.
+
+## Bibelverweise
+
+[^bible-b287924d-47d0-45e1-8920-7e10c36dd974]: Ex 3,2
