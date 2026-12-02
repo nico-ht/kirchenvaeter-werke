@@ -1,0 +1,46 @@
+# Kirchengeschichte, Buch 2 – Kapitel 24: Jakobus der Gerechte wird getötet, weil er sich vor dem Volk zu Christus bekennt, statt ihn zu verleugnen
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-f8399032-ca51-4741-a09f-08dd0631e784).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nachdem Paulus aufgrund seines Appells an Cäsar von Festus nach Rom geschickt worden war, wandten sich die Juden, die in der Hoffnung gescheitert waren, ihn durch die Fallen, die sie ihm gelegt hatten, zu fangen, gegen Jakobus, den Bruder des Herrn\. Ihm war von den Aposteln der bischöfliche Sitz in Jerusalem anvertraut worden\. Gegen ihn wurden folgende gewagte Maßnahmen ergriffen\.
+
+Sie führten ihn in ihre Mitte und forderten ihn auf, vor dem ganzen Volk den Glauben an Christus abzulehnen\. Doch entgegen der Meinung aller sprach er mit lauter Stimme und größerer Kühnheit, als sie erwartet hatten, vor der gesamten Menge und bekannte, dass unser Retter und Herr Jesus der Sohn Gottes ist\. Sie konnten das Zeugnis des Mannes, der wegen seiner hervorragenden asketischen Tugend und Frömmigkeit von allen als der gerechteste Mensch angesehen wurde, nicht länger ertragen und töteten ihn\. Die vorherrschende Anarchie, die durch den Tod von Festus in Judäa verursacht wurde, bot Gelegenheit zu diesem gewaltsamen Akt, da die Provinz ohne Gouverneur und Oberhaupt war\.
+
+Die Art und Weise von Jakobus' Tod wurde bereits durch die oben zitierten Worte von Clemens angedeutet, der berichtet, dass er von der Spitze des Tempels gestürzt und mit einem Stock zu Tode geschlagen wurde\. Hegesippus, der unmittelbar nach den Aposteln lebte, gibt im fünften Buch seiner Memoiren die genaueste Darstellung\. Er schreibt Folgendes: "Jakobus, der Bruder des Herrn, übernahm gemeinsam mit den Aposteln die Leitung der Kirche\. Von der Zeit unseres Retters bis heute wird er von allen 'der Gerechte' genannt; denn es gab viele, die den Namen Jakobus trugen\.
+
+Er war von seiner Mutterleib an heilig; er trank keinen Wein und kein starkes Getränk, noch aß er Fleisch\. Kein Rasiermesser kam auf sein Haupt; er salbte sich nicht mit Öl und benutzte kein Bad\.
+
+Ihm allein war es erlaubt, in den heiligen Ort einzutreten; denn er trug keine wollenen, sondern leinene Gewänder\. Er pflegte allein in den Tempel zu gehen und wurde häufig auf seinen Knien gefunden, während er um Vergebung für das Volk bat, sodass seine Knie hart wurden wie die eines Kamels, weil er sie ständig in seinem Gottesdienst beugte und um Vergebung für das Volk bat\.
+
+Wegen seiner überaus großen Gerechtigkeit wurde er 'der Gerechte' genannt und 'Oblias', was im Griechischen 'Bollwerk des Volkes' und 'Gerechtigkeit' bedeutet, gemäß dem, was die Propheten über ihn verkünden\.
+
+Nun fragten ihn einige der sieben Sekten, die unter dem Volk existierten und die ich in den Memoiren erwähnt habe: 'Was ist das Tor Jesu?' Und er antwortete, dass er der Retter sei\.
+
+Aufgrund dieser Worte glaubten einige, dass Jesus der Christus sei\. Doch die oben genannten Sekten glaubten weder an eine Auferstehung noch daran, dass jemand kommen würde, um jedem nach seinen Werken zu geben\. Aber so viele, wie glaubten, taten dies wegen Jakobus\.
+
+Als daher viele sogar von den Herrschern glaubten, gab es einen Aufruhr unter den Juden, Schriftgelehrten und Pharisäern, die sagten, dass die Gefahr bestehe, dass das ganze Volk Jesus als den Christus suchen würde\. Daher kamen sie in einer Gruppe zu Jakobus und sagten: 'Wir bitten dich, halte das Volk zurück; denn sie sind in Bezug auf Jesus, als ob er der Christus wäre, in die Irre gegangen\. Wir bitten dich, über Jesus alle zu überzeugen, die zum Passahfest gekommen sind; denn wir alle haben Vertrauen zu dir\. Denn wir bezeugen, wie auch das ganze Volk, dass du gerecht bist und keine Personen ansiehst\. Überzeuge daher die Menge, dass sie sich nicht über Jesus irreführen lassen\. Denn das ganze Volk und auch wir haben Vertrauen zu dir\. Stehe daher auf die Spitze des Tempels, damit du von dieser hohen Position klar gesehen wirst und deine Worte von allen gehört werden können\. Denn alle Stämme, auch die Heiden, sind wegen des Passahfestes zusammengekommen\.'
+
+Die genannten Schriftgelehrten und Pharisäer setzten Jakobus also auf die Spitze des Tempels und riefen ihm zu: 'Du Gerechter, in den wir alle Vertrauen haben sollten, da das Volk sich nach Jesus, dem Gekreuzigten, irreführt, erkläre uns, was das Tor Jesu ist\.'
+
+Und er antwortete mit lauter Stimme: 'Warum fragt ihr mich nach Jesus, dem Sohn des Menschen? Er selbst sitzt im Himmel zur Rechten der großen Macht und wird auf den Wolken des Himmels kommen\.'
+
+Und als viele voll überzeugt waren und sich über das Zeugnis Jakobus' freuten und riefen: 'Hosanna dem Sohn Davids', sagten dieselben Schriftgelehrten und Pharisäer wieder zueinander: 'Wir haben schlecht gehandelt, indem wir ein solches Zeugnis für Jesus gegeben haben\. Lasst uns also hinaufgehen und ihn hinunterwerfen, damit sie Angst haben, ihm zu glauben\.'
+
+Und sie riefen: 'Oh\! Oh\! Der Gerechte ist auch im Irrtum\.' Und sie erfüllten die Schrift, die in Jesaja geschrieben steht: „Lasst uns den Gerechten wegnehmen, denn er ist uns lästig; darum werden sie die Früchte ihrer Taten essen\.“
+
+So gingen sie hinauf und warfen den Gerechten hinunter und sagten zueinander: 'Lasst uns Jakobus den Gerechten steinigen\.' Und sie begannen, ihn zu steinigen, denn er wurde durch den Fall nicht getötet; aber er wandte sich um, kniete nieder und sagte: 'Ich bitte dich, Herr Gott, unser Vater, vergib ihnen, denn sie wissen nicht, was sie tun\.' Und während sie ihn so steinigten, rief einer der Priester der Söhne Rechabs, des Sohnes der Rechabiter, die von dem Propheten Jeremia erwähnt werden, und sagte: 'Hört auf\! Was tut ihr? Der Gerechte betet für euch\.' Und einer von ihnen, der ein Wäscher war, nahm den Stock, mit dem er die Kleider bearbeitete, und schlug den Gerechten auf den Kopf\. So erlitt er den Märtyrertod\. Und sie begruben ihn an Ort und Stelle, beim Tempel, und sein Denkmal steht noch immer beim Tempel\. Er wurde ein wahrer Zeuge, sowohl für Juden als auch für Griechen, dass Jesus der Christus ist\. Und sofort belagerte Vespasian sie\." Diese Dinge werden ausführlich von Hegesippus berichtet, der mit Clemens übereinstimmt\. Jakobus war ein so bewundernswerter Mann und so berühmt für seine Gerechtigkeit, dass selbst die vernünftigsten Juden der Meinung waren, dies sei der Grund für die Belagerung Jerusalems, die ihnen unmittelbar nach seinem Märtyrertod widerfuhr, und zwar aus keinem anderen Grund als ihrem gewagten Akt gegen ihn\.
+
+Josephus hat in seinen Schriften nicht gezögert, dies zu bezeugen, wo er sagt: „Diese Dinge geschahen den Juden, um Jakobus den Gerechten zu rächen, der ein Bruder Jesu ist, der Christus genannt wird\. Denn die Juden töteten ihn, obwohl er ein sehr gerechter Mann war\.“
+
+Der gleiche Schriftsteller verzeichnet seinen Tod auch im zwanzigsten Buch seiner Antiquitäten mit folgenden Worten: „Als der Kaiser von dem Tod Festus erfuhr, sandte er Albinus als Prokurator nach Judäa\. Der jüngere Ananus, der, wie wir bereits gesagt haben, das hohe Priestertum erlangt hatte, war von einem äußerst kühnen und rücksichtslosen Wesen\. Er gehörte zudem zu der Sekte der Sadduzäer, die, wie wir bereits gezeigt haben, die grausamsten von allen Juden in der Vollstreckung des Urteils sind\.
+
+Ananus, der also von diesem Charakter war und annahm, dass er aufgrund des Todes Festus' eine günstige Gelegenheit hatte, da Albinus noch unterwegs war, versammelte das Sanhedrin und brachte den Bruder Jesu, des sogenannten Christus, mit Namen Jakobus, zusammen mit einigen anderen vor sie und beschuldigte sie, das Gesetz verletzt zu haben, und verurteilte sie zum Steinigen\.
+
+Diejenigen in der Stadt, die am moderatesten und im Gesetz am versiertesten schienen, waren darüber sehr verärgert und sandten heimlich an den König, um ihn zu bitten, Ananus anzuweisen, solche Verfahren einzustellen\. Denn er hatte nicht einmal beim ersten Mal richtig gehandelt\. Und einige von ihnen gingen auch, um Albinus zu treffen, der von Alexandria reiste, und erinnerten ihn daran, dass es Ananus nicht erlaubt war, das Sanhedrin ohne sein Wissen einzuberufen\.
+
+Albinus, der durch ihre Darstellungen überzeugt wurde, schrieb aus Zorn an Ananus und drohte ihm mit Strafe\. Und der König Agrippa entsetzte ihn daraufhin von dem hohen Priestertum, das er drei Monate lang innegehabt hatte, und ernannte Jesus, den Sohn des Damnæus\." Diese Dinge werden in Bezug auf Jakobus aufgezeichnet, von dem gesagt wird, dass er der Verfasser des ersten der sogenannten katholischen Briefe ist\. Es ist jedoch zu beachten, dass dies umstritten ist; zumindest haben nicht viele der Alten davon berichtet, ebenso wie von dem Brief, der den Namen Judas trägt, der ebenfalls einer der sieben sogenannten katholischen Briefe ist\. Dennoch wissen wir, dass auch diese, zusammen mit den anderen, in sehr vielen Kirchen öffentlich gelesen wurden\.

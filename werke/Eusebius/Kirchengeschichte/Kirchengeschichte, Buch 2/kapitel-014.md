@@ -1,0 +1,20 @@
+# Kirchengeschichte, Buch 2 – Kapitel 14: Der Autor sieht in Simon den Ursprung aller Häresien: Seine Anhänger tarnen Götzenkult als christliche Lebensweise
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-cfcc04a1-29f9-4eea-a095-08dd0631e784).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Glaube an unseren Retter und Herrn Jesus Christus hat sich nun unter allen Menschen verbreitet\. Der Feind des Heils der Menschen schmiedete daraufhin einen Plan, um sich die kaiserliche Stadt zu eigen zu machen\. Er führte den zuvor erwähnten Simon dorthin, unterstützte ihn in seinen betrügerischen Künsten, verführte viele der Einwohner Roms und brachte sie so in seine Gewalt\.
+
+Dies wird von Justin, einem unserer angesehenen Schriftsteller, der nicht lange nach der Zeit der Apostel lebte, bezeugt\. Über ihn werde ich an geeigneter Stelle sprechen\. Nimm und lies das Werk dieses Mannes, der in der ersten Apologie, die er im Namen unserer Religion an Antoninus richtete, Folgendes schreibt: "Nach der Himmelfahrt des Herrn in den Himmel traten die Dämonen mit bestimmten Männern auf, die behaupteten, Götter zu sein\. Diese wurden nicht nur von euch ungestraft gelassen, sondern sogar mit Ehren bedacht\. Einer von ihnen war Simon, ein Samariter aus dem Dorf Gitto, der zur Zeit von Claudius Cäsar in eurer kaiserlichen Stadt einige mächtige Zaubertricks vollbrachte, die durch die Kunst der in ihm wirkenden Dämonen geschahen\. Er wurde als Gott angesehen und von euch mit einer Statue geehrt, die im Fluss Tiber zwischen den beiden Brücken errichtet wurde und die Inschrift in lateinischer Sprache trug: Simoni Deo Sancto, das heißt: Dem heiligen Gott Simon\.
+
+Fast alle Samariter und sogar einige aus anderen Völkern bekennen und verehren ihn als den ersten Gott\. Zu dieser Zeit ging eine gewisse Helena mit ihm umher, die früher eine Prostituierte in Tyrus in Phönizien gewesen war; sie nennen sie die erste Idee, die von ihm ausging\." Justin berichtet von diesen Dingen, und auch Irenäus stimmt ihm im ersten Buch seines Werkes „Gegen die Häresien“ zu, wo er von dem Mann und seiner entweihten und unreinen Lehre berichtet\. Es wäre überflüssig, seinen Bericht hier zu zitieren, denn diejenigen, die den Ursprung und das Leben sowie die falschen Lehren jedes der Häretiker, die ihm gefolgt sind, sowie die von ihnen praktizierten Bräuche kennenlernen möchten, können diese ausführlich im oben genannten Werk von Irenäus nachlesen\.
+
+Wir haben verstanden, dass Simon der Urheber aller Häresie war\. Von seiner Zeit bis heute haben diejenigen, die seiner Häresie gefolgt sind, die nüchterne Philosophie der Christen vorgetäuscht, die wegen ihrer Reinheit des Lebens weithin gepriesen wird\. Dennoch haben sie erneut die Aberglauben der Götzen angenommen, von denen sie zu glauben schienen, sie hätten sie verworfen; sie fallen vor Gemälden und Bildnissen Simons selbst und der oben erwähnten Helena nieder, die mit ihm war, und wagen es, sie mit Weihrauch, Opfern und Trankopfern zu verehren\.
+
+Die Dinge, die sie jedoch geheim halten, über die sie sagen, dass man beim ersten Hören erstaunt wäre und, um eine der in ihren Kreisen gängigen Formulierungen zu verwenden, verwirrt wäre, sind in Wahrheit voller erstaunlicher Dinge, Wahnsinn und Torheit\. Sie sind von solcher Art, dass es nicht nur unmöglich ist, sie schriftlich festzuhalten, sondern dass es für anständige Menschen sogar unmöglich ist, sie mit den Lippen auszusprechen, wegen ihrer übermäßigen Schändlichkeit und Unzucht\.
+
+Denn alles, was man sich vorstellen kann, das niederträchtiger ist als das niederträchtigste – all das hat diese abscheuliche Sekte übertroffen, die aus jenen besteht, die sich über diese elenden Frauen lustig machen, die buchstäblich mit allen Arten von Lastern überwältigt sind\.
