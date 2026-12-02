@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 6 – Kapitel 3: Philippikos siegt über die Perser und strafft die Disziplin, doch Unwissen und Parteilichkeit entstellen den Bericht
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/kirchengeschichte-buch-6#kapitel-2b2e8631-38eb-47dd-fcd3-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Maurikios entsandte als Befehlshaber der Truppen des Ostens zunächst Johannes, einen Skythen\. Dieser erlitt einige Rückschläge und hatte zwischendurch auch Erfolge, erreichte aber nichts Erwähnenswertes\. Danach entsandte Maurikios Philippikos, der mit ihm verschwägert war, weil er eine der beiden Schwestern des Kaisers geheiratet hatte\. Philippikos überschritt die Grenze, verwüstete alles auf seinem Weg, machte reiche Beute und tötete viele Adlige aus Nisibis und den anderen Städten diesseits des Tigris\. Er lieferte den Persern auch eine Schlacht und nahm nach schwerem Kampf, in dem auf der Gegenseite viele angesehene Männer fielen, zahlreiche Gefangene\. Eine Truppenabteilung, die sich auf eine Anhöhe zurückgezogen hatte und ganz in seiner Gewalt war, ließ er gegen das Versprechen unversehrt abziehen, sie würden ihren Herrscher drängen, unverzüglich Friedensvorschläge zu unterbreiten\. Während seiner Zeit als Befehlshaber setzte Philippikos noch weitere Maßnahmen durch: Er nahm seinen Truppen das Überflüssige und alles, was dem Luxus Vorschub leistete, und brachte sie dazu, Disziplin zu halten und sich unterzuordnen\. Wie diese Vorgänge darzustellen sind, müssen die Geschichtsschreiber von einst und heute bestimmen, je nachdem, was sie vom Hörensagen wussten oder wissen oder wie sie die Dinge damals beurteilten oder heute beurteilen\. Ihr Bericht aber stolpert und hinkt aus Unwissenheit, wird durch Parteilichkeit gekünstelt oder von Abneigung geblendet und verfehlt so sein Ziel, die Wahrheit\.
