@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 5 – Kapitel 11: Maximus lässt Gratian durch eine List töten, worauf Justina von der Verbannung des Ambrosius ablässt
+
+Autor: Sokrates Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sokrates-scholastikus/kirchengeschichte-buch-5#kapitel-e3e87c1b-12a3-46ca-7462-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Über den Tyrannen Maximus: Wie er Gratian durch eine List tötete und wie damals Justina, die Mutter des jungen Valentinian, aus Furcht vor Maximus wider Willen von ihrem Vorhaben gegen Ambrosius, den Bischof von Mailand, abließ\. Während in Konstantinopel die Synoden tagten, geschah im Westen Folgendes\. Von Britannien aus erhob sich Maximus gegen die römische Herrschaft und griff Gratian an, dem der Krieg gegen die Alamannen zu schaffen machte\. In Italien führte der ehemalige Konsul Probus, der damals Prätorianerpräfekt war, die Regierungsgeschäfte, da Valentinian noch sehr jung war\. Justina, die Mutter Kaiser Valentinians, hing der Lehre der Arianer an\. Solange ihr Mann lebte, konnte sie denen, die sich zur Wesensgleichheit bekannten, nichts anhaben\. Da ihr Sohn aber noch sehr jung war, begab sie sich nach Mailand\. Dort ging sie gegen Bischof Ambrosius vor und löste heftige Unruhen aus, indem sie befahl, ihn in die Verbannung zu schicken\.
+
+Das Volk aber widersetzte sich, denn es hing über alle Maßen an Ambrosius\. Noch während es sich denen entgegenstellte, die ihn in die Verbannung schleppen wollten, traf die Nachricht ein, Gratian sei durch eine List des Tyrannen Maximus getötet worden\. Andragathius, der Feldherr des Maximus, hatte sich nämlich in einer Sänfte versteckt, die wie ein Bett aussah und von Maultieren getragen wurde\. Er hatte seinen Leibwächtern befohlen, vorab zu melden, in der Sänfte befinde sich die Frau Kaiser Gratians\. Vor der gallischen Stadt Lyon kam er dem Kaiser entgegen, als dieser gerade einen Fluss überquerte\. Gratian glaubte, es sei seine Frau, und war auf keine List gefasst\. So fiel er seinem Feind in die Hände wie ein Blinder in eine Grube: Andragathius sprang aus der Sänfte und tötete ihn\. Gratian starb im Konsulatsjahr des Merobaudes und des Saturninus\. Er hatte fünfzehn Jahre regiert und war vierundzwanzig Jahre alt geworden\. Dieses Ereignis setzte dem Zorn der Kaisermutter auf Ambrosius ein Ende\.
+
+Valentinian erkannte Maximus gegen seinen Willen als Kaiser an, weil die Umstände ihn dazu zwangen\. Aus Furcht vor der Macht des Maximus suchte Probus sich weiter nach Osten zurückzuziehen\. So verließ er Italien auf der Stelle, ohne erst Vorbereitungen zu treffen\. Nachdem er illyrisches Gebiet erreicht hatte, hielt er sich in Thessaloniki in Makedonien auf\.
