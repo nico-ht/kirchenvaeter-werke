@@ -1,0 +1,45 @@
+# Kirchengeschichte, Buch 4
+
+Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-4) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Das Heer ruft Jovian zum Kaiser aus und bekennt sich auf seinen Einwand hin zum Christentum](kapitel-001.md)
+- [Kapitel 2: Gott ermöglicht den Frieden mit Persien, und der Kaiser stärkt nach seiner Rückkehr den Glauben von Nizäa](kapitel-002.md)
+- [Kapitel 3: Athanasius und die Bischöfe begründen vor Jovian, warum das Bekenntnis von Nizäa die Lehre des Arius ausschließt](kapitel-003.md)
+- [Kapitel 4: Jovian führt die Getreidezuteilung für die Kirchen wieder ein, gewährt aber bis zum Ende der Hungersnot nur ein Drittel](kapitel-004.md)
+- [Kapitel 5: Wie Gott durch den frühen Tod des milden Kaisers das Gute wieder entzieht und zu einem besseren Leben mahnt](kapitel-005.md)
+- [Kapitel 6: Valentinian entscheidet selbst über die Reichsführung und will sich von einem vorbildlichen Bischof zurechtweisen lassen](kapitel-006.md)
+- [Kapitel 7: Valentinian erkennt in der Einmütigkeit für Ambrosius Gottes Wahl und setzt den Glauben von Nizäa als Maßstab durch](kapitel-007.md)
+- [Kapitel 8: Der Kaiser bekräftigt mit der Synode von Illyricum die Wesensgleichheit der Dreiheit und untersagt die Verfolgung](kapitel-008.md)
+- [Kapitel 9: Die Bischöfe von Illyricum fordern, den Heiligen Geist nicht vom Vater und vom Sohn zu trennen](kapitel-009.md)
+- [Kapitel 10: Audaios schreibt Gott menschliche Gestalt zu, und sein Anhang tarnt die Irrlehre mit Klagen über kirchliche Missstände](kapitel-010.md)
+- [Kapitel 11: Wie Flavian die verborgene Lehre der Messalianer enthüllt, dass nur Gebet, nicht die Taufe, Dämonen austreibt](kapitel-011.md)
+- [Kapitel 12: Vor dem Gotenzug sucht Valens den Schutz der Taufe, doch seine Frau und Eudoxius führen ihn zum Arianismus](kapitel-012.md)
+- [Kapitel 13: Valens vertreibt seinem Eid gemäß Bischöfe, und Eusebius gibt verwaisten Gemeinden neue Hirten](kapitel-013.md)
+- [Kapitel 14: Eusebius folgt dem Verbannungsbefehl und mahnt seine Gemeinde, für die Lehre der Apostel einzutreten](kapitel-014.md)
+- [Kapitel 15: Ohne ihren Hirten hält die Gemeinde von Samosata an der apostolischen Lehre fest und weist die Arianer zurück](kapitel-015.md)
+- [Kapitel 16: Barses heilt kraft apostolischer Gnade, und der Andrang der Menschen treibt Valens zu immer entlegenerer Verbannung](kapitel-016.md)
+- [Kapitel 17: Die Todesbereitschaft der Gläubigen in Edessa bewegt Modestus, Valens vom Blutvergießen abzubringen](kapitel-017.md)
+- [Kapitel 18: In der Verbannung gewinnen Eulogios und Protogenes die Einwohner von Antinoë für den christlichen Glauben](kapitel-018.md)
+- [Kapitel 19: Basilius gibt dem Drängen des Valens nicht nach, und Gott vereitelt seine Verbannung](kapitel-019.md)
+- [Kapitel 20: Auf Athanasius’ Votum hin wird Petrus einmütig sein Nachfolger in Alexandria](kapitel-020.md)
+- [Kapitel 21: Lucius verfolgt die Kirche, doch die von ihm verbannten Asketen bekehren eine Insel und erzwingen so ihre Freilassung](kapitel-021.md)
+- [Kapitel 22: In Alexandria erzwingen die Arianer Lucius’ Einsetzung, doch die Kleriker widerrufen das Bekenntnis von Nizäa nicht](kapitel-022.md)
+- [Kapitel 23: Mose verweigert dem Verfolger Lucius die Weihe und führt als Bischof Mavias Volk zur Wahrheit](kapitel-023.md)
+- [Kapitel 24: Valens lässt heidnische Feste zu und duldet die Anhänger der apostolischen Lehre nicht einmal vor den Kirchen](kapitel-024.md)
+- [Kapitel 25: Flavian und Diodor halten Meletius’ Gemeinde trotz wiederholter Vertreibung zusammen und widerlegen die Arianer](kapitel-025.md)
+- [Kapitel 26: Aphraates hält dem Kaiser entgegen, dass dessen Verfolgung ihn aus der mönchischen Zurückgezogenheit zwingt](kapitel-026.md)
+- [Kapitel 27: Julian und Antonius verlassen die Wüste, um in den Städten den arianischen Behauptungen entgegenzutreten](kapitel-027.md)
+- [Kapitel 28: In vielen Gegenden zeigt sich die Weisheit des Mönchslebens in Entsagung und Sorge für die Gemeinden](kapitel-028.md)
+- [Kapitel 29: Ephraim macht vertraute Melodien zu Trägern des Glaubens, Didymus stellt weltliche Bildung in den Dienst der Wahrheit](kapitel-029.md)
+- [Kapitel 30: Trajanus weist den Vorwurf der Feigheit zurück: Valens hat den Sieg durch die Vertreibung der Rechtgläubigen verspielt](kapitel-030.md)
+- [Kapitel 31: Im Gotenkrieg verweigert ihm sein Bruder Truppenhilfe, weil er gegen Gott kämpft, doch er verfolgt die Frommen weiter](kapitel-031.md)
+- [Kapitel 32: Terentius bittet Valens um eine Kirche für die Verfolgten und lehnt nach der Zurückweisung jede andere Gabe ab](kapitel-032.md)
+- [Kapitel 33: Trajan hält Valens entgegen, dass dessen Kirchenverfolgung den Feinden Gottes Beistand verschafft](kapitel-033.md)
+- [Kapitel 34: Isaak sagt dem Kaiser voraus, dass er untergeht, wenn er den Gemeinden ihre Hirten nicht zurückgibt](kapitel-034.md)
+- [Kapitel 35: Mit Davids Worten prangert Vetranion vor Valens die Verfälschung der Glaubenslehre und das Unrecht an den Heiligen an](kapitel-035.md)
+- [Kapitel 36: Nach der Niederlage kommt Valens im brennenden Dorf um und büßt so noch zu Lebzeiten für seine Verfehlungen](kapitel-036.md)
+- [Kapitel 37: Ulfilas gewinnt die Goten für die Gemeinschaft mit Valens, ohne dass sie die Lehre ihrer Väter ganz aufgeben](kapitel-037.md)

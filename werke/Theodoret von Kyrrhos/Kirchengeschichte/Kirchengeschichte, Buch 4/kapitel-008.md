@@ -1,0 +1,33 @@
+# Kirchengeschichte, Buch 4 – Kapitel 8: Der Kaiser bekräftigt mit der Synode von Illyricum die Wesensgleichheit der Dreiheit und untersagt die Verfolgung
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-4#kapitel-1a1881df-2bd2-4a33-75a2-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Als im Illyricum eine so große Synode zusammentrat und eingehend über das Wort des Heils beraten wurde, wiesen die überaus seligen Bischöfe nach, dass die Dreiheit von Vater, Sohn und Heiligem Geist eines Wesens ist\. Ihr gilt die Verehrung, die sie dem großen König erweisen, ohne sich auch nur im Geringsten den Pflichten zu entziehen, die ihnen von Rechts wegen obliegen\. Wir haben als Kaiser angeordnet, diesen Glauben zu verkünden\. Dabei soll aber niemand behaupten, wir hätten uns der Religion des Kaisers verschrieben, der diese Erde regiert, und wollten den nicht gelten lassen, der uns die Weisungen zum Heil gegeben hat\. Denn im Evangelium unseres Christus lautet die Entscheidung: ‚Gebt dem Kaiser, was dem Kaiser gehört, und Gott, was Gott gehört\.[^bible-34e88295-57d1-4a6c-9099-1d895784c985]‘ Was sagt ihr dazu, ihr Bischöfe und Vorsteher im Dienst am Wort des Heils?
+
+Wenn es sich so verhält, wie ihr selbst dargelegt habt, dann liebt einander auch entsprechend: Hört auf, die Würde des Kaisers zu missbrauchen, und verfolgt die nicht, die Gott gewissenhaft dienen\. Durch ihre Gebete kommen selbst Kriege auf Erden zum Erliegen[^bible-d47ab553-f229-4053-ad2d-602cf923df6f], und die Angriffe abtrünniger Engel werden abgewehrt\. Mit ihrem Flehen verschließen sie allen verderbenbringenden Dämonen den Mund\. Sie wissen, wie sie die Abgaben nach den Gesetzen zu entrichten[^bible-8163aa37-769d-4f1a-b9da-555fc3f1ce22] haben, und widersetzen sich nicht der Gewalt des Herrschers[^bible-ead24298-46f7-410e-a8a7-dace840d4d7f]\. Sie halten sich vielmehr aufrichtig an das Gebot Gottes, des Königs in der Höhe, und unterwerfen sich unseren Gesetzen\. Ihr dagegen habt euch als ungehorsam erwiesen\. Wir haben uns an das Alpha bis hin zum Omega[^bible-97518cb7-c1d7-404b-ba0d-0bfff836fff6] gehalten; ihr aber habt es für euch selbst beansprucht\.
+
+Wir aber wollen uns nicht durch euch beflecken lassen und halten es deshalb wie Pilatus\. Er verhörte Christus[^bible-d853a318-2c47-4690-aa3c-41fbaba8ccb9], der unter uns lebt, und wollte ihn nicht töten[^bible-d853a318-2c47-4690-aa3c-41fbaba8ccb9]\. Da der dazu Gerufene leiden sollte, wandte Pilatus sich nach Osten, bat um Wasser für seine Hände und wusch sie[^bible-5ba499b2-f23e-45e3-9306-d609baade66a]\. Dabei sagte er: „Ich bin unschuldig am Blut dieses Gerechten\.[^bible-5ba499b2-f23e-45e3-9306-d609baade66a]“ So haben auch wir als Kaiser für alle Zeit angeordnet, dass ihr die Menschen, die das Feld Christi bestellen, weder verfolgt noch bedrängt noch beneidet und dass ihr die Verwalter des großen Königs nicht vertreibt\. Denn ihr sollt nicht heute unter unserer Herrschaft zu erstarken scheinen und unterdessen erleiden, was der Bund des dazu Gerufenen mit sich bringt, wie im Fall des Blutes des Zacharias[^bible-ffd4950c-df6f-464f-ab3c-54d9a89be8f4]\. Die aber, die bei ihm waren, wurden bei der Ankunft unseres Königs von oben, Jesus Christus, von ihm zerrissen und dem Todesgericht übergeben, zusammen mit dem verderbenbringenden Dämon, der ihnen zu Hilfe geeilt war\.
+
+Das haben wir in Gegenwart von Amigetius, Ciceronius, Damasus, Lampon und Brentesius angeordnet, die dabei zuhörten\. Wir haben euch auch die Verhandlungsakten selbst zugeschickt, damit ihr erfahrt, was auf der vortrefflichen Synode geschehen ist\.“ Diesem Schreiben fügte er auch die Lehrbeschlüsse der Synode bei und fasste sie so zusammen: „Wir bekennen in Übereinstimmung mit der großen und rechtgläubigen Synode, dass der Sohn dem Vater wesensgleich ist\. Wir legen das Wort ‚wesensgleich‘ aber nicht so aus, wie es einst manche taten, die nicht aufrichtig unterschrieben hatten, und wie es heute andere tun, die jene ihre Väter nennen\. Diese lassen die eigentliche Bedeutung des Wortes nicht gelten und folgen denen, die geschrieben haben, mit ‚wesensgleich‘ sei ‚ähnlich‘ gemeint\. Nach dieser Auslegung ist der Sohn keinem der übrigen Geschöpfe ähnlich, die durch ihn entstanden sind[^bible-4f632aa2-9d8d-4002-a57f-70b9e78fed5f], sondern gleicht allein dem Vater\. Wer das so auslegt, vertritt nämlich die gottlose Lehre, der Sohn Gottes sei ein Geschöpf von besonderem Rang\.
+
+Wir dagegen sind, wie jetzt auch die Synoden in Rom und die Synode in Gallien, davon überzeugt, dass Vater, Sohn und Heiliger Geist ein und dasselbe Wesen haben, und zwar in drei Personen, das heißt in drei vollkommenen Hypostasen\. Der Glaubenserklärung von Nizäa entsprechend bekennen wir auch, dass der wesensgleiche Sohn Gottes aus der heiligen Jungfrau Maria Fleisch geworden ist und unter den Menschen sein Zelt aufgeschlagen hat[^bible-80375b02-42ee-4f3e-b415-06d78832b1a3]\. In seiner Geburt, seinem Leiden, seiner Auferstehung und seiner Himmelfahrt hat er das ganze Heilswerk für uns vollbracht\. Er wird wiederkommen und uns aus sich selbst die Gottähnlichkeit zurückgeben, als Gott, der Fleisch trägt, und als Mensch, der Gott trägt\. Wir belegen alle mit dem Bann, deren Überzeugungen dem Gesagten entgegenstehen\. Ebenso belegen wir diejenigen mit dem Bann, die ihn nicht aufrichtig über den aussprechen, der gesagt hat, der Sohn habe vor seiner Zeugung nicht existiert, sondern geschrieben haben, der Sohn sei schon vor seiner tatsächlichen Zeugung der Möglichkeit nach im Vater gewesen\.
+
+Denn das gilt auch für alle Geschöpfe\. Sie sind nicht von Ewigkeit her bei Gott; der Sohn dagegen ist von Ewigkeit her beim Vater, in ewiger Zeugung gezeugt\.“ Das also hat der Kaiser in Grundzügen dargelegt\. Ich werde auch das Schreiben der Synode selbst in mein Geschichtswerk aufnehmen\.
+
+## Bibelverweise
+
+[^bible-34e88295-57d1-4a6c-9099-1d895784c985]: Mt 22,21
+[^bible-4f632aa2-9d8d-4002-a57f-70b9e78fed5f]: Joh 1,3
+[^bible-5ba499b2-f23e-45e3-9306-d609baade66a]: Mt 27,24
+[^bible-80375b02-42ee-4f3e-b415-06d78832b1a3]: Joh 1,14
+[^bible-8163aa37-769d-4f1a-b9da-555fc3f1ce22]: Röm 13,6–Röm 13,7
+[^bible-97518cb7-c1d7-404b-ba0d-0bfff836fff6]: Offb 1,8
+[^bible-d47ab553-f229-4053-ad2d-602cf923df6f]: Ps 45,10
+[^bible-d853a318-2c47-4690-aa3c-41fbaba8ccb9]: Mt 27,11–Mt 27,24
+[^bible-ead24298-46f7-410e-a8a7-dace840d4d7f]: Röm 13,2
+[^bible-ffd4950c-df6f-464f-ab3c-54d9a89be8f4]: Mt 23,35

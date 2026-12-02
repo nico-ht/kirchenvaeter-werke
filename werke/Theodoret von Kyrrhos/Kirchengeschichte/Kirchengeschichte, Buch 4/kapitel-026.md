@@ -1,0 +1,18 @@
+# Kirchengeschichte, Buch 4 – Kapitel 26: Aphraates hält dem Kaiser entgegen, dass dessen Verfolgung ihn aus der mönchischen Zurückgezogenheit zwingt
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-4#kapitel-f025dc4c-c2f4-424b-75b4-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+An der Nordseite des Kaiserpalastes fließt der Orontes vorbei\. Im Süden ist an die Stadtmauer eine sehr große zweigeschossige Säulenhalle angebaut, die zu beiden Seiten hohe Türme hat\. Zwischen dem Palast und dem Fluss verläuft eine breite Straße: Wer durch die dortigen Tore die Stadt verlässt, gelangt auf ihr zu den Feldern vor der Stadt\. Auf dieser Straße ging der gottbegnadete Aphraates zum militärischen Übungsplatz, um sich dort um die Schafe Gottes zu kümmern, wie es seine Aufgabe war\. Der Kaiser beugte sich in der Säulenhalle des Palastes vor und sah unten Aphraates, der sich einen Fellmantel umgeworfen hatte und trotz seines hohen Alters rasch ausschritt\. Als ihm jemand sagte, das sei Aphraates, an dem die Bevölkerung der Stadt hänge, fragte der Kaiser ihn: „Sag, wohin gehst du?“ Aphraates antwortete ebenso klug wie treffend: „Ich gehe, um für deine Herrschaft zu beten\.“ „Aber du hättest zu Hause bleiben und dort nach der Mönchsregel beten sollen“, sagte der Kaiser\. Darauf erwiderte der Gottesmann:
+
+„Du hast ganz recht, Kaiser\. Das hätte ich tun sollen\. So habe ich es auch bis jetzt gehalten, solange die Schafe des Erlösers in Frieden lebten\. Nun aber haben sie viel Unruhe durchgemacht und laufen große Gefahr, wilden Tieren zum Opfer zu fallen\. Da muss man jedes Mittel einsetzen, um die Herde zu retten\. Sag mir doch, Kaiser: Angenommen, ich wäre ein Mädchen, das drinnen in seiner Kammer sitzt und Wolle spinnt, und sähe dann, wie Feuer in mein Vaterhaus eindringt und dort um sich greift\. Was sollte ich da tun? Sag es mir\. Sollte ich drinnen sitzen bleiben und zusehen, wie das Haus brennt, und warten, bis die Flammen in meine Kammer schlagen? Oder sollte ich meine Kammer hinter mir lassen, hin und her laufen, Wasser herbeitragen und das Feuer löschen? Natürlich wirst du das Zweite sagen, denn so handelt ein kluges und besonnenes Mädchen\. Genau das tue ich jetzt, Kaiser\. Denn du hast in unserem Vaterhaus Feuer gelegt, und wir laufen umher und versuchen, es zu löschen\.“ So sprach Aphraates\. Der Kaiser antwortete nicht, drohte ihm aber\.
+
+Einer der Diener des kaiserlichen Schlafgemachs drohte dem Gottesmann noch dreister\. Ihm widerfuhr Folgendes: Mit der Aufsicht über das Bad betraut, ging er gleich nach diesen Worten hinunter, um es für den Kaiser herzurichten\. Drinnen verlor er plötzlich den Verstand, stieg in das brühend heiße, noch ungemischte Wasser und starb\. Der Kaiser saß da und wartete darauf, dass der Diener ihm meldete, er könne ins Bad kommen\. Als viel Zeit verstrichen war, schickte er andere Diener, die ihm den Grund für die Verzögerung melden sollten\. Sie gingen hinein, suchten überall und fanden den Mann tot im ungemischten Wasser, von der Hitze zersetzt\. Als der Kaiser davon erfuhr, erkannten sie zwar die Kraft von Aphraates’ Gebet, ließen aber nicht von ihren gottlosen Lehren ab, sondern verhärteten wie der Pharao ihr Herz[^bible-29e4f424-a511-4b00-8263-b6b8aa7ab3f1]\. Und obwohl der Verblendete auch von dem Wunder mit dem Pferd erfahren hatte, wütete er weiter gegen den wahren Glauben\.
+
+## Bibelverweise
+
+[^bible-29e4f424-a511-4b00-8263-b6b8aa7ab3f1]: Ex 9,34–Ex 9,35

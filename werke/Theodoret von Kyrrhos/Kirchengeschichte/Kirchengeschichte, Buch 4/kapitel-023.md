@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 4 – Kapitel 23: Mose verweigert dem Verfolger Lucius die Weihe und führt als Bischof Mavias Volk zur Wahrheit
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-4#kapitel-5af015d1-a57c-4b30-75b1-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Damals plünderten die Stämme der Ismaeliten die Gebiete an der Grenze des Römischen Reiches\. Mavia führte sie an\. Sie achtete nicht auf die Natur, die ihr zugefallen war, sondern handelte mit dem Mut eines Mannes\. Nach sehr vielen Gefechten schloss sie Frieden und nahm darauf das Licht der Gotteserkenntnis auf\. Sie bat darum, einen gewissen Mose, der im Grenzgebiet zwischen Ägypten und Palästina lebte, zum Bischof ihres Volkes zu bestellen\. Valens ging auf die Bitte ein und befahl, den heiligen Mann nach Alexandria zu bringen\. Dort sollte er die Gnade der Bischofsweihe empfangen, denn die Stadt lag näher\. Als man Mose dorthin gebracht hatte und er sah, dass Lucius ihm die Hand auflegen wollte, sagte er: „Nie soll ich von deiner Hand geweiht werden\! Denn auf deinen Ruf hin kommt die Gnade des Geistes nicht herab\.“ Lucius fragte: „Wie kommst du zu dieser Vermutung?“ Mose erwiderte: „Ich vermute es nicht, ich weiß es genau\.
+
+Du bekämpfst nämlich die Lehren der Apostel und behauptest das Gegenteil\. Und deinen gotteslästerlichen Worten entsprechen die Untaten, die begangen werden\. Denn welcher Gottlose hat nicht auf dein Betreiben hin die Versammlungen der Kirche überfallen? Welcher der Männer, die Lob verdienen, wurde nicht vertrieben? Welche barbarische Grausamkeit wird nicht von dem in den Schatten gestellt, was du Tag für Tag zu tun wagst?“ So sprach Mose ohne Furcht; Lucius hörte ihm zu und sann auf Mord\. Er wollte Blut vergießen, fürchtete aber, damit den Krieg, der zum Stillstand gekommen war, wieder zu entfachen\. Deshalb befahl er, Mose zu den anderen Bischöfen zu bringen, um die dieser gebeten hatte\. In diesem bewundernswerten Glauben empfing Mose die Gnade der Bischofsweihe\. Dann ging er zu denen, die um ihn gebeten hatten, und führte sie durch apostolische Unterweisung und durch die Wunder, die er wirkte, zur Wahrheit\. Das also geschah in Alexandria: was Lucius zu tun wagte und was die göttliche Vorsehung fügte\.

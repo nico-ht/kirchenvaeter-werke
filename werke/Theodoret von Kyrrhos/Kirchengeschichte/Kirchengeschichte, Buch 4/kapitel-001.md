@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 4 – Kapitel 1: Das Heer ruft Jovian zum Kaiser aus und bekennt sich auf seinen Einwand hin zum Christentum
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-4#kapitel-64a59fd6-b3b1-487a-759b-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nach Julians gewaltsamem Tod kamen die Heerführer mit den Präfekten zusammen und berieten, wer die Kaiserherrschaft übernehmen, das Heer im Feindesland retten und das römische Staatswesen wieder festigen sollte\. Durch die Vermessenheit des Verstorbenen stand es, wie man sagt, auf Messers Schneide\. Während sie noch darüber berieten, versammelte sich das Heer und verlangte, dass Jovian Kaiser werde\. Er war kein Heerführer und gehörte auch nicht zu denen, die im Rang gleich nach ihnen kamen\. Doch war er ein angesehener, herausragender Mann, der aus vielerlei Gründen bekannt war\. Er war von gewaltiger Statur und edler Gesinnung und tat sich immer wieder hervor, im Krieg ebenso wie in den noch größeren Kämpfen\. Denn er trat der Gottlosigkeit mit offenen Worten entgegen und fürchtete die Macht des Tyrannen nicht\. In seinem Eifer stand er vielmehr in einer Reihe mit den Märtyrern unseres Retters\.
+
+Da deuteten die Heerführer die Einmütigkeit des Heeres als Entscheidung Gottes\. Sie führten den Mann, der sich in jeder Hinsicht auszeichnete, in die Mitte, errichteten kurzerhand ein hohes Podest und stellten ihn darauf\. Als ihn dann alle mit den kaiserlichen Titeln anredeten und als Augustus und Caesar begrüßten, ergriff dieser bewundernswerte Mann mit seiner gewohnten Offenheit das Wort, ohne die Befehlshaber zu fürchten oder davor zurückzuschrecken, dass die Stimmung unter den Soldaten umschlagen könnte: „Als Christ kann ich nicht über solche Leute herrschen\. Ich kann auch nicht Kaiser über Julians Heer sein, das in üblen Lehren unterwiesen worden ist\. Denn solche Leute sind der göttlichen Fürsorge beraubt, leicht zu überwältigen und nur allzu leicht anzugreifen\. Sie werden ihren Feinden Anlass zur Schadenfreude geben\.“ Als die Soldaten das hörten, riefen sie wie aus einem Mund: „Zögere nicht, Kaiser, und schlag die Herrschaft über uns nicht aus, als wäre sie etwas Übles\. Denn du wirst über Christen herrschen, die mit frommen Lehren aufgewachsen sind\.
+
+Denn die Älteren unter uns haben noch Konstantins Unterweisung genossen, und die nach ihnen kamen, wurden von Konstantius unterwiesen\. Der jetzt Verstorbene aber hat nur kurze Zeit geherrscht, zu kurz, um das Verderben auch nur in denen zu verankern, die sich hatten täuschen lassen\.“

@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 4 – Kapitel 6: Valentinian entscheidet selbst über die Reichsführung und will sich von einem vorbildlichen Bischof zurechtweisen lassen
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-4#kapitel-4f5a2517-0969-4537-75a0-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als die Soldaten nun vom plötzlichen Tod des Kaisers erfuhren, betrauerten sie den Verstorbenen wie einen Vater\. Zum Kaiser aber riefen sie jenen Valentinian aus, der den Tempeldiener mit der Hand geschlagen hatte und in die Festung geschickt worden war\. Er zeichnete sich nicht nur durch Tapferkeit aus, sondern auch durch Klugheit, Selbstbeherrschung, Gerechtigkeit und seinen stattlichen Wuchs\. Seine kaiserliche Haltung und seine Seelengröße zeigten sich, als das Heer versuchte, ihm einen Mitregenten zur Seite zu stellen\. Da sprach er jene Worte, die in aller Munde sind: „Soldaten, als es keinen Kaiser gab, war es eure Sache, mir die Zügel der Herrschaft zu übergeben\. Nun aber, da ich die Herrschaft übernommen habe, ist es meine Sache und nicht eure, über die Angelegenheiten des Reiches zu befinden\.“ Die Soldaten bewunderten diese Worte und stimmten ihnen zu\. Sie folgten ihm und ließen sich von seinen Weisungen leiten\.
+
+Valentinian jedoch ließ seinen Bruder aus Pannonien kommen und machte ihn zum Mitregenten, was er besser nicht getan hätte\. Sein Bruder hatte die verfälschte Glaubenslehre damals noch nicht angenommen\. Ihm übergab Valentinian die Zepter Asiens und auch Ägyptens; Europa behielt er für sich\. Als er im Westen eintraf, lehrte er dessen Bewohner überall, nach guten Gesetzen zu leben\. Den Anfang machte er mit der Verkündigung des rechten Glaubens\. So ließ der Kaiser nach dem Tod des Auxentius die Bischöfe zu sich rufen\. Auxentius hatte die verderbliche Lehre des Arius angenommen\. Ihm war die Kirche von Mailand anvertraut gewesen, doch sehr viele Synoden hatten ihn verworfen\. Der Kaiser wandte sich mit diesen Worten an die Bischöfe: „Ihr seid in den göttlichen Schriften geschult und wisst daher genau, wie ein Mann sein soll, dem die Würde des Bischofsamts verliehen worden ist\. Ihr wisst auch, dass er die ihm Anvertrauten nicht nur durch sein Wort, sondern auch durch sein Leben leiten, ihnen in jeder Tugend selbst ein Vorbild sein und mit seinem Lebenswandel für seine Lehre Zeugnis ablegen muss\.
+
+Setzt also auch jetzt einen solchen Mann auf den Bischofsstuhl, damit auch wir, die wir das Reich lenken, aufrichtig das Haupt vor ihm neigen und seine Zurechtweisungen \(denn wir sind Menschen, und da bleiben Fehltritte nicht aus\) bereitwillig annehmen wie die Behandlung durch einen Arzt\.“
