@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 7 – Kapitel 5: Dionysius meldet den Frieden im Osten und führt bei Xystus Synodenbeschlüsse für die erneute Taufe an
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-7#kapitel-04c31645-090c-46ef-7ec7-08df4fa9a554).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Nun sollt ihr aber wissen, meine Brüder, dass alle Kirchen im ganzen Osten und darüber hinaus, die früher entzweit waren, nun vereint sind\. Überall sind alle Bischöfe eines Sinnes und freuen sich sehr über den Frieden, der wider Erwarten eingekehrt ist\. Das gilt für Demetrianus in Antiochien, Theoktistus in Cäsarea, Mazabanes in Älia, Marinus in Tyrus \(Alexander ist entschlafen\), Heliodorus in Laodikea \(Thelymidres ist gestorben\), Helenus in Tarsus und alle Kirchen Kilikiens, Firmilianus und ganz Kappadokien\. Ich habe nur die namhafteren Bischöfe genannt, damit mein Brief nicht zu lang wird und ich euch mit meinen Worten nicht zu sehr belaste\. Auch in ganz Syrien und in Arabien, wohin ihr bei Bedarf Hilfe schickt und wohin ihr gerade geschrieben habt, in Mesopotamien, Pontus und Bithynien, kurz: Überall freuen sich alle und preisen Gott für die Einmütigkeit und die brüderliche Liebe\.“ So weit Dionysius\. Stephanus aber hatte sein Amt zwei Jahre lang inne, bevor Xystus seine Nachfolge antrat\. Dionysius schrieb ihm einen zweiten Brief über die Taufe\. Darin legt er ihm zugleich die Auffassung und das Urteil von Stephanus und den anderen Bischöfen dar und schreibt über Stephanus: „Er hatte also schon früher über Helenus und Firmilianus und über alle in Kilikien, Kappadokien und Galatien sowie bei den benachbarten Völkern geschrieben und erklärt, er werde aus eben diesem Grund keine Gemeinschaft mit ihnen pflegen: Sie tauften Häretiker erneut\. Bedenke aber, welches Gewicht diese Frage hat\. Denn tatsächlich haben die größten Bischofssynoden, wie ich höre, in dieser Frage beschlossen: Wer aus einer Häresie übertritt, soll erst unterwiesen und dann gewaschen und vom Schmutz des alten und unreinen Sauerteigs[^bible-1c112d4f-6d32-42bf-8e9a-fe5be8e78104] gereinigt werden\. In all diesen Fragen habe ich mich brieflich mit einer Bitte an ihn gewandt\.“ Weiter schreibt er: „Auch unseren geliebten Mitpresbytern Dionysius und Philemon habe ich geschrieben, zunächst mit wenigen Worten, vor Kurzem ausführlich\. Sie hatten früher dieselbe Auffassung vertreten wie Stephanus und mir über dieselben Fragen geschrieben\.“ So viel zu der erwähnten Auseinandersetzung\.
+
+## Bibelverweise
+
+[^bible-1c112d4f-6d32-42bf-8e9a-fe5be8e78104]: 1Kor 5,7
