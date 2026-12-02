@@ -1,0 +1,18 @@
+# Kirchengeschichte, Buch 2 – Kapitel 13: Athanasius geleitet seine Gemeinde zuerst aus der umstellten Kirche und entkommt mit Gottes Hilfe den Soldaten
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/kirchengeschichte-buch-2#kapitel-b52651d6-9721-4823-756b-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Männer, die Konstantius nach ihrem Willen lenkten, erinnerten ihn an den Streit, der um Athanasius zwischen ihm und seinem Bruder entstanden war\. Beinahe hätten die beiden die Bande des Blutes zerrissen und einen Krieg gegeneinander begonnen\. Von ihnen dazu verleitet, befahl Konstantius, den heiligen Athanasius nicht nur zu vertreiben, sondern auch umzubringen\. Er entsandte einen Heerführer namens Sebastianus mit einem möglichst großen Heer und wies ihn an, Athanasius als Frevler zu töten\. Wie Sebastianus gegen Athanasius zu Felde zog und dieser entkam, erzählt am besten der, der das alles selbst durchmachte und auf wunderbare Weise gerettet wurde\. In seiner Verteidigung der Flucht berichtet er: „Doch sollen sie auch prüfen, wie ich mich zurückgezogen habe, und sich bei ihren eigenen Leuten erkundigen\. Es waren ja Arianer mit den Soldaten gekommen, um sie aufzustacheln und denen unter ihnen, die mich nicht kannten, zu zeigen, wer ich war\. So wenig Mitgefühl sie auch haben mögen, sollen sie doch wenigstens aus Scham schweigen, wenn sie das hören\.
+
+Es war nämlich schon Nacht, und einige aus der Gemeinde hielten in Erwartung des Gottesdienstes Nachtwache\. Plötzlich erschien der Heerführer mit mehr als fünftausend Soldaten, die, wie schon gesagt, Rüstungen, blanke Schwerter, Bogen, Pfeile und Knüppel trugen\. Er selbst umstellte die Kirche mit seinen Soldaten und postierte sie so dicht, dass niemand beim Verlassen der Kirche an ihnen vorbeikonnte\. Ich hielt es für unvernünftig, die Gemeinde mitten in diesem Tumult im Stich zu lassen, statt mich selbst für sie der Gefahr auszusetzen\. Darum setzte ich mich auf den Bischofsstuhl und forderte den Diakon auf, einen Psalm vorzulesen\. Die Gemeinde sollte darauf antworten: „Denn sein Erbarmen währt ewig\.[^bible-060b46dc-dd9f-4fd9-8027-2d9b8cea314a]“ Danach sollten alle hinausgehen und nach Hause zurückkehren\. Als dann aber der Heerführer eindrang und die Soldaten den Altarraum umringten, um mich festzunehmen, riefen die anwesenden Kleriker und die Leute aus der Gemeinde mir eindringlich zu, ich solle nun ebenfalls gehen\.
+
+Ich aber widersprach: Ich würde erst gehen, wenn alle, einer nach dem anderen, draußen wären\. Also stand ich auf, ließ beten und drängte nun meinerseits alle, hinauszugehen: „Besser, ich gerate in Gefahr, als dass jemand von euch zu Schaden kommt\.“ Als die meisten draußen waren und die übrigen ihnen folgten, kamen die Mönche, die dort bei mir waren, und einige Kleriker zu mir herauf und zogen mich fort\. Und so gelangten wir, die Wahrheit ist meine Zeugin, zwischen den Soldaten hindurch, während die einen den Altarraum umstellt hielten und die anderen rings um die Kirche gingen\. Der Herr führte uns und wachte selbst über uns\. Wir entkamen ihnen unbemerkt und lobten und priesen Gott selbst dafür, dass wir die Gemeinde nicht im Stich gelassen, sondern sie zuerst hinausgeleitet hatten und dann selbst heil davonkommen und den Händen derer entrinnen konnten, die nach uns suchten\.“
+
+## Bibelverweise
+
+[^bible-060b46dc-dd9f-4fd9-8027-2d9b8cea314a]: Ps 135,1
