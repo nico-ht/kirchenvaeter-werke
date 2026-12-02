@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 3 – Kapitel 22: Zenon scheitert an der Einigung Alexandrias, weil er Chalkedon nicht anerkennen will
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/kirchengeschichte-buch-3#kapitel-90b82d52-e326-4064-fc79-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als die Spaltung in Alexandria nun auf ihrem Höhepunkt war, belegte Petrus das Lehrschreiben Leos, die Vorgänge in Chalcedon und alle, die sich weigerten, die Schriften des Dioskur und des Timotheus anzuerkennen, erneut mit dem Anathema\. Danach bewog er einige der Bischöfe und Archimandriten dazu, mit ihm in Kirchengemeinschaft zu treten\. Da es ihm nicht gelang, auch die übrigen dazu zu bewegen, vertrieb er die meisten von ihnen aus ihren Klöstern\. Wegen dieses Vorgehens reiste Nephalios in die Kaiserstadt und berichtete Zenon davon\. Der Kaiser war darüber sehr verärgert und entsandte einen seiner Beamten, Kosmas, mit dem Auftrag, Petrus mit massiven Drohungen zu bedrängen und so die Einheit durchzusetzen, denn Petrus hatte durch seine Härte einen schweren Zwist ausgelöst\. Kosmas kehrte in die Kaiserstadt zurück, ohne das Ziel seines Auftrags erreicht zu haben\. Er hatte lediglich dafür gesorgt, dass die Vertriebenen in ihre Klöster zurückkehrten\. Später entsandte der Kaiser Arsenios als Statthalter von Ägypten und Befehlshaber der Truppen\. Arsenios kam mit Nephalios nach Alexandria und verhandelte mit dem Ziel, die Einheit wiederherzustellen\. Als es ihm jedoch nicht gelang, die Beteiligten dazu zu bewegen, seinen Maßnahmen zuzustimmen, schickte er einige von ihnen in die Kaiserstadt\. Dort kam es daraufhin in Gegenwart Zenons zu zahlreichen Gesprächen, doch ohne greifbares Ergebnis, denn der Kaiser lehnte es rundweg ab, der Synode von Chalcedon zuzustimmen\.

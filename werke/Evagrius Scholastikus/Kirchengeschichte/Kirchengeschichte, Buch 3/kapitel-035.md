@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 3 – Kapitel 35: Nach der Niederlage der Isaurier jubelt Konstantinopel, und ihr jährlicher Tribut fließt in die kaiserliche Kasse
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/kirchengeschichte-buch-3#kapitel-ae1b1e9e-a33a-4538-fc86-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Es wird nicht unpassend sein, wenn ich, wie ursprünglich versprochen, auch die übrigen erwähnenswerten Ereignisse aus der Zeit des Anastasius in meine Darstellung aufnehme\. Wie bereits geschildert, begann Longinus, ein Verwandter Zenons, nach seiner Ankunft in der Heimat offen Krieg gegen den Kaiser zu führen\. Aus verschiedenen Gegenden wurde ein großes Heer zusammengezogen, zu dem auch Konon gehörte, der frühere Bischof von Apameia in Syrien\. Als Isaurier stand er den Isauriern bei\. Schließlich setzte die vollständige Vernichtung der isaurischen Truppen des Longinus dem Krieg ein Ende\. Johannes der Skythe schickte die Köpfe des Longinus und des Theodor in die Kaiserstadt\. Der Kaiser stellte sie an dem Ort namens Sykai gegenüber von Konstantinopel auf Pfählen zur Schau\. Das war für die Byzantiner ein willkommener Anblick, denn Zenon und die Isaurier hatten sie hart behandelt\. Johannes, genannt der Bucklige, schickte den anderen Longinus, der den Beinamen „von Selinus“ trug und die wichtigste Stütze der Aufständischen war, zusammen mit Indes lebend zu Anastasius\. Dass man die Gefangenen mit eisernen Ketten um Hals und Hände im Triumph durch die Straßen und das Hippodrom führte und so zur Schau stellte, freute den Kaiser und die Byzantiner besonders\. Von da an floss auch die Isaurica genannte Zahlung in die kaiserliche Schatzkammer\. Bis dahin hatte man diese fünftausend Pfund Gold Jahr für Jahr an die Barbaren gezahlt\.

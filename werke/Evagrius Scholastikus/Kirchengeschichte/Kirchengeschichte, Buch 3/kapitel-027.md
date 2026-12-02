@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 3 – Kapitel 27: Illus entgeht Zenons Ränken und erhebt Leontios zum Kaiser, doch Theoderich schlägt den Aufstand nieder
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/kirchengeschichte-buch-3#kapitel-82f21b26-5e59-4882-fc7e-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Derselbe Verfasser berichtet, dass auch Zenon zahllose Ränke gegen seine Schwiegermutter Verina schmiedete und sie anschließend nach Kilikien fortschickte\. Als Illus später die höchste Gewalt an sich nahm, zog sie in die sogenannte Burg des Papirius, wo sie starb\. Mit großem Geschick erzählt Eustathios auch die Geschichte des Illus: wie dieser den Ränken entging, die Zenon gegen ihn schmiedete, und wie Zenon den Mann hinrichten ließ, den er mit der Ermordung des Illus beauftragt hatte\. Zum Lohn für den misslungenen Anschlag ließ er ihm den Kopf abschlagen\. Zenon ernannte Illus auch zum Befehlshaber der Truppen des Ostens, weil er meinte, so seine wahren Absichten verbergen zu können\. Illus aber gewann Leontios, den angesehenen Marstis sowie Pamprepios als Anhänger und zog in den Osten\. Derselbe Eustathios berichtet weiter von der Ausrufung des Leontios zum Kaiser in Tarsus in Kilikien und davon, wie diese Männer die Früchte ihrer Machtübernahme ernteten, als Theoderich gegen sie entsandt wurde\. Theoderich war gotischer Herkunft, genoss aber bei den Römern hohes Ansehen; sein Heer bestand aus einheimischen und fremden Truppen\. Ebenso gekonnt schildert derselbe Verfasser, welch elenden Tod jene fanden, die Zenon zum Lohn für ihre Treue zu ihm hinrichten ließ\. Er berichtet auch, wie Theoderich sich ins ältere Rom zurückzog, als er Zenons böse Absichten erkannte\. Einige sagen jedoch, dies sei auf Zenons Anregung hin geschehen\. Nachdem Theoderich dort Odoaker besiegt hatte, machte er sich zum Herrn über Rom und nahm den Königstitel an\.
