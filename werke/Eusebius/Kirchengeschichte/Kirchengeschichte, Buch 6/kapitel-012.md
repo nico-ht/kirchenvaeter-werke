@@ -1,0 +1,15 @@
+# Kirchengeschichte, Buch 6 – Kapitel 12: Serapion weist das Petrusevangelium trotz vieler Übereinstimmungen wegen falscher Zuschreibung und Lehrzusätzen zurück
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-6#kapitel-879792d1-7e03-4634-fc1c-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wahrscheinlich haben andere noch weitere Zeugnisse von Serapions reger schriftstellerischer Tätigkeit bewahrt\. Uns sind jedoch nur die Schreiben an einen gewissen Domninus überliefert, der in der Zeit der Verfolgung vom Glauben an Christus abfiel und sich der jüdischen eigenmächtigen Gottesverehrung[^bible-171a460e-49f3-4c89-bfda-d650d01674b2] zuwandte, ferner die Schreiben an Pontius und Caricus, zwei Männer der Kirche, weitere Briefe an verschiedene Personen und schließlich eine Schrift, die Serapion über das sogenannte Petrusevangelium verfasste\. Mit dieser Schrift wollte er die Unwahrheiten in jenem Evangelium widerlegen, denn einige in der Gemeinde von Rhossus hatten sich dadurch zu Auffassungen verleiten lassen, die von der rechten Lehre abwichen\. Es dürfte sich lohnen, einige kurze Auszüge aus seiner Schrift wiederzugeben, die zeigen, was er von dem Buch hielt\. Er schreibt: „Denn wir, Brüder, nehmen Petrus und die anderen Apostel an wie Christus[^bible-93a398ae-a9a0-4629-a22e-6415b0393afb]\. Doch die Schriften, die ihnen fälschlich zugeschrieben werden, weisen wir mit Bedacht zurück, denn wir wissen, dass uns solche Schriften nicht überliefert worden sind\. Als ich euch besuchte, nahm ich an, dass ihr alle am wahren Glauben festhieltet\. Da ich das Evangelium, das sie unter dem Namen des Petrus vorlegen, noch nicht gelesen hatte, sagte ich: ‚Wenn das bei euch der einzige Anlass zum Streit ist, dann soll es gelesen werden\.‘ Nun aber habe ich aus dem, was man mir berichtet hat, erfahren, dass sie in ihrem Denken einer Häresie verhaftet waren, und werde mich beeilen, wieder zu euch zu kommen\. Erwartet mich also bald, Brüder\. Doch aus dem, was euch geschrieben worden ist, werdet ihr erfahren, Brüder, dass wir erkannt haben, worin die Häresie des Marcianus besteht, und dass er sich selbst widersprach, ohne zu verstehen, was er sagte\. Wir haben dieses Evangelium nämlich von anderen erhalten, die es gründlich studiert hatten, und zwar von den Nachfolgern derer, die es zuerst gebrauchten und die wir Doketen nennen \(denn die meisten ihrer Auffassungen hängen mit der Lehre dieser Schule zusammen\)\. So konnten wir es von Anfang bis Ende lesen und finden darin vieles, was mit der wahren Lehre des Erlösers übereinstimmt, aber auch einiges, was dieser Lehre hinzugefügt worden ist\. Diese Zusätze haben wir euch weiter unten aufgezeigt\.“ Soweit zu Serapion\.
+
+## Bibelverweise
+
+[^bible-171a460e-49f3-4c89-bfda-d650d01674b2]: Kol 2,23
+[^bible-93a398ae-a9a0-4629-a22e-6415b0393afb]: Did 11,4

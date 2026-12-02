@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 6 – Kapitel 23: Ambrosius gibt den Anstoß zu Origenes’ Schriftkommentaren, und in Cäsarea wird Origenes zum Presbyter geweiht
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-6#kapitel-f419f4d5-6e06-4141-fc26-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Damals begann Origenes, seine Kommentare zu den göttlichen Schriften zu verfassen\. Ambrosius drängte ihn dazu und spornte ihn auf unzählige Weisen an: Er redete ihm nicht nur zu, sondern stellte ihm auch reichlich Mittel zur Verfügung\. Denn Origenes diktierte mehr als sieben Schreibern, die sich zu festgesetzten Zeiten ablösten\. Er beschäftigte mindestens ebenso viele Abschreiber und dazu Mädchen, die sich auf Schönschrift verstanden\. Für sie alle stellte Ambrosius die nötigen Mittel in reichem Maß bereit\. Dabei widmete er sich mit Fleiß und Eifer den göttlichen Aussprüchen und zeigte einen Ernst, der sich nicht in Worte fassen lässt\. Gerade damit spornte er Origenes ganz besonders zur Ausarbeitung seiner Kommentare an\. Unterdessen folgte Pontianus auf Urbanus, der acht Jahre lang Bischof der römischen Kirche gewesen war, und in Antiochien trat Zebinus die Nachfolge des Philetus an\. Zu dieser Zeit wurde Origenes wegen einer dringenden kirchlichen Angelegenheit nach Griechenland entsandt\. Er reiste durch Palästina und wurde in Cäsarea von den Bischöfen des Landes zum Presbyter geweiht\. Was deshalb in seiner Sache zur Debatte stand und wie die Vorsteher der Kirchen darüber entschieden, bedarf einer eigenen Abhandlung, ebenso wie die übrigen Werke über das göttliche Wort, die er in der Blüte seiner Jahre veröffentlichte\. Darauf sind wir im zweiten Buch der Verteidigungsschrift, die wir zu seinen Gunsten verfasst haben, bereits in gewissem Umfang eingegangen\.

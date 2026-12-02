@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 6 – Kapitel 33: Origenes überzeugt Beryllus von Christi eigener Gottheit und seiner Existenz vor dem Leben unter den Menschen
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-6#kapitel-f9618bda-57f1-4c74-fc30-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Beryllus, den wir vor Kurzem als Bischof von Bostra in Arabien erwähnt haben, wich von der kirchlichen Richtschnur ab und versuchte, dem Glauben fremde Auffassungen einzuführen\. Er wagte zu behaupten, unser Erlöser und Herr habe vor seinem Aufenthalt unter den Menschen nicht in einer eigenen, gesonderten Seinsform existiert und besitze keine eigene Gottheit, sondern nur die des Vaters, der in ihm wohne\. Viele Bischöfe gingen der Sache nach und erörterten sie mit ihm\. Origenes, der zusammen mit den anderen eingeladen worden war, reiste zunächst zu Beryllus, um im Gespräch zu erfahren, welche Auffassung dieser tatsächlich vertrat\. Als er aber dessen Auffassung verstanden und erkannt hatte, dass sie irrig war, stimmte er ihn mit Argumenten um und überzeugte ihn durch Beweise\. So führte er ihn zur wahren Lehre zurück und brachte ihn wieder zu seiner früheren, richtigen Auffassung\. Noch erhalten sind Schriften von Beryllus und von der Synode, die seinetwegen abgehalten wurde\. Darin sind die Fragen festgehalten, die Origenes ihm stellte, die Gespräche, die in seiner Gemeinde geführt wurden, und alles, was damals unternommen wurde\. Die älteren Brüder unter uns haben noch vieles andere über Origenes überliefert\. Ich halte es für angebracht, das auszulassen, weil es nicht zu diesem Werk gehört\. Was wir aber über ihn festzuhalten für nötig hielten, lässt sich in der Apologie nachlesen, die wir und Pamphilus, der heilige Märtyrer unserer Zeit, zu seiner Verteidigung geschrieben haben\. Wegen derer, die nach Fehlern suchten, haben wir diese Schrift gemeinsam und mit Sorgfalt ausgearbeitet\.
