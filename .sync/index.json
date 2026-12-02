@@ -140,6 +140,48 @@
     "contentRevision": "sha256:d1732726426716a930269f0703c3d14e4db7e2d8c3458fe0b64014631947cb5a"
   },
   {
+    "workId": "f41d5622-d49e-4224-9c26-08defab33004",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Die Sakramente, Buch 1",
+    "directory": "werke/Ambrosius von Mailand/Die Sakramente/Die Sakramente, Buch 1",
+    "contentRevision": "sha256:037c07176658664f306e8ee75bfbe6995896c335e565b21c267bb813fd30b1d6"
+  },
+  {
+    "workId": "a2c8ec83-173f-4907-a2a5-08dee664dc0b",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Die Sakramente, Buch 2",
+    "directory": "werke/Ambrosius von Mailand/Die Sakramente/Die Sakramente, Buch 2",
+    "contentRevision": "sha256:b68f251c766988305fd9e6f994372baaf64eec5d2db98820b46e436f9e547923"
+  },
+  {
+    "workId": "0ff74bfb-0077-4d89-d870-08df4f215b71",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Die Sakramente, Buch 3",
+    "directory": "werke/Ambrosius von Mailand/Die Sakramente/Die Sakramente, Buch 3",
+    "contentRevision": "sha256:15cf4b3a59fffe5302e9d596e749b9b18b0be77e340eb7c83a7b46725752cd41"
+  },
+  {
+    "workId": "5a4005ab-e23f-492b-d871-08df4f215b71",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Die Sakramente, Buch 4",
+    "directory": "werke/Ambrosius von Mailand/Die Sakramente/Die Sakramente, Buch 4",
+    "contentRevision": "sha256:5c685f8eae705a489b97dde0896803e4c9c5a8746e19ae19846193b74adf0d6a"
+  },
+  {
+    "workId": "1891ca33-2251-4acf-a2a4-08dee664dc0b",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Die Sakramente, Buch 5",
+    "directory": "werke/Ambrosius von Mailand/Die Sakramente/Die Sakramente, Buch 5",
+    "contentRevision": "sha256:9f71f348c0ae318bdecbbbd7163abfeba496ba2b33c454a614831bdafc4dab07"
+  },
+  {
+    "workId": "7d8c2f0a-671f-412b-d872-08df4f215b71",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Die Sakramente, Buch 6",
+    "directory": "werke/Ambrosius von Mailand/Die Sakramente/Die Sakramente, Buch 6",
+    "contentRevision": "sha256:ea4ba24f0ce2b3f31bede98443fe8f5c2900bb5c8b4367e43a49052de706fd9b"
+  },
+  {
     "workId": "5c31cad1-7e14-4b20-bcd7-08df20c6ce7a",
     "authorName": "Ambrosius von Mailand",
     "title": "Isaak oder die Seele",
@@ -1869,6 +1911,34 @@
     "contentRevision": "sha256:e1adf9902377e3ad02df1e6512cefad13cd2482d78ebd518b75bbd975b9f4a94"
   },
   {
+    "workId": "59d53fb7-3f3b-4586-4964-08df4faa0a0a",
+    "authorName": "Bede Venerabilis",
+    "title": "Kirchengeschichte des englischen Volkes, Buch 1",
+    "directory": "werke/Bede Venerabilis/Kirchengeschichte des englischen Volkes/Kirchengeschichte des englischen Volkes, Buch 1",
+    "contentRevision": "sha256:fd7820be169cd0714cb1d71d6a2cda3d15b0932820a48d588cb468e78115d0e9"
+  },
+  {
+    "workId": "4d10c04f-e826-47ae-4965-08df4faa0a0a",
+    "authorName": "Bede Venerabilis",
+    "title": "Kirchengeschichte des englischen Volkes, Buch 3",
+    "directory": "werke/Bede Venerabilis/Kirchengeschichte des englischen Volkes/Kirchengeschichte des englischen Volkes, Buch 3",
+    "contentRevision": "sha256:06c4938c87ad98306319897d276b8284b07e4abf348b2559fabaa5bed96f5609"
+  },
+  {
+    "workId": "d7b5ae9b-85f0-4f76-4966-08df4faa0a0a",
+    "authorName": "Bede Venerabilis",
+    "title": "Kirchengeschichte des englischen Volkes, Buch 4",
+    "directory": "werke/Bede Venerabilis/Kirchengeschichte des englischen Volkes/Kirchengeschichte des englischen Volkes, Buch 4",
+    "contentRevision": "sha256:d5168a92d822b4a96154c2787f5c4ba3add09397eaf988f97e6fd510d5b199b1"
+  },
+  {
+    "workId": "d7f41cfa-a771-4d20-4967-08df4faa0a0a",
+    "authorName": "Bede Venerabilis",
+    "title": "Kirchengeschichte des englischen Volkes, Buch 5",
+    "directory": "werke/Bede Venerabilis/Kirchengeschichte des englischen Volkes/Kirchengeschichte des englischen Volkes, Buch 5",
+    "contentRevision": "sha256:afa1388445903105717534e2ed1afd6a0201cb45d685e295714ab8766a4bd644"
+  },
+  {
     "workId": "883b281d-c38f-4f53-431b-08df3c57f75d",
     "authorName": "Bede Venerabilis",
     "title": "Kommentar zu Markus, Buch 1",
@@ -2611,6 +2681,69 @@
     "contentRevision": "sha256:178f6cd67c1dbf518fa5c2b38549d237599f1431e25f03c521ad795b802ae8a3"
   },
   {
+    "workId": "3aa40306-3805-45f3-e4d6-08dd0635942f",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 1",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 1",
+    "contentRevision": "sha256:d231d26ec43bdab267973877d96ccfcfeecac171408764c48d69d10cee987d8a"
+  },
+  {
+    "workId": "5ffe1aa9-2ce0-479c-9140-08df200aaa32",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 10",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 10",
+    "contentRevision": "sha256:16de1c7b737ff8450b2b577661dedc23864ed9aa1499cce4a991aae8c2d5c41f"
+  },
+  {
+    "workId": "b6a9bd70-6933-44a1-e4e0-08dd0635942f",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 2",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 2",
+    "contentRevision": "sha256:babde51f7510e40c482a3dd94e8c4164fad31fcb34b13094de1ba46467644f8b"
+  },
+  {
+    "workId": "9ef8f8e2-2486-413a-945b-08df4fa9a3d5",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 3",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 3",
+    "contentRevision": "sha256:e48d00f40a3179e67b11cbac76b76172309e0123a4899683860d8e8d8dfebefe"
+  },
+  {
+    "workId": "431c397e-8cf8-4b51-7247-08df1bbdfa0a",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 4",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 4",
+    "contentRevision": "sha256:bcd4f3e3844fd33a6a0016d0b250431634fb0c8241d8c19f4ba1335cec8ed26f"
+  },
+  {
+    "workId": "eda1beea-a58e-449d-b349-08deba6aa462",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 6",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 6",
+    "contentRevision": "sha256:79fc20738de276527a8f18ba7e722d881af0b5d8d0d0d80e3d84d9bcccfa236e"
+  },
+  {
+    "workId": "d22ef41e-80cc-4bc2-9143-08df200aaa32",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 7",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 7",
+    "contentRevision": "sha256:e56605d3c73679752449344c58061d768646ddf8d88e66deb437cca06596639d"
+  },
+  {
+    "workId": "ef1ad498-42c8-4e78-e9e8-08ddd77ed12d",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 8",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 8",
+    "contentRevision": "sha256:9d620ea5dc87b25f28444d60370e112a33a7798f80f9c721976a81468f82eb17"
+  },
+  {
+    "workId": "b78bdd51-fbd1-4b02-945c-08df4fa9a3d5",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 9",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 9",
+    "contentRevision": "sha256:332937cd06f3a141cbef3b87f6a40426232b12675c2952340643430da6a85562"
+  },
+  {
     "workId": "87d60aac-477c-497d-252b-08dd75f9cbf5",
     "authorName": "Eusebius",
     "title": "Psalm 1",
@@ -2658,6 +2791,48 @@
     "title": "Brief an Papst Petrus über die acht Laster",
     "directory": "werke/Eutropius von Valencia/Brief an Papst Petrus über die acht Laster",
     "contentRevision": "sha256:d76c7e3b68e30329811df1d3050a8bd0b90099c5a28588e79ef4fd8fef70aa3c"
+  },
+  {
+    "workId": "0cdd3e68-237e-4751-35aa-08df28a55220",
+    "authorName": "Evagrius Scholastikus",
+    "title": "Kirchengeschichte, Buch 1",
+    "directory": "werke/Evagrius Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 1",
+    "contentRevision": "sha256:27d930715c49bc9a3a12347ab682c2618b34f686daf26a4ddaa9edc4758b442b"
+  },
+  {
+    "workId": "49555a86-a732-48ec-495f-08df4faa0a0a",
+    "authorName": "Evagrius Scholastikus",
+    "title": "Kirchengeschichte, Buch 2",
+    "directory": "werke/Evagrius Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 2",
+    "contentRevision": "sha256:aca973c2de59dfa059ae5ceb52745ebe02408625f3573820e8651b8e7af4eedc"
+  },
+  {
+    "workId": "03c2e83d-6585-428f-4960-08df4faa0a0a",
+    "authorName": "Evagrius Scholastikus",
+    "title": "Kirchengeschichte, Buch 3",
+    "directory": "werke/Evagrius Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 3",
+    "contentRevision": "sha256:724625bc53c88d6792d4bbcd1b372776a3bc9f31f87e69cc1234852bc850dbe2"
+  },
+  {
+    "workId": "0d55bc39-d3ab-4e70-4961-08df4faa0a0a",
+    "authorName": "Evagrius Scholastikus",
+    "title": "Kirchengeschichte, Buch 4",
+    "directory": "werke/Evagrius Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 4",
+    "contentRevision": "sha256:c0275bdc23022fecbd1b2f61526a3d473eb5d5ae61ab6e601c6a1c0bdec95c06"
+  },
+  {
+    "workId": "8d1e74dd-3402-414f-4962-08df4faa0a0a",
+    "authorName": "Evagrius Scholastikus",
+    "title": "Kirchengeschichte, Buch 5",
+    "directory": "werke/Evagrius Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 5",
+    "contentRevision": "sha256:b090d1d6a7792cfa01ff157ea0d266e8a6ebd431cede56874012bb9bbc63bbf9"
+  },
+  {
+    "workId": "43477483-4500-41c7-4963-08df4faa0a0a",
+    "authorName": "Evagrius Scholastikus",
+    "title": "Kirchengeschichte, Buch 6",
+    "directory": "werke/Evagrius Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 6",
+    "contentRevision": "sha256:43bcc8f560f82d6bc6ddb72d2d4a3f1e75dba16c356f61ce2c685c6498c8cb94"
   },
   {
     "workId": "915fb42a-65f1-4f82-403d-08df4bc904e7",
@@ -3164,6 +3339,13 @@
     "contentRevision": "sha256:279281085b602974475869919cb76528625797cbf3f0529778aeb165b1e4c44f"
   },
   {
+    "workId": "c3720d0a-6c00-46ec-cd01-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 9",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 9",
+    "contentRevision": "sha256:9726314b3d36a27dc294da31cfa2b65e2829ab964d9855ed856d80371de5f779"
+  },
+  {
     "workId": "f25ea879-690d-4151-1244-08df46eb831d",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Vorwort",
@@ -3225,6 +3407,13 @@
     "title": "Auslegung des Predigers, Buch 2",
     "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 2",
     "contentRevision": "sha256:f352b1ca0663997fb8ef90b22f6487173a4690a46fb7a5bbb69223f4b19ded69"
+  },
+  {
+    "workId": "3b8bd1e8-820e-4943-19b9-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 3",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 3",
+    "contentRevision": "sha256:33abda0a144929f7f293b1603589c84a2ba7eb2e80b296d7ef0588717a4160ba"
   },
   {
     "workId": "feb4be0a-cb3c-4fec-ef76-08df374b6d26",
@@ -8722,6 +8911,20 @@
     "contentRevision": "sha256:811517d11fc62c0c8cfe85c2593b8f0cb005310b7569376879de33f52b0016aa"
   },
   {
+    "workId": "0310dec0-f80b-4bb1-3058-08dee4f5be62",
+    "authorName": "Sokrates Scholastikus",
+    "title": "Kirchengeschichte, Buch 5",
+    "directory": "werke/Sokrates Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 5",
+    "contentRevision": "sha256:f92c0fc087c34ac8af56fadb28a01333bda8f4965babb4d2970b3e2777755790"
+  },
+  {
+    "workId": "469a389f-c511-431c-e9ea-08ddd77ed12d",
+    "authorName": "Sokrates Scholastikus",
+    "title": "Kirchengeschichte, Buch 6",
+    "directory": "werke/Sokrates Scholastikus/Kirchengeschichte/Kirchengeschichte, Buch 6",
+    "contentRevision": "sha256:9bf28a85418a17fe12a05dceaf991bc7bde3bfb2e8f55a7bfc9a8d7223bdb52b"
+  },
+  {
     "workId": "1591360a-414c-4855-0898-08df4e280a78",
     "authorName": "Sokrates Scholastikus",
     "title": "Kirchengeschichte, Buch 7",
@@ -8736,6 +8939,20 @@
     "contentRevision": "sha256:ac087f54c85c681fcb682b856ad094a0f968415b84e2d150ff009885038c6842"
   },
   {
+    "workId": "210e98c0-eefa-44a1-8459-08dd6ddbedf8",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 2",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 2",
+    "contentRevision": "sha256:3def5205d1106d3183098ffd31d72df71144732508e6cda53fcffde3663532a3"
+  },
+  {
+    "workId": "2514f808-b786-43b4-90d5-08df4e310087",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 3",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 3",
+    "contentRevision": "sha256:f96a05bf430261198a576063c065f21d21636e9aae908916ddedb720d78823e6"
+  },
+  {
     "workId": "59dfe783-f8c7-4abd-034d-08df3f4e04ff",
     "authorName": "Sozomenos",
     "title": "Kirchengeschichte, Buch 4",
@@ -8748,6 +8965,13 @@
     "title": "Kirchengeschichte, Buch 5",
     "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 5",
     "contentRevision": "sha256:a7aa972d5aaa9fe86db8b330a23e2c1284c870c2ea304555437f66ddf55b1f90"
+  },
+  {
+    "workId": "96778365-856d-4875-305a-08dee4f5be62",
+    "authorName": "Sozomenos",
+    "title": "Kirchengeschichte, Buch 6",
+    "directory": "werke/Sozomenos/Kirchengeschichte/Kirchengeschichte, Buch 6",
+    "contentRevision": "sha256:402964364ccc0019ccb3d0880075183ecfc49969b6c00b0586eb984b3f843c33"
   },
   {
     "workId": "ae915eb0-674c-464a-b884-08df3e3756d6",
@@ -9037,6 +9261,13 @@
     "contentRevision": "sha256:36c9094c169bd98feff6e56a14bcac6e6ac81db81c87d0db38ef5f102bed140b"
   },
   {
+    "workId": "1fa7c520-4bff-45cc-67d6-08deaebb3902",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Eranistes",
+    "directory": "werke/Theodoret von Kyrrhos/Eranistes",
+    "contentRevision": "sha256:428a18652994a8258af0d3ae099132d75692fb1805b530e2f9664dadb04a73b2"
+  },
+  {
     "workId": "dbc1ffd9-3d68-4bb7-ef75-08df374b6d26",
     "authorName": "Theodoret von Kyrrhos",
     "title": "Fragen zu Exodus",
@@ -9077,6 +9308,34 @@
     "title": "Kirchengeschichte, Buch 1",
     "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 1",
     "contentRevision": "sha256:9adeeaff51d1ec3564186719225e53fa4375fed7297b1fcf92aa4cc6aaacccec"
+  },
+  {
+    "workId": "b5dc9160-2377-41bb-90d6-08df4e310087",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Kirchengeschichte, Buch 2",
+    "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 2",
+    "contentRevision": "sha256:bc90688e37aed45c90d921a202bf4c5461a97c7a87451ca233cb8340d2fa75c9"
+  },
+  {
+    "workId": "5c8222d9-5998-4886-97cb-08df1efbfc61",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Kirchengeschichte, Buch 3",
+    "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 3",
+    "contentRevision": "sha256:4a3693252c4ffda2c27deb5f4d713ae394fba0e8a45e750692946cdccec765ce"
+  },
+  {
+    "workId": "1c180a79-a4ae-4ac7-8dcf-08df47ef9961",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Kirchengeschichte, Buch 4",
+    "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 4",
+    "contentRevision": "sha256:d70f077fe028cd34a8e974076e823da35155f5a499fe7a14437f2fff8dd358cd"
+  },
+  {
+    "workId": "9d2c912f-966f-41a0-97cc-08df1efbfc61",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Kirchengeschichte, Buch 5",
+    "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 5",
+    "contentRevision": "sha256:f1cb2412e22418d8c6a81b68a9553087b612fb4d93b18826bba09a615ea5bd17"
   },
   {
     "workId": "1e32d4ff-1e16-4d26-9f1c-08dd829729ab",

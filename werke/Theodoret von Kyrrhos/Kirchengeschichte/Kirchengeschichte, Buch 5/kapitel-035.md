@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 5 – Kapitel 35: Alexander gewinnt die Eustathianer für Antiochiens kirchliche Einheit und besiegelt sie mit gemeinsamem Lobgesang
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-5#kapitel-13bac01e-7c00-484c-7609-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu dieser Zeit war Kyrill Bischof von Alexandria\. Er war der Neffe des Theophilos und hatte den Bischofssitz seines Onkels übernommen\. Der Kirche von Jerusalem stand Johannes vor, ein bewundernswerter Mann\. Er war der Nachfolger Kyrills, von dem wir schon gesprochen haben\. Die Kirche von Antiochien hatte Alexander zum Hirten, dessen Lebensführung seinem Bischofsamt entsprach\. Denn die Zeit vor seinem Bischofsamt hatte er auf dem Ringplatz der Askese verbracht und sich dort ausgiebig geübt\. So erwies er sich als tapferer Kämpfer: Er lehrte durch sein Wort und bekräftigte es durch sein Leben\. Alexander war auf Porphyrios gefolgt, der nach Flavian dort das Ruder übernommen und viele Zeugnisse seiner Menschenfreundlichkeit hinterlassen hatte\. Porphyrios zeichnete sich durch seinen Scharfsinn aus, der gottbegnadete Alexander dagegen durch seine Askese und Weisheit, sein Leben ohne Besitz, den Fluss seiner Rede und zahllose weitere Gnadengaben\.
+
+Auch die Gruppe um den großen Eustathios vereinte Alexander mit dem übrigen Leib der Kirche\. Was einst Paulinos und nach ihm Euagrios nicht zugelassen hatten, brachte er durch Zureden und Bitten zustande\. Aus dem Stegreif richtete er ein Fest aus, wie es noch niemand gesehen hatte\. Denn er nahm alle mit, die seinen Glauben teilten, Geistliche wie Laien, und ging zur Versammlung der anderen\. Auch sie nahm er mit, und während sie sangen, verwob er die Lobgesänge zu einem einzigen Klang\. Vom Westtor bis zur größten Kirche füllte er den ganzen Marktplatz mit Menschen\. So führte er einen vernunftbegabten Strom vor Augen, der es dem vorbeifließenden Fluss gleichtat\. Bei diesem Anblick stöhnten und klagten die Juden, die Anhänger der Schandlehre des Arius und der winzige Rest der Heiden; sie sahen auch, wie die anderen Ströme ins Meer der Kirche mündeten\. Als Erster trug Alexander den Namen des berühmten Johannes in die kirchlichen Diptychen ein\.

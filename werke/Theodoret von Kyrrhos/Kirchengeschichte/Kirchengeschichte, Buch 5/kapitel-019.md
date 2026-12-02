@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 5 – Kapitel 19: Die Kaiserin dient Gott in der Krankenpflege und mahnt ihren Mann, nach Gottes Gesetz zu regieren
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-5#kapitel-aa23f174-315b-4c75-75f9-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Kaiser empfing aber auch von anderer Seite Hilfe\. Denn die Frau, die mit ihm das Joch der Ehe auf sich genommen hatte, erinnerte ihn immer wieder an die göttlichen Gesetze, in denen sie sich zuvor selbst gründlich geschult hatte\. Die Macht, die ihr die Kaiserwürde verlieh, machte sie nämlich nicht überheblich, sondern fachte ihre Sehnsucht nach Gott noch stärker an\. Denn die Größe der Wohltat ließ ihre Liebe zum Wohltäter weiter wachsen\. So kümmerte sie sich denn auch auf vielerlei Weise um Menschen, die am Leib versehrt und an allen Gliedern schwer geschädigt waren\. Sie zog dazu weder Diener noch Leibwächter heran, sondern legte selbst Hand an, suchte die Menschen in ihren Unterkünften auf und besorgte jedem, was er brauchte\. Ebenso ging sie von einer kirchlichen Herberge zur nächsten und pflegte dort eigenhändig die Bettlägerigen\. Sie nahm selbst den Kochtopf zur Hand, kostete die Brühe, brachte ihnen die Schüssel, brach das Brot, reichte ihnen die Bissen, spülte den Becher aus und verrichtete auch sonst alles, was gewöhnlich die Aufgabe von Dienern und Mägden war\.
+
+Wenn man sie davon abhalten wollte, selbst Hand anzulegen, erwiderte sie: „Gold auszuteilen gehört zur Kaiserwürde\. Für eben diese Würde aber bringe ich dem, der sie mir verliehen hat, den Dienst meiner eigenen Hände dar\.“ Auch zu ihrem Mann sagte sie immer wieder: „Denk stets daran, mein Mann, was du früher warst und was du jetzt geworden bist\. Denn wenn du dir das immer vor Augen hältst, wirst du deinem Wohltäter gegenüber nicht undankbar sein, sondern die Herrschaft, die du empfangen hast, nach dem Gesetz ausüben und so dem dienen, der sie dir verliehen hat\.“ Solche Worte sprach sie immer wieder\. Für die Saat der Tugend ihres Mannes waren sie wie Wasser, das ihr nicht besser hätte bekommen können\. Sie starb jedoch vor ihrem Mann\. Einige Zeit nach ihrem Tod geschah Folgendes, und daran zeigte sich, wie sehr der Kaiser an ihr hing\.

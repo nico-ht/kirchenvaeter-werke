@@ -1,0 +1,48 @@
+# Kirchengeschichte, Buch 5
+
+Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-5) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Gottes Langmut findet an Valens ihre Grenze: Er wird bestraft, und Gratian übernimmt das ganze Reich](kapitel-001.md)
+- [Kapitel 2: Gratian ruft die vertriebenen Bischöfe zurück und übergibt die Kirchen denen, die mit Damasus Gemeinschaft halten](kapitel-002.md)
+- [Kapitel 3: Flavian widerlegt Paulinus und Apollinaris vor Sapor, der die Kirchen Meletius übergibt](kapitel-003.md)
+- [Kapitel 4: Meletius und Eusebius stärken die Gemeinden durch Bischofsweihen, bis Eusebius in Doliche das Martyrium erleidet](kapitel-004.md)
+- [Kapitel 5: Theodosius zieht im Vertrauen auf den Glauben siegreich aus, doch Gratian lässt den Sieg auf seinen Wunsch prüfen](kapitel-005.md)
+- [Kapitel 6: Zum Kaiser im Osten erhoben, ruft Theodosius die Bischöfe zur Wiederherstellung der kirchlichen Eintracht zusammen](kapitel-006.md)
+- [Kapitel 7: In Konstantinopel erkennt der Kaiser Meletius aus seinem Traum wieder und bittet die Bischöfe um Rat](kapitel-007.md)
+- [Kapitel 8: Gregor tritt um der Eintracht willen zurück, und die Synode weiht Nektarius und bekräftigt den Glauben von Nicäa](kapitel-008.md)
+- [Kapitel 9: Konstantinopels Synode wirbt in Rom mit dem Bekenntnis von Nicäa und rechtmäßigen Bischofsweihen um kirchliche Einheit](kapitel-009.md)
+- [Kapitel 10: Rom bekräftigt die Absetzung des Timotheus und bekennt Christus als ganz Mensch und ganz Gott](kapitel-010.md)
+- [Kapitel 11: Für Damasus gründet das Heil im Glauben an den einen Gott in drei Personen und in der Taufe auf sie](kapitel-011.md)
+- [Kapitel 12: Nach Gratians Sturz reißt Maximus die Herrschaft im Westen an sich, weil er den jungen Valentinian unterschätzt](kapitel-012.md)
+- [Kapitel 13: Als Valentinian auf Justinas Drängen die arianische Lehre fördert, weigert sich Ambrosius, die Kirche preiszugeben](kapitel-013.md)
+- [Kapitel 14: Maximus mahnt Valentinian zum Glauben seines Vaters und treibt ihn durch den Vormarsch auf Mailand zur Flucht](kapitel-014.md)
+- [Kapitel 15: Theodosius führt Valentinian erst zum Glauben seines Vaters zurück und gibt ihm dann sein Reich wieder](kapitel-015.md)
+- [Kapitel 16: Amphilochius bewegt Theodosius zum Verbot arianischer Versammlungen, indem er Arcadius die Ehre verweigert](kapitel-016.md)
+- [Kapitel 17: Vom Zorn getrieben lässt der Kaiser in Thessaloniki Schuldige und Unschuldige ohne Gerichtsurteil töten](kapitel-017.md)
+- [Kapitel 18: Ambrosius weist Theodosius zurecht, und der Kaiser nimmt Buße und die Grenzen seiner Macht an](kapitel-018.md)
+- [Kapitel 19: Die Kaiserin dient Gott in der Krankenpflege und mahnt ihren Mann, nach Gottes Gesetz zu regieren](kapitel-019.md)
+- [Kapitel 20: Ambrosius’ Gesetz hält die Strafe auf, Makedonios besänftigt den Kaiser mit dem Verweis auf Gottes Ebenbild](kapitel-020.md)
+- [Kapitel 21: Theodosius ordnet den Tempelabriss an, und Marcellus bringt den Zeustempel von Apamea durch Gebet zu Fall](kapitel-021.md)
+- [Kapitel 22: Theophilus befreit Alexandria vom Götzendienst, indem er den Priesterbetrug und die Ohnmacht der Götterbilder enthüllt](kapitel-022.md)
+- [Kapitel 23: Theodosius verteidigt Flavian, und dessen Gesandte legen den siebzehnjährigen Kirchenstreit mit Rom bei](kapitel-023.md)
+- [Kapitel 24: Im Vertrauen auf das Kreuz tritt Theodosius gegen Eugenius an und siegt mit göttlichem Beistand](kapitel-024.md)
+- [Kapitel 25: Die Söhne des Kaisers erben seine Herrschaft und die Frömmigkeit, die nach seiner Mahnung den Frieden wahrt](kapitel-025.md)
+- [Kapitel 26: Nach Telemachius’ Martyrium in der Arena schafft Honorius die Gladiatorenkämpfe in Rom ab](kapitel-026.md)
+- [Kapitel 27: Arcadius zeigt seinen Eifer für die Kirche, indem er Johannes zum Bischof von Konstantinopel bestellen lässt](kapitel-027.md)
+- [Kapitel 28: Johannes setzt auch über Konstantinopel hinaus durch, dass die Lebensführung der Ehre des Priesteramts entspricht](kapitel-028.md)
+- [Kapitel 29: Mit kaiserlichen Gesetzen und den Gaben gläubiger Frauen lässt er Phöniziens letzte heidnische Tempel abreißen](kapitel-029.md)
+- [Kapitel 30: Die apostolische Verkündigung in der Sprache der Skythen gewinnt viele von der arianischen Lehre zurück](kapitel-030.md)
+- [Kapitel 31: Apostolische Sorge für die Kirchen zeigt sich in neuen Hirten und im Vorgehen gegen Marcions Lehre](kapitel-031.md)
+- [Kapitel 32: Johannes widersetzt sich Gainas vor dem Kaiser: Beten darf er in jeder Kirche, doch keine wird ihm überlassen](kapitel-032.md)
+- [Kapitel 33: Der Freimut des Gesandten im Glauben zeigt, wie Tugend selbst erbitterten Feinden Ehrfurcht einflößt](kapitel-033.md)
+- [Kapitel 34: Nach der ungerechten Verbannung erneuert der Westen die Kirchengemeinschaft erst, als der Verbannte wieder geehrt wird](kapitel-034.md)
+- [Kapitel 35: Alexander gewinnt die Eustathianer für Antiochiens kirchliche Einheit und besiegelt sie mit gemeinsamem Lobgesang](kapitel-035.md)
+- [Kapitel 36: Der Kaiser zeigt seine Frömmigkeit in der Fürbitte am Schrein und im Dank für Gottes Schutz](kapitel-036.md)
+- [Kapitel 37: Weil der Kaiser sich Gottes Gesetzen unterwirft, schützt Gott sein Reich vor Skythen und Persern](kapitel-037.md)
+- [Kapitel 38: Theodot folgt Alexander in Antiochien und nimmt die Apollinarier auf, doch viele bleiben von ihrer alten Lehre geprägt](kapitel-038.md)
+- [Kapitel 39: Die Christenverfolgung in Persien bricht den Glauben nicht, sondern stärkt die Standhaftigkeit der Gläubigen](kapitel-039.md)
+- [Kapitel 40: Mit Theodors und Theodots Tod endet die Kirchengeschichte, mit den Bischofsfolgen der großen Städte schließt das Werk](kapitel-040.md)

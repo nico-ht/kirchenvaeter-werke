@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 5 – Kapitel 5: Theodosius zieht im Vertrauen auf den Glauben siegreich aus, doch Gratian lässt den Sieg auf seinen Wunsch prüfen
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-5#kapitel-c30ccab1-2f1c-4ca9-75eb-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Damals war Theodosius wegen des Ansehens seiner Vorfahren ebenso wie wegen seiner eigenen Tapferkeit weithin berühmt\. Eben deshalb traf ihn der Neid seiner Ranggenossen und Landsleute, sodass er sich in Spanien aufhielt\. Dort war er nämlich geboren und aufgewachsen\. Der Kaiser wusste nicht, was er tun sollte: Den Barbaren war der Sieg zu Kopf gestiegen; sie schienen schwer zu bekämpfen und waren es auch\. Einen Ausweg aus der Not sah er darin, Theodosius die Führung des Heeres zu übertragen\. Sogleich ließ er ihn aus Spanien holen, ernannte ihn zum Feldherrn und schickte ihn mit dem zusammengezogenen Heer ins Feld\. Theodosius aber wappnete sich mit dem Glauben und zog voller Zuversicht aus\. Als er Thrakien betrat und die Barbaren heranrücken sah, stellte er sein Heer zur Schlacht auf\. Als es zum Scharmützel kam, hielten die Barbaren dem Ansturm nicht stand und gaben ihre Schlachtordnung auf\. Sie ergriffen die Flucht, und die Römer setzten ihnen mit aller Kraft nach\. Unter den Barbaren kam es zu einem Blutbad\.
+
+Denn sie wurden nicht nur von den Römern getötet, sondern töteten sich auch gegenseitig\. Die meisten wurden so getötet; nur wenige entkamen unbemerkt und setzten über die Donau\. Der hervorragende Feldherr verteilte sein Heer auf die umliegenden Städte und ritt sogleich in aller Eile selbst zu Kaiser Gratian, um ihm die Nachricht von seinem Sieg zu überbringen\. Selbst dem Kaiser erschien der Bericht unglaubwürdig, so sehr überraschte ihn das Geschehene\. Diejenigen aber, die der Neid mit seinen Pfeilen traf, behaupteten, Theodosius sei geflohen und habe das Heer zugrunde gerichtet\. Daraufhin bat Theodosius den Kaiser, seine Widersacher hinzuschicken und so feststellen zu lassen, wie viele Barbaren getötet worden waren\. Schon an der Beute, sagte er, lasse sich die Zahl leicht ermitteln\. Der Kaiser ging darauf ein und schickte Leute aus, die sich vor Ort ein Bild machen und ihm berichten sollten, was geschehen war\.

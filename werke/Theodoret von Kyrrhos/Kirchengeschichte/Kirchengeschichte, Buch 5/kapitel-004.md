@@ -1,0 +1,22 @@
+# Kirchengeschichte, Buch 5 – Kapitel 4: Meletius und Eusebius stärken die Gemeinden durch Bischofsweihen, bis Eusebius in Doliche das Martyrium erleidet
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-von-kyrrhos-kirchengeschichte-buch-5#kapitel-9c6408e1-3b15-46ab-75ea-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Apollinarius aber, dem die Leitung der Kirchen entgangen war, verkündete von da an offen die neu eingeführte Lehre und erklärte sich zum Oberhaupt der Häresie\. Er selbst hielt sich meist in Laodicea auf\. In Antiochien hatte er schon zuvor Vitalius geweiht, der sich durch einen vorbildlichen Lebenswandel auszeichnete und in den Lehren der Apostel aufgewachsen war, sich später aber die Krankheit zuzog\. Der heilige Meletius setzte Diodor, den ich schon erwähnt habe, als Hirten von Tarsus ein und vertraute ihm das Volk der Kilikier an\. Diodor hatte das Schiff der Kirche in einem furchtbaren Sturm vor dem Untergang bewahrt\. Die bischöfliche Leitung von Apamea vertraute Meletius Johannes an\. Dieser stammte aus angesehenem Geschlecht, glänzte aber mehr durch seine eigenen Verdienste als durch die seiner Vorfahren\. Denn sein Wort zeichnete ihn ebenso aus wie sein Leben\. Er steuerte die Gemeinschaft seiner Glaubensgenossen durch den Sturm; dabei stand ihm der lobenswerte Stephanus zur Seite\.
+
+Doch auch ihn berief der heilige Meletius zu anderen Kämpfen\. Als er nämlich erfuhr, dass Eudoxius durch sein schändliches Wirken Germanikeia verdorben hatte, sandte er Stephanus als Arzt dorthin, um das Übel abzuwehren\. Denn dieser war in allen Zweigen der griechischen Bildung geschult und in den göttlichen Lehren aufgewachsen\. Meletius wurde in seiner Hoffnung nicht enttäuscht: Mit seiner geistlichen Lehre machte Stephanus aus den Wölfen Schafe\. Nach seiner Rückkehr aus der Verbannung weihte der große Eusebius in Beröa den weithin berühmten Akakios und in Hierapolis Theodot, dessen asketisches Leben bis heute alle rühmen\. Für Chalkis weihte er Eusebius und für unser Kyrrhos Isidor\. Beide waren bewundernswerte Männer, die sich durch ihren Eifer für Gott auszeichneten\. Auch jenen Eulogius, der für die Lehren der Apostel gekämpft hatte und zusammen mit Protogenes nach Antinoë geschickt worden war, soll er zum Hirten von Edessa geweiht haben\. Denn das Leben des gottbegnadeten Barses war bereits zu Ende gegangen\.
+
+Eulogius setzte seinen Kampfgefährten Protogenes in Karrhai ein und schenkte so der Stadt, der es nicht gut ging, einen Arzt, der das Übel abwehren sollte\. Zuletzt weihte der heilige Eusebius Maris zum Bischof von Doliche\. Das kleine Städtchen war damals von der arianischen Krankheit erfasst\. Der große Eusebius kam nach Doliche, um Maris auf dem Bischofssitz einzusetzen, einen Mann, der sich durch vielerlei Tugenden auszeichnete und alles Lob verdiente\. Als Eusebius die Stadt betrat, ließ eine Frau, die ganz von der arianischen Krankheit erfüllt war, vom Dach herab einen Ziegel auf ihn fallen\. Der Ziegel zerschmetterte ihm den Kopf und schickte ihn wenig später hinüber in das bessere Leben\. Im Sterben trug er den Anwesenden auf, der Frau für ihre Tat keinerlei Strafe aufzuerlegen, und band sie durch einen Eid daran\. Denn er folgte dem Beispiel seines Herrn, der für die betete, die ihn gekreuzigt hatten: „Vater, vergib ihnen, denn sie wissen nicht, was sie tun\.[^bible-b79cdbae-f37a-4679-8109-3028654d1e01]“ Ebenso folgte er dem Beispiel des Stephanus, der demselben Herrn diente und, nachdem viele Schauer von Steinen auf ihn niedergegangen waren[^bible-784f57a3-ba03-477e-9d0b-aa94ab898656], rief:
+
+„Herr, rechne ihnen diese Sünde nicht an\.[^bible-d9f4c26d-6105-49fa-b621-12a7a772f972]“ So endete nach Kämpfen aller Art das Leben des großen Eusebius\. Den Barbaren in Thrakien war er entkommen, den Händen der gottlosen Häretiker aber entkam er nicht\. Doch durch sie gewann er den Kranz des Martyriums\. Dies alles geschah nach der Rückkehr der Bischöfe\. Als aber Gratian erfuhr, dass die Barbaren, die Valens verbrannt hatten, Thrakien verwüsteten, verließ er Italien und kam nach Pannonien\.
+
+## Bibelverweise
+
+[^bible-784f57a3-ba03-477e-9d0b-aa94ab898656]: Apg 7,58–Apg 7,59
+[^bible-b79cdbae-f37a-4679-8109-3028654d1e01]: Lk 23,34
+[^bible-d9f4c26d-6105-49fa-b621-12a7a772f972]: Apg 7,60

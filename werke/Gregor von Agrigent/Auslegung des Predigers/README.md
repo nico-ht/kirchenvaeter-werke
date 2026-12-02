@@ -10,3 +10,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 - [Auslegung des Predigers, Buch 1](Auslegung%20des%20Predigers%2C%20Buch%201/) · 1 Kapitel
 - [Auslegung des Predigers, Buch 2](Auslegung%20des%20Predigers%2C%20Buch%202/) · 1 Kapitel
+- [Auslegung des Predigers, Buch 3](Auslegung%20des%20Predigers%2C%20Buch%203/) · 1 Kapitel
