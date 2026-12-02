@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 3 – Kapitel 23: Ursacius und Valens widerrufen ihre Vorwürfe und zeigen damit, dass Athanasius in Tyrus zu Unrecht verurteilt wurde
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-3#kapitel-c9b481e1-456f-400e-755d-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So lautete das Schreiben der Synode von Palästina\. Was nun hinzukam, war für Athanasius von größter Bedeutung, denn es zeigte in aller Deutlichkeit, dass die in Tyrus Versammelten ihn zu Unrecht verurteilt hatten\. Valens und Ursacius waren nämlich, wie bereits berichtet, mit Theognis und seinen Begleitern in den Bezirk der Mareotis gereist, um zu untersuchen, ob Athanasius, wie Ischyrion in seiner Anklageschrift behauptet hatte, einen heiligen Kelch zerbrochen hatte\. Nun bereuten sie ihr Vorgehen und schrieben an Julius, den Bischof von Rom: „Ursacius und Valens an den allerseligsten Herrn Papst Julius\.
+
+Es steht fest, dass wir früher in unseren Briefen zahlreiche schwere Anschuldigungen gegen Bischof Athanasius erhoben haben\. Als du uns in deiner Güte schriftlich auffordertest, über die von uns angezeigte Sache Rechenschaft abzulegen, waren wir dazu nicht imstande\. Deshalb bekennen wir vor dir in Gegenwart aller unserer Brüder, der Presbyter: Alles, was uns zuvor über den genannten Athanasius zu Ohren gekommen ist, ist falsch und erfunden und hat mit ihm nicht das Geringste zu tun\. Darum wollen wir gern mit dem genannten Athanasius in Kirchengemeinschaft stehen, zumal du, wie es deiner Gottesfurcht und der ihr eigenen Güte entspricht, so gnädig warst, uns unseren Irrtum zu verzeihen\. Wir erklären auch: Sollten die Bischöfe des Ostens oder gar Athanasius selbst uns deswegen je in böser Absicht vor Gericht laden wollen, werden wir einer solchen Ladung nicht gegen deinen Willen folgen\.
+
+Den Häretiker Arius aber und seine Verteidiger, die sagen: „Es gab eine Zeit, da der Sohn nicht war“ und „Christus stammt aus dem Nichts“, sowie alle, die leugnen, dass Christus schon vor aller Zeit Gott und Gottes Sohn war, belegen wir jetzt und für immer mit dem Anathema\. So haben wir es auch schon in unserer früheren Erklärung festgehalten, die wir in Mailand eingereicht haben\. Wir haben dies eigenhändig niedergeschrieben und bekennen noch einmal, dass wir, wie zuvor gesagt, die arianische Häresie und ihre Urheber für alle Zeit verurteilt haben\. Ich, Ursacius, war zugegen und habe mein Bekenntnis unterzeichnet\. Ebenso Valens\.“ Das also bekannten sie Julius gegenüber\. Auch ihr Schreiben an Athanasius muss ich hier anführen\. Es lautet:

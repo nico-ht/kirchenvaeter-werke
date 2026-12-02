@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 3 – Kapitel 3: Paulus folgt Alexander als Bischof von Konstantinopel, kann sich aber trotz Rückhalt im Volk nicht gegen Intrigen wehren
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-3#kapitel-a2c6a71a-170a-4787-7549-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Unterdessen starb Alexander, und Paulus folgte ihm im Bischofsamt von Konstantinopel\. Nach Darstellung der Anhänger des Arius und des Makedonios habe Paulus sich dieses Amt gegen den Willen der Bischöfe Eusebius von Nikomedia und Theodor von Herakleia in Thrakien selbst verschafft\. Als Bischöfe der Nachbarstädte seien die beiden für die Weihe zuständig gewesen\. Nach dem weithin verbreiteten Bericht dagegen weihten ihn die Bischöfe, die sich gerade in der Stadt aufhielten, auf das Zeugnis seines Vorgängers Alexander hin\. Alexander war nämlich bereits achtundneunzig Jahre alt und hatte davon dreiundzwanzig Jahre lang mit Mut das Bischofsamt ausgeübt\. Als er im Sterben lag, fragten ihn die Kleriker, wem nach ihm die Kirche anvertraut werden sollte\. Er antwortete: „Wenn ihr einen guten Mann sucht, der zugleich in göttlichen Dingen zu unterweisen weiß, dann habt ihr Paulus\. Geht es euch aber um weltliche Angelegenheiten und den Umgang mit den Machthabern, ist Makedonios besser geeignet\.“
+
+Doch auch die Fürsprecher des Makedonios räumen ein, dass Alexander beiden ein gutes Zeugnis gab\. Sie behaupten jedoch, Paulus sei in Geschäften wie in der Rede gewandt gewesen; das Zeugnis über die Lebensführung beziehen sie dagegen auf Makedonios\. Paulus unterstellen sie, er habe ein Leben in Luxus und sittlicher Gleichgültigkeit geführt\. Aus dem, worin alle übereinstimmen, geht jedenfalls hervor, dass Paulus ein angesehener Mann war und vor der Gemeinde glänzend lehrte\. Wie wenig er dagegen den Wechselfällen des Lebens und dem Umgang mit den Mächtigen gewachsen war, zeigen die Ereignisse\. Denn er vereitelte keine einzige Intrige derer, die sich gegen ihn erhoben, obwohl man das von einem Mann hätte erwarten können, der sich auf solche Dinge verstand\. So sehr ihn das Volk auch liebte, er hatte schwer unter der Niedertracht derer zu leiden, die damals die Lehre verwarfen, die sich in Nizäa durchgesetzt hatte\.
+
+Zunächst wurde er wegen seines angeblich schlechten Lebenswandels angeklagt und aus der Kirche von Konstantinopel vertrieben\. Schließlich wurde er sogar zur Verbannung verurteilt\. Dort soll er elend durch eine Schlinge ums Leben gekommen sein, nachdem seine Widersacher den Mord an ihm eingefädelt hatten\. Doch das geschah erst später\.

@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 3 – Kapitel 17: Priester und Asketen gewinnen neue Christen, während die Kaiser die Kirche fördern und andere Kulte einschränken
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-3#kapitel-c3b92820-8eb2-4192-7557-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Auch die damaligen Vorsteher der Kirchen nahmen es im Allgemeinen mit ihrer Lebensführung genau\. Unter solcher Führung war es nur natürlich, dass sich das Volk mit großem Ernst der Verehrung Christi widmete\. Der Glaube gewann von Tag zu Tag an Boden\. Durch den Eifer, die Tugend und die erstaunlichen Taten der Priester und der Asketen der Kirche zog er die Heiden an, brachte sie vom Blendwerk ihrer Kulte ab und gewann sie für sich\. Zu diesem Aufschwung trugen auch die Kaiser bei\. Sie setzten sich nicht weniger als ihr Vater für die Kirchen ein und gewährten den Klerikern, ihren Kindern und Angehörigen besondere Ehren und Abgabenbefreiungen\. Sie bestätigten die Gesetze ihres Vaters und erließen eigene gegen alle, die versuchten, Opfer darzubringen, Götterbilder zu verehren oder auf andere Weise heidnische Riten zu vollziehen\. Überall in den Städten und auf dem Land ordneten sie die Schließung der Tempel an\. Einige davon überließen sie den Kirchen, die Baugrund oder Baumaterial brauchten\.
+
+Denn sie legten besonderen Wert darauf, die mit der Zeit baufällig gewordenen Gebetshäuser zu erneuern und andere von Grund auf prächtig zu errichten\. Zu diesen Bauten zählt auch die sehenswerte Kirche von Emesa, die für ihre Schönheit berühmt ist\. Ferner erließen sie ein Gesetz, nach dem kein Jude einen Menschen anderen Glaubens als Sklaven kaufen durfte\. Bei einem Verstoß fiel der Sklave dem Staat zu\. Beschnitt der Käufer den Sklaven außerdem, wie es nach jüdischem Brauch rechtens ist, drohten ihm die Todesstrafe und die Einziehung seines Vermögens\. Weil die Kaiser den Glauben auf jede Weise fördern wollten, trafen sie auch diese Vorkehrung\. So sollte niemand ungestraft Menschen ins Judentum hineinziehen können, die nicht von Geburt Juden waren\. Zugleich sollten der Kirche auch diejenigen erhalten bleiben, bei denen Hoffnung bestand, dass sie Christen würden\. Denn neue Anhänger gewann der Glaube vor allem aus der heidnischen Bevölkerung\.

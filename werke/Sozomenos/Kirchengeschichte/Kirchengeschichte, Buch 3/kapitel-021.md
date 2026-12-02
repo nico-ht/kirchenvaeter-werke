@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 3 – Kapitel 21: Nach kaiserlicher Rehabilitierung vertraut Athanasius die Kirchen in Ägypten wieder den Anhängern von Nizäa an
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-3#kapitel-13bc6a95-0128-4b59-755b-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Kaiser schickte Athanasius nun nach Ägypten zurück und schrieb über ihn an die Bischöfe und Presbyter der einzelnen Städte sowie an das Volk der Kirche von Alexandria\. Er bescheinigte ihm eine rechtschaffene Lebensführung und einen tugendhaften Charakter und mahnte die Empfänger, einig zu sein und unter der Leitung des Athanasius Gott mit Gebeten und inständigen Bitten zu dienen\. Sollten sich aber einige als mutwillige Unruhestifter erweisen, seien sie nach den dafür geltenden Gesetzen zu bestrafen\. Der Kaiser ordnete außerdem an, seine früheren Schreiben gegen Athanasius und alle, die mit ihm in Kirchengemeinschaft standen, aus den amtlichen Akten zu tilgen\. Die Kleriker des Athanasius sollten wie zuvor von öffentlichen Dienstpflichten befreit sein\. In dieser Sache schrieb er an die Amtsträger in Ägypten und Libyen\. Nach seiner Ankunft in Ägypten setzte Athanasius diejenigen ab, von denen er wusste, dass sie der Lehre des Arius anhingen\. Denen hingegen, die von diesen abgesetzt worden waren, vertraute er im Einklang mit dem Glauben der Synode von Nizäa die Kirchen an und schärfte ihnen ein, mit Eifer an diesem Glauben festzuhalten\.
+
+Auch auf seiner damaligen Reise durch andere Länder soll Athanasius ähnlich verfahren sein, wenn sich dort Kirchen in der Hand von Anhängern des Arius befanden\. Das hielt man ihm denn auch vor: Er habe es gewagt, in Städten zu ordinieren, die ihm überhaupt nicht unterstanden\. Doch da ihm die Rückkehr gegen den Willen seiner Gegner gelungen war und er wegen seiner Freundschaft mit Kaiser Constans nicht als jemand galt, den man ohne Weiteres geringschätzen konnte, genoss er höheres Ansehen als zuvor\. Auch viele Bischöfe gaben ihre Feindschaft gegen ihn auf und gewährten ihm Kirchengemeinschaft, so etwa die Bischöfe Palästinas\. Denn als er damals durch ihr Land reiste, empfingen sie ihn wohlwollend\. Maximus und andere hielten in Jerusalem eine Synode ab und schrieben über ihn Folgendes:

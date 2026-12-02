@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 3 – Kapitel 10: Konstans erkennt, dass ein Lehrstreit und nicht die erhobenen Vorwürfe zur Absetzung von Athanasius und Paulus führte
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-3#kapitel-e6b55511-aa21-4515-7550-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aus einem Schreiben der ägyptischen Bischöfe erfuhr Julius, dass diese Vorwürfe falsch waren\. Da es für Athanasius vorerst nicht sicher war, in Ägypten zu bleiben, rief er ihn zu sich\. Den Bischöfen, die in Antiochien zusammengekommen waren \(ihr Schreiben hatte er gerade erhalten\), hielt er in einem Brief vor, sie änderten heimlich die Lehre der Synode von Nicäa und hätten ihn entgegen den Gesetzen der Kirche nicht zu ihrer Synode eingeladen\. Denn es gebe eine kirchliche Vorschrift, nach der ungültig sei, was gegen den Willen des Bischofs von Rom unternommen werde\. Auch in Tyros und in der Mareotis sei man zu Unrecht gegen Athanasius vorgegangen\. Den einen warf Julius die Verleumdung in der Sache des Arsenius vor, den anderen, dass sie in der Mareotis in Abwesenheit des Athanasius vorgegangen waren\. Zu alledem tadelte er den anmaßenden Ton ihrer Schreiben\. Aus diesen und allen übrigen Umständen schloss er, dass er Athanasius und Paulus beistehen müsse\. Denn kurz darauf kam auch Paulus nach Italien und beklagte, was ihm widerfahren war\.
+
+Da Julius mit seinen Schreiben an die Geistlichen im Osten in der Sache der beiden nichts erreichte, unterrichtete er Kaiser Konstans über ihren Fall\. Dieser schrieb seinem Bruder, Kaiser Konstantius, er solle einige Bischöfe aus dem Osten entsenden, die sich wegen der Absetzung der beiden rechtfertigen sollten\. Dafür wurden drei ausgewählt: Narcissus, Bischof von Irenopolis in Kilikien, Theodor von Herakleia in Thrakien und Markus von Arethusa in Syrien\. In Italien angekommen, verteidigten sie ihr Vorgehen und versuchten, den Kaiser davon zu überzeugen, dass die Synode des Ostens gerecht geurteilt habe\. Als man von ihnen verlangte, ihren Glauben darzulegen, hielten sie das in Antiochien vorgelegte Bekenntnis zurück und legten stattdessen ein anderes schriftliches Bekenntnis vor\. Doch auch dieses stand nicht im Einklang mit dem in Nicäa gebilligten Bekenntnis\.
+
+Konstans erkannte, dass die Gesandten zu Unrecht gegen die beiden Männer intrigiert hatten: Sie hatten die Gemeinschaft mit ihnen weder wegen der ihnen zur Last gelegten Verfehlungen noch wegen ihres Lebenswandels abgebrochen, wie es in den Absetzungsbeschlüssen hieß, sondern weil sie mit ihnen in der Lehre uneins waren\. Er schickte die Gesandten fort, ohne dass sie ihn in der Sache, wegen der sie gekommen waren, überzeugt hatten\.

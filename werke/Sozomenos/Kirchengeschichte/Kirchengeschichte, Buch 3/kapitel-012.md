@@ -1,0 +1,16 @@
+# Kirchengeschichte, Buch 3 – Kapitel 12: Die Westbischöfe in Sardika sprechen Athanasius und seine Gefährten frei und erläutern das Bekenntnis von Nizäa
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-3#kapitel-31071df2-d5d8-490c-7552-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ihrerseits traten die Bischöfe um Hosius zusammen und erklärten Athanasius, Marcellus, Asklepas und Lucius für unschuldig: Gegen Athanasius hätten die in Tyros Versammelten zu Unrecht intrigiert; Marcellus habe erklärt, dass er die ihm unterstellten Ansichten nicht vertrete\. Asklepas habe durch den Spruch des Eusebius Pamphili und vieler anderer Richter sein Bischofsamt zurückerhalten und zum Beweis dafür das Protokoll des Verfahrens vorgelegt\. Die Ankläger des Lucius seien geflohen\. Den jeweiligen Gemeinden schrieben sie, sie sollten diese Männer als ihre Bischöfe anerkennen und ihre Rückkehr erwarten\. Gregor in Alexandria, Basilius in Ankyra und Quintianus in Gaza sollten sie dagegen nicht einmal Bischöfe nennen, keinerlei Gemeinschaft mit ihnen haben und sie auch nicht als Christen ansehen\.
+
+Sie setzten Theodor den Thraker, Narcissus von Irenopolis, Acacius von Cäsarea in Palästina, Menophantus von Ephesus, Ursacius von Singidunum in Mösien, Valens von Mursa in Pannonien und Georg von Laodikeia als Bischöfe ab, obwohl Georg nicht mit den Bischöfen aus dem Osten zu dieser Synode gekommen war\. Sie entzogen ihnen das Priesteramt und schlossen sie aus der Gemeinschaft aus, weil sie den Sohn vom Wesen des Vaters trennten und weil sie Männer, die schon früher wegen der Häresie des Arius abgesetzt worden waren, aufgenommen und in höhere Ämter im Dienst Gottes befördert hatten\. Darum sagten sie sich von ihnen los und sprachen ihnen in einem Beschluss die Zugehörigkeit zur Gesamtkirche ab\. Den Bischöfen allerorts schrieben sie, sie sollten sich ihren Beschlüssen anschließen und in der Glaubenslehre mit ihnen übereinstimmen\.
+
+Auch sie legten damals eine andere Glaubensschrift vor\. Sie war ausführlicher als die von Nikäa, wahrte aber denselben Sinn und wich im Wortlaut nicht wesentlich von ihr ab\. Hosius und Protogenes, die damals den in Sardika versammelten Bischöfen aus dem Westen vorstanden, schrieben denn auch an Julius, vielleicht aus Sorge, manche könnten meinen, sie hätten die Beschlüsse von Nikäa abgeändert\. Sie versicherten ihm, dass sie diese Beschlüsse für verbindlich hielten und denselben Gedanken nur der Klarheit halber ausführlicher dargelegt hätten\. So sollte niemand, der die Auffassungen des Arius teilte, die Kürze der Schrift dazu missbrauchen können, die im Streitgespräch Unerfahrenen zu abwegigen Schlüssen zu verleiten\. Danach löste jede Seite ihre Versammlung auf, und jeder kehrte nach Hause zurück\. Die Synode fand im Konsulatsjahr des Rufinus und des Eusebius statt, im elften Jahr nach Konstantins Tod\. Aus den Städten des Westens kamen rund dreihundert Bischöfe zusammen, aus dem Osten sechsundsiebzig\.
+
+Mit ihnen kam auch Ischyrion, dem die Gegner des Athanasius das Bischofsamt in der Mareotis übertragen hatten\.
