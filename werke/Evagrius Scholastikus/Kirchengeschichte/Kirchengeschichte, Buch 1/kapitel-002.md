@@ -1,0 +1,18 @@
+# Kirchengeschichte, Buch 1 – Kapitel 2: Wie Nestorius mit der Verwerfung des Titels „Mutter Gottes“ den Streit in der Kirche entfacht
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/evagrius-kirchengeschichte-buch-1#kapitel-d86b187b-b054-4bd2-fc3e-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Bei Nestorius also, dieser Zunge, die Gott angreift, dieser zweiten Ratsversammlung des Kajaphas[^bible-ee7ed20c-d46f-465f-aa00-bada8c92580a], dieser Werkstatt der Gotteslästerung, wird Christus erneut zum Gegenstand von Kauf und Verkauf[^bible-85ae4f3d-a7ab-4e83-bacf-32751b8fcb35], indem seine Naturen geteilt und auseinandergerissen werden\. Und doch wurde ihm selbst am Kreuz kein einziger Knochen gebrochen[^bible-613fa31b-727a-4d8e-91a2-3df3875e877d], wie die Schrift sagt, und die Gottesmörder „zerrissen sein nahtloses Gewand nicht[^bible-3273603d-c3f1-41fe-af07-7f8e6126f731]“\. Da nun Nestorius die Bezeichnung „Mutter Gottes“, die der Heilige Geist bereits durch viele auserwählte Väter geprägt hatte, beiseiteschob und verwarf und sie durch eine falsche Bezeichnung eigener Prägung ersetzte, nämlich „Mutter Christi“, und da er überdies die Kirche mit zahllosen Kriegen erfüllte und sie mit dem Blut der Ihren überschwemmte, werde ich, so denke ich, meine Geschichte wohlüberlegt anlegen können und ihr Ziel nicht verfehlen, wenn ich mit der Hilfe Christi, der Gott über allem ist[^bible-aa077dd1-7268-4eba-8aef-cb614c5e0f81], die gottlose Lästerung des Nestorius an ihren Anfang stelle\. Zum Krieg der Kirchen kam es folgendermaßen: Ein gewisser Presbyter namens Anastasius vertrat verderbte Ansichten und war ein glühender Bewunderer des Nestorius und seiner jüdischen Auffassungen\. Er begleitete Nestorius auch, als dieser seine Heimat verließ, um sein Bischofsamt anzutreten\. Damals traf Nestorius in Mopsuestia mit Theodor zusammen und wurde durch dessen Unterweisung von der gottgemäßen Lehre abgebracht, wie Theodulus in einem Brief darüber schreibt\. Als nun dieser Anastasius in der Kirche von Konstantinopel zum christusliebenden Volk sprach, wagte er ganz unverblümt zu sagen: „Niemand soll Maria Mutter Gottes nennen; denn Maria war ein Mensch, und es ist unmöglich, dass Gott von einem Menschen geboren wird\.“ Das christusliebende Volk empfand Abscheu und hielt seine Rede mit Recht für gotteslästerlich\. Doch Nestorius, der eigentliche Lehrer dieser Lästerung, hielt ihn keineswegs zurück und trat auch nicht für die wahre Lehre ein\. Im Gegenteil: Indem er die Auseinandersetzung mit ungewöhnlicher Kampfeslust anfachte, gab er der Lehre des Anastasius erst ihren Auftrieb\. Mehr noch: Er mischte eigene Vorstellungen darunter, spie so das Gift seiner Seele aus und suchte, den Menschen noch gotteslästerlichere Ansichten einzuprägen\. Dabei ging er so weit, auf eigene Gefahr zu erklären: „Ich ließe mich niemals dazu bringen, das Gott zu nennen, was zwei Monate oder drei Monate alt sein konnte\.“ Diese Vorgänge sind durch Sokrates und die frühere Synode von Ephesus eindeutig bezeugt\.
+
+## Bibelverweise
+
+[^bible-3273603d-c3f1-41fe-af07-7f8e6126f731]: Joh 19,23–Joh 19,24
+[^bible-613fa31b-727a-4d8e-91a2-3df3875e877d]: Joh 19,36
+[^bible-85ae4f3d-a7ab-4e83-bacf-32751b8fcb35]: Mt 26,14–Mt 26,16
+[^bible-aa077dd1-7268-4eba-8aef-cb614c5e0f81]: Röm 9,5
+[^bible-ee7ed20c-d46f-465f-aa00-bada8c92580a]: Mt 26,3–Mt 26,5

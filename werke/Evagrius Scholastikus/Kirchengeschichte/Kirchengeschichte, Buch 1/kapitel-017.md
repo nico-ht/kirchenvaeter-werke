@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 1 – Kapitel 17: Unter Theodosius greift Attila beide Reichshälften an, und ein Erdbeben erschüttert beinahe die ganze Welt
+
+Autor: Evagrius Scholastikus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/evagrius-scholastikus/evagrius-kirchengeschichte-buch-1#kapitel-037c113f-cdd7-45cf-fc4c-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+In jener Zeit brach der berühmte Krieg Attilas, des Königs der Skythen, aus\. Der Rhetor Priskos hat die Geschichte dieses Krieges mit großer Sorgfalt und herausragendem Können aufgezeichnet\. In einer höchst eleganten Darstellung berichtet er ausführlich von Attilas Angriffen auf den Osten und den Westen des Reiches und davon, wie viele Städte er einnahm und wie bedeutend sie waren\. Er schildert Attilas Erfolge der Reihe nach bis zu dem Zeitpunkt, an dem dieser aus der Welt abberufen wurde\. Ebenfalls unter Theodosius ereignete sich ein außergewöhnliches Erdbeben, das alle früheren in den Schatten stellte und sich sozusagen über die ganze Welt erstreckte\. Es war so heftig, dass in verschiedenen Teilen der Kaiserstadt viele Türme einstürzten und die sogenannte Lange Mauer des Chersones in Trümmer fiel\. Die Erde tat sich auf und verschlang viele Dörfer, und zu Land und auf See ereigneten sich zahllose weitere Katastrophen\. Mehrere Quellen versiegten; dagegen bildeten sich an der Erdoberfläche große Gewässer, wo es zuvor keine gegeben hatte\. Ganze Bäume wurden samt ihren Wurzeln ausgerissen und in die Höhe geschleudert, und wo sich die emporgeworfenen Massen auftürmten, entstanden plötzlich Berge\. Das Meer warf auch tote Fische empor\. Viele Inseln versanken im Wasser; dann wiederum sah man Schiffe auf dem Trockenen liegen, weil sich das Wasser zurückgezogen hatte\. Zugleich wurden Bithynien, der Hellespont und die beiden Phrygien schwer getroffen\. Die Katastrophe hielt geraume Zeit an, doch das Beben verlor allmählich seine anfängliche Wucht, bis es ganz aufhörte\.
