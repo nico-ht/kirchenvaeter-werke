@@ -1,0 +1,12 @@
+# Kirchengeschichte des englischen Volkes, Buch 4 – Kapitel 8: Ein Ruf und eine Erscheinung kündigen den Schwestern während der Seuche den Eingang ins ewige Leben an
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/kirchengeschichte-des-englischen-volkes-buch-4#kapitel-73674a4b-fc66-428d-fd30-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im selben Kloster lebte ein Junge namens Aesica, etwa drei Jahre alt, jedenfalls nicht älter\. Weil er noch so klein war, wuchs er im Haus der Gott geweihten Jungfrauen auf und lernte dort\. Als ihn die erwähnte Seuche befiel und er im Sterben lag, rief er dreimal nach einer der Christus geweihten Jungfrauen\. Er sprach sie bei ihrem Namen an, als wäre sie bei ihm: „Eadgyd, Eadgyd, Eadgyd\!“ So endete sein zeitliches Leben, und er ging in das ewige ein\. Die Jungfrau aber, nach der er im Sterben gerufen hatte, wurde sogleich dort, wo sie sich aufhielt, von derselben Krankheit befallen\. Noch an dem Tag, an dem er nach ihr gerufen hatte, wurde sie aus dem Licht dieser Welt genommen und folgte ihm, der sie gerufen hatte, ins Himmelreich\.
+
+Auch eine andere dieser Dienerinnen Gottes wurde von der erwähnten Seuche befallen\. Als sie im Sterben lag, rief sie plötzlich gegen Mitternacht den Frauen, die sie pflegten, zu, sie möchten die Lampe löschen, die dort brannte\. Immer wieder rief sie ihnen das zu, doch niemand tat, worum sie bat\. Schließlich sagte sie: „Ich weiß, ihr meint, ich rede im Wahn\. Doch jetzt sollt ihr erkennen, dass es nicht so ist\. Denn ich sage euch die Wahrheit: Ich sehe deutlich, dass dieses Haus von so viel Licht erfüllt ist, dass mir eure Lampe ganz dunkel vorkommt\.“ Als ihr noch immer niemand antwortete oder zustimmte, sagte sie erneut: „Lasst also die Lampe brennen, solange ihr wollt\. Doch wisst: Sie ist nicht meine\. Denn mein Licht wird zu mir kommen, wenn der Morgen dämmert\.“ Dann begann sie zu erzählen, ihr sei ein Mann Gottes erschienen, der im selben Jahr gestorben war\. Er habe ihr gesagt, dass sie im Morgengrauen von hier fortgehen werde, hin zum ewigen Licht\. Als die junge Frau wenig später, etwa bei Tagesanbruch, starb, erwies sich die Erscheinung als wahr\.

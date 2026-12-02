@@ -1,0 +1,25 @@
+# Kirchengeschichte des englischen Volkes, Buch 4 – Kapitel 29: Auf Cudbercts Fürbitte hin stirbt Heriberct am selben Tag wie er und geht mit ihm ins Himmelreich ein
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/kirchengeschichte-des-englischen-volkes-buch-4#kapitel-d53d37b4-42cb-42f3-fd45-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nach zwei Jahren im Bischofsamt kehrte er auf seine Insel und in sein Kloster zurück\. Denn eine göttliche Offenbarung hatte ihm kundgetan, dass der Tag seines Todes schon nahte oder vielmehr der Eintritt in jenes Leben, das allein Leben heißen darf\. Einigen eröffnete er das damals selbst in seiner gewohnten Schlichtheit, wenn auch in verhüllten Worten, die man erst später klar verstand; anderen sagte er es ganz offen\.
+
+Es gab nämlich einen Presbyter namens Hereberct, der ein ehrwürdiges Leben führte und mit dem Gottesmann schon lange durch das Band geistlicher Freundschaft verbunden war\. Er lebte als Einsiedler auf einer Insel in jenem sehr großen See, aus dem der Derwent entspringt\. Jahr für Jahr besuchte er den Gottesmann, um von ihm Weisungen für das ewige Heil zu hören\. Als er hörte, dass der Gottesmann in die Stadt Lugubalia gekommen war, suchte er ihn wie gewohnt auf\. Er wollte sich durch dessen heilsamen Zuspruch zu immer stärkerer Sehnsucht nach dem Himmlischen entflammen lassen\. Während sie einander mit den Bechern des himmlischen Lebens berauschten, sagte der Bischof unter anderem: „Denk daran, Bruder Heriberct: Was immer du brauchst, frag mich jetzt und sprich mit mir\. Denn wenn wir auseinandergegangen sind, werden wir einander in dieser Welt nicht mehr mit den Augen des Fleisches sehen\. Ich bin nämlich gewiss: Die Zeit meines Aufbruchs steht bevor[^bible-00f5937e-49a2-4346-bba6-c8539cb0a493], und bald werde ich mein Zelt ablegen[^bible-c70cf7e8-fac9-4ed6-a152-87ee9b911c08]\.“ Als Heriberct das hörte, warf er sich ihm zu Füßen und sagte unter Tränen und Schluchzen: „Ich beschwöre dich beim Herrn: Verlass mich nicht, sondern denk an deinen treuesten Gefährten und bitte die himmlische Güte, dass wir gemeinsam in den Himmel hinübergehen, um die Gnade dessen zu schauen, dem wir gemeinsam auf Erden gedient haben\. Du weißt ja, dass ich immer bemüht war, so zu leben, wie du es mir geboten hast\. Ebenso war ich darauf bedacht, jeden Fehler, den ich aus Unwissenheit oder Schwäche beging, sogleich so zu beheben, wie du es für richtig hieltest\.“ Der Bischof versenkte sich ins Gebet und erfuhr sogleich im Geist, dass der Herr ihm gewährt hatte, worum er ihn gebeten hatte\. Da sagte er: „Steh auf, mein Bruder, und weine nicht, sondern freu dich von Herzen: Die himmlische Barmherzigkeit hat uns geschenkt, worum wir gebeten haben\.“
+
+Was daraufhin geschah, bestätigte die Wahrheit dieses Versprechens und dieser Weissagung\. Denn nach ihrem Abschied sahen sie einander leiblich nicht mehr\. Als aber ihre Seelen an ein und demselben Tag, dem 20\. März, den Leib verließen, wurden sie sogleich in seligem Wiedersehen vereint und durch den Dienst der Engel gemeinsam ins Himmelreich geleitet[^bible-2eeb32e7-3ab6-4c56-9d86-e758408ec841]\. Zuvor jedoch hatte eine lange Krankheit Heriberct ausgezehrt\. Darin lag, so darf man glauben, eine Fügung der Güte des Herrn: Falls Heriberct weniger Verdienste hatte als der selige Cudberct, sollte der Schmerz der langen Krankheit ihn züchtigen und so ausgleichen, was ihm fehlte\. So sollte er, seinem Fürsprecher an Gnade gleichgestellt, würdig werden, nicht nur zur selben Zeit wie dieser den Leib zu verlassen, sondern auch mit ihm an ein und derselben Stätte ewiger Seligkeit aufgenommen zu werden\.
+
+Der hochverehrte Vater starb auf der Insel Farne\. Er hatte die Brüder eindringlich gebeten, ihn auch dort zu begraben, wo er lange Zeit für den Herrn gekämpft hatte\. Schließlich gab er jedoch ihren Bitten nach und willigte ein, dass man ihn auf die Insel Lindisfarne zurückbrachte und in der Kirche beisetzte\. Nach der Beisetzung versah der ehrwürdige Bischof Uilfrid ein Jahr lang das Bischofsamt an dieser Kirche, bis man den Mann wählte, der an Cudbercts Stelle zum Bischof geweiht werden sollte\.
+
+Danach wurde Eadberct zum Bischof geweiht\. Er zeichnete sich durch seine Kenntnis der göttlichen Schriften aus, ebenso durch die Treue, mit der er die himmlischen Gebote befolgte, vor allem aber dadurch, dass er Almosen gab\. So gab er den Armen nach dem Gesetz Jahr für Jahr den Zehnten, nicht nur von den vierfüßigen Tieren, sondern auch von allen Feldfrüchten, vom Obst[^bible-6ccc844f-b333-4528-abf4-ac0c37bf8dca] und von der Kleidung\.
+
+## Bibelverweise
+
+[^bible-00f5937e-49a2-4346-bba6-c8539cb0a493]: 2Tim 4,6
+[^bible-2eeb32e7-3ab6-4c56-9d86-e758408ec841]: Lk 16,22
+[^bible-6ccc844f-b333-4528-abf4-ac0c37bf8dca]: Lev 27,30–Lev 27,32
+[^bible-c70cf7e8-fac9-4ed6-a152-87ee9b911c08]: 2Petr 1,14

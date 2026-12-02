@@ -1,0 +1,15 @@
+# Kirchengeschichte des englischen Volkes, Buch 4 – Kapitel 7: Ein Licht vom Himmel weist den Schwestern während der Seuche ihre Grabstätte
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/kirchengeschichte-des-englischen-volkes-buch-4#kapitel-a6cde69d-e067-4723-fd2f-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+In diesem Kloster geschahen nämlich zahlreiche Wunderzeichen\. Viele, die davon wussten, haben sie aufgezeichnet, damit spätere Generationen sich ihrer erinnern und daraus Erbauung schöpfen\. Einige davon haben auch wir in unsere Kirchengeschichte aufgenommen\. Der Sturm der schon mehrfach erwähnten Seuche verwüstete weithin alles und erfasste auch den Teil dieses Klosters, in dem die Männer lebten\. Als dort Tag für Tag hier und da Brüder zum Herrn hinweggerafft wurden, sorgte sich die Mutter der Gemeinschaft, wann dieselbe Plage auch den Teil des Klosters treffen würde, in dem die Schar der Dienerinnen Gottes von der Gemeinschaft der Männer getrennt lebte\. Immer wieder fragte sie deshalb die versammelten Schwestern, wo im Kloster sie ihre Leiber bestattet und einen Friedhof angelegt haben wollten, wenn auch sie durch dieselbe Seuche wie die anderen aus der Welt gerissen würden\. So oft sie auch nachfragte, erhielt sie von den Schwestern keine klare Antwort\. Doch sie selbst empfing mit ihnen allen eine untrügliche Antwort der himmlischen Vorsehung\. Eines Nachts waren die Dienerinnen Christi nach dem Psalmengesang des Morgenlobs aus der Kapelle getreten und sangen an den Gräbern der Brüder, die ihnen aus dem Licht dieser Welt vorausgegangen waren, wie gewohnt das Lob des Herrn\. Da kam plötzlich ein vom Himmel gesandtes Licht wie ein großes Leinentuch[^bible-ebbc1491-9682-49f1-8d1a-f56183d03354] über sie alle\. Es versetzte sie so sehr in Schrecken und Staunen, dass sie zitternd ihren Gesang abbrachen\. Der Glanz dieses Lichts, neben dem selbst die Mittagssonne dunkel hätte erscheinen können[^bible-d9005f41-acfb-4b75-bd68-0c1edabe9260], erhob sich bald darauf von dort und zog in den südlichen Teil des Klosters, das heißt westlich der Kapelle\. Dort verweilte er eine Zeit lang und bedeckte jene Stätte, ehe er sich vor aller Augen in die Höhen des Himmels zurückzog\. So zweifelte niemand daran, dass eben dieses Licht, das die Seelen der Dienerinnen Christi in den Himmel geleiten oder dort aufnehmen würde, auch ihren Leibern den Ort wies, an dem sie ruhen und den Tag der Auferstehung erwarten würden\. So hell strahlte dieses Licht, dass ein älterer Bruder, der sich zu jener Stunde mit einem jüngeren in der Kapelle der Brüder aufgehalten hatte, am Morgen berichtete, die Strahlen, die durch die Ritzen der Türen oder Fenster eingedrungen waren, schienen das Tageslicht in all seinem Glanz zu übertreffen\.
+
+## Bibelverweise
+
+[^bible-d9005f41-acfb-4b75-bd68-0c1edabe9260]: Apg 26,13
+[^bible-ebbc1491-9682-49f1-8d1a-f56183d03354]: Apg 10,11
