@@ -1,0 +1,10 @@
+# Kirchengeschichte des englischen Volkes, Buch 1 – Kapitel 5: Severus sichert den zurückgewonnenen Teil Britanniens mit einem Wall statt einer Mauer von Meer zu Meer
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/kirchengeschichte-des-englischen-volkes-buch-1#kapitel-c2d0559b-dcbb-49c3-fced-08df4fa9d73b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im Jahr 189 nach der Menschwerdung des Herrn übernahm Severus, ein Afrikaner aus der tripolitanischen Stadt Leptis, als siebzehnter Kaiser seit Augustus die Herrschaft und behielt sie siebzehn Jahre lang\. Von Natur aus grausam und beständig von zahlreichen Kriegen bedrängt, regierte er das Reich zwar mit größter Tapferkeit, aber unter größten Mühen\. Nachdem er die überaus schweren Bürgerkriege, in die er geraten war, siegreich bestanden hatte, zwang ihn der Abfall fast aller Verbündeten, nach Britannien zu ziehen\. Dort schlug er wiederholt große und schwere Schlachten\. Er hielt es für nötig, den zurückgewonnenen Teil der Insel von den übrigen, nicht unterworfenen Völkern abzutrennen, und zwar nicht durch eine Mauer, wie manche meinen, sondern durch einen Wall\. Eine Mauer besteht nämlich aus Steinen, ein Wall dagegen, mit dem man ein Heerlager gegen feindliche Angriffe schützt, aus Grassoden\. Man sticht die Soden aus dem Boden und schichtet sie zu einem Wall auf, der sich wie eine Mauer hoch über dem Boden erhebt\. Davor liegt der Graben, aus dem man die Soden gehoben hat; oberhalb des Grabens rammt man Pfähle aus besonders festem Holz ein\. So ließ Severus von Meer zu Meer einen großen Graben ausheben und einen äußerst festen Wall errichten, den er zusätzlich mit Türmen in kurzen Abständen befestigen ließ\. Dort, in der Stadt York, starb er an einer Krankheit\. Er hinterließ zwei Söhne, Bassianus und Geta\. Geta wurde zum Staatsfeind erklärt und kam ums Leben; Bassianus nahm den Beinamen Antonius an und erlangte die Herrschaft\.
