@@ -1,0 +1,47 @@
+# Kirchengeschichte, Buch 3
+
+Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Wo die Apostel nach der Überlieferung wirkten und wie Petrus und Paulus in Rom starben](kapitel-001.md)
+- [Kapitel 2: Nach dem Martyrium von Petrus und Paulus wird der im Timotheusbrief erwähnte Linus erster Bischof von Rom](kapitel-002.md)
+- [Kapitel 3: Wie der kirchliche Gebrauch unbestrittene Schriften von genutzten, aber umstrittenen Werken unterscheiden lässt](kapitel-003.md)
+- [Kapitel 4: Was die Zeugnisse von Paulus und Lukas über die Mitarbeiter der Apostel und die ersten Bischöfe erkennen lassen](kapitel-004.md)
+- [Kapitel 5: Nach der Flucht der Gemeinde nach Pella deutet der Autor Jerusalems Untergang als Gottes Gericht](kapitel-005.md)
+- [Kapitel 6: Josephus schildert den Hunger und die Gewalt im belagerten Jerusalem, die der Autor als Strafe deutet](kapitel-006.md)
+- [Kapitel 7: Der Kriegsbericht bestätigt Jesu Vorhersage, und der Aufschub von Jerusalems Untergang lässt Zeit zur Umkehr](kapitel-007.md)
+- [Kapitel 8: Josephus schildert Jerusalems missachtete Warnzeichen; den Spruch von der Weltherrschaft bezieht der Autor auf Christus](kapitel-008.md)
+- [Kapitel 9: Josephus ist ein glaubwürdiger Geschichtsschreiber und bezeugt, welche Schriften die Hebräer anerkannten](kapitel-009.md)
+- [Kapitel 10: Josephus zählt zweiundzwanzig göttliche Bücher und beruft sich für seinen Kriegsbericht auf Augenzeugen](kapitel-010.md)
+- [Kapitel 11: Apostel, Jünger und Jesu Verwandte bestimmen Symeon einstimmig zum Nachfolger des Jakobus in Jerusalem](kapitel-011.md)
+- [Kapitel 12: Weil Vespasian nach Davids Nachkommen suchen lässt, droht den Juden erneut Verfolgung](kapitel-012.md)
+- [Kapitel 13: Im zweiten Regierungsjahr des Titus übergibt Linus das römische Bischofsamt an Anenkletus](kapitel-013.md)
+- [Kapitel 14: Nach dem Tod des Annianus im vierten Jahr Domitians wird Abilius zweiter Bischof von Alexandria](kapitel-014.md)
+- [Kapitel 15: Clemens folgt Anenkletus als Bischof von Rom und wird im Philipperbrief als Mitarbeiter des Apostels genannt](kapitel-015.md)
+- [Kapitel 16: Clemens schreibt im Namen Roms an das aufrührerische Korinth, und viele Kirchen gebrauchen seinen Brief öffentlich](kapitel-016.md)
+- [Kapitel 17: Domitian verfolgt als Zweiter nach Nero die Christen, gegen die sein Vater Vespasian nichts unternommen hatte](kapitel-017.md)
+- [Kapitel 18: Irenäus datiert die Offenbarung ans Ende von Domitians Herrschaft, auch nichtchristliche Autoren bezeugen die Verfolgung](kapitel-018.md)
+- [Kapitel 19: Nach Domitians Tötungsbefehl gegen Davids Nachkommen werden die Nachkommen des Judas als Verwandte Christi angeklagt](kapitel-019.md)
+- [Kapitel 20: Domitian lässt die Enkel des Judas frei und beendet die Verfolgung; unter Nerva kehrt Johannes aus der Verbannung zurück](kapitel-020.md)
+- [Kapitel 21: In Trajans erstem Jahr wird Kerdon dritter Bischof von Alexandria, während Clemens noch die Kirche von Rom leitet](kapitel-021.md)
+- [Kapitel 22: Ignatius und Symeon leiten als zweite Bischöfe die Kirchen von Antiochien und Jerusalem](kapitel-022.md)
+- [Kapitel 23: Wie Johannes einen Räuberhauptmann zur Umkehr bewegt und ihn in die Kirche zurückführt](kapitel-023.md)
+- [Kapitel 24: Johannes ergänzt die drei früheren Evangelien um Jesu Taten vor der Gefangennahme des Täufers](kapitel-024.md)
+- [Kapitel 25: Das Verzeichnis stuft die Schriften nach kirchlicher Anerkennung ein und weist häretische Apostelschriften gesondert ab](kapitel-025.md)
+- [Kapitel 26: Menanders Versprechen, nie zu sterben, macht die kirchliche Auferstehungshoffnung nach Ansicht des Autors lächerlich](kapitel-026.md)
+- [Kapitel 27: Die Ebioniten streiten über Jesu Geburt, bestreiten aber beide sein göttliches Vorhersein und halten am Kultgesetz fest](kapitel-027.md)
+- [Kapitel 28: Kerinth beruft sich auf apostolische Autorität für ein tausendjähriges Reich Christi voller leiblicher Genüsse](kapitel-028.md)
+- [Kapitel 29: Die Nikolaiten berufen sich auf Nikolaus, doch nach Clemens mahnte dessen Ausspruch zur Selbstbeherrschung](kapitel-029.md)
+- [Kapitel 30: Clemens hält den Ehegegnern die verheirateten Apostel und den vorbildlichen Zuspruch des Petrus an seine Frau entgegen](kapitel-030.md)
+- [Kapitel 31: Polykrates und Proklus bezeugen, wo Johannes, Philippus und dessen Töchter begraben liegen](kapitel-031.md)
+- [Kapitel 32: Unter Trajan erleidet Symeon das Martyrium; erst nach dem Tod der Apostel treten Irrlehrer offen auf](kapitel-032.md)
+- [Kapitel 33: Auf Plinius’ Anfrage untersagt Trajan die Fahndung nach Christen, hält aber an ihrer Bestrafung fest](kapitel-033.md)
+- [Kapitel 34: Nach neun Jahren der Unterweisung übergibt Clemens die Leitung der römischen Kirche an Evarestus](kapitel-034.md)
+- [Kapitel 35: Mit Justus übernimmt nach Symeons Tod einer der vielen Juden, die an Christus glauben, den Bischofsstuhl in Jerusalem](kapitel-035.md)
+- [Kapitel 36: Auf dem Weg zum Martyrium stärkt Ignatius die Gemeinden und hält die Überlieferung der Apostel in Briefen fest](kapitel-036.md)
+- [Kapitel 37: Die Nachfolger der Apostel tragen das Evangelium in neue Länder und setzen dort Hirten ein](kapitel-037.md)
+- [Kapitel 38: Der anerkannte Clemensbrief bezeugt das hohe Alter des Hebräerbriefs und stützt seine Zuordnung zu Paulus](kapitel-038.md)
+- [Kapitel 39: Papias kennt die Apostelworte nur aus zweiter Hand, hört aber Aristion und den Presbyter Johannes selbst](kapitel-039.md)

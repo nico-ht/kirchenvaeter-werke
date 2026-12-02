@@ -1,0 +1,10 @@
+# Kirchengeschichte, Buch 3 – Kapitel 9: Josephus ist ein glaubwürdiger Geschichtsschreiber und bezeugt, welche Schriften die Hebräer anerkannten
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3#kapitel-543a0c78-9026-4c22-7e87-08df4fa9a554).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nach alledem ist es angebracht, etwas über Herkunft und Familie des Josephus zu erfahren, der so viel zu unserer Darstellung beigetragen hat\. Er selbst gibt uns darüber mit folgenden Worten Auskunft: „Josephus, Sohn des Mattathias und Priester aus Jerusalem, der anfangs selbst gegen die Römer kämpfte und gezwungen war, bei dem, was danach geschah, zugegen zu sein\.“ Er war der bekannteste Jude seiner Zeit, nicht nur bei seinem eigenen Volk, sondern auch bei den Römern\. So wurde ihm zu Ehren in Rom eine Statue aufgestellt, und man hielt seine Werke für würdig, in die Bibliothek aufgenommen zu werden\. Er schrieb die Jüdischen Altertümer in insgesamt zwanzig Büchern und in sieben Büchern eine Geschichte des Krieges gegen die Römer, der zu seiner Zeit stattfand\. Er bezeugt, dass dieses zweite Werk nicht nur auf Griechisch geschrieben wurde, sondern dass er es auch selbst in seine Muttersprache übersetzte\. In diesem Punkt verdient er Glauben, weil er sich in anderen Dingen als wahrhaftig erwiesen hat\. Auch zwei weitere lesenswerte Bücher von ihm sind erhalten\. Sie handeln vom hohen Alter des jüdischen Volkes\. Darin antwortet er dem Grammatiker Apion, der damals eine Abhandlung gegen die Juden geschrieben hatte, und auch anderen, die versucht hatten, die althergebrachten Einrichtungen des jüdischen Volkes zu verunglimpfen\. Im ersten dieser Bücher gibt er an, wie viele Bücher zum Kanon des sogenannten Alten Testaments gehören\. Offenbar stützt er sich auf eine alte Überlieferung, wenn er darlegt, welche Bücher bei den Hebräern unbestritten anerkannt waren\. Seine Worte lauten:
