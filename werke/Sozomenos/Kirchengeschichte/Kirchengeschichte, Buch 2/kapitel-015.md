@@ -1,0 +1,14 @@
+# Kirchengeschichte, Buch 2 – Kapitel 15: Konstantin wirbt bei Schapur für die Christen: Gott erhört unblutige Gebete und straft ihre Verfolger
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-2#kapitel-c20f5c88-e025-48c2-761c-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Konstantin, der Kaiser der Römer, erfuhr, dass die Christen in Persien derart verfolgt wurden, war er empört und tief bekümmert\. Er wollte ihnen unbedingt helfen, wusste aber nicht, was er tun sollte, damit auch sie in Sicherheit leben konnten\. Da traf es sich, dass gerade zu dieser Zeit Gesandte des Perserkönigs zu ihm kamen\. Er gab ihren Bitten statt und sandte sie zurück, nachdem sie erreicht hatten, was sie wollten\. Nun schien ihm der rechte Augenblick gekommen, Schapur die Christen in Persien ans Herz zu legen\. Er schrieb ihm, er werde ihm zutiefst dankbar sein und seinen Dank für alle Zeiten schriftlich festhalten, wenn Schapur jene unter seinen Untertanen menschlich behandle, die die Lehre der Christen hochschätzten\. Denn an der Art, wie sie ihren Glauben ausübten, sei nichts auszusetzen, erklärte er, da sie sich doch damit begnügten, Gott allein mit unblutigen Gebeten anzuflehen\. Gott finde nämlich kein Gefallen am Blutvergießen, sondern freue sich allein an einer reinen Seele, die nach Tugend und Frömmigkeit strebe\. Darum müsse man Menschen, die so glaubten, sogar loben\.
+
+Konstantin versicherte Schapur weiter, Gott werde auch ihm gnädig sein, wenn er sich dieser Lehre annehme\. Als Beleg führte er an, was Valerian und ihm selbst widerfahren war\. Durch seinen Glauben an Christus habe er selbst nämlich Gottes Beistand zum Verbündeten gehabt\. So habe er vom Ozean im Westen aus die ganze römische Welt unter seine Herrschaft gebracht und viele Kriege gegen fremde Völker und die damaligen Tyrannen siegreich bestanden\. Dazu habe er weder Schlachtopfer noch irgendwelche Orakel gebraucht\. Vielmehr hätten ihm zum Sieg das Zeichen des Kreuzes, das seinen Truppen voranzog, und ein Gebet genügt, das frei von Blut und Unreinheit war\. Valerian dagegen sei während seiner Herrschaft vom Glück begünstigt gewesen, solange er den Kirchen nichts zuleide tat\. Als er aber beschloss, eine Verfolgung der Christen in Gang zu setzen, habe ihn der göttliche Zorn in die Gewalt der Perser getrieben\. Sie hätten ihn gefangen genommen, und er habe ein elendes Ende gefunden\. Mit diesem Schreiben versuchte Konstantin, Schapur dazu zu bewegen, der christlichen Religion mit Wohlwollen zu begegnen\.
+
+Denn er nahm sich der Christen in aller Welt mit größter Fürsorge an, der Römer ebenso wie der Angehörigen anderer Völker\.

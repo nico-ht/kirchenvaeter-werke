@@ -1,0 +1,12 @@
+# Kirchengeschichte, Buch 2 – Kapitel 14: Das Martyrium des Bischofs Miles beschließt den Bericht über die zahllosen Opfer der Christenverfolgung unter Schapur
+
+Autor: Sozomenos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sozomenos/kirchengeschichte-buch-2#kapitel-8da72a73-df5a-4910-761b-08df4e2f9100).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Um diese Zeit erlitt auch Miles den Märtyrertod\. Zunächst hatte er im Heer der Perser gedient, dann aber gab er den Kriegsdienst auf und nahm sich die Lebensweise der Apostel zum Vorbild\. Nach seiner Weihe zum Bischof einer persischen Stadt, so heißt es, musste er immer wieder viel erdulden: Man schlug ihn und zerrte ihn umher\. Es traf ihn schwer, dass er niemanden dazu bewegen konnte, Christ zu werden\. So verfluchte er die Stadt und zog fort\. Nicht lange danach vergingen sich die führenden Männer der Stadt gegen den König\. Daraufhin rückte ein Heer mit dreihundert Elefanten an\. Die Soldaten zerstörten die Stadt, pflügten ihren Boden wie einen Acker und besäten ihn\. Miles aber hatte nichts bei sich als einen Beutel mit dem heiligen Buch der Evangelien, als er nach Jerusalem zog, um zu beten\. Von dort ging er weiter nach Ägypten, um die dortigen Mönche zu besuchen\. Was uns von den wunderbaren und außergewöhnlichen Taten dieses Mannes überliefert ist, bezeugen Syrer, die sein Wirken und sein Leben aufgezeichnet haben\.
+
+Ich meine, fürs Erste genügt, was ich über ihn und über jene berichtet habe, die unter der Herrschaft Schapurs in Persien den Märtyrertod erlitten\. Denn man könnte kaum alles aufzählen, was ihnen widerfuhr, und im Einzelnen berichten, wer sie waren und woher sie kamen oder wie sie ihr Martyrium vollendeten und welche Strafen sie erduldeten\. Bei den Persern, die in Grausamkeit wetteiferten, nahmen solche Strafen ja die verschiedensten Formen an\. Doch so viel lässt sich in aller Kürze sagen: Von den damaligen Märtyrern sollen etwa sechzehntausend namentlich bekannt sein, Männer wie Frauen\. Die übrigen, so heißt es, waren so zahlreich, dass man sie nicht zählen konnte\. Deshalb sei es für die Perser, die Syrer und die Bewohner von Edessa mühsam gewesen, die Namen dieser Märtyrer einzeln aufzuführen, so viel Sorgfalt sie auch darauf verwendeten\.
