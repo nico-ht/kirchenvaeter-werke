@@ -1,0 +1,10 @@
+# Gegen die Donatisten, Buch 1 – Kapitel 14: Die Protokolle von Cirta bezeugen, dass Parmenianus’ Anführer die Auslieferung der Schriften eingestanden
+
+Autor: Optatus von Milevis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/optatus-von-milevis/gegen-die-donatisten-buch-1#kapitel-4cb8cc25-826f-4e26-1772-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nach der Verfolgung kamen diese Männer und die anderen, von denen wir gleich zeigen werden, dass sie deine Anführer waren, am 11\. Mai in der Stadt Cirta zusammen, und zwar im Haus des Urbanus Carisius, weil die Basiliken noch nicht zurückgegeben worden waren\. Das bezeugen die Aufzeichnungen des damaligen Diakons Nundinarius ebenso wie das Alter der Pergamente, die wir denen vorlegen können, die daran zweifeln\. Um den vollen Nachweis zu erbringen, haben wir ganz am Ende dieser Bücher einen vollständigen Bericht über die Vorgänge beigefügt\. Auf Befragen durch Secundus aus Tigisis gestanden diese Bischöfe, die Schriften ausgeliefert zu haben\. Nun hielt Purpurius Secundus selbst vor, auch er sei lange bei der Wache in Gewahrsam gewesen und nicht geflohen, sondern freigelassen worden\. Das sei nicht ohne Grund geschehen: Man habe ihn nur freigelassen, weil er die Schriften ausgeliefert habe\. Da waren bereits alle aufgestanden und hatten zu murren begonnen\. Secundus fürchtete die aufgebrachte Stimmung unter ihnen und nahm den Rat des jüngeren Secundus an, des Sohnes seines Bruders: Eine solche Sache sollte er Gott überlassen\. Man fragte die Übrigen um Rat, nämlich Victor aus Garba, Felix aus Rotarium und Nabor aus Centuriones\. Sie sagten, eine solche Sache müsse man dem Herrn überlassen\. Darauf sagte Secundus: „Setzt euch alle\!“ Da sagten alle: „Dank sei Gott\!“, und setzten sich\. Damit hast du also, Bruder Parmenianus, die Männer vor dir, die erwiesenermaßen die Schriften ausgeliefert haben\.

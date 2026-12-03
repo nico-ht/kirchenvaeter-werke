@@ -6,4 +6,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Auslegung des Predigers](Auslegung%20des%20Predigers/) · 3 Werke
+- [Auslegung des Predigers](Auslegung%20des%20Predigers/) · 10 Werke

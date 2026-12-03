@@ -1,0 +1,10 @@
+# Gegen die Donatisten, Buch 1 – Kapitel 20: Die Auslieferer beschuldigen Caecilianus’ Weihbischof zu Unrecht, um die eigene Auslieferung der Schriften zu vertuschen
+
+Autor: Optatus von Milevis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/optatus-von-milevis/gegen-die-donatisten-buch-1#kapitel-4ee74dff-2167-4dcc-1778-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Inzwischen meinten sie, aus der Quelle ihrer eigenen Vergehen, die bei ihnen, gespeist aus den Adern vieler Schandtaten, übergequollen war, einen einzigen Vorwurf auf den Bischof umleiten zu müssen, der Caecilianus geweiht hatte: den Vorwurf der Auslieferung\. Sie rechneten damit, dass nicht zwei gleichartige Fälle zugleich in aller Munde sein konnten\. Um ihre eigenen Vergehen totzuschweigen, versuchten sie, den Lebenswandel eines anderen in Verruf zu bringen\. Obwohl die Unschuldigen sie selbst hätten beschuldigen können, waren sie darauf aus, die Unschuldigen zu beschuldigen\. Überallhin schickten sie Briefe, die ihnen die Missgunst in die Feder diktiert hatte und die wir mit den übrigen Akten für die Nachwelt aufbewahren\. Noch in Karthago schickten sie ihre Briefe voraus, um durch falsche Gerüchte allen die Lüge zu Ohren zu bringen\. Das Gerücht verbreitete sich unter den Leuten, und während in aller Munde war, was man dem einen fälschlich nachsagte, blieben die nur allzu wirklichen Vergehen der oben Genannten vom Schweigen verhüllt\. Oft schämt man sich für ein Vergehen\. Damals aber gab es niemanden, vor dem man sich geschämt hätte, denn bis auf wenige Katholiken hatten alle gesündigt\. Der Frevel, den so viele begangen hatten, hatte gleichsam den Anschein der Unschuld\. Das Verbrechen der Auslieferung, das Donatus Masculitanus und die anderen oben Genannten erwiesenermaßen begangen hatten, war ihnen nicht genug: Sie fügten der Auslieferung auch noch die ungeheure Schandtat der Kirchenspaltung hinzu\.

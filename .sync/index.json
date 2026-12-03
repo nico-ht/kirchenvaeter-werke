@@ -399,6 +399,20 @@
     "contentRevision": "sha256:6d6577748f350ce75955decfd63b6f277685d3ec13c08c3a8ec21cfd7124d3c0"
   },
   {
+    "workId": "9b82be29-e91a-4c54-19c3-08df47d17bd6",
+    "authorName": "Anastasius I. von Antiochien",
+    "title": "Predigt auf die Verkündigung",
+    "directory": "werke/Anastasius I. von Antiochien/Predigt auf die Verkündigung",
+    "contentRevision": "sha256:e1cdd03db6d44ddaed889c1549318462fc3b546bdce34a3d422ecf3be7c10d1d"
+  },
+  {
+    "workId": "96979b81-cc94-4b09-19c2-08df47d17bd6",
+    "authorName": "Anastasius Sinaita",
+    "title": "Predigt auf die Verklärung des Herrn",
+    "directory": "werke/Anastasius Sinaita/Predigt auf die Verklärung des Herrn",
+    "contentRevision": "sha256:eedd24cc0b76030729bc1741901e88c9e50286503854f5d029af50e3e583da7b"
+  },
+  {
     "workId": "12209307-3d34-4331-e4df-08df4969f2a1",
     "authorName": "Aphrahat",
     "title": "10. Unterweisung – Über die Hirten",
@@ -1918,6 +1932,13 @@
     "contentRevision": "sha256:fd7820be169cd0714cb1d71d6a2cda3d15b0932820a48d588cb468e78115d0e9"
   },
   {
+    "workId": "60d22d81-1886-43bd-0d78-08df20ab579c",
+    "authorName": "Bede Venerabilis",
+    "title": "Kirchengeschichte des englischen Volkes, Buch 2",
+    "directory": "werke/Bede Venerabilis/Kirchengeschichte des englischen Volkes/Kirchengeschichte des englischen Volkes, Buch 2",
+    "contentRevision": "sha256:fa7803034ce13cda623e9482322710d8be3c979875b7ef4c797aa9bae3e449d2"
+  },
+  {
     "workId": "4d10c04f-e826-47ae-4965-08df4faa0a0a",
     "authorName": "Bede Venerabilis",
     "title": "Kirchengeschichte des englischen Volkes, Buch 3",
@@ -2716,6 +2737,13 @@
     "contentRevision": "sha256:bcd4f3e3844fd33a6a0016d0b250431634fb0c8241d8c19f4ba1335cec8ed26f"
   },
   {
+    "workId": "cd7cb1e7-e1f8-443d-ebc9-08dd67993bb3",
+    "authorName": "Eusebius",
+    "title": "Kirchengeschichte, Buch 5",
+    "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 5",
+    "contentRevision": "sha256:6797f8c8cb27c4c29124a03e2239e625ea3122848550ed2a583cc790bf1ebc43"
+  },
+  {
     "workId": "eda1beea-a58e-449d-b349-08deba6aa462",
     "authorName": "Eusebius",
     "title": "Kirchengeschichte, Buch 6",
@@ -3262,6 +3290,20 @@
     "contentRevision": "sha256:1cca8395d061970cbfd63951a724e47e8e6c11a2e9da20b5685ccabe122786f4"
   },
   {
+    "workId": "7a903b56-5ab2-45b1-cd02-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 10",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 10",
+    "contentRevision": "sha256:ab41aad9f6ec27a09556ca4df06e08d1dcbe6372c654ce89f8456e1995b1046e"
+  },
+  {
+    "workId": "e7c74397-906a-45bf-cd03-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 11",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 11",
+    "contentRevision": "sha256:fa26faa728f81f94c916dca280c6016ff172ecb6492b3dad3c0c773a59161114"
+  },
+  {
     "workId": "32e64288-0393-40ca-cd04-08df46e3c72c",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Buch 12",
@@ -3269,11 +3311,67 @@
     "contentRevision": "sha256:d36e041acba5caaec20af0492ff407f649fa3e5ce47b88d4f7cbc1d11eb0f85d"
   },
   {
+    "workId": "ae22d5e1-9397-497e-cd05-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 13",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 13",
+    "contentRevision": "sha256:2e97acbaaa308dec71ba069be7feb82f264ad7a352f68be311c4a8b4b6104bd0"
+  },
+  {
+    "workId": "930c3e4a-a7d5-4a53-cd06-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 14",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 14",
+    "contentRevision": "sha256:bbb69674b8130caa386e0a0704bdf8d267fb1b199f22b350d3984e3e5f95affd"
+  },
+  {
+    "workId": "a8df77f7-1cb3-4fd5-cd07-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 15",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 15",
+    "contentRevision": "sha256:9acb31bf0a3f610d3fbee2e542131890e9f3191cfe17baccf8a399545550a78a"
+  },
+  {
+    "workId": "5e7eda55-790c-4077-cd08-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 16",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 16",
+    "contentRevision": "sha256:bc72b7f7af6d77ab83e6b44831ee67e0f7f930fbc95f0e9d77c7c45d9a94f6a4"
+  },
+  {
+    "workId": "8f924711-e5f9-426c-cd09-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 17",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 17",
+    "contentRevision": "sha256:318966fc24568efc337508dcc754d5fcec57197f155da25cae0f2fd8157ae1f1"
+  },
+  {
+    "workId": "c777037d-98e9-45c6-c2a1-08deafa0c9c9",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 18",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 18",
+    "contentRevision": "sha256:777cfbea2e7b6311b3989ba4e2f60262ff3ffd350d0fc2c54d2a5b2da5f8140e"
+  },
+  {
+    "workId": "5d094286-e09f-4376-cd0a-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 19",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 19",
+    "contentRevision": "sha256:2830f3c53e03acfd939e2384e45558b8559918346c71bcfa680d626d29f73e0a"
+  },
+  {
     "workId": "4e40c05c-e7e8-4a7c-9136-08df200aaa32",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Buch 2",
     "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 2",
     "contentRevision": "sha256:fac1204bb0c9a3812d4ccda56e961be3fca7ed4438f749d859a4ce2f599cc937"
+  },
+  {
+    "workId": "a72d59c3-7410-4b33-cd0b-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 20",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 20",
+    "contentRevision": "sha256:108e7f164d29c68806cb55d681ddfb20d32c7dbb24b9f4f55e7e839b77449c2a"
   },
   {
     "workId": "6092f3a1-284e-401a-cd0c-08df46e3c72c",
@@ -3290,6 +3388,34 @@
     "contentRevision": "sha256:86124a28699fb7e581db3355d66a56a8f4108906b36a1dd137fa8145b1f527f4"
   },
   {
+    "workId": "2221db46-615e-4698-cd0f-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 24",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 24",
+    "contentRevision": "sha256:8b76abfb48c80f4e70ea1e93e75e9b46e123424c21884da76e1bfc797c67d037"
+  },
+  {
+    "workId": "656b5586-9447-4656-cd10-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 25",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 25",
+    "contentRevision": "sha256:51dcb0e2baa3c4ce614935baaffa551e73cb09d2eb9853594df8e17d8316dd4e"
+  },
+  {
+    "workId": "e18a1ec8-3a44-4498-cd11-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 26",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 26",
+    "contentRevision": "sha256:8f764240aa55586264a86c791f158053e4f54659c55f90c50771d9031d14c602"
+  },
+  {
+    "workId": "a6f22ee6-c50b-45ec-cd12-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 27",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 27",
+    "contentRevision": "sha256:aa033ba51b012e7aa059de8c668a690c50235fd6a75514874964d1de7a8b287c"
+  },
+  {
     "workId": "fb970da8-eab6-444d-cd13-08df46e3c72c",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Buch 28",
@@ -3297,11 +3423,53 @@
     "contentRevision": "sha256:8f2e347af5753e5d10af179fd9f5d846d49dcaef04052fa89be20b90bc2063e9"
   },
   {
+    "workId": "6ed3c0bd-b113-4644-cd14-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 29",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 29",
+    "contentRevision": "sha256:7d6612c8b06e1c4ec3f12a25ab853f019df7e635987322bd71891ee4db2d450e"
+  },
+  {
     "workId": "c7ade4a6-1d41-4120-ccfb-08df46e3c72c",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Buch 3",
     "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 3",
     "contentRevision": "sha256:d46b6f7024166a6739c4a9f9e5f1783853ddc7560622765f3c9af03caff3beb5"
+  },
+  {
+    "workId": "10f2e3d7-8262-4c6c-cd15-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 31",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 31",
+    "contentRevision": "sha256:7112f883c51309af4e7e62cfd19c8dba7c59a1631b68dc162d50ee6f3bce7683"
+  },
+  {
+    "workId": "e1cecc5b-b454-4c65-cd16-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 32",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 32",
+    "contentRevision": "sha256:1ebc6c36f0710b6a64ad2dadedd1777435780a578e31258e7d89f3a83a381d38"
+  },
+  {
+    "workId": "d271de41-7101-497c-cd17-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 33",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 33",
+    "contentRevision": "sha256:c4fc66f4b9d426d80152741348b117ee19eadd4bdfd4a165b41579733ea53c43"
+  },
+  {
+    "workId": "f0f2f4ff-ada1-4f32-cd18-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 34",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 34",
+    "contentRevision": "sha256:dc45c29b8c91912e2ffdf9e566abb45dd798cec9168eb3f8e816786dac53d96a"
+  },
+  {
+    "workId": "58144ddb-9987-4c2f-cd19-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 35",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 35",
+    "contentRevision": "sha256:86490fb3a689d9c081b157c35a27ca9f3b6b11d53df0628a083f2a305b3116ae"
   },
   {
     "workId": "d550762f-1d16-4a40-ccfc-08df46e3c72c",
@@ -3402,6 +3570,13 @@
     "contentRevision": "sha256:23f6ca0142687f090a9a9c2291306aa847a1287688ba0a9e3d9f05e79aabbc5b"
   },
   {
+    "workId": "cf2c0b16-2a80-4025-19c0-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 10",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 10",
+    "contentRevision": "sha256:a6819b7c5213eb7fb8d7ab04f2b113961c512a18f618cbb1e6183f7567b9a292"
+  },
+  {
     "workId": "73ab3256-72cc-4e55-19b8-08df47d17bd6",
     "authorName": "Gregor von Agrigent",
     "title": "Auslegung des Predigers, Buch 2",
@@ -3414,6 +3589,48 @@
     "title": "Auslegung des Predigers, Buch 3",
     "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 3",
     "contentRevision": "sha256:33abda0a144929f7f293b1603589c84a2ba7eb2e80b296d7ef0588717a4160ba"
+  },
+  {
+    "workId": "cd1f9f7c-3641-4f26-19ba-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 4",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 4",
+    "contentRevision": "sha256:b16b1abeb5ac187cab35c1997d00d8f2ea9b5e47d545ad3c9b82cd21f05bb1ea"
+  },
+  {
+    "workId": "8aca0d03-eb54-431d-19bb-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 5",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 5",
+    "contentRevision": "sha256:49263150ecce2855de399c04bbeac16cc9fbc8793799df8413faf66fa9f3109b"
+  },
+  {
+    "workId": "f5efb17f-3c8e-4975-19bc-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 6",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 6",
+    "contentRevision": "sha256:edff2a78c07be09612463534d88f5db16cf8f65f7bf1a53744d773ef9711abbe"
+  },
+  {
+    "workId": "7683ef80-6c29-4811-19bd-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 7",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 7",
+    "contentRevision": "sha256:a75ce447c7ff27360a02264c8f47bdd6e8c19c96feb16ff03135e082c4c2a9fd"
+  },
+  {
+    "workId": "d49016c2-806c-4fc1-19be-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 8",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 8",
+    "contentRevision": "sha256:21f2a2867419063702e5b31fa10b1957a13b908a4c181357417d79c0ff1e8f8e"
+  },
+  {
+    "workId": "cb9feafa-e891-4916-19bf-08df47d17bd6",
+    "authorName": "Gregor von Agrigent",
+    "title": "Auslegung des Predigers, Buch 9",
+    "directory": "werke/Gregor von Agrigent/Auslegung des Predigers/Auslegung des Predigers, Buch 9",
+    "contentRevision": "sha256:738496b3079f1af7a6eaa2419d6c2d1d3787a6ccced5d19a67a794ff22f8677b"
   },
   {
     "workId": "feb4be0a-cb3c-4fec-ef76-08df374b6d26",
@@ -4701,7 +4918,7 @@
     "authorName": "Johannes Chrysostomus",
     "title": "33. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/33. Homilie über Matthäus",
-    "contentRevision": "sha256:235a0e1ff1d0455bdecdb86c79228ebd398c13298824419fc3de70d5ab23e2e3"
+    "contentRevision": "sha256:6d06fa05f49765e536fd6df72844a993532ac992014ed0a22b8b56b4135b208f"
   },
   {
     "workId": "9ef335f9-a61f-4136-883b-08df34555aa5",
@@ -6662,6 +6879,13 @@
     "title": "Über die jüdischen Speisen",
     "directory": "werke/Novatian/Über die jüdischen Speisen",
     "contentRevision": "sha256:efc1f6d6cd1017d81362627d33bd6faccfab632b4d7a0f5fc5895265708c67be"
+  },
+  {
+    "workId": "bb533886-0949-4c36-26a9-08df4a002bf7",
+    "authorName": "Optatus von Milevis",
+    "title": "Gegen die Donatisten, Buch 1",
+    "directory": "werke/Optatus von Milevis/Gegen die Donatisten/Gegen die Donatisten, Buch 1",
+    "contentRevision": "sha256:71a869ecf1155e676f1c964af5af08bd70e7295eda0a96a4068e935c72b06553"
   },
   {
     "workId": "42e1cce6-4fcf-4322-a670-08df44cc0105",

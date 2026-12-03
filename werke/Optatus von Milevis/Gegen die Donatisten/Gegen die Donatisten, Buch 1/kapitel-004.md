@@ -1,0 +1,10 @@
+# Gegen die Donatisten, Buch 1 – Kapitel 4: Weil die Donatisten das persönliche Gespräch verweigern, antwortet der Autor Parmenianus schriftlich
+
+Autor: Optatus von Milevis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/optatus-von-milevis/gegen-die-donatisten-buch-1#kapitel-58c89219-63a7-453b-1768-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sie alle erheben überall ein Geschrei voller Schmähungen\. Auf manches davon werde ich bei Gelegenheit antworten\. Doch wir haben nur mit Mühe einen gefunden, mit dem wir wenigstens auf schriftlichem Weg sprechen können: Parmenianus, unseren Bruder, sofern er sich von uns wenigstens noch Bruder nennen lässt\. Und weil sie mit uns kein gemeinsames Bischofskollegium bilden wollen, sollen sie eben keine Amtskollegen sein, wenn sie nicht wollen\. Brüder aber sind sie dennoch, wie wir oben gesagt haben\. Um nicht wie die anderen aufgeblasen und ohne Begründung zu reden, hat mein Bruder Parmenianus alles, was er sich dazu denken konnte, nicht nur ausgesprochen, sondern auch in einer Schrift geordnet dargelegt\. Da uns die Wahrheit zwingt, auf seine Ausführungen zu antworten, kommt zwischen uns doch eine Art Gespräch zustande, ohne dass wir einander gegenübersitzen\. Damit wird auch dem Wunsch mancher entsprochen\. Denn viele haben sich schon oft gewünscht, dass einige Verfechter beider Seiten in einem Streitgespräch die Wahrheit ans Licht bringen\. Dazu hätte es auch kommen können\. Doch sie lassen uns nicht heran, versperren uns den Zugang, vermeiden es, mit uns zusammenzusitzen, und verweigern das Gespräch\. So soll es wenigstens zwischen dir und mir, Bruder Parmenianus, auf diesem Weg zu einem Gespräch kommen\. Ich habe deine Abhandlungen, die du in den Händen und im Munde vieler wissen wolltest, weder verschmäht noch verachtet, sondern geduldig alles angehört, was du gesagt hast\. So höre auch du, was wir dir in aller Bescheidenheit antworten\.

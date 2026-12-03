@@ -12,6 +12,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Kirchengeschichte, Buch 2](Kirchengeschichte%2C%20Buch%202/) · 27 Kapitel
 - [Kirchengeschichte, Buch 3](Kirchengeschichte%2C%20Buch%203/) · 39 Kapitel
 - [Kirchengeschichte, Buch 4](Kirchengeschichte%2C%20Buch%204/) · 30 Kapitel
+- [Kirchengeschichte, Buch 5](Kirchengeschichte%2C%20Buch%205/) · 29 Kapitel
 - [Kirchengeschichte, Buch 6](Kirchengeschichte%2C%20Buch%206/) · 46 Kapitel
 - [Kirchengeschichte, Buch 7](Kirchengeschichte%2C%20Buch%207/) · 32 Kapitel
 - [Kirchengeschichte, Buch 8](Kirchengeschichte%2C%20Buch%208/) · 17 Kapitel
