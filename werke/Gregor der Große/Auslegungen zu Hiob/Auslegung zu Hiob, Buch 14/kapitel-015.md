@@ -1,0 +1,16 @@
+# Auslegung zu Hiob, Buch 14 – Kapitel 15: Wie der Feind die Schlinge der Sünde unter irdischen Vorteilen verbirgt und sie nach den Neigungen jedes Menschen legt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-14#kapitel-2c590fe0-2237-48a7-0f38-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Seine Schlinge ist in der Erde verborgen, und seine Falle liegt auf dem Pfad\.[^bible-72ce2ae3-e8f3-495b-83a5-603df91c8e2b]“
+
+Die Schlinge ist in der Erde verborgen[^bible-72ce2ae3-e8f3-495b-83a5-603df91c8e2b], wenn die Schuld unter irdischen Vorteilen verborgen wird\. Denn der Feind legt einen Hinterhalt: Er zeigt dem menschlichen Geist, was er am irdischen Gewinn begehren kann, verbirgt aber die Schlinge der Sünde, um die Seele des Menschen zu fesseln\. So sieht der Mensch zwar, was er begehren kann, aber keineswegs, in welche Schlinge der Schuld er den Fuß setzt\. Die Falle hat ihren Namen daher, dass man auf sie hereinfällt\. Der alte Feind stellt die Falle auf den Pfad[^bible-72ce2ae3-e8f3-495b-83a5-603df91c8e2b], wenn bei dem, was der Geist in dieser Welt zu tun begehrt, eine Schlinge der Sünde gelegt wird\. Wäre die Falle zu sehen, würde man nicht so leicht auf sie hereinfallen\. Sie wird ja so aufgestellt, dass man dem Vorübergehenden den Köder zeigt, die Falle selbst aber vor ihm verborgen bleibt\. Gewinn, der mit Schuld einhergeht, und das Wohlergehen dieser Welt, das mit Unrecht verbunden ist, sind gleichsam der Köder in der Schlinge\. Während der Mensch also voller Verlangen nach dem Gewinn greift, packt die Falle, die er nicht sieht, gleichsam den Fuß seines Geistes\. So werden dem Geist oft Ehren, Reichtum, Gesundheit und das zeitliche Leben vor Augen gestellt, verbunden mit Schuld\. Der schwache Geist sieht darin gleichsam den Köder, die Falle aber sieht er nicht\. Durch den Köder, den er sieht und begehrt, verfängt er sich in der Schuld, die er nicht sieht\. Denn es gibt Charakterzüge, die bestimmten Lastern nahestehen\. Ein schroffes Wesen etwa geht gewöhnlich mit Grausamkeit oder Hochmut einher, ein gewinnendes und ein wenig zu heiteres Wesen dagegen bisweilen mit Wollust und Zügellosigkeit\. Der Feind des Menschengeschlechts achtet also bei jedem darauf, welchem Laster sein Wesen nahesteht, und stellt ihm vor Augen, wozu er dessen Geist leichter neigen sieht\. So bietet er Menschen von gewinnendem und heiterem Wesen oft Wollust an, bisweilen auch eitlen Ruhm, schroffen Menschen dagegen Zorn, Hochmut oder Grausamkeit\. Er stellt die Falle also dort auf, wo er den Pfad des Geistes erkennt\. Denn er bringt den Menschen dort in Gefahr, getäuscht zu werden, wo er den Weg eines naheliegenden Gedankens findet\. Und weil der verkehrte Mensch fürchtet, alles, was er selbst tut, auch erleiden zu müssen, und meint, alle täten ihm an, was er selbst allen bereitet, denen er es antun kann, heißt es mit Recht weiter:
+
+## Bibelverweise
+
+[^bible-72ce2ae3-e8f3-495b-83a5-603df91c8e2b]: Hi 18,10

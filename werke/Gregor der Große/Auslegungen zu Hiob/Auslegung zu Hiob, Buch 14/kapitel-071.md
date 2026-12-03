@@ -1,0 +1,30 @@
+# Auslegung zu Hiob, Buch 14 – Kapitel 71: Der auferstandene Leib bleibt tastbar: Gottes Reich schließt nicht das Fleisch aus, sondern seine Vergänglichkeit
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-14#kapitel-cef998a5-3511-478c-0f70-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und wieder wird mich meine Haut umhüllen\.[^bible-14a71662-7149-41ce-b146-2b3f6a807199]“
+
+Da hier ausdrücklich von Haut[^bible-14a71662-7149-41ce-b146-2b3f6a807199] die Rede ist, ist jeder Zweifel an einer wirklichen Auferstehung ausgeräumt\. Denn unser Körper wird in jener Herrlichkeit der Auferstehung nicht, wie Eutychius, der Bischof von Konstantinopel, geschrieben hat, dem Tastsinn unzugänglich und feiner als Wind und Luft sein\. In jener Herrlichkeit der Auferstehung wird unser Körper zwar durch das Wirken geistlicher Kraft von feiner Beschaffenheit sein, aber die Wirklichkeit seiner Natur macht ihn tastbar\. Darum zeigte unser Erlöser den Jüngern seine Hände und seine Seite[^bible-06f91de4-eaa0-46d5-8ecc-4e3625f4673a], als sie an seiner Auferstehung zweifelten[^bible-0ba660ce-9bf8-4caa-91a0-9c6f7a24fd1a]\. Er bot ihnen seine Knochen und sein Fleisch zum Betasten dar[^bible-916bca88-98e1-445e-8756-4b2ffba38e1c] und sagte: „Betastet mich und seht, denn ein Geist hat weder Fleisch noch Knochen, wie ihr sie an mir seht\.[^bible-916bca88-98e1-445e-8756-4b2ffba38e1c]“ Als ich in Konstantinopel war und eben diesem Eutychius dieses Zeugnis der Wahrheit des Evangeliums vorlegte, erwiderte er: „Der Herr tat dies, um den Zweifel an seiner Auferstehung aus den Herzen der Jünger zu nehmen\.“ Ich entgegnete ihm: „Was du behauptest, ist höchst erstaunlich: Gerade aus dem, was die Herzen der Jünger vom Zweifel geheilt hat, soll uns Zweifel erwachsen\. Denn was könnte man Schlimmeres sagen, als dass uns ausgerechnet das an seinem wirklichen Fleisch zweifeln lassen soll, was seine Jünger von jedem Zweifel befreit und zum Glauben zurückgeführt hat? Wenn man nämlich behauptet, er habe nicht gehabt, was er zeigte, dann wird unser Glaube durch eben das zerstört, was den Glauben seiner Jünger gefestigt hat\.“ Er fügte hinzu: „Er hatte einen tastbaren Körper, und den zeigte er\. Doch nachdem die Herzen derer gefestigt waren, die ihn betastet hatten, wurde alles am Herrn, was sich hatte betasten lassen, in etwas von feiner Beschaffenheit verwandelt\.“ Darauf antwortete ich: „Es steht geschrieben: ‚„Christus ist von den Toten auferstanden und stirbt nicht mehr; der Tod wird nicht länger über ihn herrschen\.[^bible-2769c877-7443-4693-b4a4-2b880e77fa97]“‘
+
+Wenn sich also an seinem Körper nach der Auferstehung etwas verändern konnte, dann ist der Herr entgegen dem wahren Wort des Paulus nach seiner Auferstehung in den Tod zurückgekehrt[^bible-85a40040-71bb-4ab6-948e-c4b96f71340f]\. Wer würde so etwas zu sagen wagen, und wäre er noch so dumm, wenn nicht einer, der die wirkliche Auferstehung seines Fleisches leugnet?“ Darauf wandte er ein: „Es steht doch geschrieben: ‚Fleisch und Blut können das Reich Gottes nicht in Besitz nehmen[^bible-6886f45e-632e-4e84-9d48-eb00d908a745]\.‘ Wie kann man da glauben, dass das Fleisch wirklich aufersteht?“ Ich antwortete ihm: „Die Heilige Schrift spricht in einem anderen Sinn von Fleisch, wenn sie seine Natur meint, als wenn sie Schuld oder Vergänglichkeit meint\. Fleisch im Sinne der Natur ist gemeint, wenn es heißt: ‚Das ist nun ein Knochen von meinen Knochen und Fleisch von meinem Fleisch[^bible-686ababa-f2db-4b3c-9556-6adc4e3ad872]\.‘ Ebenso heißt es: ‚Das Wort wurde Fleisch und wohnte unter uns[^bible-425dc65c-eb9c-47bc-b4c7-9c6448fb7c4f]\.‘ Fleisch im Sinne der Schuld ist dagegen gemeint, wenn es heißt: ‚Mein Geist wird nicht in diesen Menschen bleiben, weil sie Fleisch sind[^bible-20a614e9-db30-4618-858a-4022d50d6116]\.‘ So sagt auch der Psalmist: ‚Er dachte daran, dass sie Fleisch sind: ein Hauch, der dahingeht und nicht wiederkehrt[^bible-6bb28c21-e6a1-4fcb-92d1-b1e44dc1b441]\.‘ Deshalb sagte auch Paulus zu den Jüngern: ‚Ihr aber seid nicht im Fleisch, sondern im Geist[^bible-9e44d9bc-cb71-45a8-8173-a54cdd78d6fd]\.‘ Die Menschen, denen er seine Briefe schickte, waren ja durchaus im Fleisch\. Doch sie hatten die Leidenschaften der fleischlichen Begierden überwunden und waren daher durch die Kraft des Geistes schon frei und nicht mehr im Fleisch[^bible-9e44d9bc-cb71-45a8-8173-a54cdd78d6fd]\. Wenn der Apostel Paulus also sagt: ‚Fleisch und Blut können das Reich Gottes nicht in Besitz nehmen[^bible-6886f45e-632e-4e84-9d48-eb00d908a745]‘, dann meint er das Fleisch im Sinne der Schuld, nicht das Fleisch im Sinne der Natur\. Dass er vom Fleisch im Sinne der Schuld spricht, zeigt er gleich mit dem Zusatz: ‚Auch wird die Vergänglichkeit die Unvergänglichkeit nicht in Besitz nehmen[^bible-6886f45e-632e-4e84-9d48-eb00d908a745]\.‘ In jener Herrlichkeit des Himmelreichs wird es also Fleisch im Sinne der Natur geben, nicht aber im Sinne leidenschaftlicher Begierden\. Denn nachdem der Stachel des Todes bezwungen ist[^bible-cfabd483-7226-456d-9fbd-a3c8f418edd9], wird das Fleisch in ewiger Unvergänglichkeit herrschen\.“
+
+## Bibelverweise
+
+[^bible-06f91de4-eaa0-46d5-8ecc-4e3625f4673a]: Joh 20,20
+[^bible-0ba660ce-9bf8-4caa-91a0-9c6f7a24fd1a]: Lk 24,38
+[^bible-14a71662-7149-41ce-b146-2b3f6a807199]: Hi 19,26
+[^bible-20a614e9-db30-4618-858a-4022d50d6116]: Gen 6,3
+[^bible-2769c877-7443-4693-b4a4-2b880e77fa97]: Röm 6,9
+[^bible-425dc65c-eb9c-47bc-b4c7-9c6448fb7c4f]: Joh 1,14
+[^bible-686ababa-f2db-4b3c-9556-6adc4e3ad872]: Gen 2,23
+[^bible-6886f45e-632e-4e84-9d48-eb00d908a745]: 1Kor 15,50
+[^bible-6bb28c21-e6a1-4fcb-92d1-b1e44dc1b441]: Ps 77,39
+[^bible-85a40040-71bb-4ab6-948e-c4b96f71340f]: Röm 6,9
+[^bible-916bca88-98e1-445e-8756-4b2ffba38e1c]: Lk 24,39
+[^bible-9e44d9bc-cb71-45a8-8173-a54cdd78d6fd]: Röm 8,9
+[^bible-cfabd483-7226-456d-9fbd-a3c8f418edd9]: 1Kor 15,55–1Kor 15,56
