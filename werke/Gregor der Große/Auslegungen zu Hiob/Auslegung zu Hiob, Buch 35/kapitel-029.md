@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 35 – Kapitel 29: In Widrigkeiten wächst der Gehorsam durch eigene Bereitschaft, im Wohlergehen bleibt er nur ohne Ehrgeiz echt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-35#kapitel-c884c938-4ce4-4a55-140a-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da uns aber bald geboten wird, das Wohlergehen dieser Welt anzunehmen, bald ihre Widrigkeiten, müssen wir eines besonders beachten: Manchmal ist der Gehorsam gar kein Gehorsam, wenn etwas vom eigenen Wollen hinzukommt; manchmal ist er dagegen nur sehr gering, wenn nichts vom eigenen Wollen hinzukommt\. Denn es kann einem geboten werden, in dieser Welt Erfolg zu haben; es kann ihm befohlen werden, eine höhere Stellung einzunehmen\. Wer gehorcht, um dies zu erlangen, bringt sich um die Tugend des Gehorsams, wenn er auch aus eigenem Verlangen danach strebt\. Denn wer seiner eigenen Ehrgier dient, um das Wohlergehen dieses Lebens zu erlangen, unterstellt sich nicht dem Gehorsam\. Wird einem dagegen geboten, die Welt gering zu achten, wird ihm auferlegt, Schmach und Kränkungen auf sich zu nehmen, so schmälert er den Verdienst seines Gehorsams, wenn sein Herz nicht von sich aus danach verlangt\. Denn dann begibt er sich ungern und gegen seinen Willen hinab zu dem, was in diesem Leben verachtet wird\. Der Gehorsam büßt nämlich an Wert ein, wenn einer die Schmach dieser Welt auf sich nimmt und sein Herz dabei nicht im Geringsten von eigenem Verlangen getragen wird\. Bei Widrigkeiten muss also etwas vom eigenen Wollen zum Gehorsam hinzukommen, im Wohlergehen dagegen darf überhaupt nichts davon hinzukommen\. So ist der Gehorsam bei Widrigkeiten umso ruhmvoller, je enger er sich auch aus eigenem Verlangen mit Gottes Weisung verbindet; im Wohlergehen aber ist er umso wahrer, je völliger sich der Gehorsame innerlich von eben dem Ruhm löst, den er jetzt von Gott empfängt\.
