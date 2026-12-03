@@ -1,0 +1,16 @@
+# Auslegung zu Hiob, Buch 19 – Kapitel 12: Gott wägt Geist und Fleisch gegeneinander ab: Der Geist bewahrt vor Verzweiflung, das Fleisch vor Hochmut
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-19#kapitel-fa2850fb-c147-40fc-1054-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Gott zeigt also mit diesem klaren Wort, dass die Schwäche die Tugend hütet[^bible-2bad278b-0327-4925-bb12-9531b0bc0095]\. Denn innerlich sind wir gerade dann gut behütet, wenn wir nach Gottes Fügung von außen versucht werden, ohne dass es über unsere Kräfte geht, bald durch Laster, bald durch Bedrängnisse\. Denn auch Männer, die wir als tugendhaft kennen, blieben nicht von der Versuchung durch Laster und vom Kampf gegen sie verschont\. Darum verschmäht es derselbe große Verkündiger nicht, uns zum Trost manches dieser Art von sich preiszugeben\. Er sagt: „Ich sehe ein anderes Gesetz in meinen Gliedern, das gegen das Gesetz meiner Vernunft kämpft und mich unter das Gesetz der Sünde gefangen führt, das in meinen Gliedern ist[^bible-94cc9dfc-205c-46f8-8f14-90ea1415389b]\.“ Das Fleisch zieht uns nämlich hinab, damit der Geist uns nicht zu hoch hebt; der Geist zieht uns hinauf, damit das Fleisch uns nicht zu Boden wirft\. Der Geist hebt uns empor, damit wir nicht in der Tiefe liegen bleiben; das Fleisch lastet auf uns, damit wir uns auf der Höhe nicht überheben\. Würde das Fleisch uns versuchen, ohne dass der Geist uns emporhebt, so würde es uns ohne Zweifel durch die volle Wirkung seiner Versuchung in die Tiefe stürzen\. Würde uns umgekehrt der Geist in die Höhe heben, ohne dass das Fleisch uns versucht, dann würde er uns gerade dadurch umso schlimmer zu Fall bringen: Wir kämen durch Hochmut zu Fall\. Doch beides wird so genau aufeinander abgestimmt, dass jeder Heilige, innerlich schon in die Höhe entrückt und von außen noch immer versucht, weder durch Verzweiflung noch durch Überheblichkeit zu Fall kommt\. Denn die äußere Versuchung lässt es nicht zur vollendeten Schuld kommen, weil das innere Streben nach oben zieht\. Umgekehrt treibt das innere Streben nicht zum Hochmut, weil die äußere Versuchung den Menschen mit ihrer Last niederdrückt und ihn so demütigt\. So erkennen wir in dieser wohlgeordneten Fügung am inneren Fortschritt, was wir empfangen, und an der äußeren Schwäche, was wir sind\. Und auf wunderbare Weise ist es so gefügt, dass sich niemand seiner Tugend wegen überheben und niemand wegen der Versuchung verzweifeln soll\. Denn während der Geist hinaufzieht und das Fleisch zurückzieht, hält das innere Gericht die Seele mit feinster Abwägung in der Schwebe, unterhalb der Höhen und oberhalb der Tiefen, gleichsam in der Mitte\. Darum heißt es zu Recht: „Und er wog die Wasser nach Maß[^bible-976934a9-ddb7-4ce4-8f29-552c4bfc8890]\.“ Es folgt:
+
+## Bibelverweise
+
+[^bible-2bad278b-0327-4925-bb12-9531b0bc0095]: 2Kor 12,9
+[^bible-94cc9dfc-205c-46f8-8f14-90ea1415389b]: Röm 7,23
+[^bible-976934a9-ddb7-4ce4-8f29-552c4bfc8890]: Hi 28,25

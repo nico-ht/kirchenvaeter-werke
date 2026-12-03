@@ -1,0 +1,17 @@
+# Auslegung zu Hiob, Buch 19 – Kapitel 33: Wer Gutes tut, muss sein Herz davor hüten, sich gerade wegen seiner guten Werke zu überheben
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-19#kapitel-e0fcd8bb-fb9b-4c08-1069-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir müssen also mit den Augen des Herzens ringsum Ausschau halten und nach allen Seiten auf der Hut sein\. Darum heißt es auch zu Recht bei Salomo: „Mit aller Wachsamkeit hüte dein Herz, denn aus ihm geht das Leben hervor[^bible-c8893cba-15ab-4c0a-8715-4d18eb01e1b9]\.“ Denn vor „Wachsamkeit“ setzt er „aller“, damit jeder sich von allen Seiten sorgfältig prüft und sich bewusst bleibt, dass er, solange er in diesem Leben ist, in der Schlachtreihe gegen geistliche Feinde steht\. So soll er den Lohn, den er durch die einen Taten erwirbt, nicht durch andere verlieren, dem Feind nicht hier die Tore versperren und ihm anderswo den Zugang öffnen\. Denn mag eine Stadt gegen lauernde Feinde durch einen mächtigen Wall geschützt, von starken Mauern umgeben und ringsum unablässig bewacht sein: Bleibt aus Nachlässigkeit auch nur eine einzige Öffnung ungesichert, dringt der Feind ohne Zweifel dort ein, obwohl er doch von allen Seiten ausgeschlossen schien\. Hören wir, wie stark jener Pharisäer, der zum Tempel hinaufging, um zu beten[^bible-0411a7d6-3d13-4819-9255-074c2a48d3db], die Stadt seines Geistes befestigt hatte: „Ich faste[^bible-01944758-1ff6-42b7-9618-ef0da8827a80]“, sagt er, „zweimal in der Woche; ich gebe den Zehnten von allem, was ich besitze[^bible-01944758-1ff6-42b7-9618-ef0da8827a80]\.“ Vorangestellt hatte er die Worte: „Ich danke dir[^bible-85017eb7-dcee-4a91-91af-6749f0097083]\.“ Damit hatte er gewiss starke Befestigungen errichtet\. Doch sehen wir, wo er dem lauernden Feind eine ungesicherte Öffnung ließ: „Weil ich nicht so bin wie dieser Zöllner[^bible-85017eb7-dcee-4a91-91af-6749f0097083]\.“ Seht, durch seinen Hochmut öffnete er den lauernden Feinden die Stadt seines Herzens, die er vergeblich durch Fasten und Almosen verschlossen hatte\. Alle übrigen Befestigungen sind umsonst, wenn die eine Stelle ungesichert bleibt, an der der Feind eindringen kann\. Es war recht, dass er dankte, aber verkehrt, dass er sich über den Zöllner erhob\. Indem er sich überhob, verriet er die Stadt seines Herzens, die er durch Enthaltsamkeit und Freigebigkeit geschützt hatte\. Die Enthaltsamkeit hatte die Völlerei besiegt und die Gier des Bauches gebrochen, die Freigebigkeit hatte den Geiz überwunden und die Habgier niedergerungen\. Wie viel Mühe, meinen wir, hat das gekostet? Doch ach, wie viele Mühen hat ein einziges Laster mit einem Schlag zunichtegemacht, wie viel Gutes hat das Schwert einer einzigen Verfehlung vernichtet\! Darum müssen wir mit aller Sorgfalt darauf achten, stets Gutes zu tun und uns zugleich in unseren Gedanken gerade vor den guten Werken selbst zu hüten\. Denn wenn sie unseren Geist überheblich machen, sind sie keine guten Werke: Dann kämpfen sie nicht für den Schöpfer, sondern für den Hochmut\.
+
+## Bibelverweise
+
+[^bible-01944758-1ff6-42b7-9618-ef0da8827a80]: Lk 18,12
+[^bible-0411a7d6-3d13-4819-9255-074c2a48d3db]: Lk 18,10
+[^bible-85017eb7-dcee-4a91-91af-6749f0097083]: Lk 18,11
+[^bible-c8893cba-15ab-4c0a-8715-4d18eb01e1b9]: Spr 4,23

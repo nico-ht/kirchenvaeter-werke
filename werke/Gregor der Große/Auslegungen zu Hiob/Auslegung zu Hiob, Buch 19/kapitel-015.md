@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 19 – Kapitel 15: Hiobs Leiden kündigt an, wie die verborgene Feindschaft gegen die Kirche am Ende in Spott und Gewalt ausbricht
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-19#kapitel-c334c7ce-7071-4f54-1057-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und Hiob fuhr fort, trug sein Gleichnis vor und sprach[^bible-98116d8a-df6d-47d3-bbac-f9ffba70dc0c]\.“
+
+Denn ein Gleichnis ist ein Vergleich\. Wenn es also heißt, Hiob habe seine Rede als Gleichnis vorgetragen[^bible-98116d8a-df6d-47d3-bbac-f9ffba70dc0c], ist klar, dass er durch die äußere Gestalt seiner Worte Geheimnisse ausspricht\. Indem er erzählt, was ihm selbst widerfährt, kündigt er an, was alles auf die heilige Kirche zukommt; an dem, was er selbst erleidet, zeigt er, was sie erleidet\. Mitunter flicht er die Worte seiner eigenen Geschichte so ein, dass nichts Allegorisches anklingt; mitunter aber spricht er von seinen Schmerzen, als spräche er mit der Stimme der leidenden Kirche\. In diesem letzten Teil seiner Rede weist er auf die letzte Zeit der Kirche hin\. Dann wird sie den Spott ihrer Gegner ertragen müssen, die sich in zügelloser Prahlerei überheben: all der fleischlich Gesinnten oder auch der Häretiker und Heiden, die sie jetzt mit der Autorität der Weisheit im Zaum zu halten sucht\. Darum heißt es auch in dieser Rede: „Jetzt aber verspotten mich Leute, die jünger sind als ich und deren Väter ich für zu gering hielt, um sie auch nur zu den Hunden meiner Herde zu stellen[^bible-2eaa8972-a3f7-46a7-b1f6-65c5d4a088a2]\.“ Schon die Abfolge verlangt, die Worte des seligen Hiob auf die allerletzten Tage der heiligen Kirche zu beziehen\. Wenn die Verfolgung zunimmt, wird sie die unverhüllten Worte der Häretiker ertragen müssen\. Denn was sich in ihren Herzen regt und was sie jetzt noch im Innersten ihrer Gedanken verbergen, legen sie dann offen, indem sie ihren Irrtum unverhohlen aussprechen\. Denn jetzt, so heißt es bei Johannes, wird der Drache im Abgrund eingeschlossen gehalten[^bible-b6695955-ae2f-49a8-ac16-fdac6de64fcc], weil sich die Bosheit des Teufels in ihren arglistigen Herzen verbirgt\. Doch wie es dort heißt, wird der Drache aus dem Schacht des Abgrunds herausgeführt[^bible-b6695955-ae2f-49a8-ac16-fdac6de64fcc]\. Denn all das Schlangengift, das jetzt aus Furcht verborgen bleibt, wird dann aus den Herzen der Frevler offen gegen die Kirche hervortreten\. Jetzt nämlich verbirgt sich das tobende Gewissen unter einer schmeichelnden Zunge, und die listige Bosheit birgt sich gleichsam in einem Abgrund der Verstellung\. Jetzt tut der Herr, was der Psalmist sagt: „Er sammelt die Wasser des Meeres wie in einem Lederschlauch[^bible-3ccdf018-7b28-4979-8ee0-4d5320c9bc1c]\.“ Der Lederschlauch ist nämlich das fleischliche Denken\. Also sind die Wasser des Meeres im Lederschlauch gesammelt[^bible-3ccdf018-7b28-4979-8ee0-4d5320c9bc1c], wenn die Bitterkeit eines verkehrten Sinnes nicht in einer Rede nach außen hervorbricht, die sich jede Freiheit herausnimmt\. Die Zeit wird gewiss kommen, da die Verkehrten und die fleischlich Gesinnten mit offener Stimme gegen die Kirche verkünden, was sie jetzt in geheimen Gedanken aushecken\. Die Zeit wird kommen, da sie die katholische Kirche nicht nur mit ungerechten Worten, sondern auch mit grausamen Schlägen bedrängen\.
+
+## Bibelverweise
+
+[^bible-2eaa8972-a3f7-46a7-b1f6-65c5d4a088a2]: Hi 30,1
+[^bible-3ccdf018-7b28-4979-8ee0-4d5320c9bc1c]: Ps 32,7
+[^bible-98116d8a-df6d-47d3-bbac-f9ffba70dc0c]: Hi 29,1
+[^bible-b6695955-ae2f-49a8-ac16-fdac6de64fcc]: Offb 20,3
