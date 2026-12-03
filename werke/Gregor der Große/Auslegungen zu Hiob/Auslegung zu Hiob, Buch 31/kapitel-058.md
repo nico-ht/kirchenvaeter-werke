@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 58: Paulus wägt Mühe und Frucht ab und weicht in Damaskus aus Klugheit, nicht aus Furcht zurück
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-55c13d7d-ab02-4d9f-130f-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn wir aber den Feinden entgegentreten, von uns aus den Kampf suchen und im Lauf unseres Eifers stets uns selbst hinter uns lassen sollen, wie kommt es dann, dass ebendieser herausragende Prediger von sich selbst Folgendes bekennt? „In Damaskus hielt der Statthalter des Volkes, das König Aretas unterstand, die Stadt der Damaszener bewacht, um mich festzunehmen\. Man ließ mich in einem Korb durch ein Fenster an der Mauer hinab, und so entkam ich seinen Händen\.[^bible-77e54602-a2c8-48e8-ace3-1fac696f6e98]“ Was bedeutet es, dass dieses Pferd bald von sich aus auf die Reihen der Bewaffneten losstürmt[^bible-03841c18-d03c-4a44-8e7d-eba285d46d84] und sich bald vor den bewaffneten Feinden versteckt, als hätte es Angst? Doch nichts anderes als dies: An seiner mit Geschick geübten Tapferkeit müssen wir lernen, den Kampf mit den Gegnern einmal entschlossen zu suchen und ein andermal umsichtig zu meiden\. Denn bei allem, was wir tun, müssen wir auf der Waage unseres Geistes das Gewicht unserer Mühe auf der einen Seite und ihre Frucht auf der anderen gegeneinander abwägen\. Überwiegt das Gewicht die Frucht, darf jeder der Mühe ausweichen, ohne sich schuldig zu machen, sofern er sich anderen Aufgaben widmet, bei denen der Gewinn an Früchten das Gewicht der Mühe überwiegt\. Wiegen dagegen die Früchte, die aus der Mühe erwachsen, ebenso schwer wie die Mühe selbst oder schwerer, so weicht man ihr nicht ohne schwere Schuld aus\. Als nun der heilige Prediger in Damaskus sah, wie verhärtet seine Verfolger waren, wollte er sich nicht auf einen Kampf mit ihnen einlassen\. Denn er wusste, dass er vielen nützen würde, sah aber, dass er selbst dabei zugrunde gehen konnte und dort niemandem oder nur wenigen nützen würde\. So suchte er den Rückzug aus dem Kampf und sparte sich für andere Schlachten auf, in denen er mit mehr Erfolg kämpfen würde\. Denn nicht dem Ort fehlte es an Tapferkeit, sondern der Tapferkeit fehlte es an einem Ort\. Darum verließ der überaus tapfere Soldat die Enge der Belagerung und suchte ein offenes Feld für den Kampf\. Wo er aber sah, dass viele Nacken der Gegner dem eigenen König zu unterwerfen waren, scheute er selbst den Kampf mit dem Tod nicht\. Das bezeugt er selbst: Als er auf dem Weg nach Jerusalem war und die Jünger ihn davon abhalten wollten, weil sie durch eine Weissagung schon von seinem bevorstehenden Leiden wussten[^bible-cb9597de-d3aa-4efd-a529-1d7429b8d1dc], sagte er: „Ich bin bereit, mich in Jerusalem für den Namen des Herrn Jesus nicht nur fesseln zu lassen, sondern auch zu sterben\.[^bible-73f13167-eae7-4dd8-8273-967e3ea1e323]“ „Denn ich halte mein Leben nicht für kostbarer als mich selbst\.[^bible-4f94d63c-3b99-40a1-b3e4-08623aee54b5]“ Dass er hier unerschrocken auf die Reihen der Feinde zuging[^bible-3abdeea6-1aff-445a-a78b-bf7f7008859e], obwohl er im Voraus von seinem Leiden wusste, zeigt deutlich, dass er dort aus kluger Abwägung und nicht aus Furcht geflohen war\.
+
+## Bibelverweise
+
+[^bible-03841c18-d03c-4a44-8e7d-eba285d46d84]: Hi 39,21
+[^bible-3abdeea6-1aff-445a-a78b-bf7f7008859e]: Hi 39,21–Hi 39,22
+[^bible-4f94d63c-3b99-40a1-b3e4-08623aee54b5]: Apg 20,24
+[^bible-73f13167-eae7-4dd8-8273-967e3ea1e323]: Apg 21,13
+[^bible-77e54602-a2c8-48e8-ace3-1fac696f6e98]: 2Kor 11,32–2Kor 11,33
+[^bible-cb9597de-d3aa-4efd-a529-1d7429b8d1dc]: Apg 21,10–Apg 21,12

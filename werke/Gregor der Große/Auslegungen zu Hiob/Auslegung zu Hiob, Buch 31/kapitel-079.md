@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 79: Die Geister wollen den Mahner durch Versuchungen vom Nächsten abbringen, doch Gottes Gnade hilft ihm, beiden beizustehen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-3ac18611-0340-43c5-1324-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Oder auch so: Wir ziehen den bewaffneten Feinden entgegen, wenn wir uns mit Eifer der Ermahnung widmen und so ihren Anschlägen auch im Herzen eines anderen zuvorkommen\. Wenn wir nämlich, wie es recht ist, die Sorge um uns selbst zurückstellen und den unreinen Geistern den Zugang zum Inneren unseres Nächsten verwehren, ist es, als gingen wir von dort, wo wir waren, an einen anderen Ort, um den Feinden entgegenzutreten\. Darum kommt es oft vor, dass die listigen Feinde den Streiter Gottes, der den Krieg im eigenen Inneren schon gewonnen hat, ebendort mit umso furchtbareren Versuchungen bedrängen, je entschiedener er sich, wie sie sehen, auch im Herzen eines anderen gegen sie durchsetzt\. Sie wollen ihn dazu bringen, sich wieder selbst zu verteidigen, damit sie umso ungehinderter in die Herzen eindringen können, die seine Ermahnung bisher geschützt hat\. Da sie ihn nicht besiegen können, versuchen sie wenigstens, ihn mit sich selbst zu beschäftigen\. Während der Streiter Gottes im eigenen Inneren erschüttert wird, soll so nicht er zugrunde gehen, sondern der, den er sonst zu verteidigen pflegte\. Wer aber im Herzen unerschütterlich auf Gott ausgerichtet bleibt, verachtet die Pfeile der Versuchungen und fürchtet kein Geschoss, welchen Schrecken es auch verbreiten mag\. Denn im Vertrauen auf die Hilfe der himmlischen Gnade versorgt er die Wunden seiner eigenen Schwäche, ohne die Wunden der anderen zu vernachlässigen\. Darum heißt es von diesem Pferd treffend weiter:

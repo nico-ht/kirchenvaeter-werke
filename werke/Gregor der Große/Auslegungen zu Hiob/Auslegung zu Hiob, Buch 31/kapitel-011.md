@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 11: Wie der flugunfähige Strauß Heuchler versinnbildlicht, die Gott vom bloßen Schein zu echtem Dienst bekehrt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-8ebfe44e-2005-4b45-12e0-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Das Gefieder des Straußes gleicht dem Gefieder des Reihers und des Habichts\.[^bible-9c5d7189-586c-466f-b159-aba9e54382bc]“
+
+Wer wüsste nicht, wie weit der Reiher und der Habicht die übrigen Vögel an Fluggeschwindigkeit übertreffen? Der Strauß hat zwar ein ähnliches Gefieder, fliegt aber nicht so schnell wie sie\. Er kann sich ja gar nicht vom Boden erheben: Er hebt zwar die Flügel, als wollte er fliegen, doch das ist nur Anschein\. Er schwingt sich nie vom Boden in die Luft\. Genauso ist es mit allen Heuchlern: Sie geben vor, so zu leben wie die Guten, und ahmen nach, wie Heiligkeit aussieht, ohne wirklich heilig zu handeln\. Dem Anschein nach haben sie Federn zum Fliegen, doch in ihrem Handeln kriechen sie am Boden\. Sie breiten nämlich die Flügel aus, indem sie sich den Anschein von Heiligkeit geben, aber die Sorgen dieser Welt drücken sie mit ihrem Gewicht so nieder, dass sie sich überhaupt nicht vom Boden erheben\. Indem der Herr den äußeren Schein der Pharisäer verwarf, tadelte er gleichsam das Gefieder des Straußes, dessen Farbe etwas anderes zeigte als sein Tun\. Er sagte: „Wehe euch, ihr Schriftgelehrten und Pharisäer, ihr Heuchler\! Denn ihr gleicht weiß getünchten Gräbern, die den Menschen von außen zwar schön erscheinen, innen aber voller Totengebeine sind\. So erscheint auch ihr den Menschen äußerlich gerecht, innen aber seid ihr voller Habgier und Unrecht\.[^bible-1cfa5117-dcb1-4230-9f45-5027b0dc3635]“ Als wollte er sagen: „Es sieht aus, als höbe euch euer Gefieder empor, doch das Gewicht eures Lebens hält euch ganz unten\.“ Von dieser Last heißt es beim Propheten: „Ihr Menschenkinder, wie lange bleibt euer Herz noch schwer?[^bible-da3074c9-61aa-4883-b28c-08b2b1ef244d]“ Der Herr verspricht, diesen Strauß von seiner Heuchelei abzubringen, wenn er durch den Propheten sagt: „Die Tiere des Feldes werden mich verherrlichen, die Drachen und die Strauße\.[^bible-efba6b87-9b11-45bc-9a64-067fd8dd5608]“ Was ist denn mit den Drachen gemeint, wenn nicht die offen boshaften Gemüter, die in ihren niedrigen Gedanken stets am Boden kriechen? Und wer ist mit den Straußen gemeint, wenn nicht jene, die vorgeben, gut zu sein, und ein heiliges Leben wie ein Fluggefieder zur Schau tragen, es aber nicht in die Tat umsetzen? Der Herr sagt also, dass ihn der Drache oder der Strauß verherrlicht[^bible-efba6b87-9b11-45bc-9a64-067fd8dd5608]\. Denn oft kehrt er die offen Bösen ebenso wie die nur scheinbar Guten im Innersten ihres Denkens um, sodass sie ihm dienen\. Oder anders verstanden: Die Tiere des Feldes, das heißt die Drachen und die Strauße, verherrlichen den Herrn[^bible-efba6b87-9b11-45bc-9a64-067fd8dd5608], wenn die Heidenwelt, die in dieser Welt einst ein Glied des Teufels war, den Glauben an ihn preist\. Wegen ihrer Bosheit schilt er sie Drachen, und wegen ihrer Heuchelei bezeichnet er sie als Strauße\. Denn die Heidenwelt hatte gleichsam Federn bekommen, konnte aber nicht fliegen: Sie besaß zwar von Natur aus Vernunft, wusste aber nicht, sie im Handeln zu gebrauchen\.
+
+## Bibelverweise
+
+[^bible-1cfa5117-dcb1-4230-9f45-5027b0dc3635]: Mt 23,27–Mt 23,28
+[^bible-9c5d7189-586c-466f-b159-aba9e54382bc]: Hi 39,13
+[^bible-da3074c9-61aa-4883-b28c-08b2b1ef244d]: Ps 4,3
+[^bible-efba6b87-9b11-45bc-9a64-067fd8dd5608]: Jes 43,20

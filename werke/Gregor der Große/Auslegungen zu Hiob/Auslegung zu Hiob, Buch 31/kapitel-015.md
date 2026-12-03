@@ -1,0 +1,18 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 15: Gott mahnt die Lehrer zur Demut, indem er zeigt, dass er die Herzen auch ohne ihre Worte entzündet
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-7176a898-8ae4-4454-12e4-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Wirst du sie etwa im Staub wärmen?[^bible-cd8e1ab1-2be8-4af5-b4c4-48ddc3f799bb]“
+
+Als wollte er sagen: „Etwa so wie ich? Ich wärme sie im Staub[^bible-cd8e1ab1-2be8-4af5-b4c4-48ddc3f799bb], denn ich entzünde die Seelen der Kleinen mit dem Feuer meiner Liebe, auch wenn sie mitten unter Sündern sind\.“ Was ist mit dem Staub anderes gemeint als der Sünder? Darum sättigt sich auch jener Feind am Verderben dieses Sünders\. Über den Feind heißt es beim Propheten: „Staub ist das Brot der Schlange\.[^bible-85acbb62-b8fd-4a85-99de-63c242255130]“ Was zeigt der Staub anderes als eben die Haltlosigkeit der Ungerechten? Von ihr sagt David: „Nicht so die Gottlosen, nicht so\! Sie sind vielmehr wie Staub, den der Wind vom Erdboden fegt\.[^bible-667f6b44-92df-47d4-8076-ff4643476e23]“ Der Herr also wärmt die zurückgelassenen Eier im Staub[^bible-cd8e1ab1-2be8-4af5-b4c4-48ddc3f799bb], denn er entzündet mit dem Feuer seiner Liebe die Seelen der Kleinen, die ihre Prediger ohne Fürsorge gelassen haben, selbst wenn sie mitten unter Sündern sind\. Darum sehen wir viele, die mitten unter den Völkern leben und doch nicht die Lebensweise des erstarrten Volkes teilen\. Darum sehen wir viele, die vor den Scharen der Bösen nicht fliehen und doch in himmlischer Glut brennen\. Darum sehen wir viele, die, wenn ich so sagen darf, in der Kälte warm sind\. Woher kommt es denn, dass manche inmitten der Erstarrung irdisch gesinnter Menschen in der Sehnsucht ihrer himmlischen Hoffnung entbrennen? Woher kommt es, dass sie selbst inmitten kalter Herzen Feuer gefangen haben? Doch nur daher, dass der allmächtige Gott die zurückgelassenen Eier selbst im Staub zu wärmen[^bible-cd8e1ab1-2be8-4af5-b4c4-48ddc3f799bb] weiß\. Er nimmt ihnen die Empfindungslosigkeit, die von der früheren Kälte herrührt, und weiß sie zu beleben, indem er sie den Lebensgeist spüren lässt\. So bleiben sie nicht reglos ganz unten liegen, sondern werden zu lebendigen Vögeln und schwingen sich zum Himmlischen auf, indem sie es betrachten, das heißt, indem sie fliegen\. Zu beachten ist aber, dass diese Worte nicht nur das verkehrte Treiben der Heuchler verurteilen, sondern auch den Hochmut eindämmen, der sich womöglich bei guten Lehrern einschleicht\. Denn wenn der Herr von sich sagt, dass er selbst die zurückgelassenen Eier im Staub wärmt[^bible-cd8e1ab1-2be8-4af5-b4c4-48ddc3f799bb], gibt er damit klar zu erkennen: Er selbst wirkt im Innern durch die Worte des Lehrers\. Wen er will, den wärmt er in der Kälte des Staubes auch ohne die Worte eines Menschen\. Als wollte er den Lehrern ganz offen sagen: „Damit ihr wisst, dass ich es bin, der durch euch wirkt, wenn ihr redet: Seht, wenn ich will, spreche ich auch ohne euch zu den Herzen der Menschen\.“ Nachdem so die Lehrer in ihrem Denken zur Demut geführt worden sind, wendet sich die Rede wieder dem Heuchler zu, um ihn zu schildern\. Am Verhalten des Straußes zeigt sich noch deutlicher, in welcher Torheit er erstarrt ist\. Denn es heißt weiter:
+
+## Bibelverweise
+
+[^bible-667f6b44-92df-47d4-8076-ff4643476e23]: Ps 1,4
+[^bible-85acbb62-b8fd-4a85-99de-63c242255130]: Jes 65,25
+[^bible-cd8e1ab1-2be8-4af5-b4c4-48ddc3f799bb]: Hi 39,14

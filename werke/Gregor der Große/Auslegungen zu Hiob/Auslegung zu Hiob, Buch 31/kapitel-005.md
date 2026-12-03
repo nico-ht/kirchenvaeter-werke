@@ -1,0 +1,14 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 5: Der Glaube lässt dem Fürsten seine Macht, zügelt aber seinen Zorn und macht seine Demut zum Vorbild
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-1dce2ac9-7989-44bc-12da-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Es ist eine Freude, zu sehen, wie dieses Nashorn, der mit den Riemen des Glaubens festgebundene irdische Fürst, kraft seiner weltlichen Macht das Horn trägt und zugleich aus Liebe zu Gott das Joch des Glaubens auf sich nimmt\. Dieses Nashorn wäre sehr zu fürchten, wenn es nicht festgebunden wäre\. Es hat ja ein Horn, ist aber festgebunden\. So finden die Demütigen an seinen Riemen, was sie lieben können, und die Überheblichen an seinem Horn, was sie sehr zu fürchten haben\. Denn von den Riemen gehalten, bewahrt es seine gütige Sanftmut; gestützt auf das Horn irdischen Ruhms aber übt es seine Herrschergewalt aus\. Oft reißt der Zorn es dazu hin, zuzuschlagen, doch die Furcht vor Gott hält es zurück\. Wird es in seiner Macht gereizt, bäumt es sich zwar vor Wut auf; doch weil es sich an den ewigen Richter erinnert, beugt es sich, festgebunden, und senkt sein Horn\. Ich erinnere mich, selbst oft gesehen zu haben, wie sich dieses Nashorn erhitzte, um hart zuzuschlagen\. Als hätte es sein Horn erhoben, drohte es den winzigen Tierchen, seinen Untertanen, mit Tod, Verbannung und Verurteilung und verbreitete damit ungeheuren Schrecken\. Doch als ihm das Kreuzeszeichen auf die Stirn gedrückt wurde, löschte es plötzlich in sich den ganzen Brand der Wut, besann sich und ließ von seinen Drohungen ab\. Daran, dass es nicht ausführen konnte, was es beschlossen hatte, erkannte es, dass es festgebunden war\. Es bezähmt aber nicht nur den eigenen Zorn, sondern sucht auch, seinen Untertanen so rasch wie möglich alles einzuprägen, was recht ist\. Am Beispiel seiner eigenen Demut will es zeigen, dass alle die heilige Kirche aus tiefstem Herzen ehren sollen\. So soll denn zum seligen Hiob gesagt werden: „Bindest du etwa das Nashorn mit deinem Riemen zum Pflügen fest?[^bible-83af07a5-c6ab-4a78-91c6-f3973bb0ac81]“ Damit sagt der Herr gleichsam offen: „Führst du etwa die Mächtigen dieser Welt, die auf ihren törichten Hochmut vertrauen, zur mühevollen Arbeit des Predigens und legst ihnen die Fesseln der Zucht an?“ Dabei ist zu ergänzen: „So wie ich? Ich habe es getan, als ich es wollte: Eben meine Verfolger, die ich zuvor als Feinde ertragen hatte, habe ich später zu Verteidigern des rechten Glaubens gemacht\.“ Weiter heißt es:
+
+## Bibelverweise
+
+[^bible-83af07a5-c6ab-4a78-91c6-f3973bb0ac81]: Hi 39,10

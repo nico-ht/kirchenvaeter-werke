@@ -1,0 +1,17 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 27: Sobald der Heuchler seinen Hochmut offen zeigt, verspottet er die Heiligen und beleidigt Gott, der ihre Seelen lenkt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-293986c4-6d0e-4652-12f0-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Wenn die Zeit gekommen ist, richtet er die Flügel hoch auf; er verspottet den Reiter und den, der auf ihm sitzt\.[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f]“
+
+Was verstehen wir denn unter den Flügeln dieses Straußes anderes als die Gedanken des Heuchlers, die er jetzt zurückhält, als hätte er sie zusammengefaltet? Und warum richtet er sie hoch auf, wenn die Zeit gekommen ist[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f]? Weil er sie voller Hochmut offenlegt, sobald er eine günstige Gelegenheit dazu findet\. Die Flügel hoch aufzurichten[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f] heißt, seine Gedanken in zügellosem Hochmut offenzulegen\. Jetzt aber, da er sich als heilig ausgibt und seine Gedanken in sich zurückhält, faltet er gleichsam in Demut die Flügel am Leib zusammen\. Man beachte den Unterschied: Es heißt nicht „Er verspottet das Pferd und den, der darauf sitzt“, sondern „den Reiter und den, der auf ihm sitzt[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f]“\. Das Pferd einer jeden heiligen Seele ist nämlich ihr eigener Leib\. Sie weiß ihn mit dem Zügel der Enthaltsamkeit von Verbotenem zurückzuhalten und ihm, wenn die Liebe sie antreibt, beim Tun des Guten den Zügel wieder zu lockern\. Mit dem Reiter ist also die Seele des heiligen Menschen gemeint, die den Leib als ihr gehorsames Reittier lenkt\. Daher sagt auch der Apostel Johannes, als er in der Apokalypse den Herrn schaut: „Und die Heere im Himmel folgten ihm auf weißen Pferden\.[^bible-0064fd86-3464-4e3a-8a78-3d53fee7e8ce]“ Zu Recht nennt er die Schar der Heiligen, die sich in diesem Kampf des Martyriums abgemüht hatte, ein Heer\. Dass es von ihnen heißt, sie säßen auf weißen Pferden[^bible-0064fd86-3464-4e3a-8a78-3d53fee7e8ce], liegt daran, dass ihre Leiber im Licht der Gerechtigkeit und im reinen Weiß der Keuschheit erstrahlten\. Der Heuchler verspottet also den Reiter[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f]: Sobald er mit seiner Bosheit offen hervortritt, verachtet er die Heiligkeit der Auserwählten\. In seinem Hochmut nennt er gerade die Menschen Narren, denen er mit List zu gleichen vorgab, solange ihn der Frieden des Glaubens im Zaum hielt\. Wer aber ist es, der auf diesem Reiter sitzt, wenn nicht der allmächtige Gott? Er sah voraus, was noch nicht war, und erschuf es; was ist, das besitzt und lenkt er\. Er besteigt den Reiter, denn er hat die Seele jedes Gerechten in seiner Hand, und sie hat ihrerseits ihre eigenen Glieder sicher in der Hand\. Wenn dieser Heuchler also den Reiter verspottet[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f], verachtet er damit die Heiligen; wenn er aber den verspottet, der auf dem Reiter sitzt[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f], versteigt er sich dazu, den Schöpfer zu beleidigen\.
+
+## Bibelverweise
+
+[^bible-0064fd86-3464-4e3a-8a78-3d53fee7e8ce]: Offb 19,14
+[^bible-dccbef41-437a-4b12-8013-bc4e1cf9b71f]: Hi 39,18

@@ -1,0 +1,14 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 28: Bis zur Scheidung durch Gott können sich die Bösen in der Kirche bessern und die Guten werden geläutert
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-2e3b0804-9ee8-437e-12f1-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn jeder Fall beginnt mit dem Geringsten, und wenn die Verfehlungen zunehmen, kommt es zu immer schwereren\. Darum wird die Bosheit dieses Heuchlers zu Recht an den Stufen seines Verfalls aufgezeigt: Zuerst gibt er sich als gut aus, ohne es zu sein\. Dann verachtet er offen die Guten, und am Ende versteigt er sich sogar dazu, den Schöpfer zu beleidigen\. Die Seele bleibt nämlich nie dort liegen, wo sie gefallen ist\. Ist sie einmal aus eigenem Willen gefallen, treibt das Gewicht ihrer eigenen Bosheit sie zu Schlimmerem, sodass sie in die Tiefe stürzt und immer tiefer versinkt\. Mag also der Heuchler nur seinen Weg gehen: Jetzt strebe er nach Lob für sich selbst, später bedrücke er seine Mitmenschen, und eines Tages übe er sich darin, seinen Schöpfer zu verspotten\. Je Vermesseneres er sich dabei ausdenkt, in desto grausamere Strafen stürzt er sich\. Ach, wie viele von dieser Art erträgt die heilige Kirche jetzt noch\! Sobald die Stunde dafür schlägt, bringt die offene Prüfung ans Licht, wer sie sind\. Weil sie ihre Absichten jetzt nicht gegen die Kirche in die Tat umsetzen, halten sie einstweilen die Flügel ihrer Gedanken gleichsam zusammengefaltet\. Weil die Guten und die Bösen dieses Leben miteinander teilen, sammelt sich die Kirche jetzt sichtbar aus beiden Gruppen\. Doch Gott scheidet in seinem unsichtbaren Urteil die einen von den anderen, und am Ende ihres Weges wird die Kirche von der Gemeinschaft der Verworfenen getrennt\. Jetzt aber können in ihr weder die Guten ohne die Bösen noch die Bösen ohne die Guten sein\. Denn in dieser Zeit sind beide miteinander verbunden und aufeinander angewiesen, damit die Bösen sich am Beispiel der Guten ändern und die Guten durch die Versuchungen geläutert werden, die von den Bösen ausgehen\. Darum wendet der Herr, nachdem er unter dem Bild des Straußes vieles über die Verwerfung der Heuchler gesagt hat, seine Worte sogleich dem Los der Auserwählten zu\. Wer bei den einen gehört hat, was er meiden und doch ertragen muss, soll nun bei den anderen hören, was er nachahmen und lieben soll\. Weiter heißt es: „Gibst du etwa dem Pferd seine Stärke oder legst du ihm das Wiehern um den Hals?[^bible-01e0656c-0090-4474-838f-3d9a41be8239]“
+
+## Bibelverweise
+
+[^bible-01e0656c-0090-4474-838f-3d9a41be8239]: Hi 39,19

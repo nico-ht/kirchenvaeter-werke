@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 89: Wie die Hauptlaster auseinander entstehen: vom eitlen Ruhm bis zur Habgier und von der Gefräßigkeit zur Wollust
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-90eea575-956a-49da-132e-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch jedes dieser Laster ist mit den anderen so eng verwandt, dass eines nur aus dem anderen hervorgehen kann\. Das erste Kind des Hochmuts ist nämlich der eitle Ruhm\. Hat er den Geist erst in seine Gewalt gebracht und verdorben, zeugt er sogleich den Neid\. Denn während er nach der Macht eines nichtigen Namens strebt, verzehrt er sich vor Sorge, ein anderer könnte diese Macht erlangen\. Der Neid wiederum bringt den Zorn hervor\. Denn je tiefer die Missgunst den Geist im Innern verwundet, desto mehr verliert er die Sanftmut seiner Ruhe\. Und weil er wie ein schmerzendes Glied berührt wird, spürt er die Hand, die ihm entgegenwirkt, als drücke sie umso stärker auf ihn\. Aus dem Zorn wiederum erwächst die Traurigkeit\. Denn je heftiger sich der aufgewühlte Geist in seiner Maßlosigkeit selbst erschüttert, desto tiefer stürzt er sich durch sein eigenes Urteil in Verwirrung\. Hat er die Süße der Ruhe verloren, so nährt ihn nur noch der Kummer, der aus dieser Unruhe erwächst\. Die Traurigkeit wiederum mündet in Habgier: Hat das verwirrte Herz das Gut der Freude in sich selbst verloren, sucht es draußen nach Trost\. Umso mehr verlangt es nach äußeren Gütern, weil ihm die Freude fehlt, zu der es in seinem Inneren zurückkehren könnte\. Nun bleiben noch die beiden leiblichen Laster übrig: Gefräßigkeit und Wollust\. Dass aber die Wollust aus der Gefräßigkeit entsteht, leuchtet jedem ein: Schon an der Anordnung der Glieder sieht man, dass die Geschlechtsteile unten am Bauch ansetzen\. Wird also der eine Teil im Übermaß genährt, so wird der andere ohne Zweifel zu Schändlichkeiten gereizt\.

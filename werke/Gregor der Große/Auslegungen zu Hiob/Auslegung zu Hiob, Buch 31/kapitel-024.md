@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 31 – Kapitel 24: Wer aus Schwäche fehlt, nimmt Zurechtweisung an; der Heuchler sucht selbst mit guten Werken Beifall
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-31#kapitel-fdece86e-6bec-4542-12ed-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dabei ist aber zu bedenken: Die Mutter Kirche hat mit manchen Menschen Geduld und nährt sie im Schoß ihrer Liebe, bis sie sie zur geistlichen Reife geführt hat\. Sie tragen bisweilen zwar das Gewand der Heiligkeit, vermögen aber nicht zu vollbringen, worin das Verdienst der Vollkommenheit liegt\. Denn sie erheben sich keineswegs zu den geistlichen Gaben\. Deshalb helfen sie denen, die ihnen nahestehen, das Irdische zu schützen, und gehen im Zorn, mit dem sie es verteidigen, bisweilen zu weit\. Man darf sie keineswegs zu den Heuchlern zählen, denn aus Schwäche zu sündigen ist etwas anderes, als aus Bosheit zu sündigen\. Darin unterscheiden sie sich also von den Heuchlern: Sie sind sich ihrer Schwäche bewusst und lassen sich lieber von allen wegen ihrer Schuld zurechtweisen, als sich für vorgetäuschte Heiligkeit loben zu lassen\. Die Heuchler dagegen wissen genau, dass sie Unrecht tun, und blähen sich dennoch mit dem Ruf der Heiligkeit auf, den sie bei den Menschen genießen\. Die einen fürchten nicht, schlechten Menschen selbst mit einer guten Tat zu missfallen, wenn sie nur im Urteil des Himmels Gefallen finden\. Die anderen dagegen achten nie darauf, was sie tun, sondern nur darauf, wie sie den Menschen mit ihrem Tun gefallen können, gleichviel, was sie tun\. Die einen kämpfen, so weit ihre Einsicht reicht, selbst in weltlichen Dingen für Gottes Sache; die anderen dagegen benutzen Gottes Sache, um den Absichten der Welt zu dienen\. Denn selbst bei den heiligen Werken, mit denen sie sich zur Schau stellen, suchen sie nicht die Umkehr der Menschen, sondern den Hauch ihrer Gunst\.
