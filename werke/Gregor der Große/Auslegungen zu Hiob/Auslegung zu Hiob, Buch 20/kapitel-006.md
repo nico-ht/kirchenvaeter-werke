@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 20 – Kapitel 6: Hiob hält in der Leitung Maß zwischen Milde und Strenge; seine Gottesfurcht lässt selbst sein Lächeln ernst nehmen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-20#kapitel-ec97aa98-05a4-469c-1083-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Wenn ich ihnen einmal zulachte, glaubten sie es nicht, und das Licht meines Gesichts fiel nicht auf die Erde[^bible-861dd0f7-0a8c-4d3f-b48e-8755dac99a42]\.“
+
+Wenn wir diese Worte in ihrem geschichtlichen Sinn verstehen, müssen wir annehmen, dass der heilige Mann sich denen gegenüber, die ihm unterstanden, so verhielt, dass sie ihn selbst dann fürchten konnten, wenn er lachte\. Zuvor aber sagt er, er sei „den Armen ein Vater[^bible-fdc028eb-5a7d-4912-b98e-c267b348305d]“ und „den Witwen ein Tröster[^bible-d500c5c5-e819-4ebb-8763-43ba774ca0ea]“ gewesen\. Da braucht es sehr viel Urteilsvermögen, um zu verstehen, wie einer, der in seiner Führung so viel Furcht einflößte, zugleich so viel Milde und sanfte Fürsorge zeigen konnte\. Denn ohne große Milde und Güte wäre er nicht das gewesen, was er von sich sagt: den Armen ein Vater[^bible-fdc028eb-5a7d-4912-b98e-c267b348305d] und den Witwen ein Tröster[^bible-d500c5c5-e819-4ebb-8763-43ba774ca0ea]\. Ohne große Strenge wiederum hätten sie ihn nicht selbst dann fürchten können, wenn er lachte\. Was lernen wir daraus anderes, als dass einer, der die Leitung hat, im Umgang mit den Menschen, die ihm unterstehen, so Maß halten muss, dass sie ihn auch dann fürchten, wenn er ihnen zulächelt, und ihn auch dann lieben, wenn er zornig ist? So soll ihn weder übermäßige Heiterkeit in ihren Augen verächtlich machen noch maßlose Strenge verhasst\. Denn oft brechen wir die Menschen, die uns unterstehen, wenn wir die Gerechtigkeit mit größerer Strenge durchsetzen, als recht ist\. Doch eine Strenge, die sich nicht an das rechte Maß hält, ist gewiss keine gerechte Strenge mehr\. Und wenn wir in unserer Führung der Heiterkeit die Zügel lockern, nehmen wir denen, die uns unterstehen, oft die Furcht vor der Zucht\. Denn wenn es ihnen scheint, als ließen wir unserer Heiterkeit freien Lauf, nehmen sie sich ihrerseits dreist heraus, was ihnen nicht erlaubt ist\. Wenn aber selbst das heitere Gesicht eines Leiters Furcht einflößen soll, muss er selbst ohne Unterlass das Angesicht seines Schöpfers fürchten\. Denn wer sich aus Liebe zum Herrn unablässig Leid auferlegt und wessen Untergebene das wissen, dem glaubt man seine Heiterkeit nur schwer\. Wer im unablässigen Glühen geistlicher Sehnsucht nach dem strebt, was droben ist, dem glaubt man kaum, dass er wirklich heiter ist, wenn er sich einmal vor anderen fröhlich zeigt\. Darum sagt derselbe selige Hiob wenig später: „Denn ich fürchtete Gott stets wie Wellen, die sich über mir auftürmten[^bible-5df3a47b-f2d1-4d0a-b258-a22604e633b7]\.“ So also fürchtete er seinen Richter wie den drohenden Ansturm der Wellen[^bible-5df3a47b-f2d1-4d0a-b258-a22604e633b7], als müsste er jeden Augenblick sterben\. Weil also die Trauer der Gottesfurcht in sein Inneres eingeströmt war, glaubten die Menschen, die ihm unterstanden, zu Recht seiner Heiterkeit nicht[^bible-861dd0f7-0a8c-4d3f-b48e-8755dac99a42]\. Denn wenn er lachte, konnten sie ihm gar nicht glauben[^bible-861dd0f7-0a8c-4d3f-b48e-8755dac99a42]; sie wussten ja, von welch unablässigem Kummer sein Herz in der Furcht vor dem Schöpfer gefangen war\.
+
+## Bibelverweise
+
+[^bible-5df3a47b-f2d1-4d0a-b258-a22604e633b7]: Hi 31,23
+[^bible-861dd0f7-0a8c-4d3f-b48e-8755dac99a42]: Hi 29,24
+[^bible-d500c5c5-e819-4ebb-8763-43ba774ca0ea]: Hi 29,13
+[^bible-fdc028eb-5a7d-4912-b98e-c267b348305d]: Hi 29,16

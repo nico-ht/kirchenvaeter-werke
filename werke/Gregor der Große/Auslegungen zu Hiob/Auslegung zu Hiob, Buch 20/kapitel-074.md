@@ -1,0 +1,14 @@
+# Auslegung zu Hiob, Buch 20 – Kapitel 74: Heilige Vorsteher und die Kirche üben Geduld und weisen aus Liebe zurecht, nicht aus Wut
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-20#kapitel-c79f1414-7803-4d5e-10c7-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und wer über andere gebietet, lässt sich oft zu grausamer Vergeltung im Zorn hinreißen, wenn der Heilige Geist ihn nicht mit dem Zaum zurückhält, der ihm im Maul des Herzens liegt\. Solche Menschen halten ihren Untergebenen gegenüber alles für erlaubt, wozu sie die Macht haben\. Denn die Ungeduld ist fast immer eine Freundin der Macht\. Selbst der bösen Macht gebietet sie, wenn diese ihr unterworfen ist; denn was die Ungeduld eingibt, führt die Macht aus\. Die heiligen Männer aber beugen sich im Innern tiefer unter das Joch der Geduld, als sie nach außen über anderen Menschen stehen\. Ihre Herrschaft nach außen ist umso wahrer, je demütiger sie im Innern Gott dienen\. Darum ertragen sie von manchen oft umso mehr, je härter sie sich an ihnen rächen könnten\. Und damit sie nie die Grenze zum Unerlaubten überschreiten, verzichten sie in eigener Sache oft selbst auf das, was ihnen erlaubt wäre\. Sie ertragen das Lärmen ihrer Untergebenen und weisen aus Liebe diejenigen zurecht, die sie mit Sanftmut tragen\. Deshalb heißt es hier zu Recht: „Ohne Wut erhob ich mich und rief in der Menge[^bible-39101b6e-fb9c-4c76-98c3-8ccde54d0a01]\.“ Denn die Guten erheben zwar ihre Stimme gegen den Aufruhr der Übermütigen, geraten dabei aber nicht in Wut\. Sie hören ja nicht auf, diejenigen zu lehren, die sie mit Nachsicht ertragen\. Was wir aber im geschichtlichen Sinn über einen Einzelnen gesagt haben, müssen wir in der allegorischen Auslegung auf die verschiedenen Erwählten der Kirche beziehen\. Denn die Kirche geht in ihren Erwählten selbst durch Zeiten des Wohlergehens voll Trauer[^bible-39101b6e-fb9c-4c76-98c3-8ccde54d0a01]\. Sie hält nichts für wahres Wohlergehen, solange sie das Gut nicht erlangt hat, nach dem allein sie sucht\. Ihre Gläubigen genießen zwar zeitlichen Frieden, doch sie seufzen unablässig\. Sie stehen in Ehren und sind doch bedrängt, denn oft sieht man sie gerade dort an der Spitze, wo sie keine Bürger sind\. Auch die Kirche erhebt sich ohne Wut und ruft in der Menge[^bible-39101b6e-fb9c-4c76-98c3-8ccde54d0a01]: Sie tritt dem Lebenswandel der Bösen aus rechtem Eifer entgegen, nicht aus rasender Wut\. Sie zürnt und liebt, sie geht mit Härte vor und bleibt doch ruhig, um aus Eifer die Schwachen unter den Ihren zurechtzubringen und ihnen aus Güte beizustehen\. Weiter heißt es:
+
+## Bibelverweise
+
+[^bible-39101b6e-fb9c-4c76-98c3-8ccde54d0a01]: Hi 30,28

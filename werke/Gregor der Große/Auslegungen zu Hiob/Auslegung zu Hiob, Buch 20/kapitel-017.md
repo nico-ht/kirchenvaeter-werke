@@ -1,0 +1,21 @@
+# Auslegung zu Hiob, Buch 20 – Kapitel 17: Ohne Liebe bleiben die Werke der Häretiker ohne Verdienst, und selbst Wunder bezeugen keine Heiligkeit
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-20#kapitel-018441aa-a4e4-4a71-108e-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Die Kraft ihrer Hände galt mir nichts, und man hielt sie nicht einmal für würdig, zu leben\.[^bible-26d45a1a-e2e7-437b-b22b-88345425f0cb]“
+
+Die Kraft der Hand steht ja für die Größe des Tuns\. Doch der heiligen Kirche gilt die Kraft der Hände der Häretiker nichts, denn sie erkennt, dass nach dem Verlust des wahren Glaubens all ihr Tun ohne Verdienst bleibt\. Die Liebe zu Gott und zum Nächsten geben ja diejenigen auf, die Falsches über Gott denken und sich im Streit von ihren Nächsten trennen\. Dass aber die Kraft der Hände ohne Liebe nichts vermag, bezeugt der hervorragende Prediger mit den Worten: „Wenn ich meinen ganzen Besitz verteile, um den Armen zu essen zu geben, und wenn ich meinen Leib hingebe, damit ich verbrannt werde, aber keine Liebe habe, nützt mir das nichts\.[^bible-1baf66c0-a0a4-426a-baef-e3f1a210a19f]“ Bisweilen vollbringen Häretiker auch Zeichen und Wunder\. Doch sie tun es, um schon hier den Lohn für ihre Selbstkasteiung und Enthaltsamkeit zu empfangen, nämlich das Lob, das sie suchen\. Darum sagt auch der Erlöser: „Viele werden an jenem Tag zu mir sagen: ‚Herr, Herr, haben wir nicht in deinem Namen prophetisch geredet, in deinem Namen Dämonen ausgetrieben und in deinem Namen viele Machttaten vollbracht?‘ Und dann werde ich ihnen offen sagen: ‚Ich habe euch nie gekannt\. Geht weg von mir, die ihr Unrecht tut\![^bible-33013145-7624-452a-9cc3-103792e37626]‘“ Was sollen wir aus diesem Wort anderes erkennen, als dass man an den Menschen die Demut der Liebe verehren soll, nicht aber die Zeichen ihrer Wunderkraft? Darum verachtet die heilige Kirche selbst die Wunder der Häretiker, wenn solche geschehen, denn sie weiß, dass sie kein Kennzeichen der Heiligkeit sind\. Heiligkeit zeigt sich ja nicht darin, Zeichen zu vollbringen, sondern darin, jeden Menschen wie sich selbst zu lieben[^bible-b9df659b-eab5-43fb-9950-92773854d135], über Gott Wahres zu denken und vom Nächsten besser zu denken als von sich selbst[^bible-5a92938d-75ad-4bb4-a48a-5d3345b7cd6a]\. Dass nämlich die wahre Kraft in der Liebe liegt und nicht darin, ein Wunder zur Schau zu stellen, macht die Wahrheit selbst mit diesen Worten deutlich: „Daran werden alle erkennen, dass ihr meine Jünger seid, wenn ihr einander liebt\.[^bible-9d0dcc35-c574-4155-84fd-86e94f57a25e]“ Der Erlöser sagt ja nicht: „Daran wird man erkennen, dass ihr meine Jünger seid, wenn ihr Zeichen vollbringt“, sondern: „Wenn ihr einander liebt\.[^bible-9d0dcc35-c574-4155-84fd-86e94f57a25e]“ Damit macht er deutlich, dass nicht Wunder, sondern allein die Liebe zeigt, wer Gottes wahre Diener sind\. Die Gabe der brüderlichen Liebe bezeugt also die himmlische Jüngerschaft\. Weil sich nun alle Häretiker dieser Liebe verweigern, indem sie sich von der Einheit der universalen Kirche trennen, heißt es zu Recht von ihnen: „Die Kraft ihrer Hände galt mir nichts\.[^bible-26d45a1a-e2e7-437b-b22b-88345425f0cb]“ Und weil sie zwar Zeichen vorweisen, aber keinerlei Demut zeigen, die diesen Zeichen entspricht, folgt zu Recht: „Und man hielt sie nicht einmal für würdig, zu leben\.[^bible-26d45a1a-e2e7-437b-b22b-88345425f0cb]“ Oder auch: Die heilige Kirche erklärt alle Häretiker für unwürdig, überhaupt zu leben, weil sie ja unter dem Namen Christi gegen den Namen Christi kämpfen\. Von ihnen heißt es weiter:
+
+## Bibelverweise
+
+[^bible-1baf66c0-a0a4-426a-baef-e3f1a210a19f]: 1Kor 13,3
+[^bible-26d45a1a-e2e7-437b-b22b-88345425f0cb]: Hi 30,2
+[^bible-33013145-7624-452a-9cc3-103792e37626]: Mt 7,22–Mt 7,23
+[^bible-5a92938d-75ad-4bb4-a48a-5d3345b7cd6a]: Phil 2,3
+[^bible-9d0dcc35-c574-4155-84fd-86e94f57a25e]: Joh 13,35
+[^bible-b9df659b-eab5-43fb-9950-92773854d135]: Mt 22,39

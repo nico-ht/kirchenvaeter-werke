@@ -1,0 +1,22 @@
+# Auslegung zu Hiob, Buch 20 – Kapitel 20: Ohne Gottes Gnade nagen Häretiker nur an der Rinde der Schrift, statt zu ihrem geistlichen Sinn vorzudringen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-20#kapitel-ec7a9d47-4cf8-43bc-1091-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Sie nagten in der Einöde, von Not und Elend gezeichnet, und kauten Kräuter und Baumrinde[^bible-c77650d2-2df1-463d-b623-816730cf9ee8]\.“
+
+Man nagt[^bible-76edca84-629f-4b28-9d7c-9f22ba77c186] gewöhnlich an dem, was man nicht essen kann\. Da die Häretiker aber versuchen, die Heilige Schrift aus eigener Kraft zu verstehen, können sie sie ohne Zweifel überhaupt nicht erfassen\. Weil sie sie nicht verstehen, essen sie gleichsam nicht von ihr\. Und weil sie die Schrift ohne die Hilfe der Gnade von oben nicht essen können, bleibt ihr Bemühen gleichsam ein Nagen an ihr\. Denn bei all ihrem Bemühen tasten sie die Schrift nur von außen ab und dringen nicht bis zu ihrem Inneren vor\. Weil sie von der Gemeinschaft der ganzen Kirche getrennt sind, heißt es von ihnen, dass sie nicht irgendwo, sondern in der Einöde nagen[^bible-76edca84-629f-4b28-9d7c-9f22ba77c186]\. Die Wahrheit hat schon lange im Voraus davor gewarnt, dass falsche Prediger ihre Anhänger in eben diese Einöde ziehen würden: „Wenn sie zu euch sagen[^bible-f89058c9-a462-4ab4-a944-7f059be246c9]: ‚Seht, er ist in der Wüste[^bible-f89058c9-a462-4ab4-a944-7f059be246c9]‘, dann geht nicht hinaus[^bible-f89058c9-a462-4ab4-a944-7f059be246c9]\.“ Zu Recht heißt es, sie seien von Not und Elend gezeichnet[^bible-76edca84-629f-4b28-9d7c-9f22ba77c186], denn ihr verdorbener Lebenswandel und ihr verkehrtes Denken ziehen ihnen Verachtung zu\. Sie kauen auch Kräuter und Baumrinde[^bible-da95978c-304b-417b-a4b9-d1b733c5ac7c], denn sie prallen an der Schranke ihres eigenen Hochmuts ab und können im heiligen Wort das Große und Innerste nicht erfassen\. Sie erkennen darin mit Mühe nur manches Zarte und Äußerliche\. Die Kräuter[^bible-da95978c-304b-417b-a4b9-d1b733c5ac7c] stehen nämlich für die leichter verständlichen Aussagen, die Baumrinde[^bible-da95978c-304b-417b-a4b9-d1b733c5ac7c] für das Äußere an den Worten der Väter\. Was sie also zu wissen suchen, macht sie keineswegs gelehrt, sondern lässt sie nur so erscheinen\. Bei ihrer Suche nach der Kraft der Liebe zu Gott und zum Nächsten[^bible-8361db4b-92a9-423b-9812-6176e1bcb611] dringen sie in den heiligen Büchern nicht bis ins Mark vor und nähren sich so gleichsam von Kräutern und Rinde[^bible-da95978c-304b-417b-a4b9-d1b733c5ac7c]\. Denn was den Geist derer nährt, die sich überheben, liegt entweder ganz unten oder ganz außen\. Oder aber Kräuter zu kauen[^bible-da95978c-304b-417b-a4b9-d1b733c5ac7c] bedeutet, die kleinsten Gebote der Heiligen Schrift zu befolgen und die größeren zu verachten\. Mit Recht tadelt die Wahrheit solche Menschen: „Weh euch, ihr Schriftgelehrten und Pharisäer, ihr Heuchler\! Ihr gebt den Zehnten von Minze, Dill und Kreuzkümmel und habt außer Acht gelassen, was im Gesetz schwerer wiegt[^bible-d5e258cc-8c67-4036-b8ae-77efcc74f9b7]\.“ Sie kauen auch Baumrinde[^bible-da95978c-304b-417b-a4b9-d1b733c5ac7c]: Es gibt nämlich Menschen, die in den heiligen Büchern allein die Oberfläche des Buchstabens verehren und nichts von dem festhalten, was sich geistlich verstehen lässt\. Sie meinen, in Gottes Worten stecke nichts weiter als das, was sie äußerlich vernehmen\. Doch in all ihren Irrtümern beherrscht sie das Verlangen nach eitlem Ruhm, und das Streben nach Ehren hält sie gefangen\. Oft suchen sie gerade mit dem, was sie sagen, nichts als irdischen Gewinn\. Von ihnen heißt es bei Paulus: „Denn solche Menschen dienen nicht Christus, dem Herrn, sondern ihrem eigenen Bauch[^bible-2420463c-7e78-4148-9dda-abbf0f3999c2]\.“ Deshalb heißt es auch zu Recht weiter:
+
+## Bibelverweise
+
+[^bible-2420463c-7e78-4148-9dda-abbf0f3999c2]: Röm 16,18
+[^bible-76edca84-629f-4b28-9d7c-9f22ba77c186]: Hi 30,3
+[^bible-8361db4b-92a9-423b-9812-6176e1bcb611]: Mt 22,37–Mt 22,39
+[^bible-c77650d2-2df1-463d-b623-816730cf9ee8]: Hi 30,3–Hi 30,4
+[^bible-d5e258cc-8c67-4036-b8ae-77efcc74f9b7]: Mt 23,23
+[^bible-da95978c-304b-417b-a4b9-d1b733c5ac7c]: Hi 30,4
+[^bible-f89058c9-a462-4ab4-a944-7f059be246c9]: Mt 24,26

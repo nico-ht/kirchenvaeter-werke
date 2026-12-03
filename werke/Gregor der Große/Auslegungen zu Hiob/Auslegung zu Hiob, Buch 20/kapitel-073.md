@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 20 – Kapitel 73: Die Sehnsucht nach Gottes Schau hält die Erwählten auch in Wohlstand und hoher Stellung demütig
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-20#kapitel-07985857-4f48-4819-10c6-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Trauernd ging ich umher\. Ohne Zorn erhob ich mich und rief in der Menge[^bible-11811ae1-2c00-45ae-8a4b-68091e02dd71]\.“
+
+Wenn man auf das geschichtliche Geschehen blickt, ist hier, wie ich sehe, eines besonders zu beachten: Der heilige Mann, der kurz zuvor sagt: „Du hast mich emporgehoben[^bible-54c94978-889e-4cf3-88f6-3aa4848822b7]“, fügt weiter unten hinzu: „Trauernd ging ich umher[^bible-11811ae1-2c00-45ae-8a4b-68091e02dd71]\.“ Denn im Handeln der Guten findet sich auf wunderbare Weise oft beides zugleich: nach außen die Ehre einer hohen Stellung und im Innern die Trauer gebeugter Demut\. So ging auch der heilige Mann, den Besitz und Ehren emporgehoben hatten, trauernd umher[^bible-11811ae1-2c00-45ae-8a4b-68091e02dd71]\. Denn wenn ihn auch der Glanz seiner Macht als einen auswies, der über anderen stand, brachte er doch in seiner Trauer dem Herrn im Innern das verborgene Opfer seines zerknirschten Herzens[^bible-c5717a9b-bf82-4e92-aa3f-81badad3140c] dar\. Denn es gilt: „Ein Opfer für Gott ist ein bedrängter Geist[^bible-c5717a9b-bf82-4e92-aa3f-81badad3140c]\.“ Die Erwählten aber wissen, wie sie durch innere Besinnung gegen die Versuchungen einer hohen Stellung ankämpfen können\. Hingen sie ihr Herz an ihr äußeres Glück[^bible-46d146a4-e015-43a5-a92c-31fd49cafe23], wären sie gewiss nicht gerecht\. Doch selbst der geringste Glanz, den günstige Verhältnisse mit sich bringen, lässt das menschliche Herz nicht ganz unversucht\. Deshalb kämpfen die heiligen Männer in ihrem Innern gegen ihr eigenes Wohlergehen an\. Ich spreche hier nicht erst davon, dem Hochmut zu widerstehen, sondern schon davon, der Liebe zu diesem Wohlergehen nicht zu erliegen\. Ihm ist ganz erlegen, wer seinen Geist als Gefangenen dem Verlangen danach unterwirft\. Wer aber auf Irdisches bedacht ist und am Vergänglichen hängt, würde der nicht meinen, der selige Hiob sei bei so viel Wohlergehen froh gewesen, da er doch gesund war, seine Kinder lebten, sein Gesinde unversehrt und seine Herden vollzählig waren? Dass er sich aber an all dem nicht freute, bezeugt er selbst mit den Worten: „Trauernd ging ich umher[^bible-11811ae1-2c00-45ae-8a4b-68091e02dd71]\.“ Denn für den heiligen Mann, der noch auf dieser Pilgerschaft ist, bedeutet aller Überfluss ohne die Schau Gottes Mangel\. Wenn die Erwählten nämlich sehen, dass sie alles haben, seufzen sie darüber, dass sie den Urheber von allem nicht sehen\. All das ist ihnen zu wenig, weil ihnen noch der Anblick des Einen fehlt\. So erhebt sie die Gnade der göttlichen Fügung nach außen; doch im Innern hält die Trauer, die ihnen die Liebe als Lehrmeisterin eingibt, sie in Zucht\. Von der Liebe lernen sie nämlich, sich angesichts dessen, was sie äußerlich empfangen, innerlich immer tiefer zu beugen, ihren Geist unter dem Joch der Zucht zu halten und sich nie, nur weil ihre Macht es ihnen erlaubt, zu einem Ausbruch der Ungeduld hinreißen zu lassen\. Deshalb heißt es treffend weiter: „Ohne Zorn erhob ich mich und rief in der Menge[^bible-11811ae1-2c00-45ae-8a4b-68091e02dd71]\.“ Denn oft reizen Aufrührer mit ihren Tumulten ihre Vorgesetzten und überschreiten mit ihrem ungezügelten Treiben die Grenzen ihres Standes\.
+
+## Bibelverweise
+
+[^bible-11811ae1-2c00-45ae-8a4b-68091e02dd71]: Hi 30,28
+[^bible-46d146a4-e015-43a5-a92c-31fd49cafe23]: Ps 61,11
+[^bible-54c94978-889e-4cf3-88f6-3aa4848822b7]: Hi 30,22
+[^bible-c5717a9b-bf82-4e92-aa3f-81badad3140c]: Ps 50,19
