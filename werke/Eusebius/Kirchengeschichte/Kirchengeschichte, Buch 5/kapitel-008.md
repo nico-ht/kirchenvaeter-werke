@@ -1,0 +1,32 @@
+# Kirchengeschichte, Buch 5 – Kapitel 8: Irenäus bezeugt die Überlieferung der Evangelien und begründet die göttliche Eingebung der Übersetzung der Siebzig
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-5#kapitel-17f0fda9-5ca7-4cbc-df34-08dd6799be70).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu Beginn dieses Werks haben wir versprochen, bei Bedarf die Worte der frühen Presbyter und Schriftsteller der Kirche wiederzugeben, in denen sie darlegen, was ihnen über die kanonischen Bücher überliefert worden ist\. Deshalb lassen wir nun Irenäus, der zu ihnen zählt, selbst zu Wort kommen, und zwar zunächst mit dem, was er über die heiligen Evangelien sagt: „Matthäus veröffentlichte sein Evangelium unter den Hebräern in ihrer eigenen Sprache, während Petrus und Paulus in Rom predigten und dort die Kirche gründeten\. Nach ihrem Weggang überlieferte uns auch Markus, der Jünger und Dolmetscher des Petrus, schriftlich, was Petrus gepredigt hatte\. Lukas, der Begleiter des Paulus, hielt das Evangelium, das Paulus verkündet hatte, in einem Buch fest\.
+
+Danach veröffentlichte Johannes, der Jünger des Herrn, der auch an dessen Brust gelegen hatte[^bible-f2822a2e-c331-4ef4-b29d-8bd98009961c], sein Evangelium, als er sich in Ephesus in der Provinz Asia aufhielt\.“ Das schreibt Irenäus im dritten Buch seines bereits genannten Werks\. Im fünften Buch äußert er sich zur Apokalypse des Johannes und zur Zahl des Namens des Antichrists[^bible-c4798d72-00b8-41ee-8ee8-e77df1bc2531] folgendermaßen: „Da es sich so verhält, da diese Zahl in allen anerkannten alten Abschriften steht und diejenigen sie bestätigen, die Johannes von Angesicht zu Angesicht gesehen haben, und da uns die Vernunft lehrt, dass sich die Zahl des Namens des Tieres[^bible-c4798d72-00b8-41ee-8ee8-e77df1bc2531] nach der bei den Griechen üblichen Rechenweise aus den Buchstaben seines Namens ergibt …“
+
+Weiter unten sagt er dazu: „Wir wagen es nicht, den Namen des Antichrists mit Bestimmtheit zu nennen\. Denn wenn es nötig wäre, seinen Namen schon jetzt eindeutig bekannt zu machen, hätte ihn derjenige verkündet, der die Offenbarung gesehen hat\. Denn sie wurde nicht vor langer Zeit gesehen, sondern beinahe noch in unserer Generation, gegen Ende der Herrschaft Domitians\.“ So äußert er sich in dem genannten Werk über die Apokalypse\. Er erwähnt auch den ersten Johannesbrief, dem er zahlreiche Belege entnimmt, und ebenso den ersten Petrusbrief\. Den Hirten kennt er nicht nur, sondern erkennt ihn auch an\. Er schreibt:
+
+„Zu Recht hat die Schrift gesagt: ‚Glaube zuallererst, dass Gott einer ist, der alles geschaffen und vollendet hat[^bible-b3a3bd17-aec6-4f6e-b4ac-84aebb7a707d]\.‘“ Und so weiter\. Fast wörtlich greift er auch die Weisheit von Salomo auf: „Die Schau Gottes bringt Unsterblichkeit hervor, Unsterblichkeit aber bringt uns Gott nahe[^bible-0ec9b6e2-87e5-4094-8122-3317dabcb21d]\.“ Er erwähnt auch die Aufzeichnungen eines gewissen apostolischen Presbyters, dessen Namen er mit Stillschweigen übergeht, und gibt dessen Auslegungen der heiligen Schriften wieder\. Er verweist ferner auf Justin den Märtyrer und auf Ignatius und führt auch aus ihren Schriften Zeugnisse an\. Außerdem verspricht er, Marcion in einem eigens dafür bestimmten Werk anhand von dessen eigenen Schriften zu widerlegen\.
+
+Hört selbst, was er über die Übersetzung der inspirierten Schriften durch die Siebzig schreibt: „Gott ist in Wahrheit Mensch geworden, und der Herr selbst hat uns gerettet, indem er das Zeichen der Jungfrau[^bible-89bd51eb-b79a-49ad-b908-f29dda20fd56] gab\. Doch nicht so, wie manche sagen, die es jetzt wagen, die Schrift nach der Auslegung des Theodotion aus Ephesus und des Aquila aus Pontus, beides jüdische Proselyten, so zu übersetzen: ‚Siehe, eine junge Frau wird schwanger werden und einen Sohn zur Welt bringen\.[^bible-89bd51eb-b79a-49ad-b908-f29dda20fd56]‘ Diesen beiden folgen die Ebioniten, wenn sie sagen, er sei von Josef gezeugt worden\.“ Kurz darauf fügt er hinzu: „Denn bevor die Römer ihr Reich errichtet hatten, als die Makedonen noch über Asien herrschten, bat Ptolemäus, der Sohn des Lagos, die Einwohner Jerusalems, ihre Schriften ins Griechische übersetzen zu lassen\. Er wollte die Bibliothek, die er in Alexandria gegründet hatte, mit den wertvollen Schriften aller Autoren schmücken\.
+
+Da die Einwohner Jerusalems damals aber den Makedonen unterstanden, schickten sie die siebzig Ältesten zu Ptolemäus, die sich unter ihnen am besten in den Schriften und in beiden Sprachen auskannten\. So führte Gott aus, was er beabsichtigt hatte\. Ptolemäus aber wollte jeden einzeln prüfen\. Er fürchtete nämlich, sie könnten sich absprechen und durch ihre Auslegung die Wahrheit der Schriften verbergen\. Deshalb trennte er sie voneinander und befahl ihnen allen, dieselbe Übersetzung niederzuschreiben\. So verfuhr er mit allen Büchern\. Als sie aber vor Ptolemäus zusammenkamen und ihre Übersetzungen miteinander verglichen, wurde Gott verherrlicht, und man erkannte, dass die Schriften wahrhaft göttlich waren\. Denn alle hatten von Anfang bis Ende dasselbe mit denselben Worten und denselben Namen wiedergegeben, sodass die Heiden erkannten, dass die Schriften durch Gottes Eingebung übersetzt worden waren\.
+
+Und für Gott war das nichts Außergewöhnliches\. Denn nachdem die Schriften während der Gefangenschaft des Volkes unter Nebukadnezar vernichtet worden und die Juden nach siebzig Jahren in ihr eigenes Land zurückgekehrt[^bible-9e3e05c6-c399-4458-bb27-0ec52b8f8f9f] waren, gab Gott später, zur Zeit des Perserkönigs Artaxerxes, dem Priester Esra aus dem Stamm Levi ein, alle Worte der früheren Propheten wiederzugeben und dem Volk das Gesetz des Mose zurückzugeben[^bible-04cfcb9d-2c0c-4ca9-962d-ed988649c4a5]\.“ Das sind die Worte des Irenäus\.
+
+## Bibelverweise
+
+[^bible-04cfcb9d-2c0c-4ca9-962d-ed988649c4a5]: 4Esra 14,21–4Esra 14,22
+[^bible-0ec9b6e2-87e5-4094-8122-3317dabcb21d]: Weish 6,18–Weish 6,19
+[^bible-89bd51eb-b79a-49ad-b908-f29dda20fd56]: Jes 7,14
+[^bible-9e3e05c6-c399-4458-bb27-0ec52b8f8f9f]: Jer 29,10
+[^bible-b3a3bd17-aec6-4f6e-b4ac-84aebb7a707d]: Herm 1,1
+[^bible-c4798d72-00b8-41ee-8ee8-e77df1bc2531]: Offb 13,17–Offb 13,18
+[^bible-f2822a2e-c331-4ef4-b29d-8bd98009961c]: Joh 21,20
