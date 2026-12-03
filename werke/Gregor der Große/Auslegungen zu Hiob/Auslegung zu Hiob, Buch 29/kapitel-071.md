@@ -1,0 +1,15 @@
+# Auslegung zu Hiob, Buch 29 – Kapitel 71: Wie Arktur auf die Plejaden weist, kündigt das Alte Testament in seinem geistlichen Sinn die Gnade des Neuen an
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-29#kapitel-0a2bc4c6-bd34-42c7-12d1-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir können die Sterne der Plejaden und den Arktur aber noch anders deuten\. Denn die Plejaden gehen im Osten auf, der Arktur dagegen im Norden\. Wohin sich der Arktur auf seiner Kreisbahn auch wendet, er zeigt die Plejaden\. Und wenn das Tageslicht schon nahe ist, dehnt sich seine Sternenreihe aus\. So kann der Arktur, der aus der kalten Himmelsgegend aufsteigt, das Gesetz bezeichnen, die Plejaden hingegen, die im Osten aufgehen, die Gnade des Neuen Testaments\. Denn das Gesetz war gleichsam von Norden gekommen: Mit seiner starren Härte versetzte es die Menschen, die ihm unterstanden, in Schrecken\. Während es vorschrieb, die einen für ihre Verfehlungen zu steinigen und die anderen mit dem Tod durch das Schwert zu bestrafen, war es eine froststarre Gegend, gleichsam fern von der Sonne der Liebe: Mit seiner Kälte hielt es die Saat seiner Gebote stärker nieder, als es sie mit seiner Wärme nährte\. Vor dieser drückenden Last schauderte Petrus zurück, als er sagte: „Warum stellt ihr Gott auf die Probe, indem ihr den Jüngern ein Joch auf den Nacken legt, das weder unsere Väter noch wir tragen konnten[^bible-e7d5662b-8c26-43e0-9857-19b2f00dc924]?“ Es ist auch kein Wunder, dass die sieben Sterne des Arktur das Alte Testament darstellen\. Denn aus Ehrfurcht vor dem Gesetz hielt man den siebten Tag in Ehren, und die Gebete zum vorgeschriebenen Opfer erstreckten sich über eine ganze Woche\. Die Plejaden dagegen, die, wie wir schon gesagt haben, ebenfalls sieben Sterne zählen, weisen umso deutlicher auf die Gnade des Neuen Testaments hin, als wir alle klar erkennen, dass der Heilige Geist durch diese Gnade seine Gläubigen mit dem Licht seiner siebenfachen Gabe[^bible-95bc7df5-d560-4fc2-b053-19c4ff6b82ba] erleuchtet\. Wohin sich der Arktur also auch wendet, er zeigt die Plejaden, denn in allem, was das Alte Testament sagt, werden die Werke des Neuen Testaments angekündigt\. Unter dem Gewebe des Buchstabens verbirgt es nämlich das Geheimnis der Prophetie\. Der Arktur neigt sich gleichsam und weist auf die Plejaden\. Denn wenn man das Alte Testament auf seinen geistlichen Sinn hin wendet, tritt das Licht der siebenfachen Gnade[^bible-95bc7df5-d560-4fc2-b053-19c4ff6b82ba] hervor, auf das es hinweist\. Und wenn das Tageslicht näher rückt, dehnt sich seine Sternenreihe aus\. Denn nachdem sich uns die Wahrheit selbst zu erkennen gegeben hatte, löste sie die Gebote des Buchstabens von ihrer Bindung an leibliche Kultdienste\.
+
+## Bibelverweise
+
+[^bible-95bc7df5-d560-4fc2-b053-19c4ff6b82ba]: Jes 11,2–Jes 11,3
+[^bible-e7d5662b-8c26-43e0-9857-19b2f00dc924]: Apg 15,10

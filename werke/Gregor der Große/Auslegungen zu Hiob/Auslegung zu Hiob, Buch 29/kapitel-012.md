@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 29 – Kapitel 12: Das Siegel des Glaubens wird wieder zu Schlamm, wenn die Versuchung das fortdauernde Unrecht offenlegt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-29#kapitel-754b191c-0d6f-48fc-1296-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Darum folgt hier mit gutem Grund: „Das Siegel wird wieder zu Schlamm[^bible-ec6b1091-f61c-40a9-a98f-1380db8e0700]\.“ Es ist, als sagte er ganz offen: „Jetzt erscheinen diese Menschen im Schoß der Kirche als Siegel, dann werden sie vor aller Augen wieder zu Schlamm[^bible-ec6b1091-f61c-40a9-a98f-1380db8e0700]\.“ Das heißt: Die Menschen lassen sich dann in ihrem Urteil nicht mehr durch deren religiöses Bekenntnis täuschen\. Vielmehr zeigt sich, dass sie auf das Irdische bedacht sind[^bible-541bc013-b373-4683-802d-a4bc622efe14]\. Die Heilige Schrift gebraucht nämlich das Siegel oft als Bild für den Glauben und den Schlamm als Bild für das Unrecht\. Denn der jüngere Sohn, der seine Substanz aufgebraucht hatte und zu seinem Vater zurückkehrte[^bible-793eb37b-ea4f-441a-a6eb-720f53f86e8a], erhielt einen Ring als Geschenk[^bible-33cd5ac5-0259-4683-af1b-2256618eadda]\. Denn das Volk der Heiden, das seine Unsterblichkeit verloren hat und reuig zu Gott zurückkehrt, wird durch das Siegel des Glaubens geschützt\. Darum hört die Kirche von ihrem Bräutigam auch das Wort: „Leg mich wie ein Siegel auf dein Herz[^bible-88c4fe2d-0b58-4bc9-bb0c-abf6291b0cbd]\.“ Man versieht Dinge ja mit einem Siegel, damit niemand, der sie rauben will, es wagt, sich an ihnen zu vergreifen\. Der Bräutigam wird also als Siegel auf das Herz gelegt[^bible-88c4fe2d-0b58-4bc9-bb0c-abf6291b0cbd], wenn das Geheimnis des Glaubens an ihn unserem Denken eingeprägt und ihm zur Bewahrung anvertraut wird\. So soll jener untreue Knecht, nämlich unser Widersacher, beim Anblick der mit dem Glauben versiegelten Herzen nicht wagen, mit seinen Versuchungen in sie einzudringen\. Der Schlamm dagegen steht für die Befleckung durch das Irdische\. Das bezeugt der Psalmist, wenn er sagt: „Du hast mich aus der Grube des Elends und aus dem Schlamm voll Unrat herausgeführt[^bible-6e479b6b-aaf0-4800-95d2-0f284c4d4a83]\.“ Viele, die man in solcher Befleckung antrifft und zur Kirche führt, empfangen zwar durch das Sakrament des himmlischen Glaubens das Siegel, lassen aber dennoch nicht von ihren ungerechten Taten ab\. Jetzt hüllen sie sich in den Mantel des Glaubens, doch sobald sie Gelegenheit finden, zeigen sie, was sie in Wahrheit sind\. Darum heißt es mit Recht: „Das Siegel wird wieder zu Schlamm[^bible-ec6b1091-f61c-40a9-a98f-1380db8e0700]\.“ Denn gerade die, die wir jetzt für Gläubige halten, werden wir dann als Feinde des Glaubens erkennen\. Mögen sie auch als Siegel erscheinen, solange sie keiner Versuchung ausgesetzt sind, so werden sie doch in der Versuchung ohne Zweifel Schlamm sein\. Darum heißt es auch zu Recht „wird wieder[^bible-ec6b1091-f61c-40a9-a98f-1380db8e0700]“\. Denn ihr späteres verwerfliches Leben zeigt, dass sie so beschaffen sind, wie ihr Gewissen vor dem Glauben beschaffen gewesen sein mag\. Über sie heißt es treffend weiter: „Und es wird dastehen wie ein Gewand[^bible-ec6b1091-f61c-40a9-a98f-1380db8e0700]\.“
+
+## Bibelverweise
+
+[^bible-33cd5ac5-0259-4683-af1b-2256618eadda]: Lk 15,22
+[^bible-541bc013-b373-4683-802d-a4bc622efe14]: Phil 3,19
+[^bible-6e479b6b-aaf0-4800-95d2-0f284c4d4a83]: Ps 39,3
+[^bible-793eb37b-ea4f-441a-a6eb-720f53f86e8a]: Lk 15,13–Lk 15,20
+[^bible-88c4fe2d-0b58-4bc9-bb0c-abf6291b0cbd]: Hld 8,6
+[^bible-ec6b1091-f61c-40a9-a98f-1380db8e0700]: Hi 38,14

@@ -1,0 +1,15 @@
+# Auslegung zu Hiob, Buch 29 – Kapitel 27: Gottes verborgene Schritte im Herzen werden daran erkennbar, dass die Gottesfurcht die Laster zurückdrängt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-29#kapitel-78ae564a-c92e-49c8-12a5-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dass Gott also in den äußersten Tiefen des Abgrunds umhergeht[^bible-7bd5e2a4-43cb-44da-ade3-7f471918ec03], bedeutet, dass er sogar die Herzen der übelsten Menschen zur Umkehr bringt und verzweifelte Seelen auf wunderbare Weise neu formt, indem er sie mit den Spuren seines Kommens berührt\. Denn wenn einen Menschen nach ungeheuren Freveltaten die Reue ergreift, was sieht man dann anderes als Gott, der in den äußersten Tiefen des Abgrunds umhergeht[^bible-7bd5e2a4-43cb-44da-ade3-7f471918ec03]? Denn es ist, als würde Gott im Abgrund umhergehen[^bible-7bd5e2a4-43cb-44da-ade3-7f471918ec03], wenn er in ein dunkles Herz eindringt und die unsichtbaren Wogen der Laster niedertritt\. Oft beweinen wir Laster, die hinter uns liegen, während uns andere jetzt bedrängen\. So setzt uns bald die Versuchung zum Hochmut zu, bald die zum Zorn, bald die zur Wollust, bald die zur Habgier\. Wenn der Herr aber all das in unserem Herzen durch die Furcht zurückdrängt, die sein verborgenes Kommen weckt, was tut er dann anderes, als im Abgrund seine Schritte zu setzen[^bible-7bd5e2a4-43cb-44da-ade3-7f471918ec03]? Diese Schritte nehmen wir im Geist wahr, wenn wir bedenken, wie die Gaben der Gottesfurcht den Lastern entgegentreten, die sich erheben\. Denn diese Schritte hatte der Prophet gesehen, als er sagte: „Man sah deine Schritte, Gott, die Schritte meines Gottes, meines Königs, der in seinem Heiligtum ist[^bible-46f0b631-8d4c-4a36-92a4-5be08a7223f0]\.“ Denn wer sieht, wie das Gedenken an Gottes Gerichte in ihm die ungeordneten Regungen seiner Seele zurückdrängt, sieht gleichsam die Schritte des Herrn, der in ihm umhergeht\. Darum soll der selige Hiob gefragt werden: „Bist du etwa in die Tiefe des Meeres eingedrungen und in den äußersten Tiefen des Abgrunds umhergegangen[^bible-7bd5e2a4-43cb-44da-ade3-7f471918ec03]?“ Dabei ist mitzudenken: „Wie ich, der ich in den Herzen der Sünder aus wunderbarem Erbarmen bald den Zorn niedertrete, bald die Wollust, bald die Habgier, bald den Hochmut, der sich erhebt\.“ Es ist, als würde ihm offen gesagt: „Wenn du siehst, dass ich allein die verborgenen Laster des Herzens zurückdränge, wirst du aufhören, dich wegen deiner eigenen Gerechtigkeit zu überheben\.“ Und weil Gott uns, wenn er uns aufsucht, dazu führt, auch die verborgenen und unerlaubten Regungen unseres Geistes zu bekennen, heißt es zu Recht weiter:
+
+## Bibelverweise
+
+[^bible-46f0b631-8d4c-4a36-92a4-5be08a7223f0]: Ps 67,25
+[^bible-7bd5e2a4-43cb-44da-ade3-7f471918ec03]: Hi 38,16
