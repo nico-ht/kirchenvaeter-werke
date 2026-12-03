@@ -1,0 +1,18 @@
+# Auslegung zu Hiob, Buch 27 – Kapitel 60: Die Predigt macht die verborgene Hoffnung der Prediger sichtbar, doch wann sie diese Kraft erhält, bestimmt Gott
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-27#kapitel-154635f5-c53a-409c-124a-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Weißt du denn, wann Gott dem Regen befahl, das Licht seiner Wolken zu zeigen?[^bible-da67be0a-43d7-4bcd-bd19-076fbfd58d43]“
+
+Wenn die Wolken die heiligen Prediger sind, dann sind die Worte ihrer Predigten der Regen dieser Wolken\. Doch wenn die Wolken durch die Lüfte ziehen, weiß man nicht, welche Wassermassen sie mit sich tragen, solange kein Regen niedergeht\. Und wenn die Sonne nicht leuchtend zwischen den Regengüssen hervorbricht, lässt sich auch nicht erkennen, welcher Glanz in den Wolken verborgen liegt\. Denn wenn die heiligen Prediger schweigen und nicht durch ihre Worte zeigen, wie groß der Glanz der himmlischen Hoffnung ist, die sie im Herzen tragen, erscheinen sie entweder wie alle anderen Menschen oder weit weniger achtenswert als diese\. Wenn sie aber in ihrer Predigt zu offenbaren beginnen, worin der Lohn der himmlischen Heimat besteht, den sie in ihrem Innern besitzen; wenn unter dem Druck der Verfolgung sichtbar wird, welche Höhe der Tugend sie erreicht haben; wenn man sie wegen ihres Äußeren verachtet, sie aber durch ihre Worte erkennen lassen, weshalb man sie fürchtet: Dann zeigt uns der Regen, der aus den Wolken strömt, das Licht eben dieser Wolken[^bible-da67be0a-43d7-4bcd-bd19-076fbfd58d43]\. Denn die Worte der Prediger lassen uns den Glanz des Lebens erkennen, nach dem sie streben, sodass wir diesen Glanz in ihnen mit tiefer Demut verehren\. Eben dieses Licht zeigte Paulus seinen Jüngern, als er sagte: „Damit ihr wisst, welche Hoffnung sein Ruf eröffnet, wie reich die Herrlichkeit seines Erbes unter den Heiligen ist und wie überragend groß seine Kraft ist, die an uns Glaubenden wirkt[^bible-619bc00f-e7fb-448d-bd45-afe3d662df23]\.“ Dieses Licht hatten die Korinther durch die Worte seiner Schriften erkannt, gleichsam durch Regentropfen, als sie sagten: „Die Briefe sind gewichtig und kraftvoll, aber sein persönliches Auftreten ist schwach, und seine Rede verdient Verachtung[^bible-a7f01e13-2e63-4d89-92d6-e3d105dc702c]\.“ Doch oft möchten die heiligen Prediger sich zeigen, um anderen zu nützen, und können es dennoch nicht\. Oft möchten sie im Verborgenen bleiben, um Ruhe zu haben, und dürfen es dennoch nicht\. Niemand weiß also, wann der Regen das Licht der Wolken zeigt[^bible-da67be0a-43d7-4bcd-bd19-076fbfd58d43]; denn niemand kann ermessen, wann Gott der Predigt Kraft verleiht, damit die Herrlichkeit der Prediger aufleuchtet\. Darum fragt er: „Weißt du denn, wann Gott dem Regen befahl, das Licht seiner Wolken zu zeigen?[^bible-da67be0a-43d7-4bcd-bd19-076fbfd58d43]“ Es ist, als sagte er geradeheraus: „Selbst wenn du die Prediger, die in der Welt auftreten werden, schon vor dir siehst: Begreifst du auch, wann der Herr sie mit dem Heiligen Geist erfüllt und so zum Predigen drängt oder auf welche Weise er der Welt den Glanz ihres Lebens kundtut?“ Daran schließt sich treffend das Folgende an:
+
+## Bibelverweise
+
+[^bible-619bc00f-e7fb-448d-bd45-afe3d662df23]: Eph 1,18–Eph 1,19
+[^bible-a7f01e13-2e63-4d89-92d6-e3d105dc702c]: 2Kor 10,10
+[^bible-da67be0a-43d7-4bcd-bd19-076fbfd58d43]: Hi 37,15

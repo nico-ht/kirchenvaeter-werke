@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 27 – Kapitel 22: Durch seine Prediger erschüttert Gott zuerst die Sünder und nährt dann die Umkehrenden mit Hoffnung
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-27#kapitel-75b0c712-e40f-4623-1224-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Denn dadurch richtet er die Völker und gibt vielen Sterblichen Nahrung\.[^bible-9a60f746-22a2-4c1c-bb67-9390d17c8ea9]“
+
+Gott richtet die Völker[^bible-9a60f746-22a2-4c1c-bb67-9390d17c8ea9] also durch diese Worte der Prediger, das heißt durch die Tropfen der Wolken, und durch diese Blitze der Wunder\. Denn er ruft ihre erschrockenen Herzen zur Umkehr\. Wenn sie nämlich hören, was vom Himmel kommt, und auf die Wundertaten achten, kehren sie sogleich in ihr eigenes Herz zurück\. Sie quälen sich wegen ihrer früheren Verfehlungen und fürchten sich vor ewigen Qualen\. Doch durch dieselben Wolken, die ihnen Schrecken einflößen, wird ihnen auch Nahrung gereicht\.[^bible-9a60f746-22a2-4c1c-bb67-9390d17c8ea9] Denn den Predigern ist eine große Aufgabe anvertraut: Sie müssen die Herzen der Hochmütigen so zu erschüttern wissen, dass sie die erschütterten Herzen auch mit Worten des Trostes nähren können\. So sollen sie denen, die sündigen, Furcht vor den ewigen Strafen einflößen und die Umkehrenden mit den Freuden des Himmelreichs speisen\. Darum ist die Ordnung dieses Wirkens hier treffend gewahrt: Elihu sagt, dass Gott durch diese Wolken zuerst die Völker richtet und erst danach Nahrung gibt\.[^bible-9a60f746-22a2-4c1c-bb67-9390d17c8ea9] Denn durch seine Prediger erschüttert uns der allmächtige Gott zunächst, indem er uns wegen unseres bösen Tuns zurechtweist\. Dann nährt er uns, indem er uns durch Hoffnung tröstet\. Würde Gott durch diese Wolken nicht schon jetzt Gericht halten, hätte er zu eben diesen Wolken niemals gesagt: „Empfangt den Heiligen Geist\! Wessen Sünden ihr vergebt, die sind vergeben; wessen Sünden ihr festhaltet, die sind festgehalten\.[^bible-6d97e48c-e063-410c-9099-44f7d89aa12a]“ Und würde er durch sie nicht unsere hungernden Herzen speisen, hätte der Herr seinen Jüngern mit Blick auf die hungernde Menge niemals gesagt: „Gebt ihr ihnen zu essen\![^bible-47cced9b-bc60-49f4-a038-0d90aaacd27d]“ Wir glauben, dass dies damals durch ihre Hände geschah, und sehen, wie es durch ihre Worte Tag für Tag ohne Unterlass geschieht\. Was tut denn Petrus, wenn er in seinen Briefen spricht, anderes, als unsere vom Hunger geplagten Herzen mit der Nahrung des Wortes zu sättigen? Worauf wirken Paulus und Johannes hin, wenn sie in ihren Briefen sprechen, wenn nicht darauf, dass wir in unserem Inneren himmlische Nahrung empfangen und den Widerwillen gegen die Nahrung überwinden, an dem wir in unserem Hunger zugrunde gingen? Darum heißt es: „Wenn er die Wolken wie sein Zelt ausspannen und von oben sein Licht aufblitzen lassen will, wird er auch die Grundfesten des Meeres bedecken\. Denn dadurch richtet er die Völker und gibt vielen Sterblichen Nahrung\.[^bible-f1bb8d22-a0b4-450b-8018-7a1ff0476fb4]“ Als sagte er ganz offen: „Wenn er seine Heiligen weithin zur Verkündigung aussendet und ihre Worte durch Wunder bekräftigt, ruft er die ganze Welt bis an ihre Grenzen zum Glauben\. Dadurch richtet er zuerst die Hochmütigen, dann nährt er die Demütigen mit dem Wort des Trostes und stärkt sie in der Hoffnung\.“
+
+## Bibelverweise
+
+[^bible-47cced9b-bc60-49f4-a038-0d90aaacd27d]: Mt 14,16
+[^bible-6d97e48c-e063-410c-9099-44f7d89aa12a]: Joh 20,22–Joh 20,23
+[^bible-9a60f746-22a2-4c1c-bb67-9390d17c8ea9]: Hi 36,31
+[^bible-f1bb8d22-a0b4-450b-8018-7a1ff0476fb4]: Hi 36,29–Hi 36,31

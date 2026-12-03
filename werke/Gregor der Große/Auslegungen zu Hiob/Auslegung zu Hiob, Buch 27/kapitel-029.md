@@ -1,0 +1,22 @@
+# Auslegung zu Hiob, Buch 27 – Kapitel 29: Christus erniedrigt sich unter die Engel, vereint uns mit ihnen und geht uns in die himmlische Heimat voraus
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-27#kapitel-973936a2-6e5c-41b1-122b-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch der Schöpfer eben dieser Geister kam zu uns und zeigte sich als Mensch, der sogar unter ihnen stand[^bible-12abb91f-51fe-4753-92cd-3f4b307cdc41]\. So wird dem Vater durch den Propheten über ihn gesagt: „Du hast ihn ein wenig niedriger gestellt als die Engel[^bible-12abb91f-51fe-4753-92cd-3f4b307cdc41]\.“ Er fand zwischen uns und diesen Geistern ein Hindernis vor: Unser Leben stand im Widerspruch zu dem ihren\. Darum schuf er mit wunderbarer Macht und noch wunderbarerem Erbarmen das Höchste, nahm das Niedrigste an und verband das Niedrigste mit dem Höchsten\. So kam es, dass bei der Geburt dieses Königs die Chöre der Engel hervortraten, seine Geburt verkündeten und einen Lobgesang anstimmten[^bible-83dca1ce-9fa3-4d90-9f91-b89e10bcc209]\. Der Zwiespalt, den das verkehrte Leben geschaffen hatte, war überwunden\. In denen, auf die sie lange herabgesehen hatten, erkannten die Engel nun ihre Mitbürger und verkündeten mit einer Stimme: „Ehre sei Gott in der Höhe und Friede auf Erden den Menschen guten Willens[^bible-bf4105d5-b23d-4bb3-8df9-f372e52f7f6a]\.“ Als sagten sie ganz offen: „Wen die Bosheit von uns getrennt hatte, den soll nun die auf Erden geborene Güte mit uns vereinen\.“ Darum lesen wir im Alten Testament, dass vor seiner Menschwerdung ein Mensch einen Engel anbetete und ihm die Anbetung doch nicht verwehrt wurde[^bible-e8dac896-397b-4b36-80eb-3f0627c2c9a6]\. Doch als nach dem Kommen des Mittlers Johannes sich vor dem Engel niederwarf, um ihn anzubeten[^bible-45c7dca0-e6c3-4d30-8c47-e024bd6d1dc2], hörte er: „Tu das nicht\! Ich bin ein Mitknecht von dir und deinen Brüdern[^bible-47bba9d4-5a35-422d-af19-9748330264ac]\.“ Warum ließen die Engel es früher gelassen zu, dass man sie anbetete, während sie es später ablehnten, sich von einem Menschen anbeten zu lassen? Doch nur, weil sie früher den Menschen, der dem Verderben des Fleisches verfallen und von eben diesem Verderben noch nicht erlöst war, mit umso größerem Recht verachteten, je tiefer er nach ihrem Wissen gesunken war\. Später aber konnten sie die menschliche Natur nicht länger als ihnen unterworfen behandeln, weil sie sahen, dass sie in ihrem Schöpfer sogar über sie selbst erhoben worden war\. Denn was im Haupt der Glieder selbst über die Engel erhoben worden war und Verehrung verdiente, durfte nicht länger in den Gliedern als untergeordnet verachtet werden\. Der also, der um unseretwillen geringer war als die Engel[^bible-12abb91f-51fe-4753-92cd-3f4b307cdc41], hat uns durch die Kraft seiner Erniedrigung gleichgemacht, aber nicht den Engeln\. So lehrte er uns durch sein Sterben, den Tod nicht zu fürchten, durch seine Auferstehung, auf das Leben zu vertrauen, und durch seinen Aufstieg, uns des Erbes der himmlischen Heimat zu rühmen\. Denn auch die Glieder sollen sich freuen, dorthin nachzufolgen, wohin ihnen, wie sie sehen, das Haupt vorausgegangen ist\. Zu Recht sagt daher unser Haupt selbst: „Wo immer der Leib ist, dort werden sich auch die Adler sammeln[^bible-a460bcd1-42e6-41d7-b27c-c43367a50749]\.“ Daher sagt Petrus: „Zu einem unvergänglichen, unbefleckten und unverwelklichen Erbe, das in den Himmeln aufbewahrt wird[^bible-8d170760-bed5-418a-8f37-f64028623f2f]\.“ Daher sagt Paulus: „Wir wissen: Wenn unser irdisches Haus, in dem wir hier wohnen, zerfällt, haben wir einen Bau von Gott, ein Haus, das nicht von Menschenhand errichtet ist und ewig in den Himmeln besteht[^bible-f289abe6-ded7-4b67-965f-bae64ba3f54a]\.“
+
+## Bibelverweise
+
+[^bible-12abb91f-51fe-4753-92cd-3f4b307cdc41]: Ps 8,6
+[^bible-45c7dca0-e6c3-4d30-8c47-e024bd6d1dc2]: Offb 22,8
+[^bible-47bba9d4-5a35-422d-af19-9748330264ac]: Offb 19,10; Offb 22,9
+[^bible-83dca1ce-9fa3-4d90-9f91-b89e10bcc209]: Lk 2,11–Lk 2,13
+[^bible-8d170760-bed5-418a-8f37-f64028623f2f]: 1Petr 1,4
+[^bible-a460bcd1-42e6-41d7-b27c-c43367a50749]: Mt 24,28
+[^bible-bf4105d5-b23d-4bb3-8df9-f372e52f7f6a]: Lk 2,14
+[^bible-e8dac896-397b-4b36-80eb-3f0627c2c9a6]: Gen 18,2
+[^bible-f289abe6-ded7-4b67-965f-bae64ba3f54a]: 2Kor 5,1

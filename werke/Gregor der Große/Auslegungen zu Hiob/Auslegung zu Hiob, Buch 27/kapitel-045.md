@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 27 – Kapitel 45: Die Predigt fällt wie Regen in den Winter dieses Lebens und endet, wenn wir das Verborgene klar sehen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-27#kapitel-4805c975-7fdd-4505-123b-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Winter ist nämlich das gegenwärtige Leben\. In ihm hebt uns die Hoffnung zwar schon zum Himmlischen empor, doch hält uns die Kältestarre unserer Sterblichkeit noch fest\. Denn es steht geschrieben: „Der vergängliche Leib lastet auf der Seele, und die irdische Behausung drückt den Geist nieder, der über vieles nachdenkt\.[^bible-6f9a4365-79f6-44e3-9cfe-f4e34654846e]“ Dieser Winter aber hat seine Regenfälle\. Das sind ohne Zweifel die Predigten derer, die uns leiten\. Von diesen Regenfällen heißt es durch Mose: „Man erwarte meine Rede wie Regen, und meine Worte sollen herabkommen wie Tau\.[^bible-ad95202a-c591-4483-8c18-6a08935f55e0]“ Diese Regenfälle gehören in den Winter und werden im Sommer aufhören\. Denn jetzt ist das himmlische Leben vor den Augen der fleischlich Gesinnten verborgen; darum muss es durch die Predigten der Heiligen wie Tau auf uns herabkommen\. Wenn aber die Glut des ewigen Gerichts entbrennt, wird niemand mehr die Worte der Prediger brauchen\. Denn wenn der Richter kommt, wird jeder zu seinem eigenen Herzen zurückgeführt: Das Heilige wird ihm erst bewusst, wenn er es nicht mehr tun kann, und an der Strafe für seine Verkehrtheit erkennt er das Rechte, dem er hätte folgen müssen\. Darum heißt es treffend durch den Propheten: „Sammle sie wie eine Herde zum Opfer und heilige sie am Tag der Schlachtung\.[^bible-70f8ebd4-8315-4a0b-b8ee-446dd57c8c4d]“ Die Verworfenen werden nämlich am Tag der Schlachtung geheiligt[^bible-70f8ebd4-8315-4a0b-b8ee-446dd57c8c4d]\. Denn was sie an Heiligem hätten tun müssen, wird ihnen gerade dann bewusst, wenn sie den Strafen, die sie für ihre Verderbtheit verdienen, nicht mehr entgehen können\. Weil aber die heiligen Predigten mit dem gegenwärtigen Leben aufhören werden, das heißt die Regenfälle mit dem Winter, richtet der Bräutigam zu Recht diese einladenden Worte an die Seele, die scheidet und dem Sommer der ewigen Seligkeit entgegeneilt: „Steh auf, eile, meine Freundin, meine Schöne, und komm\! Denn schon ist der Winter vorüber, der Regenguss ist fort und hat sich verzogen\.[^bible-9e7d6a5b-239f-4cab-b4c9-59a84504f50a]“ Wenn der Winter vorübergeht, verzieht sich nämlich der Regenguss[^bible-55167ebe-4220-4864-ae03-c009957956bf]\. Denn wenn das gegenwärtige Leben zu Ende geht, in dem uns die Starre des vergänglichen Fleisches im Nebel der Unwissenheit festhielt, hört jeder Dienst der Verkündigung auf\. Dann werden wir selbst klarer sehen, was wir jetzt aus dem Mund der Heiligen nur undeutlich hören\. Der Herr also gebietet dem Schnee und den Regenfällen des Winters, auf die Erde herabzukommen[^bible-266d4adf-4484-4f5b-b92b-9e3f491c3de5], indem er durch das Wehen des Heiligen Geistes die Herzen der Heiligen zum Dienst der Verkündigung herabneigt, um die Sünder auf den rechten Weg zu bringen\. Treffend wird hinzugefügt: „Und dem Regenguss seiner Macht\.[^bible-266d4adf-4484-4f5b-b92b-9e3f491c3de5]“
+
+## Bibelverweise
+
+[^bible-266d4adf-4484-4f5b-b92b-9e3f491c3de5]: Hi 37,6
+[^bible-55167ebe-4220-4864-ae03-c009957956bf]: Hld 2,11
+[^bible-6f9a4365-79f6-44e3-9cfe-f4e34654846e]: Weish 9,15
+[^bible-70f8ebd4-8315-4a0b-b8ee-446dd57c8c4d]: Jer 12,3
+[^bible-9e7d6a5b-239f-4cab-b4c9-59a84504f50a]: Hld 2,10–Hld 2,11
+[^bible-ad95202a-c591-4483-8c18-6a08935f55e0]: Dtn 32,2
