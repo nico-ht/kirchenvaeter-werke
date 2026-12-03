@@ -1,0 +1,16 @@
+# Auslegung zu Hiob, Buch 33 – Kapitel 6: Behemoth ruht in erkalteten Herzen, doch die glühende Sehnsucht der Heiligen nach Gott vertreibt ihn
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-33#kapitel-1e271e18-cf95-4db8-1378-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Von diesem Behemoth heißt es also, er schlafe im Schatten[^bible-862f6a22-f2ca-4bb0-b4c4-eb73f0e45df8], weil er gleichsam Ruhe bei denen findet, die er erkalten lässt, indem er sie der Glut der wahren Sonne entzieht\. Mitunter aber bezeichnet der Schatten, sofern der Zusatz „des Todes“ dabeisteht, entweder den Tod des Fleisches oder Verworfene, die in ihrem Eifer, Böses zu tun, die Finsternis des alten Feindes nachahmen\. Darum spricht der Psalmist mit der Stimme der Märtyrer: „Du hast uns am Ort der Bedrängnis erniedrigt, und der Schatten des Todes hat uns bedeckt[^bible-b739242e-3e12-4c01-91a3-c6a2dc07c5e4]\.“ Denn der Schatten des Todes bedeckt[^bible-b739242e-3e12-4c01-91a3-c6a2dc07c5e4] die Erwählten Gottes, wenn der Tod des Fleisches, ein Abbild des ewigen Todes, sie von diesem Leben trennt\. Wie nämlich der ewige Tod die Seele von Gott trennt, so trennt der Tod des Fleisches den Körper von der Seele\. Oder aber der Schatten des Todes bedeckt sie[^bible-b739242e-3e12-4c01-91a3-c6a2dc07c5e4], weil über den alten Feind geschrieben steht: „Sein Name ist Tod[^bible-ef9fb565-323b-4bc7-9a42-83d6341b5992]\.“ Alle Verworfenen sind also der Schatten des Todes, weil sie seinen verderbten Hochmut nachahmen\. Sie geben sein Bild gleichsam als Schatten wieder, indem sie die Züge seiner Bosheit in sich aufnehmen\. Sie bedecken die Erwählten Gottes, wenn sie in grausamer Verfolgung eine Zeit lang die Oberhand über sie gewinnen\. Hier aber steht der Schatten, in dem Behemoth schläft[^bible-862f6a22-f2ca-4bb0-b4c4-eb73f0e45df8], für die Erstarrung im Bösen\. Denn vor Herzen, die von Liebe glühen, ist er auf der Hut und bleibt wach; in kalten Gemütern dagegen liegt er sorglos da\. In den Gemütern der Heiligen kann er nämlich nicht schlafen\. Selbst wenn er sich dort einmal für einen Augenblick niederlässt, setzt ihm schon die Glut ihrer Sehnsucht nach dem Himmlischen zu\. Jedes Mal, wenn sie aus inniger Liebe nach dem Ewigen seufzen, versetzt ihm das gleichsam einen Stich, der ihn zum Weichen drängt\. So viele heilige Gedanken aus ihren Gemütern zum Himmel rufen, so viele Stimmen schrecken ihn auf\. So flieht er, erschreckt von den Waffen guter Taten und getroffen von den Pfeilen ihrer Seufzer, und kehrt zu den kalten Herzen der Verworfenen zurück\. Dort sucht er den Schatten der Bosheit, den er ungestört besitzen kann\. Wo er ihn findet, zeigen die Worte, die unmittelbar darauf folgen: „Verborgen im Schilf[^bible-862f6a22-f2ca-4bb0-b4c4-eb73f0e45df8]\.“
+
+## Bibelverweise
+
+[^bible-862f6a22-f2ca-4bb0-b4c4-eb73f0e45df8]: Hi 40,21
+[^bible-b739242e-3e12-4c01-91a3-c6a2dc07c5e4]: Ps 43,20
+[^bible-ef9fb565-323b-4bc7-9a42-83d6341b5992]: Offb 6,8

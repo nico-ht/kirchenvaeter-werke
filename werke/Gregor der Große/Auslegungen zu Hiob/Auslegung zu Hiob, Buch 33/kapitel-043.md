@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 33 – Kapitel 43: Selbst ein Gebet unter Tränen bleibt leer, wenn die Liebe nicht anhält und die Taten den Bitten widersprechen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-33#kapitel-4732907d-744b-411a-139d-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn in der heiligen Kirche gibt es manche, die lange zum Herrn flehen, aber nicht so leben, wie es ihrem Flehen entspricht\. Mit ihren Bitten streben sie nach dem, was ihnen im Himmel verheißen ist, mit ihren Taten aber fliehen sie davor\. Manchmal werden ihnen beim Beten sogar Tränen geschenkt\. Doch sobald nach dem Gebet der Hochmut an ihr Herz klopft, blähen sie sich vor Überheblichkeit auf\. Stachelt die Habgier sie an, entbrennen sie sogleich im Feuer ihrer gierigen Gedanken; versucht sie die Wollust, lechzen sie sofort nach Verbotenem; flüstert ihnen der Zorn etwas ein, verbrennt die Flamme der Raserei sogleich die Sanftmut in ihrem Herzen\. Wie gesagt, beim Beten werden ihnen Tränen geschenkt\. Doch wenn das Gebet vorüber ist und die Laster mit ihren Einflüsterungen anklopfen, erinnern sie sich nicht im Geringsten daran, dass sie aus Sehnsucht nach dem ewigen Reich geweint haben\. Das zeigte sich deutlich an Bileam\. Er sah die Zelte der Gerechten vor sich[^bible-c249727a-843f-4a4b-9127-41721a7d625f] und sagte: „Meine Seele sterbe den Tod der Gerechten, und mein Ende sei wie das ihre\.[^bible-319c3128-a6ca-4273-b7c7-2eee4da8e694]“ Doch als die Zeit der Zerknirschung vorüber war, gab er einen Rat, der sich gegen das Leben eben derer richtete[^bible-e501bf50-6e23-4b22-bf12-8f916fab32f0], denen er nach seiner Bitte selbst im Sterben gleichen wollte\. Als sich ihm eine Gelegenheit bot, seiner Habgier nachzugeben, vergaß er sogleich alles, was er sich an Unschuld gewünscht hatte\. Einem Gebet, das nicht von beharrlicher, unablässiger Liebe getragen wird, fehlt also das Gewicht der Tugend\. Im Gegensatz dazu heißt es treffend von der weinenden Hanna: „Und ihre Miene wechselte fortan nicht mehr\.[^bible-ef0337f6-ee1b-4976-98c1-14780d0a3b9b]“ Denn nach dem Gebet machte sie nicht in törichter Ausgelassenheit zunichte, was sie im Gebet unter ernstem Seufzen zu erlangen gesucht hatte\. Manche dagegen machen aus der Mühe des Betens ein Geschäft\. Von ihnen sagt die Wahrheit im Evangelium: „Sie verschlingen die Häuser der Witwen unter dem Vorwand langer Gebete\. Über sie wird ein umso strengeres Urteil ergehen\.[^bible-afd649db-ceba-4caf-85c5-8ba625ffc559]“ Weil also die Bitten der Ungerechten, die den Leib dieses Leviathan bilden, keinerlei Schonung finden, wenn ihre Taten ihre Gebete zunichtemachen, heißt es hier zu Recht: „Bei all seinen eindringlichen, zum Flehen wohlgefügten Worten werde ich ihn nicht verschonen\.[^bible-858a1472-cff9-45a1-b2be-3bfac0630e7a]“ Doch schon daran, dass von eindringlichen, zum Flehen wohlgefügten Worten die Rede ist, zeigt sich deutlich, wie leer dieses Gebet ist\. Denn wahrhaft beten heißt, in der Zerknirschung bitter zu seufzen, nicht wohlgefügte Worte ertönen zu lassen\. Doch je härter der alte Feind gebrochen wird, desto tückischer breitet er sich mit vielerlei Kunstgriffen aus\. Je raffinierter aber der Feind, wie der Herr sieht, seine Fallen verbirgt, desto barmherziger deckt der Herr sie für uns auf\. Deshalb heißt es gleich darauf zu Recht:
+
+## Bibelverweise
+
+[^bible-319c3128-a6ca-4273-b7c7-2eee4da8e694]: Num 23,10
+[^bible-858a1472-cff9-45a1-b2be-3bfac0630e7a]: Hi 41,4
+[^bible-afd649db-ceba-4caf-85c5-8ba625ffc559]: Mk 12,40
+[^bible-c249727a-843f-4a4b-9127-41721a7d625f]: Num 24,2
+[^bible-e501bf50-6e23-4b22-bf12-8f916fab32f0]: Num 31,16
+[^bible-ef0337f6-ee1b-4976-98c1-14780d0a3b9b]: 1Sam 1,18
