@@ -1,0 +1,16 @@
+# Kirchengeschichte des englischen Volkes, Buch 2 – Kapitel 16: Paulinus bringt den christlichen Glauben nach Lindsey, und unter Edwin herrscht sprichwörtlicher Friede
+
+Autor: Bede Venerabilis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/bede/bede-kirchengeschichte-englisches-volk-buch-2#kapitel-1140ea79-4dbb-4df9-2745-08df4fab6606).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Paulinus verkündete das Wort auch in Lindsey\. Dieses Land ist das erste südlich des Humber und reicht bis ans Meer\. Als Ersten bekehrte er Blaecca, den Vogt der Stadt Lincoln, samt dessen ganzem Haus zum Herrn\. In Lincoln ließ er auch eine kunstvoll gebaute Kirche aus Stein errichten\. Ihr Dach ist entweder infolge langer Vernachlässigung eingestürzt oder von Feinden niedergerissen worden\. Die Mauern aber stehen noch, wie man sehen kann, und jedes Jahr geschehen dort Wunderheilungen zum Wohl derer, die im Glauben Heilung suchen\. Als Justus zu Christus heimgegangen war, weihte Paulinus in dieser Kirche Honorius an seiner Stelle zum Bischof, wie später an der entsprechenden Stelle berichtet wird\.
+
+Deda, ein Priester und Abt des Klosters Peartaneu, war ein Mann von seltener Wahrhaftigkeit\. Über den Glauben in diesem Land berichtete er mir, ein alter Mann habe ihm erzählt, dass er selbst zur Mittagszeit von Bischof Paulinus im Trent getauft worden sei, nahe der Stadt, die auf Englisch Tiouulfingacaestir heißt\. König Edwin sei dabei gewesen und mit ihm eine große Schar aus dem Volk\. Der alte Mann pflegte auch zu schildern, wie Paulinus aussah: Er sei hochgewachsen und leicht vornübergebeugt gewesen, mit schwarzem Haar, einem hageren Gesicht und einer schmalen Adlernase\. Seine Erscheinung sei ehrwürdig gewesen und habe Ehrfurcht eingeflößt\. In seinem Dienst stand Paulinus auch der Diakon Jakobus zur Seite, ein eifriger Mann, der in Christus und in der Kirche hohes Ansehen genoss und noch bis in unsere Tage lebte\.
+
+Es heißt, damals sei der Friede in Britannien überall, wo König Edwin herrschte, so vollkommen gewesen, dass, wie man noch heute sprichwörtlich sagt, eine Frau mit ihrem neugeborenen Kind die ganze Insel von Meer zu Meer zu Fuß durchqueren konnte, ohne dass ihr etwas zustieß\. Der König sorgte so sehr für das Wohl seines Volkes, dass er an mehreren Stellen, wo er nahe den Landstraßen klare Quellen gesehen hatte, Pfähle aufstellen und kupferne Trinkgefäße daran hängen ließ, damit Reisende sich erfrischen konnten\. Niemand wagte es, die Gefäße zu einem anderen als dem vorgesehenen Zweck anzurühren, sei es aus großer Furcht vor dem König, sei es aus Zuneigung zu ihm\.
+
+So groß war sein Ansehen in seinem ganzen Reich, dass man seine Banner nicht nur in der Schlacht vor ihm hertrug: Selbst in Friedenszeiten zog ihm der Bannerträger stets voraus, wenn der König mit seinen Gefolgsleuten durch seine Städte, Ortschaften oder Landesteile ritt\. Auch wenn er zu Fuß durch die Straßen ging, trug man ihm ein Banner jener Art voraus, die die Römer Tufa und die Engländer Thuuf nennen\.
