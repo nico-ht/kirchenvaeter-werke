@@ -1,0 +1,23 @@
+# Auslegung zu Hiob, Buch 17 – Kapitel 49: Vom Heiligen Geist gestärkt, verkündet der einst furchtsame Petrus Christus trotz Verbot und Schlägen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-17#kapitel-d9244426-0695-4f8b-1043-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sehen wir aber nun, wie dieser Mann, der eben noch furchtsam war, nach dem Kommen des Geistes[^bible-35268804-43e3-4174-9744-29368ddfdb81] auftrat\. Lukas bezeugt, mit welcher Vollmacht er den Priestern und den führenden Männern zum Trotz den Herrn verkündigte\. Denn als es nach dem Wunder zu einem Verhör kam, versammelten sich die führenden Priester, die Ältesten und die Schriftgelehrten, um gegen die Apostel vorzugehen\. Sie stellten die Apostel in ihre Mitte und fragten sie, durch welche Kraft sie das Wunder vollbracht hätten[^bible-94ceec3a-fe80-464b-af6a-7acafe5e483c]\. Da sagte Petrus, vom Heiligen Geist erfüllt, zu ihnen: „Ihr führenden Männer des Volkes und ihr Ältesten, wenn wir heute wegen einer Wohltat an einem kranken Menschen darüber verhört werden, wodurch dieser Mann gesund geworden ist, dann sollt ihr alle und das ganze Volk Israel wissen: Im Namen Jesu Christi, des Nazareners, den ihr gekreuzigt und den Gott von den Toten auferweckt hat, in diesem Namen steht dieser Mann gesund vor euch[^bible-5ca4834d-25a3-48ff-8f77-dc4b003732c8]\.“ Darüber wuchs die Wut ihrer Verfolger, und die Priester und die führenden Männer verboten den Aposteln, Jesus zu verkünden[^bible-401fa306-407a-4812-97e9-6cd207c029c3]\. Wie sehr Petrus an Vollmacht gewonnen hatte, zeigt seine Antwort auf den Zorn der führenden Männer\. Denn unmittelbar darauf heißt es: „Petrus aber und die Apostel sagten: ‚Man muss Gott mehr gehorchen als den Menschen[^bible-a346d911-262b-4603-aa3a-b2ba3aa606c2]\.‘“ Doch weil die Anordnungen ihrer Gegner die Vollmacht der Verkündiger nicht brechen konnten, ging man zu Peitschenhieben über[^bible-c3e28ccf-4564-4d5f-9590-8c2a6291378c]\. Denn es heißt weiter: „Darauf schärften die führenden Priester ihnen nach der Auspeitschung ein, nicht im Namen Jesu zu reden, und ließen sie frei[^bible-c3e28ccf-4564-4d5f-9590-8c2a6291378c]\.“ Doch dass selbst die Peitschenhiebe die Kraft der Apostel nicht brechen konnten, zeigt der nächste Satz deutlich: „Sie aber gingen voll Freude aus der Ratsversammlung fort, weil sie für würdig befunden worden waren, um des Namens Jesu willen Schmach zu erleiden[^bible-b5f9b595-aa8c-4265-af5c-33ae8bd36ba6]\.“ Gleich darauf erfahren wir auch, was sie nach der Freude über die Peitschenhiebe[^bible-b5f9b595-aa8c-4265-af5c-33ae8bd36ba6] taten: „Tag für Tag aber hörten sie nicht auf, im Tempel und von Haus zu Haus zu lehren und Christus Jesus als frohe Botschaft zu verkünden[^bible-4d1fded1-f060-438c-a579-c357488a0308]\.“ Seht: Eben noch war er furchtsam, jetzt redet er in Sprachen[^bible-15045047-610b-4126-9c4e-94cc1f19b6e2], erstrahlt in Wundern, rügt freimütig den Unglauben der Priester und der führenden Männer und gibt den anderen ein Beispiel dafür, Jesus mit Vollmacht zu verkünden\. Unter Schlägen verbietet man ihm, in Jesu Namen zu reden[^bible-c3e28ccf-4564-4d5f-9590-8c2a6291378c], und doch lässt er sich nicht zum Schweigen bringen\. Er verachtet die Hiebe derer, die ihn schlagen, und hatte eben noch die Worte derer gefürchtet, die ihn befragten\. Als ihn die Sklavin befragte, war er vor ihrer Macht zurückgeschreckt[^bible-19798260-60f5-4d3d-9dcb-88f74d5a7550]; jetzt wird er geschlagen und zwingt doch die Macht der führenden Männer nieder\. Denn nun war er durch die Kraft des Heiligen Geistes gefestigt und trat mit der Ferse seiner Freiheit die Höhen dieser Welt nieder, sodass er tief unter sich sah, was sich gegen die Gnade des Schöpfers in die Höhe blähte\.
+
+## Bibelverweise
+
+[^bible-15045047-610b-4126-9c4e-94cc1f19b6e2]: Apg 2,4
+[^bible-19798260-60f5-4d3d-9dcb-88f74d5a7550]: Mt 26,69–Mt 26,70
+[^bible-35268804-43e3-4174-9744-29368ddfdb81]: Apg 2,1–Apg 2,4
+[^bible-401fa306-407a-4812-97e9-6cd207c029c3]: Apg 5,28
+[^bible-4d1fded1-f060-438c-a579-c357488a0308]: Apg 5,42
+[^bible-5ca4834d-25a3-48ff-8f77-dc4b003732c8]: Apg 4,8–Apg 4,10
+[^bible-94ceec3a-fe80-464b-af6a-7acafe5e483c]: Apg 4,5–Apg 4,7
+[^bible-a346d911-262b-4603-aa3a-b2ba3aa606c2]: Apg 5,29
+[^bible-b5f9b595-aa8c-4265-af5c-33ae8bd36ba6]: Apg 5,41
+[^bible-c3e28ccf-4564-4d5f-9590-8c2a6291378c]: Apg 5,40

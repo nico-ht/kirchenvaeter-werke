@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 17 – Kapitel 38: Wie Gott enthüllt der Prediger tiefe Geheimnisse nur so weit, wie seine Hörer sie fassen können
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-17#kapitel-bdccc03d-99de-46c7-1038-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn wenn das Herz der Hörer durch ein Übermaß an Worten Schaden nimmt, wird oft die Zunge der Lehrenden für ihre mangelnde Umsicht bestraft\. Darum steht geschrieben: „Wenn jemand eine Zisterne öffnet und gräbt, ohne sie abzudecken, und ein Rind oder ein Esel hineinstürzt, muss der Besitzer der Zisterne den Wert der Tiere erstatten[^bible-98d1323e-d676-4dca-ae05-a2e49547150d]\.“ Was heißt es denn, eine Zisterne zu öffnen[^bible-2831afaf-47e9-44c2-8723-7239e8d68062], wenn nicht, mit der Kraft des Verstandes in die Geheimnisse der Heiligen Schrift einzudringen? Und wer ist mit dem Rind und dem Esel[^bible-2831afaf-47e9-44c2-8723-7239e8d68062], also einem reinen und einem unreinen Tier, anderes gemeint als der Gläubige und der Ungläubige? Wer also eine Zisterne gräbt, soll sie abdecken, damit nicht ein Rind oder ein Esel hineinstürzt[^bible-2831afaf-47e9-44c2-8723-7239e8d68062]\. Das heißt: Wer im heiligen Wort bereits Tiefes versteht, soll den erhabenen Sinn vor denen, die ihn nicht fassen können, durch Schweigen verhüllen, damit er nicht einen im Glauben noch Unmündigen oder einen Ungläubigen, der zum Glauben hätte kommen können, innerlich zu Fall bringt und so zugrunde richtet\. Denn für die verendeten Tiere schuldet er Ersatz[^bible-0c5bf18a-1e48-44e6-9fe1-176ace8a2173]: Eine Verfehlung ist ihm nachgewiesen, für die er als Schuldiger Buße tun muss\. Die Zisterne muss also abgedeckt werden[^bible-2831afaf-47e9-44c2-8723-7239e8d68062]: Tiefes Wissen muss vor Menschen, die noch wenig fassen können, verhüllt bleiben, damit nicht gerade das, was das Herz der Lehrenden zum Höchsten erhebt, die Hörer in ihrer Schwachheit in die Tiefe stürzen lässt\. Zu Recht heißt es daher: „Der die Wasser in den Wolken bindet, damit sie nicht alle auf einmal nach unten hervorbrechen[^bible-9ca5ff64-48ec-4b91-ad4e-acaa086c04c4]\.“ Denn die Wasser würden alle auf einmal hervorbrechen[^bible-9ca5ff64-48ec-4b91-ad4e-acaa086c04c4], wenn das ganze Wissen des Redenden vor schwachen Hörern aus seinem Mund strömte, wenn sich die Predigt in ihrer ganzen Fülle auf einmal ergösse und er nichts für diejenigen zurückbehielte, die schon weiter sind\. Es ist ja nur recht, dass der Prediger darauf achtet, wie viel sein Hörer fassen kann, damit die Predigt selbst mit den Fortschritten des Hörers wächst\. Jeder Prediger soll es nämlich so halten, wie Gott es mit ihm hält: Er soll den Schwachen keineswegs alles vermitteln, was er selbst erfasst\. Denn solange er selbst durch sein sterbliches Fleisch schwach ist, erfasst auch er nicht alles, was droben ist\. Den Unkundigen soll er also nicht alles predigen, was er erkennt, denn auch er kann nicht ermessen, wie groß die himmlischen Geheimnisse sind\. Darum sagt der Apostel Paulus, nachdem er an den himmlischen Geheimnissen teilgehabt hat[^bible-d052a96e-418f-4aff-ba3b-0243e33bc150]: „Jetzt sehen wir im Spiegel, im Rätsel, dann aber von Angesicht zu Angesicht[^bible-6ba6f3cc-f94c-416b-93e3-5b635e3d54fc]\.“ Deshalb folgt hier unmittelbar:
+
+## Bibelverweise
+
+[^bible-0c5bf18a-1e48-44e6-9fe1-176ace8a2173]: Ex 21,34
+[^bible-2831afaf-47e9-44c2-8723-7239e8d68062]: Ex 21,33
+[^bible-6ba6f3cc-f94c-416b-93e3-5b635e3d54fc]: 1Kor 13,12
+[^bible-98d1323e-d676-4dca-ae05-a2e49547150d]: Ex 21,33–Ex 21,34
+[^bible-9ca5ff64-48ec-4b91-ad4e-acaa086c04c4]: Hi 26,8
+[^bible-d052a96e-418f-4aff-ba3b-0243e33bc150]: 2Kor 12,2–2Kor 12,4

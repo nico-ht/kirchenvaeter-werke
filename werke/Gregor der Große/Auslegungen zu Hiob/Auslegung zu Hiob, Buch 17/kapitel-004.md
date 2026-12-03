@@ -1,0 +1,17 @@
+# Auslegung zu Hiob, Buch 17 – Kapitel 4: Der Frevler vernachlässigt die ewige Seele und nährt das Fleisch, das aus sich keine guten Gedanken hervorbringt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-17#kapitel-608f4674-4b41-4a63-1016-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Denn er hat die Unfruchtbare genährt, die nicht gebiert, und der Witwe nichts Gutes getan[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]\.“
+
+Wer wird hier die Unfruchtbare[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe] genannt, wenn nicht das Fleisch? Da es nur nach dem Gegenwärtigen verlangt, kann es keine guten Gedanken gebären\. Wer aber wird die Witwe[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe] genannt, wenn nicht die Seele? Weil der Schöpfer sie mit sich verbinden wollte, kam er in das Brautgemach des leiblichen Mutterschoßes\. Das bezeugt der Psalmist mit den Worten: „Und er selbst ist wie ein Bräutigam, der aus seinem Brautgemach tritt[^bible-cf6f9ef8-6e2b-4bda-bd00-1bd6be6d55b2]\.“ Zu Recht heißt die Seele Witwe[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe], denn ihr Mann hat für sie den Tod erlitten und lebt nun, ihren Augen verborgen, im Innersten des Himmels, gleichsam an einem Ort in einem anderen Land\. Der Frevler also nährt die Unfruchtbare und versäumt es, der Witwe Gutes zu tun[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]\. Denn er dient den Begierden des Fleisches und missachtet sowohl die Sorge um die Seele als auch ihr Leben\. All sein Sinnen und Streben gilt der Frage, wie das Fleisch, das doch sterben muss, ohne jede Not weiterleben kann\. Die Sorge um das Leben der Seele verschmäht er dagegen, obwohl sie ohne Zweifel ewig lebt, sei es im Tod oder in der Seligkeit\. Zu Recht folgt aber auf „Er hat die Unfruchtbare genährt[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]“ sogleich der Zusatz „die nicht gebiert[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]“\. Aus der heiligen Geschichte kennen wir nämlich einige Frauen, die unfruchtbar waren und doch noch in hohem Alter Kinder zur Welt brachten\. Vom Fleisch aber heißt es nicht nur, dass es „unfruchtbar[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]“ ist, sondern auch, dass es „nicht gebiert[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]“: Selbst am Ende kann es aus seinem eigenen Sinnen heraus keine guten Gedanken gebären\. Denn seine eigene Kraft schwindet bereits, und doch hört es noch immer nicht auf, nach Vergänglichem zu verlangen\. Matt und ohne seine frühere Stärke wird es beinahe von eben der Welt verstoßen, die es liebt\. Und doch sucht es noch immer mit verbissenem Eifer, Zeitliches zu erlangen\. Es hat nicht mehr die Kraft, Verkehrtes zu tun, hört aber keineswegs auf, wenigstens an das Verkehrte zu denken, das es nicht tut\. Zu Recht heißt es also nicht nur, dass das Fleisch „unfruchtbar[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]“ ist, sondern auch, dass es „nicht gebiert[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]“\. Denn wie gesagt: Selbst wenn es schwach geworden ist, wird es aus seinem eigenen Sinnen heraus nicht mit der Frucht eines guten Gedankens schwanger\.
+
+## Bibelverweise
+
+[^bible-211de4fd-0b38-4ab0-a3d6-b15deaa59abe]: Hi 24,21
+[^bible-cf6f9ef8-6e2b-4bda-bd00-1bd6be6d55b2]: Ps 19,6
