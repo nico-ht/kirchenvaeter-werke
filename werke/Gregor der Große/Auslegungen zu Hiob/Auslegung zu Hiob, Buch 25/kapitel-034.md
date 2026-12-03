@@ -1,0 +1,23 @@
+# Auslegung zu Hiob, Buch 25 – Kapitel 34: Gott lässt wegen der Sünden des Volkes ungerechte Herrscher bis hin zum Antichrist herrschen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-25#kapitel-8218135a-76c4-438a-11b1-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Er lässt wegen der Sünden des Volkes einen Heuchler herrschen[^bible-74287f64-bb7b-447a-bb7f-5741b7be15e5]\.“
+
+Denn Judäa wollte den wahren König nicht über sich herrschen lassen\. Deshalb bekam es, wie es seinen Taten entsprach, einen Heuchler\. So sagt auch die Wahrheit selbst im Evangelium: „Ich bin im Namen meines Vaters gekommen, und ihr habt mich nicht angenommen\. Wenn ein anderer in seinem eigenen Namen kommt, werdet ihr ihn annehmen[^bible-cf853d70-99cb-4c6b-9111-5660fc3249a5]\.“ Und Paulus sagt: „Sie haben die Liebe zur Wahrheit, die sie zur Rettung führen sollte, nicht angenommen\. Darum wird Gott ihnen die Wirkmacht des Irrtums senden, damit sie der Lüge glauben[^bible-3d0d8332-fef0-413b-8f22-38e5ff452bcb]\.“ Mit dem Wort „Er lässt wegen der Sünden des Volkes einen Heuchler herrschen[^bible-74287f64-bb7b-447a-bb7f-5741b7be15e5]“ kann also der Antichrist selbst gemeint sein, das Haupt aller Heuchler\. Denn dieser Verführer täuscht dann Heiligkeit vor, um zum Unrecht zu verleiten\. Doch dass er herrscht, wird wegen der Sünden des Volkes zugelassen[^bible-74287f64-bb7b-447a-bb7f-5741b7be15e5]\. Denn es ist im Voraus bestimmt, dass dann gerade die seiner Herrschaft unterstehen, von denen schon vor aller Zeit bekannt ist, dass sie seine Herrschaft verdienen\. Durch ihre späteren Sünden ziehen sie es auf sich, dass sie ihm durch Urteile unterstellt werden, die diesen Sünden vorausgehen\. Wenn also der Antichrist dann über die Gottlosen herrscht, liegt das nicht an der Ungerechtigkeit dessen, der das Urteil fällt, sondern an der Schuld dessen, den es trifft\. Freilich haben viele seine Herrschaft nicht gesehen und dienen ihr doch, weil ihre Sünden sie daran binden\. Denn auch wenn sie ihn nicht als ihren Herrscher vor Augen haben, verehren sie ihn ohne Zweifel durch ihr verkehrtes Leben\. Sind nicht diejenigen seine Glieder, die sich den Anschein der Heiligkeit geben, um als etwas zu gelten, was sie nicht sind? Denn er treibt die Heuchelei auf die Spitze: Obwohl er ein verdammter Mensch und ein böser Geist ist, lügt er, er sei Gott[^bible-7aff7c48-cc46-4e6f-a78c-3a314e7ca4b3]\. Schon jetzt aber gehen ohne Zweifel aus seinem Leib diejenigen hervor, die ihr Unrecht unter dem Deckmantel einer heiligen Würde verbergen, um durch ihr Bekenntnis als das zu erscheinen, was sie in ihrem Tun nicht sein wollen\. Es steht ja geschrieben: „Jeder, der Sünde tut, ist ein Sklave der Sünde[^bible-a283a520-d83f-4ae8-af1a-aa5e827bec9f]\.“ Je freier sie also jetzt das Verkehrte tun, das sie tun wollen, desto fester sind sie an seinen Dienst gebunden\. Doch wer einen solchen Herrscher ertragen muss, soll nicht den anklagen, unter dem er leidet\. Denn er hat es selbst verdient, der Gewalt eines verkehrten Herrschers unterworfen zu sein\. Also soll er eher seinem eigenen Tun die Schuld geben als dem, der ihn ungerecht regiert\. Es steht nämlich geschrieben: „Ich werde dir in meinem Zorn Könige geben[^bible-df34d614-ed2f-4f82-a159-c3b09cc58e40]\.“ Warum also sehen wir auf die herab, die über uns stehen, wenn uns ihre Herrschaft doch aus dem Zorn des Herrn zufällt[^bible-df34d614-ed2f-4f82-a159-c3b09cc58e40]? Wenn Gott uns also in seinem Zorn die Herrscher gibt[^bible-df34d614-ed2f-4f82-a159-c3b09cc58e40], die wir verdienen, können wir an ihrem Tun ablesen, wie wir uns selbst einzuschätzen haben\. Allerdings sind oft auch die Erwählten den Verworfenen unterworfen\. So musste auch David Saul lange ertragen[^bible-e8bd7ce7-1f73-461f-9581-0be6ce826d45]; doch Davids späterer Ehebruch[^bible-0aa912e1-fa47-474e-8c55-a6ff2b3c98f0] zeigt, dass er es damals verdient hatte, von dem, der über ihm stand, so hart bedrängt zu werden\.
+
+## Bibelverweise
+
+[^bible-0aa912e1-fa47-474e-8c55-a6ff2b3c98f0]: 2Sam 11,4
+[^bible-3d0d8332-fef0-413b-8f22-38e5ff452bcb]: 2Thess 2,10–2Thess 2,11
+[^bible-74287f64-bb7b-447a-bb7f-5741b7be15e5]: Hi 34,30
+[^bible-7aff7c48-cc46-4e6f-a78c-3a314e7ca4b3]: 2Thess 2,4
+[^bible-a283a520-d83f-4ae8-af1a-aa5e827bec9f]: Joh 8,34
+[^bible-cf853d70-99cb-4c6b-9111-5660fc3249a5]: Joh 5,43
+[^bible-df34d614-ed2f-4f82-a159-c3b09cc58e40]: Hos 13,11
+[^bible-e8bd7ce7-1f73-461f-9581-0be6ce826d45]: 1Sam 18,11

@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 25 – Kapitel 31: Der Hochmut der Mächtigen lässt den Schrei der Armen zu Gott dringen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-25#kapitel-479957e0-c8b1-4651-11ae-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„So bewirkten sie, dass der Schrei des Bedürftigen zu ihm drang und er die Stimme der Armen hörte[^bible-a716478a-ce89-4597-85a4-154efa17761e]\.“
+
+Denn wenn die einen sich überheben, schreien diejenigen zu Gott, die von diesen Hochmütigen unterdrückt werden\. Oder aber es heißt, sie hätten den Schrei der Armen zu Gott dringen lassen[^bible-a716478a-ce89-4597-85a4-154efa17761e], weil bei ihrem Sturz die Armen, das heißt die im Geist Demütigen[^bible-6034282a-c4e0-4ffd-92da-c089f0b30459], an ihre Stelle treten\. Weil das durch ihren Sturz geschah, wird ihnen selbst zugeschrieben, es getan zu haben\. So sagen wir auch, ein Heerlager kämpfe, weil von dort aus gekämpft wird\. Man kann aber auch alles zuvor Gesagte auf die Leiter der Kirche beziehen, die ihren Eifer für die Verkündigung aufgegeben haben und sich unter dem Vorwand ihres Leitungsamtes in irdische Geschäfte verstricken\. Dann heißt es mit Recht weiter: „So bewirkten sie, dass der Schrei des Bedürftigen zu ihm drang und er die Stimme der Armen hörte[^bible-a716478a-ce89-4597-85a4-154efa17761e]\.“ Denn während sie sich von weltlichen Sorgen in Anspruch nehmen lassen und ihren Dienst der Verkündigung aufgeben, treiben sie die ihnen anvertraute Herde dazu, in laute Klagen auszubrechen\. So murrt jeder, der ihnen untersteht, gleichsam mit Recht über das Leben des falschen Hirten: Warum hat einer die Stellung eines Lehrers inne, der dessen Aufgabe nicht erfüllt? Vielleicht ist es aber treffender, die Bilder so zu verstehen: Darin, dass sich die Mächtigen aufblähen, zeigt sich der Hochmut der Juden, und im Schrei der Armen[^bible-a716478a-ce89-4597-85a4-154efa17761e] das Verlangen der Heidenvölker\. So steht, wie die Wahrheit bezeugt, der Reiche, der prächtig tafelt[^bible-72f78b26-b10f-4ff1-8564-1dfd8e6da341], für das jüdische Volk\. Es nimmt die Fülle des Gesetzes nicht in Anspruch, weil es ihrer zum Heil bedarf, sondern um in seinem Hochmut damit zu prunken\. Es nährt sich nicht, wie es sich gehört, von den Worten der Gebote, sondern stellt sich mit ihnen prahlerisch zur Schau\. In Lazarus mit seinen Wunden[^bible-650ac693-60f4-42e2-84f9-4aae39c14705], dessen Name „der, dem geholfen wurde“ bedeutet, zeigt sich dagegen das Bild des Heidenvolkes\. Gottes Hilfe richtet es umso mehr auf, je weniger es auf das vertraut, was es aus eigener Kraft vermag\. Lazarus wird als arm und voller Wunden[^bible-650ac693-60f4-42e2-84f9-4aae39c14705] beschrieben, weil die Heiden demütigen Herzens ihre Sünden offen bekannt haben\. Denn wie bei einer Wunde das Gift aus dem Inneren an die Haut gezogen wird, so brechen beim Bekenntnis der Sünde, wenn Verborgenes öffentlich gemacht wird, gleichsam schlechte Säfte aus dem Innersten des Leibes hervor\. Während jene also sündigen, wird der Schrei der Armen gehört[^bible-a716478a-ce89-4597-85a4-154efa17761e]\. Denn als sich die Juden in ihrem Hochmut gegen Gott erhoben, drangen die Bitten der Heiden zu Gott\. Darum erschauert er sogleich vor eben diesen unermesslichen und tiefen Gerichten\. Es liegt ihm nicht daran, sie mit der Vernunft zu ergründen, sondern sie voll Staunen zu verehren, und so sagt er:
+
+## Bibelverweise
+
+[^bible-6034282a-c4e0-4ffd-92da-c089f0b30459]: Mt 5,3
+[^bible-650ac693-60f4-42e2-84f9-4aae39c14705]: Lk 16,20
+[^bible-72f78b26-b10f-4ff1-8564-1dfd8e6da341]: Lk 16,19
+[^bible-a716478a-ce89-4597-85a4-154efa17761e]: Hi 34,28

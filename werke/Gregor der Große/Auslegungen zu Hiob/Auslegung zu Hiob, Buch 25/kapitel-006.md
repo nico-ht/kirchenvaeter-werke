@@ -1,0 +1,18 @@
+# Auslegung zu Hiob, Buch 25 – Kapitel 6: Das plötzliche Gericht zeigt dem Ungerechten, dass Gott auch seine lange ungestraften Taten gesehen hat
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-25#kapitel-e36192a5-74be-49a8-1195-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Denn seine Augen sind auf die Wege der Menschen gerichtet, und er achtet auf alle ihre Schritte\.[^bible-fd912186-9e41-40b7-a3a6-49565d6b0dda]“
+
+Denn solange dieser Gewalttäter ungestraft alles Böse verübte, was er nur konnte, glaubte man, Gott achte überhaupt nicht darauf\. Weil Gott die gerechte Verurteilung des Ungerechten aufschob, meinte man, er sehe dessen Taten nicht, und hielt seine große Geduld für eine Art Nachlässigkeit\. Sooft der Ungerechte ungestraft sündigte, glaubte auch er selbst, Gott sehe ihn in seinen Sünden nicht\. Darum wird ihm durch einen Weisen gesagt: „Sag nicht: ‚Ich habe gesündigt, und was ist mir Schlimmes widerfahren?‘[^bible-491d647a-f9f3-4cd6-8396-8a89109627ff]“ Er will sein böses Tun nicht ändern, für das er keine angemessene Strafe erlitten hat\. Je gütiger Gott auf ihn wartete, desto mehr ließ er sich in seiner Bosheit zur Sünde treiben\. Er verachtet die Langmut des Himmels und nimmt gerade das, was ihn hätte bewegen sollen, sein schuldhaftes Tun zu ändern, zum Anlass, noch mehr Schuld auf sich zu laden\. So heißt es bei demselben Hiob: „Gott gab ihm Gelegenheit zur Umkehr, und er missbraucht sie in seinem Hochmut\.[^bible-7138a3fe-2f43-4350-989f-ce3c2b49d91d]“ Oft meint er sogar, dass Gott gerade das, was er tut, nicht missfällt, weil ihn die verdiente Strafe nicht auf der Stelle trifft\. Nun soll er nur hingehen und sich in seiner Vermessenheit zu jeder erdenklichen Lästerung versteigen\! Er soll seinen Lüsten in aller Bosheit nachgeben, fremdes Gut an sich reißen, sich an der Unterdrückung Unschuldiger sättigen und, weil ihn der Schlag noch nicht trifft, meinen, der Herr sehe seine Wege nicht oder billige sie gar, was noch schlimmer ist\! Der Schlag wird kommen, gewiss wird er kommen, plötzlich und für alle Ewigkeit\. Dann wird er erkennen, dass Gott alles sieht, wenn er an seinem unvermuteten Ende erfährt, dass er zur Vergeltung für alles verurteilt wird\. Dann wird er in seiner Strafe die Augen öffnen, die er in seiner Schuld lange verschlossen hielt\. Dann wird er erkennen, dass der wahre Richter auf alles geachtet hat, wenn er die verdiente Strafe für seine bösen Taten zu spüren bekommt und ihr nicht mehr entgehen kann\. Dass der Ungerechte, auf den Gott lange gewartet hatte, plötzlich hinweggenommen wurde, hat also seinen Grund darin: Die Augen des Herrn sind auf die Wege der Menschen gerichtet, und er achtet auf alle ihre Schritte[^bible-fd912186-9e41-40b7-a3a6-49565d6b0dda]\. Als wollte er sagen: „Was er lange geduldig mit ansieht, lässt er nicht für immer ungestraft\.“ Denn seht: Er hat den Gewalttäter plötzlich fortgerissen und seinem bösen Tun, das er ertragen hatte, während er auf ihn wartete, durch sein Strafgericht ein Ende gesetzt\. Niemand soll also meinen, Gott sehe nicht, was die Menschen tun, wenn er zusieht, wie ein Ungerechter ungehindert seine Untaten häuft\. Denn wer lange ertragen wird, wird plötzlich hinweggenommen\.
+
+## Bibelverweise
+
+[^bible-491d647a-f9f3-4cd6-8396-8a89109627ff]: Sir 5,4
+[^bible-7138a3fe-2f43-4350-989f-ce3c2b49d91d]: Hi 24,23
+[^bible-fd912186-9e41-40b7-a3a6-49565d6b0dda]: Hi 34,21
