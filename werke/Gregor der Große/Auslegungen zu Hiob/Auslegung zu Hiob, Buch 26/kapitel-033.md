@@ -1,0 +1,18 @@
+# Auslegung zu Hiob, Buch 26 – Kapitel 33: Warum Gott Bitten oft gerade dadurch erhört, dass er die Hilfe aufschiebt und die Bittenden innerlich stärkt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-26#kapitel-9ae0121c-105b-4d5e-11d9-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Denn Gott wird nicht vergeblich hören, und der Allmächtige wird die Sache jedes Einzelnen prüfen[^bible-ccf86a8b-372f-4e19-acc4-14d700806c8b]\.“
+
+Hier ist zu beachten, dass zweierlei gesagt wird: Gott hört nicht vergeblich, wenn einer ruft, und sieht doch, was dieser erleidet[^bible-ccf86a8b-372f-4e19-acc4-14d700806c8b]\. Er tut, als erhörte er die Rufe nicht, und weiß doch, was jeder Einzelne erträgt\. Wer also erst später Gehör findet, soll nicht meinen, dass Gott sich nicht um ihn kümmert\. Denn oft werden unsere Wünsche gerade deshalb erhört, weil sie sich nicht sofort erfüllen\. Was sich nach unserer Bitte rasch erfüllen soll, gedeiht gerade durch den Aufschub besser\. Oft gelangt unser Rufen gerade durch den Aufschub ans Ziel\. Und wenn unsere Bitte an der Oberfläche unbeachtet bleibt, erfüllen sich unsere Wünsche tiefer unten, an der Wurzel unserer Gedanken\. So werden auch die Saatkörner unter dem Druck des Frosts fester: Je später sie aus dem Boden hervorkommen, desto zahlreicher sprießen sie empor und tragen Frucht\. Der Aufschub lässt also unsere Wünsche länger währen, damit sie wachsen\. Sie wachsen, damit sie stark werden für das, was sie empfangen sollen\. Im Kampf werden sie geübt, damit sie bei der Vergeltung mit umso reicherem Lohn überschüttet werden\. Die Mühe des Kampfes zieht sich hin, damit die Siegeskrone größer wird\. Wenn der Herr die Seinen also nicht sofort erhört, zieht er sie gerade dadurch an sich, dass er sie von sich zu stoßen scheint\. Denn er ist der Arzt unseres Inneren\. Er schneidet aus uns heraus, was von den Sünden befallen ist, denn er duldet nicht, dass der Befall uns bis ins Mark durchdringt\. Mit dem Eisen der Bedrängnis schneidet er das Gift der Fäulnis weg\. Gerade indem er vorgibt, die Rufe des Kranken nicht zu hören, sorgt er dafür, dass die Krankheit ein Ende nimmt\. Darum sagt der Prophet: „Mein Gott, bei Tag werde ich rufen, und du wirst mich nicht erhören; auch bei Nacht, und es wird mir nicht zur Torheit[^bible-9bc9b1a7-b527-462f-9eb4-90f3ca94774c]\.“ Als wollte er sagen: „Es macht mich keineswegs zum Toren, dass ich Tag und Nacht rufe und du mich die ganze Zeit nicht erhörst[^bible-9bc9b1a7-b527-462f-9eb4-90f3ca94774c]\. Denn gerade indem du mich in der zeitlichen Bedrängnis scheinbar im Stich lässt, erziehst du mich umso mehr zur ewigen Weisheit\.“ Darum sagt er auch: „Ein Helfer zur rechten Zeit, in der Bedrängnis[^bible-3ea7e5a4-13c6-4dde-a018-e575dba7da76]\.“ Bevor er die „Bedrängnis“ nennt, spricht er von der „rechten Zeit“\. Denn oft setzt uns die Bedrängnis schwer zu, und doch ist es noch nicht an der Zeit, dass uns geholfen und damit unser Wunsch nach Rettung erfüllt wird\. Darum heißt es: „Denn Gott wird nicht vergeblich hören, und der Allmächtige wird die Sache jedes Einzelnen prüfen[^bible-ccf86a8b-372f-4e19-acc4-14d700806c8b]\.“ Doch weil es immer wieder Menschen gibt, die schon daran zerbrechen, dass die Hilfe auf sich warten lässt, heißt es treffend weiter:
+
+## Bibelverweise
+
+[^bible-3ea7e5a4-13c6-4dde-a018-e575dba7da76]: Ps 9,10
+[^bible-9bc9b1a7-b527-462f-9eb4-90f3ca94774c]: Ps 22,3
+[^bible-ccf86a8b-372f-4e19-acc4-14d700806c8b]: Hi 35,13

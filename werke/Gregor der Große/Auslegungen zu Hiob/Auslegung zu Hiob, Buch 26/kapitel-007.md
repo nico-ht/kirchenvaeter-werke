@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 26 – Kapitel 7: Heilige Lehrer tadeln aus Liebe selbst erste Anzeichen der Sünde, um drohendes Unheil abzuwenden
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-26#kapitel-efba2c1a-5667-4145-11bf-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Man beachte also: Zuerst sieht man ein Loch in der Wand, dann eine Tür, und erst danach wird der verborgene Gräuel gezeigt\. Denn bei jeder Sünde zeigen sich zuerst äußere Anzeichen, dann wird die Tür des offenen Unrechts sichtbar, und erst danach kommt alles Böse ans Licht, das sich im Innern verbirgt\. Deshalb pflegen auch die heiligen Lehrer Kleinigkeiten mit großem Ernst zu prüfen, um von dem, was ganz außen liegt, zu dem Größeren vorzudringen, das sich im Verborgenen hält\. Sie sprechen scharfe Worte des Tadels, um die Dornen todbringender Gedanken mit der Wurzel auszureißen\. Wenn sie dabei wüten, dann aus Liebe; sie blähen sich nicht aus Überheblichkeit auf\. Denn sie sind bereit, für eben die zu sterben, denen sie so wütend zusetzen, als sollte es sie das Leben kosten\. In ihren Gedanken bewahren sie, was sie lieben; nach außen nehmen sie die Züge dessen an, was sie bekämpfen\. Das Gute bringen sie den Menschen nahe, indem sie es verkünden; das Unheil aber kündigen sie an, um es abzuwenden, statt es wie Elihu herbeizuwünschen und darum zu bitten\. Wenn sie die ihnen Anvertrauten zurechtweisen, eifern sie bisweilen so sehr, als kennten sie keine Ruhe; doch in ihrer Liebe sind sie so ruhig, als würde kein Eifer in ihnen brennen\. Denn sie fürchten sehr, dass sie, wenn sie aufhören, die Bösen zurechtzuweisen, selbst für deren Verdammung bestraft werden\. Wenn der Eifer sie zu heftigen Vorwürfen treibt, sprechen sie solche Worte zwar nur widerwillig aus, doch gerade diese Worte legen den Grund für ihre Verteidigung vor dem strengen Richter\.

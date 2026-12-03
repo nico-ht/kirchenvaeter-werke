@@ -1,0 +1,16 @@
+# Auslegung zu Hiob, Buch 26 – Kapitel 34: Wenn Gottes Hilfe ausbleibt, geben ehrliche Selbstprüfung und die Erinnerung an seine Wohltaten neue Hoffnung
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-26#kapitel-c9ae28d8-6493-452d-11da-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Auch wenn du sagst: ‚Er achtet nicht darauf‘, halte vor ihm Gericht über dich selbst und warte auf ihn[^bible-ebd9ea05-4cb6-4fd4-88ee-64a8514581c9]\.“
+
+Vielleicht wird die Hoffnung, die wir im Herzen trugen, schwächer, wenn unser Rufen scheinbar unbeachtet bleibt\. Weil es so lange dauert, bis wir Hilfe von oben erlangen, meinen wir, sie werde ganz ausbleiben\. Fast schon klagen wir, Gott achte nicht auf das, was wir erdulden, ohne dass es gesühnt wird\. Doch wenn uns dieser Sturm der Verzweiflung aufwühlt, gelangt der erschütterte Geist schneller in den Hafen der Hoffnung, wenn er seine Sache mit dem Herrn sorgfältig abwägt, wenn er sich dessen Wohltaten in Erinnerung ruft, wenn er das Böse, mit dem er ihm seine Wohltaten vergolten hat, vor sich selbst nicht mit spitzfindigen Ausflüchten entschuldigt und wenn er bedenkt, was er bei ihm von Rechts wegen verdient und was er aus seiner Milde empfangen hat\. Er findet dorthin, wenn er sein Leben mit wachem Sinn prüft, wenn er vor Gottes Augen alles prüft, was er tut, und sich dabei nicht vor sich selbst verbirgt, wenn er sich daran erinnert, dass er, der zuvor nicht war, geschaffen wurde, und wenn er erkennt, dass er, der in der Finsternis lag, erleuchtet und aufgerichtet wurde\. Wenn er all das in seinem Inneren zusammenträgt und auf das Gute schaut, das er empfangen hat, klagt er nicht über das Leid, das er erduldet\. Er zerbricht auch nicht an der Verzweiflung, denn der Trost so großer Gaben stärkt ihn: Indem er sich die früheren Wohltaten wieder vor Augen führt, schöpft er neue Hoffnung für das, was noch kommt\. Darum heißt es: „Auch wenn du sagst: ‚Er achtet nicht darauf‘, halte vor ihm Gericht über dich selbst und warte auf ihn[^bible-ebd9ea05-4cb6-4fd4-88ee-64a8514581c9]\.“ Als wollte er sagen: „Wenn du meinst, Gott achte nicht darauf[^bible-ebd9ea05-4cb6-4fd4-88ee-64a8514581c9], weil er sich erst spät erbarmt, kehre in dein Innerstes ein und nimm dort vor seinen Augen deine eigene Sache vor Gericht\. Unterscheide, was du selbst durch deine Lebensführung beigetragen hast und was du aus Barmherzigkeit empfangen hast\. Dann findest du wieder zu zuversichtlicher Hoffnung, wenn du dich angesichts der Gaben solcher Güte schämst\. So kannst du mitten im Leid voll Vertrauen auf den warten, der dir, wie du dich erinnerst, selbst nach deinen Verfehlungen gnädig war\.“ Denn auch wenn keine Wohltaten vorausgegangen wären, hätte man auf Hilfe von oben hoffen müssen\. Und eines muss man wissen: Gott hat den Menschen in seiner Güte geschaffen und tut ihm nicht das Unrecht, ihn zu verstoßen\.
+
+## Bibelverweise
+
+[^bible-ebd9ea05-4cb6-4fd4-88ee-64a8514581c9]: Hi 35,14
