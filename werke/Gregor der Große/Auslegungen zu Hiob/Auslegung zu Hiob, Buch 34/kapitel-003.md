@@ -1,0 +1,16 @@
+# Auslegung zu Hiob, Buch 34 – Kapitel 3: Gottes Gnade führt die Erwählten oft zu ihm zurück, indem sie ihre verkehrten Wünsche unerfüllt lässt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-34#kapitel-6a9c6de5-1911-41a6-13b9-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn wenn die Erwählten einmal schwach werden und unerlaubten Begierden verfallen, hält die Hand der göttlichen Gnade sie oft gerade dadurch zurück, dass nichts von dem Wirklichkeit wird, was ihr elender Wille begehrt\. Stellt sich ihren Wünschen ein mächtiges Hindernis entgegen, so bringt sie oft gerade die Unmöglichkeit, diese Wünsche zu erfüllen, wieder auf den rechten Weg\. In der wunderbaren Ordnung der inneren Lenkung wandelt sich so durch die Umkehr ihr böser Wille, während ihre Schwäche es ihnen verwehrt, ihn in die Tat umzusetzen\. Darum spricht der Herr durch den Propheten von Judäa, das schwach wird und auf verkehrten Wegen geht und hier als Bild jeder einzelnen Seele erscheint: „Sieh, ich werde deinen Weg mit Dornen versperren und eine Mauer darum ziehen\. Sie wird ihre Pfade nicht finden\. Sie wird ihren Liebhabern nachlaufen und sie nicht einholen\. Sie wird sie suchen, und wenn sie sie nicht findet, wird sie sagen:[^bible-f85924ab-e2e6-40cf-8101-4d7b0fd5a7be] ‚Ich will gehen und zu meinem früheren Mann zurückkehren, denn damals ging es mir besser als jetzt\.[^bible-12c37e8e-e515-4a56-b9a6-4b52bd0b0b93]‘“ Die Wege der Erwählten werden nämlich mit Dornen versperrt[^bible-f4e5eeee-ccbe-4bc8-9f0d-75ae46dcdcae], wenn sie an dem, was sie in diesem Leben begehren, den Schmerz der Stiche spüren\. Wo ihre Wünsche sich nur schwer verwirklichen lassen, steht ihnen gleichsam eine Mauer im Weg[^bible-f4e5eeee-ccbe-4bc8-9f0d-75ae46dcdcae]\. Eben diese Seelen suchen ihre Liebhaber und finden sie nicht[^bible-12c37e8e-e515-4a56-b9a6-4b52bd0b0b93]: Sie folgen den bösen Geistern, erlangen aber keineswegs die Genüsse dieser Welt, nach denen sie verlangen\. Mit Recht heißt es weiter, dass die Seele gerade wegen dieser Schwierigkeit sogleich sagt: „Ich will gehen und zu meinem früheren Mann zurückkehren, denn damals ging es mir besser als jetzt\.[^bible-12c37e8e-e515-4a56-b9a6-4b52bd0b0b93]“ Der frühere Mann[^bible-12c37e8e-e515-4a56-b9a6-4b52bd0b0b93] ist nämlich der Herr, der die keusche Seele durch die Liebe des Heiligen Geistes mit sich verbunden hat\. Nach ihm sehnt sich das Herz eines jeden Menschen, wenn es in den Freuden, die es in diesem Leben begehrt, auf vielerlei Bitterkeit stößt, gleichsam auf Dornen[^bible-f4e5eeee-ccbe-4bc8-9f0d-75ae46dcdcae]\. Denn sobald die Widrigkeiten der Welt, die der Seele lieb ist, an ihr zu nagen beginnen, erkennt sie deutlicher, wie viel besser es ihr bei ihrem früheren Mann ging[^bible-12c37e8e-e515-4a56-b9a6-4b52bd0b0b93]\.
+
+## Bibelverweise
+
+[^bible-12c37e8e-e515-4a56-b9a6-4b52bd0b0b93]: Hos 2,7
+[^bible-f4e5eeee-ccbe-4bc8-9f0d-75ae46dcdcae]: Hos 2,6
+[^bible-f85924ab-e2e6-40cf-8101-4d7b0fd5a7be]: Hos 2,6–Hos 2,7

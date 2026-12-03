@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 34 – Kapitel 43: Die Verworfenen übersehen vor lauter Stolz ihre Schuld, die Erwählten bewahren ihre Tugenden im Blick auf kleine Fehler
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-34#kapitel-4325f578-a43a-4b35-13e1-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch die Verworfenen verschmähen es, diese Art der Demut kennenzulernen oder an ihr festzuhalten, denn sie sind Glieder dieses Leviathan\. Selbst wenn sie sich bisweilen nach außen hin demütig zeigen, versäumen sie es doch, die Kraft der Demut in ihrem Inneren zu bewahren\. Oft geht es ihnen so: Tun sie einmal etwas Gutes, und sei es noch so gering, wenden sie ihren inneren Blick sogleich von allem Bösen ab, das sie getan haben\. Wie gering dieses Gute auch sein mag, fortan gilt ihm ihre ganze Aufmerksamkeit, und sie halten sich deshalb schon beinahe für Heilige\. Alles Böse, das sie begangen haben, vergessen sie; im Gedächtnis bleibt ihnen nur dieses eine Gute, das sie vielleicht nicht einmal vollkommen zu vollbringen vermochten\. Bei den Erwählten geschieht gewöhnlich das Gegenteil: Obwohl sie reich sind an der Gnade vieler Tugenden, setzt ihnen ein einziger, noch so kleiner Fehler bis zur Erschöpfung zu\. So erkennen sie, wo sie schwach sind, und überheben sich nicht wegen der Tugenden, in denen sie stark sind\. Weil sie vor ihrer Schwäche zittern, bewahren sie auch das, worin sie stark sind, mit umso größerer Demut\. So erkennen die Verworfenen oft nicht, in wie viel schweres Übel sie versunken sind, weil sie unbedacht auf das eine, noch so geringe Gute schauen, das sie getan haben\. Bei den Erwählten dagegen kommt es oft durch wunderbare Fügung gerade deshalb dahin, dass sie die großen Güter, zu denen sie gelangt sind, nicht verlieren: Sie zittern davor, sich selbst gegenüber dem geringsten Übel in sich als schwach zu erweisen\.

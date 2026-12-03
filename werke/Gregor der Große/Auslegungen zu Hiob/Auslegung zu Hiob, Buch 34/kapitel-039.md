@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 34 – Kapitel 39: Weil Leviatan aus Hochmut Gott nicht fürchten wollte, geriet er durch die ersehnte Freiheit in Fesseln
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-34#kapitel-2e7bb5e3-da29-45dd-13dd-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Er ist so geschaffen, dass er niemanden fürchtet[^bible-9b605f1e-02cd-42bd-af0a-149f2a04ff6f]\.“
+
+Seiner Natur nach war er freilich so geschaffen, dass er seinen Schöpfer hätte fürchten sollen: in reiner Furcht[^bible-dab5fcdb-a341-4173-b2ca-558ef5a5edfc], einer nüchternen und unbesorgten Furcht\. Es ist nicht die Furcht, die von der Liebe ausgetrieben wird[^bible-1c2ded4d-7341-4025-a8ed-3d06903abcb6], sondern die Furcht, die für immer bleibt[^bible-dab5fcdb-a341-4173-b2ca-558ef5a5edfc], also die Furcht, die die Liebe hervorbringt\. Denn eine Frau, die ihren Mann liebt, fürchtet ihn anders als eine Sklavin, die sich etwas hat zuschulden kommen lassen, ihren Herrn fürchtet\. So war er also geschaffen, dass er seinen Schöpfer in freudiger Furcht liebend fürchten und fürchtend lieben sollte\. Doch durch seine eigene Verkehrtheit ist er so geworden, dass er niemanden fürchtet[^bible-9b605f1e-02cd-42bd-af0a-149f2a04ff6f]\. Denn er verschmähte es, dem untertan zu sein, der ihn geschaffen hatte\. Gott steht ja so über allem, dass er selbst niemandem untersteht\. Dieser Leviatan aber blickt auf den Gipfel von Gottes Hoheit und strebt nach dem Recht einer verkehrten Freiheit: Er will über den anderen stehen und niemandem unterstehen\. Er sagt: „Ich werde über die Höhen der Wolken hinaufsteigen und dem Höchsten gleich sein[^bible-774ed9ed-b697-4f4e-a3a4-e63b16547bb9]\.“ In seinem Hochmut begehrte er, ihm an Hoheit gleich zu sein[^bible-774ed9ed-b697-4f4e-a3a4-e63b16547bb9], und eben dadurch verlor er die Ähnlichkeit mit ihm\. Gottes Liebe hätte er nachahmen sollen\. Stattdessen strebte er, der Gott unterstand, nach dessen Hoheit und verlor in seiner Überheblichkeit, was er hätte nachahmen können\. Erhaben wäre er, hätte er sich an den halten wollen, der wahrhaft erhaben ist\. Erhaben wäre er, hätte er sich damit begnügt, an der wahren Hoheit teilzuhaben\. Doch weil er hochmütig nach einer Hoheit allein für sich strebte, verlor er zu Recht die Hoheit, an der er teilhatte\. Denn er wandte sich von dem Ursprung ab, an dem er hätte festhalten sollen, und wollte gewissermaßen sein eigener Ursprung sein\. Er verließ den, der ihm wirklich hätte genügen können, und meinte, sich selbst genügen zu können\. Je höher er sich gegen die Herrlichkeit seines Schöpfers erhob, desto tiefer fiel er unter sich selbst\. Denn die freie Knechtschaft hatte ihn erhoben, die gefangene Freiheit stürzte ihn hinab\. In dieser Freiheit ist er nun ohne Zügel, sodass er niemanden fürchtet[^bible-9b605f1e-02cd-42bd-af0a-149f2a04ff6f]; doch gerade diese Zügellosigkeit hält ihn in engen Fesseln\. Denn das Urteil von oben ordnet alles auf wunderbare Weise: Die Freiheit, nach der er strebte, hat ihn gebunden\. Jetzt kennt er nämlich überhaupt keine Furcht[^bible-9b605f1e-02cd-42bd-af0a-149f2a04ff6f] und ist doch allen Strafen unterworfen\. Dabei hätte er selbst über den Elementen stehen können, wenn er den einen hätte fürchten wollen, den er fürchten sollte\. Einen Einzigen würde er gewiss fürchten und dabei alles besitzen; jetzt fürchtet er keinen Einzigen[^bible-9b605f1e-02cd-42bd-af0a-149f2a04ff6f] und erleidet alles\.
+
+## Bibelverweise
+
+[^bible-1c2ded4d-7341-4025-a8ed-3d06903abcb6]: 1Joh 4,18
+[^bible-774ed9ed-b697-4f4e-a3a4-e63b16547bb9]: Jes 14,14
+[^bible-9b605f1e-02cd-42bd-af0a-149f2a04ff6f]: Hi 41,25
+[^bible-dab5fcdb-a341-4173-b2ca-558ef5a5edfc]: Ps 18,10
