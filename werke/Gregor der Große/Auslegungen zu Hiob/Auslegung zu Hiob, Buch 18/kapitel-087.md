@@ -1,0 +1,30 @@
+# Auslegung zu Hiob, Buch 18 – Kapitel 87: Die Väter sahen Gott in geschaffenen Bildern, doch im sterblichen Leben bleibt sein Wesen der Schau verborgen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-18#kapitel-1102e093-abcd-4de4-d1af-08df46eae4b9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Woher also kommt die Weisheit, und wo ist der Ort der Einsicht[^bible-80c011ae-0be3-4808-8a3e-8f5791ca10b3]? Sie ist vor den Augen aller Lebenden verborgen[^bible-c7e8283f-ab03-49b2-b39c-47c506661b82]\.“
+
+Dass der heilige Mann fragt, woher die Weisheit kommt[^bible-80c011ae-0be3-4808-8a3e-8f5791ca10b3], verdient besondere Beachtung\. Sie kommt nämlich von dem, aus dem sie hervorgegangen ist\. Weil sie aber aus dem unsichtbaren Vater geboren wird, der ebenso ewig ist wie sie, bleibt ihr Weg verborgen\. Darum heißt es auch beim Propheten: „Wer wird von seiner Geburt erzählen[^bible-7f73e22b-e107-4485-8a2a-5397b78f84e6]?“ Der Ort der Einsicht[^bible-80c011ae-0be3-4808-8a3e-8f5791ca10b3] in diese Weisheit ist aber der menschliche Geist: Wenn ihn die Weisheit Gottes erfüllt, macht sie ihn heilig\. Da also der, aus dem sie hervorging, unsichtbar ist und wir nicht wissen, in wessen Geist sie, einmal erkannt, ruht, heißt es hier zu Recht: „Woher also kommt die Weisheit, und wo ist der Ort der Einsicht[^bible-80c011ae-0be3-4808-8a3e-8f5791ca10b3]?“ Doch höchst erstaunlich ist, was unmittelbar darauf folgt: „Sie ist vor den Augen aller Lebenden verborgen[^bible-c7e8283f-ab03-49b2-b39c-47c506661b82]\.“ Wäre nämlich die Weisheit, die Gott ist, vor den Augen aller Lebenden verborgen[^bible-c7e8283f-ab03-49b2-b39c-47c506661b82], dann hätte sie gewiss keiner der Heiligen gesehen\. Doch da höre ich Johannes dieser Aussage zustimmen: „Nie hat jemand Gott gesehen[^bible-d5397d97-4556-42de-bd16-c783e21d2ee1]\.“ Blicke ich dagegen auf die Väter des Alten Bundes, so erkenne ich aus dem Bericht der Heiligen Schrift selbst, dass viele von ihnen Gott gesehen haben\. So sah Jakob den Herrn und sagte: „Ich habe den Herrn von Angesicht zu Angesicht gesehen, und mein Leben blieb mir erhalten[^bible-bee10050-758e-4b8d-b50b-ba06b1d41f2a]\.“ Mose sah Gott\. Über ihn steht geschrieben: „Der Herr sprach zu Mose von Angesicht zu Angesicht, wie ein Mensch mit seinem Freund spricht[^bible-06d03eb1-1dcb-4067-80bb-78e2dd3a77db]\.“ Hiob selbst sah den Herrn, wie er sagt: „Mit dem Ohr habe ich dich gehört, jetzt aber sieht dich mein Auge[^bible-a3af72ef-7af1-4326-9ba4-488a4c23e358]\.“ Jesaja sah den Herrn und sagt: „In dem Jahr, in dem König Usija starb, sah ich den Herrn auf einem hohen und erhabenen Thron sitzen[^bible-6d974208-845a-47ea-ac92-e50def057f02]\.“ Auch Micha sah den Herrn und sagt: „Ich sah den Herrn auf seinem Thron sitzen und das ganze Heer des Himmels rechts und links neben ihm stehen[^bible-01ab0b22-c2ae-4e31-9fe8-f34aaa51dd0a]\.“
+
+Wie ist es also zu verstehen, dass so viele Väter des Alten Bundes bezeugt haben, Gott gesehen zu haben, wo es doch von dieser Weisheit, die Gott ist, heißt: „Sie ist vor den Augen aller Lebenden verborgen[^bible-0e76eab1-5374-4ede-9459-dd474fae87ab]“, und Johannes sagt: „Nie hat jemand Gott gesehen[^bible-5eeaa047-d801-40ae-89c5-7734ca41ce47]“? Die Erklärung liegt auf der Hand: Solange man hier ein sterbliches Leben führt, kann man Gott durch bestimmte Bilder sehen, nicht aber in der Gestalt, die seiner Natur selbst eigen ist\. So kann die Seele, von der Gnade des Geistes angehaucht, Gott durch bestimmte Gestalten sehen, ohne jedoch bis zur Kraft seines Wesens selbst vorzudringen\. Daraus erklärt sich, dass Jakob, der bezeugt, Gott gesehen zu haben, ihn nur in einem Engel sah\. Daraus erklärt sich auch, dass Mose, der mit Gott von Angesicht zu Angesicht sprach, wie ein Mensch mit seinem Freund spricht[^bible-1df1024b-10cf-475f-a148-7d68c6bebfca], mitten im Gespräch zu ihm sagt: „Wenn ich vor dir Gnade gefunden habe, dann zeige mir dich selbst in aller Klarheit, damit ich dich sehe[^bible-da31bc41-1744-4607-8328-4c713fba4d64]\.“ Denn wäre es nicht Gott gewesen, mit dem er sprach, so hätte er gewiss gesagt: „Zeige mir Gott“, und nicht: „Zeige mir dich selbst[^bible-da31bc41-1744-4607-8328-4c713fba4d64]\.“ Wenn er aber mit Gott von Angesicht zu Angesicht sprach, warum bat er dann darum, den zu sehen, den er schon sah? Doch aus seiner Bitte geht hervor, dass es ihn danach dürstete, den, den er bereits durch bestimmte Bilder zu sehen begonnen hatte, im Glanz seiner unbegrenzten Natur zu schauen\. Das himmlische Wesen sollte den Augen seines Geistes so gegenwärtig sein, dass bei der Schau der Ewigkeit kein geschaffenes Bild in der Zeit dazwischenträte\. So haben also die Väter des Alten Bundes den Herrn gesehen, und doch gilt das Wort des Johannes: „Nie hat jemand Gott gesehen\.“ Ebenso gilt nach dem Wort des seligen Hiob, dass die Weisheit, die Gott ist, vor den Augen aller Lebenden verborgen ist[^bible-0e76eab1-5374-4ede-9459-dd474fae87ab]\. Denn für die, die in diesem sterblichen Fleisch leben, war sie zwar durch bestimmte begrenzte Bilder zu sehen, nicht aber im unbegrenzten Licht der Ewigkeit\.
+
+## Bibelverweise
+
+[^bible-01ab0b22-c2ae-4e31-9fe8-f34aaa51dd0a]: 1Kön 22,19
+[^bible-06d03eb1-1dcb-4067-80bb-78e2dd3a77db]: Ex 33,11
+[^bible-0e76eab1-5374-4ede-9459-dd474fae87ab]: Hi 28,21
+[^bible-1df1024b-10cf-475f-a148-7d68c6bebfca]: Ex 33,11
+[^bible-5eeaa047-d801-40ae-89c5-7734ca41ce47]: 1Joh 4,12
+[^bible-6d974208-845a-47ea-ac92-e50def057f02]: Jes 6,1
+[^bible-7f73e22b-e107-4485-8a2a-5397b78f84e6]: Jes 53,8
+[^bible-80c011ae-0be3-4808-8a3e-8f5791ca10b3]: Hi 28,20
+[^bible-a3af72ef-7af1-4326-9ba4-488a4c23e358]: Hi 42,5
+[^bible-bee10050-758e-4b8d-b50b-ba06b1d41f2a]: Gen 32,30
+[^bible-c7e8283f-ab03-49b2-b39c-47c506661b82]: Hi 28,21
+[^bible-d5397d97-4556-42de-bd16-c783e21d2ee1]: 1Joh 4,12
+[^bible-da31bc41-1744-4607-8328-4c713fba4d64]: Ex 33,13

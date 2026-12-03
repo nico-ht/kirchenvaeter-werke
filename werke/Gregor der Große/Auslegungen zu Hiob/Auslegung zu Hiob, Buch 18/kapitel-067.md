@@ -1,0 +1,30 @@
+# Auslegung zu Hiob, Buch 18 – Kapitel 67: Das Meer steht für die Unruhe irdischer Begierden, die der inneren Weisheit keinen Raum lässt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-18#kapitel-8c8bd6e4-d618-491e-d19b-08df46eae4b9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und das Meer spricht: ‚Sie ist nicht bei mir\.[^bible-25f8c5c6-db1c-4924-940f-3221507610c7]‘“
+
+Was ist denn mit dem Meer gemeint, wenn nicht die bittere Unruhe weltlich gesinnter Menschen? Wenn sie einander feindselig angreifen, prallen sie aufeinander wie Wellen, die gegeneinander anrollen\. Mit Recht wird also das Leben weltlich gesinnter Menschen ein Meer genannt: Ihr stürmisches Tun wühlt es auf und trennt es so von der Ruhe und Beständigkeit der inneren Weisheit\. Wie treffend heißt es dagegen durch den Propheten: „Auf wem wird mein Geist ruhen, wenn nicht auf einem Menschen, der demütig und still ist und vor meinen Worten zittert?[^bible-74a74603-963a-4cae-88c7-db0d3ea8e580]“ Je weniger der Geist bei den irdisch Gesinnten Ruhe findet, desto weiter flieht er von ihnen fort\. Darum heißt es beim Psalmisten über manche: „Verwüstung und Elend liegen auf ihren Wegen, und den Weg des Friedens haben sie nicht erkannt\.[^bible-91237039-1e7d-4466-ace8-00cd63e44d3c]“ Aus eben dieser Verwüstung, die die Unruhe anrichtet, ruft uns der Herr zurück: „Kommt zu mir, ihr alle, die ihr euch abmüht und beladen seid, und ich werde euch erquicken\. Nehmt mein Joch auf euch und lernt von mir, denn ich bin sanftmütig und von Herzen demütig, und ihr werdet Ruhe finden für eure Seelen\.[^bible-c663bbca-6b7f-4ab8-8bcb-bb4e2b7dbad1]“ Was ist denn in diesem Leben mühsamer, als vor irdischen Begierden zu brennen? Und wo wäre hier mehr Ruhe zu finden, als wenn man nichts von dieser Welt begehrt? So wurde es dem Volk Israel als Gabe zuteil, den Sabbat zu halten[^bible-ba4c8290-8fb8-495d-bc50-ffd50ab35096]\. So erklärt sich umgekehrt auch, dass Ägypten von einer Menge Fliegen heimgesucht wurde[^bible-3db2ef4b-623e-4d68-83e1-c396418f4942]\. Denn das Volk, das Gott folgt, empfängt den Sabbat[^bible-ba4c8290-8fb8-495d-bc50-ffd50ab35096], das heißt die innere Ruhe, damit es in diesem Leben nicht vom Drängen fleischlicher Begierden ermüdet wird\. Ägypten dagegen, das für diese Welt steht, wird von Fliegen heimgesucht[^bible-3db2ef4b-623e-4d68-83e1-c396418f4942]\. Die Fliege ist nämlich ein überaus aufdringliches und unruhiges Tier\. Was anderes ist in ihr dargestellt als die aufdringlichen Sorgen, die aus den fleischlichen Begierden erwachsen?
+
+Darum heißt es an anderer Stelle: „Sterbende Fliegen verderben den Wohlgeruch der Salbe\.[^bible-78c298b4-6c6b-4e26-b1a1-9e99dbd5d350]“ Denn im Innern eines Menschen, der an Fleischliches denkt, kommen unablässig überflüssige Gedanken auf und vergehen wieder\. Sie verderben den Wohlgeruch, mit dem jeder durch den Geist innerlich gesalbt ist, weil sie ihn daran hindern, diesen Wohlgeruch in seiner ganzen Fülle zu genießen\. So wird Ägypten von Fliegen heimgesucht[^bible-1ba36220-3411-4c8f-9e71-bc5f9a3ecdf3]\. Denn während die Unruhe der eigenen Begierden den Herzen derer zusetzt, die das irdische Leben lieben, drückt das Getümmel fleischlicher Gedanken sie so tief nieder, dass sie sich nicht einmal bis zur Sehnsucht nach innerer Ruhe erheben können\. Wenn daher die Wahrheit durch das wunderbare Wirken des Erbarmens ins Herz kommt, treibt sie zuerst die aufwallenden fleischlichen Gedanken hinaus und weist dann den Gaben der Tugenden darin ihren Platz zu\. Darauf weist uns der heilige Bericht des Evangeliums treffend hin\. Dort wird der Herr gebeten, die Tochter des Vorstehers wieder zum Leben zu erwecken, und zu ihr geführt[^bible-129715fa-d538-4409-b787-90fbde5272cd]\. Gleich darauf heißt es: „Und als die Menge hinausgetrieben worden war, ging er hinein, nahm sie bei der Hand, und das Mädchen stand auf\.[^bible-a549fb90-2c04-4d22-90ee-19c0480b7b56]“ Also wird die Menge hinausgetrieben, damit das Mädchen wieder zum Leben erweckt wird[^bible-a549fb90-2c04-4d22-90ee-19c0480b7b56]\. Denn wenn das aufdringliche Gedränge weltlicher Sorgen nicht zuerst aus den Tiefen des Herzens vertrieben wird, steht die Seele, die im Innern tot daliegt, nicht wieder auf\. Solange sie sich nämlich in zahllosen Gedanken zerstreut, die aus ihren irdischen Begierden erwachsen, kann sie sich überhaupt nicht sammeln, um sich selbst zu betrachten\. Weil er also erkennt, dass die Weisheit in diesen Wogen der Unruhe nicht wohnen kann, sagt er: „Und das Meer spricht: ‚Sie ist nicht bei mir\.‘[^bible-628470e7-b4ec-44d8-8a8a-3c10edefcc54]“ Denn niemand nimmt sie ganz in sich auf, wenn er nicht danach strebt, sich allen Wogen fleischlichen Tuns zu entziehen\. Deshalb heißt es auch an anderer Stelle: „Schreib die Weisheit in Zeiten der Muße nieder, und wer weniger zu tun hat, der wird sie erlangen\.[^bible-a1a08de2-98ea-47af-b66c-1c35afd5bcca]“ Und weiter: „Haltet inne und seht, dass ich Gott bin\.[^bible-24ff1098-f8a4-4f71-9a6b-97e7f8a282b4]“
+
+## Bibelverweise
+
+[^bible-129715fa-d538-4409-b787-90fbde5272cd]: Mt 9,18–Mt 9,19
+[^bible-1ba36220-3411-4c8f-9e71-bc5f9a3ecdf3]: Ex 8,20
+[^bible-24ff1098-f8a4-4f71-9a6b-97e7f8a282b4]: Ps 46,11
+[^bible-25f8c5c6-db1c-4924-940f-3221507610c7]: Hi 28,14
+[^bible-3db2ef4b-623e-4d68-83e1-c396418f4942]: Ex 8,21
+[^bible-628470e7-b4ec-44d8-8a8a-3c10edefcc54]: Hi 28,14
+[^bible-74a74603-963a-4cae-88c7-db0d3ea8e580]: Jes 66,2
+[^bible-78c298b4-6c6b-4e26-b1a1-9e99dbd5d350]: Pred 10,1
+[^bible-91237039-1e7d-4466-ace8-00cd63e44d3c]: Ps 13,3
+[^bible-a1a08de2-98ea-47af-b66c-1c35afd5bcca]: Sir 38,25
+[^bible-a549fb90-2c04-4d22-90ee-19c0480b7b56]: Mt 9,25
+[^bible-ba4c8290-8fb8-495d-bc50-ffd50ab35096]: Ex 16,29
+[^bible-c663bbca-6b7f-4ab8-8bcb-bb4e2b7dbad1]: Mt 11,28–Mt 11,29

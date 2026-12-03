@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 18 – Kapitel 92: Wer in der Schau über sich hinaus zu Gott gelangt, findet vollkommene Ruhe, ohne zu ruhen wie Gott selbst
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-18#kapitel-7e79b613-36e8-4278-d1b4-08df46eae4b9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch gewiss schauen wir Gott nicht so, wie er sich selbst schaut, und ebenso wenig ruhen wir in Gott so, wie er in sich selbst ruht\. Denn unsere Schau und unsere Ruhe werden seiner Schau und seiner Ruhe zwar in gewisser Weise ähnlich sein, ihnen aber nicht gleich\. Damit wir nämlich nicht in uns selbst liegen bleiben, hebt uns sozusagen der Flügel der Betrachtung empor\. So werden wir über uns selbst hinaus zu ihm erhoben, um ihn zu schauen\. Die Hinwendung des Herzens und die Süße der Betrachtung entrücken uns, und so gehen wir gewissermaßen aus uns selbst heraus in ihn hinein\. Schon dieses Gehen bedeutet, dass wir weniger ruhen, und doch heißt so zu gehen, vollkommen zu ruhen\. Vollkommen ist diese Ruhe also, weil wir Gott schauen\. Und doch ist sie nicht der Ruhe dessen gleichzusetzen, der nicht aus sich selbst in einen anderen hinübergeht, um zu ruhen\. Es ist also, wenn man so sagen darf, eine Ruhe, die der seinen ähnlich und unähnlich ist: Unsere Ruhe ahmt nach, was seine Ruhe ist\. Denn um in Ewigkeit selig und ewig zu sein, ahmen wir den Ewigen nach\. Und eine große Ewigkeit ist für uns die Nachahmung der Ewigkeit\. Auch bleiben wir nicht ohne Anteil an dem, den wir nachahmen können: Indem wir ihn schauen, haben wir Anteil an ihm, und indem wir an ihm Anteil haben, ahmen wir ihn nach\. Diese Schau nimmt jetzt im Glauben ihren Anfang, kommt aber erst dann im unmittelbaren Schauen zur Vollendung, wenn wir die Weisheit, die mit Gott von gleicher Ewigkeit ist und die wir jetzt aus dem Mund der Verkündiger wie aus dahinströmenden Flüssen empfangen, aus ihrer Quelle selbst trinken\.
