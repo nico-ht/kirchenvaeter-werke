@@ -1,0 +1,17 @@
+# Auslegung zu Hiob, Buch 32 – Kapitel 13: Die Demütigen gelangen durch Selbsterniedrigung zum Himmel, die Hochmütigen stürzen im Streben nach irdischem Ruhm
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-32#kapitel-336a4ce5-287d-4953-134d-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Passend schließt sich an: „Versenke zugleich auch ihre Gesichter in die Grube[^bible-85875873-87e9-402f-870d-f0e8e0e7656c]\.“ Als wollte er sagen: „Wie ich es tue\.“ Denn nach gerechtem Urteil versenkt[^bible-85875873-87e9-402f-870d-f0e8e0e7656c] der Herr die Gesichter der Hochmütigen in die Grube: Er stürzt das Streben ihres Herzens, das sich über die anderen Menschen erhebt, in die Tiefe\. Wer nämlich sein Gesicht der Grube zuwendet, blickt nach unten\. Treffend heißt es von den Hochmütigen, dass ihre Gesichter in die Grube versenkt werden[^bible-85875873-87e9-402f-870d-f0e8e0e7656c]\. Denn sie streben nach unten, während sie in ihrem Hochmut nach Höherem verlangen\. Und je höher sie sich aufrichten, desto tiefer stürzen sie hinab\. Sie suchen ja irdischen Ruhm und haben das Niedrigste im Blick, während sie in ihrem Hochmut nach der Höhe streben\. So kommt es zu diesem erstaunlichen Gegensatz: Die Demütigen streben zum Himmel, indem sie sich selbst erniedrigen; die Hochmütigen streben nach dem Niedrigsten, während sie sich gleichsam in die Höhe erheben, indem sie auf die anderen herabsehen\. Die Demütigen verbinden sich mit dem Himmlischen, indem sie sich selbst gering achten; die Hochmütigen trennen sich von dem, was oben ist, indem sie sich erheben\. So erniedrigen sich, wenn ich es so sagen darf, die Hochmütigen, indem sie sich erhöhen, und die Demütigen erhöhen sich, indem sie sich erniedrigen\. Treffend sagt auch der Psalmist über die Hochmütigen: „Die Sünder aber erniedrigt er bis zur Erde[^bible-842d29ba-2952-4958-85fe-54f01f4d8b85]\.“ Denn sie trachten nach dem, was unten ist, während sie sich überheben\. Was anderes als die Erde suchen sie, nachdem sie den Himmel verloren haben? Schon indem sie das Höhere hinter sich ließen und das Niedrige suchten, sind sie in die Tiefe gestürzt\. Zu Recht heißt es also, dass ihre Gesichter in die Grube versenkt werden[^bible-85875873-87e9-402f-870d-f0e8e0e7656c]: Wer dem Niedrigsten nachgeht, geht dem Abgrund der Hölle entgegen\. Es ist ein gerechtes Urteil, dass dort die Grube der verdienten Strafe denen den Blick auf das wahre Licht versperrt, die hier ihre freiwillige Abkehr blind macht\. Da nun der heilige Mann vom Schrecken der göttlichen Macht so erschüttert wurde, dass ihm gesagt wurde: „Wenn du einen Arm hast wie Gott und wenn du mit einer Stimme donnerst wie er[^bible-a719f216-fa9e-4855-bb54-ced01bb3e157], zerstreue die Hochmütigen in deinem Zorn; sieh jeden Überheblichen an und erniedrige ihn[^bible-1448cab2-17ca-4224-9304-149789aa22d9]“, und ihm auch all das Weitere gesagt wurde, was Gott zwar tun, ein Mensch aber kaum hören kann, zeigt der Herr im abschließenden Satz, in welcher Absicht er all dies vorausgeschickt hat\. Er sagt:
+
+## Bibelverweise
+
+[^bible-1448cab2-17ca-4224-9304-149789aa22d9]: Hi 40,11
+[^bible-842d29ba-2952-4958-85fe-54f01f4d8b85]: Ps 146,6
+[^bible-85875873-87e9-402f-870d-f0e8e0e7656c]: Hi 40,13
+[^bible-a719f216-fa9e-4855-bb54-ced01bb3e157]: Hi 40,9

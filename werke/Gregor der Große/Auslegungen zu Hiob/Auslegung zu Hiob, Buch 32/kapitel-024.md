@@ -1,0 +1,15 @@
+# Auslegung zu Hiob, Buch 32 – Kapitel 24: Die endzeitliche Verfolgung wird zur schwereren Prüfung, weil die Folterer selbst Wunder vollbringen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-32#kapitel-8dd96926-fb5c-46df-1358-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch wir müssen genau bedenken, worin dieser Behemoth, wenn er seinen Schwanz wie eine Zeder aufrichtet[^bible-ad68bf27-8c0f-4407-9a60-8831bb2739ff], sich dann mit noch größerer Grausamkeit erheben wird, als er sie jetzt schon zeigt\. Denn kennen wir auch nur eine Art von Qual, bei der wir uns nicht darüber freuen, dass sie die Kraft der Märtyrer schon auf die Probe gestellt hat? Die einen streckte das Schwert nieder, das ihnen mit einem unvermuteten Stoß in die Kehle drang\. Andere wurden an den Kreuzbalken geheftet: Dort wird der Tod herbeigerufen und doch zurückgedrängt, zurückgedrängt und doch herbeigerufen\. Andere zerrieb die Säge mit ihren rauen Zähnen; andere zerfleischte die eisenbewehrte Kralle, die Furchen in ihr Fleisch zog\. Anderen bissen rasende Tiere die Glieder ab und rissen sie in Stücke\. Andere ließ die Wucht der Schläge vom Innersten der Eingeweide her bis durch die Haut bersten\. Andere wurden bei lebendigem Leib mit der ausgehobenen Erde bedeckt\. Andere stieß man in die Tiefe, und der Sturz zerschmetterte sie zu Tode\. Andere warf man ins Wasser, das sie verschlang, indem es sie füllte; andere fraß die gierige Flamme, bis nur noch Asche blieb\. Wenn also dieser Behemoth am Ende der Welt in noch größerer Bosheit seinen Schwanz ausbreitet[^bible-ad68bf27-8c0f-4407-9a60-8831bb2739ff], was wird dann an diesen Qualen noch grausamer werden, wenn nicht das, was die Wahrheit selbst im Evangelium sagt: „Es werden falsche Christusse und falsche Propheten auftreten und große Zeichen und Wunder vollbringen, sodass, wenn es möglich ist, sogar die Erwählten in die Irre geführt werden[^bible-271cd5d0-34d3-46ce-9478-c63bd4c6e58a]“? Denn jetzt vollbringen unsere Gläubigen Wunder, während sie Unrecht erleiden\. Dann aber werden die Gefolgsleute dieses Behemoth Wunder vollbringen, selbst während sie Unrecht antun\. Bedenken wir also, welcher Versuchung der menschliche Geist ausgesetzt sein wird, wenn der fromme Märtyrer seinen Leib den Qualen aussetzt und der Folterer doch vor seinen Augen Wunder vollbringt\. Wessen Standhaftigkeit wird dann nicht bis auf den tiefsten Grund seiner Gedanken erschüttert, wenn der, der mit der Geißel quält, durch Zeichen glänzt? So heißt es also zu Recht: „Er strafft seinen Schwanz wie eine Zeder[^bible-ad68bf27-8c0f-4407-9a60-8831bb2739ff]\.“ Denn dann wird er gewiss hoch aufragen durch die Ehrfurcht, die das Wunder erweckt, und hart sein durch die Grausamkeit der Qual\.
+
+## Bibelverweise
+
+[^bible-271cd5d0-34d3-46ce-9478-c63bd4c6e58a]: Mt 24,24
+[^bible-ad68bf27-8c0f-4407-9a60-8831bb2739ff]: Hi 40,17
