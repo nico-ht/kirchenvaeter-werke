@@ -1,0 +1,17 @@
+# Auslegung zu Hiob, Buch 15 – Kapitel 55: Gott trifft den Gottlosen an dem, was dieser ihm vorzieht, doch ohne Umkehr folgt auf den Verlust ewige Qual
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-15#kapitel-1418884f-cf75-4cc8-0fae-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Wie oft wird ihre Lampe erlöschen, wie oft wird eine Flut über sie hereinbrechen, und wie oft wird er ihnen die Schmerzen seines Zorns zuteilen[^bible-d8957f72-8b30-4842-889e-7e1905aae87c]\!“
+
+Oft hält der Gottlose das Leben seiner Kinder für seine Lampe\. Wird ihm aber ein Sohn genommen, den er über die Maßen liebt, dann ist seine Lampe erloschen, die er zu haben meinte\. Oft hält der Gottlose den Glanz seiner gegenwärtigen Ehrenstellung für seine Lampe\. Doch wenn ihm sein Rang genommen wird und er zu Fall kommt, ist seine Lampe erloschen, die ihm ganz nach seinem Wunsch leuchtete\. Oft hält der Gottlose den Reichtum an irdischer Substanz, den er besitzt, für eine große, hell leuchtende Lampe\. Doch wenn ihn ein Unglück um den Reichtum bringt, den er mehr liebte als sich selbst, was hat er dann anderes verloren als die Lampe, an deren Licht er sich freute? Wer also nicht danach strebt, sich am Ewigen zu freuen, kann sich auch hier, wo er festen Halt finden will, nicht dauerhaft freuen\. Denn wie oft erlischt die Lampe der Gottlosen, wie oft bricht eine Flut über sie herein, und wie oft teilt er ihnen die Schmerzen seines Zorns zu[^bible-d8957f72-8b30-4842-889e-7e1905aae87c]\! Eine Flut bricht über die Gottlosen herein[^bible-d8957f72-8b30-4842-889e-7e1905aae87c], wenn ein Unglück ihnen Wellen von Schmerzen bringt\. Wenn der allmächtige Gott nämlich sieht, dass der Gottlose ihn verachtet und seine Freude im Verlangen nach Irdischem findet, trifft er mit Schmerzen auch das, was dieser ihm, wie er sieht, in seinen Gedanken vorzieht\. Mit Recht heißt es aber: „Und er wird ihnen die Schmerzen seines Zorns zuteilen[^bible-d8957f72-8b30-4842-889e-7e1905aae87c]\.“ Denn er behält dem Gottlosen als Vergeltung ewige Schmerzen vor und durchbohrt bisweilen dessen Geist auch mit zeitlichem Schmerz\. Weil er hier wie dort zuschlägt, teilt er dem Gottlosen die Schmerzen seines Zorns zu[^bible-d8957f72-8b30-4842-889e-7e1905aae87c]\. Denn wenn die gegenwärtige Strafe die Seele des Ungerechten nicht von ihren verkehrten Begierden abbringt, befreit sie ihn nicht von den ewigen Qualen\. Darum heißt es auch beim Psalmisten: „Er wird Schlingen auf die Sünder regnen lassen; Feuer, Schwefel und Sturmwind sind ein Teil ihres Kelches[^bible-909653e5-8fcf-4a2c-8770-fd7be9838ea3]\.“ Mit „Schlingen, Feuer, Schwefel und Sturmwind[^bible-909653e5-8fcf-4a2c-8770-fd7be9838ea3]“ führt er ja vielerlei Schmerzen an\. Doch weil der Sünder, der sich nicht bessert, von diesen Schmerzen zu ewigen Qualen gerufen wird, nennt der Psalmist diese Schmerzen nicht den ganzen Kelch, sondern nur einen „Teil des Kelches[^bible-909653e5-8fcf-4a2c-8770-fd7be9838ea3]“\. Denn das Leiden der Gottlosen beginnt zwar hier mit Schmerzen, wird aber erst in der ewigen Vergeltung vollendet\. Über ihr Ende heißt es weiter:
+
+## Bibelverweise
+
+[^bible-909653e5-8fcf-4a2c-8770-fd7be9838ea3]: Ps 10,7
+[^bible-d8957f72-8b30-4842-889e-7e1905aae87c]: Hi 21,17
