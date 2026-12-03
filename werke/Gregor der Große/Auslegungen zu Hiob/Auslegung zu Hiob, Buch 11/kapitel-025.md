@@ -1,0 +1,23 @@
+# Auslegung zu Hiob, Buch 11 – Kapitel 25: Gott entzieht dem verhärteten Judäa Schmuck und Schutz des Geistes und beschenkt die gläubig gewordenen Völker
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-11#kapitel-1e7cfc14-e5cf-4c72-0e86-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Er gießt Verachtung über die Fürsten aus und richtet die auf, die niedergedrückt waren[^bible-a988cbeb-a961-4151-a082-50c33c317f2e]\.“
+
+Solange nämlich das Volk der Juden am Gebot des Gesetzes festhielt und die ganze Heidenwelt keines der Gebote Gottes kannte, schienen die einen durch den Glauben zu herrschen, während die anderen durch den Unglauben niedergedrückt in der Tiefe lagen\. Doch als Judäa das Geheimnis der Menschwerdung des Herrn leugnete, glaubte die Heidenwelt daran\. Da fielen die Fürsten der Verachtung anheim[^bible-a988cbeb-a961-4151-a082-50c33c317f2e], und die unter der Schuld ihres Unglaubens niedergedrückt waren, wurden aufgerichtet[^bible-a988cbeb-a961-4151-a082-50c33c317f2e] zur Freiheit des wahren Glaubens\. Diesen Sturz der Israeliten sah Jeremia lange im Voraus und sagte: „Der Herr ist wie ein Feind geworden\. Er hat Israel zu Fall gebracht, hat alle seine Stadtmauern zum Einsturz gebracht und seine Befestigungen zerstört[^bible-7e21d075-9fd5-44be-8fb1-e873ef5f33c7]\.“ Stadtmauern dienen einer Stadt als Schmuck, Befestigungen dagegen zur Verteidigung\. Die Gaben, die uns schützen, sind also nicht dieselben, die uns schmücken\. Die prophetische Lehre, die verschiedenen Arten der Zungenrede und die Kraft zu heilen[^bible-c9df90b6-3fc6-4788-af0d-6e1bf2e5674b] sind nämlich gleichsam Stadtmauern des Geistes\. Wer sie nicht besitzt, kann dennoch, durch Glauben und Gerechtigkeit geschützt, standhalten, auch wenn an ihm nichts vom Schmuck solch hoher Kräfte zu sehen ist\. Hoffnung, Glaube und Liebe[^bible-2f97b326-ae91-4ef6-80e3-b7a62a80ba4c] dagegen sind nicht unsere Stadtmauern, sondern unsere Befestigungen\. Wenn wir uns nicht um sie bemühen, sind wir den Nachstellungen des Feindes schutzlos ausgesetzt\. Indem der Herr also Judäa die Prophetie und die Lehre oder die Wunderzeichen nahm, brachte er seine Stadtmauern zum Einsturz[^bible-7e21d075-9fd5-44be-8fb1-e873ef5f33c7]\. Weil er aber zuließ, dass Judäa aufgrund seiner Verhärtung Hoffnung, Glaube und Liebe[^bible-2f97b326-ae91-4ef6-80e3-b7a62a80ba4c] genommen wurden, war er darauf bedacht, Judäas Befestigungen zu zerstören[^bible-7e21d075-9fd5-44be-8fb1-e873ef5f33c7]\. Damit ist die richtige Reihenfolge gewahrt: Zuerst wird der Einsturz der Stadtmauern[^bible-7e21d075-9fd5-44be-8fb1-e873ef5f33c7] genannt, dann die Zerstörung der Befestigungen[^bible-7e21d075-9fd5-44be-8fb1-e873ef5f33c7]\. Denn wenn eine sündige Seele sich selbst überlassen wird, werden ihr zuerst die Gaben der Wunderkraft genommen, die ihr gegeben wurden, damit der Geist sich offenbart[^bible-9621dd94-6c79-4986-b070-3aebe065584b]; erst danach werden die Fundamente der Hoffnung, des Glaubens und der Liebe[^bible-2f97b326-ae91-4ef6-80e3-b7a62a80ba4c] zerstört\. All das nahm der Herr den Treulosen und gab es der Heidenwelt\. Mit dem, was er den Ungläubigen entzog, schmückte er den Geist der Gläubigen\. Darum steht geschrieben: „Und zur Zierde des Hauses die Beute verteilen[^bible-53a33feb-76f2-4985-a6ef-5bfa53a32acd]\.“ Als er nämlich den Juden die Wunderkräfte als Beute nahm[^bible-53a33feb-76f2-4985-a6ef-5bfa53a32acd], verlieh er dem Herzen der Heiden, dem Haus, in dem er durch den Glauben Wohnung zu nehmen[^bible-12acf448-4934-45e5-841e-8c2916ce0f48] geruhte, den Schmuck der Gaben[^bible-53a33feb-76f2-4985-a6ef-5bfa53a32acd]\. Das geschah, als das Volk der Juden Gottes Worte allein nach dem Buchstaben, der tötet[^bible-54d925ae-b8b7-4288-9d6a-b9f5fd646459], aufnahm, während die bekehrte Heidenwelt sie durch den Geist, der lebendig macht[^bible-54d925ae-b8b7-4288-9d6a-b9f5fd646459], ergründete\. Darum heißt es gleich darauf:
+
+## Bibelverweise
+
+[^bible-12acf448-4934-45e5-841e-8c2916ce0f48]: Eph 3,17
+[^bible-2f97b326-ae91-4ef6-80e3-b7a62a80ba4c]: 1Kor 13,13
+[^bible-53a33feb-76f2-4985-a6ef-5bfa53a32acd]: Ps 67,13
+[^bible-54d925ae-b8b7-4288-9d6a-b9f5fd646459]: 2Kor 3,6
+[^bible-7e21d075-9fd5-44be-8fb1-e873ef5f33c7]: Klgl 2,5
+[^bible-9621dd94-6c79-4986-b070-3aebe065584b]: 1Kor 12,7
+[^bible-a988cbeb-a961-4151-a082-50c33c317f2e]: Hi 12,21
+[^bible-c9df90b6-3fc6-4788-af0d-6e1bf2e5674b]: 1Kor 12,9–1Kor 12,10
