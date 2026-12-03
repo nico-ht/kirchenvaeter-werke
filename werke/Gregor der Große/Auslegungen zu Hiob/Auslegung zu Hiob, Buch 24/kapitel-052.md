@@ -1,0 +1,15 @@
+# Auslegung zu Hiob, Buch 24 – Kapitel 52: Wer anderen vorsteht, muss ihnen ein Vorbild sein und ihre Fehler ahnden, ohne sich dabei zu überheben
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-24#kapitel-e3c6a738-10fb-48fb-118e-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Deshalb muss, wer anderen vorsteht, sorgfältig darauf achten, welches Beispiel er den ihm Unterstellten gibt\. Er muss sich bewusst sein, dass er für ebenso viele Menschen lebt, wie ihm unterstellt sind\. Wachsam soll er darauf achten, dass er sich nicht auf seine höhere Stellung etwas einbildet, dass er die Rechte, die ihm kraft seines Amtes zustehen, nicht über Gebühr einfordert und dass sein Recht, andere zur Ordnung anzuhalten, nicht in hochmütige Härte umschlägt\. Denn gerade da, wo er die ihm Unterstellten von verkehrtem Tun abhalten könnte, darf er nicht erst recht die Herzen derer verderben, die auf ihn schauen\. Sonst wird er, wie gesagt, durch den Dienst der Frömmigkeit zum Führer in die Gottlosigkeit\. Wer aber den Menschen nicht durch ein gutes Leben voranzugehen weiß, darf ihre Führung nicht übernehmen\. Sonst begeht einer, der dazu ausgewählt wird, die Verfehlungen anderer zu korrigieren, selbst, was er hätte ausmerzen sollen\. Darum müssen alle, die anderen vorstehen, nach beiden Seiten hin wachsam sein, um für sich selbst und für die ihnen Unterstellten zu leben\. Das Gute, das sie tun, sollen sie in ihrem Innersten verbergen und daraus doch denen, die ihnen folgen, Beispiele für rechtes Handeln geben, damit diese vorankommen\. Sie sollen die Verfehlungen der ihnen Unterstellten ahnden und so korrigieren, ohne sich gerade wegen dieser Strafgewalt zu überheben\. Manches sollen sie dulden, nachdem sie es mit Milde gerügt haben, ohne doch mit eben dieser Milde die Bande der Disziplin zu lösen\. Über manches sollen sie hinwegsehen, indem sie es dulden, ohne zuzulassen, dass es gerade durch ihr Hinwegsehen um sich greift\. All das kostet Mühe, und ohne den Beistand der göttlichen Gnade ist es schwer, sich daran zu halten\. Zu Recht heißt es im Buch der Weisheit über das Kommen des strengen Richters: „Furchterregend und schnell wird er erscheinen, denn ein überaus hartes Urteil wird über die ergehen, die anderen vorstehen[^bible-0018fb82-d921-40de-b5c9-80f571ca0780]\.“ Weil also die Amtsgewalt oft dazu treibt, sich in Hochmut zu verfehlen, und weil eben dieser Hochmut vor dem strengen Richter als Gottlosigkeit gilt, heißt es bei Elihu zu Recht vom Herrn: „Der die Führer gottlos nennt[^bible-662df6d6-1b0a-4ef8-bee5-bd3085c1eb43]“\. Wenn sie sich nämlich gerade wegen ihrer Führungsstellung überheben, ziehen sie die ihnen Unterstellten durch ihr Beispiel in die Gottlosigkeit\.
+
+## Bibelverweise
+
+[^bible-0018fb82-d921-40de-b5c9-80f571ca0780]: Weish 6,6
+[^bible-662df6d6-1b0a-4ef8-bee5-bd3085c1eb43]: Hi 34,18

@@ -1,0 +1,14 @@
+# Auslegung zu Hiob, Buch 24 – Kapitel 53: Wer vor Gott für andere Rechenschaft ablegen muss, soll sein Amt als Last tragen, statt nach Macht zu streben
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-24#kapitel-a2cd3bd9-1928-42af-118f-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Darum muss, wer dazu eingesetzt ist, Menschen zu leiten, sorgfältig darauf achten, dass er in der verborgenen Kammer seines Herzens auf dem Sitz der Demut den Vorsitz führt\. Wenn er zu Gericht sitzt und die anderen vor ihm stehen, soll er mit wachem Blick stets vor Augen haben, vor welchem Richter er selbst eines Tages stehen wird, um ihretwegen gerichtet zu werden\. Je banger er jetzt vor dem zittert, den er nicht sieht, desto getroster kann er ihn ansehen, wenn er ihn einst erblickt\. Wer dem strengen Richter vielleicht schon allein für seine eigene Seele kaum Genüge tun kann, soll also bedenken: Wenn er vor ihm Rechenschaft ablegen muss, hat er sozusagen ganz allein so viele Seelen, wie ihm Menschen zur Leitung anvertraut sind\. Wenn dieser Gedanke das Herz unablässig durchglüht, hält er gewiss jeden aufquellenden Hochmut nieder\. Je mehr ein umsichtiger Leiter in sorgenvoller Überlegung die ihm übertragene Amtsgewalt nicht als Ehre, sondern als Last ansieht, desto weniger wird man ihn noch einen abtrünnigen König[^bible-8bb32a07-18e6-433f-b879-1cd8f29d20f9] oder einen gottlosen Führer[^bible-8bb32a07-18e6-433f-b879-1cd8f29d20f9] nennen\. Denn wer jetzt gern Richter ist, wird dann nicht gern den Richter sehen\. Die Verfehlungen, die Menschen aus Verlangen nach Macht begehen, sind nämlich nicht zu zählen\. Gut ausgeübt wird die Amtsgewalt aber nur, wenn man sie mit Furcht innehat, statt sie zu lieben\. Damit einer sie recht verwalten kann, muss ihm von Anfang an die Notwendigkeit die Amtsgewalt auferlegen, nicht das Verlangen danach\. Hat er sie empfangen, darf er sie weder aus Angst aufgeben noch aus Begierde an ihr hängen\. Sonst wird er entweder in vermeintlicher Demut erst recht hochmütig, indem er sich der von Gott gefügten Ordnung entzieht und sie so missachtet, oder er wirft das Joch des himmlischen Lenkers gerade dadurch ab, dass er an seiner eigenen Herrschaft über die anderen Gefallen findet\. Wer also Amtsgewalt empfängt, soll sie nicht aus Begierde lieben, sondern mit Langmut tragen, damit sie einst vor Gericht zu seinem Heil gerade dadurch leicht wiegt, dass sie sich jetzt im Dienst als schwere Last erweist, die er geduldig trägt\.
+
+## Bibelverweise
+
+[^bible-8bb32a07-18e6-433f-b879-1cd8f29d20f9]: Hi 34,18

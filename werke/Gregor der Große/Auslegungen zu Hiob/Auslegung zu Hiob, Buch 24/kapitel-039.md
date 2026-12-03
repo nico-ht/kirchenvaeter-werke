@@ -1,0 +1,25 @@
+# Auslegung zu Hiob, Buch 24 – Kapitel 39: Gerechte Prediger stärken das Gute durch Lob und bahnen so dem scharfen Tadel der Fehler den Weg
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-24#kapitel-b8cde3f8-53d8-4177-1181-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Auch gerechte Prediger pflegen ihre Hörer mit Vorwürfen zurechtzuweisen, auch sie gehen mit scharfem Tadel gegen deren Laster vor\. Darum steht geschrieben: „Die Worte der Weisen sind wie Stacheln und wie tief eingeschlagene Nägel[^bible-5bd87dc7-700f-4f8e-91b2-e904ddfff8ee]\.“ Mit Recht heißen ihre Worte Nägel: Sie verstehen es nicht, die Verfehlungen der Schuldigen sanft zu betasten; sie stechen hinein\. Waren die Worte des Johannes etwa keine Nägel? Er sagte doch: „Vipernbrut, wer hat euch gezeigt, wie ihr dem kommenden Zorn entfliehen könnt[^bible-8a1c376a-8bd7-4a14-91ba-c5631a4f67d6]?“ Waren die Worte des Stephanus etwa keine Nägel? Er sagte doch: „Ihr widersetzt euch immer dem Heiligen Geist[^bible-5275395d-2608-4bf7-9e37-e7236f888798]\.“ Waren die Worte des Paulus etwa keine Nägel? Er sagte doch: „O ihr törichten Galater, wer hat euch verhext[^bible-15c76226-1ee5-4178-8463-5c81387b558c]?“ Und ein anderes Mal sagte er zu den Korinthern: „Wenn es nämlich unter euch Eifersucht und Streit gibt, seid ihr dann nicht fleischlich, und lebt ihr nicht nach Menschenart[^bible-3f945c4d-7dc1-4187-b34e-a8111fa31c39]?“ Doch wir müssen genau darauf achten, mit wie viel Umsicht gerechte Prediger zu solchen Worten des Tadels übergehen, wenn sie bei eben denen, die sie zurechtweisen, in anderer Hinsicht vielleicht auch etwas Gutes entdecken, das diese getan haben\. Seht, als Paulus die Korinther unterwies und sah, dass sie sich durch ihre Spaltung schuldig machten, begann er so: „Ich danke meinem Gott immer für euch, für die Gnade Gottes, die euch in Christus Jesus gegeben wurde, weil ihr in ihm in allem reich geworden seid[^bible-31036257-7f46-4603-909c-0c3eba7daed6]\.“ Wie sehr hat er doch die gelobt, von denen er sagte, sie seien „in Christus in allem reich[^bible-14d51478-a5f8-41c3-8aa9-28b8fd7103c6]“\! Und seht, er fügt noch mehr freundliches Lob hinzu: „In allem Reden und in aller Erkenntnis, wie das Zeugnis Christi in euch bekräftigt worden ist[^bible-f90cdce5-a5b9-4a33-a783-08e8da622f7f]\.“ „Das Zeugnis Christi ist in euch bekräftigt worden[^bible-45626f8f-4d0a-4584-a1c4-ad8fa1a97784]“, sagte er, als hätten sie in die Tat umgesetzt, was sie durch die Lehre gelernt hatten\. Gleich darauf fügte er zum Abschluss seines Lobes hinzu: „Sodass euch keine Gnadengabe fehlt, während ihr auf die Offenbarung unseres Herrn Jesus Christus wartet[^bible-a30b98d7-427a-4af9-92e9-620e9e5366b4]\.“ Ich bitte dich, Paulus, lass uns nun wissen, worauf du mit all diesen freundlichen Worten hinauswillst\. Und seht, kurz darauf folgt: „Ich bitte euch aber inständig, Brüder, beim Erbarmen unseres Herrn Jesus Christus: Sagt alle dasselbe, und lasst es unter euch keine Spaltungen geben[^bible-efec19ea-9693-4713-b1d3-0854341622f2]\. Denn die Leute der Chloe haben mir über euch berichtet, meine Brüder, dass es unter euch Streitigkeiten gibt[^bible-b0910adf-01b0-4ce8-80d6-b9bf1de8df40]\.“ Über diese Streitigkeiten sagte er wenig später: „Wenn es nämlich unter euch Eifersucht und Streit gibt, seid ihr dann nicht fleischlich, und lebt ihr nicht nach Menschenart[^bible-3f945c4d-7dc1-4187-b34e-a8111fa31c39]?“ Seht, welches Lob er vorausschickt, ehe er sie offen zurechtweist; seht, mit welch sanfter, wohlwollender Hand er im Herzen seiner Hörer dem scharfen Tadel den Weg bahnt\. Zuerst suchte er nämlich, den Hochmütigen mit den Banden freundlicher Worte die Arme zu fesseln, um danach die Wunde des Hochmuts mit dem Messer der Zurechtweisung aufschneiden zu können\. Bei den Korinthern gab es ja manches, was Lob verdiente, und manches, was Tadel verdiente\. Als kundiger Arzt betastete er also zunächst mit seinem Lob die gesunden Glieder rings um die Wunde; dann durchstieß er die faulige Wundhöhle\. So hat die Regel der Lehre bei den heiligen Predigern das rechte Gewicht für beides: Sie nähren das Rechte mit Zuspruch und schneiden das Verkehrte mit Tadel weg\.
+
+## Bibelverweise
+
+[^bible-14d51478-a5f8-41c3-8aa9-28b8fd7103c6]: 1Kor 1,5
+[^bible-15c76226-1ee5-4178-8463-5c81387b558c]: Gal 3,1
+[^bible-31036257-7f46-4603-909c-0c3eba7daed6]: 1Kor 1,4–1Kor 1,5
+[^bible-3f945c4d-7dc1-4187-b34e-a8111fa31c39]: 1Kor 3,3
+[^bible-45626f8f-4d0a-4584-a1c4-ad8fa1a97784]: 1Kor 1,6
+[^bible-5275395d-2608-4bf7-9e37-e7236f888798]: Apg 7,51
+[^bible-5bd87dc7-700f-4f8e-91b2-e904ddfff8ee]: Pred 12,11
+[^bible-8a1c376a-8bd7-4a14-91ba-c5631a4f67d6]: Mt 3,7
+[^bible-a30b98d7-427a-4af9-92e9-620e9e5366b4]: 1Kor 1,7
+[^bible-b0910adf-01b0-4ce8-80d6-b9bf1de8df40]: 1Kor 1,11
+[^bible-efec19ea-9693-4713-b1d3-0854341622f2]: 1Kor 1,10
+[^bible-f90cdce5-a5b9-4a33-a783-08e8da622f7f]: 1Kor 1,5–1Kor 1,6
