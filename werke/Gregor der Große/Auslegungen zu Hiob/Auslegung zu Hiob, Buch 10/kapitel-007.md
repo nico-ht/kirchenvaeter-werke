@@ -1,0 +1,21 @@
+# Auslegung zu Hiob, Buch 10 – Kapitel 7: Wer Gottes unerforschliche Ratschlüsse zu ergründen sucht, lernt an seiner eigenen Schwäche, Gott demütig zu fürchten
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-10#kapitel-a1906a71-5e1d-4f76-0e3e-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nach diesen Geheimnissen seiner Weisheit können freilich nur wenige forschen, doch niemand kann sie finden\. Denn was die unsterbliche Weisheit von oben her über uns verfügt, ist nicht ungerecht\. So ist es gewiss gerecht, dass es uns, die wir noch sterblich sind, verborgen bleibt\. Doch wer auch nur einen Blick auf eben diese Geheimnisse jener Weisheit erhascht, sieht darin schon die Macht ihrer Unbegreiflichkeit\. Denn auch wenn wir bei der Erforschung ihrer Ratschlüsse scheitern, lernen wir doch gerade im Scheitern umso sicherer, wen wir fürchten sollen\. Auf diese Geheimnisse jener Weisheit richtete Paulus sein Streben, als er sagte: „O Tiefe des Reichtums der Weisheit und des Wissens Gottes\! Wie unbegreiflich sind seine Urteile, wie unerforschlich seine Wege\![^bible-085f2d44-2b90-4aa3-bc46-e26eb353efaa] Wer hat denn die Gedanken des Herrn erkannt? Oder wer war sein Ratgeber?[^bible-cb0d5f58-38c8-4c19-83f6-59fb05719309]“ Schon weiter oben ermüdet Paulus bei eben dieser Suche, doch gerade im Ermüden erkennt er seine eigene Schwäche immer besser\. Dort sagt er zuvor: „O Mensch, wer bist du, dass du Gott widersprichst? Sagt etwa das Gebilde zu dem, der es geformt hat: ‚Warum hast du mich so gemacht?‘[^bible-130660d1-ea48-4ccf-8689-7882ef7d5814]“ Weil Paulus also nicht bis zu Gottes Geheimnissen vordringen konnte, kehrte er zur Erkenntnis seiner eigenen Schwäche zurück\. Indem er an seine Grenzen stieß, besann er sich wieder darauf, was er selbst zu lernen hatte\. So fand er, wenn ich so sagen darf, die Geheimnisse der Weisheit, ohne sie zu finden\. Denn als er bei der Suche nach den Ratschlüssen von oben ermüdete, lernte er, Gott in größerer Demut zu fürchten\. Seine Schwäche hatte ihm die innerste Erkenntnis Gottes verwehrt; seine Demut aber verband ihn umso wahrhaftiger mit Gott\. Zofar hat sich also durch sein Streben nach Wissen zwar Kenntnisse erworben, doch in der Dreistigkeit seiner aufgeblasenen Rede zeigt sich seine Unwissenheit\. Weil es ihm selbst an Ernst fehlt, wünscht er dem, der besser ist als er, was dieser schon hat: „Ach, wenn Gott doch mit dir spräche und dir seine Lippen öffnete, um dir die Geheimnisse der Weisheit zu zeigen\![^bible-9cec76b2-4e9a-4d19-b90b-0f2f0146f7fd]“ Mit diesem Wunsch stellt er auch die Weisheit zur Schau, in der er sich seinem Freund überlegen glaubt, und fügt sogleich hinzu: „Und dass sein Gesetz vielgestaltig ist\.[^bible-2cc23620-cc82-497e-bdc1-38e967f171ca]“ Was ist hier unter dem Gesetz Gottes anderes zu verstehen als die Liebe? Durch sie lesen wir jederzeit in unserem Inneren, wie wir die Gebote des Lebens im Handeln befolgen sollen\. Denn über dieses Gesetz sagt die Wahrheit: „Das ist mein Gebot: dass ihr einander liebt\.[^bible-0889ff00-0c42-4b1e-a94f-3387d6c6865f]“ Darüber sagt Paulus: „Die Erfüllung des Gesetzes ist die Liebe\.[^bible-2a74b1be-1890-4917-bff7-d1207bbc1a3a]“ Und an anderer Stelle sagt er darüber: „Tragt einer des anderen Lasten, und so werdet ihr das Gesetz Christi erfüllen\.[^bible-fea2886f-e968-4de4-a2bb-a439d93e5db8]“ Denn was ließe sich unter dem Gesetz Christi treffender verstehen als die Liebe? Wir verwirklichen sie wahrhaft, wenn wir aus Liebe die Lasten unserer Brüder tragen\.
+
+## Bibelverweise
+
+[^bible-085f2d44-2b90-4aa3-bc46-e26eb353efaa]: Röm 11,33
+[^bible-0889ff00-0c42-4b1e-a94f-3387d6c6865f]: Joh 15,12
+[^bible-130660d1-ea48-4ccf-8689-7882ef7d5814]: Röm 9,20
+[^bible-2a74b1be-1890-4917-bff7-d1207bbc1a3a]: Röm 13,10
+[^bible-2cc23620-cc82-497e-bdc1-38e967f171ca]: Hi 11,6
+[^bible-9cec76b2-4e9a-4d19-b90b-0f2f0146f7fd]: Hi 11,5–Hi 11,6
+[^bible-cb0d5f58-38c8-4c19-83f6-59fb05719309]: Röm 11,34
+[^bible-fea2886f-e968-4de4-a2bb-a439d93e5db8]: Gal 6,2

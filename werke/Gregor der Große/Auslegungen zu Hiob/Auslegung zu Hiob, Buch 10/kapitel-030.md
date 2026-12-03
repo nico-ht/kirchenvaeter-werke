@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 10 – Kapitel 30: Eigene Schuld zu meiden genügt nicht: Wer Gottes Vergebung erbittet, muss auch dem Nächsten vergeben
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-10#kapitel-ca5e1ede-e4d6-4f33-0e55-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Manchmal aber machen wir unser Herz von all dem frei und wehren unerlaubte Regungen auch dann ab, wenn wir nicht beten\. Doch weil wir uns selbst seltener etwas zuschulden kommen lassen, verzeihen wir anderen ihre Verfehlungen umso zögernder\. Je wachsamer sich unser Geist davor hütet, selbst zu sündigen, desto heftiger sträubt er sich gegen das Unrecht, das ihm ein anderer zufügt\. So kommt es, dass einer umso zögernder verzeiht, je mehr er durch seine Fortschritte gelernt hat, sich vor eigener Schuld zu hüten\. Und je mehr er sich scheut, einem anderen Unrecht zu tun, desto härter will er das Unrecht bestrafen, das ihm selbst geschieht\. Doch was könnte schlimmer sein als der Makel des Grolls, der vor den Augen des Richters die Liebe nicht befleckt, sondern tötet? Jede Schuld befleckt das Leben der Seele, doch der Groll, an dem man gegen den Nächsten festhält, tötet es\. Denn er bohrt sich wie ein Schwert in den Geist, und seine Spitze durchstößt selbst das verborgenste Innere\. Wird das Schwert nicht zuerst aus dem durchbohrten Herzen gezogen, erlangt man im Gebet keinerlei Hilfe von Gott\. Denn auch auf verwundete Glieder kann man keine Heilmittel auftragen, solange das Eisen nicht aus der Wunde gezogen ist\. Darum sagt die Wahrheit selbst: „Wenn ihr den Menschen ihre Sünden nicht vergebt, wird auch euer Vater im Himmel euch eure Sünden nicht vergeben\.[^bible-113d16be-4f8d-4c96-80f8-24878025c8e5]“ Darum mahnt sie: „Wenn ihr euch zum Gebet hinstellt, dann vergebt, falls ihr etwas gegen einen anderen habt\.[^bible-8a409b7b-c9e3-4bef-9bba-52ec5a85ed1e]“ Darum sagt sie wiederum: „Gebt, und euch wird gegeben werden[^bible-e73849f8-3454-437b-8e82-8a93dad7eb5c]; vergebt, und euch wird vergeben werden\.[^bible-2bf3da99-4276-4251-9bd5-7b4dfb4163b6]“ Darum hat sie die Barmherzigkeit zur Bedingung gemacht, als sie diese Bitte festlegte: „Vergib uns unsere Schuld, wie auch wir unseren Schuldnern vergeben\.[^bible-ef574bc3-8829-4015-80a4-84bd4f259eaa]“ So sollen wir das Gute, um das wir Gott mit zerknirschtem Herzen bitten, zuerst selbst im Umgang mit dem Nächsten tun\. Erst dann also erheben wir unser Angesicht wirklich ohne Makel[^bible-51b7d9a5-7f77-4ec7-93de-0b4e1fc691a6], wenn wir weder selbst tun, was böse und verboten ist, noch aus Eifer für die eigene Sache an dem festhalten, was man uns angetan hat\. Denn beim Beten drückt tiefe Scham unseren Geist nieder, wenn ihn noch sein eigenes Tun befleckt oder ihn der Groll anklagt, den er wegen der Bosheit eines anderen nicht fahren lässt\. Wer sich von beidem gereinigt hat, erhebt sich sogleich, nun frei, zu dem, was folgt: „Und du wirst fest stehen und dich nicht fürchten\.[^bible-51b7d9a5-7f77-4ec7-93de-0b4e1fc691a6]“ Denn je fester einer in seinen guten Taten steht, desto weniger zittert er vor dem Richter\. Wer standhaft bleibt, überwindet die Furcht\. Denn wer sich gewissenhaft bemüht, auszuführen, was der Schöpfer mit Milde gebietet, denkt auch ohne Furcht an das, was dieser in furchterregender Weise androht\.
+
+## Bibelverweise
+
+[^bible-113d16be-4f8d-4c96-80f8-24878025c8e5]: Mt 6,15
+[^bible-2bf3da99-4276-4251-9bd5-7b4dfb4163b6]: Lk 6,37
+[^bible-51b7d9a5-7f77-4ec7-93de-0b4e1fc691a6]: Hi 11,15
+[^bible-8a409b7b-c9e3-4bef-9bba-52ec5a85ed1e]: Mk 11,25
+[^bible-e73849f8-3454-437b-8e82-8a93dad7eb5c]: Lk 6,38
+[^bible-ef574bc3-8829-4015-80a4-84bd4f259eaa]: Mt 6,12

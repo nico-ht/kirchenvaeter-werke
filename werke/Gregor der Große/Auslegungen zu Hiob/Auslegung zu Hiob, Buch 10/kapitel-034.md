@@ -1,0 +1,16 @@
+# Auslegung zu Hiob, Buch 10 – Kapitel 34: Gott richtet den verzagten Gerechten auf, dessen Leben wie der Morgenstern den Glanz des kommenden Richters ankündigt
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-10#kapitel-2fac00d3-af82-43b5-0e59-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und wenn du meinst, es sei aus mit dir, wirst du aufgehen wie der Morgenstern[^bible-cf23c452-bd86-4379-a0e5-0b932fdb10d3]\.“
+
+Denn oft bedrängen uns so viele Versuchungen, dass uns schon ihre bloße Zahl beinahe in die Verzweiflung stürzt\. Wenn der Geist darüber in Überdruss verfällt, nimmt er oft kaum noch wahr, welchen Schaden seine Tugend erleidet\. Ganz vom Schmerz erfüllt und doch, als spürte er ihn schon gar nicht mehr, zerbricht er und kann nicht im Einzelnen ermessen, wie sehr ihn der Aufruhr seiner Gedanken verwüstet\. Er sieht sich jeden Augenblick dem Sturz nahe, und gerade der Kummer hindert ihn erst recht daran, zu den Waffen der Gegenwehr zu greifen\. Wohin er auch die Augen wendet, überall umfängt sie Dunkelheit\. Und weil die Finsternis ihm unablässig die Sicht versperrt, sieht der betrübte Geist nichts als Finsternis\. Doch beim barmherzigen Richter erwirkt oft gerade diese Traurigkeit, die uns selbst das Beten schwer macht, auf feinere Weise Erhörung für uns\. Denn dann sieht der Schöpfer das Dunkel unseres Kummers und lässt die Strahlen des entzogenen Lichts wieder auf uns fallen\. Von seinen Gaben aufgerichtet, lebt der Geist sogleich wieder auf, den eben noch die gegen ihn kämpfenden Laster mit der Ferse des Hochmuts niederdrückten\. Sogleich schüttelt er die Last der Erstarrung ab und bricht aus der Finsternis seiner Verwirrung zum Licht der Schau durch\. Sogleich erhebt er sich zur Freude über sein Vorankommen, er, den die Verzweiflung mitten in den Versuchungen noch tiefer hinabdrängte\. Ohne Widerstreit der Gedanken achtet er das Gegenwärtige gering, und ohne dass ihn ein Zweifel hemmt, vertraut er auf die kommende Vergeltung\. Wenn also der Gerechte meint, es sei aus mit ihm, geht er auf wie der Morgenstern[^bible-cf23c452-bd86-4379-a0e5-0b932fdb10d3]\. Denn kaum beginnt ihn das Dunkel der Versuchungen zu umfangen, da wird er zum Licht der Gnade hin erneuert\. In sich selbst zeigt er den Tag der Gerechtigkeit, obwohl er eben noch, dem Sturz nahe, die Nacht der Schuld fürchtete\. Zu Recht wird das Leben des Gerechten mit dem Morgenstern verglichen\. Denn der Morgenstern eilt der Sonne voraus und kündigt den Tag an\. Und was ruft uns die Unschuld der Heiligen anderes zu als den Glanz des Richters, der ihnen folgt? Wenn wir sie bewundern, erkennen wir ja, was wir von der Majestät des wahren Lichts zu halten haben\. Noch sehen wir die Macht unseres Erlösers nicht, und doch bewundern wir seine Kraft im Wandel seiner Erwählten\. Weil uns also das Leben der Guten, wenn wir es betrachten, die Kraft der Wahrheit vor Augen stellt, kommt der Morgenstern in seinem Glanz noch vor der Sonne zu uns\.
+
+## Bibelverweise
+
+[^bible-cf23c452-bd86-4379-a0e5-0b932fdb10d3]: Hi 11,17
