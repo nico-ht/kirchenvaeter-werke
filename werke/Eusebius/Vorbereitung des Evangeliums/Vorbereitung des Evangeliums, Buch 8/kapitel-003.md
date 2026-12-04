@@ -1,0 +1,14 @@
+# Vorbereitung des Evangeliums, Buch 8 – Kapitel 3: Demetrios empfiehlt, für eine genaue Übersetzung des jüdischen Gesetzes sechs kundige Älteste je Stamm zu berufen
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-8#kapitel-317b4d46-0827-47ea-31e9-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+‚An den großen König, von Demetrios\. Du hast angeordnet, König, die Bücher zusammenzutragen, die zur Vervollständigung der Bibliothek noch fehlen, und die schadhaften Bücher fachgerecht instand zu setzen\. Ich habe mich dieser Aufgabe mit aller Sorgfalt angenommen und lege dir nun Folgendes vor: Die Bücher des jüdischen Gesetzes fehlen noch, zusammen mit einigen wenigen anderen\. Sie sind nämlich in hebräischer Schrift und Sprache abgefasst\. Wie Kenner berichten, hat man sie jedoch nachlässig und nicht ihrem tatsächlichen Wortlaut gemäß aufgezeichnet\. Denn bisher ist diesen Büchern keine königliche Fürsorge zuteilgeworden\. Auch sie solltest du in einer sorgfältig überprüften Fassung besitzen, denn diese Gesetzgebung ist von besonderer Weisheit und ohne Makel, da sie göttlich ist\. Deshalb haben weder die Schriftsteller und Dichter noch die vielen Geschichtsschreiber die genannten Bücher oder die Männer erwähnt, die nach ihnen gelebt haben\. Denn die darin zum Ausdruck kommende Anschauung ist von einer besonderen Reinheit und Würde, wie Hekataios von Abdera sagt\.
+
+Wenn du es also für richtig hältst, König, soll man dem Hohepriester in Jerusalem schreiben und ihn bitten, aus jedem Stamm sechs ältere Männer zu entsenden, die sich durch einen besonders vorbildlichen Lebenswandel auszeichnen und mit den Bestimmungen ihres Gesetzes vertraut sind\. So können wir prüfen, worin die Mehrheit übereinstimmt, zu einer genauen Übersetzung gelangen und ihr einen hervorgehobenen Platz geben, wie es der Sache und deinem Vorhaben angemessen ist\. Möge dir das Glück immer zur Seite stehen\.‘ Nachdem der Bericht vorgelegt worden war, ließ der König Eleazar in dieser Angelegenheit schreiben und ihm auch mitteilen, dass die Gefangenen freigekauft worden waren\. Für die Anfertigung von Mischgefäßen, Schalen, einem Tisch und Gefäßen für Trankopfer stellte er außerdem Gold im Gewicht von fünfzig Talenten, siebzig Talente Silber und eine beträchtliche Menge Edelsteine bereit\. Er wies die Schatzverwalter an, den Handwerkern bei der Auswahl freie Hand zu lassen und ihnen das Ausgewählte zu geben\. Für Opfer und die übrigen Ausgaben stellte er rund hundert Talente in Münzgeld bereit\.
+
+Über die Ausführung werden wir dir berichten, sobald wir die Abschriften der Briefe wiedergegeben haben\. Der Brief des Königs lautete:

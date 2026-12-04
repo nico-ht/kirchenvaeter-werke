@@ -1,0 +1,16 @@
+# Vorbereitung des Evangeliums, Buch 8 – Kapitel 4: Ptolemaios versichert Eleazar seines Wohlwollens und bittet ihn um Übersetzer für das jüdische Gesetz
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-8#kapitel-299d6bb0-8a73-45f1-31ea-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+‚König Ptolemaios entbietet dem Hohenpriester Eleazar seinen Gruß und wünscht ihm Gesundheit\.
+
+In unserem Land sind viele Juden ansässig, die die Perser zur Zeit ihrer Herrschaft aus Jerusalem verschleppt hatten\. Weitere kamen mit unserem Vater als Gefangene nach Ägypten\. Viele von ihnen nahm er zu höherem Sold ins Heer auf\. Auch die schon zuvor Ansässigen hielt er für zuverlässig\. Er ließ Festungen bauen und übergab sie ihnen, um durch sie das ägyptische Volk in Furcht zu halten\. Deshalb begegnen auch wir, seit wir die Herrschaft übernommen haben, allen mit größerem Wohlwollen, deinen Landsleuten aber in ganz besonderem Maße\. Wir haben mehr als hunderttausend Gefangene freigelassen und denen, die sie in ihrer Gewalt hatten, den ihrem Wert entsprechenden Preis in Silber gezahlt\. Damit machen wir zugleich wieder gut, was durch das ungestüme Drängen der Menge an Unrecht geschehen sein mag\. Wir sind überzeugt, damit ein frommes Werk zu tun, und bringen es dem höchsten Gott als Dankgabe dar\. Er hat uns die Herrschaft in Frieden und mit höchstem Ansehen in aller Welt bewahrt\. Diejenigen, die im kräftigsten Alter standen, haben wir dem Heer zugeteilt\. Diejenigen aber, die sich für den Dienst in unserer Nähe eigneten und die ich des Vertrauens am Hof für würdig hielt, habe ich dort eingesetzt\.
+
+Wir wollen dir ebenso wie allen Juden in der ganzen Welt und den kommenden Generationen einen Gefallen tun\. Deshalb haben wir beschlossen, euer Gesetz aus der Schrift, die bei euch hebräisch heißt, in die griechische zu übertragen, damit es auch bei uns in der Bibliothek neben den übrigen königlichen Büchern steht\. Du tust also gut daran und wirst unserem Bemühen gerecht, wenn du aus jedem Stamm sechs ältere Männer auswählst, die ein rechtschaffenes Leben geführt haben, mit dem Gesetz vertraut sind und es übersetzen können\. So soll sich aus den Urteilen der Mehrheit ergeben, worin Übereinstimmung besteht, denn bei der Beratung geht es um Fragen von großer Tragweite\. Wir erwarten nämlich, dass uns die Vollendung dieses Werks großen Ruhm eintragen wird\. In dieser Angelegenheit haben wir Andreas, einen der Befehlshaber der Leibwache, und Aristeas zu dir entsandt, die beide bei uns in Ehren stehen\. Sie sollen mit dir darüber sprechen und die ersten Weihegaben für den Tempel sowie hundert Talente Silber für die Opfer und die übrigen Ausgaben überbringen\.
+
+Schreib auch du uns, worüber du möchtest\. Damit machst du uns eine Freude und handelst, wie es unserer Freundschaft entspricht\. Du kannst gewiss sein, dass deine Wünsche so rasch wie möglich erfüllt werden\. Leb wohl\.‘ Darauf antwortete Eleazar in angemessener Weise:

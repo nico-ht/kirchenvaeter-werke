@@ -1,0 +1,12 @@
+# Vorbereitung des Evangeliums, Buch 8 – Kapitel 2: Auf Demetrios’ Vorschlag veranlasst der König die Übersetzung der jüdischen Gesetze für seine Bibliothek
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-8#kapitel-936e7033-77ba-4a6c-31e8-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Nachdem Demetrios von Phaleron zum Leiter der königlichen Bibliothek ernannt worden war, erhielt er beträchtliche Geldmittel, um alle Bücher der bewohnten Welt zusammenzutragen\. Er kaufte Bücher und ließ Abschriften anfertigen\. So führte er den Plan des Königs zu Ende, soweit es an ihm lag\. Als man ihn nun in unserer Gegenwart fragte, wie viele Zehntausend Bücher schon vorhanden seien, antwortete er: ‚Mehr als zweihunderttausend, mein König\. Ich werde mich bemühen, in kurzer Zeit die noch fehlenden Bücher zu beschaffen, damit es fünfhunderttausend werden\. Mir wurde auch berichtet, dass die Gesetze der Juden es verdienen, abgeschrieben und in deine Bibliothek aufgenommen zu werden\.‘ ‚Was hindert dich dann daran, das zu tun?‘, fragte der König\. ‚Dir ist doch alles zugeteilt worden, was du dafür brauchst\.‘ Demetrios antwortete: ‚Dazu braucht es eine Übersetzung\. Denn in Judäa verwendet man eigene Schriftzeichen, so wie auch die Ägypter ihre Schriftzeichen auf eigene Weise anordnen\. Ebenso haben die Juden eine eigene Sprache\. Man nimmt zwar an, sie sprächen Syrisch, doch das stimmt nicht: Es ist eine andere Sprache\.‘
+
+Als der König das alles erfahren hatte, gab er den Auftrag, an den Hohepriester der Juden zu schreiben, damit das Besprochene ausgeführt würde\.“ Nach weiteren Ausführungen fährt Aristaios fort: „Als dies geschehen war, befahl der König Demetrios, einen Bericht über die Aufnahme der jüdischen Bücher vorzulegen\. Bei diesen Königen wurde nämlich alles durch Anordnungen und mit großer Sorgfalt geregelt; nichts geschah nachlässig oder aufs Geratewohl\. Deshalb habe ich den Bericht und die Abschriften der Briefe festgehalten, ebenso die Zahl der übersandten Stücke und die Ausführung jedes einzelnen, denn jedes zeichnete sich durch Pracht und Kunstfertigkeit aus\. Hier ist die Abschrift des Berichts:
