@@ -1,0 +1,12 @@
+# Vorbereitung des Evangeliums, Buch 13 – Kapitel 8: Weil Sokrates freiwillig in Athen blieb, brechen seine Fluchtpläne die Zusage, sich an die Gesetze zu halten
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-13#kapitel-02e26b8b-d125-474e-3234-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Damals aber hast du dich damit gebrüstet, dass du nicht hadern würdest, wenn du sterben müsstest\. Du zogst vielmehr, wie du sagtest, den Tod der Verbannung vor\. Jetzt aber schämst du dich weder für deine damaligen Worte noch nimmst du Rücksicht auf uns, die Gesetze: Du versuchst, uns zugrunde zu richten\. Du tust genau das, was der erbärmlichste Sklave tun würde: Du versuchst davonzulaufen und setzt dich damit über die Abmachungen und Zusagen hinweg, an die du dich uns gegenüber als Bürger gebunden hast\. Beantworte uns also zuerst diese Frage: Sagen wir die Wahrheit oder nicht, wenn wir behaupten, dass du durch dein Handeln, nicht durch Worte, zugesagt hast, dich als Bürger nach uns zu richten?“ „Was sollen wir darauf sagen, Kriton? Können wir etwas anderes tun, als es zuzugeben?“ „Wir müssen es zugeben, Sokrates\.“ „‚Was tust du dann anderes‘, würden sie sagen, ‚als dich über die Abmachungen und Zusagen hinwegzusetzen, die du mit uns selbst eingegangen bist? Du hast doch nicht unter Zwang zugestimmt, bist nicht getäuscht worden und wurdest auch nicht gedrängt, dich in kurzer Zeit zu entscheiden\. Du hattest vielmehr siebzig Jahre Zeit\. In all den Jahren hättest du fortgehen können, wenn wir dir nicht gefallen hätten und dir die Zusagen nicht gerecht erschienen wären\.
+
+Doch weder Lakedaimon noch Kreta hast du vorgezogen, obwohl du immer wieder sagst, dass dort gute Gesetze gelten\. Auch keiner anderen Stadt hast du den Vorzug gegeben, weder einer griechischen noch einer Stadt der Barbaren\. Stattdessen bist du seltener aus dieser Stadt fortgereist als die Lahmen, die Blinden und die übrigen Behinderten\. Daran sieht man, wie viel besser dir die Stadt und wir, die Gesetze, gefallen haben als den anderen Athenern\. Denn wem könnte eine Stadt ohne Gesetze gefallen? Und jetzt hältst du dich nicht an das Vereinbarte? Wenn du auf uns hörst, Sokrates, wirst du dich daran halten\.
