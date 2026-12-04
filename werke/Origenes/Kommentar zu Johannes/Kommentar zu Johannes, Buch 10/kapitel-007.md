@@ -1,0 +1,24 @@
+# Kommentar zu Johannes, Buch 10 – Kapitel 7: Jesus bleibt nur kurz in Kafarnaum, das wenig von seiner Lehre fasst, den Jüngern aber bleibt er alle Tage nahe
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-10#kapitel-76067102-1d3d-4aaf-33c3-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aus dem vorliegenden Abschnitt schließen wir nun, dass der Retter am sechsten Tag, als sich bei der Hochzeit in Kana in Galiläa[^bible-b7008945-3ee1-4904-8583-a4774a56d29b] die Fügung vollzog, mit seiner Mutter, seinen Brüdern und seinen Jüngern nach Kafarnaum hinabging[^bible-48fd0698-d203-4f51-9bb6-e6d95445140d]\. Der Name bedeutet ‚Acker des Zuspruchs‘\. Denn nach der Freude am Wein musste der Retter mit seiner Mutter und den Jüngern auch zum Acker des Zuspruchs kommen\. Im Blick auf die Früchte, die auf dem Acker in Fülle wachsen sollten, wollte er denen Zuspruch geben, die seine Jünger wurden, und der Seele, die ihn aus dem Heiligen Geist empfangen hatte[^bible-8987176f-3f4a-481b-ad5e-49e704f60ed2], oder aber denen, die dort Hilfe erfahren hatten\. Zu fragen ist allerdings, warum seine Brüder nicht zur Hochzeit eingeladen werden und nicht einmal dort waren \(es steht ja nichts davon da\), wohl aber mit ihm, seiner Mutter und den Jüngern nach Kafarnaum hinabgehen[^bible-48fd0698-d203-4f51-9bb6-e6d95445140d]\. Ferner ist zu prüfen, warum sie jetzt weder nach Kafarnaum hineingehen noch hinaufgehen, sondern dorthin hinabgehen\.
+
+Überlege also, ob hier mit den Brüdern die Mächte gemeint sind, die mit ihm hinabgingen\. Nach den Deutungen, die wir vorgetragen haben, werden sie nicht zur Hochzeit geladen; weiter unten aber, bei Menschen, die geringer sind als jene, die den Namen von Jüngern Christi tragen, erfahren sie auf andere Weise Hilfe\. Denn wenn seine Mutter gerufen wird, gibt es Menschen, die Frucht bringen\. Zu ihnen geht der Herr selbst hinab, mit den Dienern des Wortes und den Jüngern, um solchen Menschen zu helfen; auch seine Mutter ist bei ihm\. Die Leute, die Kafarnaum genannt werden, scheinen Jesus und die, die mit ihm hinabgehen, nicht für längere Zeit bei sich aufnehmen zu können\. Daher bleiben sie zwar bei ihnen, aber nicht viele Tage[^bible-48fd0698-d203-4f51-9bb6-e6d95445140d]\. Denn der Acker des Zuspruchs dort unten kann die Erleuchtung über eine größere Zahl von Lehren nicht fassen; er kann nur eine geringere Zahl von Lehren aufnehmen\.
+
+Um den Unterschied zwischen denen zu erkennen, die Jesus in höherem oder geringerem Maße aufnehmen, müssen wir dem Wort ‚Dort blieben sie nicht viele Tage[^bible-48fd0698-d203-4f51-9bb6-e6d95445140d]‘ das Wort aus dem Matthäusevangelium gegenüberstellen\. Es ist an die Jünger des von den Toten Auferstandenen gerichtet, als sie ausgesandt werden, alle Völker zu Jüngern zu machen[^bible-39957a26-4694-499b-8938-d8a74a28551c], und lautet: ‚Seht, ich bin bei euch alle Tage bis zur Vollendung des Zeitalters[^bible-be872c81-92e4-4259-961d-14fcabcb0870]\.‘ Denen nämlich, die alles erkennen werden, was die menschliche Natur erkennen kann, solange sie noch hier ist, wird mit dem Wort ‚Seht, ich bin bei euch[^bible-be872c81-92e4-4259-961d-14fcabcb0870]‘ seine Gegenwart vor Augen gestellt\. Von all dem Licht aber, das in dem aufgeht, was geschaut werden wird, und den überaus Seligen mehr Tage schenkt, spricht das Wort ‚alle Tage bis zur Vollendung des Zeitalters‘\. Von den Menschen in Kafarnaum dagegen, zu denen als Geringeren nicht nur Jesus, sondern auch seine Mutter, seine Brüder und die Jünger hinabgehen[^bible-48fd0698-d203-4f51-9bb6-e6d95445140d], heißt es: ‚Dort blieben sie nicht viele Tage\.‘
+
+Manche werden sich wohl, und nicht ohne Grund, fragen, ob der, der ‚Seht, ich bin bei[^bible-be872c81-92e4-4259-961d-14fcabcb0870] …‘ gesagt hat, nach all den Tagen dieses Zeitalters nicht mehr bei denen sein wird, die ihn ‚bis zur Vollendung des Zeitalters[^bible-be872c81-92e4-4259-961d-14fcabcb0870]‘ aufgenommen haben\. Denn das ‚bis[^bible-be872c81-92e4-4259-961d-14fcabcb0870]‘ bezeichnet so etwas wie eine zeitliche Grenze\. Darauf ist zu antworten, dass ‚Ich bin bei euch[^bible-be872c81-92e4-4259-961d-14fcabcb0870]‘ nicht dasselbe ist wie ‚in euch‘\. Vielleicht wäre es also genauer zu sagen, der Retter sei nicht ‚in‘ denen, die seine Jünger werden, sondern ‚bei‘ ihnen, solange sie im Geist noch nicht zur Vollendung des Zeitalters gelangt sind\.
+
+## Bibelverweise
+
+[^bible-39957a26-4694-499b-8938-d8a74a28551c]: Mt 28,19
+[^bible-48fd0698-d203-4f51-9bb6-e6d95445140d]: Joh 2,12
+[^bible-8987176f-3f4a-481b-ad5e-49e704f60ed2]: Mt 1,18
+[^bible-b7008945-3ee1-4904-8583-a4774a56d29b]: Joh 2,1
+[^bible-be872c81-92e4-4259-961d-14fcabcb0870]: Mt 28,20
