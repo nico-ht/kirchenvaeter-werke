@@ -15,6 +15,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Homilien über Lukas](Homilien%20%C3%BCber%20Lukas/) · 39 Werke
 - [Homilien über Numeri](Homilien%20%C3%BCber%20Numeri/) · 28 Werke
 - [Homilien über die Richter](Homilien%20%C3%BCber%20die%20Richter/) · 9 Werke
+- [Kommentar zu Johannes](Kommentar%20zu%20Johannes/) · 7 Werke
 - [Kommentar zu Matthäus](Kommentar%20zu%20Matth%C3%A4us/) · 10 Werke
 - [Predigten zu Exodus](Predigten%20zu%20Exodus/) · 13 Werke
 - [Predigten zu Genesis](Predigten%20zu%20Genesis/) · 16 Werke

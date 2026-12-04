@@ -224,6 +224,13 @@
     "contentRevision": "sha256:5d895e3306592d78ebad32edc7a8bb696b7cc46b89110433fcee79822b8de80b"
   },
   {
+    "workId": "42808277-6c07-4fd5-f3a4-08df2bc1c26d",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 10",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 10",
+    "contentRevision": "sha256:0b02ecca44b2803db677c6b4c334431e6a44219c28837d27c38c322bc6987c0c"
+  },
+  {
     "workId": "2c82ca41-ea08-4bd4-d644-08deae1634d4",
     "authorName": "Ambrosius von Mailand",
     "title": "Kommentar zu Lukas, Buch 2",
@@ -243,6 +250,20 @@
     "title": "Kommentar zu Lukas, Buch 4",
     "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 4",
     "contentRevision": "sha256:ef90f153e660e274de07bb44627dae2f1374f26dd370fcc2d7a90b968bb0540c"
+  },
+  {
+    "workId": "a239afbf-0e55-4b1a-26b8-08df4a002bf7",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 8",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 8",
+    "contentRevision": "sha256:fd1fb301ef60ad37047ead29a4339cf71a630a74a9ac332719b8e9fb38f7dd33"
+  },
+  {
+    "workId": "fd0b3386-0943-4f75-26b9-08df4a002bf7",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 9",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 9",
+    "contentRevision": "sha256:cb8bb324b4b7c47c2301e8b5f0c6453a727f8252bcbcc8d1b76a00109974eef2"
   },
   {
     "workId": "7a9c7d00-d3c4-4ba5-26b4-08df4a002bf7",
@@ -2793,6 +2814,90 @@
     "contentRevision": "sha256:8a0047258ba64418682096bb6c50ef2dcda1caacb49be1966db89a5ede597975"
   },
   {
+    "workId": "c1cb7aed-d551-4d3d-d873-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 1",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 1",
+    "contentRevision": "sha256:f3d188ab5d49c55defd1baec247f4e13b9243a45a013fd58808290eca880342e"
+  },
+  {
+    "workId": "d988ecd9-c3fa-41e2-d87c-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 10",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 10",
+    "contentRevision": "sha256:5045fc5aa98843d9af740bc22e45215a285036355d00ea74aca9b967cf7e22b1"
+  },
+  {
+    "workId": "3e89997f-e91a-493c-d883-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 12",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 12",
+    "contentRevision": "sha256:a852d1b73068af2da9775617c840f3bb7b7e13a9464c6be15d272847ec043970"
+  },
+  {
+    "workId": "68c182a5-9d29-420a-d87f-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 13",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 13",
+    "contentRevision": "sha256:e0afc77d4880672de11b3b6725c2132c3660340be4eb7af531adf32efacb7294"
+  },
+  {
+    "workId": "b05f879d-418a-4086-d874-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 2",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 2",
+    "contentRevision": "sha256:b0aa5203f9dfdbe48105baf69851948051a335a9e425b98a971533f9a82d1953"
+  },
+  {
+    "workId": "76675b65-a573-4f16-d875-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 3",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 3",
+    "contentRevision": "sha256:78a552e76b36ba7653fbd3021d6604e24d50f13b6ee444f34611d8ded18a7918"
+  },
+  {
+    "workId": "fd40f85c-0154-46f6-d876-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 4",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 4",
+    "contentRevision": "sha256:8861bce2f08db6ddce034234de0cf9ac9c573df3bc5bff00c9463c4b0551f3ce"
+  },
+  {
+    "workId": "5edcbaf4-ee0d-4707-d877-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 5",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 5",
+    "contentRevision": "sha256:af969dc4b25a402d19b11bb4be424acd51690d9449d8d642ad0749307ef289a7"
+  },
+  {
+    "workId": "2e0fad1d-5fee-409f-d878-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 6",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 6",
+    "contentRevision": "sha256:32eaa0c07788f5f3640cade1de18ab8eb3c0145872e34bfdd29f124fb5a3d18f"
+  },
+  {
+    "workId": "dc43f5bc-ed29-46f3-d879-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 7",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 7",
+    "contentRevision": "sha256:40f966033a23b7299acb8e9b03b083d6e264bb0a423c832ccb4f88f7531201ea"
+  },
+  {
+    "workId": "a3802e5b-9ba2-4fc3-d87a-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 8",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 8",
+    "contentRevision": "sha256:8decdf96645d44a058958e34d163ee2a07c01e698a6ca9a69c89372dad055265"
+  },
+  {
+    "workId": "2748fdf9-298b-4eea-d87b-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 9",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 9",
+    "contentRevision": "sha256:da6d0c49366ed0ed77f6045ef0c72c0e5a58501298dc3d9741b01fff763e3a5a"
+  },
+  {
     "workId": "85214496-4932-458c-97a0-08df1efbfc61",
     "authorName": "Eusebius",
     "title": "Über die Märtyrer in Palästina (Kurzfassung)",
@@ -4403,6 +4508,13 @@
     "contentRevision": "sha256:e3f09d07275c82ca7f2ea195cedf2409ae674af96a2e659d9b4aaa583bf95e00"
   },
   {
+    "workId": "ddbfea6b-2292-4ba2-d1b1-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "14. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/14. Homilie über Römer",
+    "contentRevision": "sha256:ebf40bf036ab0d8ef8b786b627445b45a6c5e0f57dba09df8306646aaddd6eac"
+  },
+  {
     "workId": "2c736859-8a68-40ad-30e4-08df44243c92",
     "authorName": "Johannes Chrysostomus",
     "title": "14. Homilie über die Apostelgeschichte",
@@ -4422,6 +4534,13 @@
     "title": "15. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/15. Homilie über Matthäus",
     "contentRevision": "sha256:0aa4f2c8d18419bbf9950e39e97b5e6e06d464370bee60c07f94c598f98ab735"
+  },
+  {
+    "workId": "a5281bb6-3804-4faa-d1b2-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "15. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/15. Homilie über Römer",
+    "contentRevision": "sha256:051df2288f36a9888ae2a19d86761856d291bae006a987e7889af1991d1e5ea3"
   },
   {
     "workId": "e5df5d1b-a0e6-415b-30e6-08df44243c92",
@@ -6888,6 +7007,41 @@
     "contentRevision": "sha256:71a869ecf1155e676f1c964af5af08bd70e7295eda0a96a4068e935c72b06553"
   },
   {
+    "workId": "d7eb21f5-791a-4e85-26aa-08df4a002bf7",
+    "authorName": "Optatus von Milevis",
+    "title": "Gegen die Donatisten, Buch 2",
+    "directory": "werke/Optatus von Milevis/Gegen die Donatisten/Gegen die Donatisten, Buch 2",
+    "contentRevision": "sha256:eb8d57acc548486584823eca80b69dccc7123c1a8030b007d4eb8617ba968694"
+  },
+  {
+    "workId": "77a8be4c-a1e0-4926-26ab-08df4a002bf7",
+    "authorName": "Optatus von Milevis",
+    "title": "Gegen die Donatisten, Buch 3",
+    "directory": "werke/Optatus von Milevis/Gegen die Donatisten/Gegen die Donatisten, Buch 3",
+    "contentRevision": "sha256:f3dcf4cd88f48f248463dca79d97f0c9c932974d67697fa3d31c4e016401ecb9"
+  },
+  {
+    "workId": "1bcf2f58-94ff-4b7d-26ac-08df4a002bf7",
+    "authorName": "Optatus von Milevis",
+    "title": "Gegen die Donatisten, Buch 4",
+    "directory": "werke/Optatus von Milevis/Gegen die Donatisten/Gegen die Donatisten, Buch 4",
+    "contentRevision": "sha256:691d499fc46eab17cebc3f76e51d35cdf67716ae8918384f6dc6c4a4b1e0d768"
+  },
+  {
+    "workId": "98535a6d-2c62-45ce-26ad-08df4a002bf7",
+    "authorName": "Optatus von Milevis",
+    "title": "Gegen die Donatisten, Buch 6",
+    "directory": "werke/Optatus von Milevis/Gegen die Donatisten/Gegen die Donatisten, Buch 6",
+    "contentRevision": "sha256:a89baaff08c67d0bec1017efb77b843b0084d3cbe9ff138c3a6eca2c1c7e1ebf"
+  },
+  {
+    "workId": "838c4d9b-e91c-4b5b-26ae-08df4a002bf7",
+    "authorName": "Optatus von Milevis",
+    "title": "Gegen die Donatisten, Buch 7",
+    "directory": "werke/Optatus von Milevis/Gegen die Donatisten/Gegen die Donatisten, Buch 7",
+    "contentRevision": "sha256:fb867c4c5e891dddd5ef900e1d753807271a10ffc4bb4d075849c11735017a08"
+  },
+  {
     "workId": "42e1cce6-4fcf-4322-a670-08df44cc0105",
     "authorName": "Origenes",
     "title": "1. Homilie über Jeremia",
@@ -8202,6 +8356,55 @@
     "title": "Kommentar zu Genesis (Fragmente)",
     "directory": "werke/Origenes/Fragmente zu Genesis/Kommentar zu Genesis (Fragmente)",
     "contentRevision": "sha256:dbc3f48cea9490cb5a5a49b0723a3a156f595fde96cdf2a38a58829a87d09bfd"
+  },
+  {
+    "workId": "0761e106-17f0-4078-59b4-08deb3e82ecc",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 1",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 1",
+    "contentRevision": "sha256:7dfe91f7d9ae608bfa17f167b03177d2f9effff94cb569f9b1689ac5e736a4b0"
+  },
+  {
+    "workId": "15382bbc-4970-477b-d886-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 10",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 10",
+    "contentRevision": "sha256:c62d000faab5a277dd6a1726e5aa3b1606c4d66497df58dbef8e54df7c1cdc25"
+  },
+  {
+    "workId": "744dae6e-2ec7-466f-d887-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 19",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 19",
+    "contentRevision": "sha256:5adb2e89b934a025e7c442e497ab5517ca0fef3d5a13b340b1d1aa370ad7aa39"
+  },
+  {
+    "workId": "fc2961b5-6366-4c23-d888-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 20",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 20",
+    "contentRevision": "sha256:53b0bd9aa4afb74dc614793a150fc50c5bcfff5272e7b461e73c648a8d16c04c"
+  },
+  {
+    "workId": "741e63c7-a854-4769-d889-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 28",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 28",
+    "contentRevision": "sha256:b87c15dd1bf9fafe6ef467fd9973fdd785d554abaa7ae0e7412d40c679adda18"
+  },
+  {
+    "workId": "647c7255-3eb1-423f-d884-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 4",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 4",
+    "contentRevision": "sha256:84cfd904d27ecbd6253f9285f1b77de6069f7d46d12c166ff21fa2aa73ffbfd4"
+  },
+  {
+    "workId": "01155e35-06d4-43be-d885-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 5",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 5",
+    "contentRevision": "sha256:91ba18bb00922dc49a9973ee86240ae261e0423f174e6ceb08702317526b1f1c"
   },
   {
     "workId": "145496ad-9fdb-4250-02f6-08df3837a918",

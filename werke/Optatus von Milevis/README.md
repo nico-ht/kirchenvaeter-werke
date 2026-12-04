@@ -6,4 +6,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Gegen die Donatisten](Gegen%20die%20Donatisten/) · 1 Werk
+- [Gegen die Donatisten](Gegen%20die%20Donatisten/) · 6 Werke
