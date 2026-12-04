@@ -1,0 +1,26 @@
+# Kommentar zu Johannes, Buch 1 – Kapitel 33: Das Wort macht den Menschen für seine Sünde verantwortlich und offenbart ihm den Vater
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-1#kapitel-3608e4f0-e187-4b1d-333e-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn Christus und das gesuchte Wort sind ein und dasselbe\. Auch da, wo der Herr selbst sagt: „Wäre ich nicht gekommen und hätte ich nicht zu ihnen gesprochen, hätten sie keine Sünde\. Jetzt aber haben sie keine Entschuldigung für ihre Sünde[^bible-d81a1e1b-b6a8-4645-87f5-1b4f324c7a6b]“, kann nur dies gemeint sein: Das Wort sagt, dass diejenigen keine Sünde haben, in denen es sich noch nicht voll ausgebildet hat\. Der Sünde schuldig sind dagegen diejenigen, die schon an ihm teilhaben und dennoch den Einsichten zuwiderhandeln, durch die es sich in uns voll ausbildet\. Nur so ist der Satz wahr: „Wäre ich nicht gekommen und hätte ich nicht zu ihnen gesprochen, hätten sie keine Sünde\.[^bible-d81a1e1b-b6a8-4645-87f5-1b4f324c7a6b]“ Prüfen wir die Aussage doch einmal unter der Annahme, dass sie sich, wie die meisten wohl meinen werden, auf den sichtbaren Jesus bezieht\. Wie kann es dann wahr sein, dass diejenigen keine Sünde haben, zu denen er nicht gekommen ist[^bible-d81a1e1b-b6a8-4645-87f5-1b4f324c7a6b]? Dann müssten ja alle, die vor dem Kommen des Erlösers lebten, von jeder Sünde frei sein, weil der dem Fleisch nach sichtbare Jesus noch nicht gekommen war\. Auch alle, denen überhaupt nichts über ihn verkündet wurde, hätten dann keine Sünde\. Wer aber keine Sünde hat, unterliegt offenkundig nicht dem Gericht\.
+
+Das „Wort“ im Menschen, an dem, wie gesagt, unser Geschlecht teilhat, lässt sich in zweifachem Sinn verstehen: zum einen im Sinne der vollen Ausbildung der Einsichten, zu der jeder gelangt, der das Kindesalter hinter sich hat, einzig die Missgebildeten ausgenommen; zum anderen im Sinne seiner höchsten Ausprägung, die sich nur bei den Vollkommenen findet\. Im ersten Sinn ist der Ausspruch zu verstehen: „Wäre ich nicht gekommen und hätte ich nicht zu ihnen gesprochen, hätten sie keine Sünde\. Jetzt aber haben sie keine Entschuldigung für ihre Sünde\.[^bible-d81a1e1b-b6a8-4645-87f5-1b4f324c7a6b]“ Im zweiten Sinn dagegen gilt: „Alle, die vor mir kamen, sind Diebe und Räuber, und die Schafe haben nicht auf sie gehört\.[^bible-f9002eae-2a97-4d22-8969-5014c53018e9]“ Denn bevor das Wort zur Vollendung gelangt, verdient alles im Menschen Tadel, weil es mangelhaft und unvollständig ist\. Das Unvernünftige in uns, das hier bildlich „Schafe[^bible-f9002eae-2a97-4d22-8969-5014c53018e9]“ genannt wird, gehorcht all dem nicht vollkommen\. Und vielleicht gilt im ersten Sinn: „Das Wort wurde Fleisch[^bible-fa80faee-4b73-4c2c-8aff-7f2c15465fae]“, im zweiten aber: „Das Wort war Gott\.[^bible-2d106973-34f8-4386-a47f-c8432effd32a]“
+
+Daran schließt sich die Frage an, ob sich im menschlichen Bereich etwas zwischen „Das Wort wurde Fleisch[^bible-fa80faee-4b73-4c2c-8aff-7f2c15465fae]“ und „Das Wort war Gott[^bible-2d106973-34f8-4386-a47f-c8432effd32a]“ erkennen lässt\. Denkbar wäre etwa, dass sich das Wort von seinem Fleischwerden[^bible-fa80faee-4b73-4c2c-8aff-7f2c15465fae] an neu zusammensetzt und nach und nach immer feiner wird, bis es wieder das ist, was es am Anfang war: Gott, das Wort beim Vater[^bible-2d106973-34f8-4386-a47f-c8432effd32a]\. Johannes sah die Herrlichkeit dieses Wortes, wahrhaft die Herrlichkeit eines Einziggeborenen vom Vater[^bible-fa80faee-4b73-4c2c-8aff-7f2c15465fae]\. Der Sohn kann aber auch deshalb das Wort sein, weil er das Verborgene jenes Vaters verkündet\. Wie der Sohn „Wort“ genannt wird, so ist der Vater entsprechend „Geist“\. Denn wie bei uns das Wort der Bote dessen ist, was der Geist schaut, so offenbart das Wort Gottes den Vater, den es erkannt hat, da sich keines der geschaffenen Wesen ihm ohne einen Führer nähern kann\.
+
+„Denn niemand hat den Vater erkannt außer dem Sohn und wem der Sohn ihn offenbart\.[^bible-2048682c-6544-49ac-a901-192660a140ef]“ Und insofern er „Wort“ ist, ist er der „Bote des großen Ratschlusses[^bible-4986dfb2-52ab-49ce-9715-a07ec0a5a66f]“, „auf dessen Schulter die Herrschaft zu ruhen kam[^bible-4986dfb2-52ab-49ce-9715-a07ec0a5a66f]“\. Denn er wurde König, indem er das Kreuz erlitt\. In der Offenbarung aber heißt es, dass das treue und wahre Wort auf einem weißen Pferd sitzt[^bible-04d30790-3f0f-4f02-a03d-7c9ffae62f13]\. Damit veranschaulicht es, wie ich meine, die Klarheit der Stimme, auf der das Wort der Wahrheit reitet, wenn es zu uns kommt\.
+
+## Bibelverweise
+
+[^bible-04d30790-3f0f-4f02-a03d-7c9ffae62f13]: Offb 19,11–Offb 19,13
+[^bible-2048682c-6544-49ac-a901-192660a140ef]: Mt 11,27
+[^bible-2d106973-34f8-4386-a47f-c8432effd32a]: Joh 1,1
+[^bible-4986dfb2-52ab-49ce-9715-a07ec0a5a66f]: Jes 9,5
+[^bible-d81a1e1b-b6a8-4645-87f5-1b4f324c7a6b]: Joh 15,22
+[^bible-f9002eae-2a97-4d22-8969-5014c53018e9]: Joh 10,8
+[^bible-fa80faee-4b73-4c2c-8aff-7f2c15465fae]: Joh 1,14
