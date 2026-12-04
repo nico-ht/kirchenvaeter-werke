@@ -1,0 +1,21 @@
+# Vorbereitung des Evangeliums, Buch 12 – Kapitel 27: Platons goldener Zug der Vernunft und Gottes Gesetz bei Paulus widerstreiten den Regungen im Menschen
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-12#kapitel-b2660fad-f453-42a6-32db-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Sollen wir uns also jeden im Verhältnis zu sich selbst als einen Feind denken, der einem Feind gegenübersteht, oder wie sollen wir es sonst ausdrücken?“ „Fremder aus Athen \(denn ich möchte dich nicht anders anreden; du scheinst mir den von der Göttin abgeleiteten Namen ganz besonders zu verdienen\), du hast unsere Überlegung mit Recht an ihren Ausgangspunkt zurückgeführt und sie damit klarer gemacht\. So wirst du leichter erkennen, dass wir eben zu Recht gesagt haben: Im öffentlichen Leben sind alle einander Feind, und im Privaten ist jeder sich selbst ein Feind\.“ „Wie meinst du das, mein Lieber?“ „Auch hier, Fremder, ist der Sieg über sich selbst der erste und beste aller Siege\. Sich selbst zu unterliegen ist dagegen das Schändlichste und Schlimmste von allem\. Denn daran zeigt sich, dass jeder von uns in seinem Inneren mit sich selbst im Krieg liegt\.“ Nach einigen weiteren Ausführungen fügt er hinzu: „Nehmen wir also an, dass jeder von uns für sich genommen einer ist?“ „Ja\.“ „Dass er aber zwei unvernünftige Ratgeber in sich hat, die einander widerstreben und die wir Lust und Schmerz nennen?“ „So ist es\.“
+
+„Zu diesen beiden kommen Vorstellungen von dem hinzu, was bevorsteht\. Ihr gemeinsamer Name ist Erwartung\. Die Erwartung, die dem Schmerz vorausgeht, heißt Furcht, die Erwartung, die dem Gegenteil vorausgeht, dagegen Zuversicht\. Über all dem steht das Urteil der Vernunft darüber, was davon besser oder schlechter ist\. Wird dieses Urteil zum gemeinsamen Beschluss einer Stadt, so erhält es den Namen Gesetz\.“ Weiter sagt er: „Eines aber wissen wir: Diese Regungen sitzen in uns wie Sehnen oder Schnüre\. Sie ziehen an uns und, da sie einander widerstreben, gegeneinander, sodass sie uns zu entgegengesetzten Handlungen treiben\. Genau hier scheiden sich Tugend und Laster\.
+
+Denn unser Gedankengang besagt: Jeder muss stets einem einzigen dieser Züge folgen, ohne je von ihm abzulassen, und dabei den anderen Sehnen entgegenziehen\. Das ist der goldene und heilige Zug der Vernunft, den man das gemeinsame Gesetz der Stadt nennt\. Die anderen Züge sind hart und aus Eisen\. Jener ist weich, weil er aus Gold ist; die übrigen gleichen den verschiedensten Gebilden\. Dem schönsten Zug, dem des Gesetzes, muss man immer zu Hilfe kommen\. Denn die Vernunft ist edel, aber sanft und nicht gewaltsam\. Darum braucht ihr Zug Helfer, damit in uns die goldene Art über die anderen Arten siegt\.
+
+So wäre die Erzählung von der Tugend gerettet, der zufolge wir Marionetten sind\. Auch würde in gewisser Weise deutlicher, was es heißt, sich selbst überlegen oder unterlegen zu sein\. Klarer würde auch, wie der Einzelne und die Stadt sich verhalten müssen: Der Einzelne muss in sich selbst zur wahren Einsicht in diese Züge gelangen und nach ihr leben\. Die Stadt dagegen muss diese Einsicht entweder von einem der Götter oder von einem Menschen übernehmen, der all dies selbst erkannt hat\. Sie muss sie als Gesetz festsetzen und danach ihren Umgang mit sich selbst und mit den anderen Städten ausrichten\. So wären Laster und Tugend für uns deutlicher voneinander abgegrenzt\.“ Auch bei uns lehrt das göttliche Wort Ähnliches: „Meinem inneren Menschen nach aber freue ich mich am Gesetz Gottes\. Doch in meinen Gliedern sehe ich ein anderes Gesetz, das gegen das Gesetz meines Verstandes Krieg führt\.[^bible-8a7e6908-7d18-4cd0-b778-0c11fdb6b94b]“ Und wiederum heißt es: „wobei die Gedanken einander anklagen oder auch verteidigen[^bible-681d48d1-e039-43e3-94e6-79c40f8e8e00]“\. Dazu kommt noch anderes dergleichen\.
+
+## Bibelverweise
+
+[^bible-681d48d1-e039-43e3-94e6-79c40f8e8e00]: Röm 2,15
+[^bible-8a7e6908-7d18-4cd0-b778-0c11fdb6b94b]: Röm 7,22–Röm 7,23

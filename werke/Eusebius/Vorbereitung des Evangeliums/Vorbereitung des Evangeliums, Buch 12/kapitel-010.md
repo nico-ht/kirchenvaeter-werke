@@ -1,0 +1,22 @@
+# Vorbereitung des Evangeliums, Buch 12 – Kapitel 10: Platons Bild des verfolgten Gerechten hat in den Hebräern und den Zeugen Christi seine Entsprechung
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-12#kapitel-1602ccca-687b-4d4d-32ca-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die heiligen Worte der Hebräer lehren ihre Propheten und gerechten Männer, die schlimmsten Schmähungen, Misshandlungen und jede Gefahr unerschrocken zu ertragen\. Wie Platon auch in dieser Frage mit ihnen übereinstimmt, kannst du seinen eigenen Worten im zweiten Buch des Staates entnehmen: „Nachdem wir nun einen solchen Mann angenommen haben, stellen wir ihm in unserer Erörterung den Gerechten gegenüber: einen aufrichtigen, edlen Mann, der, um mit Aischylos zu sprechen, ‚nicht gut scheinen, sondern gut sein‘ will\. Den Anschein müssen wir ihm aber nehmen\. Denn wenn er als gerecht gilt, bringt ihm schon dieser Anschein Ehren und Geschenke ein\. Dann bliebe offen, ob er um der Gerechtigkeit willen so ist oder um der Geschenke und Ehren willen\.
+
+Wir müssen ihm also alles nehmen bis auf die Gerechtigkeit und ihn in eine Lage bringen, die der des ersten genau entgegengesetzt ist\. Ohne irgendein Unrecht zu tun, soll er im Ruf stehen, das schlimmste Unrecht zu begehen\. So soll sich seine Gerechtigkeit darin bewähren, dass er sich weder durch den schlechten Ruf noch durch dessen Folgen beugen lässt\. Er soll vielmehr bis zum Tod unbeirrt bleiben, sein Leben lang als ungerecht gelten und doch gerecht sein\.“ Wenig später fügt Platon hinzu: „Wir müssen es also sagen\. Und sollte es etwas grob klingen, dann denk nicht, Sokrates, dass ich es bin, der so redet\. Es sind vielmehr diejenigen, die das Unrecht mehr loben als die Gerechtigkeit\.
+
+Sie werden nämlich sagen, der Gerechte werde unter solchen Umständen ausgepeitscht, auf die Folter gespannt und gefesselt\. Man werde ihm beide Augen ausstechen und ihn am Ende, nachdem er alle Qualen durchlitten hat, pfählen\. Dann werde er erkennen, dass man danach trachten muss, gerecht zu scheinen, nicht gerecht zu sein\.“ So weit Platons Worte\. In Wirklichkeit aber haben die Gerechten und Propheten der Hebräer nach der Überlieferung all das schon lange zuvor erlitten\. Obwohl sie zu den Gerechtesten zählten, erging es ihnen wie den schlimmsten Übeltätern: „Sie wurden gesteinigt, wurden zersägt, kamen durch das Schwert um, zogen in Schafpelzen und Ziegenhäuten umher, litten Mangel, wurden bedrängt und misshandelt\. Sie irrten in Wüsten und Bergen, in Höhlen und Erdlöchern umher\. Die Welt war ihrer nicht würdig\.[^bible-ef817a25-06c9-4965-a66c-9df2d7b3814d]“ Auch die Apostel unseres Retters strebten nach höchster Gerechtigkeit und Frömmigkeit und gerieten doch bei der Menge in den Ruf, Unrecht zu tun\. Was sie zu erleiden hatten, kann man von ihnen selbst hören: „Wir sind der Welt, den Engeln und den Menschen zum Schauspiel geworden\.[^bible-715c6650-d90a-4e6b-ba66-9050ee4cd732]“ Und: „Bis zu dieser Stunde hungern und dürsten wir, haben kaum etwas anzuziehen, werden mit Fäusten geschlagen und haben keine feste Bleibe\. Werden wir beschimpft, segnen wir; werden wir verfolgt, ertragen wir es; werden wir verleumdet, reden wir ihnen gut zu\. Wir sind geworden wie der Unrat der Welt\.[^bible-6504284f-c5c7-432f-af0c-f85707daaad4]“ Und bis heute haben die tapferen Zeugen unseres Retters, die sich darin üben, nicht gerecht und fromm zu scheinen, sondern es zu sein, überall auf der bewohnten Erde all das erlitten, was Platon aufgezählt hat\. Sie wurden ja ausgepeitscht und ertrugen Fesseln und Folter\. Man stach ihnen sogar beide Augen aus, und am Ende, nachdem sie alles Schreckliche durchlitten hatten, wurden sie gepfählt\.
+
+Unter den Griechen würdest du auch bei gründlicher Suche niemanden finden, der ihnen gleicht\. So könnte man mit gutem Grund sagen, dass der Philosoph mit diesen Worten nichts anderes getan hat, als über diejenigen unter uns zu weissagen, die sich durch Frömmigkeit und wahre Gerechtigkeit auszeichnen\.
+
+## Bibelverweise
+
+[^bible-6504284f-c5c7-432f-af0c-f85707daaad4]: 1Kor 4,11–1Kor 4,13
+[^bible-715c6650-d90a-4e6b-ba66-9050ee4cd732]: 1Kor 4,9
+[^bible-ef817a25-06c9-4965-a66c-9df2d7b3814d]: Hebr 11,37–Hebr 11,38
