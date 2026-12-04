@@ -1,0 +1,16 @@
+# Gegen die Donatisten, Buch 2 – Kapitel 7: Gottes Geist lässt sich nicht vereinnahmen, und der Vorwurf der Proselytenmacherei fällt auf den Ankläger zurück
+
+Autor: Optatus von Milevis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/optatus-von-milevis/gegen-die-donatisten-buch-2#kapitel-517a41bb-0484-4d40-1787-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ihr seht also: Bei euch kann es diese Gaben nun nicht geben\. Denn weder könnt ihr den Geist Gottes für euch allein beanspruchen noch einschließen, was man erkennt, aber nicht sieht\. So steht es nämlich im Evangelium: „Denn der Geist ist Gott[^bible-15f02ceb-e508-4b2e-b0bf-da3752aa605f], und er weht, wo er will\. Du hörst seine Stimme und weißt nicht, woher er kommt und wohin er geht[^bible-d866e761-13a6-4365-b700-c7f36eed3d42]\.“ Lasst Gott die Freiheit, aufzubrechen, von wo er will, und hinzugehen, wohin er will[^bible-d866e761-13a6-4365-b700-c7f36eed3d42]\. Man kann ihn hören[^bible-d866e761-13a6-4365-b700-c7f36eed3d42], aber nicht sehen\. Und doch hast du in deinem Eifer, Anklage zu erheben, nur zu gern gelästert und gesagt: „Was für ein Geist kann denn in jener Kirche sein, wenn nicht einer, der Kinder der Hölle[^bible-eb56713d-adb5-4876-9841-8ebd772e8335] zur Welt bringt?“ Du hast diese Beschimpfung aus deiner Brust hervorgewürgt und meintest, du müsstest ihr noch ein Zeugnis aus dem Evangelium beifügen\. Dort liest man: „Wehe euch, ihr Heuchler\! Ihr zieht über Meere und durch Länder, um einen einzigen Menschen zum Proselyten zu machen\. Und wenn ihr einen gefunden habt, macht ihr ihn zu einem Kind der Hölle, und zwar doppelt so sehr wie ihr selbst[^bible-eb56713d-adb5-4876-9841-8ebd772e8335]\.“ Wenn diese Beschimpfung schon sein musste, obwohl sie nicht erlaubt ist: So grundlos sie auch ist, hätte sie doch wenigstens jemand aus euren Reihen vorgebracht\! Dass ausgerechnet du sie ausgesprochen hast, wundert mich allerdings sehr\. Du wirfst einem anderen fälschlich etwas vor, wofür du selbst erröten könntest, wenn du dir deine eigene Weihe vor Augen hältst\. Du hast ja daran erinnert, dass im Evangelium steht: „Wehe euch, ihr Heuchler\! Ihr zieht über Meere und durch Länder, um einen einzigen Menschen zum Proselyten zu machen[^bible-eb56713d-adb5-4876-9841-8ebd772e8335]\.“ Das heißt: um jemanden dazu zu bringen, seine Glaubensrichtung zu wechseln\. Welcher Glaubensrichtung du selbst angehört hast, weiß ich nicht\. Doch ausgerechnet von dir war das eine unangebrachte Bemerkung\. Vielleicht bereust du inzwischen schon, dass du das gesagt hast\. Haben etwa wir Länder durchzogen[^bible-eb56713d-adb5-4876-9841-8ebd772e8335]? Sind etwa wir über Meere gezogen[^bible-eb56713d-adb5-4876-9841-8ebd772e8335]? Haben etwa wir fremde Häfen angelaufen? Haben etwa wir einen Spanier und Gallier hergebracht? Oder haben etwa wir einen Fremden geweiht, ohne dass man davon wusste?
+
+## Bibelverweise
+
+[^bible-15f02ceb-e508-4b2e-b0bf-da3752aa605f]: Joh 4,24
+[^bible-d866e761-13a6-4365-b700-c7f36eed3d42]: Joh 3,8
+[^bible-eb56713d-adb5-4876-9841-8ebd772e8335]: Mt 23,15
