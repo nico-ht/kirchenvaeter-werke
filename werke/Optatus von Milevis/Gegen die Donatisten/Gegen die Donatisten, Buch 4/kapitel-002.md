@@ -1,0 +1,20 @@
+# Gegen die Donatisten, Buch 4 – Kapitel 2: Donatisten bleiben trotz der Spaltung Brüder: Sakramente und Vaterunser verbinden sie mit der Kirche
+
+Autor: Optatus von Milevis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/optatus-von-milevis/gegen-die-donatisten-buch-4#kapitel-a031ece8-1331-41d3-17a8-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Erkenne, Bruder Parmenianus, wie offenkundig diese Wahrheit ist, wenn du es denn gern hören magst, dass ich euch immer wieder Brüder nenne\. Mag dir diese Bezeichnung auch zuwider sein: Für uns ist sie doch notwendig\. Denn wenn sich erweist, dass sie berechtigt ist, könnten wir durch unser Schweigen als schuldig dastehen\. Wenn du nämlich kein Bruder sein willst, werde ich selbst zum Gottlosen, wenn ich diese Bezeichnung verschweige\. Ihr seid ja unsere Brüder und wir die euren\. So fragt der Prophet: „Hat euch nicht ein einziger Gott geschaffen, ein einziger Vater gezeugt?[^bible-5afdc514-f0e2-4bd4-8dc9-d7af06767136]“ Denn ihr könnt gar nicht anders als Brüder sein, da doch zu allen gesagt worden ist: „Ihr seid Götter, und ihr alle seid Söhne des Höchsten[^bible-fadd7151-862d-4a5e-859f-1db40fd9947c]\.“ Ihr habt ebenso wie wir ein und dasselbe Gebot empfangen, in dem es heißt: „Nennt niemanden auf Erden euren Vater, denn einer ist euer Vater im Himmel[^bible-96887248-f2aa-4eb9-bb81-e396b18460db]\.“ Nur Christus, unser Retter, ist als Sohn Gottes geboren\. Doch wir sind ebenso wie ihr auf dieselbe Weise Söhne Gottes geworden, wie im Evangelium geschrieben steht: „Der Sohn Gottes kam\. Allen, die ihn aufnahmen, gab er die Vollmacht, Söhne Gottes zu werden: denen, die an seinen Namen glauben[^bible-694144e8-ee5e-4317-ad59-780ac8b90679]\.“ Wir sind es geworden und werden so genannt\. Ihr seid es auch geworden, werdet aber nicht so genannt, weil ihr keine Friedensstifter sein und auch nicht auf den Sohn Gottes selbst hören wollt, der sagt: „Selig sind die Friedensstifter, denn sie werden Söhne Gottes genannt werden[^bible-57543c27-519a-45f5-8b91-64672edc8a5b]\.“ Christus kam und stellte den Frieden zwischen Gott und Mensch wieder her: „Und er machte beide eins, indem er die Mauer beseitigte, die sie voneinander trennte[^bible-90bcbadc-00c6-48a5-8d65-541ff11551a2]\.“ Ihr aber wollt mit uns, das heißt mit euren Brüdern, keinen Frieden haben\. Dabei könnt ihr gar nicht anders als Brüder sein: Die eine Mutter, die Kirche, hat euch aus demselben Schoß der Sakramente geboren, und Gott, der Vater, hat euch auf dieselbe Weise als Adoptivsöhne aufgenommen\. Christus sah diese Zeit voraus und wusste, dass ihr heute mit uns uneins sein würdet\. Darum gab er Weisungen für das Gebet, damit wenigstens im Gebet die Einheit bestehen bliebe und die Bitten diejenigen miteinander verbänden, die der Zwist der Parteien trennen würde\. Wir beten für euch, weil wir es wollen; ihr betet für uns, auch wenn ihr es nicht wollt\. Oder es sage doch jeder von euch: „Mein Vater, der du im Himmel bist, gib mir heute mein tägliches Brot und vergib mir meine Sünden, wie auch ich meinem Schuldner vergebe[^bible-80410e6a-15b7-43f5-abf0-255e0b4cff7e]\.“ Wenn sich also das, was geboten ist, nicht ändern lässt, dann seht ihr, dass wir nicht ganz voneinander getrennt sind: Wir beten für euch, weil wir es wollen, und ihr betet für uns, auch wenn ihr es nicht wollt\. Du siehst, Bruder Parmenianus: Die Bande der heiligen Brüderlichkeit zwischen uns und euch lassen sich nicht ganz zerreißen\.
+
+## Bibelverweise
+
+[^bible-57543c27-519a-45f5-8b91-64672edc8a5b]: Mt 5,9
+[^bible-5afdc514-f0e2-4bd4-8dc9-d7af06767136]: Mal 2,10
+[^bible-694144e8-ee5e-4317-ad59-780ac8b90679]: Joh 1,12
+[^bible-80410e6a-15b7-43f5-abf0-255e0b4cff7e]: Mt 6,9–Mt 6,12
+[^bible-90bcbadc-00c6-48a5-8d65-541ff11551a2]: Eph 2,14
+[^bible-96887248-f2aa-4eb9-bb81-e396b18460db]: Mt 23,9
+[^bible-fadd7151-862d-4a5e-859f-1db40fd9947c]: Ps 82,6
