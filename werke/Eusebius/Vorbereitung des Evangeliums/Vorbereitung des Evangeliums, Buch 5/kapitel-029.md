@@ -1,0 +1,12 @@
+# Vorbereitung des Evangeliums, Buch 5 – Kapitel 29: Apollon täuscht mit Orakelsprüchen, Sokrates lenkt den Blick auf das eigene Handeln
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-5#kapitel-b24176aa-5355-4351-31be-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Du aber hast auch zur Ehe gleich einen Spruch bereit: ‚Nimm aus Argos, wo die Pferde weiden, ein Fohlen des Dunkelmähnigen\.‘ Und über Kinder: ‚Eetion, niemand ehrt dich, obwohl du hohe Ehre verdienst\. Labda ist schwanger; sie wird einen rollenden Stein gebären, der Verderben bringt\.‘ Und über die Gründung einer Kolonie: ‚Schick ein Volk aus vielen Stämmen zu den goldenen Männern und trag Bronze auf den Schultern, Eisen in den Händen\.‘ Und über eitlen Ruhm: ‚Von aller Erde ist der Boden der Pelasger der beste; die besten Pferde sind die thrakischen, die besten Frauen die lakedaimonischen und die besten Männer jene, die das Wasser der schönen Arethusa trinken\.‘ Du scheinst mir um nichts besser zu sein als die sogenannten Deuter von Wunderzeichen, aber auch nicht besser als die übrigen Scharlatane und Sophisten\. Bei denen wundert es mich kein bisschen, wenn sie für Geld andere hinters Licht führen\. Bei dir aber, einem Gott, wundert mich das, und bei den Menschen wundert es mich, wenn sie sich für Geld hinters Licht führen lassen\.
+
+Wer dagegen jenen Sokrates fragte, ob er heiraten solle oder nicht, bekam weder ein Ja noch ein Nein zur Antwort\. Sokrates sagte ihm vielmehr, er werde beides bereuen\. Einem Mann, der sich Kinder wünschte, sagte er, er tue nicht gut daran, sich nur zu fragen, wie er Kinder bekommen könne, und sich keine Gedanken darüber zu machen, wie er, wenn er welche bekäme, möglichst gut mit ihnen umgehen sollte\. Ein anderer hatte sich entschlossen, außer Landes zu gehen, weil es ihm zu Hause schlecht ging\. Sokrates sagte ihm, das sei kein vernünftiger Entschluss: Seine Heimat lasse er zwar zurück, aber seine Unwissenheit nehme er mit\. Sie werde ihn bei den Leuten dort ebenso unbeliebt machen wie bei denen hier\. Sokrates sprach darüber nicht nur, wenn man ihn fragte, sondern kam auch von sich aus zu solchen Zusammenkünften\.
