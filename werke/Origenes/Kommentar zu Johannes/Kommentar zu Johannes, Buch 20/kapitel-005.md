@@ -1,0 +1,26 @@
+# Kommentar zu Johannes, Buch 20 – Kapitel 5: Erst wenn Abrahams Same in der Seele wächst, findet das Wort Jesu in seiner ganzen Größe Raum
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-20#kapitel-6a8a0910-97a9-47df-33fe-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wie aber manche Abrahams Same sind[^bible-43f35697-f136-4394-ad91-d582cb0a3238], so sind andere, wie Daniel sagt, ‚Same von Kanaan und nicht von Juda[^bible-58c119c4-f8cc-49bd-8775-652f75809626]‘, und wieder andere, wie die Weisheit sagt, ‚von Anfang an verfluchter Same[^bible-db24bd1f-95ba-4910-8824-92e0fae4d817]‘\. Dazu sagen wir: Wie im Körperlichen bisweilen unter vielen Samen der eine hervortritt, der mehr auszurichten vermochte, so lässt sich das auch bei den geistlichen Samen beobachten\. Was ich damit meine, wird aus dem Folgenden deutlich\. Wer zeugt, trägt ja die Anlagen seiner Vorfahren und Verwandten in sich\. Bald setzt sich seine eigene Anlage durch, und das Kind kommt ihm ähnlich zur Welt, bald die seines Bruders, seines Vaters oder seines Onkels, mitunter auch die seines Großvaters\. Daher gleichen die Kinder bei der Geburt bald diesen, bald jenen Verwandten\. Man kann aber auch beobachten, dass sich die Anlage der Frau durchsetzt oder die ihres Vaters, ihres Bruders oder
+
+ihres Großvaters\. Bei den Wallungen während der Vereinigung geraten alle Anlagen zugleich in Bewegung, bis sich eine der im Samen liegenden Anlagen durchsetzt\. Übertragen wir das nun auf die Seele, die von geistig erfassbaren Samen erfüllt ist\. Diese stammen von einigen, die man ihre Väter nennt\. Je nachdem, wie rege oder wie leicht beweglich die leitende Kraft der Seele ist und bei welchen Vorstellungen sie verweilt, mögen nun gewisse Anlagen der Väter hervortreten, gleichsam Samenanlagen\. Werden diese gepflegt, so wird der eine ein Kind Abrahams und ist damit offenkundig auch ein Kind Noahs, ein anderer wird ein Kind Noahs, ohne damit auch ein Kind Abrahams zu sein, wieder ein anderer ein Kind Kanaans und noch ein anderer das Kind eines der Gerechten oder Ungerechten\.
+
+Allerdings sind wir nicht alle mit gleichartigen oder gar denselben Samen ins Leben gekommen\. Doch ist auch niemand ohne heilbringende und heilige Samen ins Leben gekommen\. Es sei denn, jemand brächte uns mit dem Hinweis auf Gottes Hilfe in Verlegenheit, die selbst die Schlechtesten nicht aufgibt, auch wenn sie ohne die besten Samen ins Leben gekommen sind, und hielte uns das Wort entgegen: ‚Gott kann aus diesen Steinen Abraham Kinder erwecken[^bible-a3ce642d-c73a-4631-830d-0bd83cf0d643]\.‘ Alles aber, was über Abrahams Samen[^bible-43f35697-f136-4394-ad91-d582cb0a3238] und das, was ihm entspricht, gesagt worden ist, könnten wir mit gutem Grund gelten lassen, wenn wir bereits anerkannt haben, dass die folgenden und alle ähnlich lautenden Worte nicht im körperlichen Sinn gemeint sind: ‚Ich bin nur zu den verlorenen Schafen des Hauses Israel gesandt worden[^bible-cf33fcfe-b5fe-4a10-947d-f880fe66fc26]\.‘ Und: ‚Nicht einmal in Israel habe ich einen solchen Glauben gefunden[^bible-0685ae09-77b0-4aa1-a4d9-8d54f9ab8b06]\.‘ Die Menschen aber, an die das Wort gerichtet ist, scheinen das Wort nicht aufzunehmen[^bible-43f35697-f136-4394-ad91-d582cb0a3238]: Es kann bei ihnen keinen Raum finden[^bible-43f35697-f136-4394-ad91-d582cb0a3238], weil es selbst so groß ist, dass es sie weit überragt\. Sie waren ja noch nichts als Abrahams Same[^bible-43f35697-f136-4394-ad91-d582cb0a3238]\.
+
+Hätten sie aber den Samen auch gepflegt, statt nur Abrahams Same[^bible-43f35697-f136-4394-ad91-d582cb0a3238] zu bleiben, und wäre Abrahams Same[^bible-43f35697-f136-4394-ad91-d582cb0a3238] gewachsen und groß geworden, dann hätte das Wort Jesu in der Größe und im Wachstum des Samens Abrahams[^bible-43f35697-f136-4394-ad91-d582cb0a3238] Raum gefunden\. Bis hierher wirst du also sagen, dass das Wort keinen Raum findet[^bible-43f35697-f136-4394-ad91-d582cb0a3238] bei denen, die nicht darüber hinausgekommen sind, Abrahams Same zu sein[^bible-43f35697-f136-4394-ad91-d582cb0a3238], und nicht seine Kinder[^bible-dd543b17-0418-4fee-91b9-70aad0ef1e44] geworden sind\. Doch sie wollen das Wort sogar töten[^bible-43f35697-f136-4394-ad91-d582cb0a3238] und es gleichsam zerschlagen, weil sie es in seiner Größe nicht aufnehmen können\. Immer wieder lässt sich ja beobachten, wie Menschen, die das Wort nicht aufnehmen[^bible-43f35697-f136-4394-ad91-d582cb0a3238], weil sie zu kleine Gefäße sind, die Einheit des Wortes in seiner Größe töten wollen, als könnten sie seine Glieder aufnehmen, wenn sie es erst getötet und zerschlagen hätten\.
+
+## Bibelverweise
+
+[^bible-0685ae09-77b0-4aa1-a4d9-8d54f9ab8b06]: Lk 7,9
+[^bible-43f35697-f136-4394-ad91-d582cb0a3238]: Joh 8,37
+[^bible-58c119c4-f8cc-49bd-8775-652f75809626]: Sus 1,56
+[^bible-a3ce642d-c73a-4631-830d-0bd83cf0d643]: Mt 3,9
+[^bible-cf33fcfe-b5fe-4a10-947d-f880fe66fc26]: Mt 15,24
+[^bible-db24bd1f-95ba-4910-8824-92e0fae4d817]: Weish 12,11
+[^bible-dd543b17-0418-4fee-91b9-70aad0ef1e44]: Joh 8,39

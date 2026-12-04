@@ -1,0 +1,24 @@
+# Kommentar zu Johannes, Buch 20 – Kapitel 3: Wer die besseren Samen in seiner Seele pflegt, kann auch ohne Abrahams Samen ihm gleich werden
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-20#kapitel-bad3d536-a581-4d20-33fc-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Diese drei Söhne Terachs[^bible-fa00c8ce-48ea-4429-b280-316fb90b83c3] waren aber auch der Same der übrigen Vorfahren, die im Unterschied zu jenen ungerecht waren\. Was wir über den Samen Abrahams gesagt haben, gilt also auch für den Samen Sems, Noahs und der zuvor genannten Gerechten\. Deren Eigenarten scheinen Abraham, Nahor und Haran gleichermaßen in Form von Samen in sich aufgenommen zu haben, als sie ins Werden eintraten\. Abraham aber scheint die Prinzipien aller Gerechten vor ihm, die er als Samen in sich trug, kultiviert und ihnen eine eigene heilige Eigenschaft hinzugefügt zu haben: die seines eigenen Samens\. An diesem konnten diejenigen nach ihm Anteil haben, die ‚Same Abrahams‘ genannt werden\. Haran hingegen scheint sich nur sehr wenig um sich selbst und um die von seinen Vätern stammenden Samen in ihm gekümmert zu haben\. So konnte er Lot zeugen, der immerhin noch einen Hauch von Heil atmete\. Nahor aber scheint hinter seinen beiden Brüdern zurückgeblieben zu sein\.
+
+Man kann also, ohne Same Abrahams zu sein, doch Same Noahs sein: Nach der Geschichte von der Sintflut stammen ja alle späteren Menschen von Noah ab[^bible-43b9cd04-c340-43ea-ba29-65ff5cc8627d]\. Wer aber Same Noahs ist, ist auch Same Henochs und gewiss ebenso Same Enoschs und Sets\. Bei den vielen Menschen nach Noah wissen wir allerdings nicht, wer der Same Sems, wer der Same Hams, wer der Same Jafets und wer der Same derer nach ihnen ist\. Doch es gibt niemanden, der gar keinen Anteil am Samen von Gerechten hat\. Ich frage mich nun, ob jemand, der nicht Same Abrahams ist, von den Anlagen ausgehen kann, die Abraham aus den früheren Samen hatte, und so Abraham gleich werden kann, ohne von ihm abzustammen\. Denn Abraham ging nicht aus Abrahams Samen hervor, sondern aus dem der zuvor Genannten, und wurde doch Abraham\. Ebenso kann jemand das Bessere von dem kultivieren, was in ihn gesät worden ist, und so ein anderer Abraham werden: nicht unbedingt aus Abrahams Samen hervorgegangen, aber selbst imstande, wie Abraham zu säen\.
+
+Hören wir all dies so, dass wir das Gesagte nicht auf Körper und Menschen beziehen, sondern auf geistig Erfassbares und auf eine größere oder geringere Zahl von Prinzipien\. Daran haben auf unterschiedliche Weise diejenigen Anteil, die ins Werden hinabsteigen oder eintreten und vielleicht in gewisser Weise auch hinaufsteigen\. Überlege nun, ob sich auf solche Samen, die bereits als die eigenen Samen derer bezeichnet werden, die sie in sich aufnehmen, das Wort beziehen lässt: ‚Sie gingen und gingen und weinten und trugen ihre Samen[^bible-513bea8f-1d79-44f0-b7b6-a3c11501a8b6]\.‘ Wer es vermag, stelle sich nämlich vor, wie manche Seelen weinend ins Werden eintreten und die Samen von mehr oder weniger vielen Gerechten und ebenso von mehr oder weniger vielen Ungerechten mit sich tragen\. Er betrachte sie gleichsam als Bauern, die voller Sorge um ihre Samen sind: Wie sollen sie die einen kultivieren \(ich meine die besseren\) und die anderen ungesät lassen? Sie kommen ja mit schlechteren Samen\. Was für Tränen mögen wohl die vergießen, von denen das Wort sagt: ‚Sie gingen und gingen und trugen ihre Samen[^bible-513bea8f-1d79-44f0-b7b6-a3c11501a8b6]‘?
+
+Doch für die, die dahinziehen und weinen und ihre Samen tragen[^bible-513bea8f-1d79-44f0-b7b6-a3c11501a8b6], besteht gute Hoffnung\. Denn von ihnen gilt zumeist: ‚Sie werden kommen, ja kommen, voll Jubel, und ihre Garben tragen[^bible-513bea8f-1d79-44f0-b7b6-a3c11501a8b6]\.‘ Vielleicht aber sind andere gekommen, von denen man sagen könnte: ‚Sie gingen und gingen und trugen die Samen[^bible-513bea8f-1d79-44f0-b7b6-a3c11501a8b6]\.‘ Für sie wird darauf das Wort folgen: ‚Sie aber werden kommen, ja kommen, unter Tränen, und das Ihre tragen, das verdorrte, bevor es ausgerissen wurde[^bible-49ca4b08-f623-4524-8169-eec7a1cb8277]\. Damit füllte sich der Schnitter nicht die Hand und der Garbensammler nicht den Bausch seines Gewands[^bible-38c88e02-3d08-4ffd-98a0-a5fd53ca4772]\.
+
+## Bibelverweise
+
+[^bible-38c88e02-3d08-4ffd-98a0-a5fd53ca4772]: Ps 128,7
+[^bible-43b9cd04-c340-43ea-ba29-65ff5cc8627d]: Gen 9,18–Gen 9,19
+[^bible-49ca4b08-f623-4524-8169-eec7a1cb8277]: Ps 128,6
+[^bible-513bea8f-1d79-44f0-b7b6-a3c11501a8b6]: Ps 125,6
+[^bible-fa00c8ce-48ea-4429-b280-316fb90b83c3]: Gen 11,26

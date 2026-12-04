@@ -1,0 +1,26 @@
+# Kommentar zu Johannes, Buch 20 – Kapitel 19: Der Teufel ist der Vater der Lüge, doch weder Teufelskindschaft noch Lüge sind von Natur aus gegeben
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-20#kapitel-10acf914-5e6e-48c4-340c-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da aber die Antwort ‚Sie konnten es nicht[^bible-24c270f1-9a74-45d3-86a4-5aab1ff3d0a7]‘ auf der Hand liegt, ist auch klar: Wer Jesu Worte zunächst nicht hören kann[^bible-24c270f1-9a74-45d3-86a4-5aab1ff3d0a7], kann doch dahin gelangen, sie zu hören\. Wenn jemand nicht hören kann, liegt das also nicht an einer Natur, die sich nicht heilen ließe\. Das muss man vor allem denen entgegenhalten, die eine abweichende Lehre vertreten\. Sie haben Freude an Allegorien und beziehen die Berichte über die Heilungen auf die Heilung der Seele, die Jesus von jeder Krankheit und jedem Gebrechen[^bible-df9cdee1-f6e2-4803-a6db-4401b1bcafa2] befreit\. ‚Hören‘ heißt hier, denke ich, das Gesagte zu begreifen; ‚verstehen‘ dagegen heißt, es zu erfassen und ihm zuzustimmen, erleuchtet vom Licht der Erkenntnis des Gesagten\. Herakleon hingegen meint, Jesus nenne den Grund dafür, dass sie sein Wort nicht hören und seine Rede nicht verstehen können[^bible-24c270f1-9a74-45d3-86a4-5aab1ff3d0a7], mit den Worten: ‚Ihr stammt vom Vater des Teufels[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7]\.‘
+
+Herakleon sagt nämlich wörtlich: ‚Warum aber könnt ihr mein Wort nicht hören[^bible-24c270f1-9a74-45d3-86a4-5aab1ff3d0a7], wenn nicht deshalb, weil ihr vom Vater des Teufels stammt[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7]?‘ Das steht für ‚aus dem Wesen des Teufels‘\. Damit offenbart Jesus ihnen nun ihre Natur, nachdem er ihnen bereits nachgewiesen hat, dass sie weder Kinder Abrahams sind[^bible-7e58abac-ab47-4434-bed0-2bdfce8b25e2] \(denn sonst würden sie ihn nicht hassen\) noch Kinder Gottes, weshalb sie ihn nicht liebten[^bible-c73b8d9d-ce7b-403d-9cea-a4517c5d6ca6]\. Hätte Herakleon die Worte ‚Ihr stammt vom Vater des Teufels‘ so verstanden, wie wir sie weiter oben erklärt haben, und gesagt: ‚Weil ihr noch vom Teufel seid[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7], könnt ihr mein Wort nicht hören‘, dann hätten wir seine Auslegung gelten lassen\. Nun aber sagt er offenkundig, dass es Menschen gibt, die mit dem Teufel wesensgleich sind und, wie seine Anhänger meinen, ein anderes Wesen haben als diejenigen, die sie seelisch oder geistig nennen\. ‚Ihr stammt vom Vater des Teufels und wollt tun, was euer Vater begehrt[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7]\.‘
+
+Der griechische Wortlaut ist zweideutig\. Zum einen kann er besagen, dass der Teufel einen Vater hat; dem bloßen Wortlaut nach scheinen die Angesprochenen dann von diesem Vater abzustammen\. Zum anderen kann er, und das ist die bessere Lesart, bedeuten: Ihr stammt von diesem Vater, dem die Bezeichnung ‚Teufel‘ gilt[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7]\. Auch wenn der erste bestimmte Artikel fehlte, wäre die Formulierung noch zweideutig; doch was das Schriftwort sagen will, träte dann deutlicher hervor\. Wird sich nun einer, der dafür eintritt, dass der Teufel einen Vater hat, und die Angesprochenen hier als dessen Söhne bezeichnet sieht, nicht auf die folgenden Worte berufen: ‚Wenn er die Lüge ausspricht, spricht er aus dem, was ihm eigen ist, denn auch ihr Vater ist ein Lügner[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7]‘? Er wird dann behaupten, der Teufel sei die Lüge, und der Vater der Lüge sei ein anderer als der Teufel\.
+
+Doch das wäre keine stichhaltige Erklärung\. ‚Die Lüge‘ passt vielmehr auf den Gegenspieler dessen, der gesagt hat: ‚Ich bin die Wahrheit[^bible-d6f22cff-7e7e-47a9-be83-7c343c056511]\.‘ Ich meine den Antichrist, dessen Vater ein Lügner ist: Dieser Vater ist der Teufel[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7]\. Nun könnte sich jemand daran stoßen, dass der Antichrist die Lüge sein soll: Wenn er seinem Sein nach nichts anderes als die Lüge wäre, könnte man ihm keinen Vorwurf mehr machen\. Ihm kann man mit dem Wort bei Hesekiel antworten: ‚Du bist zum Verderben geworden, und du wirst in Ewigkeit nicht mehr da sein[^bible-654545cf-eef0-4555-a5bf-0d798886fecd]\.‘ Das ist über jemanden gesagt, der sich durch seine Bosheit so verändert hat, dass er selbst zum Verderben geworden ist\. Entsprechend lässt sich auch verständlich machen, wie jemand die Lüge sein kann: Er ist es seinem Sein nach nicht schon von seiner ursprünglichen Beschaffenheit her, sondern ist durch Veränderung und eigene Entscheidung dazu geworden und so, um ein neues Wort zu prägen, zur Lüge vernaturt\.
+
+## Bibelverweise
+
+[^bible-1d4b442e-5972-48f8-8701-a1475e1025b7]: Joh 8,44
+[^bible-24c270f1-9a74-45d3-86a4-5aab1ff3d0a7]: Joh 8,43
+[^bible-654545cf-eef0-4555-a5bf-0d798886fecd]: Hes 28,19
+[^bible-7e58abac-ab47-4434-bed0-2bdfce8b25e2]: Joh 8,39–Joh 8,40
+[^bible-c73b8d9d-ce7b-403d-9cea-a4517c5d6ca6]: Joh 8,42
+[^bible-d6f22cff-7e7e-47a9-be83-7c343c056511]: Joh 14,6
+[^bible-df9cdee1-f6e2-4803-a6db-4401b1bcafa2]: Mt 4,23

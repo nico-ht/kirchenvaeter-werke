@@ -1,0 +1,28 @@
+# Kommentar zu Johannes, Buch 20 – Kapitel 27: In der Wahrheit steht, wer unbeirrbar am Guten festhält, der Teufel aber täuscht sich selbst
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-20#kapitel-380cc2d6-c2b8-426f-3414-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sehen wir uns auch das Wort an: „Und er steht nicht in der Wahrheit[^bible-103b6668-b00c-4497-a430-29d31e0b0e77]\.“ Wer an gesunden Überzeugungen festhält und dank dieser Festigkeit jederzeit in seinen Urteilen unerschütterlich bleibt, wer sich weder durch widrige Umstände noch durch etwas Körperliches, etwa schwer erträgliche Schmerzen oder heftigeres sexuelles Verlangen, noch aus irgendeinem anderen Grund so ins Wanken bringen lässt, dass er auch nur ein Stück weit vom Guten abweicht, von dem und nur von dem kann man mit Recht annehmen, dass er in der Wahrheit steht\. Diese Überlegung soll auch für die Wesen jenseits von Fleisch und Blut gelten\. Denn auch von denen unter ihnen, die in ihrem Leben das Rechte tun, lässt sich mit Recht sagen, dass sie in der Wahrheit stehen\. Trifft das aber auf jemanden nicht zu, dann „steht er nicht in der Wahrheit[^bible-103b6668-b00c-4497-a430-29d31e0b0e77]“\.
+
+Doch frage ich mich, ob es nicht nur eine einzige Weise gibt, in der Wahrheit zu stehen, aber viele verschiedene Weisen, nicht in ihr zu stehen\. Die einen bemühen sich mit aller Kraft, in ihr zu stehen, aber mit zitternden und schwankenden Füßen, wenn ich es so nennen darf, und haben noch keinen Stand in ihr gefunden\. Andere sind zwar nicht in dieser Lage, laufen aber Gefahr, in sie zu geraten\. Zu ihnen gehört, wer sagt: „Meine Füße aber wären beinahe ins Wanken geraten[^bible-a09ea642-8f75-4de0-aa58-f06147b9571b]\.“ Wieder andere sind in der Wahrheit sogar schon gestürzt\. Von ihnen, denke ich, heißt es: „Jeder, der auf diesen Stein fällt, wird zerschmettert[^bible-d408c6c2-097d-4074-8257-900a3558ce81]\.“ Um Mose dazu anzuhalten, in der Wahrheit zu stehen, sagte der Herr zu ihm: „Sieh, bei mir ist ein Platz, und du wirst auf dem Felsen stehen[^bible-7413b256-b042-48ca-86a5-69b6fa69dcce]\.“ Wenn nämlich der Fels Christus war[^bible-1ca264f3-3f86-4898-890f-950a150401be] und Christus sagt: „Ich bin die Wahrheit[^bible-4d3a0385-46dd-448b-878d-781b587fde5c]“, dann bedeutet „Du wirst auf dem Felsen stehen[^bible-7413b256-b042-48ca-86a5-69b6fa69dcce]“ vielleicht dasselbe wie „Du wirst auf der Wahrheit stehen“\. Doch wenn jemand dahin gelangt, dann nur mit Mühe und erst nach vielem\.
+
+Bis zu dem Wort „Sieh, bei mir ist ein Platz, und du wirst auf dem Felsen stehen[^bible-7413b256-b042-48ca-86a5-69b6fa69dcce]“ stand Mose jedenfalls noch nicht auf dem Felsen\. Wer die menschliche Natur genauer betrachtet, die sich nur schwer von falschen Überzeugungen freihalten kann, wird sehen: Wie es heißt: „Jeder Mensch ist ein Lügner[^bible-8955bd42-f56a-413e-b475-7ca266e5004b]“, so gilt auch von jedem Menschen: „Er steht nicht in der Wahrheit[^bible-103b6668-b00c-4497-a430-29d31e0b0e77]\.“ Ist jemand nämlich kein Lügner mehr oder steht er in der Wahrheit, so ist er kein Mensch\. So könnte Gott zu ihm und seinesgleichen sagen: „Ich habe gesagt, ihr seid Götter und allesamt Söhne des Höchsten[^bible-8d3c149d-f2fd-421e-9045-ae0de817d630]“, ohne ihm gegenüber hinzuzufügen: „Ihr sterbt doch wie Menschen[^bible-daf84598-ed02-4821-acaa-46c16fa268b3]\.“ Wenn also auch ein anderer nicht in der Wahrheit steht[^bible-103b6668-b00c-4497-a430-29d31e0b0e77], dann gilt dasselbe offenkundig für den Teufel, der von Anfang an ein Menschenmörder[^bible-103b6668-b00c-4497-a430-29d31e0b0e77] ist\. Und der Grund dafür, dass er nicht in der Wahrheit steht[^bible-103b6668-b00c-4497-a430-29d31e0b0e77], wird so angegeben: „Weil keine Wahrheit in ihm ist[^bible-103b6668-b00c-4497-a430-29d31e0b0e77]\.“
+
+In ihm ist keine Wahrheit[^bible-103b6668-b00c-4497-a430-29d31e0b0e77], und zwar deshalb, weil er getäuscht worden ist und Falsches für wahr hält\. Getäuscht aber hat er sich selbst, und deshalb ist er für schlimmer zu halten als die übrigen Getäuschten: Sie werden von ihm getäuscht, er selbst aber ist der Urheber seiner eigenen Täuschung\. Es lohnt sich zu fragen, wie das Wort „Es ist keine Wahrheit in ihm[^bible-103b6668-b00c-4497-a430-29d31e0b0e77]“ gemeint ist\. Hat er womöglich keine einzige wahre Überzeugung, ist vielmehr alles falsch, was er je für wahr hält? Oder ist gemeint, dass er nicht an Christus teilhat, wie es die tun, die an Christus und damit an dem teilhaben, der gesagt hat: „Ich bin die Wahrheit[^bible-4d3a0385-46dd-448b-878d-781b587fde5c]“? Denn wer an ihm teilhat, hat auch insofern an ihm teil, als er die Wahrheit ist\. Deshalb ist Wahrheit in ihnen\. Manche könnten hier noch eine dritte Frage aufwerfen: Muss man von jemandem, der irgendetwas Falsches für wahr hält, sagen, dass keine Wahrheit in ihm ist[^bible-103b6668-b00c-4497-a430-29d31e0b0e77], selbst wenn er daneben vieles Wahre für wahr hält?
+
+## Bibelverweise
+
+[^bible-103b6668-b00c-4497-a430-29d31e0b0e77]: Joh 8,44
+[^bible-1ca264f3-3f86-4898-890f-950a150401be]: 1Kor 10,4
+[^bible-4d3a0385-46dd-448b-878d-781b587fde5c]: Joh 14,6
+[^bible-7413b256-b042-48ca-86a5-69b6fa69dcce]: Ex 33,21
+[^bible-8955bd42-f56a-413e-b475-7ca266e5004b]: Ps 115,2
+[^bible-8d3c149d-f2fd-421e-9045-ae0de817d630]: Ps 81,6
+[^bible-a09ea642-8f75-4de0-aa58-f06147b9571b]: Ps 72,2
+[^bible-d408c6c2-097d-4074-8257-900a3558ce81]: Lk 20,18
+[^bible-daf84598-ed02-4821-acaa-46c16fa268b3]: Ps 81,7
