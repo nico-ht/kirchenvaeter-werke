@@ -1,0 +1,35 @@
+# Gegen die Donatisten, Buch 3 – Kapitel 7: Die Strafhandlungen des Alten Bundes rechtfertigen Macarius’ Vorgehen gegen den Bruch des Friedensgebots
+
+Autor: Optatus von Milevis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/optatus-von-milevis/gegen-die-donatisten-buch-3#kapitel-61ca9b98-d666-4060-17a1-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch Macarius ist, wie ihr sagt, anzuklagen, weil er eurer Meinung nach dabei nicht nach Gottes Willen gehandelt haben kann\. Angeklagte dieser Art findet ihr schon in alter Zeit: Klagt zuerst Mose an, den Gesetzgeber selbst\. Als er vom Berg Sinai herabstieg[^bible-ae4eded1-eabf-46ca-970a-142671ad5a2e], waren die Tafeln des Gesetzes, auf denen stand: „Du sollst nicht töten[^bible-6f8b8660-6cdb-4de0-9e67-389945add04e]“, noch kaum vorgelegt\. Da befahl er, dreitausend Menschen auf einen Schlag zu töten[^bible-3fbe209a-57b4-4a7e-a573-80e4d80f7b11]\. Stellt den Fall des Macarius noch eine Weile zurück und zieht zuerst den Priestersohn Pinhas[^bible-60db6ba9-8fd0-4dda-90d9-0eee8ead71c3] vor Gericht, den ich vorhin erwähnt habe, sofern ihr überhaupt einen Richter außer Gott findet\. Denn was ihr ihm zur Last legt, hat Gott gelobt, weil es aus Eifer für Gott geschah[^bible-ffd3a356-5707-485e-93b7-09f41b825549]\. Lasst einstweilen die Rufe verstummen, die euch die Missgunst gegen Macarius eingibt\. Blickt zuerst auf den Propheten Elija: Im Gehorsam gegen Gottes Willen tötete er am Bach Kischon vierhundertfünfzig Menschen[^bible-3df8b301-6bff-4758-9add-f8356496e723]\. Doch vielleicht sagt ihr, jene seien zu Recht getötet worden, diese zu Unrecht\. Nie folgt eine Strafe, ohne dass ihr ein Grund vorausgegangen ist\. Wie gesagt: Mose hat gestraft[^bible-3fbe209a-57b4-4a7e-a573-80e4d80f7b11], Elija hat gestraft[^bible-c0a84bc6-5144-4fd1-a32d-419c62f47908], Pinhas hat gestraft[^bible-f475e10c-c972-4fba-bee2-7fffb53b7752]\. Aber dass Macarius gestraft hat, wollt ihr nicht gelten lassen\. Diejenigen, die getötet worden sein sollen, hatten sich nichts zuschulden kommen lassen\. Mag Macarius schuldig sein an dem, was er allein, ohne unser Wissen, aber durch euch provoziert, getan hat\. Warum richtet sich die Missgunst gegen uns, wo es doch die Taten eines anderen sind? Und bei euch liegt der Grund: Es heißt ja, es sei euretwegen geschehen, die ihr draußen wart, auch wenn ihr jetzt noch draußen zu sein scheint\. Nicht unsertwegen: Wir wohnen drinnen und haben uns nie von der Wurzel entfernt\. Doch da wir die eben Genannten der Reihe nach angeführt haben, wollen wir sehen, warum Mose dreitausend Menschen töten ließ[^bible-3fbe209a-57b4-4a7e-a573-80e4d80f7b11], warum Pinhas zwei tötete[^bible-f475e10c-c972-4fba-bee2-7fffb53b7752] und warum Elija vierhundertfünfzig tötete[^bible-3df8b301-6bff-4758-9add-f8356496e723];
+
+und warum Macarius zwei tötete, deren Namen ihr, wie ich oben sagte, Tag für Tag mit dem Fächer der Gehässigkeit aufwirbelt\. Fest steht, dass sie diejenigen bestraften, die Gottes Weisung missachtet hatten\. Denn Gottes Wort lautet: „Du sollst dir kein Schnitzbild machen[^bible-634e1fe1-9d85-47e1-a8e8-447f3c315d73]\.“ Und das Wort desselben Gottes lautet: „Du sollst nicht die Ehe brechen[^bible-2ae2b50f-bd6b-40a9-8c4a-470a568498ba]\.“ Derselbe Gott hat gesagt: „Du sollst den Götzen nicht opfern[^bible-2e2517bb-f54e-4b69-b802-4f64a18d4f14]\.“ Auch von ihm stammen die Gebote „Du sollst keine Spaltung verursachen[^bible-aab5bc5a-01ee-4ae9-9e7f-cad53d6c3cd8]“ und „Suche den Frieden, und du wirst ihn erlangen[^bible-e9870831-4a28-4c5d-a33f-19af8516c862]“\. Zur Zeit des Mose verehrte das Volk Israel einen Kalbskopf, den ihm eine frevelhafte Flamme gegossen hatte[^bible-e68db9f2-6fed-45a6-83ee-76ddaf823eeb]\. Dass dreitausend Menschen getötet wurden[^bible-337cf987-ee78-432b-8745-ab9d2c03aa29], war darum die verdiente Strafe, denn Gottes Wort war offenbar missachtet worden\. Pinhas streckte die Ehebrecher mit einem einzigen Stoß nieder[^bible-13d8a161-dcff-4129-a2f3-cdfd1a0e61b4]\. Er verdiente es, von Gott gelobt zu werden[^bible-ddf58057-5ca0-449d-b47b-c2600d450107], denn er hatte Menschen getötet, die Gottes Gebote missachtet hatten\. Wir lesen auch, dass Elija vierhundertfünfzig Menschen tötete[^bible-50351d92-d44c-4243-8dff-34a4557a6267]\. Sie wurden deshalb getötet, weil sie sich über Gottes Weisung hinweggesetzt und seine Gebote missachtet hatten\. Eben dadurch waren sie falsche Propheten\. Auch die, deren Namen ihr anführt, um Macarius anzuklagen, sind von den falschen Propheten nicht weit entfernt; denn Gott hat gesagt, dass ihr falsche Propheten sein werdet\. Das werden wir als Nächstes belegen\. Sie wollten auf den Frieden keine Rücksicht nehmen[^bible-e9870831-4a28-4c5d-a33f-19af8516c862], um nicht mit den Brüdern in Eintracht zu wohnen[^bible-09815b77-c048-423a-b1a7-9bfcb0f9bbf6]\. So stellten sie sich hartnäckig gegen Gottes Gebote und gegen seinen Willen\. Ihr seht also: Mose, Pinhas, Elija und Macarius haben Ähnliches getan, denn sie alle haben den Geboten des einen Gottes Geltung verschafft\. Doch ich sehe, dass ihr hier unterscheidet: Vor dem Evangelium seien es andere Zeiten gewesen als danach\. Dabei könnt ihr euch darauf berufen, dass im Evangelium geschrieben steht, „Petrus habe das Schwert nun wegstecken sollen, mit dem er dem Knecht des Priesters das Ohr abgeschlagen hatte[^bible-6111fdc9-da5e-4f37-9f8c-2d6b84788cf3]“\. Petrus hätte den Knecht töten können, gleichsam aus Ergebenheit\. Doch Christus war gekommen, um zu leiden, nicht um verteidigt zu werden\. Hätte Petrus ausgeführt, was er im Sinn hatte, hätte es bei Christi Leiden so ausgesehen, als würde der Knecht bestraft, nicht aber das Volk befreit\.
+
+## Bibelverweise
+
+[^bible-09815b77-c048-423a-b1a7-9bfcb0f9bbf6]: Ps 132,1
+[^bible-13d8a161-dcff-4129-a2f3-cdfd1a0e61b4]: Num 25,7–Num 25,8
+[^bible-2ae2b50f-bd6b-40a9-8c4a-470a568498ba]: Ex 20,14
+[^bible-2e2517bb-f54e-4b69-b802-4f64a18d4f14]: Ex 22,19
+[^bible-337cf987-ee78-432b-8745-ab9d2c03aa29]: Ex 32,28
+[^bible-3df8b301-6bff-4758-9add-f8356496e723]: 1Kön 18,22–1Kön 18,40
+[^bible-3fbe209a-57b4-4a7e-a573-80e4d80f7b11]: Ex 32,27–Ex 32,28
+[^bible-50351d92-d44c-4243-8dff-34a4557a6267]: 1Kön 18,19–1Kön 18,40
+[^bible-60db6ba9-8fd0-4dda-90d9-0eee8ead71c3]: Num 25,7
+[^bible-6111fdc9-da5e-4f37-9f8c-2d6b84788cf3]: Mt 26,51–Mt 26,52
+[^bible-634e1fe1-9d85-47e1-a8e8-447f3c315d73]: Ex 20,4
+[^bible-6f8b8660-6cdb-4de0-9e67-389945add04e]: Ex 20,13
+[^bible-aab5bc5a-01ee-4ae9-9e7f-cad53d6c3cd8]: Did 4,3
+[^bible-ae4eded1-eabf-46ca-970a-142671ad5a2e]: Ex 32,15
+[^bible-c0a84bc6-5144-4fd1-a32d-419c62f47908]: 1Kön 18,40
+[^bible-ddf58057-5ca0-449d-b47b-c2600d450107]: Num 25,11–Num 25,13
+[^bible-e68db9f2-6fed-45a6-83ee-76ddaf823eeb]: Ex 32,4–Ex 32,8
+[^bible-e9870831-4a28-4c5d-a33f-19af8516c862]: Ps 33,15
+[^bible-f475e10c-c972-4fba-bee2-7fffb53b7752]: Num 25,7–Num 25,8
+[^bible-ffd3a356-5707-485e-93b7-09f41b825549]: Num 25,11
