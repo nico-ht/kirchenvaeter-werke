@@ -1,0 +1,25 @@
+# Kommentar zu Johannes, Buch 28 – Kapitel 5: Der Vater erweckt Lazarus, bevor Jesus darum bittet, und Jesu Dank bezeugt vor der Menge seine Sendung
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-28#kapitel-0761d05b-1d76-4a7e-342c-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn man, soweit das bei solchen Dingen möglich ist, im Anschluss an das Wort ‚Bevor du sprichst, werde ich sagen: »Sieh, ich bin da\!«[^bible-de11ddb5-9d4d-4ea7-878f-f95aed8e40dd]‘ eine Vermutung wagen darf, dann ginge das, was zum Retter gesagt wird, über das hinaus, was in der Verheißung an die Gerechten geschrieben steht: ‚Noch während du sprichst, wird er sagen: »Sieh, ich bin da\!«[^bible-de11ddb5-9d4d-4ea7-878f-f95aed8e40dd]‘ Was also sagte er? Er hatte sich vorgenommen zu beten\. Doch der, der zu ihm sagen würde: ‚Bevor du sprichst, werde ich sagen: »Sieh, ich bin da\!«[^bible-de11ddb5-9d4d-4ea7-878f-f95aed8e40dd]‘, kam seinem Gebet zuvor\. Statt also das Gebet zu sprechen, das er sich vorgenommen hatte, dankt er dem, der seinem Gebet zuvorgekommen ist\. Denn er ist in dem erhört worden, was er zwar im Sinn hatte, aber nicht als Bitte vorbrachte\. Darum sagt er: ‚Vater, ich danke dir, dass du mich erhört hast\.[^bible-1b3fb931-ffa2-4b21-bde5-5eea4a5d1789]‘
+
+Er wollte also um die Auferstehung des Lazarus beten\. Doch der allein gute Gott und Vater kam seinem Gebet zuvor und hörte, was er darin sagen wollte\. Dafür spricht der Retter vor der Menge, die ihn umringt, statt eines Bittgebets ein Dankgebet\. Damit tut er zweierlei zugleich: Er dankt dafür, dass er für Lazarus erlangt hat, worum er bitten wollte, und sucht die Menge um ihn herum zu überzeugen\. Er wollte ja, dass sie anerkannten, dass er tatsächlich als Gesandter Gottes in diese Welt gekommen war[^bible-f0ddbf61-c15a-46b2-92ba-39ed67c2c6e1]\. Er erkannte, dass er erhört worden war, weil er im Geist sah, dass die Seele des Lazarus vom Aufenthaltsort der Seelen heraufgesandt worden und in seinen Leib zurückgekehrt war\. Man darf nämlich nicht meinen, die Seele des Lazarus sei, nachdem sie den Leib verlassen hatte, bei ihm geblieben und habe, weil sie noch da war, sogleich gehört, wie Jesus laut rief: ‚Lazarus, komm heraus\![^bible-18143f39-ecd4-4cc1-b2f0-35523980ecfe]‘
+
+Wenn aber jemand das von der Seele des Lazarus annimmt und sich auf die abwegige Vorstellung einlässt, die vom Leib getrennte Seele sitze neben dem Toten, dann soll er sagen, wie der Vater Jesus erhört haben soll, während der Leib des Lazarus noch tot war und die Seele nach dieser Auffassung zwar vom Leib getrennt war, aber neben ihm saß\. Denn selbst wenn man das zugesteht, könnten wir nicht sagen, Jesus sei schon erhört worden, wenn er doch erst erhört werden sollte, sobald die Seele wieder in den Leib einzog\. Ähnliches ist, denke ich, auch geschehen, als Jesus, nachdem er darum gebetet hatte, die Tochter des Synagogenvorstehers auferweckte[^bible-c79dc0f1-6d60-47f9-bbb1-108cd473a087]\. Denn er bat darum, dass die Seele zurückkehrte und wieder im Leib Wohnung nahm\. Ob es sich auch bei dem Sohn der Witwe, den man zu Grabe trug[^bible-180fcedf-4c0f-41d8-9d89-6852241d2250], ebenso verhält oder nicht, wirst du selbst prüfen, um herauszufinden, was zu all diesen Stellen passt\. Denn es steht uns nicht zu, so weit abzuschweifen\.
+
+Vielleicht sah Jesus, so groß wie er ist, sogar die Seele des Lazarus selbst, wie sie herbeigeführt wurde: entweder von denen, die dafür eingesetzt sind, oder vom Willen des Vaters selbst, der Jesus erhört hatte\. Als er sah, wie sie dort eintrat, wo man den Stein weggenommen hatte[^bible-1b3fb931-ffa2-4b21-bde5-5eea4a5d1789], sagte er: ‚Vater, ich danke dir, dass du mich erhört hast\.[^bible-1b3fb931-ffa2-4b21-bde5-5eea4a5d1789]‘ Da er aber schon zuvor um unzählige andere Dinge gebeten und sie erlangt hatte, dankt er nicht nur für Lazarus, sondern auch für das Frühere\. Für Lazarus sagt er: ‚Vater, ich danke dir, dass du mich erhört hast\.[^bible-1b3fb931-ffa2-4b21-bde5-5eea4a5d1789]‘ Im Blick auf das Frühere sagt er dagegen: ‚Ich aber wusste, dass du mich immer erhörst\.[^bible-f0ddbf61-c15a-46b2-92ba-39ed67c2c6e1]‘ ‚Und all das habe ich gesagt‘, fährt er fort, ‚wegen der Menge, die ringsum stand, damit sie glauben, dass du mich gesandt hast\.[^bible-f0ddbf61-c15a-46b2-92ba-39ed67c2c6e1]‘ So viel haben wir zum Wortsinn und zur Auferstehung des Lazarus ausgeführt\.
+
+## Bibelverweise
+
+[^bible-180fcedf-4c0f-41d8-9d89-6852241d2250]: Lk 7,12
+[^bible-18143f39-ecd4-4cc1-b2f0-35523980ecfe]: Joh 11,43
+[^bible-1b3fb931-ffa2-4b21-bde5-5eea4a5d1789]: Joh 11,41
+[^bible-c79dc0f1-6d60-47f9-bbb1-108cd473a087]: Lk 8,54–Lk 8,55
+[^bible-de11ddb5-9d4d-4ea7-878f-f95aed8e40dd]: Jes 58,9
+[^bible-f0ddbf61-c15a-46b2-92ba-39ed67c2c6e1]: Joh 11,42
