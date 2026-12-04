@@ -1,0 +1,12 @@
+# Vorbereitung des Evangeliums, Buch 4 – Kapitel 20: Apollons Forderung nach Lösegaben an einen bösen Dämon verrät, dass er selbst ein Dämon ist
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-4#kapitel-e2e543e9-8770-465f-319e-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Als der Prophet also voller Ungeduld darauf drängte, das Göttliche mit eigenen Augen zu sehen, erklärte Apollon, das sei unmöglich, solange er dem bösen Dämon keine Lösegaben entrichtet habe\. Er sagte: ‚Bring dem erhabenen Bewohner deines Heimatlandes Lösegaben dar: zuerst Trankopfer, dann einen Scheiterhaufen und das dunkle Blut tiefschwarzen Weins, dazu die weißen Ströme der Schafe\.‘ Deutlicher sagte er über dieselben Gaben: ‚Gib Wein und Milch hinein und die schimmernde Gestalt des Wassers, dazu Holz, das die von Zeus gezeugten Eicheln trägt\. Lege die Eingeweide nieder und bring dazu glänzende Ströme als Trankopfer dar\.‘ Auf die Frage, mit welchem Gebet dies geschehen solle, begann er mit den folgenden Worten, führte das Gebet aber nicht zu Ende: ‚Dämon, dem das Diadem der Herrschaft über die frevelhaft gesinnten Seelen zufiel, unter den Tiefen der Lüfte und über den Tiefen der Erde …‘“ So spricht der bewundernswerte Gott, oder vielmehr der weit umherirrende Dämon\. Das naturgemäße Denken dagegen rät zum Gegenteil: Man soll die Seele reinigen, statt die bösen Dämonen durch Opfer anzulocken\. Denn eine reine Seele greifen sie nicht an, weil sie ihnen nicht gleicht\.
+
+Wenn nun der umsichtige Mann, der den Dämonen nicht opfert, zu Recht als klug und besonnen gilt, überlasse ich es dir, darüber nachzudenken: Für wen und für was für einen müsste man dann bei vernünftigem Urteil den halten, der durch seinen Orakelspruch dazu rät, den bösen Dämonen zu opfern? Wer von hier aus zurückblickt, wird klar erkennen, was für einen Charakter jene hatten, die sich an Menschenopfern freuten, oder jene, die ihnen schon vor langer Zeit das ganze Menschengeschlecht unterworfen hatten\. Wollte aber jemand behaupten, der Brauch der Menschenopfer sei nicht verwerflich, sondern die Alten hätten solche Opfer ganz zu Recht dargebracht, dann wäre es an der Zeit, allen Menschen von heute vorzuwerfen, dass keiner so fromm handelt wie die Väter\.

@@ -1,0 +1,12 @@
+# Vorbereitung des Evangeliums, Buch 4 – Kapitel 8: Apollon fordert Tieropfer auch für Himmelsmächte, doch laut dem Sammler gebühren sie nur Dämonen
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-4#kapitel-0ae17a59-c2b3-46dc-3192-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Du aber bemühe dich nach Kräften, auch dies nicht öffentlich bekannt zu machen\. Wirf es nicht gar den Uneingeweihten hin, um Ansehen oder Gewinn zu erlangen oder um dich auf sonst eine unheilige Weise einzuschmeicheln\. Denn wenn du diese Weisungen missachtest, gerätst nicht nur du in Gefahr, sondern auch ich, weil ich leichtfertig jemandem vertraut habe, der die empfangenen Wohltaten nicht für sich behalten kann\. Weitergeben darf man dies also nur an Menschen, die ihr Leben auf die Rettung der Seele ausgerichtet haben\.“ Nach weiteren Ausführungen fügt er hinzu: „Halte mir dies verborgen als etwas, das noch geheimer ist als die Geheimnisse selbst\. Denn selbst die Götter haben in ihren Orakelsprüchen nicht offen über sich gesprochen, sondern in Rätseln\.“ Da seine Abhandlung solche Warnungen ausspricht, wollen wir nun anhand der von Göttern eingegebenen und vom pythischen Orakel verkündeten Sprüche prüfen, wie die unsichtbaren Mächte einzuschätzen sind, von denen als Göttern die Rede ist\. Denn so ließe sich der Mann wohl auch durch seine eigenen Worte und Praktiken widerlegen\.
+
+Der bereits erwähnte Mann führt nun in eben der Schrift, der er den Titel „Über die Philosophie aus Orakelsprüchen“ gegeben hat, Orakelsprüche Apollons an\. Darin fordert Apollon dazu auf, Tieropfer darzubringen, und zwar nicht nur den Dämonen und nicht nur den erdnahen Mächten, sondern auch den Mächten des Äthers und des Himmels\. An anderer Stelle räumt derselbe Mann ein, dass alle, denen die Griechen mit Blut und durch das Schlachten vernunftloser Tiere Opfer darbrachten, Dämonen und keine Götter sind\. Den Göttern, sagt er, solle man keine Tiere opfern; das sei auch nicht mit der Frömmigkeit vereinbar\. Höre also aus den ersten Worten seiner Sammlung über die Philosophie aus Orakelsprüchen, wie man nach Apollons Lehre die Götter verehren soll\. Er führt dies mit folgenden Worten an:
