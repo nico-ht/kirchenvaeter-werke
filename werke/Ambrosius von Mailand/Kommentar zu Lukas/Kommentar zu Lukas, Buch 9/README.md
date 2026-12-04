@@ -1,0 +1,47 @@
+# Kommentar zu Lukas, Buch 9
+
+Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/kommentar-zu-lukas-buch-9) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Christus wohnt im wahren Tempel: in den Herzen der Heiden, die ihn im Geist anbeten](kapitel-001.md)
+- [Kapitel 2: Christus als Ölberg: Die Völker tragen Frucht im Geist und steigen durch ihn zu ihm hinauf](kapitel-002.md)
+- [Kapitel 3: Auf Geheiß des Herrn lösen die Apostel das Fohlen los und geben ein Vorbild dafür, Gebundene zu lösen](kapitel-003.md)
+- [Kapitel 4: Eselin und Fohlen stehen für die Rückkehr beider Geschlechter, die der Tod aus dem Paradies vertrieb](kapitel-004.md)
+- [Kapitel 5: Die Heiden dienten aus Irrtum einem falschen Herrn, doch Christus allein ist von Natur aus Herr](kapitel-005.md)
+- [Kapitel 6: Fremde fesseln, um zu besitzen; Christus löst die Fesseln und hält durch seine Gaben fest](kapitel-006.md)
+- [Kapitel 7: Die Sendung der zwei Jünger weist auf die Verkündigung Jesu unter den Völkern voraus](kapitel-007.md)
+- [Kapitel 8: Die Jünger bringen den Völkern Gottes Wort im Namen Christi, und vor Gottes Befehl weichen die feindlichen Mächte](kapitel-008.md)
+- [Kapitel 9: Als verborgener Reiter in der Seele lenkt Christus den Geist und zügelt die Ausschweifungen des Fleisches](kapitel-009.md)
+- [Kapitel 10: Das Wort öffnet den Mund und hält die Zunge im Zaum: Schweigen ist die seltenere Tugend](kapitel-010.md)
+- [Kapitel 11: Wer Christus trägt, findet sicheren Tritt auf dem Weg, den die Propheten und die Märtyrer bahnten](kapitel-011.md)
+- [Kapitel 12: Christi Kommen stürzt den eitlen Ruhm der unfruchtbaren Völker, damit sie im Geist neu austreiben](kapitel-012.md)
+- [Kapitel 13: Das Fohlen steht für den verborgenen Menschen des Herzens, dem Christi Gerechtigkeit anhaftet](kapitel-013.md)
+- [Kapitel 14: Die sprechende Eselin weist voraus: Beim Kommen des großen Engels Gottes werden die Heiden sprechen](kapitel-014.md)
+- [Kapitel 15: Die Menge bezeugt wider Willen gegen sich selbst, dass Jesus der erwartete Erlöser aus Davids Haus ist](kapitel-015.md)
+- [Kapitel 16: Warum Steine den Herrn loben können: Selbst seine Mörder verkünden ihn, obwohl sie härter sind als Felsen](kapitel-016.md)
+- [Kapitel 17: Gottes Tempel ist eine Stätte der Heiligkeit: Das Priesteramt verlangt Dienst ohne Entgelt statt käuflichen Kults](kapitel-017.md)
+- [Kapitel 18: Die Schrift ist das Geld des Herrn: Gute Geldwechsler bewahren es unverfälscht und suchen keinen eigenen Gewinn](kapitel-018.md)
+- [Kapitel 19: Die Vertreibung der Taubenverkäufer zeigt: Wer mit der Gnade des Heiligen Geistes handelt, gehört nicht zur Kirche](kapitel-019.md)
+- [Kapitel 20: Die Tempelreinigung als Zeichen des Umbruchs: An die Stelle des Geldes und des alten Altars treten Gnade und neue Altäre](kapitel-020.md)
+- [Kapitel 21: Die Geißel mahnt das Gewissen; ihre Stricke markieren die Grenze zwischen Synagoge und Kirche](kapitel-021.md)
+- [Kapitel 22: Die Geißel weitet die Kirche ins Grenzenlose, während der Synagoge nirgends Raum bleibt](kapitel-022.md)
+- [Kapitel 23: Israel ist Gottes Weinberg: Je länger Gott mit seiner Forderung wartet, desto unentschuldbarer ist ihre Halsstarrigkeit](kapitel-023.md)
+- [Kapitel 24: Gott schützt den Weinberg, den er den Juden verpachtet, und stattet ihn mit Gesetz und Kelter für geistliche Frucht aus](kapitel-024.md)
+- [Kapitel 25: Zur Zeit der Früchte füllen sich die Keltern nicht mit Wein, sondern mit dem Blut der Propheten](kapitel-025.md)
+- [Kapitel 26: Zuletzt sendet Gott seinen Sohn, den die Treulosen kreuzigen und verleugnen, um den Erben loszuwerden](kapitel-026.md)
+- [Kapitel 27: Christus ist Erblasser und Erbe zugleich: Er überlebt seinen Tod und erntet die Frucht unserer Fortschritte](kapitel-027.md)
+- [Kapitel 28: Mit ihrem eigenen Urteil verurteilen sich die Pächter selbst: Der Weinberg fällt an andere](kapitel-028.md)
+- [Kapitel 29: Wie Gottes Volk als Weinberg in Christus wurzelt und durch Bindung und Rückschnitt wächst](kapitel-029.md)
+- [Kapitel 30: Die Mauer des ewigen Lebens schützt Gottes Weinberg, dessen Ranken sich bis zum Meer erstrecken](kapitel-030.md)
+- [Kapitel 31: Zur Weinlese der ganzen Welt: Auf heiligem Boden treten wir die Frucht der göttlichen Gabe barfuß aus](kapitel-031.md)
+- [Kapitel 32: In der Zeit der Gnade weicht der Zwist der Eintracht, und die Irrenden kehren in den Hafen des Glaubens zurück](kapitel-032.md)
+- [Kapitel 33: Nabot verteidigte einen vergänglichen Weinberg; Christi Weinberg wächst durch das Leiden der Apostel weltweit](kapitel-033.md)
+- [Kapitel 34: Wie Christus mit klugen Gegenfragen den Widerspruch seiner Gegner und den Unterschied zwischen Gott und Welt aufzeigt](kapitel-034.md)
+- [Kapitel 35: Christus gibt als Steuer nur zurück, was der Welt gehört: Wer ihm ohne Besitz folgt, schuldet dem Kaiser nichts](kapitel-035.md)
+- [Kapitel 36: Wer Gott gehören will, muss die bei den Sakramenten gelobte Abkehr von der Welt zu Lebzeiten einlösen](kapitel-036.md)
+- [Kapitel 37: Der Einwand der Sadduzäer gegen sie gewendet: Der Buchstabe erzwingt die Ehe, der Geist lehrt Keuschheit](kapitel-037.md)
+- [Kapitel 38: Die sieben Männer der Synagoge bleiben wegen ihres Unglaubens ohne Nachkommen; erst in den Aposteln erwächst ihr Same](kapitel-038.md)
+- [Kapitel 39: Das leibliche Gesetz stirbt, das geistliche ersteht: Treue zum Gesetz führt zu himmlischer Gemeinschaft](kapitel-039.md)
