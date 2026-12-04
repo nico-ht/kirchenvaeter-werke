@@ -1,0 +1,14 @@
+# Vorbereitung des Evangeliums, Buch 3 – Kapitel 12: Tiergestalten versinnbildlichen die Himmelsmächte, und Tieropfer zeigen, dass die Tiere selbst keine Götter sind
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-3#kapitel-14d80e06-7a5e-46b0-3185-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+In der Stadt Elephantine nun verehrt man ein Bildnis, das als sitzende, dunkelblaue Menschengestalt geformt ist, aber einen Widderkopf hat\. Die Gestalt trägt eine Königskrone und Ziegenbockshörner, auf denen eine runde Scheibe ruht\. Neben ihr steht ein Tongefäß, auf dem sie einen Menschen formt\. Das Widdergesicht und die Ziegenhörner stehen für das Zusammentreffen von Sonne und Mond im Zeichen des Widders; die dunkelblaue Farbe zeigt an, dass der Mond bei diesem Zusammentreffen Wasser heranführt\. In der Stadt des Apollon gilt das zweite Licht des Mondes als heilig\. Sein Sinnbild ist ein Mensch mit Falkengesicht, der Typhon, hier als Nilpferd dargestellt, mit einem Speer bezwingt\. Das Bildnis ist weiß: Das Weiß zeigt an, dass der Mond erhellt wird, das Falkengesicht, dass er von der Sonne Licht und Hauch empfängt\.
+
+Denn sie weihen den Falken der Sonne\. Für sie ist er ein Sinnbild für Licht und Hauch, weil er sich schnell bewegt und sich in die Höhe schwingt, dorthin, wo das Licht ist\. Das Nilpferd steht dagegen für den westlichen Pol, weil es die Gestirne auf ihrer Bahn in sich verschlingt\. In dieser Stadt wird Horus als Gott verehrt\. Die Stadt der Eileithyia verehrt das dritte Licht\. Ihr hölzernes Kultbild hat die Gestalt eines fliegenden Geiers, dessen Gefieder aus kostbaren Steinen besteht\. Die Geiergestalt steht für den Mond, der die Winde hervorbringt\. Sie glauben nämlich, dass Geier vom Wind trächtig werden, und erklären sie alle für weiblich\. Bei den Mysterien von Eleusis stellt der Hierophant in seiner Gewandung den Schöpfer dar, der Fackelträger die Sonne, der Altardiener den Mond und der Kultherold Hermes\. Bei den Ägyptern hat auch ein Mensch Eingang in den Kult gefunden\.
+
+In Ägypten gibt es nämlich ein Dorf namens Anabis, in dem man einen Menschen verehrt\. Man bringt ihm Opfer dar und verbrennt die Opfertiere auf den Altären\. Wenig später kann er essen, was man für ihn als Menschen zubereitet hat\. Dass sie aber auch die Tiere nicht für Götter halten, sondern sie zu Bildern und Sinnbildern der Götter machten, zeigt sich daran, dass sie vielerorts an den heiligen Festtagen und bei ihren Kulthandlungen Rinder vor die Götter führen und sie opfern\. Denn der Sonne und dem Mond haben sie Rinder geweiht\.
