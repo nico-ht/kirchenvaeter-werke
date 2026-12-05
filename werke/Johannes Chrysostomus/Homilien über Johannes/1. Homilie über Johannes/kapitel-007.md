@@ -1,0 +1,10 @@
+# 1\. Homilie über Johannes – Kapitel 7: Gottes Tisch erhebt in den Himmel, wer mit nüchternem Sinn hinzutritt und beständig auf Gottes Wort hört
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/1-homilie-ueber-johannes#kapitel-c5df6b8b-6ba2-4ac1-0dca-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Seht ihr denn nicht, wer in den Palästen der Könige dazu ausersehen ist, besondere Gunst zu genießen und zu den Freunden des Königs zu zählen? Nicht diejenigen, die sich etwas haben zuschulden kommen lassen, sondern die, die sich ehrenvoll hervorgetan haben\. Ein Bote ist vom Himmel zu uns gekommen, von Gott selbst gesandt, um mit uns über einige Dinge zu sprechen, auf die es ankommt\. Doch statt auf Gottes Willen und auf die Botschaft zu hören, die er euch sendet, sitzt ihr da und hört Schauspielern zu\. Welche Donnerschläge, welche Blitze vom Himmel hat dieses Verhalten nicht verdient\! Denn so wenig es sich gehört, am Tisch der Dämonen teilzuhaben, so wenig gehört es sich, den Dämonen zuzuhören oder in schmutzigen Kleidern an jenem herrlichen Tisch zu erscheinen, den Gott selbst bereitet hat und der so reich mit guten Gaben gedeckt ist\. So groß ist die Kraft dieses Tisches, dass er uns auf der Stelle in den Himmel erheben kann, wenn wir nur mit nüchternem Sinn an ihn herantreten\. Denn wer unablässig unter dem Einfluss der Worte Gottes steht, kann unmöglich in seiner gegenwärtigen Niedrigkeit verharren, sondern muss sich sogleich aufschwingen, in das Land dort oben fliegen und dort auf unermessliche Schätze an guten Gaben stoßen\. Mögen wir durch die Gnade und Menschenliebe unseres Herrn Jesus Christus alle zu diesen Schätzen gelangen\. Durch ihn und mit ihm sei dem Vater und dem allheiligen Geist Ehre, jetzt und immer und in alle Ewigkeit\. Amen\.
