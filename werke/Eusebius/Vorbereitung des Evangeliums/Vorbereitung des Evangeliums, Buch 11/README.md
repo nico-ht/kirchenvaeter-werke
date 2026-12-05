@@ -1,0 +1,46 @@
+# Vorbereitung des Evangeliums, Buch 11
+
+Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-11) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Platon dient als Maßstab dafür, wo griechische Philosophie und ältere hebräische Lehre übereinstimmen](kapitel-001.md)
+- [Kapitel 2: Platon vereint als Erster Ethik, Naturlehre und Logik zur vollständigen Philosophie](kapitel-002.md)
+- [Kapitel 3: Platons Dreiteilung der Philosophie in Naturlehre, Ethik und Logik findet sich schon bei den Hebräern](kapitel-003.md)
+- [Kapitel 4: Die Ethik der alten Hebräer lehrt, dass allein Gottes Freundschaft zum glückseligen Leben genügt](kapitel-004.md)
+- [Kapitel 5: Die Logik der Hebräer schult durch ihre Schriften den Sinn für göttliche Wahrheit, statt mit Trugschlüssen zu täuschen](kapitel-005.md)
+- [Kapitel 6: Schon vor Platon zeigt Mose, dass Namen den Dingen von Natur aus zukommen und nicht auf Übereinkunft beruhen](kapitel-006.md)
+- [Kapitel 7: Die Naturlehre der Hebräer gründet auf göttlicher Eingebung und umfasst Sichtbares wie Unsichtbares](kapitel-007.md)
+- [Kapitel 8: Platons Lehre vom Unkörperlichen folgt Mose und den Propheten, doch der Weg zu seiner Erkenntnis bleibt offen](kapitel-008.md)
+- [Kapitel 9: Wie Platon im Anschluss an Mose und Salomo ewiges Sein vom sinnlich wahrnehmbaren Werden unterscheidet](kapitel-009.md)
+- [Kapitel 10: Numenios erläutert das ewige, unwandelbare Sein, das Gott bei Mose mit „Ich bin der Seiende“ offenbart](kapitel-010.md)
+- [Kapitel 11: Warum Gott allein die Anrede „Du bist“ zukommt: Er ist zeitlos und eins, während Sterbliches wird und vergeht](kapitel-011.md)
+- [Kapitel 12: Das Göttliche ist unaussprechlich, doch seine Erkenntnis leuchtet bei den Propheten wie bei Platon als Licht auf](kapitel-012.md)
+- [Kapitel 13: Platons Lehre vom einen Gott und seiner Gerechtigkeit stimmt mit Mose und den Propheten überein](kapitel-013.md)
+- [Kapitel 14: Die hebräischen Schriften bezeugen die zweite Ursache des Alls als Gottes Wort und Weisheit, als Gott aus Gott](kapitel-014.md)
+- [Kapitel 15: Philo deutet den erstgeborenen Logos als Gottes unsichtbares Bild, das die Dinge nach den Urbildern des Vaters formt](kapitel-015.md)
+- [Kapitel 16: Platon folgt der Lehre der Hebräer, indem er den Vater des Weltlenkers über diesen stellt](kapitel-016.md)
+- [Kapitel 17: Wie Plotin bei Platon den Hervorgang des Geistes aus dem Einen und der Seele aus dem Geist aufzeigt](kapitel-017.md)
+- [Kapitel 18: Numenios deutet Platons Schöpfergott in Übereinstimmung mit David und Johannes als vom ersten Gott abhängig](kapitel-018.md)
+- [Kapitel 19: Die Griechen übernehmen von Johannes die Lehre vom göttlichen Wort, durch das alles entstand und das Fleisch wurde](kapitel-019.md)
+- [Kapitel 20: Platons Ausleger sehen im Dritten die Weltseele, die hebräischen Schriften setzen den Heiligen Geist an diese Stelle](kapitel-020.md)
+- [Kapitel 21: Gott allein ist das Gute: Er steht jenseits des Wesens und verleiht dem Erkennbaren Sein und Wesen](kapitel-021.md)
+- [Kapitel 22: Platons Schöpfer ist nicht das Gute selbst, sondern nur durch Teilhabe am ersten Gott gut](kapitel-022.md)
+- [Kapitel 23: Mose und die hebräischen Schriften nehmen Platons Lehre von der sichtbaren Welt als Abbild ewiger Urbilder vorweg](kapitel-023.md)
+- [Kapitel 24: Philon deutet Moses Schöpfungsbericht: Gottes Wort ist das unkörperliche Urbild der sichtbaren Welt](kapitel-024.md)
+- [Kapitel 25: Wie Moses Schöpfungsbericht Urbild und Abbild in der Welt und im menschlichen Geist unterscheidet](kapitel-025.md)
+- [Kapitel 26: Platons Lehre vom Kampf guter und böser Geister findet sich schon in den hebräischen Schriften](kapitel-026.md)
+- [Kapitel 27: Mose und Platon begründen die Unsterblichkeit der Seele mit ihrer Ähnlichkeit zu Gott](kapitel-027.md)
+- [Kapitel 28: Das göttliche Wirken der Seele bezeugt ihr unvergängliches Wesen selbst im sterblichen Körper](kapitel-028.md)
+- [Kapitel 29: Was Mose als Gottes Schöpfung beschreibt, begründet Platon aus der sinnlich wahrnehmbaren Natur der Welt](kapitel-029.md)
+- [Kapitel 30: Bei Mose wie bei Platon entstehen die Gestirne durch Gottes Wort und bestimmen die Zeit](kapitel-030.md)
+- [Kapitel 31: Die hebräische Schrift rühmt die Schönheit der Welt, für Platon verweist sie auf das ewige Vorbild](kapitel-031.md)
+- [Kapitel 32: Die hebräische Schrift kündigt das Vergehen der Welt an, Platon begründet, warum sie auflösbar ist](kapitel-032.md)
+- [Kapitel 33: Platons Erklärung der Erdgeborenen: Kehrt sich der Weltlauf um, leben die Toten in der Erde wieder auf](kapitel-033.md)
+- [Kapitel 34: Gott übernimmt wieder das Steuerruder, bewahrt den Kosmos vor dem Zerfall und macht ihn unsterblich](kapitel-034.md)
+- [Kapitel 35: Platons Er kehrt von den Toten zurück und berichtet, wie das Totengericht Gerechte und Ungerechte scheidet](kapitel-035.md)
+- [Kapitel 36: Platons Lehre ähnelt der hebräischen Verheißung eines himmlischen Landes für die Sanftmütigen](kapitel-036.md)
+- [Kapitel 37: Was wir für die Erdoberfläche halten, sind für Sokrates nur Senken unter der reinen und schöneren oberen Welt](kapitel-037.md)
+- [Kapitel 38: Platons Schilderung des Seelengerichts entspricht der Schrift: den Frommen viele Wohnungen, den Gottlosen ewiges Feuer](kapitel-038.md)

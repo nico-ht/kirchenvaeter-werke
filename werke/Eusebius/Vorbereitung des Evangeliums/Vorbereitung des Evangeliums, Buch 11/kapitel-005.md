@@ -1,0 +1,22 @@
+# Vorbereitung des Evangeliums, Buch 11 – Kapitel 5: Die Logik der Hebräer schult durch ihre Schriften den Sinn für göttliche Wahrheit, statt mit Trugschlüssen zu täuschen
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-11#kapitel-0362150a-e801-476a-329f-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Auch den logischen Teil ihrer Philosophie sollte man nach Ansicht der Hebräer nicht mit spitzfindigen Trugschlüssen und eigens zur Täuschung ersonnenen Argumenten betreiben, wie es bei den Griechen beliebt ist, sondern indem man die Wahrheit selbst erfasst\. Die von Gott gelehrten Weisen unter ihnen fanden diese Wahrheit und wurden erleuchtet, als göttliches Licht ihre Seelen durchstrahlte\. Um den Sinn derer, die sie in ihren eigenen Lehren unterrichteten, für diese Wahrheit zu schärfen, trugen sie ihnen von frühester Kindheit an heilige Worte vor und erzählten ihnen von ehrwürdigen Begebenheiten\. Sie gaben ihnen Lieder und beschwörende Gesänge in Versform weiter, dazu Aufgaben und Rätsel und manche tiefsinnige allegorische Betrachtung\. All dies vermittelten sie in schöner Rede und mit beredtem Vortrag in ihrer eigenen Sprache\.
+
+Für die Anfangslehren hatten sie auch sogenannte Wiederholer \(so nennen sie gern die Ausleger ihrer Schriften\)\. Diese legten aus, was in Rätseln verhüllt war, und machten es verständlich, wenn auch nicht allen, so doch denen, die dafür aufnahmefähig waren\. Eben von diesem Anliegen ging auch Salomo aus, der Weiseste unter ihnen, als er seine Schrift „Sprüche“ eröffnete\. Er machte damit beinahe ausdrücklich klar, warum er sie geschrieben hatte\. Jeder müsse, wie er wörtlich sagt, „Weisheit und Unterweisung kennenlernen, Worte der Einsicht verstehen, Wendungen der Rede aufnehmen, wahre Gerechtigkeit begreifen und ein rechtes Urteil fällen[^bible-3a110751-7787-4c52-b7d7-b28384ca4ccd], damit ich[^bible-b8b090c6-adc5-4934-aa5d-b78092902218]“, so Salomo, „den Arglosen Schlauheit gebe und einem jungen Menschen Gespür und Verstand[^bible-b8b090c6-adc5-4934-aa5d-b78092902218]\. Denn wer weise ist, wird noch weiser, wenn er dies hört, und der Verständige wird lernen, das Ruder zu führen\. Er wird auch ein Gleichnis verstehen und ein dunkles Wort, die Aussprüche der Weisen und Rätsel[^bible-a3ef207f-fb87-4c99-8b99-800905d48cf4]\.“
+
+So etwa lauteten die Ankündigungen der genannten Schrift\. Wer will, kann die Bücher in Ruhe zur Hand nehmen und bei der Lektüre die erwähnten Aufgaben im Einzelnen samt ihren Lösungen kennenlernen\. Er wird auch sehen, wie sich die Behandlung logischer Fragen durch alle ihre prophetischen Schriften zieht, auf eine Weise, die der Weisheit und der Sprache dieser Männer entspricht\. Wer sich zudem aus Liebe zum Schönen mit der Sprache selbst vertraut macht, wird sehen, was für Männer es bei den Barbaren gibt: Sie sind im Denken und Reden überaus gewandt und stehen in ihrer eigenen Sprache weder den Sophisten noch den Rednern in irgendetwas nach\. Sie haben auch Versdichtungen, etwa das große Lied des Mose und den 118\. Psalm Davids, die in dem bei den Griechen sogenannten heroischen Versmaß verfasst sind\. Es heißt jedenfalls, es seien Hexameter aus sechzehn Silben\. Auch ihre übrigen Verstexte sollen in ihrer eigenen Sprache in Trimetern und Tetrametern abgefasst sein\.
+
+So etwa zeigt sich ihr Verständnis der Redekunst in der sprachlichen Form\. Was aber ihre Gedanken angeht, ist ein Vergleich mit anderen Menschen gar nicht möglich\. Denn ihre Schriften enthalten Aussprüche Gottes und der Wahrheit selbst, die durch diese Männer laut geworden sind, Orakelsprüche und Weissagungen, fromme Lehren und Lehrsätze über die Erkenntnis dessen, was ist\. Wie genau diese Männer im Denken und Reden waren, kannst du daran erkennen, wie treffend sie die Namen vergaben\. Auch Platon bezeugt in dieser Frage offenkundig die Auffassung der Hebräer und stimmt gerade darin mit der Philosophie dieser Männer überein, wie sich aus dem Folgenden leicht erkennen lässt\.
+
+## Bibelverweise
+
+[^bible-3a110751-7787-4c52-b7d7-b28384ca4ccd]: Spr 1,2–Spr 1,3
+[^bible-a3ef207f-fb87-4c99-8b99-800905d48cf4]: Spr 1,5–Spr 1,6
+[^bible-b8b090c6-adc5-4934-aa5d-b78092902218]: Spr 1,4

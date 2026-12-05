@@ -1,0 +1,12 @@
+# Vorbereitung des Evangeliums, Buch 11 – Kapitel 16: Platon folgt der Lehre der Hebräer, indem er den Vater des Weltlenkers über diesen stellt
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-11#kapitel-33932905-1ac4-4721-32aa-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und erweisen wir ihnen die Ehren, die ihnen zustehen, aber nicht so, dass wir dem einen ein Jahr und dem anderen einen Monat zuweisen, den übrigen jedoch weder einen Anteil noch eine Zeitspanne, in der jeder seine eigene Bahn durchläuft und so zur Vollendung des Kosmos beiträgt\. Diesen Kosmos hat die Vernunft, das Göttlichste von allem, geordnet\. Der Glückliche bewunderte ihn zunächst, dann ergriff ihn das Verlangen, so viel davon zu ergründen, wie es einer sterblichen Natur möglich ist\.“ Auch in seinem Brief an Hermias, Erastos und Koriskos formuliert er die Lehre mit großer Vorsicht\. Er schreibt dort wörtlich: „Diesen Brief sollt ihr alle drei lesen, am besten gemeinsam\. Geht das nicht, dann lest ihn, soweit es sich einrichten lässt, zu zweit, und zwar so oft wie möglich\. Lasst ihn als Vereinbarung und verbindliches Gesetz gelten und bekräftigt ihn, wie es recht ist, mit einem Eid: mit einem Ernst, dem der Sinn für die Musen nicht fehlt, und zugleich mit der Bildung, die dem Ernst eine Schwester ist\. Schwört dabei beim Gott des Alls, dem Lenker dessen, was ist und was sein wird, und beim Vater und Herrn dessen, der Lenker und Ursache ist\. Ihn werden wir alle, wenn wir richtig philosophieren, so klar erkennen, wie es glücklichen Menschen möglich ist\.“ Scheint dir Platon mit diesen Worten der Lehre der Hebräer gefolgt zu sein? Oder woher sonst kam ihm der Gedanke, einen anderen Gott zu nennen, der höher steht als die Ursache alles Gewordenen und sogar der Vater des Lenkers des Alls ist?
+
+Und woher kam ihm der Gedanke, den Vater des Schöpfers als Herrn zu bezeichnen, wo doch vor ihm kein Grieche je so etwas zu Gehör gebracht hatte, ja es noch keinem von ihnen auch nur in den Sinn gekommen war? Wenn wir aber noch weitere Zeugen brauchen, damit weder an dem, was der Philosoph meint, noch an unserer Beweisführung ein Zweifel bleibt, dann hör, was dir Plotin in seiner Schrift über die drei ursprünglichen Hypostasen so klar darlegt:

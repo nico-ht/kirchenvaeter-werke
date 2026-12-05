@@ -1,0 +1,14 @@
+# Vorbereitung des Evangeliums, Buch 11 – Kapitel 2: Platon vereint als Erster Ethik, Naturlehre und Logik zur vollständigen Philosophie
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-11#kapitel-75d2968b-4e13-413f-329c-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Die Philosophie in ihrer vollständigen Gestalt gliedert sich also in drei Bereiche: den sogenannten ethischen Bereich, den der Naturlehre und schließlich den der Logik\. Der erste macht jeden von uns zu einem edlen und guten Menschen, bringt ganze Hausgemeinschaften in bestmögliche Ordnung und gibt sogar einem ganzen Volk mit einer ausgezeichneten Verfassung und äußerst präzisen Gesetzen eine Ordnung\. Der zweite reicht bis zur Erkenntnis des Göttlichen: der ersten Prinzipien selbst, der Ursachen und all dessen, was aus ihnen hervorgeht\. Das nannte Platon ‚Untersuchung der Natur‘\. Den dritten zieht man heran, um in den beiden anderen Bereichen Unterscheidungen zu treffen und Erkenntnisse zu gewinnen\. Platon war es, der als Erster und wie kein anderer alle Teile der Philosophie zu einer Einheit zusammenführte\. Bis dahin waren sie verstreut und auseinandergerissen, ‚wie die Glieder des Pentheus‘, wie es jemand ausgedrückt hat\. Platon aber ließ die Philosophie als einen Leib hervortreten, als ein Lebewesen, dem nichts fehlt\. Damit sage ich nur, was jedem klar ist\.
+
+Denn von Thales, Anaximenes und Anaxagoras, ihrem Umkreis und allen, die denselben Weg gingen, weiß man, dass sie sich ausschließlich mit der Erforschung der Natur des Seienden befassten\. Ebenso wenig ist jemandem entgangen, dass Pittakos, Periander, Solon, Lykurg und ihresgleichen ihre Philosophie in der Ordnung des Gemeinwesens verwirklichten\. Zenon und die ganze Schule der Eleaten wiederum sind dafür bekannt, dass sie sich vor allem der Kunst des Argumentierens widmeten\. Nach ihnen kam Platon, von Natur aus ein in jeder Hinsicht vollendeter Mann, der die anderen weit überragte\. Es war, als hätten ihn die Götter wahrhaftig herabgesandt, damit durch ihn die Philosophie in ihrer ganzen Gestalt sichtbar würde\. Er ließ nichts aus und ging jedem Punkt genau nach, ohne hinter dem Notwendigen zurückzubleiben oder sich zum Unnützen hinreißen zu lassen\. Da wir nun gesagt haben, dass der Platoniker, der über sittliche Fragen spricht und dialektisch argumentiert, an all diesen Bereichen Anteil hat, wollen wir sie der Reihe nach betrachten\.“ So weit Attikos\.
+
+Dasselbe bezeugt auch der Peripatetiker Aristokles\. Im siebten Buch seines Werks Über die Philosophie sagt er wörtlich:
