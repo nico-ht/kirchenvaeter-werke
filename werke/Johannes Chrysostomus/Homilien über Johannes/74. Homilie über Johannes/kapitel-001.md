@@ -1,0 +1,43 @@
+# 74\. Homilie über Johannes – Kapitel 1: Wer den Sohn erkennt, erkennt den Vater: Beide sind wesensgleich, aber nicht dieselbe Person
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/74-homilie-ueber-johannes#kapitel-589788b2-945b-466e-0eb1-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+
+
+„Philippus sagt zu ihm: ‚Herr, zeig uns den Vater, und das genügt uns\.[^bible-aee8996b-6ac5-438b-81e4-6ea664fd7514]‘ Jesus sagt zu ihm: ‚Bin ich schon so lange bei euch, und doch hast du mich nicht erkannt, Philippus? Wer mich gesehen hat, hat den Vater gesehen\.[^bible-22f40cbe-737a-494c-b170-a8fc4fb7e8d0]‘“
+
+Der Prophet sagte zu den Juden: „Du hattest das Gesicht einer Hure, du warst schamlos gegenüber allen Menschen\.[^bible-6e5a4264-35b2-492d-9ee0-0d6595a874f8]“ Dieses Wort scheint mir nun nicht nur auf jene Stadt zu passen, sondern auf alle, die der Wahrheit schamlos die Stirn bieten\. Denn als Philippus zu Christus sagte: „Zeig uns den Vater[^bible-aee8996b-6ac5-438b-81e4-6ea664fd7514]“, antwortete er: „Bin ich schon so lange bei euch, und du hast mich nicht erkannt, Philippus?“ Und doch gibt es manche, die selbst nach diesen Worten den Vater vom Sohn trennen\. Wie viel mehr Nähe verlangt ihr noch? Tatsächlich sind manche gerade durch dieses Wort der Krankheit des Sabellius verfallen\. Lassen wir aber beide Seiten mit ihren einander entgegengesetzten Irrtümern beiseite und betrachten wir den genauen Sinn der Worte\. „Bin ich schon so lange bei euch, und du hast mich nicht erkannt, Philippus?“, sagt er\. Was nun?
+
+Philippus erwidert: „Bist du der Vater, nach dem ich frage?“ „Nein“, sagt Christus\. Darum sagte er nicht: „Hast du ihn nicht erkannt?“, sondern: „Hast du mich nicht erkannt?[^bible-22f40cbe-737a-494c-b170-a8fc4fb7e8d0]“ Damit sagt er nichts anderes als dies: Der Sohn ist nichts anderes als das, was der Vater ist, und bleibt doch Sohn\. Aber wie kam Philippus dazu, diese Frage zu stellen? Christus hatte gesagt: „Wenn ihr mich erkannt hättet, hättet ihr auch meinen Vater erkannt[^bible-57155b42-0378-48a0-91c8-a60062fb8980]“, und dasselbe hatte er den Juden oft gesagt\. Da nun Petrus und die Juden ihn oft gefragt hatten: „Wer ist der Vater?“, da auch Thomas ihn gefragt hatte und doch niemand etwas Klares erfahren hatte, sondern seine Worte noch immer unverstanden blieben,
+
+fügte Philippus, als er nach den Juden nun seinerseits bat: „Zeig uns den Vater“, hinzu: „Und das genügt uns[^bible-aee8996b-6ac5-438b-81e4-6ea664fd7514]“, „mehr verlangen wir nicht“\. Er wollte nicht den Eindruck erwecken, Christus mit seiner Frage zu bedrängen und ihm lästig zu fallen\. Und doch hatte Christus gesagt: „Wenn ihr mich erkannt hättet, hättet ihr auch meinen Vater erkannt[^bible-57155b42-0378-48a0-91c8-a60062fb8980]“, und durch sich selbst hatte er den Vater offenbart\. Philippus aber kehrte die Reihenfolge um und sagte: „Zeig uns den Vater“, als kennte er Christus genau\. Christus aber lässt das nicht gelten, sondern weist ihm den richtigen Weg: Er sucht ihn dazu zu bewegen, durch ihn selbst zur Erkenntnis des Vaters zu gelangen\. Philippus dagegen wollte den Vater mit diesen körperlichen Augen sehen; vielleicht hatte er gehört, dass die Propheten „Gott sahen“\. Doch das waren, Philippus, Akte des Entgegenkommens\.
+
+Darum sagte Christus: „Niemand hat Gott je gesehen[^bible-a9454073-0fc8-4689-a180-076a53f41d24]\.“ Und an anderer Stelle: „Jeder, der auf Gott gehört und von ihm gelernt hat, kommt zu mir[^bible-c366dfec-3577-4173-8bbf-8689b97f333b]\.“ „Ihr habt weder je seine Stimme gehört noch seine Gestalt gesehen[^bible-ca5414d0-2132-45e7-9192-96ba87c7f30c]\.“ Und im Alten Testament heißt es: „Kein Mensch wird mein Angesicht sehen und am Leben bleiben[^bible-cc04d50d-5537-4fb1-9e9b-fa97d116833d]\.“ Was sagt Christus? Mit deutlichem Tadel fragt er: „Bin ich schon so lange bei euch, und du hast mich nicht erkannt, Philippus[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]?“ Er sagte nicht: „Hast du mich nicht gesehen?“, sondern: „Hast du mich nicht erkannt[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]?“ „Warum“, könnte Philippus einwenden, „sollte ich denn etwas über dich erfahren wollen? Jetzt will ich deinen Vater sehen[^bible-5061fdb6-244e-48bb-9bf0-8c5bb14368d7], und du fragst mich: ‚Hast du mich nicht erkannt[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]?‘“ Was hat das nun mit der Frage zu tun? Sehr viel\. Denn wenn er ist, was der Vater ist, und doch Sohn bleibt, dann zeigt er zu Recht in sich selbst den, der ihn gezeugt hat\.
+
+Um nun die Personen zu unterscheiden, sagt er: „Wer mich gesehen hat, hat den Vater gesehen[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]“, damit niemand behauptet, Vater und Sohn seien ein und dieselbe Person\. Denn wäre er der Vater, hätte er nicht gesagt: „Wer mich gesehen hat, hat ihn gesehen[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]\.“ Warum antwortete er dann nicht: „Du verlangst etwas, das unmöglich und dem Menschen nicht gestattet ist\. Mir allein ist es möglich“? Philippus hatte ja gesagt: „Das genügt uns[^bible-5061fdb6-244e-48bb-9bf0-8c5bb14368d7]“, als kenne er Christus\. Deshalb zeigt ihm Christus, dass Philippus nicht einmal ihn gesehen hatte\. Denn den Vater hätte er gewiss erkannt, wenn er den Sohn hätte erkennen können[^bible-b1746d47-c396-49fd-b38b-f77fe29eb602]\.
+
+Darum sagt er: „Wer mich gesehen hat, hat den Vater gesehen[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]\.“ „Wenn mich jemand gesehen hat, wird er auch ihn sehen[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]\.“ Was er sagt, läuft auf Folgendes hinaus: „Man kann weder mich noch ihn sehen\.“ Denn Philippus suchte die Erkenntnis, die man durch Sehen gewinnt\. Weil er meinte, Christus auf diese Weise gesehen zu haben, wollte er ebenso den Vater sehen[^bible-5061fdb6-244e-48bb-9bf0-8c5bb14368d7]\. Jesus aber zeigt Philippus, dass dieser nicht einmal ihn selbst gesehen hatte\. Wenn hier jemand Erkenntnis als Sehen bezeichnet, widerspreche ich ihm nicht, denn „wer mich erkannt hat[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]“, sagt Christus, „hat den Vater erkannt[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]“\. Doch so hat er es nicht gesagt\. Vielmehr wollte er die Wesensgleichheit deutlich machen und erklärte: „Wer mein Wesen kennt, kennt auch das des Vaters\.“ „Was besagt das schon?“, fragt da jemand\. „Wer die Schöpfung kennt, kennt doch auch Gott\.“ Nun kennen alle die Schöpfung und haben sie gesehen, aber nicht alle kennen Gott\. Überlegen wir außerdem, was Philippus sehen will\.
+
+Die Weisheit des Vaters? Seine Güte? Nein, sondern das, was Gott selbst ist: sein Wesen selbst\. Darauf antwortet Christus: „Wer mich gesehen hat[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]\.“ Wer aber die Schöpfung gesehen hat, hat damit noch nicht Gottes Wesen gesehen\. „Wenn mich jemand gesehen hat, hat er den Vater gesehen[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]“, sagt er\. Wäre er anderen Wesens, hätte er nicht so gesprochen\. Um es an einem handfesteren Beispiel zu zeigen: Wer nicht weiß, was Gold ist, kann in Silber nicht die Substanz des Goldes erkennen\. Denn an einer Natur lässt sich eine andere nicht erkennen\. Darum wies er Philippus mit Recht zurecht: „Bin ich schon so lange bei euch[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]? Du hast eine solche Unterweisung empfangen und gesehen, wie mit Vollmacht Wunder gewirkt wurden, lauter Werke der Gottheit, die allein der Vater vollbringt: Sünden wurden vergeben, Geheimnisse enthüllt, der Tod wich zurück, aus Erde wurde etwas geschaffen[^bible-72e81261-9729-46a6-a79f-9332c7e3a7b3]\. Und du hast mich nicht erkannt[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]?“
+
+Weil er in Fleisch gehüllt war, fragte er: „Hast du mich nicht erkannt[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]?
+
+## Bibelverweise
+
+[^bible-22f40cbe-737a-494c-b170-a8fc4fb7e8d0]: Joh 14,9
+[^bible-5061fdb6-244e-48bb-9bf0-8c5bb14368d7]: Joh 14,8
+[^bible-57155b42-0378-48a0-91c8-a60062fb8980]: Joh 14,7
+[^bible-6e5a4264-35b2-492d-9ee0-0d6595a874f8]: Jer 3,3
+[^bible-72e81261-9729-46a6-a79f-9332c7e3a7b3]: Joh 9,6–Joh 9,7
+[^bible-a9454073-0fc8-4689-a180-076a53f41d24]: Joh 1,18
+[^bible-aee8996b-6ac5-438b-81e4-6ea664fd7514]: Joh 14,8
+[^bible-b1746d47-c396-49fd-b38b-f77fe29eb602]: Joh 14,7
+[^bible-c366dfec-3577-4173-8bbf-8689b97f333b]: Joh 6,45
+[^bible-ca5414d0-2132-45e7-9192-96ba87c7f30c]: Joh 5,37
+[^bible-cc04d50d-5537-4fb1-9e9b-fa97d116833d]: Ex 33,20
+[^bible-e05a11c2-8189-4b8f-bfbe-eee1a8220b2e]: Joh 14,9
