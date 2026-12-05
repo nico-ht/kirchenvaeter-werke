@@ -1,0 +1,32 @@
+# 87\. Homilie über Johannes – Kapitel 3: Die Liebe zu Christus lässt Bedrängnisse ertragen, die Liebe zum Geld trennt von ihm und vom Nächsten
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/87-homilie-ueber-johannes#kapitel-f84fb5d7-6c8b-4274-0edc-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Vielleicht seid ihr bei diesen Worten entflammt und habt diejenigen glücklich gepriesen, die damals bei ihm waren, und auch jene, die am Tag der allgemeinen Auferstehung bei ihm sein werden\. Setzen wir also alles daran, dieses wunderbare Antlitz zu sehen\. Denn wenn wir schon jetzt beim Hören so sehr entbrennen und uns danach sehnen, damals dabei gewesen zu sein, als er auf Erden weilte, seine Stimme gehört und sein Gesicht gesehen, uns ihm genähert, ihn berührt und ihm gedient zu haben, dann bedenkt, was es erst heißt, ihn zu sehen: nicht mehr in einem sterblichen Leib, nicht mehr bei menschlichen Verrichtungen, sondern von Engeln als Leibwache umgeben\. Dabei werden auch wir selbst eine Gestalt von makelloser Reinheit haben, ihn schauen und alle übrigen Freuden jener Seligkeit genießen, die sich mit Worten nicht fassen lässt\. Darum bitte ich euch: Nutzen wir alle Mittel, damit uns eine solche Herrlichkeit nicht entgeht\. Denn nichts ist schwierig, wenn wir wollen, und nichts ist beschwerlich, wenn wir achtgeben\.
+
+„Wenn wir standhalten, werden wir auch mit ihm herrschen[^bible-0caa6026-e395-4440-ac41-5ce551afc2a7]\.“ Was heißt also: „Wenn wir standhalten[^bible-0caa6026-e395-4440-ac41-5ce551afc2a7]“? Es heißt, dass wir Bedrängnisse ertragen, dass wir Verfolgungen ertragen, dass wir den schmalen Weg gehen[^bible-a6d2e214-31c3-4e4a-840b-f66a63eea61c]\. Denn der schmale Weg[^bible-a6d2e214-31c3-4e4a-840b-f66a63eea61c] ist von Natur aus mühsam; doch unser Wille macht ihn leicht, weil wir auf das Kommende hoffen\. „Denn unsere gegenwärtige leichte Bedrängnis verschafft uns ein ungleich größeres und ewiges Gewicht an Herrlichkeit, während wir nicht auf die Dinge blicken, die man sieht, sondern auf jene, die man nicht sieht[^bible-a981becf-a026-4717-81fa-e047029c012e]\.“ Richten wir also den Blick zum Himmel, führen wir uns beständig „jene[^bible-1407619e-96f6-4c40-a0c1-4fe4e2714417]“ Dinge vor Augen und betrachten wir sie\. Denn wenn wir stets bei ihnen verweilen, werden die Freuden dieser Welt kein Verlangen in uns wecken, und es wird uns nicht schwerfallen, das Leid der Welt zu ertragen\. Vielmehr werden wir darüber und über dergleichen lachen, und nichts wird uns versklaven oder überheblich machen können, wenn wir nur unsere Sehnsucht dorthin richten und auf jene Liebe schauen\.
+
+Doch warum sage ich, dass uns die gegenwärtigen Nöte nicht betrüben werden? Es wird dann nicht einmal so aussehen, als nähmen wir sie wahr\. So wirkt starkes Verlangen\. Menschen etwa, die gerade nicht bei uns sind, die wir aber auch in ihrer Abwesenheit lieben, führen wir uns jeden Tag vor Augen\. Denn die Liebe übt eine gewaltige Herrschaft aus: Sie macht der Seele alles andere fremd und kettet sie an das, wonach sie sich sehnt\. Wenn wir Christus so lieben, wird uns alles hier wie ein Schatten, ein Abbild, ein Traum vorkommen\. Auch wir werden sagen: „Wer wird uns von der Liebe Christi trennen? Etwa Bedrängnis oder Not?[^bible-74f081bd-7a68-47eb-8fc0-50d1a524f765]“ Er sagte nicht: „Geld oder Reichtum oder Schönheit“ \(das alles ist ganz gering und verächtlich\), sondern nannte Dinge, die schwer zu ertragen scheinen: Hungersnöte, Verfolgungen und Tode[^bible-74f081bd-7a68-47eb-8fc0-50d1a524f765]\. Selbst darauf spuckte er, als wäre das alles nichts\. Wir aber trennen uns um des Geldes willen von unserem Leben und schneiden uns vom Licht ab\.
+
+Paulus zieht der Liebe zu ihm in der Tat „weder Tod noch Leben, weder Gegenwärtiges noch Zukünftiges noch irgendein anderes Geschöpf[^bible-5685033c-2579-426b-94b8-c41e66b0ac8f]“ vor\. Wir aber entbrennen schon beim Anblick von ein wenig Gold und treten seine Gesetze mit Füßen\. Und wenn diese Dinge schon unerträglich sind, wenn man davon spricht, wie viel unerträglicher sind sie erst, wenn man sie tut\! Denn das Schreckliche ist: Wir schaudern, wenn wir davon hören, schrecken aber nicht davor zurück, es zu tun\. Wir schwören ohne Zögern und leisten Meineide[^bible-144b163b-4577-4b6f-823a-e9494d0d6b18], wir plündern und treiben Wucher\. Nüchternheit ist uns gleichgültig, mit dem Gebet nehmen wir es nicht mehr genau, die meisten Gebote übertreten wir, und um des Geldes willen nehmen wir keine Rücksicht auf unsere eigenen Glieder\. Denn wer den Reichtum liebt, wird seinem Nächsten auf tausenderlei Weise schaden und sich selbst ebenso\. Er wird leicht zornig auf ihn, beschimpft ihn und nennt ihn dumm[^bible-9bdce72a-b6a9-44ab-8984-edf7264a14e5]\. Er schwört und leistet Meineid[^bible-144b163b-4577-4b6f-823a-e9494d0d6b18] und hält sich nicht einmal an die Grenzen, die das alte Gesetz setzt\.
+
+Denn wer das Gold liebt, wird seinen Nächsten nicht lieben[^bible-b54ae2a7-986d-4b54-a708-f33594bd76b9]\. Uns aber ist um des Reiches willen geboten, sogar unsere Feinde zu lieben[^bible-57bac6c9-77dd-4ddd-be09-e8a23bd3c6c0]\. Wenn wir nun selbst dann, wenn wir die alten Gebote erfüllen, nicht in das Himmelreich kommen können, es sei denn, unsere Gerechtigkeit übertrifft sie und geht über sie hinaus[^bible-5c296523-f280-4d1a-81c8-8afbd60205dc], was können wir dann zu unserer Entschuldigung vorbringen, wenn wir selbst diese Gebote übertreten? Wer das Geld liebt, wird nicht nur seinen Feinden keine Liebe erweisen[^bible-57bac6c9-77dd-4ddd-be09-e8a23bd3c6c0], sondern sogar seine Freunde wie Feinde behandeln\.
+
+## Bibelverweise
+
+[^bible-0caa6026-e395-4440-ac41-5ce551afc2a7]: 2Tim 2,12
+[^bible-1407619e-96f6-4c40-a0c1-4fe4e2714417]: 2Kor 4,18
+[^bible-144b163b-4577-4b6f-823a-e9494d0d6b18]: Mt 5,33–Mt 5,34
+[^bible-5685033c-2579-426b-94b8-c41e66b0ac8f]: Röm 8,38–Röm 8,39
+[^bible-57bac6c9-77dd-4ddd-be09-e8a23bd3c6c0]: Mt 5,44
+[^bible-5c296523-f280-4d1a-81c8-8afbd60205dc]: Mt 5,20
+[^bible-74f081bd-7a68-47eb-8fc0-50d1a524f765]: Röm 8,35
+[^bible-9bdce72a-b6a9-44ab-8984-edf7264a14e5]: Mt 5,22
+[^bible-a6d2e214-31c3-4e4a-840b-f66a63eea61c]: Mt 7,14
+[^bible-a981becf-a026-4717-81fa-e047029c012e]: 2Kor 4,17–2Kor 4,18
+[^bible-b54ae2a7-986d-4b54-a708-f33594bd76b9]: Mt 5,43
