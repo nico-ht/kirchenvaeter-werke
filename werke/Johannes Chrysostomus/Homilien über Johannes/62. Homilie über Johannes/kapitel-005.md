@@ -1,0 +1,24 @@
+# 62\. Homilie über Johannes – Kapitel 5: Die Toten ehrt man mit Wohltaten statt mit Wehklagen, die rechte Trauer gilt den eigenen Sünden
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/62-homilie-ueber-johannes#kapitel-90816520-4661-4ed4-0e95-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und so weine auch du, als würdest du jemanden verabschieden, der in ein anderes Land aufbricht\. Das sage ich nicht, um eine Regel aufzustellen, sondern aus Nachsicht \(mit der menschlichen Schwäche\)\. Denn wenn der Verstorbene ein Sünder war, der sich in vielem gegen Gott vergangen hat, soll man weinen \(oder vielmehr: Man soll nicht nur weinen, denn das nützt ihm nichts, sondern tun, was man kann, um ihm durch Almosen und Opfergaben etwas Trost zu verschaffen\)\. Man soll sich aber auch darüber freuen, dass seiner Bosheit ein Ende gesetzt wurde\. War er gerecht, so soll man sich wiederum darüber freuen, dass das Seine nun in Sicherheit und der Ungewissheit der Zukunft entzogen ist\. War er jung, dann soll man sich darüber freuen, dass er so schnell von den Übeln befreit wurde, die das Leben für alle mit sich bringt; war er alt, dann darüber, dass er aus dem Leben geschieden ist, nachdem er zur Genüge genossen hatte, was als erstrebenswert gilt\.
+
+Du aber bedenkst das alles nicht und stachelst deine Mägde dazu an, als Klagefrauen aufzutreten, als würdest du damit tatsächlich den Toten ehren\. Dabei entehrst du ihn damit aufs Äußerste\. Denn die Toten ehrt man nicht mit Jammern und Klagen, sondern mit Hymnen, Psalmengesang und einem vorbildlichen Leben\. Wenn ein guter Mensch stirbt, wird er mit Engeln von hier scheiden[^bible-28c2afe0-85e5-4585-a6cb-683f281558e1], auch wenn niemand bei seinem Leichnam ist\. Dem Verdorbenen dagegen nützt es nichts, selbst wenn ihm eine ganze Stadt das letzte Geleit gibt\. Willst du den ehren, der von uns gegangen ist? Dann ehre ihn anders: mit Almosen, mit Wohltaten und mit Diensten für die Gemeinschaft\. Was nützen die vielen Klagen? Und noch etwas Betrübliches habe ich gehört: Viele Frauen ziehen mit ihren klagenden Rufen Liebhaber an und erwerben sich durch ihr heftiges Wehklagen den Ruf, ihren Männern zugetan zu sein\. O teuflische Absicht\! O satanische Erfindung\! Wie lange sind wir noch nichts als Staub und Asche[^bible-a96279bb-de69-4c24-bce3-e9fec93fb9e4], wie lange nichts als Blut und Fleisch?
+
+Blicken wir zum Himmel und richten wir unsere Gedanken auf das Geistliche\. Wie sollen wir die Heiden zurechtweisen, wie sollen wir sie ermahnen, wenn wir selbst so handeln? Wie sollen wir mit ihnen über die Auferstehung streiten? Und wie steht es mit der übrigen himmlischen Weisheit? Wie sollen wir selbst ohne Furcht leben? Weißt du nicht, dass aus Trauer der Tod kommt[^bible-662fa035-7417-4c79-b262-834fc0b57891]? Denn die Trauer verdunkelt das Sehvermögen der Seele\. Sie hindert die Seele nicht nur daran, wahrzunehmen, was sie wahrnehmen sollte, sondern fügt ihr auch großen Schaden zu\. Auf die eine Weise also verfehlen wir uns gegen Gott und nützen weder uns selbst noch dem, der von uns gegangen ist; auf die andere gefallen wir Gott und gewinnen Ansehen bei den Menschen\. Wenn wir nicht selbst in Verzagtheit versinken, wird er uns bald auch den letzten Rest davon nehmen\. Wenn wir aber hadern, lässt er zu, dass wir der Trauer preisgegeben werden\. Wenn wir dankbar sind, werden wir nicht verzagen\.
+
+„Aber wie“, fragt da jemand, „kann man ohne Trauer bleiben, wenn man einen Sohn, eine Tochter oder seine Frau verloren hat?“ Ich sage nicht: „Trauere nicht“, sondern: „Trauere nicht im Übermaß\.“ Denn wenn wir bedenken, dass Gott uns den Verstorbenen genommen hat und dass der eigene Mann oder Sohn sterblich war, werden wir bald Trost finden\. Wer hadert, verlangt nach etwas, das über seine Natur hinausgeht\. Du bist als Mensch geboren und damit sterblich\. Warum trauerst du dann darüber, dass eingetreten ist, was der Natur entspricht? Trauerst du darüber, dass Essen dich nährt? Versuchst du, ohne Essen zu leben? Halte es mit dem Tod ebenso\. Du bist sterblich, also strebe noch nicht nach Unsterblichkeit\. Das ist ein für alle Mal so bestimmt\. Darum trauere nicht und spiel nicht den Trauernden, sondern füge dich den Gesetzen, die für alle gleichermaßen gelten\. Trauere über deine Sünden\. So zu trauern ist gut, das ist höchste Weisheit\.
+
+Trauern wir also unablässig darüber, damit wir durch die Gnade und Menschenliebe unseres Herrn Jesus Christus dort die Freude erlangen\. Ihm sei Ehre in alle Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-28c2afe0-85e5-4585-a6cb-683f281558e1]: Lk 16,22
+[^bible-662fa035-7417-4c79-b262-834fc0b57891]: Sir 38,18
+[^bible-a96279bb-de69-4c24-bce3-e9fec93fb9e4]: Gen 18,27
