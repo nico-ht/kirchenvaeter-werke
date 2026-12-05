@@ -1,0 +1,67 @@
+# Über die Mysterien – Kapitel 9: Die Gnade wirkt über die Natur hinaus: Christi Wort verwandelt die Gaben, der Geist bewirkt die Wiedergeburt
+
+Autor: Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/ueber-die-mysterien#kapitel-75d33273-705a-489c-3167-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+
+
+Vielleicht sagst du: „Ich sehe etwas anderes\. Wie kannst du mir versichern, dass ich den Leib Christi empfange?“ Auch das müssen wir noch beweisen\. Wie viele Beispiele können wir also anführen\! Zeigen wir, dass wir es hier nicht mit dem zu tun haben, was die Natur geformt hat, sondern mit dem, was der Segen geweiht hat, und dass der Segen größere Kraft hat als die Natur\. Denn durch den Segen wird sogar die Natur selbst verwandelt\.
+
+Mose hielt einen Stab in der Hand\. Er warf ihn hin, und der Stab wurde zur Schlange[^bible-56b70bcb-2dce-44f3-a661-a240868b0496]\. Dann ergriff er die Schlange am Schwanz, und sie nahm wieder die Natur eines Stabes an[^bible-c193fe17-7210-4e83-86ce-a39289a39869]\. Siehst du also, dass durch prophetische Gnade die Natur von Schlange und Stab zweimal verwandelt wurde? Durch die Flüsse Ägyptens strömte klares Wasser\. Plötzlich begann Blut aus den Adern der Quellen hervorzubrechen, und in den Flüssen gab es nichts mehr zu trinken[^bible-079d7599-6d32-497d-b3b3-a1794a76711e]\. Auf das Gebet des Propheten hin verschwand das Blut wieder aus den Flüssen, und das Wasser nahm seine frühere Natur wieder an\. Das Volk der Hebräer war von allen Seiten eingeschlossen: Auf der einen Seite hielten es die Ägypter fest, auf der anderen versperrte ihm das Meer den Weg\. Mose hob den Stab, das Wasser teilte sich und erstarrte in Gestalt von Mauern, und zwischen den Wogen erschien ein Weg, den man zu Fuß gehen konnte[^bible-5e7938b5-7b6a-4450-ba30-792c62cb6b68]\. Der Jordan kehrte um; gegen seine Natur floss er bis zu seiner Quelle zurück[^bible-e1908868-3cb1-49f6-8b38-01f507bfdb61]\. Ist nicht klar, dass sich hier die Natur verändert hat, sei es bei den Wogen des Meeres, sei es beim Lauf des Flusses? Das Volk der Väter hatte Durst\. Mose berührte den Felsen, und Wasser floss aus dem Felsen[^bible-37446b9e-6683-4178-8592-25aa7eb6a53a]\. Hat die Gnade da nicht über die Natur hinaus gewirkt, als der Fels Wasser ausspie[^bible-2fd70ac2-f365-40e7-ae5a-cb2e5c7cda65], das er von Natur aus nicht in sich hatte? Der Fluss Mara war so bitter, dass das durstige Volk nicht daraus trinken konnte\. Mose warf ein Stück Holz ins Wasser, und das Wasser verlor seine natürliche Bitterkeit[^bible-343cf3c1-e602-4dc6-85d3-525641b720b6]: Die Gnade, die plötzlich hineingegossen wurde, milderte sie\. Zur Zeit des Propheten Elischa sprang einem der Prophetensöhne das Eisen von der Axt und versank sofort\. Der Mann, der das Eisen verloren hatte, bat Elischa um Hilfe\. Auch Elischa warf ein Stück Holz ins Wasser, und das Eisen schwamm[^bible-e589587d-b567-4b7e-bbef-6e156c2423e4]\. Auch hier erkennen wir klar, dass dies über die Natur hinausging\. Denn Eisen ist seiner Beschaffenheit nach schwerer als Wasser\.
+
+Wir sehen also: Die Gnade vermag mehr als die Natur\. Und dabei haben wir doch bisher nur die Gnade des prophetischen Segens betrachtet? Wenn schon ein menschlicher Segen so viel vermochte, dass er die Natur verwandelte[^bible-4934623d-2ad7-4366-bd22-5f5eab533e9f], was sollen wir dann erst von der göttlichen Konsekration selbst sagen, bei der die Worte des Herrn und Erlösers selbst wirken? Denn das Sakrament, das du empfängst, kommt durch das Wort Christi zustande\. Wenn das Wort des Elija so viel vermochte, dass es Feuer vom Himmel herabholte[^bible-4934623d-2ad7-4366-bd22-5f5eab533e9f], sollte das Wort Christi dann nicht die Gestalt der Elemente verändern können? Über die Erschaffung der ganzen Welt hast du gelesen: „Denn er selbst sprach, und sie entstanden; er selbst gebot, und sie wurden erschaffen[^bible-f80a699d-4097-4ca0-bf66-d7c6b27193fa]\.“ Wenn also das Wort Christi aus dem Nichts schaffen konnte, was nicht war, kann es dann nicht auch die Dinge, die bestehen, in etwas verwandeln, was sie zuvor nicht waren? Denn den Dingen eine neue Natur zu geben, ist nicht weniger, als ihre Natur zu verändern\.
+
+Aber warum führen wir solche Beweise an? Halten wir uns an die Beispiele aus der Sache selbst und zeigen wir am Beispiel der Menschwerdung, dass das Mysterium wahr ist\. Ging der Geburt des Herrn Jesus aus Maria[^bible-65836741-0203-4981-8304-c7df758b1d61] etwa die natürliche Zeugung voraus? Fragen wir nach der natürlichen Ordnung: Gewöhnlich bekommt eine Frau ein Kind, nachdem sie sich mit einem Mann vereinigt hat\. Also ist klar: Außerhalb der natürlichen Ordnung hat die Jungfrau ein Kind geboren[^bible-dfa6ef68-8227-41b0-8a5a-0a8a95ff7b16]\. Auch der Leib, den wir bereiten, stammt von der Jungfrau[^bible-dfa6ef68-8227-41b0-8a5a-0a8a95ff7b16]\. Warum fragst du hier beim Leib Christi nach der natürlichen Ordnung, wo doch der Herr Jesus selbst auf eine Weise, die über die Natur hinausgeht, von der Jungfrau geboren wurde[^bible-dfa6ef68-8227-41b0-8a5a-0a8a95ff7b16]? Es war ja wirklich Christi Fleisch, das gekreuzigt wurde[^bible-9f9cdc67-4616-4147-a5a5-3a971c7ee71b], das begraben wurde[^bible-62308df0-ba49-4eea-b8ba-25f1647c4e4f]\. Also ist dies wirklich das Sakrament dieses Fleisches\.
+
+Der Herr Jesus selbst ruft aus: „Das ist mein Leib[^bible-3e8d4ad9-908c-43f1-be9d-71392d4c2fdc]\.“ Vor dem Segen mit den himmlischen Worten wird eine andere Gestalt genannt, nach der Konsekration wird der Leib bezeichnet\. Er selbst sagt, dass „es sein Blut ist[^bible-ee58846d-6b6c-468e-abd2-f7cd90f32aec]“\. Vor der Konsekration spricht man von etwas anderem, nach der Konsekration wird es Blut genannt\. Und du sagst: „Amen“, das heißt: „Es ist wahr\.“ Was der Mund ausspricht, sollst du im Innersten bekennen; was in den Worten erklingt, soll dein Herz empfinden\.
+
+Mit diesen Sakramenten nährt Christus also seine Kirche, und durch sie wird die Substanz der Seele gestärkt\. Weil er sieht, wie seine Kirche beständig in der Gnade wächst, sagt er mit Recht zu ihr: „Wie schön sind deine Brüste geworden, meine Schwester, meine Braut\! Wie schön sind sie geworden, schöner als Wein\! Und der Duft deiner Kleider übertrifft alle Wohlgerüche\.[^bible-00a1f63d-7b15-4338-ab3a-b10afd65016b]“ Eine tropfende Honigwabe sind deine Lippen, o Braut\. Honig und Milch sind unter deiner Zunge, und der Duft deiner Kleider gleicht dem Duft des Libanon\.[^bible-94ad7553-e4e0-499c-8d2a-4f8ca17dfdb8] Ein verschlossener Garten bist du, meine Schwester, meine Braut, ein verschlossener Garten, eine versiegelte Quelle[^bible-0708c0ff-3a8b-4652-8196-f1a1b7fe252b]\.“ Damit zeigt er, dass das Mysterium bei dir versiegelt bleiben muss: Es darf weder durch schlechte Taten noch durch einen Bruch der Keuschheit entweiht werden\. Es darf Menschen, denen es nicht zukommt, nicht enthüllt und unter Ungläubigen nicht durch geschwätziges Gerede verbreitet werden\. Hüte also deinen Glauben gut, damit die Reinheit deines Lebens und deines Schweigens unversehrt bleibt\.
+
+So wahrt auch die Kirche die Tiefe der himmlischen Mysterien: Sie wehrt die heftigeren Windstürme ab und lädt die Lieblichkeit der aufblühenden Gnade zu sich ein\. Weil sie weiß, dass ihr Garten Christus nicht missfallen kann, ruft sie den Bräutigam selbst herbei: „Erhebe dich, Nordwind, und komm, Südwind\! Durchwehe meinen Garten, und meine Salböle sollen verströmen[^bible-78b643cf-97bd-40e9-9e79-45072df1eb67]\. Mein Bruder komme in seinen Garten herab und esse die Früchte seiner Obstbäume[^bible-bced9484-17e4-4ebd-951b-4349e75b6b5e]\.“ Denn sie hat gute, fruchttragende Bäume, die ihre Wurzeln in das Wasser der heiligen Quelle getaucht und aus dem Keim neuer Fruchtbarkeit gute Früchte hervorgetrieben haben[^bible-6a387d4e-809e-4e2b-933a-94c77db4bfcc], damit sie nicht mehr mit der Axt des Propheten gefällt[^bible-6a387d4e-809e-4e2b-933a-94c77db4bfcc], sondern durch die Fülle des Evangeliums fruchtbar werden\.
+
+Auch der Herr freut sich über ihre Fruchtbarkeit und antwortet: „Ich bin in meinen Garten gekommen, meine Schwester, meine Braut\. Ich habe meine Myrrhe samt meinen Salbölen geerntet, meine Speise mit meinem Honig gegessen und meinen Trank mit meiner Milch getrunken[^bible-bced9484-17e4-4ebd-951b-4349e75b6b5e]\.“ Verstehe als Glaubender, warum er von „Speise[^bible-bced9484-17e4-4ebd-951b-4349e75b6b5e]“ und „Trank[^bible-bced9484-17e4-4ebd-951b-4349e75b6b5e]“ spricht\. Eines aber steht fest: Er selbst isst und trinkt in uns\. Wie du gelesen hast, sagt er ja auch von sich, „er sei im Gefängnis[^bible-5e43595b-e1b4-4ede-9806-4d9678f46bd7]“, und das in uns\.
+
+Da die Kirche so große Gnade sieht, ermuntert sie ihre Kinder, ermuntert sie die Menschen, die ihr nahestehen, zu den Sakramenten zu eilen\. Sie sagt: „Esst, ihr, die ihr mir nahesteht\! Trinkt und berauscht euch, meine Brüder[^bible-bced9484-17e4-4ebd-951b-4349e75b6b5e]\!“ Was wir essen und was wir trinken, hat dir der Heilige Geist an anderer Stelle durch den Propheten gesagt: „Kostet und seht, wie gut der Herr ist\. Selig ist der Mann, der auf ihn hofft[^bible-a6e6c604-b62a-4ca4-b56e-8f622f8dec5c]\.“ In diesem Sakrament ist Christus, denn es ist der Leib Christi\. Es ist also keine leibliche, sondern geistliche Speise[^bible-d2560425-4fd4-400a-b433-0003b3eeae8c]\. Darum sagt auch der Apostel über das Vorbild dieses Sakraments: „Unsere Väter aßen geistliche Speise und tranken geistlichen Trank[^bible-89d0e0d5-7e39-4c37-9199-81f51453a255]\.“ Denn Gottes Leib ist ein geistlicher Leib\. Christi Leib ist der Leib des göttlichen Geistes, denn Christus ist Geist, wie wir lesen: „Der Geist vor unserem Angesicht ist Christus, der Herr[^bible-c72a9f3f-3690-4160-a18f-85a2cbf9e03e]\.“ Und im Brief des Petrus lesen wir: „Christus ist für uns gestorben[^bible-59189ca0-c2a0-4f1d-aca6-fee41cf90d8e]\.“ So stärkt diese Speise unser Herz, und dieser Trank erfreut das Herz des Menschen[^bible-d00e4cbf-eebc-43e8-995f-dce6ab3a0844], wie der Prophet gesagt hat\.
+
+Da wir all dies empfangen haben, sollen wir wissen, dass wir wiedergeboren sind\. Sagen wir nicht: „Wie sind wir wiedergeboren worden? Sind wir etwa in den Schoß unserer Mutter zurückgekehrt und noch einmal geboren worden[^bible-23031b25-4a8f-4956-96d4-c9d87c67ca21]? Ich erkenne darin nichts vom gewohnten Lauf der Natur\.“ Doch hier, wo sich die Überlegenheit der Gnade zeigt, gilt keine natürliche Ordnung\. Denn nicht immer kommt eine Geburt auf natürlichem Weg zustande\. Wir bekennen, dass Christus, der Herr, von einer Jungfrau geboren wurde[^bible-88c3f017-af18-4c74-a420-0ee915b3b9f2], und bestreiten, dass dies der natürlichen Ordnung folgte\. Denn Maria empfing nicht von einem Mann: Das Kind in ihrem Schoß empfing sie vom Heiligen Geist[^bible-dc26952b-fbbf-49a5-bdf2-cac5423eac93], wie Matthäus sagt: „Es zeigte sich, dass sie vom Heiligen Geist ein Kind im Leib trug[^bible-dc26952b-fbbf-49a5-bdf2-cac5423eac93]\.“ Wenn also der Heilige Geist über die Jungfrau gekommen ist und die Empfängnis bewirkt hat[^bible-bd4661a8-8c22-4510-956f-71f5872853fb], wenn er das Werk der Zeugung vollbracht hat, dann besteht gewiss kein Zweifel: Er bewirkt eine wirkliche Wiedergeburt, wenn er auf die Taufquelle oder auf jene herabkommt, die die Taufe empfangen\.
+
+## Bibelverweise
+
+[^bible-00a1f63d-7b15-4338-ab3a-b10afd65016b]: Hld 4,10
+[^bible-0708c0ff-3a8b-4652-8196-f1a1b7fe252b]: Hld 4,12
+[^bible-079d7599-6d32-497d-b3b3-a1794a76711e]: Ex 7,20–Ex 7,21
+[^bible-23031b25-4a8f-4956-96d4-c9d87c67ca21]: Joh 3,4
+[^bible-2fd70ac2-f365-40e7-ae5a-cb2e5c7cda65]: Ex 17,6
+[^bible-343cf3c1-e602-4dc6-85d3-525641b720b6]: Ex 15,23–Ex 15,25
+[^bible-37446b9e-6683-4178-8592-25aa7eb6a53a]: Ex 17,3–Ex 17,6
+[^bible-3e8d4ad9-908c-43f1-be9d-71392d4c2fdc]: Mt 26,26
+[^bible-4934623d-2ad7-4366-bd22-5f5eab533e9f]: 1Kön 18,38
+[^bible-56b70bcb-2dce-44f3-a661-a240868b0496]: Ex 4,2–Ex 4,3
+[^bible-59189ca0-c2a0-4f1d-aca6-fee41cf90d8e]: 1Petr 2,21
+[^bible-5e43595b-e1b4-4ede-9806-4d9678f46bd7]: Mt 25,36
+[^bible-5e7938b5-7b6a-4450-ba30-792c62cb6b68]: Ex 14,9–Ex 14,22
+[^bible-62308df0-ba49-4eea-b8ba-25f1647c4e4f]: Mt 27,59–Mt 27,60
+[^bible-65836741-0203-4981-8304-c7df758b1d61]: Mt 1,16
+[^bible-6a387d4e-809e-4e2b-933a-94c77db4bfcc]: Mt 3,10
+[^bible-78b643cf-97bd-40e9-9e79-45072df1eb67]: Hld 4,16
+[^bible-88c3f017-af18-4c74-a420-0ee915b3b9f2]: Mt 1,23
+[^bible-89d0e0d5-7e39-4c37-9199-81f51453a255]: 1Kor 10,3–1Kor 10,4
+[^bible-94ad7553-e4e0-499c-8d2a-4f8ca17dfdb8]: Hld 4,11
+[^bible-9f9cdc67-4616-4147-a5a5-3a971c7ee71b]: Mt 27,35
+[^bible-a6e6c604-b62a-4ca4-b56e-8f622f8dec5c]: Ps 33,9
+[^bible-bced9484-17e4-4ebd-951b-4349e75b6b5e]: Hld 5,1
+[^bible-bd4661a8-8c22-4510-956f-71f5872853fb]: Lk 1,35
+[^bible-c193fe17-7210-4e83-86ce-a39289a39869]: Ex 4,4
+[^bible-c72a9f3f-3690-4160-a18f-85a2cbf9e03e]: Klgl 4,20
+[^bible-d00e4cbf-eebc-43e8-995f-dce6ab3a0844]: Ps 103,15
+[^bible-d2560425-4fd4-400a-b433-0003b3eeae8c]: 1Kor 10,3
+[^bible-dc26952b-fbbf-49a5-bdf2-cac5423eac93]: Mt 1,18
+[^bible-dfa6ef68-8227-41b0-8a5a-0a8a95ff7b16]: Mt 1,23
+[^bible-e1908868-3cb1-49f6-8b38-01f507bfdb61]: Jos 3,16
+[^bible-e589587d-b567-4b7e-bbef-6e156c2423e4]: 2Kön 6,5–2Kön 6,6
+[^bible-ee58846d-6b6c-468e-abd2-f7cd90f32aec]: Mt 26,28
+[^bible-f80a699d-4097-4ca0-bf66-d7c6b27193fa]: Ps 148,5
