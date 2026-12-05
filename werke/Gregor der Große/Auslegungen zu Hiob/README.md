@@ -31,6 +31,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Auslegung zu Hiob, Buch 20](Auslegung%20zu%20Hiob%2C%20Buch%2020/) · 79 Kapitel
 - [Auslegung zu Hiob, Buch 21](Auslegung%20zu%20Hiob%2C%20Buch%2021/) · 35 Kapitel
 - [Auslegung zu Hiob, Buch 22](Auslegung%20zu%20Hiob%2C%20Buch%2022/) · 55 Kapitel
+- [Auslegung zu Hiob, Buch 23](Auslegung%20zu%20Hiob%2C%20Buch%2023/) · 53 Kapitel
 - [Auslegung zu Hiob, Buch 24](Auslegung%20zu%20Hiob%2C%20Buch%2024/) · 53 Kapitel
 - [Auslegung zu Hiob, Buch 25](Auslegung%20zu%20Hiob%2C%20Buch%2025/) · 41 Kapitel
 - [Auslegung zu Hiob, Buch 26](Auslegung%20zu%20Hiob%2C%20Buch%2026/) · 86 Kapitel
@@ -43,3 +44,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Auslegung zu Hiob, Buch 34](Auslegung%20zu%20Hiob%2C%20Buch%2034/) · 55 Kapitel
 - [Auslegung zu Hiob, Buch 35](Auslegung%20zu%20Hiob%2C%20Buch%2035/) · 48 Kapitel
 - [Auslegung zu Hiob, Vorwort](Auslegung%20zu%20Hiob%2C%20Vorwort/) · 10 Kapitel
+- [Auslegungen zu Hiob, Buch 30](Auslegungen%20zu%20Hiob%2C%20Buch%2030/) · 83 Kapitel

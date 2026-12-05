@@ -6,6 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
+- [Briefe](Briefe/) · 2 Werke
 - [Die wörtliche Auslegung von Genesis](Die%20w%C3%B6rtliche%20Auslegung%20von%20Genesis/) · 12 Werke
 - [Fragen zum Heptateuch](Fragen%20zum%20Heptateuch/) · 7 Werke
 - [Gegen die Akademiker](Gegen%20die%20Akademiker/) · 3 Werke

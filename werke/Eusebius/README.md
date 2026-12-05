@@ -9,7 +9,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Beweis des Evangeliums](Beweis%20des%20Evangeliums/) · 10 Werke
 - [Kirchengeschichte](Kirchengeschichte/) · 10 Werke
 - [Kommentare zu Psalmen](Kommentare%20zu%20Psalmen/) · 3 Werke
-- [Vorbereitung des Evangeliums](Vorbereitung%20des%20Evangeliums/) · 12 Werke
+- [Vorbereitung des Evangeliums](Vorbereitung%20des%20Evangeliums/) · 15 Werke
 
 ## Einzelwerke
 

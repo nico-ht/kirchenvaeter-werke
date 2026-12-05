@@ -1,0 +1,16 @@
+# Über den Tag des Herrn, Fassung A – Kapitel 4: Der Tag des Herrn ist zum Gebet und zur Umkehr gegeben, nicht zum Streiten und Rechtsprechen
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/ueber-den-tag-des-herrn-fassung-a#kapitel-39891412-afff-4567-ef26-08df505d1e4c).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Begnüge dich also, mein Lieber, damit, an den sechs Tagen deinen Alltagsgeschäften nachzugehen[^bible-384999c8-25d5-4b8a-b444-8e4d3fb94158], und lass am Tag des Herrn vom üblen Treiben ab\. Ich kenne viele, die miteinander im Streit liegen und sich zanken\. Sie sagen: ‚Der Tag des Herrn kommt, dann tragen wir unsere Streitsache vor\.‘ Du Elender, du Armseliger\! Dir ist doch geboten, am Tag des Herrn zu beten\. Ist dir etwa auch geboten, Gericht zu halten? Nun kommt also der Tag des Herrn, und wer einen Rechtsstreit hat, grübelt die ganze Nacht darüber nach, wie er gegen seinen Nächsten vorgehen kann\. Sobald der Morgen anbricht, rüstet er sich gegen ihn\. Bei vielen hat es sich eingebürgert, dass sie sich draußen vor der Kirche hinsetzen, sobald sie herauskommen\. Oft setzt sich der Presbyter als Erster hin\. Da bringen sie ihre Klagen gegeneinander vor, zanken sich, beleidigen und beschimpfen einander und treiben noch mehr dergleichen, ja noch Schlimmeres\. Dann gehen sie wieder in die Kirche hinein, werfen einander finstere Blicke zu und knirschen mit den Zähnen wie wilde Tiere\. Doch wehe dem Presbyter, der solche Dinge anzettelt oder am Tag des Herrn Recht spricht und nicht zur festgesetzten Stunde dem Herrn die Gebete darbringt\. Wenn aber einer der Laien vor der Entlassung etwas isst, hat er ein strenges Gericht und eine schwere Strafe zu erwarten\. Hat er gegessen und nimmt er dann auch noch an den Mysterien teil, so teilt er das Los des Verräters Judas\. Ich kenne viele, die am heiligen Ostertag gegessen und dann die Kommunion empfangen haben\. Wehe ihrer Seele, besonders wenn sie schon erwachsen sind\! Denn statt ihre Sünden zu tilgen, laden sie sich diese nur umso schwerer auf\. Doch auch wer sich böser Taten bewusst ist und die Kommunion empfängt, bevor er sie durch Umkehr abgewaschen hat, verfällt derselben Verurteilung\. Denn je größer der Tag, desto größer auch die Sünde\. Wer aber ohne Tadel ist, muss bis zur Entlassung ausharren und erst dann die Kommunion empfangen\. Wehe denen, die am Tag des Herrn Leier spielen, tanzen, vor Gericht streiten, Recht sprechen, arbeiten, schwören oder anderen einen Eid abnehmen\. Denn sie werden zum unauslöschlichen Feuer verurteilt werden, und sie teilen das Los der Heuchler[^bible-e4d0ea1c-793d-40b9-946e-ce21b279a4cd]\. Denn dieser Tag ist uns gegeben zum Gebet und zur Befreiung vom Bösen, zur Umkehr und zum Heil, zur Ruhe für Lohnarbeiter und Sklaven[^bible-305c7af5-1db6-4c5c-a9d0-b30b1e9f2a25]\.
+
+## Bibelverweise
+
+[^bible-305c7af5-1db6-4c5c-a9d0-b30b1e9f2a25]: Dtn 5,14
+[^bible-384999c8-25d5-4b8a-b444-8e4d3fb94158]: Ex 20,9
+[^bible-e4d0ea1c-793d-40b9-946e-ce21b279a4cd]: Mt 24,51

@@ -252,6 +252,27 @@
     "contentRevision": "sha256:ef90f153e660e274de07bb44627dae2f1374f26dd370fcc2d7a90b968bb0540c"
   },
   {
+    "workId": "caf2da37-4b20-44e3-26b6-08df4a002bf7",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 5",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 5",
+    "contentRevision": "sha256:22ee1618bfb32d05ee43dbd5574ec5bb8db25cbe6875db028c620c58c0d8b15a"
+  },
+  {
+    "workId": "a005c2a9-4fec-45dc-972f-08df3510929b",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 6",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 6",
+    "contentRevision": "sha256:ae7691da10653c9dcda0492500cd3239ab6c5a2692de3a3b8311caa8cc526ea8"
+  },
+  {
+    "workId": "c40f4f27-c498-494a-26b7-08df4a002bf7",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Kommentar zu Lukas, Buch 7",
+    "directory": "werke/Ambrosius von Mailand/Kommentar zu Lukas/Kommentar zu Lukas, Buch 7",
+    "contentRevision": "sha256:282752e17e939e184a33cbe831a030c2d1f101ab0f1e019a5ead9f0c57c4419c"
+  },
+  {
     "workId": "a239afbf-0e55-4b1a-26b8-08df4a002bf7",
     "authorName": "Ambrosius von Mailand",
     "title": "Kommentar zu Lukas, Buch 8",
@@ -369,6 +390,13 @@
     "title": "Über das Paradies",
     "directory": "werke/Ambrosius von Mailand/Über das Paradies",
     "contentRevision": "sha256:ee0a2185bc13d78846302c886e9d393b6368a7f165ab7250103a3e355386a957"
+  },
+  {
+    "workId": "77d21daa-479c-45d0-01fb-08de04e590d4",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Über die Mysterien",
+    "directory": "werke/Ambrosius von Mailand/Unterweisungen an die Neugetauften/Über die Mysterien",
+    "contentRevision": "sha256:5381ac2c6907e3f0a51efb32dd5c8f20d7119082faa9027e00820d6e67606f4f"
   },
   {
     "workId": "e60fe068-d835-455d-c536-08df20d50984",
@@ -901,6 +929,20 @@
     "title": "9. Schrift von der wörtlichen Auslegung von Genesis",
     "directory": "werke/Augustinus/Die wörtliche Auslegung von Genesis/9. Schrift von der wörtlichen Auslegung von Genesis",
     "contentRevision": "sha256:3bfd03ea127a7ec4cd49eed267ba7025f5c6454d8beeb44245a83d0debcf3fd9"
+  },
+  {
+    "workId": "fc9d6aeb-76b2-4e64-13da-08df504f7662",
+    "authorName": "Augustinus",
+    "title": "Brief 47 an Publicola",
+    "directory": "werke/Augustinus/Briefe/Brief 47 an Publicola",
+    "contentRevision": "sha256:442bffdbae46234da09ed726095999ac2b445ce496250ec90751fbb483a04468"
+  },
+  {
+    "workId": "43b45e9d-bd5b-4c55-6501-08df510a1882",
+    "authorName": "Augustinus",
+    "title": "Brief 48 an Eudoxius und die Brüder auf Capraria",
+    "directory": "werke/Augustinus/Briefe/Brief 48 an Eudoxius und die Brüder auf Capraria",
+    "contentRevision": "sha256:5a68521d9bb8d4a2348a63cd1dbd43e041751400b216893f51e13f75df941c9e"
   },
   {
     "workId": "5fefd3ac-8b39-4f6d-4b2d-08df38325ec5",
@@ -2366,11 +2408,39 @@
     "contentRevision": "sha256:f569e563fea623a9e79b4cb442abfda66b09cf884963bc2d3afcb30983b258fa"
   },
   {
+    "workId": "a3d4b962-2a93-4c64-e02b-08df52555739",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 62 – Freikauf der Gefangenen",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 62 – Freikauf der Gefangenen",
+    "contentRevision": "sha256:59e383415185c7f828a92cc0e9058df2d2c084145534c12fdadcb360166598e9"
+  },
+  {
     "workId": "7fe87615-7cd3-48ec-b9d1-08dd081b599a",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 67 - falsche Bischöfe",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 67 - falsche Bischöfe",
     "contentRevision": "sha256:0493f1fe4f932097bfbb96d49170296b4de240784780c91557dd188ecc31dc68"
+  },
+  {
+    "workId": "34c57526-6ff0-4111-e02c-08df52555739",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 76 – An die Bekenner in den Bergwerken",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 76 – An die Bekenner in den Bergwerken",
+    "contentRevision": "sha256:987e7887d3cf0e7df7606c12b65748afbd3f78757cd3ac2c4aeaadfa9013052e"
+  },
+  {
+    "workId": "9177d699-46f2-4452-e02d-08df52555739",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 80 – Über die Verfolgung unter Valerian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 80 – Über die Verfolgung unter Valerian",
+    "contentRevision": "sha256:de56d9528ef485d655276906cb1d60960bb17bbd8667135d55c63c605baf57d6"
+  },
+  {
+    "workId": "2f6ef46b-dbff-4588-e02e-08df52555739",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 81 – Letzter Brief an Klerus und Gemeinde",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 81 – Letzter Brief an Klerus und Gemeinde",
+    "contentRevision": "sha256:684b7c51dec0750c3e584ee131961f133f82a21bbb910c929f339b09e96cc6bc"
   },
   {
     "workId": "d365cfb6-04f1-4895-cccd-08dd2abb5377",
@@ -2828,6 +2898,13 @@
     "contentRevision": "sha256:5045fc5aa98843d9af740bc22e45215a285036355d00ea74aca9b967cf7e22b1"
   },
   {
+    "workId": "71ce72fb-0d5a-4484-d882-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 11",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 11",
+    "contentRevision": "sha256:b2ee8d2b2abf4560c779767c659b64587e9118297e1fd26926105faf9d3577df"
+  },
+  {
     "workId": "3e89997f-e91a-493c-d883-08df4f215b71",
     "authorName": "Eusebius",
     "title": "Vorbereitung des Evangeliums, Buch 12",
@@ -2840,6 +2917,20 @@
     "title": "Vorbereitung des Evangeliums, Buch 13",
     "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 13",
     "contentRevision": "sha256:e0afc77d4880672de11b3b6725c2132c3660340be4eb7af531adf32efacb7294"
+  },
+  {
+    "workId": "6e6df47a-5884-4512-d880-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 14",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 14",
+    "contentRevision": "sha256:21ffbd28a9696bbf913210aab3533aea3b856cb70602cbe4753c4ef82ab7d46d"
+  },
+  {
+    "workId": "845fbeb9-15d4-4584-d881-08df4f215b71",
+    "authorName": "Eusebius",
+    "title": "Vorbereitung des Evangeliums, Buch 15",
+    "directory": "werke/Eusebius/Vorbereitung des Evangeliums/Vorbereitung des Evangeliums, Buch 15",
+    "contentRevision": "sha256:3b7a2d705f34f389b22d0380ec7792ee6f2cd1a69eb207ee413313a10186c3e6"
   },
   {
     "workId": "b05f879d-418a-4086-d874-08df4f215b71",
@@ -3493,6 +3584,13 @@
     "contentRevision": "sha256:86124a28699fb7e581db3355d66a56a8f4108906b36a1dd137fa8145b1f527f4"
   },
   {
+    "workId": "2a08333b-66c8-49f3-cd0e-08df46e3c72c",
+    "authorName": "Gregor der Große",
+    "title": "Auslegung zu Hiob, Buch 23",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Buch 23",
+    "contentRevision": "sha256:2e7cd1802f2cba8f9ef42fee337b3e36c1ddd34609299a57af076cffcdaaefb9"
+  },
+  {
     "workId": "2221db46-615e-4698-cd0f-08df46e3c72c",
     "authorName": "Gregor der Große",
     "title": "Auslegung zu Hiob, Buch 24",
@@ -3624,6 +3722,13 @@
     "title": "Auslegung zu Hiob, Vorwort",
     "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegung zu Hiob, Vorwort",
     "contentRevision": "sha256:8df1121cd813c0f9aaa245a83ebb2c55421479c1c72fdb686cbc24fcc7602119"
+  },
+  {
+    "workId": "abc9f8c8-612e-4b9a-2394-08debeedc93b",
+    "authorName": "Gregor der Große",
+    "title": "Auslegungen zu Hiob, Buch 30",
+    "directory": "werke/Gregor der Große/Auslegungen zu Hiob/Auslegungen zu Hiob, Buch 30",
+    "contentRevision": "sha256:cf2f8d00fc55bea4bc114233c495deb7dab9f4afc019d0274725072fe9573a4b"
   },
   {
     "workId": "d4dc0cb4-27f5-422b-47c4-08dd468a1db5",
@@ -4102,6 +4207,41 @@
     "contentRevision": "sha256:9839b072c0e92f0fab08e9d6a9f90ce2b74098fcc1a6fc8474f9d77bd9c0b7b7"
   },
   {
+    "workId": "42261a49-1a6d-4252-3631-08df5254b530",
+    "authorName": "Hieronymus",
+    "title": "Vorrede zu Esra (an Domnion und Rogatian)",
+    "directory": "werke/Hieronymus/Vorrede zu Esra (an Domnion und Rogatian)",
+    "contentRevision": "sha256:8584999186f4ba4d2870f9ed5ff49919bc27953c85a1821621f13207bef067b8"
+  },
+  {
+    "workId": "3c60853f-177c-4d1d-3632-08df5254b530",
+    "authorName": "Hieronymus",
+    "title": "Vorrede zum Buch Ester",
+    "directory": "werke/Hieronymus/Vorrede zum Buch Ester",
+    "contentRevision": "sha256:f7ab53f1f3d565e4ea71679bc07d310d498a392934127982a3daf359bdefc8ee"
+  },
+  {
+    "workId": "42196d3a-0d9f-44c9-64ff-08df510a1882",
+    "authorName": "Hieronymus",
+    "title": "Vorrede zum Buch Judit",
+    "directory": "werke/Hieronymus/Vorrede zum Buch Judit",
+    "contentRevision": "sha256:3e5b6552514cc8d006e30525104d50604817d8eca9373d2e6fa6a4838876657e"
+  },
+  {
+    "workId": "c8847738-ba5a-4954-6500-08df510a1882",
+    "authorName": "Hieronymus",
+    "title": "Vorrede zum Buch Tobit",
+    "directory": "werke/Hieronymus/Vorrede zum Buch Tobit",
+    "contentRevision": "sha256:fdf6a47e172b73dad28833da93083228962276beabf5b4b1bebc8c6928a26648"
+  },
+  {
+    "workId": "c5c3159b-fcd0-43a5-3630-08df5254b530",
+    "authorName": "Hieronymus",
+    "title": "Vorrede zum Pentateuch (an Desiderius)",
+    "directory": "werke/Hieronymus/Vorrede zum Pentateuch (an Desiderius)",
+    "contentRevision": "sha256:ae450385f25afbeef1ed8fc802e2e7608ad863513899363ae9c28bd6285bcfba"
+  },
+  {
     "workId": "fef40bb5-2365-4f8b-68b5-08df29e2ae28",
     "authorName": "Hilarius von Poitiers",
     "title": "Gegen Auxentius von Mailand",
@@ -4347,6 +4487,13 @@
     "contentRevision": "sha256:f6aba44adbbda1013a99340892731fed707a2629c559f430e2673814c32dea55"
   },
   {
+    "workId": "28caf372-2fb5-4854-27c2-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "1. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/1. Homilie über Johannes",
+    "contentRevision": "sha256:332460f223482c714484b14915838142aac5077b490f4c4b4cc4cf869511e7e5"
+  },
+  {
     "workId": "96d2331e-0946-4add-557d-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "1. Homilie über Matthäus",
@@ -4359,6 +4506,13 @@
     "title": "1. Homilie über Philemon",
     "directory": "werke/Johannes Chrysostomus/Homilien über Philemon/1. Homilie über Philemon",
     "contentRevision": "sha256:5c079cb9bd57ce35c8f3656fd4bd5beb29da675e2439eff53a10d634e8104dcf"
+  },
+  {
+    "workId": "a8e8c40a-6bc5-4905-d1bf-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "1. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/1. Homilie über Römer",
+    "contentRevision": "sha256:aa3f8a7532c8fa2d87e86e493cc11f15c44705515456773b96e072feef085d2e"
   },
   {
     "workId": "15dae56e-0965-40a2-30d8-08df44243c92",
@@ -4403,11 +4557,25 @@
     "contentRevision": "sha256:7e49e9722d00f5d033191387b457e08d7e5cb05c43cddff0db24e53ea89e38ca"
   },
   {
+    "workId": "8e8edd0d-7a07-45e8-9c29-08defab33004",
+    "authorName": "Johannes Chrysostomus",
+    "title": "10. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/10. Homilie über Johannes",
+    "contentRevision": "sha256:bee1e3abe4cfdda7deb82d5cc0536f59140d773a71ee9a899f3f242616afbb3b"
+  },
+  {
     "workId": "0484498d-0017-443b-5586-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "10. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/10. Homilie über Matthäus",
     "contentRevision": "sha256:0162a611dc3f54d11e6b0649154a200c26638664be92e4de53f8851e74374861"
+  },
+  {
+    "workId": "0ebfa8d5-1022-425f-979f-08df1efbfc61",
+    "authorName": "Johannes Chrysostomus",
+    "title": "10. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/10. Homilie über Römer",
+    "contentRevision": "sha256:d98df46957cfedef0b7612a6535419c5f3009a50e87dad3238a238afd7822184"
   },
   {
     "workId": "95cb4b86-5150-4f6b-2669-08ddf11eb00f",
@@ -4424,11 +4592,25 @@
     "contentRevision": "sha256:ef87d907ee10b6672935ef4b52b9ba616f725a42cbc55d75bb1fc7f49c22ffbe"
   },
   {
+    "workId": "5e2cb167-c8db-45f2-930a-08df2ab9dfd2",
+    "authorName": "Johannes Chrysostomus",
+    "title": "11. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/11. Homilie über Johannes",
+    "contentRevision": "sha256:07dd81470f7092fde2e25b8f737ada3484c0e6cb883959de65d757639aac9f7d"
+  },
+  {
     "workId": "bc31525f-b656-404d-5587-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "11. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/11. Homilie über Matthäus",
     "contentRevision": "sha256:09eea4bb7bb72c77e4e72ac209aef644fd99c172a6045e46fbaefa557634917f"
+  },
+  {
+    "workId": "1205dbfd-1e64-4b8d-9124-08df200aaa32",
+    "authorName": "Johannes Chrysostomus",
+    "title": "11. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/11. Homilie über Römer",
+    "contentRevision": "sha256:4f92b8ca47c340f15da41fbb0f3af989196e3125dd3626717ff8efef0f5d42cd"
   },
   {
     "workId": "957bb08f-56a7-426f-30e1-08df44243c92",
@@ -4452,11 +4634,25 @@
     "contentRevision": "sha256:3bde05c7cfc713c8086955b31f038a9b970465cb11cb446f9e3443aa02de410a"
   },
   {
+    "workId": "c42ffc11-ad44-4f2c-27c8-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "12. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/12. Homilie über Johannes",
+    "contentRevision": "sha256:cfaef8ba987eef705ef20b30bf91b526111ef19cb2c35cb1c1b35986eb2afe53"
+  },
+  {
     "workId": "c5523436-fc9d-4bc2-5588-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "12. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/12. Homilie über Matthäus",
     "contentRevision": "sha256:11ef2cf5e4eeddc9e35d3069c941ca39d25070998db7567dcb1bf80126fb5e4c"
+  },
+  {
+    "workId": "ae829c66-0493-451d-9123-08df200aaa32",
+    "authorName": "Johannes Chrysostomus",
+    "title": "12. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/12. Homilie über Römer",
+    "contentRevision": "sha256:303fbd27264d9623437bb349a57cdb3d697f1b763bb385c4076177e47e068216"
   },
   {
     "workId": "f6972a93-4945-4496-30e2-08df44243c92",
@@ -4480,11 +4676,25 @@
     "contentRevision": "sha256:bc28ca3d6dc129e4d3b0051eaa3bf26264f8f77665e0218bc18b389de9614255"
   },
   {
+    "workId": "232c7808-a12d-40c1-27c9-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "13. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/13. Homilie über Johannes",
+    "contentRevision": "sha256:16c558851ed43e52a76793fd97ce5e9d6cc538a5e7d5d0ce521dc1875d0fdcf2"
+  },
+  {
     "workId": "dda96ecb-c4af-4adc-5589-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "13. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/13. Homilie über Matthäus",
     "contentRevision": "sha256:ea62f72e47fa1f35635e050031a23b08e446ea47ee1a25a1315d9feab8053b7d"
+  },
+  {
+    "workId": "4de0d872-fd1e-4823-9125-08df200aaa32",
+    "authorName": "Johannes Chrysostomus",
+    "title": "13. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/13. Homilie über Römer",
+    "contentRevision": "sha256:50fee29c00a479279857d9b0a6961f82fe147e47c9be190345bfb78394f85ead"
   },
   {
     "workId": "b45638fe-5cae-4e3a-30e3-08df44243c92",
@@ -4499,6 +4709,13 @@
     "title": "14. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/14. Homilie über Genesis",
     "contentRevision": "sha256:57404c7b9bb57d7dfb46b632d4a8c50245673164d7403a249d8c59766e2a401e"
+  },
+  {
+    "workId": "b6373559-8637-4eba-27ca-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "14. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/14. Homilie über Johannes",
+    "contentRevision": "sha256:6043c8e2bb594458f9ece9329dd6276c95e24f9585e780c6e679ac491d407762"
   },
   {
     "workId": "5010355f-5a38-40f1-558a-08deedfb48dc",
@@ -4529,6 +4746,13 @@
     "contentRevision": "sha256:a9eb61b4dbcd85bdddfb6e03b2e9ed0ae1af7ecd305fc0f29d3f179ce344051f"
   },
   {
+    "workId": "836dd480-22b3-497f-bcd4-08df20c6ce7a",
+    "authorName": "Johannes Chrysostomus",
+    "title": "15. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/15. Homilie über Johannes",
+    "contentRevision": "sha256:7c033e90b963f9272fe756aed31a2683e15a1f0a26e552e30e22626e7ad35efe"
+  },
+  {
     "workId": "10d2e617-9b88-424c-558b-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "15. Homilie über Matthäus",
@@ -4557,11 +4781,25 @@
     "contentRevision": "sha256:9b8f943daa34a63db8e007079e6adf7fe543d9d6a6fb1b6a41acd62ecbdfa18f"
   },
   {
+    "workId": "5080ca70-04bd-4dc6-27cb-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "16. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/16. Homilie über Johannes",
+    "contentRevision": "sha256:8339baadefd52203768b2e7f1ac10611c82f8fdf52ee7270b99d10205ba54be9"
+  },
+  {
     "workId": "ecc094b3-89d2-4143-558c-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "16. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/16. Homilie über Matthäus",
     "contentRevision": "sha256:ef51389230d5edb69e6790f2ea466629f893c18e7f231b47d9efb8f1941ba944"
+  },
+  {
+    "workId": "dd7e7342-31c3-499e-d1b3-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "16. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/16. Homilie über Römer",
+    "contentRevision": "sha256:bcfa4e3b32122880c204985fa429579602c9afdcdecf03bc8862802677e700c2"
   },
   {
     "workId": "fd34afe7-722b-464b-30e7-08df44243c92",
@@ -4578,11 +4816,25 @@
     "contentRevision": "sha256:1b1d3833e6fda171651e621b5a2d1d9e731bfb510f9cc1441e257ff3705a814c"
   },
   {
+    "workId": "d0855891-4bf7-4e17-27cc-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "17. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/17. Homilie über Johannes",
+    "contentRevision": "sha256:8db0d51d68284e17f54d7d1544cf6fa554d67fb0d73f61b5cf16b3205de7f752"
+  },
+  {
     "workId": "c8fefab4-2b5c-4cf4-558d-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "17. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/17. Homilie über Matthäus",
     "contentRevision": "sha256:070c36e6b0d50824b2705c1ea14226031fa018499f4a3a551879dbe8a84863b9"
+  },
+  {
+    "workId": "e36a6c7f-9dc2-4040-5abb-08deaec9afd3",
+    "authorName": "Johannes Chrysostomus",
+    "title": "17. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/17. Homilie über Römer",
+    "contentRevision": "sha256:49894cc3cde4544cc22175e5e584a8d0fbcc2c555b2b4a6a06bef9c19ee0bf77"
   },
   {
     "workId": "30d26df2-5c9f-4585-30f1-08df44243c92",
@@ -4599,11 +4851,25 @@
     "contentRevision": "sha256:dea5f968068f8c791ce225fcb41290c15f9f19120e0cef821f61adfdfc9cfbed"
   },
   {
+    "workId": "28bedbff-c459-4591-27cd-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "18. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/18. Homilie über Johannes",
+    "contentRevision": "sha256:021ae8edb70d61f4b593ccd7a86572b8fb87e66050535aabc8ee2c39a09cb643"
+  },
+  {
     "workId": "f65cea11-43cb-448c-558e-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "18. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/18. Homilie über Matthäus",
     "contentRevision": "sha256:7ba9ee101d13679835bcbdea4cf2bd7fb922901bcd509cb09c30a7a844caff3f"
+  },
+  {
+    "workId": "ef217d8a-2bcf-4fb6-d1b4-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "18. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/18. Homilie über Römer",
+    "contentRevision": "sha256:45e052e4efcc87b10c193ec1eb3c24bde02b5f3f725af2262e35f3b5c35c3d5b"
   },
   {
     "workId": "61eca736-e00e-4808-30f9-08df44243c92",
@@ -4620,11 +4886,25 @@
     "contentRevision": "sha256:84498f660dfe38ba568e73f740169bad1dfe4c6adbe0250c494446e58fe59f26"
   },
   {
+    "workId": "fa62e554-9d4d-43f9-27ce-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "19. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/19. Homilie über Johannes",
+    "contentRevision": "sha256:33dc451ca1d52188f5f8d6700f7d9b19de095ea13cad136e5865ead120bdc2e2"
+  },
+  {
     "workId": "489f652a-dec5-4769-558f-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "19. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/19. Homilie über Matthäus",
     "contentRevision": "sha256:09a1ff9704b81c195f5cbdccfb4ccda1d540ba3c1236ccf4ab7796a8a457d5c9"
+  },
+  {
+    "workId": "4f6e7fc2-c860-46cb-d1b5-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "19. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/19. Homilie über Römer",
+    "contentRevision": "sha256:dec747bb0c3d774ef2fe40d5a85c4b653dce54c6f785e208518f05343a7a8f47"
   },
   {
     "workId": "2dd39283-be90-4cfd-30ea-08df44243c92",
@@ -4641,6 +4921,13 @@
     "contentRevision": "sha256:840ec87ced40bebe5b7739b1cdc22df764dc64bbf88411bdec77f2319ee20f9f"
   },
   {
+    "workId": "2f7a08bf-8bcb-43bf-27c3-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "2. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/2. Homilie über Johannes",
+    "contentRevision": "sha256:1027e814be1c3d5d485a31f939b68e440ef822f601aa9a884ea69e26ce3ffb7c"
+  },
+  {
     "workId": "1f43bc68-615f-4efb-557e-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "2. Homilie über Matthäus",
@@ -4653,6 +4940,13 @@
     "title": "2. Homilie über Philemon",
     "directory": "werke/Johannes Chrysostomus/Homilien über Philemon/2. Homilie über Philemon",
     "contentRevision": "sha256:31be27ad494fe4daad2bc67fef1594aa298f389105101894fd40f55a08b4e2e2"
+  },
+  {
+    "workId": "4ac58fb2-4e42-47df-f4cb-08df1be94294",
+    "authorName": "Johannes Chrysostomus",
+    "title": "2. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/2. Homilie über Römer",
+    "contentRevision": "sha256:1af16e68a2cf0c722486852471e15975e4521cf6ae65c4b2e138ecc5f72ac59e"
   },
   {
     "workId": "698a9e98-7740-40e7-30e5-08df44243c92",
@@ -4697,11 +4991,25 @@
     "contentRevision": "sha256:380e46e31cbc5ebccf7f149a635c04da843e192e82a152caee5946a401f3c247"
   },
   {
+    "workId": "08296655-936f-4a48-27cf-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "20. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/20. Homilie über Johannes",
+    "contentRevision": "sha256:acd8891d22a3cac76b350f028a165e4bbd68a52e3ddd37600f4f76d2bbd797c3"
+  },
+  {
     "workId": "4247e733-4a7a-4c2a-5590-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "20. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/20. Homilie über Matthäus",
     "contentRevision": "sha256:fffa9a6a5c62a1cda84b0971e4c264dadbeeb6b099d111daf71d58a6ea593f3f"
+  },
+  {
+    "workId": "edacd266-c140-4904-d1b7-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "20. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/20. Homilie über Römer",
+    "contentRevision": "sha256:5934686df4f3060401531ddd1a27aca9bcab4adf2650321313e030be17713782"
   },
   {
     "workId": "96a9eeb9-d5a1-4034-30eb-08df44243c92",
@@ -4732,6 +5040,13 @@
     "contentRevision": "sha256:ba8ce6ac51cc6d99ca81a724bd765d775ac19686feebc92f40c87cd6b9d077e9"
   },
   {
+    "workId": "735aa10d-aa91-4d75-5bb3-08df27871084",
+    "authorName": "Johannes Chrysostomus",
+    "title": "21. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/21. Homilie über Römer",
+    "contentRevision": "sha256:9cc66f1db4526b54f9c5b5621ae1c97f6595d9d7debd29c5de6f4e4dc85396a8"
+  },
+  {
     "workId": "6c4453c5-6660-473c-30ec-08df44243c92",
     "authorName": "Johannes Chrysostomus",
     "title": "21. Homilie über die Apostelgeschichte",
@@ -4746,11 +5061,25 @@
     "contentRevision": "sha256:dd66de855bfc66f0082c0f957561d2c1e3018243b4c86a29579ba13daa5d966c"
   },
   {
+    "workId": "ee330bf9-29e3-452e-27d0-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "22. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/22. Homilie über Johannes",
+    "contentRevision": "sha256:14cee1671b573b04cc6735814bca28667ec82f40fb963dde6891e067aa7d7661"
+  },
+  {
     "workId": "39b3b402-fcc2-4255-5592-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "22. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/22. Homilie über Matthäus",
     "contentRevision": "sha256:cb8690ae0e69e3e6cd1b326007e1cd9f208b4da065a5076a88cb8e5f63dbfb76"
+  },
+  {
+    "workId": "aa1c643e-4c62-477b-d1b9-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "22. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/22. Homilie über Römer",
+    "contentRevision": "sha256:b9993a9c3606cc5da57d6bbefea4bf9104c0c51bff5876d99e1e614db5601dbe"
   },
   {
     "workId": "071de236-82ae-4250-30f3-08df44243c92",
@@ -4767,11 +5096,25 @@
     "contentRevision": "sha256:16fa70624701a18c1c3d724301f78beb6b4524ff95bbab5ac005c2af4dc572b0"
   },
   {
+    "workId": "c75a239b-51de-4289-27d1-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "23. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/23. Homilie über Johannes",
+    "contentRevision": "sha256:5e5e3d15cd15e77cc095a8120c74324d33be84483b39633b311c01a27179f06a"
+  },
+  {
     "workId": "3fb3b05f-0757-4b99-5593-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "23. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/23. Homilie über Matthäus",
     "contentRevision": "sha256:d5f761f3b7f66ce2d5c4c1aad347e6ec5f4eb764edd8b50a112acbdefc367e81"
+  },
+  {
+    "workId": "70358b07-bcbc-4b72-d1ba-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "23. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/23. Homilie über Römer",
+    "contentRevision": "sha256:bb535fc5fa2aedeb02e2cde11b1bef87de27cd8bab6e6462357c2ba4db2e077d"
   },
   {
     "workId": "ffbe42d7-f60a-401e-30ed-08df44243c92",
@@ -4788,11 +5131,25 @@
     "contentRevision": "sha256:d2b7bd1cc8791e2c455b9e6d972ee17b3a38b056b4a14ce0ed9f4cf1ec94fcbc"
   },
   {
+    "workId": "c6fa5790-13d8-42d6-27d2-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "24. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/24. Homilie über Johannes",
+    "contentRevision": "sha256:ae7cbad7a2c3e09b80332e1f6417e34e7f784b6386b7dfdc2b7887aacd35db24"
+  },
+  {
     "workId": "0719440d-ca53-4837-5594-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "24. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/24. Homilie über Matthäus",
     "contentRevision": "sha256:ad9af3bf05e3fd1055c01c513ba05cc93208ba5176e58f039e7fe221e1f3ac84"
+  },
+  {
+    "workId": "233eee98-69c9-4c7c-d1bb-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "24. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/24. Homilie über Römer",
+    "contentRevision": "sha256:7dd8f5b34f91f29329e2d2a753e4dd83445498270a3ce0f3fd4660a723b64b50"
   },
   {
     "workId": "66d79c6b-f963-4241-30ee-08df44243c92",
@@ -4809,11 +5166,25 @@
     "contentRevision": "sha256:4f4d2670f9066173c008d803e7ac149fa3e9da17219645d96ab2503c56a895d2"
   },
   {
+    "workId": "83fa414b-d378-4014-a29f-08dee664dc0b",
+    "authorName": "Johannes Chrysostomus",
+    "title": "25. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/25. Homilie über Johannes",
+    "contentRevision": "sha256:63edfab984e78255e5d392c48cfde6065fd30436977964090c73155046649246"
+  },
+  {
     "workId": "f2bf45c6-f705-45a6-5595-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "25. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/25. Homilie über Matthäus",
     "contentRevision": "sha256:aa285f6e8560d5f384c0c7ec42c604c383cf94580a1412e77613c7a61902c5d8"
+  },
+  {
+    "workId": "2e7119ba-7289-471f-d1bc-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "25. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/25. Homilie über Römer",
+    "contentRevision": "sha256:eeb146f94d23b4177c014642ac1fcf9d0a484d9de8ccaed414ace89ec27cd36a"
   },
   {
     "workId": "022e20a0-887f-4983-30ef-08df44243c92",
@@ -4830,11 +5201,25 @@
     "contentRevision": "sha256:0cc5244d22cfdb7c751e94de6c7f3aa0c90caaed01a70d03c455df88b7b43d3a"
   },
   {
+    "workId": "ce4a526a-08ac-4c74-9187-08df200aaa32",
+    "authorName": "Johannes Chrysostomus",
+    "title": "26. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/26. Homilie über Johannes",
+    "contentRevision": "sha256:111fcbd452a037526bb64cb8e42ad6c953bc0d162513349aa94c8edea0f63d94"
+  },
+  {
     "workId": "a460bf08-ba4a-44bf-5596-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "26. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/26. Homilie über Matthäus",
     "contentRevision": "sha256:39c2f3dcc9bc6b7d5f0b5075ec028e2825c8c2f2240ac4db5ea217da2ef79e4b"
+  },
+  {
+    "workId": "af4db7eb-ef14-48c7-d1bd-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "26. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/26. Homilie über Römer",
+    "contentRevision": "sha256:cb24185cc77b2fd006dd56427b7de233d5f1736f2885f2fb840860356093f1cf"
   },
   {
     "workId": "3f03d21c-d22e-45c4-30f0-08df44243c92",
@@ -4851,11 +5236,25 @@
     "contentRevision": "sha256:b2999e73e07895bc2668759cf286ea84454be53c038201e55b9bf9f360852708"
   },
   {
+    "workId": "d996d88b-899f-4ffc-27d3-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "27. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/27. Homilie über Johannes",
+    "contentRevision": "sha256:781b3f9005a9b578aa1bf4a457b953b5febdbae00decec97a32edd8c07e79e93"
+  },
+  {
     "workId": "c202d828-2d00-467a-5597-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "27. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/27. Homilie über Matthäus",
     "contentRevision": "sha256:61a8d679996aecea46d7450a5f002ae785bc8e1d1e54d5096577524b7abaff94"
+  },
+  {
+    "workId": "d7a710ef-b155-41aa-d1be-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "27. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/27. Homilie über Römer",
+    "contentRevision": "sha256:57509c14d08ef0809d146fd10211b8541a26b0972fdbfc1f094274cee27ceecb"
   },
   {
     "workId": "70aad698-d77c-4396-30fa-08df44243c92",
@@ -4872,11 +5271,25 @@
     "contentRevision": "sha256:43a091d2b66abcfafb88ca4eb09099cca47c7cd286db8e00feb313ff729c36df"
   },
   {
+    "workId": "14ac9ede-0c23-4d4f-27d4-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "28. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/28. Homilie über Johannes",
+    "contentRevision": "sha256:c5517df53d19a0a4025235f0f3afde70f2ebaaf008c16b709d8d109e5cd10290"
+  },
+  {
     "workId": "199eab12-82fa-4e19-5598-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "28. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/28. Homilie über Matthäus",
     "contentRevision": "sha256:59060e31f6871779dc196a77953520cb1e4005304c94d5ce6cba8b57d08114c6"
+  },
+  {
+    "workId": "599bb874-985c-4548-d1c0-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "28. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/28. Homilie über Römer",
+    "contentRevision": "sha256:404ec3f180a65a6128eb9b58ac87f593adf6d7faee06b5ccb784fd7cd35c976d"
   },
   {
     "workId": "9cd02352-59a4-4fde-30f6-08df44243c92",
@@ -4893,11 +5306,25 @@
     "contentRevision": "sha256:a8da87a964d8a482d44d673fe97fa0ef0ba7c4fdc016961ccf4ef7f07bf8c12b"
   },
   {
+    "workId": "be43448d-e913-43ac-27d5-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "29. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/29. Homilie über Johannes",
+    "contentRevision": "sha256:65b6316ef35f93f9e20d6ded89e9ba3caad0bac3190700714a46e98c57d2b7d9"
+  },
+  {
     "workId": "6a2e0a22-bc77-4ec5-5599-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "29. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/29. Homilie über Matthäus",
     "contentRevision": "sha256:ffc1a24537dcdcdd6958db027f4f0b9ac7698185c45f00b25f5eb1428f724394"
+  },
+  {
+    "workId": "87e8b8c8-e22e-4121-d1c2-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "29. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/29. Homilie über Römer",
+    "contentRevision": "sha256:ba0e9ac5fb7cfaba21e834c16b54e0c174f2f91105d18ac7b0c3848e8155d836"
   },
   {
     "workId": "067c8f1f-1225-495c-30fb-08df44243c92",
@@ -4914,6 +5341,13 @@
     "contentRevision": "sha256:2608c15669984219c562bd75d7a8d23b63937216f9a7c62b2e5d1f67fde34201"
   },
   {
+    "workId": "15855e8f-756f-4560-15a1-08df23a78072",
+    "authorName": "Johannes Chrysostomus",
+    "title": "3. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/3. Homilie über Johannes",
+    "contentRevision": "sha256:187c0d76a6c24794c80e02405ddc8ce8c64ae3bd61e1c5df7a88c0a08002d311"
+  },
+  {
     "workId": "fe08c9b7-a39c-476c-557f-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "3. Homilie über Matthäus",
@@ -4926,6 +5360,13 @@
     "title": "3. Homilie über Philemon",
     "directory": "werke/Johannes Chrysostomus/Homilien über Philemon/3. Homilie über Philemon",
     "contentRevision": "sha256:79f82832a62eab75cd996d67b2af22f841ee661aa2d749a1b16fede82631341d"
+  },
+  {
+    "workId": "53a29080-3b1f-49e8-9150-08df200aaa32",
+    "authorName": "Johannes Chrysostomus",
+    "title": "3. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/3. Homilie über Römer",
+    "contentRevision": "sha256:74b598e4e42e63615b5d5a7a71759eed6201933d1de75ad20089b56807796500"
   },
   {
     "workId": "9beea2cd-97ad-4528-30da-08df44243c92",
@@ -4970,11 +5411,25 @@
     "contentRevision": "sha256:bf72c500999ad0a28e41713c59462c13ca7132e4e677d421b0cf6274d670760f"
   },
   {
+    "workId": "1dc1e891-ae91-4ca4-27d6-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "30. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/30. Homilie über Johannes",
+    "contentRevision": "sha256:1c9e9f067dd27e96345427ebe3f949c0372861f42dbf08056adc709a80c1109f"
+  },
+  {
     "workId": "0ee98ea2-1148-4f9c-559a-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "30. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/30. Homilie über Matthäus",
     "contentRevision": "sha256:0049bd270d8b80d4e4cd20f88f4c9c5a335b2f55a1e298fdc468fe25306e7445"
+  },
+  {
+    "workId": "50414bbe-d2a4-4291-373b-08df1d8aa1a0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "30. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/30. Homilie über Römer",
+    "contentRevision": "sha256:f3aecbe2c7a249b9895bb65b701eb3105a5c6abd771303fde4120cac2265d4fa"
   },
   {
     "workId": "8476934d-ba20-4259-30f8-08df44243c92",
@@ -4991,11 +5446,25 @@
     "contentRevision": "sha256:3dd48ee27618d168c355b7f5f786f342341a0bd890248c151bb7849e1ceed8b9"
   },
   {
+    "workId": "7eb77894-34c5-4873-9c28-08defab33004",
+    "authorName": "Johannes Chrysostomus",
+    "title": "31. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/31. Homilie über Johannes",
+    "contentRevision": "sha256:81d0b187ec4079926e23508607ad4db1b5e223b5a7c54ede5db0f801add2821b"
+  },
+  {
     "workId": "abd46202-2996-4d31-559b-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "31. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/31. Homilie über Matthäus",
     "contentRevision": "sha256:3e82770167289f5e9c60cc24414a4ba224a8cb99c7c465683849841dae4800af"
+  },
+  {
+    "workId": "fbc48275-be42-4a2b-034f-08df3f4e04ff",
+    "authorName": "Johannes Chrysostomus",
+    "title": "31. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/31. Homilie über Römer",
+    "contentRevision": "sha256:f228f0fa23df9f6ce887a6d24547de102f2e2d489c5c8600723fdbd6d4f63dfc"
   },
   {
     "workId": "32e69ef2-738d-4764-30ff-08df44243c92",
@@ -5012,11 +5481,25 @@
     "contentRevision": "sha256:0fceaeb461ed1676b4c29bd011097ffa07b4fadfec19d7139fd91f61105ae559"
   },
   {
+    "workId": "4c88231d-f736-4cd4-27d7-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "32. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/32. Homilie über Johannes",
+    "contentRevision": "sha256:c3b42be67d5935dcc0aac463054375b61301ddb03b9e4da8d5a2e76305eb484e"
+  },
+  {
     "workId": "a288e04b-30c8-4a47-559c-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "32. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/32. Homilie über Matthäus",
     "contentRevision": "sha256:b48a6c758efd63b114e2cad551ba70535741de6ff919ff895b8866f964d05697"
+  },
+  {
+    "workId": "2b28009c-98b5-44be-d1c3-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "32. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/32. Homilie über Römer",
+    "contentRevision": "sha256:6903648eac4062856848ad4b57cfbd87f866e1f026c23d7834d4acd3f26c9482"
   },
   {
     "workId": "a3b6fba3-a02f-4d8f-3100-08df44243c92",
@@ -5033,6 +5516,13 @@
     "contentRevision": "sha256:0e7d1a9abfa34e9cf182082d36866de6e55ee701c65a06c4ed09d3b22fa30b4c"
   },
   {
+    "workId": "f49fe765-656e-414a-27d8-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "33. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/33. Homilie über Johannes",
+    "contentRevision": "sha256:813e90256954381a8e615ee1dbf9cf769df11f207bec83fe667a65aae07997c9"
+  },
+  {
     "workId": "ac076f5c-1c9b-478a-559d-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "33. Homilie über Matthäus",
@@ -5045,6 +5535,13 @@
     "title": "34. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/34. Homilie über Genesis",
     "contentRevision": "sha256:67581a4f2c275eef49a61a3a720e0587ffd58682c68e30af404f492b8c453ac5"
+  },
+  {
+    "workId": "2aeec844-7b09-4500-27d9-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "34. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/34. Homilie über Johannes",
+    "contentRevision": "sha256:efa8951bfe996caa0ce6ffefecc89bcdf97dd88cff01f052472590e70106cfe8"
   },
   {
     "workId": "85c23a81-d0d4-4a0c-559e-08deedfb48dc",
@@ -5068,6 +5565,13 @@
     "contentRevision": "sha256:8d3cb86816c593f2b7cde79ff86fa0fb1a32afc686c12555480cd83b0d613d03"
   },
   {
+    "workId": "a2b27b6a-1ae5-4e56-27da-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "35. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/35. Homilie über Johannes",
+    "contentRevision": "sha256:e0a52547a315bf1f5de16391921901727bfab45e27d0d494083569744b2b7463"
+  },
+  {
     "workId": "24ff03d6-f48f-4ba5-559f-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "35. Homilie über Matthäus",
@@ -5087,6 +5591,13 @@
     "title": "36. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/36. Homilie über Genesis",
     "contentRevision": "sha256:4cc513b17d499a4dcd14577d74234122886ac165e0e447b41d48c7a9e470ab4a"
+  },
+  {
+    "workId": "bbf6643c-33f8-4cdc-1ffd-08df2d34a058",
+    "authorName": "Johannes Chrysostomus",
+    "title": "36. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/36. Homilie über Johannes",
+    "contentRevision": "sha256:29ae91cc56c1928c3fac715011dc3dd5d021b9080a01f70a613e756ffa0d60ce"
   },
   {
     "workId": "d41fb956-da86-4898-55a0-08deedfb48dc",
@@ -5110,6 +5621,13 @@
     "contentRevision": "sha256:f8a446ef479c9be492dfe0c1985e0d832d4e164842c6b03c3141831da4d7f878"
   },
   {
+    "workId": "c53dc379-f7ac-4f62-27db-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "37. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/37. Homilie über Johannes",
+    "contentRevision": "sha256:d30046e1d383c0391e3110c868e71b4df762110c51da97bd9b027ec7b4eae773"
+  },
+  {
     "workId": "a59c2488-8d3b-496a-55a1-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "37. Homilie über Matthäus",
@@ -5131,6 +5649,13 @@
     "contentRevision": "sha256:eb6ea30b67ccbfd834158344e2433e8cdeb34fbc769985d64276ee80472bf0a5"
   },
   {
+    "workId": "aa68c4b9-88d4-4c2c-27dc-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "38. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/38. Homilie über Johannes",
+    "contentRevision": "sha256:f6f6ebfbe2342a55d7c0d39580b6c13f0182f4b4b5755633f1dab52a83c1cabb"
+  },
+  {
     "workId": "05a8c800-d0b8-4678-55a2-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "38. Homilie über Matthäus",
@@ -5143,6 +5668,13 @@
     "title": "39. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/39. Homilie über Genesis",
     "contentRevision": "sha256:37d4d51969e81186d8dcd3ac1aa6d12d89f6888e6c8deb084e4841c140f43c00"
+  },
+  {
+    "workId": "b7048fdd-4502-4b40-27dd-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "39. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/39. Homilie über Johannes",
+    "contentRevision": "sha256:a6fd2c2f73520c1c6dad441c5b92768e7a9cb2e1698ffc640d1d663b18cf8d46"
   },
   {
     "workId": "08f9492e-c322-460e-55a3-08deedfb48dc",
@@ -5166,11 +5698,25 @@
     "contentRevision": "sha256:3670eaea007c9878f41d861c982764a1aef47f6d4b099ab029715464bdd33fce"
   },
   {
+    "workId": "492d3e82-fd15-48fc-461b-08dea90a2a37",
+    "authorName": "Johannes Chrysostomus",
+    "title": "4. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/4. Homilie über Johannes",
+    "contentRevision": "sha256:7acb60a53c2fdf2994a9099b5eb77907d8c91a656edf8729a768e96adae940bf"
+  },
+  {
     "workId": "0c80e2c4-3506-4278-5580-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "4. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/4. Homilie über Matthäus",
     "contentRevision": "sha256:2e1188ed3c766637eeebc2a3d2278ad5c0431f45d4b70c6b1455cc9c49bf811d"
+  },
+  {
+    "workId": "81e3b1c2-843e-40eb-d1c1-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "4. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/4. Homilie über Römer",
+    "contentRevision": "sha256:a23608abe048ea805b9fa22ed5fb286d30bf217a657c715e192760bfa096159d"
   },
   {
     "workId": "b405ba4b-0a83-4b4d-30db-08df44243c92",
@@ -5208,6 +5754,13 @@
     "contentRevision": "sha256:0925aafae2cadead7ccfb5c2aba3544526b8837786d91d3e28a61904cc0b40ec"
   },
   {
+    "workId": "dae7c86e-8d82-4d0f-27de-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "40. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/40. Homilie über Johannes",
+    "contentRevision": "sha256:dc788fed9dcedd8f731437dc5fa738a2190da3cc3ef8523c15b36e2cb3ccd23d"
+  },
+  {
     "workId": "ff91803a-9875-42de-55a4-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "40. Homilie über Matthäus",
@@ -5227,6 +5780,13 @@
     "title": "41. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/41. Homilie über Genesis",
     "contentRevision": "sha256:6b30db3efad542ab3b081850ce1286fee9f859b2172ae515a134531d3defcf8e"
+  },
+  {
+    "workId": "5a3d784e-c382-4c42-27df-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "41. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/41. Homilie über Johannes",
+    "contentRevision": "sha256:f5fee793c0a6ba264d4441389020f98c011e41c75b6eedfaa896d029a518cc2d"
   },
   {
     "workId": "2a352cfe-894f-42f9-55a5-08deedfb48dc",
@@ -5250,6 +5810,13 @@
     "contentRevision": "sha256:7f8d93b9715a5866e358f0e715c1b3a0e20ee401acb870eb2f0a6aa473f1f0b4"
   },
   {
+    "workId": "25576eca-2862-4945-27e0-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "42. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/42. Homilie über Johannes",
+    "contentRevision": "sha256:099be7d2fc027e2e079471489fb635062c4494525f2e3d7ba7226c7ff5be50c8"
+  },
+  {
     "workId": "7f1a4717-fef4-423e-55a6-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "42. Homilie über Matthäus",
@@ -5269,6 +5836,13 @@
     "title": "43. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/43. Homilie über Genesis",
     "contentRevision": "sha256:71dff304eeb3cad41af520cd52c4d3f6b242df60a5cf7acb0f2f649a82bf7d85"
+  },
+  {
+    "workId": "18c2c28d-c3bc-41e7-27e1-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "43. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/43. Homilie über Johannes",
+    "contentRevision": "sha256:82a03de5ca49a390b66d49884825e8b8a27ab4f97aac0558acdae64a773c29a9"
   },
   {
     "workId": "77a10a5a-18cc-4a3b-55a7-08deedfb48dc",
@@ -5292,6 +5866,13 @@
     "contentRevision": "sha256:3071bf9e1ff79ef2fa276581112fe107648fe23abc644f5569e7de724b385a5a"
   },
   {
+    "workId": "4edafc39-2e58-43d3-27e2-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "44. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/44. Homilie über Johannes",
+    "contentRevision": "sha256:4d0f62d6bf423e1384a32d18bbe1503d6589133db11fbf68f2eaccfcc670b815"
+  },
+  {
     "workId": "560ac1bd-1674-4d87-55a8-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "44. Homilie über Matthäus",
@@ -5311,6 +5892,13 @@
     "title": "45. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/45. Homilie über Genesis",
     "contentRevision": "sha256:a88c008efa8573ec9eefca71ef51297945d77b36ee8da9d4506c309000f86bd0"
+  },
+  {
+    "workId": "c5d0e290-f36e-4b3a-27e3-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "45. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/45. Homilie über Johannes",
+    "contentRevision": "sha256:e349c240db9f316bd6502da6ffa20825f37becb429ad120d83f1802944c7fb48"
   },
   {
     "workId": "fd3ca357-e2c7-4900-55a9-08deedfb48dc",
@@ -5334,6 +5922,13 @@
     "contentRevision": "sha256:2d808c108bdc57eaddbf078bb016c8a1daf3dd0ebbd8716db9fadc4c6e85b1f4"
   },
   {
+    "workId": "38d2331f-7a2e-4d60-27e4-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "46. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/46. Homilie über Johannes",
+    "contentRevision": "sha256:10fca072a678726d5c80cf2e7fed5e3518db78c5be431eb6c1a97b05b4b44f14"
+  },
+  {
     "workId": "533d8beb-d433-4b34-55aa-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "46. Homilie über Matthäus",
@@ -5353,6 +5948,13 @@
     "title": "47. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/47. Homilie über Genesis",
     "contentRevision": "sha256:6b1f95890f9a374453af7fcb3c85991f37078c394aaa56a0b004883c3f90b0c9"
+  },
+  {
+    "workId": "cdfaba16-224c-4aa8-27e5-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "47. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/47. Homilie über Johannes",
+    "contentRevision": "sha256:dcf4b64552fca8cd3d3a9fda15eb449681b4ba8bd0eaec4a1e1a1ffb481b633c"
   },
   {
     "workId": "921c6fdb-68d6-4e10-55ab-08deedfb48dc",
@@ -5376,6 +5978,13 @@
     "contentRevision": "sha256:4b5884ffce2b279d6f10f3e0b1a9378e95783fd5dbc18bf54a584ce53e3b9441"
   },
   {
+    "workId": "95c9e677-33b6-42b7-adbe-08dea9053162",
+    "authorName": "Johannes Chrysostomus",
+    "title": "48. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/48. Homilie über Johannes",
+    "contentRevision": "sha256:3ae9736f7396fa58c64c5b526eea26592f810e1798e148994b17e4abd7620f1d"
+  },
+  {
     "workId": "1565d9ef-bf19-44f6-55ac-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "48. Homilie über Matthäus",
@@ -5395,6 +6004,13 @@
     "title": "49. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/49. Homilie über Genesis",
     "contentRevision": "sha256:9a204901b445c1b49c8da0013f77efe21c3ab614ff3f5fe21ba4ba95b4bc63f7"
+  },
+  {
+    "workId": "d229c552-73da-43ff-27e6-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "49. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/49. Homilie über Johannes",
+    "contentRevision": "sha256:3155da7dc01c195a98a723db5942be86fb0af01ac36ec9968c7ac9780b0c90c0"
   },
   {
     "workId": "4d6c97af-5154-4e2f-55ad-08deedfb48dc",
@@ -5418,11 +6034,25 @@
     "contentRevision": "sha256:9f92f1ed747734a1447ffa9ef2efdac5070ab499fdc161dac934d74adafa6c0b"
   },
   {
+    "workId": "28b65333-ba45-4525-27c4-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "5. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/5. Homilie über Johannes",
+    "contentRevision": "sha256:b57cd43c451a496693cf2b1bf8c43fdf256a69e27089b21878722ff7bdfa60df"
+  },
+  {
     "workId": "aa82f24f-af29-4f17-5581-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "5. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/5. Homilie über Matthäus",
     "contentRevision": "sha256:063ab4d82fbe30a41a12d471ab475323d9f84554df0a1ee1dc9e577b5ee17915"
+  },
+  {
+    "workId": "782e9ff6-3377-40fc-78f5-08dea90fa10a",
+    "authorName": "Johannes Chrysostomus",
+    "title": "5. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/5. Homilie über Römer",
+    "contentRevision": "sha256:82cee48a582d5f0114f8a6014c1325b09cb50c74e8ff01e788aeda9a0a0fe72c"
   },
   {
     "workId": "fcd81d53-7e9a-4c01-30dc-08df44243c92",
@@ -5460,6 +6090,13 @@
     "contentRevision": "sha256:c4c4adc41e863e0fa08faa48fb0e7f6d712ed811729ad26291c9e1c246186d36"
   },
   {
+    "workId": "ccb3bde2-9918-4718-9c2a-08defab33004",
+    "authorName": "Johannes Chrysostomus",
+    "title": "50. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/50. Homilie über Johannes",
+    "contentRevision": "sha256:5a5b9bfe2eefe3d8e2854b173afe830e9c7448b84c4fbf5fc9cd94fc83a50d60"
+  },
+  {
     "workId": "b15ee2c6-0e91-4384-55ae-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "50. Homilie über Matthäus",
@@ -5479,6 +6116,13 @@
     "title": "51. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/51. Homilie über Genesis",
     "contentRevision": "sha256:9bdb82732c22698044f5ed296c51ed81a578af75cd48278392e2a0a0d4e74f5c"
+  },
+  {
+    "workId": "f348cdc2-77b1-46a9-27e7-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "51. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/51. Homilie über Johannes",
+    "contentRevision": "sha256:12a40c4f2fc002b41acd67646a81b1189b1bf8081ef7999e605027f2252500d4"
   },
   {
     "workId": "3ad664d0-703a-4f4e-55af-08deedfb48dc",
@@ -5502,6 +6146,13 @@
     "contentRevision": "sha256:edbdeb403da2a57e4d503646b10b22162a58f716571d58a43a53841d201498bd"
   },
   {
+    "workId": "b097df6a-5491-485e-27e8-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "52. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/52. Homilie über Johannes",
+    "contentRevision": "sha256:99c3263e4d90bc8fd84d7c98d7bada9ffd21ea6db467b16b392fc18c8616a661"
+  },
+  {
     "workId": "fa6418fe-f0ac-41ce-55b0-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "52. Homilie über Matthäus",
@@ -5516,6 +6167,13 @@
     "contentRevision": "sha256:0964f7ffaf9e4c45f66e6bba5ff1ee9a1be0c9a54f4e6460861eb2e96051e290"
   },
   {
+    "workId": "ccdae721-a3d1-4b5e-27e9-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "53. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/53. Homilie über Johannes",
+    "contentRevision": "sha256:fe2618ea83a3456907053553a9d1bd509b23592a4dea014190a3bce6d97a5a13"
+  },
+  {
     "workId": "d63b54cb-9d4d-4065-55b1-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "53. Homilie über Matthäus",
@@ -5528,6 +6186,13 @@
     "title": "54. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/54. Homilie über Genesis",
     "contentRevision": "sha256:5549254c55122ec089fbb624b0ed0de7c186afa3b78ebafc655de847e76b6b58"
+  },
+  {
+    "workId": "84b7ff7d-071e-4464-abda-08df1e12d9d5",
+    "authorName": "Johannes Chrysostomus",
+    "title": "54. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/54. Homilie über Johannes",
+    "contentRevision": "sha256:94368623dd636bf89988cc3a3158aa5e1ead73a503e18e9de0e63c0515949732"
   },
   {
     "workId": "25eb119d-72a5-4837-55b2-08deedfb48dc",
@@ -5551,6 +6216,13 @@
     "contentRevision": "sha256:935905ff051588eace56c5999963e043b97896a6bb086cc9098d00c5cc011ebe"
   },
   {
+    "workId": "1320422d-ef83-44bf-abdb-08df1e12d9d5",
+    "authorName": "Johannes Chrysostomus",
+    "title": "55. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/55. Homilie über Johannes",
+    "contentRevision": "sha256:8af1d2c94d8fb8fa2b82f7f1ce350f74e203bb7461576deba21d390c50e91217"
+  },
+  {
     "workId": "f9ee93e0-79f6-4763-55b3-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "55. Homilie über Matthäus",
@@ -5572,6 +6244,13 @@
     "contentRevision": "sha256:422f6a41408282a41aff1e3148ec10435bca0b6e20820fe5f065cd29b61221ef"
   },
   {
+    "workId": "75577beb-d2d2-4e68-27ea-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "56. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/56. Homilie über Johannes",
+    "contentRevision": "sha256:70c5153e088e887a7e47ff276bac29806fa19ea98acc7711746440deb7edc3c9"
+  },
+  {
     "workId": "b765ea70-0b0f-40dd-55b4-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "56. Homilie über Matthäus",
@@ -5584,6 +6263,13 @@
     "title": "57. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/57. Homilie über Genesis",
     "contentRevision": "sha256:dd5d07dbaf6dd1c483006d506556ef5f030e7a634f26ccb2918b5c03328c2790"
+  },
+  {
+    "workId": "70ddfe24-d159-4c38-27eb-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "57. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/57. Homilie über Johannes",
+    "contentRevision": "sha256:78570469da7fc2800417bb637128528de6046ff718bbb9fb1e3b168d40d13e71"
   },
   {
     "workId": "6d73ef2e-d4c9-4908-55b5-08deedfb48dc",
@@ -5600,6 +6286,13 @@
     "contentRevision": "sha256:bf9222b1c906862ba848d8960dfabfa4e0f814e48a94cae3a98d61cab7cd3e8d"
   },
   {
+    "workId": "48098e63-c577-407b-27ec-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "58. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/58. Homilie über Johannes",
+    "contentRevision": "sha256:98c090d49bd6d1f2ca97867111fc4cf0996fcaf07a0da2083ee7492896660b6b"
+  },
+  {
     "workId": "361161ef-8993-43c0-55b6-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "58. Homilie über Matthäus",
@@ -5612,6 +6305,13 @@
     "title": "59. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/59. Homilie über Genesis",
     "contentRevision": "sha256:1867d628c403d109591bd152f205a5cdc2823eb9f9ea0a247e39229b3595745e"
+  },
+  {
+    "workId": "6daf0d25-5b97-4108-27ed-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "59. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/59. Homilie über Johannes",
+    "contentRevision": "sha256:89f6112650900096f851e4ed017c2d6888487abc32d5c7f0eb206bf639802db8"
   },
   {
     "workId": "822a648a-cce2-4823-55b7-08deedfb48dc",
@@ -5628,11 +6328,25 @@
     "contentRevision": "sha256:bb8842acd65b315baf6a73c15bcc242686dc3921bb04dc9f758407c5e36626ea"
   },
   {
+    "workId": "b0b86de9-04d2-4b76-27c5-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "6. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/6. Homilie über Johannes",
+    "contentRevision": "sha256:4a973a2b21078902ece7c9d88c7d00bc26d914a795ca55c183eaa4b8ef12d627"
+  },
+  {
     "workId": "fee5b1b9-fa9d-4ad7-5582-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "6. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/6. Homilie über Matthäus",
     "contentRevision": "sha256:2826fb96b02df27f217e5a68885496801e1ec8b14874e2ffcfb8f5a425fd2f3f"
+  },
+  {
+    "workId": "35896b51-8a9d-4c0a-9122-08df200aaa32",
+    "authorName": "Johannes Chrysostomus",
+    "title": "6. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/6. Homilie über Römer",
+    "contentRevision": "sha256:bb909adf0038a61be6d539b8c381e1168ad280dbb9366c318f53af2db1c18cac"
   },
   {
     "workId": "29fa9ef9-8345-4597-30dd-08df44243c92",
@@ -5670,6 +6384,13 @@
     "contentRevision": "sha256:e2692fecffeec679f67dc25bc226d72dc04bc1d245c3333b43c9884aba691244"
   },
   {
+    "workId": "6aafd74c-d5bc-4261-bb03-08df2ab5644e",
+    "authorName": "Johannes Chrysostomus",
+    "title": "60. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/60. Homilie über Johannes",
+    "contentRevision": "sha256:e425ab3afcb29573f743d0c1a6b68f7be7427c3016d04654aa20851b134e013c"
+  },
+  {
     "workId": "83ad01d4-ed0a-47ff-55b8-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "60. Homilie über Matthäus",
@@ -5682,6 +6403,13 @@
     "title": "61. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/61. Homilie über Genesis",
     "contentRevision": "sha256:38d1a44ea87726262a0930da4e74b2f5c03b5adb959085c8e0844fa27c172187"
+  },
+  {
+    "workId": "7cd30675-ddf0-4619-3258-08dee5b603e4",
+    "authorName": "Johannes Chrysostomus",
+    "title": "61. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/61. Homilie über Johannes",
+    "contentRevision": "sha256:2dc1d74ec3f5b0f87c7ac4ddd3182851754d33959044bc31cdfeece0b37f3e1f"
   },
   {
     "workId": "44d45b1b-9e41-4d1d-55b9-08deedfb48dc",
@@ -5698,6 +6426,13 @@
     "contentRevision": "sha256:98f14a7053cc007bbfd0df93f299ea0f0a510a2f5505cec578fd52500410ecff"
   },
   {
+    "workId": "d907003f-902e-4b1d-325a-08dee5b603e4",
+    "authorName": "Johannes Chrysostomus",
+    "title": "62. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/62. Homilie über Johannes",
+    "contentRevision": "sha256:6d04d77085cc04856f8dbfe79f908542ba1459f4a2d2d423de8f9ff0e75ce37d"
+  },
+  {
     "workId": "51024331-23e7-4593-55ba-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "62. Homilie über Matthäus",
@@ -5710,6 +6445,13 @@
     "title": "63. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/63. Homilie über Genesis",
     "contentRevision": "sha256:644803dd5f351b0bb3d9c659496e7caafaf0ffa558a6b5b0b8332a6262d2e7d0"
+  },
+  {
+    "workId": "212a4447-842f-450c-27ee-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "63. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/63. Homilie über Johannes",
+    "contentRevision": "sha256:332d5eadffe416b203b8c78511e844574fd04b537d1b4f116e3c930f7ff15345"
   },
   {
     "workId": "5fa4af68-5f8d-4ebc-55bb-08deedfb48dc",
@@ -5726,6 +6468,13 @@
     "contentRevision": "sha256:003c61ea29274e4d8968fa6e7421ca23986582222d14603fc1f3afc048ab5a55"
   },
   {
+    "workId": "fb2b1325-ddbf-46ee-2800-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "64. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/64. Homilie über Johannes",
+    "contentRevision": "sha256:cb98f35f2656351b3a8fcc2de2a3c822a645c25f151d7e17087bc27c97327fc3"
+  },
+  {
     "workId": "66e9f2ec-8443-47c1-55bc-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "64. Homilie über Matthäus",
@@ -5738,6 +6487,13 @@
     "title": "65. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/65. Homilie über Genesis",
     "contentRevision": "sha256:57f13071b46243680d654bc861d865987dfe8e135353feba3df8bc23ca3390ed"
+  },
+  {
+    "workId": "9d513383-37e4-438c-c32d-08df20b8e19b",
+    "authorName": "Johannes Chrysostomus",
+    "title": "65. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/65. Homilie über Johannes",
+    "contentRevision": "sha256:7a9ff96dc01952d13a3b3e15e39e51242610f22e145432292462c7e29174ab4f"
   },
   {
     "workId": "3c2c80f6-68a0-4ed3-55bd-08deedfb48dc",
@@ -5754,6 +6510,13 @@
     "contentRevision": "sha256:21057b8218e5c4abdd8abad4d100164496174fd0edcbf77c9a70059e737e5144"
   },
   {
+    "workId": "01029016-9083-45a5-3739-08df1d8aa1a0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "66. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/66. Homilie über Johannes",
+    "contentRevision": "sha256:5531564f0fbf5c581408cd6883bfa0995cfcd8b816dbda9e15f3c7cfef883f10"
+  },
+  {
     "workId": "af9d9458-e53a-4c3d-55be-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "66. Homilie über Matthäus",
@@ -5768,6 +6531,13 @@
     "contentRevision": "sha256:e7431f5f520979d0e4aea005324f3736fc087a4389539a6f4898b6812e3cb55f"
   },
   {
+    "workId": "6b03ef53-2029-4485-2801-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "67. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/67. Homilie über Johannes",
+    "contentRevision": "sha256:24da1cc4de117688415b25ba99cd25cc2af004626a750c6bfb03aa6bb4d75867"
+  },
+  {
     "workId": "8fa59cbe-04fc-4821-55bf-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "67. Homilie über Matthäus",
@@ -5775,11 +6545,25 @@
     "contentRevision": "sha256:2491f2c4f89ba5abcffe2a2c66fe7d54334e9a467778f8b91c257c759a254e80"
   },
   {
+    "workId": "1c6d8d8c-bd53-487b-27ef-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "68. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/68. Homilie über Johannes",
+    "contentRevision": "sha256:133abc0d31097b950a5d8f63cb0af4f7b26adb97aabe15313bd22e248c47f82e"
+  },
+  {
     "workId": "36161995-5a36-443d-55c0-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "68. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/68. Homilie über Matthäus",
     "contentRevision": "sha256:292fe7a8501fbe32908a1656be97fa92d03659ff5a7947b997eb42e18ec58301"
+  },
+  {
+    "workId": "afa6ab13-dbf7-44d0-27f0-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "69. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/69. Homilie über Johannes",
+    "contentRevision": "sha256:759aaa8481a8d7f21c7efc71ef22573c1fa454f19ce30f7629da59c64766c774"
   },
   {
     "workId": "cdadd0d6-8089-48c3-55c1-08deedfb48dc",
@@ -5796,11 +6580,25 @@
     "contentRevision": "sha256:7179f2c5e62b83c186a0d6a66b650437453771eef39a4ce01545d769b9b95023"
   },
   {
+    "workId": "d851c842-210b-4dac-9199-08df200aaa32",
+    "authorName": "Johannes Chrysostomus",
+    "title": "7. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/7. Homilie über Johannes",
+    "contentRevision": "sha256:16bbeff597605801f4b71847de84b37378868250a9c1f2dcc646ae7bc3f40fa4"
+  },
+  {
     "workId": "a0f3deb4-b567-4bbd-5583-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "7. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/7. Homilie über Matthäus",
     "contentRevision": "sha256:515f44f94cb00a8a30543166ed3060be26a2bc191bd6d142bf5f1b7ab670f12d"
+  },
+  {
+    "workId": "14e66ddc-7601-4fc8-d1c4-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "7. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/7. Homilie über Römer",
+    "contentRevision": "sha256:86d8219e4c90336225570a00bf2fa9856249e6f3a2bf76a02999c9f7df825679"
   },
   {
     "workId": "11ef273c-01af-4ac0-30de-08df44243c92",
@@ -5824,11 +6622,25 @@
     "contentRevision": "sha256:872b205c94cfddde2631e9b4aee466a4b5355f24bccb190e2b7bdfd8b89c45dc"
   },
   {
+    "workId": "ad82e8d1-6579-4e2d-27f1-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "70. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/70. Homilie über Johannes",
+    "contentRevision": "sha256:ea4beedd38e1a71e8011debbfd429abe403d0bf7fd7325fd90250887755b0a0e"
+  },
+  {
     "workId": "6cb106f2-e2c2-448e-55c2-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "70. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/70. Homilie über Matthäus",
     "contentRevision": "sha256:b9ff450c662ce6bbbe4d6931cac7556341ff37fe66197b8b62f43caba4631f5b"
+  },
+  {
+    "workId": "fba00f65-539a-462e-27f2-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "71. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/71. Homilie über Johannes",
+    "contentRevision": "sha256:b87878e67d58a992e110131284f6496722c5e036e523d7cedc7f1d58c478365b"
   },
   {
     "workId": "2004a9bd-2490-4762-55c3-08deedfb48dc",
@@ -5838,11 +6650,25 @@
     "contentRevision": "sha256:5952d3995a9e0badab83c98607a89352220cf948e45e561fe7ff90077cf7e845"
   },
   {
+    "workId": "9e5ec322-8de0-450f-27f3-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "72. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/72. Homilie über Johannes",
+    "contentRevision": "sha256:d0f9eec4763a218517a1c4ecb4942672ed2f1931bfc743fadaaaf6482a720fa5"
+  },
+  {
     "workId": "db125cd4-57a4-4776-55c4-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "72. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/72. Homilie über Matthäus",
     "contentRevision": "sha256:f091abc1ae459eadbb6531057ed84fc11148e6446bfb1bbbc6a82c30063bca10"
+  },
+  {
+    "workId": "9aa39b30-8bc6-4f79-27f4-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "73. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/73. Homilie über Johannes",
+    "contentRevision": "sha256:02b851c1a2291067be059db2bc5202d808cbc3a951b94a96b9c9bb0f68b77753"
   },
   {
     "workId": "a07372c7-618f-4182-55c5-08deedfb48dc",
@@ -5852,11 +6678,25 @@
     "contentRevision": "sha256:af97cdcb2056eda57ad4aec7b868ce87e3ee565c537a25f6ce1cad44fcb5f730"
   },
   {
+    "workId": "4ed76e8b-d1ab-491c-27f5-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "74. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/74. Homilie über Johannes",
+    "contentRevision": "sha256:306df32d3d9b2ce5f17e11a9000ac9ef11479f8c5b3ceeb0850da896e74e7333"
+  },
+  {
     "workId": "7222b36a-af54-4920-55c6-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "74. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/74. Homilie über Matthäus",
     "contentRevision": "sha256:d29bfe89d4bf47bc5cfab89a7c71682bb539fb0a97e45ebd335158847ae3a8c4"
+  },
+  {
+    "workId": "88e58c76-f49a-409e-27f6-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "75. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/75. Homilie über Johannes",
+    "contentRevision": "sha256:27d044f83a169d9525168e1b0566dc47e403d36bd3fedf171ed1cc2429ac7ada"
   },
   {
     "workId": "8ca1a913-1db8-42a0-55c7-08deedfb48dc",
@@ -5866,11 +6706,25 @@
     "contentRevision": "sha256:1ff0df7ba1a2cc1c1336d1b298ab88fb6dd5c886931606de22ada250bce37fba"
   },
   {
+    "workId": "259b6374-8264-41e1-27f7-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "76. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/76. Homilie über Johannes",
+    "contentRevision": "sha256:4e0478732fca2f6b2581e94a4104e61b86ac7d5dda8c9f15328aea8fd432c372"
+  },
+  {
     "workId": "47f343ea-4e83-4e84-55c8-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "76. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/76. Homilie über Matthäus",
     "contentRevision": "sha256:baec6e26ee94824c1656efed51d84e3ec47a6eca24e6a7906c4b9408dda29a1e"
+  },
+  {
+    "workId": "224304f8-0b64-4ed4-2802-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "77. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/77. Homilie über Johannes",
+    "contentRevision": "sha256:436d6af4e03accd4cbfb395023e2e0687b07f09ae6c4d4cf7f1159806a7c5a82"
   },
   {
     "workId": "6fc7e1ca-81c4-4c39-55c9-08deedfb48dc",
@@ -5880,11 +6734,25 @@
     "contentRevision": "sha256:a43ca398e7cedf6b1356896ef6e50d7f16808e42457e032f2958643aae85404a"
   },
   {
+    "workId": "f5b426ac-e1db-47ec-2803-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "78. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/78. Homilie über Johannes",
+    "contentRevision": "sha256:27090d8227c923f0e496f40157c605bc402c507c04a46dfee66027d4cbd682d7"
+  },
+  {
     "workId": "e0f23667-5029-4261-55ca-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "78. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/78. Homilie über Matthäus",
     "contentRevision": "sha256:92724cc9f521fddd6daf8acf52cbba87259777978acdabd67fbb721c82fe4796"
+  },
+  {
+    "workId": "642c8548-d962-4fc6-27f8-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "79. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/79. Homilie über Johannes",
+    "contentRevision": "sha256:1e4deb37125089349390fed6e865c4b917978fbf24eae21e463a2819ce8a7769"
   },
   {
     "workId": "6134451f-72c7-4d2b-55cb-08deedfb48dc",
@@ -5901,11 +6769,25 @@
     "contentRevision": "sha256:835a7b23add0fb708f9f33abca4916c42764f5cd8218a252588f8311d4c02303"
   },
   {
+    "workId": "33eea28a-3826-4d05-27c6-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "8. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/8. Homilie über Johannes",
+    "contentRevision": "sha256:d3f8ba6e74094a144061195e9723ed8d2615049ff310600d9e6b5204e519d6db"
+  },
+  {
     "workId": "b4716729-dc66-44a3-5584-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "8. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/8. Homilie über Matthäus",
     "contentRevision": "sha256:8ae91d3544efe5c25d802954fdcbc39894ecb84e0dc728655abbd803a00695e8"
+  },
+  {
+    "workId": "a15272c0-15e9-44d0-d1c5-08df4f2af1c0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "8. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/8. Homilie über Römer",
+    "contentRevision": "sha256:df0889efaae9e3e050ab9c4f17885c36035a56405629e1b8e345c62e9c514b87"
   },
   {
     "workId": "841be85e-414b-4792-30df-08df44243c92",
@@ -5929,11 +6811,25 @@
     "contentRevision": "sha256:cdb78daf02e3c3a3c157eaa22df4f3e674857158c811ff9f2b616152f9306354"
   },
   {
+    "workId": "bc3b31ca-d929-4727-27f9-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "80. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/80. Homilie über Johannes",
+    "contentRevision": "sha256:e9cbbd99cb2680bcfbc03887ba0cdf91e085485b752c36c70e32182a220a7367"
+  },
+  {
     "workId": "60cda90d-2fab-4133-55cc-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "80. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/80. Homilie über Matthäus",
     "contentRevision": "sha256:24c0cd63a72ecab21ffe73f191e19315f4514d37b423259c2dfc30118c2c56e2"
+  },
+  {
+    "workId": "c120b330-66ad-4588-27fa-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "81. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/81. Homilie über Johannes",
+    "contentRevision": "sha256:2e9513f109d57a366b66164908da5b811b28407cf7aa6c1cd41ab82b16e0915c"
   },
   {
     "workId": "17aeeee4-e2b0-4ce5-55cd-08deedfb48dc",
@@ -5943,11 +6839,25 @@
     "contentRevision": "sha256:313fc54d1e1f328be5ea40bebc721b05974082d5fb23a1317fb47016dea4b234"
   },
   {
+    "workId": "e3a5887a-34da-46be-27fb-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "82. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/82. Homilie über Johannes",
+    "contentRevision": "sha256:d29428ef9bbee16abe6910550729b896dfda1f5ffe1b5d5a7be4894204e95712"
+  },
+  {
     "workId": "6b617b6a-65aa-4be1-55ce-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "82. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/82. Homilie über Matthäus",
     "contentRevision": "sha256:eb1fa18c213e5538aaf6fea812b3a26e8c6fdbdb4dba77c40e5ff1292005cff3"
+  },
+  {
+    "workId": "00696367-0021-4fb3-27fc-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "83. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/83. Homilie über Johannes",
+    "contentRevision": "sha256:3abf87020f269c694ba74779c1f25ea88612730fe32268e8cef78f5e648bd5d0"
   },
   {
     "workId": "b292af9f-1551-4c26-55cf-08deedfb48dc",
@@ -5957,11 +6867,25 @@
     "contentRevision": "sha256:949f3cbe6014cd9b1208917962d0d30e5f6a3c724a35324ec0625a04007de35d"
   },
   {
+    "workId": "fc2a0b86-5f43-499c-25db-08dea94b085e",
+    "authorName": "Johannes Chrysostomus",
+    "title": "84. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/84. Homilie über Johannes",
+    "contentRevision": "sha256:9241344f56f9094f9e268c4163cf5e023acdc5a91428ac2a68c7daf470ea71be"
+  },
+  {
     "workId": "04f640c6-37b4-4cc2-55d0-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "84. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/84. Homilie über Matthäus",
     "contentRevision": "sha256:6e6a2823df0b8505e859d5273fe3c80ea1d23d218dc12322edde29ce2788254e"
+  },
+  {
+    "workId": "b23e60c4-7c66-443c-b6fe-08debe6ec308",
+    "authorName": "Johannes Chrysostomus",
+    "title": "85. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über das Johannesevangelium/85. Homilie über Johannes",
+    "contentRevision": "sha256:264105867ad6a9f119885fb1d14e4825a71d2dc2c4fb3cd0661915e940a9fe11"
   },
   {
     "workId": "b06b5926-7cb2-44ac-55d1-08deedfb48dc",
@@ -5971,6 +6895,13 @@
     "contentRevision": "sha256:89b8cb13d2016df6cb4fcfe8b836663fe419d14af9d0453a43bcab14c3624a5e"
   },
   {
+    "workId": "e8a77ac7-1952-4d58-27fd-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "86. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/86. Homilie über Johannes",
+    "contentRevision": "sha256:349765fcca0a9555de5a382e5e2903b7b854761de124f21f276e90b62f037c3e"
+  },
+  {
     "workId": "7c13f81b-0bb7-42bf-55d2-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "86. Homilie über Matthäus",
@@ -5978,11 +6909,25 @@
     "contentRevision": "sha256:818dc3250ec6a833e982f6456c704654e7afe38cb47b488a1e71b882ac20789b"
   },
   {
+    "workId": "ff522276-bd75-48b3-27fe-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "87. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/87. Homilie über Johannes",
+    "contentRevision": "sha256:a107d73c669f2c689d91415ac56b30a5fd248376f79be5c7deaf15bf19da16df"
+  },
+  {
     "workId": "ad134146-1161-45b7-55d3-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "87. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/87. Homilie über Matthäus",
     "contentRevision": "sha256:f7b494e26522e525bdb3b980c4b224c882f859a6ce6e869d944acef268c589e2"
+  },
+  {
+    "workId": "d264e1ef-72fe-4893-27ff-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "88. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/88. Homilie über Johannes",
+    "contentRevision": "sha256:9d58c4de6e994f440fa7791e1b544677347c0edaf0b9c3bd76a5abd216141418"
   },
   {
     "workId": "26075414-344c-4d5d-55d4-08deedfb48dc",
@@ -6006,11 +6951,25 @@
     "contentRevision": "sha256:7197b223df6fb414a4418a8bb03ad35ed8835424648cb22034e8143699c31a56"
   },
   {
+    "workId": "c52c21ca-afca-4e21-27c7-08df4f301067",
+    "authorName": "Johannes Chrysostomus",
+    "title": "9. Homilie über Johannes",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Johannes/9. Homilie über Johannes",
+    "contentRevision": "sha256:65de3d350e1d6efd17003c673c09ce1ce3f95c176c2b10a28bf888124c539d90"
+  },
+  {
     "workId": "4bc16e48-fe0f-4886-5585-08deedfb48dc",
     "authorName": "Johannes Chrysostomus",
     "title": "9. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/9. Homilie über Matthäus",
     "contentRevision": "sha256:5494f5005119c9cc1d7b4aea78e0e189db1f7a24396937f15a1174c6cddb0819"
+  },
+  {
+    "workId": "03932131-da44-499a-73bb-08df4f2ed6c1",
+    "authorName": "Johannes Chrysostomus",
+    "title": "9. Homilie über Römer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Römer/9. Homilie über Römer",
+    "contentRevision": "sha256:fd33899ffeff18c22e6bfd16516837bf48e020ab0160cdcd43772c5d31b86af9"
   },
   {
     "workId": "ebca5238-15ec-4e23-30e0-08df44243c92",
@@ -8372,11 +9331,25 @@
     "contentRevision": "sha256:c62d000faab5a277dd6a1726e5aa3b1606c4d66497df58dbef8e54df7c1cdc25"
   },
   {
+    "workId": "3a2d8c3d-613c-4c7c-d88a-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 13",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 13",
+    "contentRevision": "sha256:7ac81823f6729a180be61432635901b38af5ae41792d1c2e8e67beccd57a0171"
+  },
+  {
     "workId": "744dae6e-2ec7-466f-d887-08df4f215b71",
     "authorName": "Origenes",
     "title": "Kommentar zu Johannes, Buch 19",
     "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 19",
     "contentRevision": "sha256:5adb2e89b934a025e7c442e497ab5517ca0fef3d5a13b340b1d1aa370ad7aa39"
+  },
+  {
+    "workId": "b7e9abd7-4fc6-4ae0-329c-08deea52c09f",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 2",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 2",
+    "contentRevision": "sha256:c5a6dcca552cacaadf8ec67265cfa2e00728ed10201fe7bf210001c60156aa1f"
   },
   {
     "workId": "fc2961b5-6366-4c23-d888-08df4f215b71",
@@ -8393,6 +9366,13 @@
     "contentRevision": "sha256:b87c15dd1bf9fafe6ef467fd9973fdd785d554abaa7ae0e7412d40c679adda18"
   },
   {
+    "workId": "bd1fbf7d-3df9-4f1d-d88b-08df4f215b71",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 32",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 32",
+    "contentRevision": "sha256:91d163d416611853be4901d955792cceb38734bbaed1ae4eef41843c6e038431"
+  },
+  {
     "workId": "647c7255-3eb1-423f-d884-08df4f215b71",
     "authorName": "Origenes",
     "title": "Kommentar zu Johannes, Buch 4",
@@ -8405,6 +9385,13 @@
     "title": "Kommentar zu Johannes, Buch 5",
     "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 5",
     "contentRevision": "sha256:91ba18bb00922dc49a9973ee86240ae261e0423f174e6ceb08702317526b1f1c"
+  },
+  {
+    "workId": "c79ff5c8-5cca-4115-35ba-08df28a55220",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Johannes, Buch 6",
+    "directory": "werke/Origenes/Kommentar zu Johannes/Kommentar zu Johannes, Buch 6",
+    "contentRevision": "sha256:5e8731d0f3f58f2278e514d6e6571c6c07fefcb6c607a2acba26dcf85a713adc"
   },
   {
     "workId": "145496ad-9fdb-4250-02f6-08df3837a918",
@@ -8573,6 +9560,13 @@
     "title": "Fragmente",
     "directory": "werke/Papias von Hierapolis/Fragmente",
     "contentRevision": "sha256:ed69cf6e13354d02c0428129ffd2cd60d09182bb1c3c6563af9f05ebf0c19f87"
+  },
+  {
+    "workId": "e38549ff-9ac8-472c-362f-08df5254b530",
+    "authorName": "Papst Innozenz I.",
+    "title": "Brief an Akakios von Beröa über die Wiederaufnahme der Gemeinschaft",
+    "directory": "werke/Papst Innozenz I/Brief an Akakios von Beröa über die Wiederaufnahme der Gemeinschaft",
+    "contentRevision": "sha256:4ab44a5fb695a528a4bb8bb37f910f2132d300c8c6670223abeccecf7572b1f1"
   },
   {
     "workId": "2100370b-0465-4e4d-4b2e-08df38325ec5",
@@ -9121,11 +10115,25 @@
     "contentRevision": "sha256:e5f0b62585773f642ee2d71feef6428f41e2163b8d0948559414acd7cf79c3d7"
   },
   {
+    "workId": "3659ecd3-382f-4122-13d8-08df504f7662",
+    "authorName": "Pseudo-Athanasius",
+    "title": "Über Sabbat und Beschneidung",
+    "directory": "werke/Pseudo-Athanasius/Über Sabbat und Beschneidung",
+    "contentRevision": "sha256:75cbda3a7f72e97c2776932c3b2136a3f2e3a0f72a5d9fc493389ebf1937e68f"
+  },
+  {
     "workId": "a6bda03b-1d97-41c8-19a3-08df47d17bd6",
     "authorName": "Quadratus von Athen",
     "title": "Apologie (Fragment)",
     "directory": "werke/Quadratus von Athen/Apologie (Fragment)",
     "contentRevision": "sha256:74764241504747d6d78b0fd22fbcdab6363eebaf9e970b923e395f54ed1c8bf0"
+  },
+  {
+    "workId": "7f673bee-6deb-446e-e02f-08df52555739",
+    "authorName": "Rufinus von Aquila",
+    "title": "Apologie gegen Hieronymus, Buch 2",
+    "directory": "werke/Rufinus von Aquila/Apologie gegen Hieronymus/Apologie gegen Hieronymus, Buch 2",
+    "contentRevision": "sha256:76f4500db3c06fef67aaf85c69ebb54906da4f26f53f92ae3d8e0b422fed666d"
   },
   {
     "workId": "62cda066-f363-43cd-ec3d-08ddcd5c12c2",
@@ -9289,6 +10297,13 @@
     "contentRevision": "sha256:2f0b87b1c3e81da4cbcd81d06b9eb74663527917e771a218a5a7176b58c4dbae"
   },
   {
+    "workId": "4ed8feca-63ca-485d-13d9-08df504f7662",
+    "authorName": "Severian von Gabala",
+    "title": "Homilie über die Fußwaschung",
+    "directory": "werke/Severian von Gabala/Homilie über die Fußwaschung",
+    "contentRevision": "sha256:e3dafda7529e41243c2405d2cb4ed70db9cb5ad2cbacb10e6cc27ac592f699d9"
+  },
+  {
     "workId": "edf11abf-0513-455d-ef9f-08df374b6d26",
     "authorName": "Severian von Gabala",
     "title": "Predigt über die kananäische Frau und den Pharao",
@@ -9301,6 +10316,20 @@
     "title": "Predigt über „Gott sah alles, was er gemacht hatte“",
     "directory": "werke/Severian von Gabala/Predigt über „Gott sah alles, was er gemacht hatte“",
     "contentRevision": "sha256:a8baab1a50900048e5c5d67c137627e1abe625388e52c54943fc6c0828c64139"
+  },
+  {
+    "workId": "dfa76ed5-5bb0-4d3b-3633-08df5254b530",
+    "authorName": "Severian von Gabala",
+    "title": "Über die Sünderin und den Pharisäer",
+    "directory": "werke/Severian von Gabala/Über die Sünderin und den Pharisäer",
+    "contentRevision": "sha256:ad077584510421286d0afcdc0d7149bedc3bb5b914195eb9884cde63030a48d5"
+  },
+  {
+    "workId": "ec452cd7-9768-4615-6502-08df510a1882",
+    "authorName": "Severian von Gabala",
+    "title": "Über die Versuchung des Herrn",
+    "directory": "werke/Severian von Gabala/Über die Versuchung des Herrn",
+    "contentRevision": "sha256:8928dd5ce1f7cfc30bfe2b43487e0e4f12785e1179bd67c40d3107fbc7e2d447"
   },
   {
     "workId": "6f52f3c5-8e95-4ae2-6124-08df2a82baf6",
@@ -9821,6 +10850,13 @@
     "contentRevision": "sha256:95486679ca397bd13e7e5fa7a273ea09ef5d5fa65ffc3006f76fe4465a47e4e6"
   },
   {
+    "workId": "d4709210-b6bd-449e-13db-08df504f7662",
+    "authorName": "Unbekannt",
+    "title": "Akten des Maximilian von Theveste",
+    "directory": "werke/Unbekannt/Akten des Maximilian von Theveste",
+    "contentRevision": "sha256:b38e03f5e0190d142ab7afc00ddea3eb0f3fbb08cab671d406f8797be95d560f"
+  },
+  {
     "workId": "38f5d4f1-83ee-4250-0580-08df01ed0f99",
     "authorName": "Unbekannt",
     "title": "Brief von Aristeas",
@@ -9875,6 +10911,20 @@
     "title": "Gespräch des Archelaus",
     "directory": "werke/Unbekannt/Gespräch des Archelaus",
     "contentRevision": "sha256:cd9bf3f116dd1cd513e6a326e840047ce205d17c9b8cb2255e732eee7dbf1c57"
+  },
+  {
+    "workId": "37e01fc1-b73a-47aa-3635-08df5254b530",
+    "authorName": "Unbekannt",
+    "title": "Homilie zum Gelähmten, den man durch das Dach hinablässt",
+    "directory": "werke/Unbekannt/Homilie zum Gelähmten, den man durch das Dach hinablässt",
+    "contentRevision": "sha256:9b0ad737b5f3ad8752197c8632435d16c42c875a74d08daade499f19775688e3"
+  },
+  {
+    "workId": "7d484f6c-0329-40af-3634-08df5254b530",
+    "authorName": "Unbekannt",
+    "title": "Homilie über den Gelähmten am Teich",
+    "directory": "werke/Unbekannt/Homilie über den Gelähmten am Teich",
+    "contentRevision": "sha256:3b8ce75c109e514386facef7910fd9a7d46c649f9a916c99c82ec3a5637276ba"
   },
   {
     "workId": "eca4bde8-6ffb-4581-19a7-08df47d17bd6",
@@ -10010,11 +11060,11 @@
     "contentRevision": "sha256:b572c6c5241d7d2d6adca84f469a1c93a304d1c3ac8097ebf35093aa85041153"
   },
   {
-    "workId": "5f28cf67-34b6-4a3c-4559-08df132d7450",
+    "workId": "1b10a810-b053-4977-9bac-08df505d1c19",
     "authorName": "Unbekannt",
-    "title": "Über das Erhabene",
-    "directory": "werke/Unbekannt/Über das Erhabene",
-    "contentRevision": "sha256:573c8ba3df9560b095bb62f391be01825462d7641fe0c87f3addadfdbaf71c08"
+    "title": "Über den Tag des Herrn, Fassung A",
+    "directory": "werke/Unbekannt/Über den Tag des Herrn, Fassung A",
+    "contentRevision": "sha256:704d3f58d05ee6de7922273601baaa3c0ae98c0d68fdb544c9a44aafcac94cbd"
   },
   {
     "workId": "9f75808c-a3fe-4010-bcc8-08df20c6ce7a",

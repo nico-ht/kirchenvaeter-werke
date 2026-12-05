@@ -9,4 +9,8 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Werke
 
 - [Brief 60 - Schauspieler abgelehnt](Brief%2060%20-%20Schauspieler%20abgelehnt/) · 2 Kapitel
+- [Brief 62 – Freikauf der Gefangenen](Brief%2062%20%E2%80%93%20Freikauf%20der%20Gefangenen/) · 4 Kapitel
 - [Brief 67 - falsche Bischöfe](Brief%2067%20-%20falsche%20Bisch%C3%B6fe/) · 9 Kapitel
+- [Brief 76 – An die Bekenner in den Bergwerken](Brief%2076%20%E2%80%93%20An%20die%20Bekenner%20in%20den%20Bergwerken/) · 7 Kapitel
+- [Brief 80 – Über die Verfolgung unter Valerian](Brief%2080%20%E2%80%93%20%C3%9Cber%20die%20Verfolgung%20unter%20Valerian/) · 2 Kapitel
+- [Brief 81 – Letzter Brief an Klerus und Gemeinde](Brief%2081%20%E2%80%93%20Letzter%20Brief%20an%20Klerus%20und%20Gemeinde/) · 2 Kapitel

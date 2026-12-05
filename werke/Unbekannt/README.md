@@ -11,6 +11,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Akten des Maximilian von Theveste](Akten%20des%20Maximilian%20von%20Theveste/) · 3 Kapitel
 - [Brief von Aristeas](Brief%20von%20Aristeas/) · 11 Kapitel
 - [Das Martyrium der heiligen Märtyrerinnen Perpetua und Felicitas](Das%20Martyrium%20der%20heiligen%20M%C3%A4rtyrerinnen%20Perpetua%20und%20Felicitas/) · 7 Kapitel
 - [Das Martyrium des Pionius und seiner Gefährten](Das%20Martyrium%20des%20Pionius%20und%20seiner%20Gef%C3%A4hrten/) · 23 Kapitel
@@ -19,12 +20,14 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Gegen Novatian](Gegen%20Novatian/) · 18 Kapitel
 - [Gegen die Montanisten, an Avircius Marcellus (Fragmente)](Gegen%20die%20Montanisten%2C%20an%20Avircius%20Marcellus%20%28Fragmente%29/) · 4 Kapitel
 - [Gespräch des Archelaus](Gespr%C3%A4ch%20des%20Archelaus/) · 54 Kapitel
+- [Homilie zum Gelähmten, den man durch das Dach hinablässt](Homilie%20zum%20Gel%C3%A4hmten%2C%20den%20man%20durch%20das%20Dach%20hinabl%C3%A4sst/) · 1 Kapitel
+- [Homilie über den Gelähmten am Teich](Homilie%20%C3%BCber%20den%20Gel%C3%A4hmten%20am%20Teich/) · 1 Kapitel
 - [Oden Salomos](Oden%20Salomos/) · 40 Kapitel
 - [Phaidon Koukoules: Das Leben einer Byzantinerin](Phaidon%20Koukoules%20Das%20Leben%20einer%20Byzantinerin/) · 21 Kapitel
 - [Physiologus](Physiologus/) · 51 Kapitel
 - [Prozess und Martyrium Cyprians](Prozess%20und%20Martyrium%20Cyprians/) · 6 Kapitel
 - [Pseudo-Hippolyt: Predigt auf das heilige Pascha](Pseudo-Hippolyt%20Predigt%20auf%20das%20heilige%20Pascha/) · 63 Kapitel
 - [Streitgespräch gegen die Juden](Streitgespr%C3%A4ch%20gegen%20die%20Juden/) · 1 Kapitel
-- [Über das Erhabene](%C3%9Cber%20das%20Erhabene/) · 44 Kapitel
+- [Über den Tag des Herrn, Fassung A](%C3%9Cber%20den%20Tag%20des%20Herrn%2C%20Fassung%20A/) · 6 Kapitel
 - [Über die Herrlichkeit des Martyriums](%C3%9Cber%20die%20Herrlichkeit%20des%20Martyriums/) · 30 Kapitel
 - [Über die Osterberechnung](%C3%9Cber%20die%20Osterberechnung/) · 23 Kapitel

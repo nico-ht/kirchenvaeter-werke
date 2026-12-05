@@ -6,4 +6,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
+- [Apologie gegen Hieronymus](Apologie%20gegen%20Hieronymus/) · 1 Werk
 - [Kirchengeschichte](Kirchengeschichte/) · 11 Werke
