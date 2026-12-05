@@ -1,0 +1,16 @@
+# Auslegungen zu Hiob, Buch 30 – Kapitel 20: Der himmlische Lobpreis, den die Erwählten im Herzen hören, stärkt sie in den Mühen des zeitlichen Lebens
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegungen-zu-hiob-buch-30#kapitel-79a41f54-9443-4cef-d1c8-08df46eae4b9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Ordnung der Himmel wird dargelegt[^bible-04d6ba4d-48e9-468a-bdae-583a0108aa03], denn dem Geist der Erwählten wird unablässig eröffnet, worin der himmlische Lohn besteht, damit sie ohne Unterlass vorankommen, das Sichtbare durcheilen und sich nach dem Unsichtbaren ausstrecken[^bible-b5b92dfc-462d-4e7a-919e-e294a8114c3f]\. Denn alles Sichtbare, das die Verworfenen in diesem Leben festhält, treibt die Erwählten über das Sichtbare hinaus: Wenn sie das geschaffene Gute betrachten, entflammen sie für den, der es geschaffen hat\. Und sie lieben ihn umso inniger, je deutlicher sie erkennen, wie sehr er das Gute überragt, das er selbst geschaffen hat\. Das sagt ihnen die unsichtbare Zunge der Ergriffenheit, die in ihrem Innern lautlos erklingt\. Je vollständiger sie sich vom Lärm der Wünsche nach äußeren Dingen abwenden, desto mehr vernehmen sie von ihr in ihrem Innern\. Für sie also schläft der Einklang des Himmels nicht[^bible-04d6ba4d-48e9-468a-bdae-583a0108aa03]\. Denn ihr Geist lauscht mit dem Ohr der Liebe und erkennt, wie lieblich der himmlische Lobpreis ist\. In ihrem Innern hören sie nämlich, wonach sie sich sehnen, und ihr Verlangen nach Gott selbst ist es, das sie lehrt, welche himmlischen Güter ihnen als Lohn zuteilwerden\. Darum fällt es ihnen schwer, das gegenwärtige Leben zu ertragen, nicht nur wenn es sich gegen sie stellt, sondern auch wenn es ihnen entgegenkommt\. Denn alles, was sie sehen, ist ihnen eine Last, solange sie noch auf das warten müssen, was sie in ihrem Innern hören\. Alles, was ihnen jetzt gegeben ist, wiegt für sie schwer, weil es nicht das ist, wonach sie sich verzehren\. Doch ihr Geist, erschöpft von eben diesen Mühen des zeitlichen Lebens, wird unablässig zu jener himmlischen Freude emporgehoben, in der er wieder zu Kräften kommen soll\. Während der Einklang des Himmels[^bible-04d6ba4d-48e9-468a-bdae-583a0108aa03] im Ohr ihres Herzens hervorbricht, warten sie Tag für Tag auf die Gemeinschaft mit den Bürgern des Himmels\. Dieser Einklang des himmlischen Lobpreises war im Ohr dessen hervorgebrochen, der sagte: „Ich werde den Ort des wunderbaren Zeltes betreten und bis zum Haus Gottes gehen, unter Jubelrufen und Lobpreis: der Klang einer Stadt beim Festmahl[^bible-6fb1c3ad-7993-4a62-8fd1-67950fb30748]\.“ Er hatte also in seinem Innern die Jubelrufe und den Lobpreis und den Klang einer Stadt beim Festmahl[^bible-6fb1c3ad-7993-4a62-8fd1-67950fb30748] gehört\. Was anderes als der Einklang des Himmels[^bible-04d6ba4d-48e9-468a-bdae-583a0108aa03] hat ihn da aufgerüttelt?
+
+## Bibelverweise
+
+[^bible-04d6ba4d-48e9-468a-bdae-583a0108aa03]: Hi 38,37
+[^bible-6fb1c3ad-7993-4a62-8fd1-67950fb30748]: Ps 42,5
+[^bible-b5b92dfc-462d-4e7a-919e-e294a8114c3f]: 2Kor 4,18

@@ -1,0 +1,10 @@
+# Auslegungen zu Hiob, Buch 30 – Kapitel 5: Auch wenn Menschen Gottes Gnade zurückweisen, schenkt er ihnen weiter Reue und Einsicht und bekräftigt sein Wort
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegungen-zu-hiob-buch-30#kapitel-960fe1fc-7135-4c07-d1b9-08df46eae4b9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn aber die Versuchung, die von den Lastern ausgeht, selbst das erdrückt, was wir von Gott erkennen, wird Gott, während seine Stimme ertönt, gleichsam vom Ansturm der Wasser bedeckt\. Denn so viele unerlaubte Gedanken wir nach der Eingebung seiner Gnade im Herzen hegen, so viele Wasser schütten wir über ihn\. Und doch verlässt er uns auch dann nicht, wenn wir erdrückt sind\. Sogleich kehrt er in unser Inneres zurück, vertreibt den Nebel der Versuchungen, lässt den Regen der Reue niedergehen und die Sonne tiefer Einsicht wieder scheinen\. So zeigt er, wie sehr er uns liebt: Selbst wenn wir ihn zurückweisen, verlässt er uns nicht\. Wenigstens so soll das menschliche Gewissen lernen, sich zu schämen, Versuchungen Einlass zu gewähren\. Denn sein Erlöser hört nicht auf, es zu lieben, selbst wenn es umherirrt\. In uns erträgt er das selbst; durch seine Prediger erduldet er dasselbe täglich von den Ungläubigen\. Denn wenn in uns eine Versuchung aufkommt, weisen wir seine Gabe zurück\. Doch unsere Schwäche hält ihn keineswegs davon ab, uns weiterhin innerlich zu beschenken\. Seine Worte werden öffentlich zurückgewiesen, und doch hält ihn keine Bosheit der Ungläubigen davon ab, seine Gnade in Fülle auszuteilen\. Wenn nämlich verkehrte Menschen verachten, was ihnen gepredigt wird, fügt er noch Wunder hinzu, vor denen sie Ehrfurcht empfinden sollen\. Darum heißt es, nachdem die Stimme erklungen ist und die Wasser herangestürmt sind, treffend weiter:
