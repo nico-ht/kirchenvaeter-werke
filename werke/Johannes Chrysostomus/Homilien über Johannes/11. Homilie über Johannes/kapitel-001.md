@@ -1,0 +1,36 @@
+# 11\. Homilie über Johannes – Kapitel 1: Gottes Sohn wird Mensch, um uns zu Gottes Kindern zu machen, ohne seine göttliche Natur zu verändern
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/11-homilie-ueber-johannes#kapitel-d4444049-1538-4dca-0dee-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+
+
+„Und das Wort wurde Fleisch und wohnte unter uns[^bible-02ffdf95-0413-4ffe-b786-24bf843b29f2]\.“
+
+Bevor ich auf die Worte des Evangeliums eingehe, möchte ich euch alle um einen Gefallen bitten\. Schlagt mir die Bitte nicht ab, denn ich verlange nichts Schweres oder Belastendes\. Wenn ihr mir den Gefallen tut, nützt das nicht nur mir, dem ihr ihn erweist, sondern auch euch selbst, und euch vielleicht sogar weit mehr\. Was verlange ich also von euch? Jeder von euch soll sich den Abschnitt aus den Evangelien vornehmen, der am ersten Tag der Woche oder auch am Sabbat bei euch vorgelesen werden soll\. Noch vor diesem Tag soll er sich zu Hause hinsetzen, den Abschnitt ganz durchlesen, seinen Inhalt immer wieder sorgfältig bedenken und alles darin gründlich prüfen: Was ist klar, was ist dunkel, und was scheint für die Sache der Gegner zu sprechen, ohne es in Wirklichkeit zu tun? Kurz: Erst wenn ihr jeden einzelnen Punkt geprüft habt, geht hin und hört euch die Lesung an\. Denn ein solcher Eifer wird euch wie uns nicht wenig Gewinn bringen\.
+
+Wir werden nicht viel Mühe darauf verwenden müssen, den Sinn des Gesagten deutlich zu machen, denn ihr werdet mit der Bedeutung der Worte schon vertraut sein\. Und ihr werdet wacher und scharfsichtiger werden, nicht nur beim Hören und Lernen, sondern auch, wenn ihr andere unterweist\. Die meisten aber, die hierherkommen, müssen so, wie sie jetzt zuhören, alles auf einmal erfassen: die Worte selbst und das, was wir dazu sagen\. Selbst wenn wir ein ganzes Jahr so weitermachten, würden sie daraus keinen großen Gewinn ziehen\. Wie sollten sie auch, wenn sie für das Gesagte nur nebenbei Zeit haben, und das nur hier und für diese kurze Zeit?
+
+Wenn manche die Schuld auf ihre Geschäfte und Sorgen schieben und darauf, dass sie ständig mit öffentlichen und privaten Angelegenheiten beschäftigt sind, dann ist ihnen zunächst schon dies ernstlich vorzuwerfen: Sie sind von so vielen Geschäften umgeben und so unablässig an die Dinge dieses Lebens genagelt, dass sie nicht einmal ein wenig freie Zeit für das finden, was nötiger ist als alles andere\. Dass dies obendrein nichts als ein Vorwand und eine Ausrede ist, zeigen sie selbst: Sie treffen sich mit Freunden, lungern in den Theatern herum und tun sich zusammen, um Pferderennen anzusehen\. Dort verbringen sie oft ganze Tage, und doch beklagt sich dabei nie einer von ihnen darüber, wie sehr ihn seine Geschäfte in Anspruch nehmen\. Für Nichtigkeiten findet ihr also immer reichlich freie Zeit, ganz ohne Ausreden\. Wenn ihr euch aber um die Dinge Gottes kümmern sollt, erscheinen sie euch dann so völlig überflüssig und gering, dass ihr meint, ihnen nicht einmal ein wenig freie Zeit widmen zu müssen?
+
+Wie sollten Menschen, die so gesinnt sind, es verdienen, zu atmen oder diese Sonne zu sehen?
+
+Diese Faulenzer haben noch eine andere, überaus dumme Ausrede: Sie hätten die Bücher nicht\. Bei den Reichen wäre es lächerlich, auf diese Ausrede überhaupt einzugehen\. Doch weil ich annehme, dass viele von den Ärmeren sie ständig vorbringen, möchte ich sie gern fragen: Hat nicht jeder von ihnen das ganze Werkzeug für sein Handwerk vollständig beisammen, mag er noch so arm sein? Ist es da nicht seltsam, dass wir beim Handwerk nicht der Armut die Schuld geben, sondern alles tun, damit uns von keiner Seite etwas im Weg steht, uns aber über fehlende freie Zeit und unsere Armut beklagen, wo wir doch so viel gewinnen könnten?
+
+Und selbst wenn jemand so arm ist, braucht ihm nichts von dem unbekannt zu bleiben, was in den heiligen Schriften steht: Sie werden hier ja fortwährend vorgelesen\. Wenn euch das freilich unmöglich scheint, dann nicht ohne Grund: Viele kommen nicht mit brennendem Eifer, um auf das zu hören, was gesagt wird\. Sie kommen nur unseretwegen der Form halber und gehen gleich wieder nach Hause\. Und wenn einer bleibt, ist er nicht besser gesinnt als die, die schon gegangen sind; er ist ja nur dem Leib nach hier bei uns\. Doch damit wir euch nicht mit Vorwürfen überhäufen und die ganze Zeit damit verbringen, euch zu rügen, wollen wir zu den Worten des Evangeliums übergehen\. Denn es ist an der Zeit, dass wir uns für den Rest unserer Rede dem zuwenden, was uns vorliegt\. Rafft euch also auf, damit euch nichts von dem entgeht, was gesagt wird\.
+
+„Und das Wort wurde Fleisch[^bible-27f5e9a9-aeda-4f38-9b6c-5c7483a7947d]“, sagt er, „und wohnte unter uns[^bible-27f5e9a9-aeda-4f38-9b6c-5c7483a7947d]\.“
+
+Nachdem er erklärt hat, dass die, die ihn aufgenommen hatten[^bible-ee8431e7-d7f6-4a27-84d4-bb07ac78b7a4], „aus Gott geboren[^bible-6c680f25-be8d-4c2f-a659-6c1890783d64]“ und zu „Söhnen Gottes[^bible-ee8431e7-d7f6-4a27-84d4-bb07ac78b7a4]“ geworden waren, nennt er auch Ursache und Grund dieser unaussprechlichen Ehre\. Sie liegt darin, dass „das Wort Fleisch wurde[^bible-27f5e9a9-aeda-4f38-9b6c-5c7483a7947d]“, dass der Herr die Gestalt eines Knechtes annahm[^bible-ee274e52-488c-4ae0-8f45-c4260444801d]\. Denn Gottes eigener Sohn wurde Menschensohn, um die Söhne der Menschen zu Kindern Gottes[^bible-ee8431e7-d7f6-4a27-84d4-bb07ac78b7a4] zu machen\. Denn wenn sich das Hohe zum Niedrigen gesellt, büßt es nichts von seiner eigenen Ehre ein, hebt aber das Niedrige aus seiner tiefen Niedrigkeit empor\. Genauso war es beim Herrn\. Dass er sich so zu uns herabneigte, minderte seine eigene Natur in nichts\. Uns aber, die wir immer in Schande und Finsternis gesessen hatten, erhob er zu unaussprechlicher Herrlichkeit\. So tut etwa ein König, der sich aufmerksam und freundlich mit einem armen, unbedeutenden Mann unterhält, seiner eigenen Ehre keinen Abbruch\. Dem anderen aber verschafft er damit die Aufmerksamkeit aller und hohes Ansehen\. Wenn nun schon bei Menschen, denen ihre Würde von außen zukommt, der Umgang mit einem Geringeren dem Angeseheneren in nichts schadet, wie viel weniger kann er dann jenem einfachen und seligen Wesen schaden, dem nichts von außen hinzukommt, an dem nichts wachsen oder schwinden kann, sondern das alles Gute unverrückbar und auf ewig besitzt\. Wenn ihr also hört, dass „das Wort Fleisch wurde[^bible-27f5e9a9-aeda-4f38-9b6c-5c7483a7947d]“, dann lasst euch weder beunruhigen noch entmutigen\. Denn jenes Wesen hat sich nicht in Fleisch verwandelt \(das zu denken ist gottlos\), sondern nahm die Gestalt eines Knechtes an[^bible-ee274e52-488c-4ae0-8f45-c4260444801d] und blieb dabei, was es ist\.
+
+## Bibelverweise
+
+[^bible-02ffdf95-0413-4ffe-b786-24bf843b29f2]: Joh 1,14
+[^bible-27f5e9a9-aeda-4f38-9b6c-5c7483a7947d]: Joh 1,14
+[^bible-6c680f25-be8d-4c2f-a659-6c1890783d64]: Joh 1,13
+[^bible-ee274e52-488c-4ae0-8f45-c4260444801d]: Phil 2,7
+[^bible-ee8431e7-d7f6-4a27-84d4-bb07ac78b7a4]: Joh 1,12
