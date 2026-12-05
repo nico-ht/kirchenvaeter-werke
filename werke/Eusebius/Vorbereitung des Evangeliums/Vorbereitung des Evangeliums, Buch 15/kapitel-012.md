@@ -1,0 +1,12 @@
+# Vorbereitung des Evangeliums, Buch 15 – Kapitel 12: Platons Weltseele hält das All zusammen, während Aristoteles ihm keine einheitliche Lenkung zugesteht
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/vorbereitung-des-evangeliums-buch-15#kapitel-65577812-7339-402a-3268-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Weiter sagt Platon, die Seele durchdringe alles und ordne so das Ganze\. Eben diese Seele lenke jedes einzelne Ding, wie wohl auch die anderen einräumen würden\. Die Natur sei nichts anderes als Seele, und zwar offenkundig keine vernunftlose\. Daraus schließt Platon, dass alles der Vorsehung gemäß geschieht, wenn es denn auch der Natur gemäß geschieht\. In keinem dieser Punkte stimmt uns Aristoteles zu\. Für ihn ist die Natur nämlich keine Seele\. Was sich im Bereich der Erde abspielt, wird zwar von der Natur gelenkt\. Die Ursachen sind nämlich je nach Gegenstand verschieden: Für das, was eine Ursache hat, setzt er das Schicksal an, für das, was sich unterhalb des Mondes abspielt, die Natur und für die menschlichen Angelegenheiten Einsicht, Voraussicht und Seele\. Er bietet damit zwar elegante Einteilungen, übersieht aber das Notwendige\. Denn gäbe es nicht eine einzige beseelte Kraft, die das All durchdringt, alles miteinander verbindet und zusammenhält, könnte das All weder vernünftig noch gut gelenkt werden\.
+
+Es zeugt also von derselben Blindheit, wenn man hofft, eine Stadt könne je ohne Einheit gut bestehen, und wenn man meint, man könne dieses All in der Theorie in seiner ganzen Schönheit, wie es sich zeigt, bewahren, ohne es durch die Teilhabe an etwas Einem und Gleichartigem zu verbinden und zusammenzufügen\. Aristoteles sagt zwar, das, was die einzelnen Dinge lenkt, sei so beschaffen, dass es den Ursprung ihrer Bewegung bildet, doch er will darin keine Seele sehen\. Dabei zeigt Platon selbst, dass für alles, was sich bewegt, die Seele Ursprung und Quelle der Bewegung ist\. Nichts ohne Zweck zu tun, wäre die Aufgabe einer vernünftigen und einsichtigen Seele\. Eben dies schreibt Aristoteles der Natur zu, doch den Namen „Seele“ gesteht er ihr nicht zu, als ließen sich die Dinge an ihren Namen erfassen und nicht an ihren Kräften\.
