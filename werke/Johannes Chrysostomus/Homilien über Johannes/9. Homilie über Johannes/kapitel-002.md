@@ -1,0 +1,58 @@
+# 9\. Homilie über Johannes – Kapitel 2: Alle sind auf Gottes Gnade angewiesen, doch der Stolz missgönnt sie anderen und trennt von Gottes Güte
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/9-homilie-ueber-johannes#kapitel-e7baccf2-629b-4de7-0dea-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn was schadet es dir, du Dümmster aller Menschen, dass man sich um andere kümmert? Wie schmälert es den Segen, den du empfangen hast, wenn andere daran teilhaben? Doch die Bosheit ist tatsächlich blind und erkennt nicht so leicht, was sie erkennen sollte\. Die Aussicht, dass andere dieselbe Zuversicht teilen würden, traf sie daher so sehr, dass sie mit dem Schwert nach sich selbst stießen und sich von Gottes Güte ausschlossen\. Und das mit gutem Grund\. Denn er sagt: „Freund, ich tue dir kein Unrecht[^bible-f6e390ee-5f80-4e35-85c9-a8b6ab2ba75e]“\. „‚Auch diesen[^bible-cc5d965d-2085-4ed6-93e6-eeffabcc74f0]‘“ will ich ebenso viel geben wie dir[^bible-cc5d965d-2085-4ed6-93e6-eeffabcc74f0]\.“ Oder vielmehr: Diese Juden verdienen nicht einmal diese Worte\. Denn wenn der Mann im Gleichnis unzufrieden war, konnte er immerhin von der Mühe und Erschöpfung, der Hitze und dem Schweiß eines ganzen Tages[^bible-a734eba8-29a8-4c63-977a-314d54a60e34] sprechen\. Aber was hätten diese Männer vorzubringen?
+
+Nichts dergleichen, sondern nur Trägheit, Ausschweifung und zehntausend andere Übel, die ihnen alle Propheten immer wieder vorwarfen und mit denen sie sich ebenso wie die Heiden gegen Gott vergingen\. Paulus bringt das zum Ausdruck, wenn er sagt: „Denn es gibt keinen Unterschied zwischen dem Juden und dem Griechen[^bible-b03c25d4-f1fb-4f0d-8e80-a6d9309b3dce]“\. „Denn alle haben gesündigt, und ihnen fehlt die Herrlichkeit Gottes; sie werden ohne Gegenleistung durch seine Gnade gerechtfertigt[^bible-66b849f4-c444-40d4-8615-df51cdf7f0cd]\.“ Darauf geht er im ganzen Brief ein, zum Nutzen seiner Leser und mit großer Weisheit\. Doch schon weiter vorn weist er nach, dass sie eine noch härtere Strafe verdienen\. „Denn alle, die unter dem Gesetz gesündigt haben, werden durch das Gesetz gerichtet[^bible-ea1bab20-0761-4aeb-ae45-e4d9de4b648c]\.“ Das heißt: Sie werden strenger gerichtet, weil neben der Natur auch das Gesetz sie anklagt\.
+
+Doch nicht nur deshalb verdienen sie diese Strafe, sondern auch, weil sie daran schuld sind, dass Gott unter den Heiden gelästert wird[^bible-46c47323-5c5d-4443-b2ab-2c58b40db85e]: „Mein Name[^bible-6bc4957a-57c2-467c-a18c-443662d9be51]“, sagt er, „wird euretwegen unter den Heiden gelästert[^bible-6bc4957a-57c2-467c-a18c-443662d9be51]\.“
+
+Nun war es gerade das, was sie am meisten kränkte\. \(Denn die Sache erschien selbst denen unter den Beschnittenen unglaublich, die glaubten\. Darum warfen sie Petrus, als er aus Cäsarea zu ihnen hinaufkam, vor[^bible-98ce045f-9050-47e2-a82f-84c25e3e2d56], dass er „bei unbeschnittenen Männern eingekehrt war und mit ihnen gegessen hatte[^bible-b60f32a3-257a-4238-9f60-f88c4d8fd48e]“\. Selbst nachdem sie erfahren hatten, wie Gott es gefügt hatte, wunderten sie sich noch immer darüber, wie es sein konnte, dass „auch über die Heiden die Gabe des Heiligen Geistes ausgegossen worden war[^bible-7851386f-d3a8-475d-ba88-40c83f498639]“\. Ihre Verwunderung zeigte, dass sie mit etwas so Unglaublichem nie hätten rechnen können\.\) Er wusste also, dass sie gerade das am empfindlichsten traf\. Seht nun, wie er ihren Stolz zunichtegemacht und ihre aufgeblähte Anmaßung gedämpft hat\.
+
+Denn zunächst erörtert er die Lage der Heiden und zeigt, dass sie sich durch nichts entschuldigen konnten und keinerlei Hoffnung auf Rettung hatten\. Nachdem er ihnen ausdrücklich sowohl die Verfälschung ihrer Lehren als auch die Unreinheit ihres Lebens vorgeworfen hat, wendet er sich in seiner Beweisführung den Juden zu\. Er führt all die Worte des Propheten an, der sie als befleckte, hinterlistige und heuchlerische Menschen beschrieben und gesagt hatte, sie seien „ganz und gar untauglich geworden[^bible-0739a27b-e4b6-487d-b888-16b09f349cf7]“, es gebe unter ihnen „keinen[^bible-d1226898-c9b2-44a5-a3f6-3163ec724e1e]“, „der nach Gott sucht[^bible-d1226898-c9b2-44a5-a3f6-3163ec724e1e]“, sie seien „alle vom Weg abgekommen[^bible-0739a27b-e4b6-487d-b888-16b09f349cf7]“, und dergleichen mehr\. Dann fügt er hinzu: „Nun wissen wir: Was immer das Gesetz sagt, das sagt es denen, die unter dem Gesetz stehen, damit jeder Mund zum Schweigen gebracht wird und die ganze Welt vor Gott schuldig wird[^bible-2a8c63bb-853b-414a-a4f1-93b510af9062]\.“ „Denn alle haben gesündigt, und ihnen fehlt die Herrlichkeit Gottes[^bible-7bcbb491-3ba3-4dea-9532-50ea094c0d57]\.“
+
+Warum erhebst du dich also, o Jude? Warum bist du so hochmütig? Denn auch dein Mund ist zum Schweigen gebracht[^bible-2a8c63bb-853b-414a-a4f1-93b510af9062], auch dir ist der Freimut genommen, auch du bist mit der ganzen Welt schuldig geworden[^bible-2a8c63bb-853b-414a-a4f1-93b510af9062] und bist wie die anderen darauf angewiesen, dass dir die Rechtfertigung geschenkt wird[^bible-f7601420-265d-4be4-8622-28cd86b0a3d8]\. Selbst wenn du untadelig geblieben wärst und vor Gott großen Freimut gehabt hättest, hättest du doch diejenigen nicht beneiden dürfen, die durch seine Güte Erbarmen und Rettung erfahren sollten\. Es ist der Gipfel der Bosheit, sich über den Segen anderer zu grämen, erst recht, wenn er ihnen zuteilwird, ohne dass du dabei etwas verlierst\. Wäre die Rettung der anderen tatsächlich zu deinem Nachteil gewesen, hätte dein Kummer vielleicht einen vernünftigen Grund gehabt\. Doch wer wahre Weisheit gelernt hat, hätte selbst dann keinen Grund gesehen, sich zu grämen\. Wenn aber dein Lohn durch die Strafe eines anderen nicht größer und durch sein Wohlergehen nicht kleiner wird, warum beklagst du dann dein Los, nur weil ihm die Rettung geschenkt wird? Wie gesagt, selbst wenn du zu denen gehörtest, die sich bewährt haben, dürfte es dich nicht schmerzen, dass den Heiden durch Gnade Rettung zuteilwird[^bible-5cd8a495-36b4-4619-8668-e7bd9eb7ac52]\. Wenn du aber, der du vor deinem Herrn derselben Vergehen schuldig bist wie sie und selbst Unrecht getan hast, dich über das Wohlergehen der anderen ärgerst und so hoch von dir denkst, als stünde es dir allein zu, an der Gnade teilzuhaben, dann machst du dich nicht nur des Neides und der Anmaßung schuldig, sondern auch äußerster Dummheit und hast womöglich mit sämtlichen Qualen der schlimmsten Art zu rechnen\. Denn du hast die Wurzel allen Übels, den Stolz[^bible-f57e0d3f-4d14-4e29-8fdf-3ba669a23b84], in dir selbst gepflanzt\.
+
+Darum hat ein Weiser gesagt: „Stolz ist der Anfang der Sünde[^bible-72a9a934-9098-4a01-9046-19c9471c8012]\.“ Das heißt: Er ist ihre Wurzel, ihre Quelle, ihre Mutter\. Durch ihn wurde der zuerst erschaffene Mensch aus jener glückseligen Wohnstatt vertrieben[^bible-8f1cd17b-58f7-4e90-8a88-6dac410cb58b]; durch ihn war auch der Teufel, der ihn getäuscht hatte[^bible-dec993f4-8b0b-40e9-88e9-158962a1982d], von der Höhe seiner Würde herabgestürzt\. Von dort gestürzt und im Wissen, dass diese Sünde ihrer Natur nach genügt, um einen selbst aus dem Himmel zu stürzen, schlug der Verfluchte eben diesen Weg ein, als er Adam aus so hoher Ehrenstellung zu Fall bringen wollte\. Denn er blähte ihn mit dem Versprechen auf, er werde sein wie ein Gott[^bible-81757398-1ef0-4e91-9b0f-f38f1ecc0d9a]\. So brachte er ihn zu Fall und stieß ihn bis in die tiefsten Abgründe der Hölle hinab\. Denn nichts trennt die Menschen so sehr von Gottes Güte und liefert sie dem Feuer des Abgrunds aus wie die Tyrannei des Stolzes\. Denn wenn der Stolz in uns ist, wird unser ganzes Leben unrein, selbst wenn wir maßvoll und keusch leben, fasten, beten, Almosen geben oder sonst etwas dergleichen tun\.
+
+Denn „jeder[^bible-4825defe-0631-4a49-b4b5-4ede54b4cda2]“, sagt der Weise, „der ein hochmütiges Herz hat, ist dem Herrn ein Gräuel[^bible-4825defe-0631-4a49-b4b5-4ede54b4cda2]\.“ Lasst uns also diesem Aufschwellen der Seele Einhalt gebieten und diesen Klumpen Stolz mit der Wurzel herausreißen, wenn uns denn daran liegt, rein zu sein und der Strafe zu entgehen, die für den Teufel bestimmt ist[^bible-1eb30503-4ade-4310-8265-33b05d29581b]\. Hört, wie Paulus sagt, dass die Stolzen derselben Strafe verfallen müssen wie jener Böse: „Kein Neuling, damit er nicht, vom Stolz aufgebläht, dem Gericht und der Schlinge des Teufels anheimfällt[^bible-a19f631f-6c7d-4cc4-a387-e836e1315615]\.“ Was bedeutet „das Gericht[^bible-63fbdc1a-7457-42f5-bb54-46547d631f4e]“? Er meint, dass ihn dieselbe „Verdammnis[^bible-63fbdc1a-7457-42f5-bb54-46547d631f4e]“, dieselbe Strafe trifft\. Wie also kann man nach seinen Worten diesem schrecklichen Los entgehen?
+
+Das gelingt, wenn man über die eigene Natur nachdenkt, über die Zahl der eigenen Sünden, das Ausmaß der Qualen an jenem Ort und die Vergänglichkeit dessen, was in dieser Welt zu glänzen scheint: Es unterscheidet sich in nichts vom Gras und welkt noch schneller als die Blumen im Frühling[^bible-d5b79e7a-cf43-43f9-a618-82ae8ecc9813]\. Wenn wir solche Gedanken immer wieder in uns wachrufen und an jene denken, die ein besonders aufrechtes Leben geführt haben, dann mag der Teufel es auf zehntausend Arten versuchen: Er wird uns nicht vor Stolz aufblähen und nicht einmal ins Stolpern bringen können\. Möge Gott, der Gott der Demütigen[^bible-9e81458a-ce2c-4b17-b5a6-1aae563c7413], der gute und barmherzige Gott, dir wie mir ein gebrochenes und gedemütigtes Herz[^bible-a05b6599-1cd9-4e4a-bd3d-35693731d429] schenken\. Dann wird es uns leichtfallen, auch alles Übrige recht zu ordnen, zur Ehre unseres Herrn Jesus Christus\. Durch ihn und mit ihm sei dem Vater und dem Heiligen Geist Ehre in alle Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-0739a27b-e4b6-487d-b888-16b09f349cf7]: Röm 3,12
+[^bible-1eb30503-4ade-4310-8265-33b05d29581b]: Mt 25,41
+[^bible-2a8c63bb-853b-414a-a4f1-93b510af9062]: Röm 3,19
+[^bible-46c47323-5c5d-4443-b2ab-2c58b40db85e]: Röm 2,24
+[^bible-4825defe-0631-4a49-b4b5-4ede54b4cda2]: Spr 16,5
+[^bible-5cd8a495-36b4-4619-8668-e7bd9eb7ac52]: Eph 2,8
+[^bible-63fbdc1a-7457-42f5-bb54-46547d631f4e]: 1Tim 3,6
+[^bible-66b849f4-c444-40d4-8615-df51cdf7f0cd]: Röm 3,23–Röm 3,24
+[^bible-6bc4957a-57c2-467c-a18c-443662d9be51]: Jes 52,5
+[^bible-72a9a934-9098-4a01-9046-19c9471c8012]: Sir 10,13
+[^bible-7851386f-d3a8-475d-ba88-40c83f498639]: Apg 10,45
+[^bible-7bcbb491-3ba3-4dea-9532-50ea094c0d57]: Röm 3,23
+[^bible-81757398-1ef0-4e91-9b0f-f38f1ecc0d9a]: Gen 3,5
+[^bible-8f1cd17b-58f7-4e90-8a88-6dac410cb58b]: Gen 3,23–Gen 3,24
+[^bible-98ce045f-9050-47e2-a82f-84c25e3e2d56]: Apg 11,2
+[^bible-9e81458a-ce2c-4b17-b5a6-1aae563c7413]: Jdt 9,11
+[^bible-a05b6599-1cd9-4e4a-bd3d-35693731d429]: Ps 50,19
+[^bible-a19f631f-6c7d-4cc4-a387-e836e1315615]: 1Tim 3,6–1Tim 3,7
+[^bible-a734eba8-29a8-4c63-977a-314d54a60e34]: Mt 20,12
+[^bible-b03c25d4-f1fb-4f0d-8e80-a6d9309b3dce]: Röm 10,12
+[^bible-b60f32a3-257a-4238-9f60-f88c4d8fd48e]: Apg 11,3
+[^bible-cc5d965d-2085-4ed6-93e6-eeffabcc74f0]: Mt 20,14
+[^bible-d1226898-c9b2-44a5-a3f6-3163ec724e1e]: Röm 3,11
+[^bible-d5b79e7a-cf43-43f9-a618-82ae8ecc9813]: Jes 40,6–Jes 40,8
+[^bible-dec993f4-8b0b-40e9-88e9-158962a1982d]: Gen 3,13
+[^bible-ea1bab20-0761-4aeb-ae45-e4d9de4b648c]: Röm 2,12
+[^bible-f57e0d3f-4d14-4e29-8fdf-3ba669a23b84]: Sir 10,13
+[^bible-f6e390ee-5f80-4e35-85c9-a8b6ab2ba75e]: Mt 20,13
+[^bible-f7601420-265d-4be4-8622-28cd86b0a3d8]: Röm 3,24
