@@ -1,0 +1,24 @@
+# Kommentar zu Johannes, Buch 2 – Kapitel 2: Das Wort ist Gott, weil es an der Gottheit dessen teilhat, der von sich aus Gott ist
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-2#kapitel-56ea50ed-7806-4c0e-3342-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Um den Sinn von „Und das Wort war bei Gott[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]“ zu erschließen, haben wir also prophetische Aussagen darüber angeführt, wie das Wort zu Hosea kam, zu Jesaja und zu Jeremia\. Dabei haben wir auf den keineswegs belanglosen Unterschied zwischen „erging“ und „kam“ einerseits und „war“ andererseits geachtet\. Dazu ist noch zu sagen: Wenn das Wort zu den Propheten kommt, erleuchtet es sie mit dem Licht der Erkenntnis\. So sehen sie im Voraus, was sie vor seinem Kommen nicht erkannten\. Bei Gott dagegen ist es „Gott“, weil es bei ihm ist\. Vielleicht hat Johannes eine solche Ordnung im Wort erkannt und deshalb „Gott war das Wort“ nicht vor „Das Wort war bei Gott“ gestellt\. Was die Aussagen selbst betrifft, hätte die umgekehrte Reihenfolge ihren Zusammenhang nicht beeinträchtigt, sofern es nur darum geht, die Tragweite jeder einzelnen für sich zu erfassen\. Die erste Aussage lautet nämlich „Im Anfang war das Wort[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]“, die zweite „Das Wort war bei Gott“, und darauf folgt: „Und Gott war das Wort[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]\.“
+
+Doch vielleicht zeigt sich gerade darin eine bestimmte Ordnung, dass „Im Anfang war das Wort[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]“ an erster Stelle steht, darauf „Und das Wort war bei Gott[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]“ folgt und an dritter Stelle „Und Gott war das Wort[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]“ steht\. Deshalb heißt es zuerst „Und das Wort war bei Gott[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]“ und dann „Und Gott war das Wort[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]“: So lässt sich verstehen, dass das Wort dadurch Gott wird, dass es „bei Gott“ ist\. Johannes geht mit den Artikeln sehr sorgfältig um: Er setzt sie an manchen Stellen und lässt sie an anderen weg, nicht etwa, weil er die Feinheiten des Griechischen nicht kennt\. Zu „Wort“ setzt er den Artikel „das“; bei der Bezeichnung „Gott“ setzt er den Artikel bald, bald lässt er ihn weg\. Er setzt ihn nämlich, wenn „Gott“ die unentstandene Ursache von allem bezeichnet, und lässt ihn weg, wenn das Wort „Gott“ genannt wird\. Und wie sich an diesen Stellen „der Gott“ und „Gott“ unterscheiden, so unterscheiden sich vielleicht auch „das Wort“ und „Wort“\.
+
+Denn wie Gott, der über allem steht[^bible-b7cf89ed-4903-433c-815b-0e71c27cef35], „der Gott“ ist und nicht einfach „Gott“, so ist „das Wort“ die Quelle des Wortes in jedem vernunftbegabten Wesen\. Das Wort im einzelnen Wesen dagegen könnte man nicht im selben eigentlichen Sinn wie das erste „das Wort“ nennen\. Von hier aus lässt sich auch klären, was viele beunruhigt, die Gott lieben wollen\. Sie scheuen sich, zwei Götter zu verkünden, und geraten gerade dadurch in falsche und gottlose Lehren\. Entweder bestreiten sie, dass der Sohn eine vom Vater verschiedene Eigenart hat, bekennen aber den als Gott, den sie nur dem Namen nach „Sohn“ nennen; oder sie leugnen die Gottheit des Sohnes, nehmen aber an, dass der Sohn eine eigene, vom Vater abgegrenzte Eigenart und ein eigenes, von ihm abgegrenztes Wesen hat\.
+
+Ihnen muss man nämlich sagen: Gott ist von sich aus Gott\. Deshalb sagt auch der Retter in seinem Gebet zum Vater: „Damit sie erkennen[^bible-a7ac59c9-911e-42de-900f-9a07a4aceadb] …“ Wer aber durch dessen Gottheit zu Gott gemacht wird, wäre genauer nicht „der Gott“, sondern „Gott“ zu nennen\. Gewiss gebührt „dem Erstgeborenen der ganzen Schöpfung[^bible-e534c991-99d8-45f9-8e6e-2c06eb3a4152]“ mehr Ehre als einem solchen: Weil er bei Gott ist[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b], hat er als Erster von der Gottheit in sich aufgenommen\. Den übrigen Göttern neben ihm \(deren Gott Gott ist, wie es heißt: „Der Gott der Götter, der Herr, sprach und rief die Erde[^bible-82db727e-6052-411a-9a44-37f53a0c17b1]“\) hat er dazu verholfen, Götter zu werden: Er hat aus Gott geschöpft, damit sie zu Göttern werden, und teilt auch ihnen in seiner Güte reichlich davon mit\.
+
+## Bibelverweise
+
+[^bible-82db727e-6052-411a-9a44-37f53a0c17b1]: Ps 49,1
+[^bible-98e3b1ef-55a5-4b5c-8231-82a4c068b65b]: Joh 1,1
+[^bible-a7ac59c9-911e-42de-900f-9a07a4aceadb]: Joh 17,3
+[^bible-b7cf89ed-4903-433c-815b-0e71c27cef35]: Röm 9,5
+[^bible-e534c991-99d8-45f9-8e6e-2c06eb3a4152]: Kol 1,15
