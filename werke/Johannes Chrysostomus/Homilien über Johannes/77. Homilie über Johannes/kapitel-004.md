@@ -1,0 +1,24 @@
+# 77\. Homilie über Johannes – Kapitel 4: Wer seinen Reichtum mit den Armen teilt, hilft ihrer Not ab und tilgt die eigenen Sünden
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/77-homilie-ueber-johannes#kapitel-2f758196-a172-435d-0eeb-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Suchen wir also hier nicht ständig nach Sicherheit, damit wir dort in Sicherheit leben können\. Nehmen wir vielmehr um der Tugend willen die Mühen auf uns, verzichten wir auf alles Überflüssige, streben wir nur nach dem, was wir brauchen, und geben wir unser ganzes Vermögen für die Bedürftigen aus\. Was können wir denn zu unserer Entschuldigung vorbringen, wenn Gott uns den Himmel verspricht und wir ihm nicht einmal Brot geben wollen[^bible-90ec864d-3f56-4445-985d-e6d7d24979d7]? Für dich lässt er doch die Sonne aufgehen[^bible-103b527e-62b9-4719-baa9-02a40b6f163d] und stellt die ganze Schöpfung in deinen Dienst\. Und du gibst ihm nicht einmal ein Kleidungsstück und nimmst ihn nicht unter deinem Dach auf[^bible-3d02a063-c28e-4850-a86d-759fe8429496]? Aber warum rede ich von Sonne und Mond? Er hat dir seinen Leib dargeboten, er hat dir sein kostbares Blut[^bible-c75be5f8-78fb-43b2-a0e1-287db2099d3f] gegeben\. Und du gibst ihm nicht einmal aus deinem Becher zu trinken[^bible-90ec864d-3f56-4445-985d-e6d7d24979d7]? Aber du hast es einmal getan? Das ist keine Barmherzigkeit\. Solange du nicht hilfst, obwohl du die Mittel dazu hast, hast du deine Pflicht noch nicht ganz erfüllt\. So hatten auch die Jungfrauen mit den Lampen Öl, aber nicht viel[^bible-d2094686-2f98-4f07-816f-33a1f8fa82bb]\.
+
+Selbst wenn du aus deinem eigenen Besitz geben würdest, solltest du nicht so geizig sein\. Nun aber gibst du, was deinem Herrn gehört\. Warum rechnest du da bei jeder Kleinigkeit so genau? Wollt ihr, dass ich euch sage, woher diese Unmenschlichkeit kommt? Wer aus Habgier Reichtum anhäuft, gibt nur zögernd Almosen\. Denn wer gelernt hat, auf diese Weise zu Geld zu kommen, weiß nicht, wie man es ausgibt\. Wie soll sich einer, der auf Raub aus ist, an das Gegenteil gewöhnen? Wie soll einer, der anderen etwas wegnimmt, einem anderen etwas von seinem eigenen Besitz abgeben können? Ein Hund, der daran gewöhnt ist, Fleisch zu fressen, kann die Herde nicht hüten\. Darum töten die Hirten solche Hunde\. Damit uns nicht dasselbe Schicksal trifft, verzichten wir auf solche Gelage\. Denn auch diese Leute nähren sich von Fleisch, wenn sie andere durch Hunger zu Tode bringen\. Seht ihr denn nicht, wie Gott uns alles zum gemeinsamen Gebrauch überlassen hat?
+
+Wenn Gott zugelassen hat, dass Menschen mitten im Reichtum arm sind, dann zum Trost der Reichen, damit sie ihre Sünden ablegen können, indem sie den Armen Barmherzigkeit erweisen\. Doch selbst darin warst du grausam und unmenschlich\. Daran sieht man: Hättest du in größeren Dingen dieselbe Macht erhalten, so hättest du zehntausend Morde begangen und den Menschen das Licht und sogar das Leben selbst verwehrt\. Damit es nicht so weit kommt, hat der Zwang der Umstände der Unersättlichkeit in solchen Dingen Grenzen gesetzt\.
+
+Wenn es dich schon schmerzt, davon zu hören, wie viel mehr schmerzt es mich, wenn ich es mit eigenen Augen sehe\! Wie lange wirst du reich sein und der andere arm? Bis zum Abend, aber nicht länger\. Denn das Leben ist so kurz, alles ist seinem Ende so nah und alles steht jetzt schon so dicht vor der Tür, dass das Ganze nur als eine kurze Stunde gelten kann\. Wozu brauchst du Vorratshäuser, die aus allen Nähten platzen, und eine Menge Diener und Hausverwalter? Warum hast du nicht zehntausend Menschen, die verkünden, dass du Almosen gibst? Das Vorratshaus bleibt stumm und wird dir doch viele Räuber ins Haus bringen\. Die Vorratshäuser der Armen aber werden zu Gott selbst hinaufsteigen, dir das jetzige Leben versüßen und alle deine Sünden tilgen\. Von Gott wirst du Ruhm erlangen und von den Menschen Ehre\. Warum gönnst du dir dann all das Gute nicht? Denn wenn du den Armen Gutes tust, tust du ihnen damit nicht so viel Gutes wie dir selbst\. Du wirst ihre jetzige Lage zum Besseren wenden; für dich selbst aber erwirbst du schon jetzt den Ruhm und die Zuversicht, die dir einst zuteilwerden\. Das mögen wir alle erlangen durch die Gnade und Menschenliebe unseres Herrn Jesus Christus\. Ihm sei mit dem Vater und dem Heiligen Geist die Ehre und die Macht in Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-103b527e-62b9-4719-baa9-02a40b6f163d]: Mt 5,45
+[^bible-3d02a063-c28e-4850-a86d-759fe8429496]: Mt 25,43
+[^bible-90ec864d-3f56-4445-985d-e6d7d24979d7]: Mt 25,42
+[^bible-c75be5f8-78fb-43b2-a0e1-287db2099d3f]: 1Petr 1,19
+[^bible-d2094686-2f98-4f07-816f-33a1f8fa82bb]: Mt 25,1–Mt 25,8
