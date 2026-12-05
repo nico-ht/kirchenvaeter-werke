@@ -1,0 +1,47 @@
+# 23\. Homilie über Johannes – Kapitel 3: Jesu Sieg über den Tod erweist seine Gottheit, der Geist erinnert die Jünger an seine Worte
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/23-homilie-ueber-johannes#kapitel-1f529884-8636-4a31-0e13-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Warum klärte er das also nicht mit den Worten: „Ich spreche nicht von jenem Tempel, sondern von meinem Fleisch[^bible-3ef88ce2-77bf-4cd9-ba92-b9a0f3d3c37f]“? Warum erklärt der Evangelist den Ausspruch erst später, als er das Evangelium schreibt, während Jesus damals schweigt? Warum schwieg er? Weil sie sein Wort nicht angenommen hätten\. Denn wenn nicht einmal die Jünger den Ausspruch verstehen konnten, dann erst recht nicht die Menge\. „Als[^bible-842be316-11a7-4c28-b0f9-7624c3c9aecb]“, sagt der Evangelist, „er von den Toten auferstanden war, da erinnerten sie sich und glaubten der Schrift und seinem Wort[^bible-842be316-11a7-4c28-b0f9-7624c3c9aecb]\.“ Zweierlei stand ihnen zunächst im Weg: zum einen die Tatsache der Auferstehung, zum anderen die gewichtigere Frage, ob er als Gott darin wohnte\. Von beidem sprach er in verhüllter Form, als er sagte: „Reißt diesen Tempel nieder, und ich werde ihn in drei Tagen wieder aufrichten[^bible-72559b2e-51d9-4c9f-a88a-9a41f14f159c]\.“ Dass dies kein geringer Beweis für seine Gottheit ist, erklärt der heilige Paulus, wenn er schreibt: „Als Sohn Gottes mit Macht ausgewiesen, gemäß dem Geist der Heiligkeit, durch die Auferstehung von den Toten[^bible-9c4dcc05-971e-4d27-8ab1-3d0be4d60ab3]\.“
+
+Warum aber gibt er dort, hier und überall gerade dies als Zeichen? Einmal sagt er: „Wenn ihr den Menschensohn erhöht habt, dann werdet ihr erkennen, dass ich bin[^bible-bd595685-c25e-45e3-b904-7b927e8f2548]“; ein anderes Mal: „Euch wird kein Zeichen gegeben werden außer dem Zeichen des Propheten Jona[^bible-04953e2a-3b02-4a53-b663-bec7f7c492cb]“; und hier wiederum: „In drei Tagen werde ich ihn wieder aufrichten[^bible-72559b2e-51d9-4c9f-a88a-9a41f14f159c]\.“ Weil vor allem eines zeigte, dass er nicht bloß ein Mensch war: Er konnte ein Denkmal seines Sieges über den Tod errichten, dessen lange währende Tyrannei so rasch brechen und diesen schweren Krieg beenden\. Darum sagt er: „Dann werdet ihr erkennen[^bible-bd595685-c25e-45e3-b904-7b927e8f2548]\.“ „Dann[^bible-bd595685-c25e-45e3-b904-7b927e8f2548]\.“ Wann? „Wenn ich nach meiner Auferstehung die \(ganze\) Welt zu mir ziehe[^bible-e8848f28-9635-4b38-82d0-792fc22681e2], dann werdet ihr erkennen[^bible-bd595685-c25e-45e3-b904-7b927e8f2548], dass ich dies als Gott und als wahrer Sohn Gottes getan und damit die Schmähung gerächt habe, die man meinem Vater zugefügt hatte\.“
+
+Warum versprach er ihnen also, ihnen ein Zeichen zu geben[^bible-42940ea1-1ba7-4067-8616-946fb38cdc37], statt zu sagen: „Wozu braucht es ‚Zeichen‘, um bösen Taten Einhalt zu gebieten?“ Weil er sie damit nur noch mehr aufgebracht hätte\. So aber versetzte er sie in Staunen\. Dennoch antworteten sie ihm darauf nicht\. Was er sagte, erschien ihnen so unglaublich, dass sie ihn nicht einmal danach fragten, sondern es als unmöglich abtaten\. Wären sie aber klug gewesen, so wären sie, auch wenn ihnen seine Worte zunächst unglaublich erschienen, doch zu ihm gekommen, als er seine vielen Wunder tat\. Dann hätten sie ihn danach gefragt und ihn inständig gebeten, ihnen zu erklären, was sie daran nicht verstanden\. Doch weil sie dumm waren, schenkten sie dem einen Teil seiner Worte überhaupt keine Beachtung; den anderen hörten sie mit böser Gesinnung an\. Darum sprach Christus in Rätseln zu ihnen\.
+
+Es bleibt die Frage: „Wie kam es, dass die Jünger nicht wussten, dass er von den Toten auferstehen musste[^bible-ee4b677a-4d39-4ec8-b5c1-c8e704031b84]?“ Ihnen war die Gabe des Geistes noch nicht gewährt worden\. Darum hörten sie ihn zwar immer wieder über die Auferstehung sprechen, doch sie verstanden seine Worte nicht, sondern fragten sich, was das zu bedeuten habe[^bible-ad863845-a387-4ba8-9914-ef3f8a6f484c]\. Denn die Behauptung, jemand könne sich selbst auferwecken und werde sich auf solche Weise auch auferwecken[^bible-68dcfd85-411c-4c5b-b369-3aa622916911], war höchst befremdlich und paradox\. Darum wurde Petrus zurechtgewiesen[^bible-c0008302-3c3c-485d-8587-3d89c4d40fb7], als er, ohne etwas von der Auferstehung zu wissen, sagte: „Das bleibe dir erspart[^bible-81ce000c-7279-44ed-95b8-3f19e54271cf]\!“ Christus offenbarte es ihnen vor dem Ereignis nicht in aller Klarheit, damit sie nicht gleich zu Beginn Anstoß daran nahmen\. Denn die Sache war höchst unwahrscheinlich, und sie hatten noch nicht klar erkannt, wer er war; so hätten sie seinen Worten misstraut\.
+
+Denn niemand konnte umhin zu glauben, was die Tatsachen laut verkündeten\. Wäre es ihnen dagegen nur mit Worten gesagt worden, hätten manche es wohl nicht geglaubt\. Darum ließ er den Sinn seiner Worte zunächst verborgen\. Als er ihnen aber durch das, was sie selbst erlebten, die Wahrheit seiner Worte bestätigt hatte, erschloss er ihnen deren Sinn und verlieh ihnen solche Gaben des Geistes, dass sie alles auf einmal empfingen\. „Er[^bible-e2fac9ff-9000-4961-9521-5616c105340c]“, sagt Jesus, „wird euch an alles erinnern[^bible-e2fac9ff-9000-4961-9521-5616c105340c]\.“ Denn sie, die in einer einzigen Nacht alle Achtung vor ihm fahren ließen, vor ihm flohen[^bible-f538ee49-afa5-486b-a8b6-1c005c1a91fd] und leugneten, ihn überhaupt zu kennen[^bible-8e138cc8-51eb-4488-9d65-d8ae974946ad], hätten sich wohl kaum daran erinnert, was er die ganze Zeit über getan und gesagt hatte, wenn ihnen nicht so viel Gnade des Geistes zuteilgeworden wäre\.
+
+„Aber“, wendet jemand ein, „wenn sie es doch vom Geist hören sollten, warum mussten sie dann Christus begleiten, wenn sie seine Worte ohnehin nicht im Gedächtnis behalten würden?“ Denn der Geist belehrte sie nicht, sondern rief ihnen ins Gedächtnis, was Christus zuvor gesagt hatte[^bible-0396d927-896e-4c29-ba4a-d31929989e34]\. Und es trägt nicht wenig zur Ehre Christi bei, dass sie an die Worte erinnert wurden, die er zu ihnen gesprochen hatte[^bible-0396d927-896e-4c29-ba4a-d31929989e34]\. Dass ihnen die Gnade des Geistes anfangs in solcher Fülle zuteilwurde, verdankten sie Gottes Gabe; dass sie die Gabe danach bewahrten, verdankten sie aber ihrer eigenen Tugend\. Denn sie zeichneten sich durch ein leuchtendes Leben, viel Weisheit und große Mühen aus\. Sie verachteten das gegenwärtige Leben, maßen den irdischen Dingen keinen Wert bei und standen über all dem\. Wie ein Adler auf leichten Schwingen stiegen sie durch ihre Werke hoch empor, bis in den Himmel selbst\. Diesen Werken verdankten sie es, dass sie die unaussprechliche Gnade des Geistes besaßen\.
+
+Ahmen wir sie also nach und löschen wir unsere Lampen nicht[^bible-2bfa42ad-d942-4fec-8d51-096873a32581], sondern halten wir sie durch Almosen am Leuchten, denn so bleibt das Licht dieses Feuers erhalten\. Sammeln wir das Öl in unseren Gefäßen[^bible-13216be4-63c3-49ef-8b07-effd919c8bb3], solange wir noch hier sind\. Denn wenn wir erst an jenen anderen Ort gelangt sind, können wir es nicht mehr kaufen[^bible-a6a2e0fb-c702-42ba-b60e-815c0ce26369]\. Und wir können es nur aus der Hand der Armen bekommen\. Sammeln wir es also bei ihnen in reicher Fülle, wenn wir denn mit dem Bräutigam eintreten[^bible-369be8cc-be00-4a48-99ff-0b572e501afc] wollen\. Tun wir das aber nicht, müssen wir draußen vor dem Hochzeitssaal bleiben[^bible-65eeb69c-9aec-430c-ab29-37572a76cd59]\. Denn es ist unmöglich, es ist unmöglich, ohne Almosen durch die Pforten des Reiches einzutreten, selbst wenn wir zehntausend andere gute Taten vollbringen\. Geben wir also reichlich Almosen, damit wir jene unaussprechlichen Segnungen genießen\. Mögen wir alle dieser Segnungen teilhaftig werden durch die Gnade und liebevolle Güte unseres Herrn Jesus Christus\. Dem Vater und dem Heiligen Geist sei mit ihm Ehre in alle Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-0396d927-896e-4c29-ba4a-d31929989e34]: Joh 14,26
+[^bible-04953e2a-3b02-4a53-b663-bec7f7c492cb]: Mt 12,39
+[^bible-13216be4-63c3-49ef-8b07-effd919c8bb3]: Mt 25,4
+[^bible-2bfa42ad-d942-4fec-8d51-096873a32581]: Mt 25,8
+[^bible-369be8cc-be00-4a48-99ff-0b572e501afc]: Mt 25,10
+[^bible-3ef88ce2-77bf-4cd9-ba92-b9a0f3d3c37f]: Joh 2,21
+[^bible-42940ea1-1ba7-4067-8616-946fb38cdc37]: Joh 2,18–Joh 2,19
+[^bible-65eeb69c-9aec-430c-ab29-37572a76cd59]: Mt 25,10–Mt 25,12
+[^bible-68dcfd85-411c-4c5b-b369-3aa622916911]: Joh 2,19
+[^bible-72559b2e-51d9-4c9f-a88a-9a41f14f159c]: Joh 2,19
+[^bible-81ce000c-7279-44ed-95b8-3f19e54271cf]: Mt 16,22
+[^bible-842be316-11a7-4c28-b0f9-7624c3c9aecb]: Joh 2,22
+[^bible-8e138cc8-51eb-4488-9d65-d8ae974946ad]: Mt 26,72–Mt 26,74
+[^bible-9c4dcc05-971e-4d27-8ab1-3d0be4d60ab3]: Röm 1,4
+[^bible-a6a2e0fb-c702-42ba-b60e-815c0ce26369]: Mt 25,9–Mt 25,10
+[^bible-ad863845-a387-4ba8-9914-ef3f8a6f484c]: Mk 9,10
+[^bible-bd595685-c25e-45e3-b904-7b927e8f2548]: Joh 8,28
+[^bible-c0008302-3c3c-485d-8587-3d89c4d40fb7]: Mt 16,23
+[^bible-e2fac9ff-9000-4961-9521-5616c105340c]: Joh 14,26
+[^bible-e8848f28-9635-4b38-82d0-792fc22681e2]: Joh 12,32
+[^bible-ee4b677a-4d39-4ec8-b5c1-c8e704031b84]: Joh 20,9
+[^bible-f538ee49-afa5-486b-a8b6-1c005c1a91fd]: Mt 26,56
