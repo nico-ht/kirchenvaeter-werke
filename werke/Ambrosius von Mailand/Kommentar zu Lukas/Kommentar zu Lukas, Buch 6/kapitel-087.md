@@ -1,0 +1,10 @@
+# Kommentar zu Lukas, Buch 6 – Kapitel 87: Brotvermehrung und Weinwunder stärken den Glauben durch das, was die Menschen selbst tun und wahrnehmen
+
+Autor: Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/kommentar-zu-lukas-buch-6#kapitel-69fd9918-f724-445e-19be-08df4a002c55).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zweifle auch nicht daran, dass sich das Brot mehrt, sei es in den Händen derer, die es austeilen, sei es im Mund derer, die es essen\. Denn überall wird das Zeugnis unseres eigenen Tuns herangezogen, um den Glauben zu festigen\. So nahm bei der Hochzeit das Quellwasser die Farbe von Wein an, während die Diener am Werk waren, und dieselben, die die Krüge mit Wasser gefüllt hatten, schöpften nun Wein, den sie nicht herbeigetragen hatten\. Begreife, wenn du kannst, diese gewaltigen Wunder\. Hier mehren sich die Brocken, während die Menschen essen, gerade durch das, was von ihnen verzehrt wird; von fünf Broten sammelt man mehr Reste ein, als ursprünglich an Brot da war\. Dort verwandeln sich die Elemente in eine ihnen fremde Gestalt\. Die Natur erleidet dabei nicht die Einbußen, die ihr sonst eigen sind, und erkennt auch ihre eigenen Ursprünge nicht; an der ihr eigenen Verwendung aber erkennt sie sich wieder\. Ja, der durch Verwandlung entstandene Wein ist seiner Natur nach sogar besser als der natürlich entstandene\. Denn es steht im Ermessen des Schöpfers, welche Verwendung er den Naturen zuweist und welche Naturen er dem verleiht, was entstehen soll\. Sieh, mit wie vielen Werken er dieses eine Werk bekräftigt: Während der Diener das Wasser eingießt, berauscht der Duft, der sich ausbreitet, und die veränderte Farbe gibt der Flüssigkeit ihre Gestalt\. Auch der Geschmack des Weins, den man trinkt, lässt den Glauben wachsen\.
