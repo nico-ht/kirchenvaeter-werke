@@ -1,0 +1,50 @@
+# 8\. Homilie über Johannes – Kapitel 1: Christus ist das Licht für alle, doch schon vor seiner Menschwerdung erkannten ihn nur die dafür Offen​​en
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/8-homilie-ueber-johannes#kapitel-3318da65-916f-4f52-0de7-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+
+
+„Das war das wahre Licht, das jeden Menschen erleuchtet, der in die Welt kommt[^bible-4fd5c63b-a004-4687-9754-55fc1a8ed3ba]\.“
+
+Nichts hindert uns daran, auch heute dieselben Worte zu betrachten\. Zuvor konnten wir nämlich nicht auf alles eingehen, was vorgelesen wurde, weil wir die Lehren darlegten\. Wo sind nun die, die bestreiten, dass er wahrer Gott ist? Denn hier wird er „das wahre Licht[^bible-4fd5c63b-a004-4687-9754-55fc1a8ed3ba]“ genannt, an anderer Stelle aber die „Wahrheit[^bible-2119db04-9829-4c1d-adcf-25243796d895]“ selbst und das „Leben[^bible-2119db04-9829-4c1d-adcf-25243796d895]“ selbst\. Was damit gesagt ist, werden wir deutlicher machen, wenn wir an die betreffende Stelle kommen\. Jetzt aber müssen wir, ihr Lieben, noch eine Weile über die andere Frage sprechen\.
+
+Wenn er „jeden Menschen erleuchtet, der in die Welt kommt[^bible-4fd5c63b-a004-4687-9754-55fc1a8ed3ba]“, wie kommt es dann, dass so viele unerleuchtet bleiben? Denn nicht alle haben die Majestät Christi erkannt\. Wie ist es also zu verstehen, dass er „jeden Menschen erleuchtet[^bible-4fd5c63b-a004-4687-9754-55fc1a8ed3ba]“? Er seinerseits erleuchtet alle[^bible-4fd5c63b-a004-4687-9754-55fc1a8ed3ba]\. Wenn aber manche absichtlich die Augen ihres Geistes verschließen und die Strahlen dieses Lichts nicht aufnehmen wollen, dann rührt ihre Finsternis nicht von der Natur des Lichts her, sondern von ihrer eigenen Bosheit: Sie bringen sich willentlich selbst um die Gabe\. Denn die Gnade wird über alle ausgegossen und wendet sich von niemandem ab: weder von Juden noch von Griechen[^bible-62ab61d2-dffe-44d6-b38e-18f902627e85], weder von Barbaren noch von Skythen[^bible-e54c8bd1-01af-4f7c-b95e-df27677fc41f], weder von Freien noch von Sklaven, weder von Männern noch von Frauen[^bible-62ab61d2-dffe-44d6-b38e-18f902627e85], weder von Alten noch von Jungen\. Vielmehr nimmt sie alle gleichermaßen auf und lädt sie alle ein, ohne einen Unterschied zu machen\. Wer diese Gabe nicht genießen will, muss sich seine Blindheit selbst zuschreiben\. Das ist nur gerecht: Wenn das Tor für alle offen steht und niemand den Eintritt verwehrt, manche aber in ihrer mutwilligen Bosheit draußen bleiben, dann gehen sie nicht durch fremde Schuld zugrunde, sondern allein durch ihre eigene Bosheit\.
+
+
+
+„Er war in der Welt[^bible-8f412d95-888f-4669-bba1-7f882a178022]\.“
+
+Das heißt aber nicht, dass er ebenso lange besteht wie die Welt\. Fort mit diesem Gedanken\! Deshalb fügt Johannes hinzu: „Und die Welt wurde durch ihn geschaffen[^bible-8f412d95-888f-4669-bba1-7f882a178022]\.“ So führt er euch wieder hinauf zum ewigen Dasein des Einziggeborenen\. Denn wer gehört hat, dass dieses Weltall sein Werk ist[^bible-8f412d95-888f-4669-bba1-7f882a178022], mag noch so begriffsstutzig sein, mag von Hass erfüllt sein, mag ein Feind der Herrlichkeit Gottes sein: Er wird unweigerlich eingestehen müssen, ob er will oder nicht, dass es den Schöpfer schon vor seinen Werken gab\. Darum muss ich immer wieder über den Wahnsinn des Paulus von Samosata staunen: Er wagte es, einer so offenkundigen Wahrheit ins Auge zu sehen, und stürzte sich freiwillig in den Abgrund\.
+
+Denn er ging nicht aus Unwissenheit in die Irre, sondern wider besseres Wissen\. Darin glich er den Juden\. Wie sie auf die Menschen sahen und den rechten Glauben preisgaben, obwohl sie wussten, dass er der einziggeborene Sohn Gottes war, und ihn doch wegen ihrer führenden Männer nicht bekannten, um nicht aus der Synagoge ausgeschlossen zu werden[^bible-538c0faa-b800-4e4d-aa72-fdc6c06c6f0f], so soll auch er sein eigenes Heil verkauft haben, um einer gewissen Frau zu gefallen\. Die Tyrannei der Ruhmsucht ist mächtig, wahrhaft mächtig\. Sie kann selbst die Augen der Weisen blind machen[^bible-04384b9a-963c-4479-a287-9386ac787a54], wenn diese nicht wachsam bleiben\. Denn wenn schon die Annahme von Geschenken diese Wirkung haben kann[^bible-04384b9a-963c-4479-a287-9386ac787a54], wie viel mehr vermag das dann diese Leidenschaft, die noch heftiger drängt\! Deshalb sprach Jesus zu den Juden: „Wie könnt ihr glauben, wenn ihr voneinander Ehre annehmt und nicht die Ehre sucht, die von Gott allein kommt[^bible-d2e72cb4-0e42-4240-a170-23ad2e932755]?“
+
+„Und die Welt erkannte ihn nicht[^bible-849fba00-72b1-4cca-b465-676e8ff93c82]\.“ Mit „Welt[^bible-849fba00-72b1-4cca-b465-676e8ff93c82]“ meint er hier die verdorbene Menge, die so fest am Irdischen hängt: das gewöhnliche, ungestüme und törichte Volk\. Denn alle, die Gottes Freunde waren und in seiner Gunst standen, kannten ihn schon, bevor er im Fleisch kam\. Den Erzvater nennt Christus selbst beim Namen: „Euer Vater Abraham freute sich darauf, meinen Tag zu sehen\. Und er sah ihn und war froh[^bible-5b973e2d-a6a9-4434-88a5-500112952061]\.“ Und über David sagte er, um die Juden zu widerlegen: „Wie kommt es dann, dass David ihn im Geist Herr nennt und sagt[^bible-77920e93-d62a-440a-bfaf-7dec04491823]“: „Der Herr sprach zu meinem Herrn: Setz dich zu meiner Rechten[^bible-c8a09946-ec34-4d63-8aff-8dad1f4f2f7d]?“ An vielen Stellen, an denen er mit ihnen streitet, erwähnt er Mose; der Apostel wiederum erwähnt die übrigen Propheten\. Denn Petrus erklärt, dass alle Propheten von Samuel an[^bible-8133096e-1e43-4a1e-be47-f98fd06c988a] ihn kannten und sein Kommen schon von fern ankündigten\. Er sagt nämlich: „Samuel und die Propheten nach ihm, sie alle, die gesprochen haben, haben ebenfalls diese Tage vorausgesagt[^bible-8133096e-1e43-4a1e-be47-f98fd06c988a]\.“ Jakob aber, seinem Vater und auch seinem Großvater erschien er, sprach mit ihnen und versprach, ihnen viele und große Segnungen zu schenken[^bible-1f859ffc-23b3-4637-82d2-b1cd89bb8ae4], die er ihnen dann auch zuteilwerden ließ\.
+
+„Wie kommt es dann“, fragt jemand, „dass er selbst gesagt hat: ‚Viele Propheten haben sich danach gesehnt, das zu sehen, was ihr seht, und haben es nicht gesehen\. Sie haben sich danach gesehnt, das zu hören, was ihr hört, und haben es nicht gehört[^bible-e58bc769-eff0-4604-a635-566e2afca6ec]‘? Hatten sie also keinen Anteil an der Erkenntnis seiner Person?“ Doch, gewiss\. Ich will versuchen, das gerade an dem Ausspruch deutlich zu machen, aus dem manche schließen, dass ihnen diese Erkenntnis versagt blieb\. „Denn viele[^bible-e58bc769-eff0-4604-a635-566e2afca6ec]“, sagt er, „haben sich danach gesehnt, das zu sehen, was ihr seht\.“ Sie wussten also, dass er vom Himmel \[zu den Menschen\] kommen und so leben und lehren würde, wie er dann gelebt und gelehrt hat\. Denn hätten sie es nicht gewusst, hätten sie sich auch nicht danach sehnen können: Niemand kann sich nach etwas sehnen, von dem er keine Vorstellung hat\. Sie kannten also den Menschensohn und wussten, dass er unter die Menschen kommen würde\. Was also haben sie nicht gehört? Was haben sie nicht gewusst? Das, was ihr jetzt seht und hört[^bible-e58bc769-eff0-4604-a635-566e2afca6ec]\. Denn wenn sie auch seine Stimme hörten und ihn sahen, so doch nicht im Fleisch, nicht unter den Menschen und auch nicht zu einer Zeit, als er so vertraut mit ihnen lebte und so offen mit ihnen sprach\. Um genau das zu zeigen, sagte er nicht einfach „mich zu sehen“, sondern was? „Das, was ihr seht[^bible-e58bc769-eff0-4604-a635-566e2afca6ec]\.“ Auch nicht „mich zu hören“, sondern was? „Das, was ihr hört[^bible-e58bc769-eff0-4604-a635-566e2afca6ec]\.“ Auch wenn sie also sein Kommen im Fleisch nicht sahen, wussten sie doch, dass er so kommen würde\. Sie sehnten sich danach und glaubten an ihn, ohne ihn im Fleisch gesehen zu haben[^bible-382923cf-3f37-48c3-ba76-2731988891ab]\.
+
+Wenn also die Griechen solche Vorwürfe gegen uns erheben und fragen: „Was tat Christus denn in früherer Zeit, dass er sich nicht um das Menschengeschlecht kümmerte? Warum nur kam er schließlich doch, um zu unserer Rettung beizutragen, nachdem er uns so lange vernachlässigt hatte?“, dann werden wir antworten: Schon vorher war er in der Welt[^bible-d02bd815-c83c-4447-902a-2fe9f509ceb6], sorgte für seine Werke und war allen bekannt, die würdig waren\. Wenn du aber daraus, dass ihn damals nicht alle kannten, sondern nur jene edlen und vortrefflichen Menschen, den Schluss ziehst, er sei nicht anerkannt worden, dann wirst du auch nicht gelten lassen, dass er heute angebetet wird\. Denn auch heute kennen ihn nicht alle\. So wenig aber heute jemand denen, die ihn kennen, den Glauben versagen würde, nur weil andere ihn nicht kennen, so wenig dürfen wir für die frühere Zeit daran zweifeln, dass ihn viele jener edlen und bewundernswerten Menschen kannten, oder vielmehr sie alle\.
+
+## Bibelverweise
+
+[^bible-04384b9a-963c-4479-a287-9386ac787a54]: Dtn 16,19
+[^bible-1f859ffc-23b3-4637-82d2-b1cd89bb8ae4]: Gen 17,1–Gen 17,8; Gen 26,2–Gen 26,5; Gen 35,9–Gen 35,12
+[^bible-2119db04-9829-4c1d-adcf-25243796d895]: Joh 14,6
+[^bible-382923cf-3f37-48c3-ba76-2731988891ab]: Joh 20,29
+[^bible-4fd5c63b-a004-4687-9754-55fc1a8ed3ba]: Joh 1,9
+[^bible-538c0faa-b800-4e4d-aa72-fdc6c06c6f0f]: Joh 12,42
+[^bible-5b973e2d-a6a9-4434-88a5-500112952061]: Joh 8,56
+[^bible-62ab61d2-dffe-44d6-b38e-18f902627e85]: Gal 3,28
+[^bible-77920e93-d62a-440a-bfaf-7dec04491823]: Mt 22,43
+[^bible-8133096e-1e43-4a1e-be47-f98fd06c988a]: Apg 3,24
+[^bible-849fba00-72b1-4cca-b465-676e8ff93c82]: Joh 1,10
+[^bible-8f412d95-888f-4669-bba1-7f882a178022]: Joh 1,10
+[^bible-c8a09946-ec34-4d63-8aff-8dad1f4f2f7d]: Ps 109,1; Mt 22,44; Mk 12,36; Lk 20,42
+[^bible-d02bd815-c83c-4447-902a-2fe9f509ceb6]: Joh 1,10
+[^bible-d2e72cb4-0e42-4240-a170-23ad2e932755]: Joh 5,44
+[^bible-e54c8bd1-01af-4f7c-b95e-df27677fc41f]: Kol 3,11
+[^bible-e58bc769-eff0-4604-a635-566e2afca6ec]: Lk 10,24
