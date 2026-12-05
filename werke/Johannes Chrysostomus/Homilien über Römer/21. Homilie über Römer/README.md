@@ -1,0 +1,9 @@
+# 21. Homilie über Römer
+
+Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/21-homilie-ueber-roemer) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Die Gaben im Leib Christi sind verschieden, doch ungeheuchelte Liebe macht sie zum Dienst am Nächsten](kapitel-001.md)
