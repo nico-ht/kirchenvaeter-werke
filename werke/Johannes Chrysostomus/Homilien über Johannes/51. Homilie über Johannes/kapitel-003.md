@@ -1,0 +1,33 @@
+# 51\. Homilie über Johannes – Kapitel 3: Wer Unrecht erleidet, überlässt die Vergeltung Gott und heilt das Böse durch Vergebung und Sanftmut
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/51-homilie-ueber-johannes#kapitel-a6745bb3-04e3-4e33-0e69-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So ist die Bosheit\! Sie weicht vor nichts zurück und hat nur eines im Blick: den Menschen zu vernichten, gegen den sie ihre Ränke schmiedet\. Doch was sagt die Schrift? „Wer seinem Nächsten eine Grube gräbt, wird selbst hineinfallen[^bible-386429a5-30e7-49f3-bda9-b513b95f516a]\.“ Genau das geschah damals\. Denn sie wollten ihn töten und meinten, so seiner Verkündigung ein Ende setzen zu können\. Doch das Gegenteil trat ein\. Denn die Verkündigung blüht durch die Gnade Christi, während alles, was sie hatten, erloschen und zugrunde gegangen ist\. Sie haben ihr Land, ihre Freiheit, ihre Sicherheit und ihren Gottesdienst verloren\. Sie wurden ihres ganzen Wohlstands beraubt und sind zu Sklaven und Gefangenen geworden\.
+
+Lasst uns darum nie Ränke gegen andere schmieden\. Wir wissen ja, dass wir damit das Schwert gegen uns selbst schärfen und uns selbst die tiefere Wunde zufügen\. Hat dich jemand gekränkt, und willst du dich an ihm rächen? Räche dich nicht[^bible-eaf43fb7-815b-4a43-b4f4-9ce3d5633613]\! So kannst du gerächt werden\. Wenn du dich aber selbst rächst, wirst du nicht gerächt\. Halte das nicht für ein Rätsel: Es ist ein wahres Wort\. „Wie denn? Auf welche Weise?“ Denn wenn du dich nicht an ihm rächst[^bible-eaf43fb7-815b-4a43-b4f4-9ce3d5633613], machst du Gott zu seinem Feind\. Rächst du dich aber selbst, dann nicht mehr\.
+
+„Die Rache ist mein, ich werde vergelten, spricht der Herr[^bible-eaf43fb7-815b-4a43-b4f4-9ce3d5633613]\.“ Denn wenn wir Diener haben und diese miteinander in Streit geraten und es nicht uns überlassen, zu urteilen und zu strafen, sondern es selbst in die Hand nehmen, dann können sie zehntausendmal zu uns kommen: Wir werden sie nicht nur nicht rächen, sondern sogar zornig auf sie werden und sagen: „Du Ausreißer, du Prügelpfosten, du hättest uns alles überlassen müssen\. Aber da du uns zuvorgekommen bist und dich selbst gerächt hast, lass uns damit in Ruhe\!“ Umso mehr wird Gott so sprechen, der uns geboten hat, ihm alles zu überlassen\. Denn wie sollte es nicht widersinnig sein, wenn wir von unseren Dienern so viel Besonnenheit und Gehorsam verlangen, uns aber unserem Herrn ausgerechnet dort nicht fügen wollen, wo wir von unseren Hausdienern erwarten, dass sie sich uns fügen? Das sage ich, weil ihr so rasch bereit seid, einander zu bestrafen\.
+
+Wer wirklich weise ist, sollte nicht einmal das tun, sondern Verfehlungen verzeihen und vergeben, selbst wenn ihm nicht der große Lohn in Aussicht stünde, seinerseits Vergebung zu empfangen\. Denn sag mir: Wenn du jemanden verurteilst, der gesündigt hat, warum sündigst du dann selbst und begehst denselben Fehler[^bible-f15cede5-fdfd-4509-953f-ec5f739761d1]? Hat er dich beleidigt? Beleidige ihn nicht deinerseits, sonst hast du dich selbst beleidigt\. Hat er dich geschlagen? Schlag nicht zurück, denn sonst gibt es keinen Unterschied zwischen euch\. Hat er dich gekränkt? Kränke ihn nicht deinerseits, denn das bringt dir nichts, und du stellst dich damit auf eine Stufe mit denen, die dir Unrecht getan haben\. Wenn du es dagegen mit Sanftmut und Milde erträgst, kannst du deinen Feind zurechtweisen, ihn beschämen und ihm den Zorn verleiden\. Niemand heilt Böses mit Bösem, sondern Böses mit Gutem[^bible-edac069b-30f0-4ba0-bfad-b329c61a1869]\.
+
+Solche Regeln der Weisheit lehren manche Heiden\. Wenn es nun unter den dummen Heiden solche Weisheit gibt, sollten wir uns schämen, hinter ihnen zurückzubleiben\. Viele von ihnen haben Unrecht erlitten und es ertragen; viele wurden böswillig beschuldigt und haben sich nicht verteidigt\. Man hat gegen sie Ränke geschmiedet, und sie haben es mit Wohltaten vergolten\. Und wir müssen ernstlich fürchten, dass sich manche von ihnen durch ihr Leben als größer erweisen als wir und unsere Strafe dadurch härter ausfällt\. Denn wir haben Anteil am Geist[^bible-7d559bb1-528e-48b4-82d6-938472bb3cc1], wir erwarten das Reich und folgen um der himmlischen Dinge willen der Weisheit\. Wir fürchten die Hölle \(nicht\), uns ist geboten, Engel zu werden, und wir dürfen an den Mysterien teilhaben\. Wenn wir dennoch nicht zu der Tugend gelangen, die sie erreicht haben, welche Vergebung können wir dann erwarten?
+
+Wenn wir die Juden übertreffen müssen \(denn es heißt: „Wenn eure Gerechtigkeit die Gerechtigkeit der Schriftgelehrten und Pharisäer nicht übertrifft, werdet ihr keinesfalls in das Himmelreich kommen[^bible-a7eedc91-450c-4744-828b-89da19791f93]“\), dann erst recht die Heiden\. Wenn wir schon die Pharisäer übertreffen[^bible-a7eedc91-450c-4744-828b-89da19791f93] müssen, dann erst recht die Ungläubigen\. Denn wenn wir die Gerechtigkeit der Juden nicht übertreffen, bleibt uns das Reich verschlossen[^bible-a7eedc91-450c-4744-828b-89da19791f93]\. Wie sollen wir es dann erlangen, wenn wir uns als schlechter erweisen als die Heiden? Lasst uns also alle Bitterkeit, allen Grimm und allen Zorn ablegen[^bible-3a777d9b-abaa-402f-9354-6d3b574ee79f]\. „Dasselbe zu sagen ist mir zwar nicht lästig, euch aber gibt es Sicherheit[^bible-3eb9303f-6de3-4558-a61b-d99689630ea7]\.“ Denn auch Ärzte greifen oft zum selben Heilmittel\. Auch wir werden nicht aufhören, euch immer wieder dasselbe zu Gehör zu bringen, euch daran zu erinnern, euch zu lehren und zu ermahnen\. Denn das Getümmel der Welt ist groß und macht uns vergesslich, und wir brauchen fortwährend Unterweisung\.
+
+Damit wir nicht nutzlos und vergeblich hier zusammenkommen, lasst uns also durch unsere Taten den Beweis erbringen, um so die kommenden Güter zu erlangen, durch die Gnade und Menschenliebe unseres Herrn Jesus Christus\. Durch ihn und mit ihm sei dem Vater und dem Heiligen Geist Ehre, jetzt und allezeit und in Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-386429a5-30e7-49f3-bda9-b513b95f516a]: Spr 26,27
+[^bible-3a777d9b-abaa-402f-9354-6d3b574ee79f]: Eph 4,31
+[^bible-3eb9303f-6de3-4558-a61b-d99689630ea7]: Phil 3,1
+[^bible-7d559bb1-528e-48b4-82d6-938472bb3cc1]: Hebr 6,4
+[^bible-a7eedc91-450c-4744-828b-89da19791f93]: Mt 5,20
+[^bible-eaf43fb7-815b-4a43-b4f4-9ce3d5633613]: Röm 12,19
+[^bible-edac069b-30f0-4ba0-bfad-b329c61a1869]: Röm 12,21
+[^bible-f15cede5-fdfd-4509-953f-ec5f739761d1]: Röm 2,1
