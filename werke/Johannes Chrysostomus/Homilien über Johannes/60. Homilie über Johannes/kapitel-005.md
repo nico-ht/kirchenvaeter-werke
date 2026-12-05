@@ -1,0 +1,34 @@
+# 60\. Homilie über Johannes – Kapitel 5: Warum Gefängnisbesuche zur Selbstprüfung führen und Barmherzigkeit nicht von der Schuld der Gefangenen abhängt
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/60-homilie-ueber-johannes#kapitel-26aa1649-b6f6-4e95-0e8b-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und ohne diese Furcht wäre gewiss alles verloren\. Laufen doch viele auf die Seite des Bösen über, obwohl ihnen solche Strafen drohen\. Wenn du das mit Bedacht beobachtest, wirst du eher bereit sein, Almosen zu geben, und daraus viel Freude gewinnen, weit mehr als jene, die aus dem Theater kommen\. Denn wenn sie von dort weggehen, sind sie entflammt und brennen vor Verlangen\. Sie haben jene Frauen über die Bühne schweben sehen und von ihnen zehntausend Wunden davongetragen\. Nun ergeht es ihnen nicht besser als einem aufgewühlten Meer, wenn ihnen das Bild ihrer Gesichter, ihrer Gesten, ihrer Reden, ihres Gangs und all des Übrigen vor Augen steht und ihre Seele belagert\. Wer aber aus einem Gefängnis kommt, dem widerfährt nichts dergleichen\. Er genießt vielmehr tiefe Ruhe und Stille\. Denn die Zerknirschung, die der Anblick der Gefangenen weckt, löscht dieses ganze Feuer\.
+
+Und wenn einem Mann, der gerade von den Gefangenen kommt, eine schamlose Hure begegnet, wird sie ihm nichts anhaben\. Denn er lässt sich fortan gleichsam nicht mehr formen und verfängt sich darum nicht in den Netzen ihres Gesichts: Statt ihres schamlosen Gesichts steht ihm dann die Furcht vor dem Gericht vor Augen\. Darum sagte der Mann, der jede Art von Luxus genossen hatte: „Es ist besser, in ein Haus der Trauer zu gehen als in ein Haus der Fröhlichkeit\.[^bible-846809a9-6611-4fb4-b434-32f454888fb7]“ So wirst du „hier“ große Weisheit zeigen und „dort“ jene Worte hören, die zehntausend Segnungen wert sind\. Vernachlässigen wir also diese Übung und Aufgabe nicht\.
+
+Denn auch wenn wir ihnen weder etwas zu essen bringen noch mit Geld helfen können, werden wir sie doch mit unseren Worten trösten und ihnen neuen Mut machen können\. Wir können ihnen auch auf vielerlei andere Weise helfen, indem wir mit denen sprechen, die sie ins Gefängnis gebracht haben, und ihre Wärter milder stimmen\. Gewiss werden wir so etwas Gutes bewirken, sei es etwas Kleines oder etwas Großes\. Wenn du aber sagst, dort säßen keine angesehenen, guten oder sanftmütigen Menschen, sondern Totschläger, Grabräuber, Beutelschneider, Ehebrecher, Maßlose und Leute voller Bosheit aller Art, dann nennst du mir damit wiederum einen dringenden Grund, dort Zeit zu verbringen\. Denn uns ist nicht geboten, uns der Guten zu erbarmen und die Bösen zu bestrafen, sondern allen Menschen diese Güte zu erweisen\.
+
+„Seid[^bible-7a710d0c-5b76-4571-8926-74a885674971]“, heißt es, „meinem Vater im Himmel gleich, denn er lässt seine Sonne über Bösen und Guten aufgehen und lässt es auf Gerechte und Ungerechte regnen[^bible-7a710d0c-5b76-4571-8926-74a885674971]\.“ Halte also anderen ihre Fehler nicht voller Bitterkeit vor und sei kein strenger Richter, sondern mild und barmherzig\. Denn auch wenn wir keine Ehebrecher, Grabräuber oder Beutelschneider gewesen sind, haben wir doch andere Verfehlungen begangen, die unermessliche Strafe verdienen\. Vielleicht haben wir unseren Bruder „dumm“ genannt und bereiten uns damit die Grube[^bible-d3d6e3fc-75e9-4512-b7f8-90613376fe6b]; wir haben Frauen mit unkeuschen Blicken angesehen, und das ist nichts anderes als Ehebruch[^bible-82ae8f7e-17b0-4213-99a6-6aea387e345c]; und was noch schwerer wiegt als alles andere: Wir nehmen nicht in würdiger Weise an den Mysterien teil und machen uns dadurch am Leib und Blut Christi schuldig[^bible-7c19a6eb-2d66-4969-955f-7e294a215b0b]\. Prüfen wir also nicht voller Bitterkeit das Verhalten anderer, sondern schauen wir darauf, wie es um uns selbst steht\. So werden wir von dieser Unmenschlichkeit und Grausamkeit ablassen\.
+
+Außerdem lässt sich sagen, dass wir dort viele gute Menschen finden werden, oft sogar Menschen, die so viel wert sind wie die ganze Stadt\. Denn selbst in dem Gefängnis, in dem Josef saß, waren viele böse Menschen\. Doch dieser Gerechte hatte für sie alle zu sorgen[^bible-845f30ec-bcb6-49d2-a443-9a3a72671ba8], und mitten unter ihnen blieb verborgen, was für ein Mensch er wirklich war\. Er war ja so viel wert wie das ganze Land Ägypten, und doch saß er im Gefängnis[^bible-845f30ec-bcb6-49d2-a443-9a3a72671ba8], und keiner von denen, die dort waren, kannte ihn\. So gibt es wohl auch heute dort viele gute und tugendhafte Menschen, auch wenn sie nicht für alle als solche zu erkennen sind\. Die Fürsorge für solche Menschen wiegt die Mühe auf, die du dir um alle machst\.
+
+Und wenn es dort keine solchen Menschen gibt, ist dein Lohn auch dann noch groß\. Denn dein Herr beschränkte sich nicht darauf, mit den Gerechten zu sprechen und die Unreinen zu meiden, sondern nahm sowohl die kanaanäische Frau[^bible-4af16817-3e47-40a4-9209-6c2146bee294] als auch die Frau aus Samaria[^bible-4adf5d5e-ca20-499f-8d86-d155398d29a5], die Abscheuliche und Unreine, freundlich auf\. Er nahm auch eine andere Frau auf, eine Hure, derentwegen ihm die Juden Vorwürfe machten, und heilte sie\. Er ließ zu, dass die Befleckte ihm mit ihren Tränen die Füße wusch[^bible-b33b0e41-35a8-45c6-aa37-78b0ca76328b]\. So lehrte er uns, uns zu denen herabzuneigen, die in Sünde leben, denn gerade darin zeigt sich Güte am deutlichsten\. Was sagst du? Sitzen im Gefängnis Räuber und Grabräuber? Und sag mir: Sind denn alle, die in der Stadt leben, gerecht? Gibt es dort nicht vielmehr viele, die noch schlimmer sind als jene und noch schamloser rauben?
+
+Denn die einen verbergen sich, selbst wenn es sonst keine Entschuldigung für sie gibt, wenigstens hinter dem Schleier der Abgeschiedenheit und der Dunkelheit und tun dergleichen heimlich\. Die anderen aber werfen die Maske ab und gehen mit unbedecktem Haupt ihrem bösen Treiben nach: Sie sind gewalttätig, raffgierig und habsüchtig\. Schwer ist es, einen Menschen zu finden, der frei von Unrecht ist\.
+
+## Bibelverweise
+
+[^bible-4adf5d5e-ca20-499f-8d86-d155398d29a5]: Joh 4,7–Joh 4,26
+[^bible-4af16817-3e47-40a4-9209-6c2146bee294]: Mt 15,21–Mt 15,28
+[^bible-7a710d0c-5b76-4571-8926-74a885674971]: Mt 5,45
+[^bible-7c19a6eb-2d66-4969-955f-7e294a215b0b]: 1Kor 11,27
+[^bible-82ae8f7e-17b0-4213-99a6-6aea387e345c]: Mt 5,28
+[^bible-845f30ec-bcb6-49d2-a443-9a3a72671ba8]: Gen 39,20–Gen 39,23
+[^bible-846809a9-6611-4fb4-b434-32f454888fb7]: Pred 7,2
+[^bible-b33b0e41-35a8-45c6-aa37-78b0ca76328b]: Lk 7,36–Lk 7,50
+[^bible-d3d6e3fc-75e9-4512-b7f8-90613376fe6b]: Mt 5,22
