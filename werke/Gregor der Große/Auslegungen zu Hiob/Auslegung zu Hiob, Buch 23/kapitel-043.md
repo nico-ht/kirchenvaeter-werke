@@ -1,0 +1,17 @@
+# Auslegung zu Hiob, Buch 23 – Kapitel 43: Gott öffnet der Seele die Ohren: Seine Gnade lässt sie erkennen und beweinen, was sie durch ihre Schuld geworden ist
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-23#kapitel-40aa457f-01ab-4e00-1150-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So darf die Seele bisweilen in ihrem Innern eine ungewohnte Süße schmecken\. Von einem glühenden Geist angehaucht, wird sie gleichsam im Nu erneuert, und je mehr sie von dem kostet, was sie lieben kann, desto größer wird ihr Verlangen\. In sich verlangt sie nach dem, was ihr im Innern süß schmeckt, denn aus Liebe zu dieser Süße ist sie in ihren eigenen Augen gering geworden\. Nachdem sie diese Süße erfahren hat, soweit sie es vermochte, erkennt sie, was sie zuvor ohne sie war\. Sie versucht, an ihr festzuhalten, doch weil sie noch schwach ist, wird sie von der Kraft dieser Süße zurückgedrängt\. Und weil sie deren Reinheit nicht zu schauen vermag, ist es ihr süß, zu weinen und sich, wenn sie auf sich selbst zurückfällt, die Tränen ihrer Schwäche unterzubreiten\. Denn sie kann das Auge des Geistes nicht fest auf das richten, was sie in sich flüchtig erblickt hat: Gerade die Gewohnheit ihres alten Lebens zwingt sie wieder hinab\. Dabei ringt sie nach Atem, brennt vor Verlangen und versucht, über sich selbst hinauszugelangen; doch von der Erschöpfung überwältigt, sinkt sie in ihre vertraute Finsternis zurück\. So muss die Seele in diesem Zustand sich selbst ertragen, während sie einen schweren Kampf gegen sich selbst führt\. Dieser ganze Streit um uns selbst bereitet uns, wenn er uns erfasst, nicht geringen Schmerz, auch wenn sich Freude hineinmischt\. Darum nennt Elihu, nachdem er gesagt hat, Gott spreche im Traum zu uns[^bible-dfb27e77-7437-48d1-871e-e613bf5891bd] und durch sein Reden würden uns die Ohren geöffnet[^bible-9535bb67-2a88-4d4f-bed4-e928ef9c30e1], eben dieses Öffnen der Ohren[^bible-9535bb67-2a88-4d4f-bed4-e928ef9c30e1] nicht ohne Grund eine Züchtigung[^bible-9535bb67-2a88-4d4f-bed4-e928ef9c30e1]\. Denn je mehr der Klang innerer Erkenntnis durch die verborgene Gnade seiner Eingebung zu uns durchbricht, desto tiefer werden wir dadurch ergriffen und zerknirscht\. Niemand würde ja mit sichtbaren Tränen beweinen, was er ist, wenn er nicht im Innern hätte spüren können, was er noch nicht ist\. Denn wenn wir uns selbst betrachten und sehen, dass wir gut erschaffen[^bible-c15dbf43-4a5b-4a41-b164-ce8bdb946857], aber durch unsere verderbliche Zustimmung zum Zureden des Teufels getäuscht[^bible-31c7d313-e498-47a7-b316-a7da9db239eb] worden sind, erkennen wir an uns selbst: Was wir getan haben, ist das eine; als was wir erschaffen wurden, das andere\. Von unserer Schöpfung her sind wir unversehrt, durch unsere Schuld aber verdorben\. Darum suchen wir in unserer Zerknirschung zu meiden, was wir getan haben, damit wir wieder zu dem werden, was wir bei unserer Erschaffung waren\. Daher heißt es treffend weiter:
+
+## Bibelverweise
+
+[^bible-31c7d313-e498-47a7-b316-a7da9db239eb]: Gen 3,1–Gen 3,6
+[^bible-9535bb67-2a88-4d4f-bed4-e928ef9c30e1]: Hi 33,16
+[^bible-c15dbf43-4a5b-4a41-b164-ce8bdb946857]: Gen 1,31
+[^bible-dfb27e77-7437-48d1-871e-e613bf5891bd]: Hi 33,15

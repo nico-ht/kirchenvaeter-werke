@@ -1,0 +1,19 @@
+# Auslegung zu Hiob, Buch 23 – Kapitel 2: Hiob weist in Wort und Leiden auf Christus voraus und steht bisweilen für dessen Leib, die Kirche
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-23#kapitel-9c6be1ac-f9ba-4139-1127-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn die Väter der Vorzeit gleichen fruchttragenden Bäumen: Sie sind nicht nur schön anzusehen, sondern bringen durch die Fülle ihrer Früchte auch Nutzen\. Darum sollen wir ihr Leben so betrachten, dass wir über sein frisches Grün in der geschichtlichen Erzählung staunen und zugleich entdecken, wie reich es in der Allegorie Frucht trägt\. So sollen wir, wenn uns der Duft der Blätter erfreut, auch erfahren, wie süß die Früchte schmecken\. Denn niemand hatte die Gnade der himmlischen Sohnschaft, ohne sie durch die Erkenntnis des einziggeborenen Sohnes empfangen zu haben\. Darum ist es recht, dass in ihrem Leben und in ihren Worten eben der aufleuchtet, der sie erhellt, damit sie würdig werden, selbst zu leuchten\. Denn wenn man im Dunkeln eine Lampe anzündet, sieht man zuerst eben die Lampe, die alles andere sichtbar macht\. Wenn es uns also wirklich darum geht, das Erhellte zu sehen, müssen wir darauf bedacht sein, die Augen des Geistes dem Licht selbst zu öffnen, von dem es erhellt wird\. Selbst wenn man die Schatten der Allegorien beiseitelässt, leuchtet dieses Licht auch in eben jenen Reden des seligen Hiob auf wie ein vorüberzuckender Blitz, wenn das Dunkel tiefer Nacht zurückgedrängt ist\. So heißt es dort: „Ich weiß, dass mein Erlöser lebt, und in meinem Fleisch werde ich Gott sehen[^bible-21dfab4f-0843-4e07-a7c5-20615b978123]\.“ Eben dieses Licht hatte Paulus in der Nacht der geschichtlichen Erzählung gefunden, als er sagte: „Alle wurden auf Mose getauft, in der Wolke und im Meer, und alle aßen dieselbe geistliche Speise, und alle tranken denselben geistlichen Trank\. Sie tranken aber aus einem geistlichen Felsen, der ihnen folgte; der Fels aber war Christus[^bible-5c69c646-dfe2-4b9f-9b3a-66de427105aa]\.“ Wenn also der Fels das Bild des Erlösers trug[^bible-8137250d-f453-4275-acc1-bcf452f665b3], warum sollte dann der selige Hiob nicht auf ihn vorausweisen? Hat er doch den, den er mit Worten verkündete, auch durch sein Leiden im Bild dargestellt\. Darum heißt er nicht ohne Grund Hiob, das heißt „der Leidende“\. Denn er verkörpert das Bild dessen, von dem lange zuvor durch Jesaja verkündet wurde, dass er selbst unsere Schmerzen getragen hat[^bible-87a7158d-a0d5-4d54-a466-a585ce9e8071]\. Wir müssen auch wissen, dass sich unser Erlöser mit der heiligen Kirche, die er angenommen hat, als eine einzige Person gezeigt hat\. Denn von ihm heißt es: „der das Haupt ist, Christus[^bible-73df16a9-79b4-4ccc-af1f-f6437dbf2323]“\. Von seiner Kirche wiederum steht geschrieben: „und der Leib Christi, der die Kirche ist[^bible-00c53652-fa72-4a6f-95f4-b9732770e2ee]“\. Der selige Hiob war also ein umso getreueres Bild des Mittlers, als er dessen Leiden nicht nur mit Worten, sondern auch durch sein eigenes Leiden prophetisch ankündigte\. Wenn er in seinen Worten und Taten den Erlöser darstellt, wird er bisweilen unvermittelt zum Zeichen für dessen Leib, damit wir auch im Handeln einer einzigen Person dargestellt sehen, was wir glauben: dass Christus und die Kirche eine einzige Person sind\.
+
+## Bibelverweise
+
+[^bible-00c53652-fa72-4a6f-95f4-b9732770e2ee]: Kol 1,24
+[^bible-21dfab4f-0843-4e07-a7c5-20615b978123]: Hi 19,25–Hi 19,26
+[^bible-5c69c646-dfe2-4b9f-9b3a-66de427105aa]: 1Kor 10,2–1Kor 10,4
+[^bible-73df16a9-79b4-4ccc-af1f-f6437dbf2323]: Eph 4,15
+[^bible-8137250d-f453-4275-acc1-bcf452f665b3]: 1Kor 10,4
+[^bible-87a7158d-a0d5-4d54-a466-a585ce9e8071]: Jes 53,4

@@ -1,0 +1,10 @@
+# Auslegung zu Hiob, Buch 23 – Kapitel 36: Im Staunen erfasst der Geist etwas von der ewigen Zeugung des Sohnes, ohne sie zu begreifen
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-23#kapitel-63cb432a-978e-4b7b-1149-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und wer könnte jene unaussprechliche Geburt in Worte fassen, die ihr gerecht werden: dass aus dem Ewigen einer geboren wurde, der ebenso ewig ist wie er, dass der, der vor aller Zeit war, einen ihm Gleichen gezeugt hat, dass der Gezeugte nicht jünger ist als der, der ihn gezeugt hat? Das können wir bestaunen, doch zu schauen vermögen wir es nicht\. Aber schon wer die Kraft jener Geburt bestaunen kann, sieht etwas von ihr\. Wie aber sehen wir, was wir überhaupt nicht begreifen? Hier müssen wir etwas aus der leiblichen Erfahrung auf die Wahrnehmung des Geistes übertragen\. Wenn nämlich jemand mit geschlossenen Augen im Dunkeln liegt und vor ihm plötzlich das Licht einer Lampe aufflammt, trifft das Licht schon beim Aufleuchten seine geschlossenen Augen, sodass sie sich öffnen\. Warum also schrecken sie auf, wenn sie geschlossen nichts gesehen haben? Doch was sie geschlossen sehen konnten, war nichts Vollständiges\. Denn hätten sie das Ganze vollständig gesehen, warum sollten sie dann, sobald sie offen sind, noch nach etwas suchen, das sie sehen könnten? So also, genau so geht es uns, wenn wir versuchen, etwas von der unbegreiflichen Geburt zu schauen\. Denn gerade indem das Staunen über den Glanz den Geist trifft und er gleichsam sieht, was sich nicht sehen lässt, sieht er wie einer, der im Dunkeln liegt, mit geschlossenen Augen die Kraft des Lichts\. Da sich aber dieses verborgene Staunen über die göttliche Natur einem Geist, den irdische Wünsche in Anspruch nehmen, nicht leicht erschließt, deutet Gottes Rede mit den folgenden Worten treffend an, wie sie uns erreicht:

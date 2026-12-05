@@ -1,0 +1,15 @@
+# Auslegung zu Hiob, Buch 23 – Kapitel 31: Hochmut lässt selbst Scharfsinnige an der Oberfläche bleiben, Demut erschließt die Tiefe der Wahrheit
+
+Autor: Gregor der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-der-grosse/auslegung-zu-hiob-buch-23#kapitel-2f283e24-5eee-4cea-1144-08df46e3c7cb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn der Hochmut versperrt den Weg zur Wahrheit: Er bläht den Geist auf und trübt ihm dabei den Blick\. Selbst wenn die Überheblichen bisweilen Erkenntnis zu erlangen scheinen, nähren sie sich gleichsam nur von der Schale der Dinge, nicht von ihrem Mark, in dem die Süße verborgen liegt\. Mit ihrem glänzenden Verstand berühren sie oft nur das Äußere; wie es im Inneren schmeckt, wissen sie nicht\. Nach außen sind sie also scharfsinnig, im Inneren aber blind\. Was sie von Gott denken, schmeckt nicht im Inneren süß, sondern klingt nach außen, wenn man es anschlägt\. Auch wenn sie mit dem Verstand manches Verborgene erfassen, können sie dessen Süße nicht erfahren\. Und wissen sie auch, wie es beschaffen ist, so wissen sie doch, wie gesagt, nicht, wie es schmeckt\. So kommt es häufig vor, dass sie mit Nachdruck reden, aber nicht danach zu leben wissen\. Darum hat ein Weiser treffend gesagt: „Mir aber gebe Gott, dies aus Überzeugung zu sagen\.[^bible-7a2c2f2e-896a-44c2-a045-ca2e3b6ba370]“ Denn das Wort für Überzeugung, sententia, leitet sich von sensus her, dem Wort für Empfinden\. Wer nicht bloß aus seinem Wissen heraus reden, sondern im eigenen Empfinden erfahren will, was er sagt, der möchte das Rechte, das er versteht, nicht allein aus Wissen, sondern auch aus Überzeugung sagen\. Doch die Überheblichen dringen nicht zum Sinn ihrer eigenen Worte vor\. Denn durch ein gerechtes Urteil wird ihr Geist vom inneren Geschmack weg auf den äußeren Beifall zurückgeworfen, den sie so lieben\. Wahre Erkenntnis dagegen ergreift den Menschen, statt ihn überheblich zu machen\. Wen sie erfüllt, den macht sie nicht stolz, sondern bringt ihn zum Klagen\. Wer von ihr erfüllt ist, will zuerst sich selbst erkennen\. Ist er sich seiner selbst bewusst geworden, so erstarkt er durch diese Erkenntnis umso mehr in der Weisheit, je genauer er in ihr seine eigene Schwäche erkennt\. Gerade die Demut öffnet ihm einen breiteren Weg zu dieser Erkenntnis\. Während er seine eigene Schwäche betrachtet, öffnet ihm die Kenntnis der erhabenen Geheimnisse selbst ihre verborgenen Tiefen\. Unter dem Gewicht dieser Kenntnis wird sein Blick feiner, sodass er zum Verborgenen fortgerissen wird\. Darum findet Elihu den wahren Grund für die Schläge nicht, die der selige Hiob erleidet: Er versteht es nicht, demütig danach zu suchen\. Eher zum Tadel als zum Trost bereit, sagt er: „Darin also bist du nicht im Recht\.[^bible-3bbf1337-e802-48b9-9ad9-3f2e19990703]“
+
+## Bibelverweise
+
+[^bible-3bbf1337-e802-48b9-9ad9-3f2e19990703]: Hi 33,12
+[^bible-7a2c2f2e-896a-44c2-a045-ca2e3b6ba370]: Weish 7,15
