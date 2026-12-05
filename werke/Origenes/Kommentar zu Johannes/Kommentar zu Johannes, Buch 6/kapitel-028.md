@@ -1,0 +1,26 @@
+# Kommentar zu Johannes, Buch 6 – Kapitel 28: Gott kann die Fähigkeit, Jesu Sandalenriemen zu lösen, schon vor der Würdigkeit schenken oder auch Würdigen versagen
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-6#kapitel-587f9631-4cb5-4e96-33ab-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir sollten aber auch prüfen, was bei Lukas und Johannes übereinstimmend ohne die Worte „sich hinabbeugen[^bible-1441638c-dc86-488d-b9f2-53dae7d80033]“ gesagt wird\. Vielleicht kann man sich, wie schon gesagt, hinabbeugen und die Sandalen lösen[^bible-1441638c-dc86-488d-b9f2-53dae7d80033]\. Man kann aber auch die aufrechte Haltung bewahren, zu der das Wort einen erhebt, und dennoch herausfinden, wie sich die Sandalen lösen lassen, die bei der Suche noch gebunden sind\. So kann man sie lösen und das Wort ohne die Sandalen sehen, von allem Niedrigeren entkleidet, für sich allein: den Sohn Gottes\. Nicht „imstande“ zu sein ist aber nicht dasselbe wie nicht „würdig“ zu sein[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b], wie es bei Johannes steht\. Denn auch wer nicht würdig ist, kann die Fähigkeit dazu erlangen; ebenso kann man würdig sein, ohne schon dazu imstande zu sein\.
+
+Wenn nämlich die Gnadengaben auch zum Nutzen gegeben werden[^bible-0b2245ab-2072-46b0-a4a9-166de049a4a3] und nicht nur „nach dem Maß des Glaubens[^bible-57954e5f-2010-4234-9f6d-b8c648a2916e]“, dann wäre es das Werk eines menschenfreundlichen Gottes, zuweilen selbst einem Würdigen die Fähigkeit vorzuenthalten, weil Gott voraussieht, welchen Schaden der daraus erwachsende Dünkel oder Hochmut anrichten würde\. Ebenso entspricht es Gottes Güte, den Empfänger durch seine Wohltat zu übertreffen: Er kommt dem zuvor, der erst noch würdig werden wird, und schmückt ihn schon mit der Fähigkeit, bevor er würdig ist\. So soll er erst nach dem Empfang der Fähigkeit würdig werden\. Er muss also nicht erst würdig sein und damit dem Geber zuvorkommen und seinen Gnadengaben vorgreifen, um die Fähigkeit zu erlangen\. Bei den drei Evangelisten sagt der Täufer also, er sei nicht „imstande“, bei Johannes hingegen, er sei nicht „würdig[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b]“\. Es ist aber nicht ausgeschlossen, dass er, der von sich sagte, er sei nicht dazu imstande, die Fähigkeit später erlangte, auch wenn er noch nicht würdig war\. Ebenso ist es möglich, dass er, der sagte, er sei nicht würdig[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b], damals tatsächlich noch nicht würdig war und es später wurde\.
+
+Es sei denn, jemand wendet ein, die sterbliche Natur könne es nie so weit bringen, dass sie dem Lösen und Tragen gerecht würde\. Dann hätte man recht mit der Aussage, man werde niemals imstande sein, den Riemen der Sandalen zu lösen[^bible-de3c7839-3ccb-402e-b02e-2885f5d9808d], und auch niemals würdig, es zu tun\. Wie viel wir aber auch fassen mögen, es bleibt immer noch etwas, das wir nicht begriffen haben\. Denn in der Weisheit Jesu, des Sohnes Sirachs, heißt es: „Wenn ein Mensch zu Ende gekommen ist, fängt er erst an, und wenn er aufhört, wird er nicht weiterwissen[^bible-9881bd9f-bf80-4f56-b0e9-f7d62273d270]\.“ Betrachten wir noch die „Sandalen“, von denen die drei Evangelisten sprechen, und vergleichen wir sie mit der „Sandale“, die der Jünger Johannes im Singular nennt\. „Ich bin[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b]“, sagt er nämlich, „nicht würdig, ihm den Riemen der Sandale zu lösen[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b]\.“
+
+Vielleicht also hat ihn Gottes Gnade überwunden: Obwohl er von sich aus noch nicht würdig war, den Riemen der einen der beiden Sandalen zu lösen[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b], wurde ihm die Einsicht in Jesu Aufenthalt unter den Menschen geschenkt, für den er auch Zeugnis ablegt\. Doch was danach kommen sollte, hatte er nicht erfasst\. Er wusste nicht, ob Jesus auch dort der Kommende sei, wohin er selbst aus dem Gefängnis nach seiner Enthauptung gelangen sollte, oder ob er einen anderen erwarten müsse[^bible-bd8c83fa-fe5d-42fd-8119-6f1a66fde2ea]\. Deshalb deutet er die Frage, die uns später deutlicher vor Augen tritt, schon hier an, wenn er sagt: „Ich bin nicht würdig, ihm den Riemen der Sandale zu lösen[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b]\.“ Wer aber meint, diese Unterscheidung sei zu spitzfindig, wird die Rede von den Sandalen und die von der Sandale gleichsetzen, als wollte Johannes sagen: „Ich bin ganz und gar nicht würdig, den Riemen auch nur ansatzweise zu lösen, und sei es der Riemen einer einzigen Sandale[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b]\.“ Oder es lässt sich auch so zusammenführen, was bei den vier Evangelisten gesagt wird\.
+
+## Bibelverweise
+
+[^bible-0ace1a99-999c-4904-85b2-d0a153731f9b]: Joh 1,27
+[^bible-0b2245ab-2072-46b0-a4a9-166de049a4a3]: 1Kor 12,7
+[^bible-1441638c-dc86-488d-b9f2-53dae7d80033]: Mk 1,7
+[^bible-57954e5f-2010-4234-9f6d-b8c648a2916e]: Röm 12,6
+[^bible-9881bd9f-bf80-4f56-b0e9-f7d62273d270]: Sir 18,7
+[^bible-bd8c83fa-fe5d-42fd-8119-6f1a66fde2ea]: Mt 11,3
+[^bible-de3c7839-3ccb-402e-b02e-2885f5d9808d]: Lk 3,16
