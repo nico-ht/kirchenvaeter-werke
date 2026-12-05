@@ -1,0 +1,25 @@
+# 69\. Homilie über Johannes – Kapitel 3: Wer statt Goldschmuck Almosen gibt, schmückt die Seele und ermutigt andere zum Geben
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/69-homilie-ueber-johannes#kapitel-53d673da-7280-498a-0ea4-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Fliehen wir also stets vor diesem Ungeheuer\! Es zeigt sich in vielerlei Gestalt und verspritzt überall sein eigentümliches Gift: im Reichtum, im Luxus, in körperlicher Schönheit\. Seinetwegen gehen wir überall über das Nötige hinaus\. Seinetwegen treiben wir übermäßigen Aufwand mit unserer Kleidung und halten uns eine ganze Schar von Dienern\. Seinetwegen verschmähen wir es überall, uns auf das Nötige zu beschränken: in unseren Häusern, bei unserer Kleidung und bei Tisch\. Und die Verschwendung nimmt überhand\. Willst du Ruhm ernten? Gib Almosen, dann werden dich die Engel loben, dann wird Gott dich aufnehmen\. So aber reicht die Bewunderung nicht über die Goldschmiede und Weber hinaus, und du gehst ohne Kranz davon, ja oft erntest du sogar Flüche\. Wenn du aber mit diesen Dingen nicht deinen Körper schmückst, sondern sie dafür aufwendest, den Armen zu essen zu geben, dann wird dir von allen Seiten großer Beifall zuteil, und groß wird das Lob sein\. Gerade wenn du diese Dinge anderen gibst, wirst du sie haben; behältst du sie für dich, dann hast du sie nicht\.
+
+Denn ein Haus ist eine unzuverlässige Schatzkammer, die Hände der Armen aber sind eine sichere\. Warum schmückst du deinen Körper, während deine Seele unbeachtet bleibt und von Unreinheit beherrscht wird? Warum schenkst du deiner Seele nicht ebenso viel Aufmerksamkeit wie deinem Körper? Du müsstest ihr sogar mehr schenken\. Aber wenigstens, meine Lieben, sollten wir uns ebenso sehr um sie kümmern wie um den Körper\. Denn sag mir: Wenn dich jemand vor die Wahl stellte, einen blühenden, gesunden und überaus schönen Körper zu haben und ärmliche Kleider zu tragen oder mit einem entstellten, von Krankheiten geplagten Körper Gold und prächtige Kleider zu tragen, wäre dir eine Schönheit, die dir von Natur aus eigen ist, nicht viel lieber als eine, die von den Kleidern abhängt, die du trägst? Und beim Körper willst du dich so entscheiden, bei der Seele aber umgekehrt? Wenn deine Seele hässlich, unansehnlich und schwarz ist, meinst du dann, mit Goldschmuck irgendetwas zu gewinnen?
+
+Was für ein Wahnsinn\! Schmück dich stattdessen im Innern: Leg diese Halsketten deiner Seele um\. Was du am Körper trägst, kommt weder seiner Gesundheit noch seiner Schönheit zugute, denn solcher Schmuck macht Schwarzes nicht weiß und Hässliches weder schön noch ansehnlich\. Legst du ihn aber deiner Seele um, machst du sie bald weiß statt schwarz, schön und ansehnlich statt hässlich und unansehnlich\. Das sind nicht meine Worte, sondern die des Herrn selbst\. Er sagt: ‚„Auch wenn eure Sünden scharlachrot sind, werde ich sie weiß machen wie Schnee[^bible-ff395e52-e1bd-4054-ba7e-dca352641e4c]“\.‘ Und: ‚Gebt Almosen, und alles wird für euch rein sein[^bible-fa94c185-3fd1-4eb6-9ef0-4c50122db90d]\.‘ Mit einer solchen Gesinnung machst du nicht nur dich selbst schön, sondern auch deinen Mann\.
+
+Denn wenn eure Männer sehen, dass ihr diesen äußeren Schmuck ablegt, brauchen sie nicht mehr viel auszugeben\. Weil sie dann nicht mehr so viel ausgeben müssen, werden sie sich jeder Habgier enthalten und eher bereit sein, Almosen zu geben\. Und auch ihr könnt ihnen dann ohne Scheu den passenden Rat geben\. Jetzt aber fehlt euch dazu jede Autorität\. Denn mit welchem Mund wollt ihr davon sprechen? Mit welchen Augen wollt ihr euren Männern ins Gesicht sehen und sie um Geld für Almosen bitten, wenn ihr das meiste für die Kleidung eures Körpers ausgebt? Wenn du deinen Goldschmuck ablegst, wirst du ohne Scheu mit deinem Mann über das Almosengeben sprechen können\. Selbst wenn du nichts erreichst, hast du alles getan, was an dir liegt\. Doch ich würde eher sagen: Es kann gar nicht ausbleiben, dass eine Frau ihren Mann gewinnt, wenn sie gerade durch ihre Taten spricht[^bible-cce92412-d597-4f0f-b58d-a5fa565776e1]\.
+
+‚Denn woher weißt du, Frau, ob du deinen Mann retten wirst[^bible-2d42ecbb-ef88-428c-bb0b-f47faf21eafe]?‘ Wie du nun für dich selbst und für ihn Rechenschaft ablegen wirst, so wirst du auch eine doppelte Krone erhalten, wenn du all diese Eitelkeit ablegst\. Du wirst deine Krone tragen, mit deinem Mann durch jene ungetrübten Zeiten hindurch triumphieren und die ewigen Güter genießen\. Mögen wir sie alle erlangen durch die Gnade und liebevolle Güte unseres Herrn Jesus Christus, dem die Ehre sei von Ewigkeit zu Ewigkeit\. Amen\.“
+
+## Bibelverweise
+
+[^bible-2d42ecbb-ef88-428c-bb0b-f47faf21eafe]: 1Kor 7,16
+[^bible-cce92412-d597-4f0f-b58d-a5fa565776e1]: 1Petr 3,1
+[^bible-fa94c185-3fd1-4eb6-9ef0-4c50122db90d]: Lk 11,41
+[^bible-ff395e52-e1bd-4054-ba7e-dca352641e4c]: Jes 1,18
