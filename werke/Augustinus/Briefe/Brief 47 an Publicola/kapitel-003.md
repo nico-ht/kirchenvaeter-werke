@@ -1,0 +1,18 @@
+# Brief 47 an Publicola – Kapitel 3: Opferbräuche machen den Gebrauch nicht unrein, doch Götzendienst und private Aneignung von Kultgut sind verboten
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/brief-47-an-publicola#kapitel-9b79b166-8bd2-4bb9-ee9c-08df504f76ce).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wird ferner mit Wissen eines Christen etwas von der Tenne oder aus der Kelter für Opfer an die Dämonen genommen, so sündigt er, wenn er es geschehen lässt, obwohl er es verhindern kann\. Erfährt er aber erst hinterher davon oder konnte er es nicht verhindern, dann kann er verwenden, was von den Feldfrüchten übrig ist: Es ist rein\. So nutzen wir auch Quellen, aus denen, wie wir ganz sicher wissen, Wasser für Opfer geschöpft wird\. Dasselbe gilt für die Bäder\. Wir haben ja auch keine Bedenken, die Luft zu atmen, in die, wie wir wissen, der Rauch von all den Altären und Räucheropfern für die Dämonen aufsteigt\. Daraus geht hervor, was verboten ist: etwas zu Ehren fremder Götter zu gebrauchen oder es so anzunehmen, dass es aussieht, als gebrauchten wir es zu ihren Ehren\. Denn auch wenn wir es innerlich verachten, ermutigen wir damit diejenigen, die unsere Haltung nicht kennen, solche Dinge zu verehren[^bible-0943d0c8-3d66-4614-8745-3b7189da96d7]\. Wenn wir mit der nötigen Vollmacht Tempel, Götzenbilder, heilige Haine oder dergleichen zerstören, ist zwar offenkundig, dass wir sie damit nicht ehren, sondern vielmehr verabscheuen\. Trotzdem dürfen wir uns nichts davon allein für den eigenen, privaten Gebrauch aneignen\. Es soll ja erkennbar sein, dass wir all dies aus Frömmigkeit zerstören und nicht aus Habgier\. Werden diese Dinge dagegen dem gemeinsamen statt dem eigenen, privaten Gebrauch zugeführt oder der Verehrung des wahren Gottes gewidmet, dann geschieht mit ihnen dasselbe wie mit den Menschen selbst, wenn aus Frevlern und Gottlosen Anhänger des wahren Glaubens werden\. Das hat Gott offenbar durch die Schriftzeugnisse gelehrt, die du selbst angeführt hast: Er befahl, Holz aus dem Hain der fremden Götter für ein Brandopfer zu verwenden[^bible-7bae5416-bc53-43cb-8c15-e8383e370d5a] und alles Gold, Silber und Bronzegerät aus Jericho in die Schatzkammern des Herrn zu bringen[^bible-5248f626-85f2-47ed-8932-fe8a3d2d1947]\. Daher ist auch klar, wie das Wort im Deuteronomium zu verstehen ist: „Du sollst ihr Silber oder Gold nicht begehren und dir nichts davon nehmen, damit du dich dadurch nicht verfehlst; denn es ist dem Herrn, deinem Gott, ein Gräuel\. Du sollst nichts Verfluchtes in dein Haus bringen, sonst verfällst du ebenso dem Bann wie das Verfluchte\. Du wirst dich heftig daran stoßen, und jener Gräuel wird dich durch und durch verunreinigen, denn er steht unter dem Bann[^bible-59ce4960-ce8d-4620-bf3a-6c131a1c0b63]\.“ Entweder ist in solchen Fällen der private Gebrauch selbst verboten, oder es ist verboten, etwas davon so ins Haus zu bringen[^bible-d6a8e9f7-0bd8-4dc4-badd-42a63980886c], dass es verehrt wird\. Denn dann ist es ein Gräuel und ein Fluch[^bible-d6a8e9f7-0bd8-4dc4-badd-42a63980886c], nicht aber, wenn man solche Dinge ganz offen zerstört und damit ihrer frevelhaften Verehrung ein Ende setzt\.
+
+## Bibelverweise
+
+[^bible-0943d0c8-3d66-4614-8745-3b7189da96d7]: 1Kor 8,10
+[^bible-5248f626-85f2-47ed-8932-fe8a3d2d1947]: Jos 6,19
+[^bible-59ce4960-ce8d-4620-bf3a-6c131a1c0b63]: Dtn 7,25–Dtn 7,26
+[^bible-7bae5416-bc53-43cb-8c15-e8383e370d5a]: Ri 6,26
+[^bible-d6a8e9f7-0bd8-4dc4-badd-42a63980886c]: Dtn 7,26

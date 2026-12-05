@@ -1,0 +1,16 @@
+# Brief 47 an Publicola – Kapitel 4: Erst die Weihung macht eine Speise zur Götzenopferspeise, und wer sie unwissentlich isst, sündigt nicht
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/brief-47-an-publicola#kapitel-ae94c90a-25c6-445f-ee9d-08df504f76ce).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Was aber die Götzenopferspeisen angeht[^bible-cffc4a45-1a70-4bee-b9be-8fde646cb63b], kannst du sicher sein: Wir brauchen nicht mehr zu beachten, als der Apostel geboten hat\. Ruf dir deshalb seine Worte dazu in Erinnerung\. Wären sie unklar, würden wir sie so gut wie möglich erläutern\. Wer aber später, ohne es zu wissen, dieselbe Speise isst, die er zuvor als Götzenopferspeise zurückgewiesen hat, sündigt nicht\. Gemüse oder irgendeine andere Frucht gehört, auf welchem Feld sie auch wächst, dem, der sie geschaffen hat\. Denn „dem Herrn gehört die Erde und alles, was sie erfüllt[^bible-2217bbc6-fde7-4e51-bef1-286081f78f98]“, und „alles, was Gott geschaffen hat, ist gut[^bible-51a7b6af-b565-4a54-ba21-505c3d1b9128]“\. Wird aber das, was auf den Feldern wächst, einem Götzen geweiht oder geopfert, dann muss man es zu den Götzenopferspeisen rechnen\. Wir müssen nämlich achtgeben: Wenn wir meinen, man dürfe kein Gemüse essen, das im Garten eines Götzentempels wächst, müssten wir folgerichtig auch meinen, der Apostel hätte in Athen nichts essen dürfen, weil die Stadt Minerva gehörte und ihrer göttlichen Macht geweiht war\. Dieselbe Antwort würde ich auch für einen Brunnen oder eine Quelle im Tempel geben\. Mehr Anlass zu Bedenken gibt es freilich, wenn etwas von den Opfern in die Quelle oder den Brunnen geworfen wird\. Doch mit der Luft verhält es sich ebenso, denn sie nimmt all den Rauch auf, von dem wir oben gesprochen haben\. Wenn man aber darin einen Unterschied sieht, dass das Opfer, dessen Rauch sich mit der Luft vermischt, nicht der Luft selbst dargebracht wird, sondern irgendeinem Götzen oder Dämon, während man bisweilen Opfergaben so ins Wasser wirft, dass das Opfer dem Wasser selbst gilt, so verzichten wir doch auch nicht deshalb auf das Licht dieser Sonne, weil Frevler nicht aufhören, ihr zu opfern, wo immer sie es können\. Auch den Winden wird geopfert, und doch ziehen wir so großen Nutzen aus ihnen, obwohl sie selbst den Rauch eben dieser Opfer gewissermaßen einzusaugen und zu verschlingen scheinen\. Wenn jemand im Zweifel ist, ob ein Stück Fleisch Opferfleisch ist, und es tatsächlich keines ist, dann sündigt er gewiss nicht, wenn er erkannt hat, dass es keines ist, und davon isst\. Denn es ist kein Opferfleisch, und er hält es auch nicht mehr dafür, selbst wenn er es zuvor dafür gehalten hat\. Es ist ja nicht verboten, sein Denken zu berichtigen und vom Irrtum zur Wahrheit zu gelangen\. Wer dagegen etwas Böses für gut hält und es tut, sündigt eben dadurch, dass er es für gut hält\. So verhält es sich mit allen Sünden aus Unwissenheit: Man meint, recht zu handeln, obwohl man Unrecht tut\.
+
+## Bibelverweise
+
+[^bible-2217bbc6-fde7-4e51-bef1-286081f78f98]: 1Kor 10,26
+[^bible-51a7b6af-b565-4a54-ba21-505c3d1b9128]: 1Tim 4,4
+[^bible-cffc4a45-1a70-4bee-b9be-8fde646cb63b]: 1Kor 8,1
