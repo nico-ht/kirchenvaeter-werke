@@ -1,0 +1,39 @@
+# 15\. Homilie über Johannes – Kapitel 2: Der „Schoß des Vaters“ bezeichnet den wahren, gleich ewigen Sohn, der den Vater ganz kennt
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/johannes-chrysostomus-15-homilie-ueber-johannes#kapitel-8998303f-60a3-46c9-0dfb-08df4f3010ec).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So wurde er selbst für die Engel erst sichtbar, als er das Fleisch annahm[^bible-0c21dd99-82ba-40ab-9346-0644b5aa449f]\. Vorher aber sahen sie ihn nicht auf diese Weise, denn sein Wesen war auch für sie unsichtbar\.
+
+„Wie kommt es dann“, fragt jemand, „dass Christus sagte: ‚Verachtet keinen von diesen Kleinen, denn ich sage euch: Ihre Engel schauen stets das Angesicht meines Vaters im Himmel[^bible-293aa279-1ec2-44de-987b-a69b01b89560]‘? Hat Gott also ein Angesicht, und setzen ihm die Himmel Grenzen?“ Wer ist so verrückt, das zu behaupten? Was bedeuten die Worte dann? Wenn er sagt: „Selig sind die, die reinen Herzens sind, denn sie werden Gott sehen[^bible-8ed79256-70e5-4b67-84a4-7d2b1800195c]“, meint er damit die geistige Schau, die uns möglich ist, und dass wir Gott in Gedanken gegenwärtig haben\. Entsprechend müssen wir es bei den Engeln verstehen: Weil ihre Natur rein ist und keinen Schlaf kennt, tun sie nichts anderes, als sich Gott stets vor Augen zu stellen\. Darum sagt Christus auch: „Niemand kennt den Vater außer dem Sohn[^bible-e408e0a3-24a7-4a89-9ad5-d3e27d237d63]\.“ Sind wir also alle ohne Erkenntnis? Gott bewahre\! Aber niemand kennt ihn so, wie der Sohn ihn kennt\. Viele haben ihn auf die Weise gesehen, die ihnen vergönnt war, doch niemand hat sein Wesen geschaut\. Ebenso kennen viele von uns Gott, doch was seine Substanz ist, weiß allein der, der aus ihm gezeugt wurde\. Denn mit „Erkenntnis“ meint Christus hier, dass einer eine genaue Vorstellung vom anderen hat und ihn ganz erfasst, so wie der Vater den Sohn kennt\. „Wie der Vater mich kennt, so kenne auch ich den Vater[^bible-14a4ccd6-f7b6-4361-ab57-144a80a510ea]\.“
+
+Achte also darauf, wie viel in den Worten des Evangelisten liegt\. Nachdem er gesagt hat: „Niemand hat Gott je gesehen[^bible-f80780e9-4f68-4a1e-a0c4-12c8be587db2]“, fährt er nicht fort: „Der Sohn, der ihn gesehen hat, hat ihn kundgetan[^bible-f80780e9-4f68-4a1e-a0c4-12c8be587db2]\.“ Vielmehr geht er mit den Worten „der im Schoß des Vaters ist[^bible-f80780e9-4f68-4a1e-a0c4-12c8be587db2]“ über das „Sehen“ hinaus\. Denn „im Schoß zu wohnen[^bible-f80780e9-4f68-4a1e-a0c4-12c8be587db2]“ ist weit mehr als „zu sehen“\. Wer nur „sieht“, kennt das, was er sieht, nicht in jeder Hinsicht genau\. Wer aber „im Schoß wohnt[^bible-f80780e9-4f68-4a1e-a0c4-12c8be587db2]“, dem kann nichts unbekannt sein\. Wenn du nun hörst: „Niemand kennt den Vater außer dem Sohn[^bible-e408e0a3-24a7-4a89-9ad5-d3e27d237d63]“, könntest du behaupten, der Sohn kenne den Vater zwar besser als alle anderen, wisse aber nicht, wie groß der Vater ist\. Damit du das nicht behauptest, sagt der Evangelist, dass er im Schoß des Vaters wohnt[^bible-f80780e9-4f68-4a1e-a0c4-12c8be587db2]\. Und Christus selbst erklärt, dass er ihn ebenso gut kennt, wie der Vater den Sohn kennt[^bible-14a4ccd6-f7b6-4361-ab57-144a80a510ea]\.
+
+Frag also den, der widerspricht: „Sag mir, kennt der Vater den Sohn?“ Wenn er nicht verrückt ist, wird er gewiss mit „Ja“ antworten\. Frag dann weiter: „Sieht er ihn ganz genau und kennt er ihn ebenso genau? Erkennt er klar, was der Sohn ist?“ Auch das wird er gewiss einräumen\. Schließe nun daraus, wie genau der Sohn den Vater kennt\. Denn er sagt: „Wie der Vater mich kennt, so kenne auch ich den Vater[^bible-041435aa-ed1d-4b22-8b22-da32e9b5775d]\.“ Und an anderer Stelle: „Nicht dass jemand den Vater gesehen hätte außer dem, der von Gott ist[^bible-2cb23c65-b1df-4389-98bd-1cad40707636]\.“ Deshalb spricht der Evangelist, wie ich schon sagte, vom „Schoß[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec]“\. Mit diesem einen Wort will er uns all dies zeigen: dass Vater und Sohn ihrem Wesen nach eng miteinander verwandt sind und einander sehr nahestehen, dass sich ihre Erkenntnis in nichts unterscheidet und dass ihre Macht gleich ist\.
+
+Denn der Vater hätte niemanden von anderem Wesen in seinem Schoß[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec]\. Und wäre der Sohn nur einer von vielen Dienern, hätte er es nicht gewagt, im Schoß[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec] seines Herrn zu wohnen\. Denn das kommt nur einem wahren Sohn zu, der großes Vertrauen zu seinem Vater hat und ihm in nichts nachsteht\.
+
+Willst du auch erfahren, dass der Sohn ewig ist? Höre, was Mose über den Vater sagt\. „Als er fragte, was er den Juden antworten solle, wenn sie von ihm wissen wollten[^bible-04949d57-06d3-482e-b3b0-b5df421335d8]“, „wer ihn gesandt habe[^bible-04949d57-06d3-482e-b3b0-b5df421335d8]“, hörte er diese Worte: „Sag[^bible-23d1e851-70d0-4931-9e0c-3cc2d4e5c5e9]: ‚ICH BIN hat mich gesandt[^bible-23d1e851-70d0-4931-9e0c-3cc2d4e5c5e9]\.‘“ Der Ausdruck „ICH BIN[^bible-23d1e851-70d0-4931-9e0c-3cc2d4e5c5e9]“ bezeichnet nun das ewige Sein, das Sein ohne Anfang, das wirkliche und unbedingte Sein\. Dasselbe besagt auch der Ausdruck „war am Anfang[^bible-96d53786-2dad-468a-a15d-e8117a7830a0]“, denn er weist auf das ewige Sein hin\. Johannes gebraucht dieses Wort also, um zu zeigen, dass der Sohn von Ewigkeit zu Ewigkeit im Schoß des Vaters[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec] ist\. Damit du nicht aus dem gleichen Namen schließt, er sei einer von denen, die aus Gnade zu Söhnen werden, steht zunächst der bestimmte Artikel dabei, der ihn von denen unterscheidet, die es aus Gnade sind\.
+
+Wenn dir das aber nicht genügt, wenn du noch immer zur Erde blickst, dann höre einen noch eindeutigeren Namen: „Eingeborener[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec]“\. Wenn du selbst danach noch nach unten blickst, sagt der heilige Johannes: „Dann scheue ich mich nicht, auf Gott einen Ausdruck anzuwenden, der dem Menschen zukommt\. Ich meine das Wort ‚Schoß[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec]‘\. Vermute nur nichts Herabsetzendes darin\.“ Siehst du, wie gütig und fürsorglich der Herr ist? Gott gebraucht für sich selbst Ausdrücke, die seiner unwürdig sind, damit du selbst durch solche Worte hindurchblickst und zu einer großen und erhabenen Vorstellung von ihm gelangst\. Und du bleibst unten? Sag mir doch: Warum steht hier dieses grobe, fleischliche Wort „Schoß[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec]“? Sollen wir etwa meinen, Gott sei ein Körper? Weg mit dem Gedanken\! Das sagt Johannes keineswegs\. Warum steht das Wort dann hier? Wenn es nämlich weder erweist, dass der Sohn ein wahrer Sohn ist, noch dass Gott kein Körper ist, dann erfüllt es keinen Zweck und ist ganz überflüssig eingefügt\. Warum steht es dann hier?
+
+Denn ich werde nicht aufhören, dir diese Frage zu stellen\. Ist es nicht ganz klar, dass dieses Wort nur dazu da ist, uns erkennen zu lassen, dass der Eingeborene[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec] ein wahrer Sohn und ebenso ewig ist wie der Vater?
+
+## Bibelverweise
+
+[^bible-041435aa-ed1d-4b22-8b22-da32e9b5775d]: Joh 10,15
+[^bible-04949d57-06d3-482e-b3b0-b5df421335d8]: Ex 3,13
+[^bible-0c21dd99-82ba-40ab-9346-0644b5aa449f]: 1Tim 3,16
+[^bible-14a4ccd6-f7b6-4361-ab57-144a80a510ea]: Joh 10,15
+[^bible-23d1e851-70d0-4931-9e0c-3cc2d4e5c5e9]: Ex 3,14
+[^bible-293aa279-1ec2-44de-987b-a69b01b89560]: Mt 18,10
+[^bible-2cb23c65-b1df-4389-98bd-1cad40707636]: Joh 6,46
+[^bible-680eb2a8-7d14-480c-bf2c-dc8cedd82fec]: Joh 1,18
+[^bible-8ed79256-70e5-4b67-84a4-7d2b1800195c]: Mt 5,8
+[^bible-96d53786-2dad-468a-a15d-e8117a7830a0]: Joh 1,1
+[^bible-e408e0a3-24a7-4a89-9ad5-d3e27d237d63]: Mt 10,27
+[^bible-f80780e9-4f68-4a1e-a0c4-12c8be587db2]: Joh 1,18
