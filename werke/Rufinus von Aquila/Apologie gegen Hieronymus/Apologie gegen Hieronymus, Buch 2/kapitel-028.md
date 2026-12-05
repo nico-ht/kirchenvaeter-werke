@@ -1,0 +1,23 @@
+# Apologie gegen Hieronymus, Buch 2 – Kapitel 28: Hieronymus verschont selbst Ambrosius nicht und widerruft sein Lob verdienter Lehrer wie das des Autors
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-2#kapitel-300944f0-5cfb-4ffd-ffd2-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ihr habt gehört, wie er den Mann, den er zuvor einen Raben und durch und durch finster genannt hatte, nun wieder eine kleine Krähe nennt, die sich mit fremden Federn oder Farben schmückt\. Ihr habt gehört, wie schändlich er ihn zerreißt und wie er einem Mann, den Gott zur Ehre der Kirchen Christi erwählt hat, alles Mannhafte abspricht\. Vor den Königen, die ihn verfolgten, sprach dieser Mann von den Zeugnissen des Herrn und wurde nicht zuschanden[^bible-5443e459-aab9-4425-93c9-44f583bff7c9]\. Der heilige Ambrosius hat über den Heiligen Geist nicht nur mit Worten, sondern auch mit seinem Blut geschrieben\. Denn er bot seinen Verfolgern sein Blut dar und vergoss es, soweit es an ihm lag\. Gott aber bewahrte ihn noch für andere Mühen\. Und selbst wenn er unseren griechischen katholischen Schriftstellern gefolgt ist und etwas aus ihren Schriften übernommen hat, hättest du es dir deshalb nicht gleich zum wichtigsten Anliegen machen und alle Mühe und allen Eifer darauf richten sollen, das Buch des Didymus über den Heiligen Geist zu übersetzen, damit Ambrosius’ Diebstähle ans Licht kämen\. Vielleicht war Ambrosius sogar gezwungen, zur Feder zu greifen, um den damals rasenden Häretikern zu antworten\.
+
+Ist das christliche Zurückhaltung? Befolgen wir so die Mahnungen des Apostels, der sagt: „Nichts aus Streitsucht und nichts aus eitlem Ruhmstreben[^bible-40c78848-91dc-4be6-b461-60a4ad654750]“? Und wie kommt es dann, um dasselbe noch einmal zu sagen, dass du, der du predigst, man dürfe nicht stehlen, selbst stiehlst[^bible-dede8698-33d5-442a-92b9-3009fe0ef3ae]? Eben noch hast du gesagt, man werfe dir vor, du hättest bei deiner Auslegung zu Micha Worte des Origenes gestohlen\. Den Diebstahl hast du zwar nicht geleugnet, aber du sagst: „Was jene für eine schwere Schmähung gegen mich halten, gilt mir als höchstes Lob, will ich doch den nachahmen, der allen Verständigen und auch uns gefällt\.“ Deine Diebstähle tragen dir höchstes Lob ein; ihre Diebstähle machen die anderen in deinen Augen zu Raben und kleinen Krähen\. Wenn du recht daran tust, Origenes nachzuahmen, dem du den Rang gleich nach den Aposteln gibst, warum machst du dann den nieder, der Didymus gefolgt ist, den du doch ebenfalls einen Propheten nennst und als apostolischen Mann bezeichnest?
+
+Wenn du also nicht einmal einen so großen Mann wie Ambrosius verschont hast und wenn du Origenes, von dem du schreibst, er komme gleich nach den Aposteln und gefalle allen Verständigen, mit tausend weiteren Lobesworten bis in den Himmel gehoben hast, nicht in zwei deiner Schriften, wie du sagst, sondern in zahllosen, und nun den, den du einst zum Apostel gemacht hast, wieder zum Häretiker machst; wenn du ferner eben diesen Didymus jetzt als sehenden Propheten bezeichnest, der das Auge der Braut aus dem Hohenlied[^bible-9cdaa03f-dc98-4ba0-a871-4a287ca70b71] hat und seinen Gedanken nach ein apostolischer Mann ist, ihn dann wieder als verkehrten Lehrer anklagst und ihn, wie du sagst, mit deinem Zensorenstrich aussonderst und unter die Häretiker einreihst: Von wem du diesen Zensorenstrich hast, weiß ich nicht\. Wir wissen ja: Petrus hat die Schlüssel einmal von Christus empfangen[^bible-ce977e49-9138-48c8-b138-7841a29545f0]\. Welcher Geist heutzutage solche Zensorenstriche verteilt, musst du selbst wissen\. Wenn du also, sage ich, alle diese Männer mit demselben Mund wieder verurteilst, mit dem du sie gelobt hast[^bible-b83b5439-e9b5-4389-95ab-b0679d92a64a], warum sollte ich, ein Floh neben ihnen, mich darüber beklagen, dass du mich jetzt zerreißt? Mich hast du doch früher in deinen Briefen gelobt und in deinen Chroniken wegen des, wie du sagst, edlen Lebenswandels mit Florentius und Bonosus in eine Reihe gestellt\.
+
+## Bibelverweise
+
+[^bible-40c78848-91dc-4be6-b461-60a4ad654750]: Phil 2,3
+[^bible-5443e459-aab9-4425-93c9-44f583bff7c9]: Ps 119,46
+[^bible-9cdaa03f-dc98-4ba0-a871-4a287ca70b71]: Hld 4,9
+[^bible-b83b5439-e9b5-4389-95ab-b0679d92a64a]: Jak 3,10
+[^bible-ce977e49-9138-48c8-b138-7841a29545f0]: Mt 16,19
+[^bible-dede8698-33d5-442a-92b9-3009fe0ef3ae]: Röm 2,21

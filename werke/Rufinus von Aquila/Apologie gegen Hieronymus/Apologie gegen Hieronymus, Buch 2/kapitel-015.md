@@ -1,0 +1,25 @@
+# Apologie gegen Hieronymus, Buch 2 – Kapitel 15: Der Autor beruft sich auf christliche Lehrer und wendet den Vorwurf des Selbstunterrichts gegen Hieronymus’ Lehrerwahl
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-2#kapitel-5ff613ac-390f-42e4-ffc5-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das aber ist ganz unbedeutend und kaum eine Antwort wert\. Er zählt seine Lehrer auf, die er, wie er sagt, aus der Synagoge gekauft hat, und fügt als Seitenhieb gegen uns hinzu: „Ich habe mich nämlich nicht selbst unterrichtet wie manch anderer\.“ Dabei hat er zweifellos uns im Blick, gegen die er von Anfang an die ganze Wucht seiner Schmähungen gerichtet hat\. Ich wundere mich, dass er das sagen wollte, wo er doch einen stärkeren und triftigeren Grund gehabt hätte, mich herabzusetzen: Ich habe lange bei vielen hervorragenden Lehrern verweilt und doch nichts vorzuweisen, was ihres Wirkens als Lehrer oder ihrer Unterweisungen würdig wäre\. Er dagegen hat in seinem ganzen Leben keine vollen dreißig Tage in Alexandria verbracht, wo Didymus war\. Dennoch prahlt er in beinahe allen seinen Schriften lang und breit damit, ein Schüler des sehenden Didymus zu sein und Didymus als Wegweiser, das heißt als Lehrer, in den Heiligen Schriften gehabt zu haben\.
+
+Und all den Stoff für diese Prahlerei hat er sich in einem einzigen Monat verschafft\. Ich habe mich um Gottes willen sechs Jahre dort aufgehalten und nach einiger Zeit noch einmal zwei\. Dort war Didymus, mit dem allein du prahlst, und dort waren andere, die ihm in nichts nachstanden und die du nicht einmal vom Sehen kennst: Serapion und Menites, Männer, die sich in Wesen, Lebenswandel und Gelehrsamkeit wie Brüder glichen\. Dort war der alte Paulus, ein Schüler des Märtyrers Petrus\. Und um zu den Lehrern in der Wüste zu kommen, denen wir uns aufmerksamer und öfter widmeten: Dort waren Makarius, der Schüler des Antonius, der andere Makarius, Isidor und Pambas, allesamt Freunde Gottes[^bible-a804502f-355a-43df-9ee3-f5bf712585f1], die uns lehrten, was sie selbst von Gott lernten\. Wie viel Stoff zum Prahlen hätte ich mit all diesen Männern, wenn es sich gehörte oder von Nutzen wäre?
+
+Aber ich schäme mich, das alles noch einmal aufzuzählen, um dir zu zeigen, dass es nicht, wie du behauptest, unserer Begabung an Lehrern fehlte, sondern dass vielmehr diesen Lehrern gegenüber unsere Begabung nicht ausreichte, was mich noch mehr schmerzt\. Doch warum bin ich so dumm und zähle diese heiligen christlichen Männer auf? Nicht ihretwegen sagt er, wir hätten uns selbst unterrichtet, sondern weil wir seinen Barrabas aus der Synagoge nicht als Lehrer angenommen haben und weil uns Porphyrius’ Einführung nicht den Zugang zur Logik eröffnet hat\. Verzeih mir, dass ich lieber als unerfahren und ungebildet gelten wollte, als ein Schüler des Barrabas genannt zu werden\. Als Christus und Barrabas zugleich zur Wahl standen[^bible-7148ebf1-c08c-4f8e-a5ef-3b85226533aa], habe ich, der vermeintlich Unerfahrene, Christus gewählt\. Du aber schreist, wie ich sehe, mit denen, die sagen: „Nicht diesen, sondern Barrabas[^bible-c3b870dc-85a2-4dbe-8240-c0520fc80dd6]\!“ Denn sag mir doch: Was hat dich dein Porphyrius gelehrt, der Bände voll Lästerungen gegen die Christen und gegen unseren Glauben geschrieben hat?
+
+Was haben dich diese Lehrer, mit denen du so sehr prahlst, Gutes gelehrt: der eine von den Götzen der Dämonen, der andere, wie du sagst, aus der Synagoge des Satans[^bible-896cd093-106e-41c9-a94d-bbcdf50c5ace]? Ich sehe nichts als das, was sie selbst wussten\. Porphyrius hat dich nämlich gelehrt, schlecht über Christen zu reden, Jungfrauen, Enthaltsame, Diakone und Presbyter niederzumachen und in deinen veröffentlichten Schriften ausnahmslos jeden Rang und Stand unter den Christen in Verruf zu bringen\. Dein Barrabas aus der Synagoge dagegen, an Christi Stelle gewählt[^bible-c3b870dc-85a2-4dbe-8240-c0520fc80dd6], hat dich gelehrt, die Auferstehung des Fleisches nicht in Kraft, sondern in Gebrechlichkeit[^bible-0f23a91b-a40d-47be-8b43-5eb5c88aa4a0] zu erhoffen und ein Freund des tötenden Buchstabens[^bible-e4ab9a05-f1ff-4f00-b8aa-c387a995b5db] und ein Feind des Geistes, der lebendig macht[^bible-e4ab9a05-f1ff-4f00-b8aa-c387a995b5db], zu werden\. Und noch manches andere, was mehr im Verborgenen liegt, wird später zu gegebener Zeit zur Sprache kommen, wenn es die Sache verlangt\.
+
+## Bibelverweise
+
+[^bible-0f23a91b-a40d-47be-8b43-5eb5c88aa4a0]: 1Kor 15,43
+[^bible-7148ebf1-c08c-4f8e-a5ef-3b85226533aa]: Mt 27,17
+[^bible-896cd093-106e-41c9-a94d-bbcdf50c5ace]: Offb 3,9
+[^bible-a804502f-355a-43df-9ee3-f5bf712585f1]: Weish 7,27
+[^bible-c3b870dc-85a2-4dbe-8240-c0520fc80dd6]: Joh 18,40
+[^bible-e4ab9a05-f1ff-4f00-b8aa-c387a995b5db]: 2Kor 3,6

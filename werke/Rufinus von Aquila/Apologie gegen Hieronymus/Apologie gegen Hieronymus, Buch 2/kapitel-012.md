@@ -1,0 +1,12 @@
+# Apologie gegen Hieronymus, Buch 2 – Kapitel 12: Hieronymus nennt seine eigenen Lehren heidnisch, obwohl er wie Origenes Gottes Gerechtigkeit verteidigen will
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-2#kapitel-a8cd917a-91bf-4837-ffc2-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aber sehen wir, was er sonst noch beanstandet\. Das seien Lehren der Heiden, sagt er\. Seht, mit welchem Urteil er sich selbst verurteilt\! Lehren der Heiden nennt er, was er selbst niederschreibt\. Er strauchelt, doch man muss ihm die Hand reichen und darf ihn nicht allzu sehr bedrängen\. Denn er gibt sich ganz dem Höhenflug seiner Beredsamkeit hin und lässt sich von Schmähungen und Angriffen fortreißen\. Dabei vergisst er sich selbst und verliert den Halt an der Vernunft\. Verurteile dich nicht vorschnell selbst, Bruder, auch noch in Fragen, die nicht entscheidend sind\. Weder du noch Origenes seid gleich zu den Heiden zu zählen, wenn du gesagt hast, jede Seele habe sich die Ursachen der Ungleichheit schon durch die Regungen und Empfindungen ihres früheren Lebens im Himmel selbst geschaffen\. Ihr wolltet ja, wie du selbst gesagt hast, Gottes Gerechtigkeit verteidigen und denen entgegentreten, die behaupten, alles werde entweder vom Schicksal oder vom Zufall bewegt\. Und ihr wolltet zeigen, dass Gottes Vorsehung, die alles lenkt, gerecht ist\. Ebenso wenig seid ihr zu den Heiden zu zählen, wenn du auch gesagt hast, es entspreche jener guten, unwandelbaren und einfachen Natur der Trinität, dass Gott am Ende aller Dinge seine ganze Schöpfung wieder in den Zustand versetze, in dem sie ursprünglich geschaffen wurde, und dass er nach langen Strafen, die an Dauer ganzen Weltaltern gleichkommen, den Strafen irgendwann ein Ende setze, als einer, der heilt und für andere sorgt\. Denn diese Strafen lege Gott jedem Einzelnen nicht so sehr aus Zorn als vielmehr aus Fürsorge auf, ist er doch frei vom Makel der Ermahnung\.
+
+Wie viel Wahrheit nun in dem liegt, was ihr gesagt habt, mag Gott beurteilen\. Mir scheint darin jedenfalls nicht viel zu liegen, was Gott gegenüber ehrfurchtslos wäre, und nichts Heidnisches, zumal wenn ihr das in der Absicht sagt, Gottes Gerechtigkeit zu verteidigen, mit welchen Gründen auch immer\.

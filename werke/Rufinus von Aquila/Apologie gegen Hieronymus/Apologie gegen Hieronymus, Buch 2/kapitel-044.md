@@ -1,0 +1,12 @@
+# Apologie gegen Hieronymus, Buch 2 – Kapitel 44: Hieronymus ändert die Heilige Schrift und duldet nicht einmal Auslassungen in menschlichen Schriften
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-2#kapitel-0ebe880b-71f4-46f2-ffe2-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch ich habe dargelegt, was mich zum Übersetzen bewogen hat, damit er weiß: Ich habe das nicht aus Streitsucht vorgebracht, wie er selbst es zu tun pflegt, und auch nicht aus Rivalität, sondern aus der Notwendigkeit heraus, die ich oben erläutert habe\. Es ging darum, Material für ein gutes und nützliches Werk bereitzustellen, damit derjenige, der selbst noch ungeübt an einem kleinen Werk aus alter Zeit baute, daraus ein wenig Gliederung oder Farbe gewinnen konnte\. Sehen wir nicht, wie alte Häuser Neubauten zugutekommen? Manchmal holt man einen Stein aus einem verborgenen, schwer zugänglichen Teil eines alten Hauses, damit er die Fassade des neuen Hauses ziert und seinen Eingang schmückt\. Und manchmal gibt ein einziger fester alter Balken dem ganzen Neubau Halt\. Gehen wir also jetzt gegen die vor, die beim Neubau das Alte sinnvoll verwenden, und sagen wir ihnen:
+
+„Ihr dürft kein Material aus einem alten Haus in ein neues übernehmen, wenn ihr nicht Balken an Balken und Stein an Stein fügt, wenn ihr nicht den Säulengang aus dem Säulengang und den Gebäudeteil aus dem Gebäudeteil übernehmt\. Und das geht nicht, wenn ihr nicht auch den Abort aus dem Abort und die Kloake aus der Kloake übernehmt\. Denn auch das muss ein großes Haus haben\.“ Genau das heißt es nämlich, Wort für Wort zu übertragen\. Früher hieltest du das für unvertretbar, jetzt aber hältst du es für vertretbar\. Für dich beanspruchst du sogar das Recht, zu tun, was nicht erlaubt ist; uns dagegen rechnest du als Vergehen an, was erlaubt ist\. Denn du willst dafür gelobt werden, dass du die heiligen Schriften und die göttlichen Bücher verändert hast\. Wenn wir aber deinem Beispiel folgen und aus den Worten von Menschen etwas weglassen, das nach unserer Ansicht weniger zur Erbauung beiträgt, lässt du uns nicht einmal das durchgehen, wofür du selbst das Beispiel gegeben hast\.

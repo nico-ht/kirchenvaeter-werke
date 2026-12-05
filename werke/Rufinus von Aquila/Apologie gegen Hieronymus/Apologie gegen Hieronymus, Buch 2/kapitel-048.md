@@ -1,0 +1,26 @@
+# Apologie gegen Hieronymus, Buch 2 – Kapitel 48: Pammachius soll sich von Gottesfurcht statt von Parteieifer leiten lassen: Im Verurteilten trifft das Unrecht Christus
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-2#kapitel-b958f2c9-70ac-4b33-ffe6-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nun bleibt noch dies: Wer davon Kenntnis hat, soll einem von uns beiden seine Unterstützung nach demselben Maßstab gewähren, nach dem er selbst von Gott gerichtet werden möchte[^bible-00fe5a79-0e67-4254-bafa-157348d945b2]\. Er soll nicht seiner eigenen Seele schaden, indem er zu Unrecht Partei ergreift\. Durch dich, mein liebster Sohn Apronianus, soll auch Pammachius, jener heilige Mann, erfahren, dass man mit Christi Hilfe nicht dem Parteieifer nachgeben, sondern für die Unschuld eintreten soll\. Seinen Brief hat mein Freund \(Hieronymus\) in dieser seiner Schmähschrift oder Anklage angeführt\. Wo es um die Wahrheit geht, darf man sich nicht mehr von Parteieifer leiten lassen als von Gottesfurcht\. Denn der Herr hat uns geboten, nicht nach dem Augenschein zu urteilen, sondern ein gerechtes Urteil zu fällen[^bible-78098b84-1304-47a0-bd2e-a52d9b4d070e]\. Denn wie in jedem seiner Geringsten Christus selbst Hunger und Durst hat und nackt ist und wie er selbst zu essen und zu trinken bekommt und gekleidet wird[^bible-b347d4ab-8278-4000-9eee-4f301cc83812], so ist er es auch, über den ungerecht geurteilt wird, wenn man über andere ungerecht urteilt\.
+
+Und für die, die ohne Grund gehasst werden, wird er selbst sagen: „Ihr habt mich ohne Grund gehasst[^bible-5ff10d87-ec66-4ff6-9923-9c15a9f70639]\.“ Wie wird seiner Meinung nach vor den Richterstühlen Christi[^bible-9ddfb943-2076-4602-91b3-2504b40df867] über diese Sache und über sein eigenes Handeln geurteilt werden? Das mag er mit seinem Gewissen ausmachen\. Die Bücher, die jener gegen Jovinian geschrieben hatte und die bereits öffentlich gelesen und beanstandet wurden, entzog er den Lesern\. Denen, die sie beanstandeten, verwehrte er weitere Kritik und tadelte sie selbst\. Dem Verfasser aber schickte er die Bücher zurück und wies ihn auf die Stellen hin, die Anlass zur Beanstandung gaben, damit er sie entweder verbesserte oder sich um die Sache kümmerte, so gut er konnte\. Was er dagegen von mir erhielt, waren keine Bücher, sondern unfertige, unkorrigierte Blätter, die irgendein Gauner heimlich und mit List entwendet hatte und die man ihm gebracht hatte\. Obwohl ich selbst dort war, legte er sie mir nicht vor und beschwerte sich auch nicht bei mir\. Er hielt es nicht einmal für nötig, mich zurechtzuweisen oder zur Rede zu stellen, und sei es durch irgendeinen Freund oder auch durch einen Feind\. Stattdessen schickte er die Blätter in den Osten und stachelte die Zunge eines Menschen an, der sie nicht zu zügeln wusste\.
+
+Was hätte er denn gegen die Gottesfurcht getan, wenn er sich stattdessen an mich gewandt hätte, wo ich doch selbst vor Ort war? Schienen wir ihm eines Gesprächs so unwürdig, dass wir es nicht einmal verdienten, von ihm zurechtgewiesen zu werden? Auch für uns ist Christus gestorben[^bible-dbf87120-9c8a-4898-9f76-ad082ebf1f1b], und für unsere Erlösung hat er sein Blut vergossen\. Wir sind zwar Sünder, gehören aber zu seiner Herde und zählen zu seinen Schäfchen\. Er aber hat um Gottes willen seinen vornehmen Stand gering geachtet und sich ganz mit den Niedrigen auf eine Stufe gestellt[^bible-82ffcbcf-770c-4329-a576-94400397e085]\. Wir erkennen an, dass dies ein vortreffliches Werk im Glauben an Christus ist und anderen als Beispiel dienen sollte\. Eben deshalb wollten wir nicht, dass menschlicher Parteieifer und Streit ihn mit sich reißen und sein Glaube dadurch auch nur im Geringsten Schaden nimmt\. Wenn er nun liest, dass jener Meister Hieronymus in den Kommentaren, die er selbst nach seiner Reue noch eigens hervorhob, genau das gelehrt hat, was er anderen vorwirft, werden wir sehen, wie zutreffend das Urteil ist, an dem er festhält: Es seien nicht Hieronymus’ eigene Lehren\.
+
+Denn wenn er seinen früheren Irrtum berichtigt, sobald er es besser weiß, wird man diesen Irrtum der Unwissenheit zuschreiben\. Wir aber haben nur aus Zwang versucht, dem zu antworten, der uns mit äußerster Bitterkeit angegriffen hatte\. Dennoch bitten wir gerade dafür um Verzeihung, falls wir in dem einen oder anderen Punkt zu scharf geworden sind\. Denn Gott ist Zeuge unseres Gewissens: Wir haben viel mehr verschwiegen als vorgebracht\. Auf seine Anklage hin ganz zu schweigen, hätten wir aber unmöglich mit unserem Gewissen vereinbaren können, da unser Schweigen für manche beinahe einem Verlust ihres eigenen Glaubens gleichkam\.
+
+## Bibelverweise
+
+[^bible-00fe5a79-0e67-4254-bafa-157348d945b2]: Mt 7,2
+[^bible-5ff10d87-ec66-4ff6-9923-9c15a9f70639]: Joh 15,25
+[^bible-78098b84-1304-47a0-bd2e-a52d9b4d070e]: Joh 7,24
+[^bible-82ffcbcf-770c-4329-a576-94400397e085]: Röm 12,16
+[^bible-9ddfb943-2076-4602-91b3-2504b40df867]: 2Kor 5,10
+[^bible-b347d4ab-8278-4000-9eee-4f301cc83812]: Mt 25,35–Mt 25,40
+[^bible-dbf87120-9c8a-4898-9f76-ad082ebf1f1b]: Röm 5,8
