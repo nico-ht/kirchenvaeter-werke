@@ -1,0 +1,25 @@
+# Kommentar zu Johannes, Buch 32 – Kapitel 23: „Einer von euch“ deutet auf Judas’ Sturz: Er verrät Jesus in der ganzen Größe, die er als Apostel erkannt hat
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-32#kapitel-c2991336-dd28-4b5f-348a-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn ich glaube nicht, dass „Er legte Zeugnis ab[^bible-218b6be5-e2c8-443a-b925-7b3fd539b25f]“ in beiden Fällen dasselbe bedeutet: dort, wo das Verb den Sinn hat, aus dem sich die Bezeichnung „Märtyrer Gottes und seines Christus“ herleitet, und hier, wo es sich auf die Worte „Einer von euch wird mich ausliefern[^bible-218b6be5-e2c8-443a-b925-7b3fd539b25f]“ bezieht\. Soweit ich es vermag, gehe ich auch der Frage nach, ob das auf Judas bezogene „Einer von euch[^bible-218b6be5-e2c8-443a-b925-7b3fd539b25f]“ nicht darauf hindeutet, dass er aus dem Stand der Apostel gefallen ist\. Auch er war ja zu diesem Stand erhoben worden, weil er einst eine ähnliche Gesinnung hatte wie die übrigen Apostel\. So habe ich nämlich auch das Wort „Siehe, Adam ist geworden wie einer von uns[^bible-7e8b3686-edab-404c-8660-a3724929105d]“ verstanden\. Auch dort heißt es ja nicht „wie wir“ oder „wie ich“, sondern wegen des einen, der aus der Seligkeit gefallen ist, „wie einer von uns[^bible-7e8b3686-edab-404c-8660-a3724929105d]“\. Das „wie einer[^bible-7e8b3686-edab-404c-8660-a3724929105d]“ scheint mir auch in dem Wort „Ihr aber sterbt doch wie Menschen, und ihr fallt wie einer der Fürsten[^bible-e195cf97-5c28-4d4c-aa90-078af8e2d5c4]“ wieder anzuklingen\. Denn es gab mehrere Fürsten, und einer ist gefallen\. Wie er fallen auch die Sünder, indem sie seinen Sturz nachahmen\.
+
+Denn wie jener fiel, obwohl er göttlichen Standes war, so sind auch die aus der Seligkeit gefallen, zu denen das Wort sagt: „Ich habe gesagt: Ihr seid Götter und allesamt Söhne des Höchsten\.[^bible-d1cbaa09-d413-42a3-b996-77db2cee6766]“ Sie waren nicht von Anfang an Menschen und sterben doch wie Menschen und fallen wie einer der Fürsten[^bible-e195cf97-5c28-4d4c-aa90-078af8e2d5c4]\. Ich glaube auch, dass in dem Ausspruch Erstaunen liegt, etwa in diesem Sinn: „Der mich ausliefern wird, gehört zu meinen Jüngern\. Und er ist nicht einer aus der großen Schar der Jünger, sondern einer der Apostel, die ich durch meine Wahl geehrt habe\.“ Viele also sprechen sich für die Verurteilung Jesu aus und rufen: „Kreuzige, kreuzige ihn\![^bible-c374ab9e-94ac-455f-8e76-5cd50381555b]“ und „Schaff so einen fort von der Erde\![^bible-14226297-ebb6-4496-b754-3688cf2aa400]“ Ihn aber auszuliefern war die Tat eines Menschen, der ihn gesehen und erkannt hatte\. Er kannte ihn ja als den Lehrer, von dem er im vertrauten Kreis der Apostel so viele und so bedeutende Lehren gehört hatte, und er wusste, dass er der Herr war\. Als er ihn auslieferte, lieferte er ihn in der Größe aus, die er an ihm erkannt hatte\. Wer seine Größe nicht gesehen hatte, hätte das nicht tun können\.
+
+Denn der eine hat zwar den Großen ausgeliefert, aber nicht in dem, worin er groß ist: Er hatte ja nicht gesehen, worin er groß ist\. Der andere dagegen hatte erfahren, wie groß er war\. Er hatte selbst gehört, wie groß die Weisheit, das Wort und die Gnade in ihm waren\. Als er ihn verriet, verriet er ihn in der ganzen Größe, in der er ihn gesehen hatte\. Darum wäre es besser für ihn gewesen, wenn er nicht geboren worden wäre[^bible-5c7172a9-0a31-429c-9d8e-ad95a70c8c83]\. Gemeint sein kann damit entweder die Geburt, die in der Wiedergeburt besteht, wenn man das Wort in einem tieferen Sinn versteht, oder auch die Geburt im geläufigeren Sinn\. Wer sich in dieser Frage Schwierigkeiten ersparen will, wird bedenken, dass etwas, wenn es jemandem zum Vorteil gereicht, ihm als einem Existierenden zum Vorteil gereicht\. Nimmt er nun an, dass es Judas nicht zum Vorteil hätte gereichen können, wenn es ihn gar nicht gegeben hätte, wird er zur zweiten Deutung übergehen und eher diese gelten lassen\. „Die Jünger sahen einander ratlos an und wussten nicht, von wem er sprach\.[^bible-bf6b3f63-1aa7-46c0-bb15-44455c0231d0]“ Wäre die Bosheit des Judas den Jüngern Jesu offenkundig gewesen, so hätten sie bei dem Wort des Retters „Einer von euch wird mich ausliefern[^bible-218b6be5-e2c8-443a-b925-7b3fd539b25f]“ gewusst, wer den Lehrer ausliefern würde\. Nun aber „sehen die Jünger einander ratlos an und wissen nicht, von wem er spricht[^bible-bf6b3f63-1aa7-46c0-bb15-44455c0231d0]“\.
+
+## Bibelverweise
+
+[^bible-14226297-ebb6-4496-b754-3688cf2aa400]: Apg 22,22
+[^bible-218b6be5-e2c8-443a-b925-7b3fd539b25f]: Joh 13,21
+[^bible-5c7172a9-0a31-429c-9d8e-ad95a70c8c83]: Mt 26,24
+[^bible-7e8b3686-edab-404c-8660-a3724929105d]: Gen 3,22
+[^bible-bf6b3f63-1aa7-46c0-bb15-44455c0231d0]: Joh 13,22
+[^bible-c374ab9e-94ac-455f-8e76-5cd50381555b]: Lk 23,21
+[^bible-d1cbaa09-d413-42a3-b996-77db2cee6766]: Ps 81,6
+[^bible-e195cf97-5c28-4d4c-aa90-078af8e2d5c4]: Ps 81,7

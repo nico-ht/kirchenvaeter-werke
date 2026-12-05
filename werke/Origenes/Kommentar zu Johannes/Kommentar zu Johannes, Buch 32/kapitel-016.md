@@ -1,0 +1,31 @@
+# Kommentar zu Johannes, Buch 32 – Kapitel 16: Als Sklave der Sünde ist Judas kein Apostel Jesu mehr und zählt nicht zu denen, die Jesus als die Seinen kennt
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-32#kapitel-61f159bd-2b86-4486-3483-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Nächstes ist zu fragen, worauf sich das Wort ‚Ich spreche nicht von euch allen[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]‘ bezieht\. Mancher wird sagen, es beziehe sich auf das Wort ‚Selig seid ihr, wenn ihr das tut[^bible-af708687-430a-494b-a3fd-031829497647]‘\. Judas ist ja nicht selig\. Doch ich halte diesen Bezug nicht für richtig\. Denn der ganze Satz ‚Du bist selig, wenn du dies und das tust‘ gilt auch für Judas und für jeden anderen, und wäre er noch so schlecht\. So könnte ich selbst zu einem Zügellosen sagen: ‚Du bist selig, wenn du dich beherrschst‘, auch wenn er nicht auf meine Worte hören und sich nicht beherrschen wird\. Und zu einem, der die Weisheit verachtet, könnte ich sagen: ‚Du bist selig, wenn du Weisheit und Unterweisung annimmst‘, auch wenn er nach dieser Einstellung handelt\. Sollten wir also das Wort ‚Ich spreche nicht von euch allen[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]‘ nicht eher auf den Ausspruch ‚Ein Sklave steht nicht über seinem Herrn[^bible-0f1e198f-8684-4e19-8c0a-035d0a935093]‘ beziehen? Denn ‚jeder, der sündigt, ist ein Sklave der Sünde[^bible-2ecb7329-15d8-49c2-8de4-337b02f9a8ee]‘\. Judas aber sündigte, zumal nachdem der Teufel ihm den Gedanken ins Herz geworfen hatte, den Retter auszuliefern[^bible-bacbe42e-848c-49ee-9187-f3dbf7ff12c4]\. Also war Judas ein Sklave der Sünde\.
+
+Als Sklave der Sünde war er aber kein Sklave des Wortes Gottes\. So war er auch kein Apostel Jesu mehr\. Denn er gehörte bereits dem Teufel, der ihm den Gedanken ins Herz geworfen hatte, den Retter auszuliefern[^bible-bacbe42e-848c-49ee-9187-f3dbf7ff12c4]\. Deshalb ließ der Retter auf die Worte ‚Ein Sklave steht nicht über seinem Herrn und ein Apostel nicht über dem, der ihn gesandt hat[^bible-0f1e198f-8684-4e19-8c0a-035d0a935093]‘ den Satz folgen: ‚Ich spreche nicht von euch allen[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]\.‘ Damit verneinte er, dass Judas sein Sklave und Apostel sei\. Sehen wir uns nun das Wort an: ‚Ich weiß, wen ich ausgewählt habe[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]\.‘ Ganz schlicht verstanden heißt es: ‚Ich weiß, wer jeder Einzelne von denen ist, die ich ausgewählt habe[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]\. Ich weiß also auch, wer Judas ist, und mir entgeht nicht, dass der Teufel ihm bereits ins Herz geworfen hat, was sich gegen mich richtet[^bible-bacbe42e-848c-49ee-9187-f3dbf7ff12c4]\.‘ Das Wort hat aber noch einen anderen Sinn, der sich aus dem Sprachgebrauch der Schrift bei ‚ich weiß‘ und ähnlichen Wendungen wie ‚ich habe erkannt‘ ergibt\.
+
+An einer Stelle sagt der Retter, er werde denen, die sagen: ‚Wir haben in deinem Namen[^bible-99314106-192e-4063-acfd-a2f3526f977c] gegessen und getrunken[^bible-27698902-f666-4e00-8849-5969ce7f722f] und Dämonen ausgetrieben[^bible-99314106-192e-4063-acfd-a2f3526f977c]‘, antworten: ‚Ich habe euch nie erkannt[^bible-d1294df0-6907-4d58-85c7-6376c0557703]‘ und: ‚Ich kenne euch nicht, ich weiß nicht, woher ihr kommt[^bible-8667e4b6-af0b-441c-87c2-afee12845fac]\.‘ Verstehen wir das ganz schlicht, so scheinen wir damit der Würde des Retters nicht gerecht zu werden\. Vielleicht ist es vielmehr so: Weil ‚der Herr die erkannt hat, die ihm gehören[^bible-014cf58f-078b-420f-9fad-945434cb3292]‘, hat er die nicht erkannt, die ihm nicht gehören\. Und wie er von manchen sagt: ‚Ich habe euch nie erkannt[^bible-d1294df0-6907-4d58-85c7-6376c0557703]‘, so könnte er auch im Fall des Judas, wenn dieser ihm nie gehört hat, sagen: ‚Ich habe dich nie erkannt[^bible-d1294df0-6907-4d58-85c7-6376c0557703]\.‘ Hat Judas ihm aber einmal gehört und ist dann abgefallen, so könnte es zu ihm heißen: ‚Ich kenne dich nicht, ich weiß nicht, woher du kommst[^bible-8667e4b6-af0b-441c-87c2-afee12845fac]\.‘ Jetzt also, da der Teufel Judas bereits ins Herz geworfen hat, was sich gegen Jesus richtet[^bible-bacbe42e-848c-49ee-9187-f3dbf7ff12c4], kennt Jesus ihn nicht\. Deshalb sagte er nicht: ‚Jetzt kenne ich alle, die hier sind‘, sondern: ‚Ich weiß, wen ich ausgewählt habe[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]‘, als hätte er ‚meine Erwählten‘ gesagt\.
+
+‚Nicht von allen, die hier sind, sage ich[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]: Ich weiß, wen ich ausgewählt habe[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]\. Was da geschieht, geschieht durch den einen von euch, der mich ausliefern wird[^bible-9f39d8e4-d8cf-453d-a2b4-6da8b44d1f34], damit sich das Wort der Schrift erfüllt: Wer mein Brot isst, hat seine Ferse gegen mich erhoben[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]\.‘ Der Ausspruch ist eine freie Wiedergabe aus dem vierzigsten Psalm: ‚Der, auf den ich hoffte, der meine Brote aß, hat heftig mit der Ferse nach mir getreten[^bible-df5873da-b1fd-4cf0-baa0-f02d830ce0ab]\.‘ Der Retter sagt also, dass dieses Wort von Judas und ihm selbst gesprochen ist\. Hier wirst du fragen, wie Judas ein ‚Mensch des Friedens[^bible-df5873da-b1fd-4cf0-baa0-f02d830ce0ab]‘ sein konnte und wie der Retter auf ihn hoffen[^bible-df5873da-b1fd-4cf0-baa0-f02d830ce0ab] konnte\.
+
+## Bibelverweise
+
+[^bible-014cf58f-078b-420f-9fad-945434cb3292]: 2Tim 2,19
+[^bible-0f1e198f-8684-4e19-8c0a-035d0a935093]: Joh 13,16
+[^bible-27698902-f666-4e00-8849-5969ce7f722f]: Lk 13,26
+[^bible-2ecb7329-15d8-49c2-8de4-337b02f9a8ee]: Joh 8,34
+[^bible-3b102b6d-593a-4a14-a3e9-2d7462e70294]: Joh 13,18
+[^bible-8667e4b6-af0b-441c-87c2-afee12845fac]: Lk 13,27
+[^bible-99314106-192e-4063-acfd-a2f3526f977c]: Mt 7,22
+[^bible-9f39d8e4-d8cf-453d-a2b4-6da8b44d1f34]: Joh 13,21
+[^bible-af708687-430a-494b-a3fd-031829497647]: Joh 13,17
+[^bible-bacbe42e-848c-49ee-9187-f3dbf7ff12c4]: Joh 13,2
+[^bible-d1294df0-6907-4d58-85c7-6376c0557703]: Mt 7,23
+[^bible-df5873da-b1fd-4cf0-baa0-f02d830ce0ab]: Ps 40,10

@@ -1,0 +1,48 @@
+# Kommentar zu Johannes, Buch 32
+
+Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-32) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Warum selbst die im Glauben Fortgeschrittenen beim Abendmahl mit Jesus noch der Fußwaschung bedürfen](kapitel-001.md)
+- [Kapitel 2: Erst die Fußwaschung nach dem Mahl reinigt von den letzten Sünden und gibt Anteil mit Jesus](kapitel-002.md)
+- [Kapitel 3: Der Teufel treibt Judas zum Verrat, doch der Vater gibt Jesus auch seine Feinde in die Hand](kapitel-003.md)
+- [Kapitel 4: In Christus werden alle lebendig, doch jeder folgt ihm zu seiner eigenen Zeit zu Gott](kapitel-004.md)
+- [Kapitel 5: Bei der Fußwaschung legt das fleischgewordene Wort seinen Schmuck ab und dient den Jüngern selbst](kapitel-005.md)
+- [Kapitel 6: Petrus wehrt aus Ehrfurcht die Fußwaschung ab und gefährdet aus Unwissenheit seinen Anteil an Jesus](kapitel-006.md)
+- [Kapitel 7: Wie Petrus aus Voreiligkeit mit seinem Einwand gegen die Fußwaschung Jesus und den Mitjüngern einen Vorwurf macht](kapitel-007.md)
+- [Kapitel 8: Jesus wäscht auch den schon reinen Jüngern die Füße, denn erst er macht sie vor Gott rein](kapitel-008.md)
+- [Kapitel 9: Die Fußwaschung öffnet den Jüngern den Weg zum Vater und bereitet sie darauf vor, im Geist Gutes zu verkünden](kapitel-009.md)
+- [Kapitel 10: Jesus wäscht Petrus trotz seiner Weigerung die Füße und zeigt so, warum man ein voreiliges Wort nicht halten soll](kapitel-010.md)
+- [Kapitel 11: Warum Jesus den bereits Reinen nur die Füße wäscht und was über das zum Leben in ihm Nötige hinausgeht](kapitel-011.md)
+- [Kapitel 12: Als Herr und Lehrer wäscht Jesus den Jüngern die Füße und zeigt ihnen, wie sie einander reinigen sollen](kapitel-012.md)
+- [Kapitel 13: Wer Jesus als Lehrer und Herr gleich geworden ist, braucht keine Fußwaschung mehr und kann anderen die Füße waschen](kapitel-013.md)
+- [Kapitel 14: Warum das Gebot, einander die Füße zu waschen, nicht beim leiblichen Waschen stehen bleibt](kapitel-014.md)
+- [Kapitel 15: Selig ist, wer den geistlichen Sinn der Fußwaschung versteht und danach handelt, nicht wer bloß die Füße wäscht](kapitel-015.md)
+- [Kapitel 16: Als Sklave der Sünde ist Judas kein Apostel Jesu mehr und zählt nicht zu denen, die Jesus als die Seinen kennt](kapitel-016.md)
+- [Kapitel 17: Judas glaubte einst aufrichtig; sein vorausgesagter Verrat vertieft den Glauben der Jünger an Jesus als den Christus](kapitel-017.md)
+- [Kapitel 18: Der Glaube kann wachsen und ist erst vollkommen, wenn alles Heilsnotwendige ohne Zweifel geglaubt wird](kapitel-018.md)
+- [Kapitel 19: Lohn und Rettung entsprechen dem Glauben, doch nur der ganze Glaube kann Berge versetzen](kapitel-019.md)
+- [Kapitel 20: Menschen und Engel sind Apostel Christi für jene, zu deren Heil er sie sendet](kapitel-020.md)
+- [Kapitel 21: Wer Jesu Gesandte aufnimmt, nimmt Jesus und den Vater auf, doch den Gesandten gilt der Glaube nicht](kapitel-021.md)
+- [Kapitel 22: Jesus ist „im Geist“ erschüttert: Sein menschlicher Geist erkennt den Verrat und löst die Erschütterung aus](kapitel-022.md)
+- [Kapitel 23: „Einer von euch“ deutet auf Judas’ Sturz: Er verrät Jesus in der ganzen Größe, die er als Apostel erkannt hat](kapitel-023.md)
+- [Kapitel 24: Judas’ Reue blieb unvollkommen, zeigt aber, dass er nicht von Natur aus vom Heil ausgeschlossen war](kapitel-024.md)
+- [Kapitel 25: Die Jünger fürchten, selbst Jesus zu verraten, weil sich auch ihr fester Vorsatz noch ändern kann](kapitel-025.md)
+- [Kapitel 26: Johannes ruht im Schoß Jesu in den tieferen Geheimnissen, wie das Wort im Schoß des Vaters ruht](kapitel-026.md)
+- [Kapitel 27: Die Hand in Moses Schoß zeigt, wie der Buchstabe das Tun aussätzig macht und die geistliche Auslegung es reinigt](kapitel-027.md)
+- [Kapitel 28: Mit dem Bissen nimmt Jesus Judas das Gute, dessen er nicht würdig ist, und erst dann fährt Satan in ihn ein](kapitel-028.md)
+- [Kapitel 29: Das reine Brot nährt, doch der eingetauchte Bissen nimmt Judas den Frieden und öffnet Satan den Weg](kapitel-029.md)
+- [Kapitel 30: Mit „Tu es schneller!“ drängt Jesus auf den Kampf mit dem Bösen, um die Menschen zu retten](kapitel-030.md)
+- [Kapitel 31: Hinderte Satan Judas am Essen oder wurde ihm der Bissen, der den anderen zum Heil diente, zum Gericht?](kapitel-031.md)
+- [Kapitel 32: Mit Judas’ Weggang beginnt die Verherrlichung des Menschensohns, der durch seinen Tod mit dem Wort eins wird](kapitel-032.md)
+- [Kapitel 33: Die Herrlichkeit Gottes und des Menschensohns am Kreuz ist kein Ruhm, den die Menge verleiht](kapitel-033.md)
+- [Kapitel 34: Die Herrlichkeit des Mose verblasst vor der des Sohnes, der den Vater vollkommen erkennt](kapitel-034.md)
+- [Kapitel 35: Der Sohn ist der volle Abglanz von Gottes Herrlichkeit und gibt denen daran Anteil, die ihn erkennen](kapitel-035.md)
+- [Kapitel 36: Der Sohn verherrlicht den Vater, indem er ihn offenbart, und empfängt in ihm noch größere Herrlichkeit](kapitel-036.md)
+- [Kapitel 37: Jesu „Kindlein“ werden durch seine Auferstehung zu Brüdern; ihr Anstoß an ihm trennt sie von ihm](kapitel-037.md)
+- [Kapitel 38: Die Jünger können Jesus nur vorübergehend nicht folgen: Sie suchen ihn in ihrer Trauer und sehen ihn wieder](kapitel-038.md)
+- [Kapitel 39: Die in Sünde sterben, bleiben ausgeschlossen; den Jüngern ermöglicht erst der Heilige Geist die Nachfolge](kapitel-039.md)
+- [Kapitel 40: Das Wort führt jene zum Vater, die sich ihm anschließen und ihm mit festem Schritt folgen](kapitel-040.md)

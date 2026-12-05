@@ -1,0 +1,36 @@
+# Kommentar zu Johannes, Buch 32 – Kapitel 38: Die Jünger können Jesus nur vorübergehend nicht folgen: Sie suchen ihn in ihrer Trauer und sehen ihn wieder
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/kommentar-zu-johannes-buch-32#kapitel-583a5214-b072-408e-3499-08df4f216020).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So sagt denn auch hier derselbe, der gesagt hat: ‚Siehe, ich bin bei euch[^bible-e0848d84-9994-493e-877f-47c47dd7b4cb]‘: ‚Noch eine kleine Weile bin ich bei euch[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]\.‘ Doch obwohl er leibhaftig bei Judas war, hätte er, der sagt: ‚„Noch eine kleine Weile bin ich bei euch[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]“‘, zu Judas nicht gesagt: ‚Ich bin bei dir\.‘ Der Teufel hatte Judas bereits ins Herz gegeben, den Retter auszuliefern[^bible-35171391-c6e5-4eb5-b109-58eb6b077757], und Jesus war ja nicht mehr bei ihm\. Er hätte das auch nicht gesagt, als er den Bissen eintauchte und Judas reichte[^bible-0aff9eb8-8361-4f47-af6b-97c2c554aea4]\. Als aber nach dem Bissen der Satan in Judas fuhr[^bible-2ef94fdd-dab1-451f-996d-c823eef5a613], war Christus erst recht nicht bei ihm, hatte Judas sich doch selbst vom Retter entfernt\. ‚Denn welche Übereinstimmung gibt es zwischen Christus und Beliar[^bible-c8fdd997-bfef-40bf-8613-515ad5b165da]?‘
+
+Auch wenn Jesus als ihr Vater noch eine kleine Weile bei seinen Kindern bleiben sollte[^bible-394b146f-f908-44c4-a581-8b9c473aaa50], muss man wissen, was auf jene ‚kleine Weile[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]‘ folgen sollte: Auch wenn er dann nicht mehr bei ihnen wäre, würden sie Jesus doch suchen[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]\. So weinte Petrus bitter, nachdem er Jesus verleugnet hatte[^bible-a31510e5-b93a-4411-b304-60a3060f2be3], und suchte ihn dabei, wie ich meine\. Hier also heißt es: ‚Noch eine kleine Weile bin ich bei euch[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]\.‘ Wenig später aber: ‚Eine kleine Weile[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e]‘, sagt er, ‚„dann seht ihr mich nicht mehr, und wieder eine kleine Weile, dann werdet ihr mich sehen[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e]“\.‘ Da sagten die Jünger: ‚Was meint er, wenn er von einer kleinen Weile spricht? Wir wissen nicht, wovon er spricht[^bible-6e769693-2bf0-44bc-bebf-73f7785c331e]\.‘ ‚Jesus erkannte auch, dass sie ihn fragen wollten, und sagte zu ihnen[^bible-2cf8d047-8d78-4e06-a079-ecc5ed8eafa5]‘: ‚Fragt ihr euch untereinander deswegen, weil ich gesagt habe[^bible-2cf8d047-8d78-4e06-a079-ecc5ed8eafa5]: » Eine kleine Weile, dann seht ihr mich nicht, und wieder eine kleine Weile, dann werdet ihr mich sehen[^bible-2cf8d047-8d78-4e06-a079-ecc5ed8eafa5] «? Amen, amen, ich sage euch: Ihr werdet weinen und klagen, die Welt aber wird sich freuen\. Ihr werdet traurig sein, doch eure Trauer wird sich in Freude verwandeln[^bible-48a3fac9-9f0f-4800-9982-0351e893c618]\.‘
+
+Denn in jener ‚kleinen Weile[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e]‘, in der sie ihn nicht sahen[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e], suchten sie Jesus[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]\. Darum weinten und klagten sie[^bible-48a3fac9-9f0f-4800-9982-0351e893c618]\. Ihre Trauer verwandelte sich in Freude[^bible-48a3fac9-9f0f-4800-9982-0351e893c618], als sich das Wort erfüllte: ‚Und wieder eine kleine Weile, dann werdet ihr mich sehen[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e]\.‘ Hier kannst du prüfen, ob jemand, der ihn nach einer kleinen Weile nicht mehr sieht[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e], ihn, wenn er ihn darauf wiedersehen soll, in jedem Fall schon nach kurzer Zeit wiedersieht[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e]\. Dabei haben wir das Wort im Sinn: ‚Und wieder eine kleine Weile, dann werdet ihr mich sehen[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e]\.‘ Jesus zu suchen heißt aber, das Wort[^bible-14ca9f67-714a-4725-a917-b10bc4faf415], die Weisheit und die Gerechtigkeit[^bible-8779a9c9-db44-4367-b763-cd2636828671], die Wahrheit[^bible-ce3519b4-33a6-4d94-98c1-8fce0f8660bd] und die Kraft Gottes[^bible-9a2b9d06-19a3-4e67-a9fc-7353b01280c0] zu suchen\. Denn all das ist Christus\. Einige von denen, die Zeichen gesehen und überdies von ihm Brot bekommen und davon gegessen haben[^bible-6a0f38e3-2270-4fff-b495-a2a8d0489b1a], suchen ihn\. Sie suchen ihn, weil sie vom Wort genährt worden sind\. ‚Ihr sucht mich nämlich[^bible-6a0f38e3-2270-4fff-b495-a2a8d0489b1a]‘, sagt er, ‚„nicht weil ihr Zeichen gesehen habt, sondern weil ihr von den Broten gegessen habt und satt geworden seid[^bible-6a0f38e3-2270-4fff-b495-a2a8d0489b1a]“\.‘
+
+Zuvor hatte er den Juden gesagt: ‚Ich gehe fort, und ihr werdet mich suchen und in eurer Sünde sterben\. Wohin ich gehe, könnt ihr nicht kommen[^bible-d8a4931e-c2d1-43ab-b184-9a37ae732022]\.‘ Darauf bezieht er sich nun mit den Worten: ‚Und wie ich den Juden gesagt habe[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]: » Wohin ich gehe, könnt ihr nicht kommen[^bible-394b146f-f908-44c4-a581-8b9c473aaa50] «, so sage ich es jetzt auch euch[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]\.‘ ‚Wie ich es ihnen gesagt habe[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]‘, sagt er, ‚„so sage ich es auch euch[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]“\. Doch für euch gilt das nicht für längere Zeit\.‘ So verstehe ich nämlich die Worte: ‚Und euch sage ich es jetzt[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]\.‘ Das ist nicht dasselbe wie ‚Und euch sage ich es[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]‘ ohne den Zusatz ‚jetzt[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]‘\. Denn für die Juden, die, wie er voraussah, in ihrer eigenen Sünde sterben würden[^bible-d8a4931e-c2d1-43ab-b184-9a37ae732022], war es nicht bloß für kurze Zeit unmöglich, dorthin zu kommen, wohin Jesus ging[^bible-d8a4931e-c2d1-43ab-b184-9a37ae732022]\. Die Jünger dagegen, bei denen er nach einer kleinen Weile nicht mehr sein würde[^bible-394b146f-f908-44c4-a581-8b9c473aaa50], konnten aus den genannten Gründen dem Wort nicht folgen, als es fortging, um seine eigenen Aufgaben zu erfüllen\.
+
+## Bibelverweise
+
+[^bible-0aff9eb8-8361-4f47-af6b-97c2c554aea4]: Joh 13,26
+[^bible-14ca9f67-714a-4725-a917-b10bc4faf415]: Joh 1,1
+[^bible-2cf8d047-8d78-4e06-a079-ecc5ed8eafa5]: Joh 16,19
+[^bible-2ef94fdd-dab1-451f-996d-c823eef5a613]: Joh 13,27
+[^bible-35171391-c6e5-4eb5-b109-58eb6b077757]: Joh 13,2
+[^bible-394b146f-f908-44c4-a581-8b9c473aaa50]: Joh 13,33
+[^bible-48a3fac9-9f0f-4800-9982-0351e893c618]: Joh 16,20
+[^bible-6a0f38e3-2270-4fff-b495-a2a8d0489b1a]: Joh 6,26
+[^bible-6e769693-2bf0-44bc-bebf-73f7785c331e]: Joh 16,18
+[^bible-8779a9c9-db44-4367-b763-cd2636828671]: 1Kor 1,30
+[^bible-9a2b9d06-19a3-4e67-a9fc-7353b01280c0]: 1Kor 1,24
+[^bible-a31510e5-b93a-4411-b304-60a3060f2be3]: Mt 26,75
+[^bible-c8fdd997-bfef-40bf-8613-515ad5b165da]: 2Kor 6,15
+[^bible-ce3519b4-33a6-4d94-98c1-8fce0f8660bd]: Joh 14,6
+[^bible-d61e8de1-48ae-431b-ac00-580c514c3a2e]: Joh 16,16
+[^bible-d8a4931e-c2d1-43ab-b184-9a37ae732022]: Joh 8,21
+[^bible-e0848d84-9994-493e-877f-47c47dd7b4cb]: Mt 28,20
