@@ -1,0 +1,10 @@
+# Akten des Maximilian von Theveste – Kapitel 3: Maximilian nimmt das Todesurteil mit Dank an und geht in der Hoffnung auf die Märtyrerkrone in den Tod
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/akten-des-maximilian-von-theveste#kapitel-fa09e7db-d4e1-4f83-eea2-08df504f76ce).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dion sagte: „Streich seinen Namen\.“ Als der Name gestrichen war, sagte Dion: „Weil du aus mangelnder Ergebenheit den Militärdienst verweigert hast, wird dich das entsprechende Urteil treffen, den anderen zur Warnung\.“ Dann las er den Beschluss von der Tafel vor: „Weil Maximilian aus mangelnder Ergebenheit den Soldateneid verweigert hat, wird er zum Tod durch das Schwert verurteilt\.“ Maximilian antwortete: „Dank sei Gott\.“ Er hatte einundzwanzig Jahre, drei Monate und achtzehn Tage in dieser Welt gelebt\. Als man ihn zur Hinrichtungsstätte führte, sagte er: „Meine liebsten Brüder, eilt mit aller Kraft, die ihr aufbringen könnt, und mit brennendem Verlangen, damit es euch vergönnt sei, den Herrn zu sehen, und er auch euch eine solche Krone verleihe\.“ Dann sagte er mit heiterer Miene zu seinem Vater: „Gib diesem Henker mein neues Gewand, das du mir für den Militärdienst vorbereitet hattest\. So werde ich dich mit dem Hundertfachen empfangen, und wir werden gemeinsam mit dem Herrn jubeln\.“ Gleich darauf erlitt er den Märtyrertod\. Die angesehene Pompejana erwirkte beim Richter die Herausgabe seines Leichnams\. Sie legte ihn in ihre Sänfte, brachte ihn nach Karthago und bestattete ihn am Fuß einer kleinen Anhöhe neben dem Märtyrer Cyprian, nahe dem Palast\. Am dreizehnten Tag darauf starb auch Pompejana und wurde dort bestattet\. Sein Vater Victor aber kehrte voller Freude nach Hause zurück und dankte Gott, dass er dem Herrn eine solche Gabe vorausgeschickt hatte; er selbst würde später folgen\. Dank sei Gott\. Amen\.

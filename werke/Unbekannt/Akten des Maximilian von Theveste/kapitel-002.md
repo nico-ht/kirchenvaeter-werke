@@ -1,0 +1,17 @@
+# Akten des Maximilian von Theveste – Kapitel 2: Maximilian trägt Christi Zeichen und hält an seinem Dienst für Christus auch unter Todesdrohungen fest
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/akten-des-maximilian-von-theveste#kapitel-b6918dd7-d455-474b-eea1-08df504f76ce).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dion sagte: „Leiste Militärdienst, damit du nicht umkommst\.“ Maximilian antwortete: „Ich leiste keinen Militärdienst\. Schlag mir den Kopf ab\! Als Soldat diene ich nicht der Welt, sondern meinem Gott\.“ Der Prokonsul Dion fragte: „Wer hat dich davon überzeugt?“ Maximilian antwortete: „Mein eigener Wille und der, der mich berufen hat\.“ Dion sagte zu Maximilians Vater Victor: „Rede deinem Sohn zu\.“ Victor antwortete: „Er weiß selbst, was für ihn gut ist, und hat seinen eigenen Entschluss gefasst\.“ Dion sagte zu Maximilian: „Leiste Militärdienst und nimm das Soldatenzeichen an\.“ Er antwortete: „Ich nehme das Soldatenzeichen nicht an\. Ich trage schon das Zeichen Christi, meines Gottes\.“ Dion sagte: „Ich schicke dich auf der Stelle zu deinem Christus\.“ Er antwortete: „Wenn du es doch gleich tätest\! Darin liegt auch mein Ruhm\.“ Dion sagte zu seinen Beamten: „Er soll gekennzeichnet werden\.“ Doch Maximilian wehrte sich und erwiderte: „Ich nehme das Soldatenzeichen dieser Welt nicht an\. Wenn du mich trotzdem damit kennzeichnest, zerbreche ich es, denn es gilt nichts\. Ich bin Christ\. Seit ich das heilbringende Zeichen meines Herrn Jesus Christus, des Sohnes des lebendigen Gottes[^bible-0674cd94-fe3a-499c-bc10-adebde07a2c9], empfangen habe, darf ich kein Blei um den Hals tragen\. Du kennst ihn nicht\. Er hat für unser Heil gelitten; Gott hat ihn für unsere Sünden dahingegeben[^bible-6e1e87e0-6fac-4af1-8d33-febd335e1a38]\. Ihm dienen wir Christen alle\. Ihm folgen wir, dem Fürsten des Lebens[^bible-dcf048a8-bc2a-4931-b884-c4b7978092ea], dem Urheber des Heils[^bible-23d56592-bdf5-4a52-bffd-0bf94726fcb8]\.“ Dion sagte: „Leiste Militärdienst und nimm das Soldatenzeichen an, damit du nicht elend umkommst\.“ Maximilian antwortete: „Ich komme nicht um\. Mein Name ist schon bei meinem Herrn\. Ich kann keinen Militärdienst leisten\.“ Dion sagte: „Denk an deine Jugend und leiste Militärdienst\. Das gehört sich doch für einen jungen Mann\.“ Maximilian antwortete: „Mein Dienst als Soldat gilt meinem Herrn\. Ich kann der Welt nicht als Soldat dienen\. Ich habe es schon gesagt: Ich bin Christ\.“ Der Prokonsul Dion sagte: „Im heiligen Gefolge unserer Herren Diokletian, Maximian, Constantius und Maximus gibt es christliche Soldaten, und sie tun ihren Dienst\.“ Maximilian antwortete: „Sie wissen selbst, was für sie gut ist\. Ich aber bin Christ und kann nichts Böses tun\.“ Dion fragte: „Was tun Soldaten denn Böses?“ Maximilian antwortete: „Du weißt doch, was sie tun\.“ Der Prokonsul Dion sagte: „Leiste Militärdienst, damit du nicht elend zugrunde gehst, wenn du den Dienst verschmähst\.“ Maximilian antwortete: „Ich komme nicht um\. Und wenn ich aus dieser Welt scheide, lebt meine Seele bei Christus, meinem Herrn\.“
+
+## Bibelverweise
+
+[^bible-0674cd94-fe3a-499c-bc10-adebde07a2c9]: Mt 16,16
+[^bible-23d56592-bdf5-4a52-bffd-0bf94726fcb8]: Hebr 2,10
+[^bible-6e1e87e0-6fac-4af1-8d33-febd335e1a38]: Röm 4,25
+[^bible-dcf048a8-bc2a-4931-b884-c4b7978092ea]: Apg 3,15
