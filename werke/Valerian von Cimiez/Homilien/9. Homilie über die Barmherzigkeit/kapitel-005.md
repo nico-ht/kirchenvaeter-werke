@@ -1,0 +1,21 @@
+# 9\. Homilie über die Barmherzigkeit – Kapitel 5: Gott verlangt Almosen nur nach den eigenen Mitteln und vergilt auch das Wenige vielfach
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/9-homilie-ueber-die-barmherzigkeit#kapitel-c60a2dc4-1cc6-4f8d-4fbe-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Seht, meine Lieben, die Zeit des gerechten Lohns steht bevor, und damit auch die Gabe des verheißenen Erbes im Himmel[^bible-75c4d14b-338a-4a78-a053-994196aa1fc7]\. Lasst uns also in dieser Welt Gaben austeilen und dafür etwas aufwenden, wenn ihr wollt, dass wir im Himmel Anteil am Reichtum erhalten\. Hört, was der Herr sagt: „Sammelt euch Schätze im Himmel[^bible-05a3c4e7-dd40-4ae8-a2a3-08c0446d8306]\.“ Und an anderer Stelle: „Macht euch Beutel, die nicht alt werden[^bible-ce3c7df2-bc11-424f-95a9-3b3633f31809]\.“ Wie gut hat unser Christus, meine Lieben, den Ertrag des guten Werks auf die jeweiligen Mittel abgestimmt\! So kann sich beim Almosengeben weder der Reiche noch der Arme herausreden\. Dem, der sehr viel besaß, gebot er, seine Schätze auszuteilen[^bible-c30196cd-ed75-400c-a5db-68cb4fe46cea]\. Dem aber, von dem er wusste, dass er in elender Armut lebte, gebot er, dem Hungrigen das Brot zu brechen[^bible-9718e410-0592-4bcf-a95b-c32a80f71e64]\. Welcher Kornspeicher ist denn so leer, dass man daraus nicht einmal eine so geringe Gabe nehmen könnte? Und wessen Vermögen ist so dürftig, dass ein Bettler es zerrütten könnte? Wer offenkundig zu nichts verpflichtet wird, was seine Möglichkeiten übersteigt, kann das Gebot leicht und ohne Mühe erfüllen\. Ich weiß freilich, dass geringe Mittel dem guten Willen oft im Weg stehen und dann kein Spielraum bleibt, großzügige Vorhaben in die Tat umzusetzen\. Wenn wir aber das Größere nicht tun können, wollen wir wenigstens das Kleine und Leichte nicht unterlassen\. „Brich dem Hungrigen das Brot[^bible-9718e410-0592-4bcf-a95b-c32a80f71e64]\.“ Wer würde darauf nicht mit willigem Herzen antworten, selbst wenn ihn die Armut niederdrückt und er darunter seufzt, sich seinen ganzen Lebensunterhalt erbetteln zu müssen? Wer sich dagegen beim Almosengeben nicht damit begnügt, gebrochenes Brot auszuteilen, ist entweder allzu arm oder ziemlich verblendet\. Aber du sagst: „Viele kleine Gaben ergeben zusammen eine große Menge\.“ Das stimmt\. Doch was ist das im Vergleich zu dem, was der Herr sagt? „Ich werde es euch hundertfach vergelten und euch dazu noch das ewige Leben geben[^bible-84dbc083-73cc-4456-a668-291460e7d738]\.“ Du aber reichst so ungern auch nur ein kleines Stück vom gebrochenen Brot\. Was würdest du erst tun, wenn man von dir eine ansehnliche Menge Gold verlangte, ein kostbares Talent Silber oder auch nur etwas im Ganzen? Ich weiß nicht, ob du je einen Gefangenen für viel Geld freikaufen würdest, wo du doch schon bei einer so kleinen Sache seufzt\. „Wer sich eines Armen erbarmt, leiht Gott auf Zinsen[^bible-c67efac6-cddb-45ce-8955-954f63a6a734]\.“ Darum, meine Lieben, mahne ich euch: Niemand soll Gott seinen Anteil am Reichtum vorenthalten\. Denn Gott lässt uns für gerechte Mühen den Ertrag des guten Werks zukommen, und dieser Ertrag ist nicht schwer zu gewinnen: Er vergilt Barmherzigkeit mit vielfachem Erbarmen\. Zögern wir also nicht, Gaben auszuteilen, und scheuen wir uns nicht, dafür etwas aufzuwenden\. Denn wer das Land bestellt, hat seit jeher die größte Hoffnung, seinen Lebensunterhalt zu sichern, wenn er reichlich gesät hat[^bible-a71bdf8b-b00b-4bba-b045-29156953b022]\.
+
+## Bibelverweise
+
+[^bible-05a3c4e7-dd40-4ae8-a2a3-08c0446d8306]: Mt 6,20
+[^bible-75c4d14b-338a-4a78-a053-994196aa1fc7]: 1Petr 1,4
+[^bible-84dbc083-73cc-4456-a668-291460e7d738]: Mt 19,29
+[^bible-9718e410-0592-4bcf-a95b-c32a80f71e64]: Jes 58,7
+[^bible-a71bdf8b-b00b-4bba-b045-29156953b022]: 2Kor 9,6
+[^bible-c30196cd-ed75-400c-a5db-68cb4fe46cea]: Mt 19,21–Mt 19,22
+[^bible-c67efac6-cddb-45ce-8955-954f63a6a734]: Spr 19,17
+[^bible-ce3c7df2-bc11-424f-95a9-3b3633f31809]: Lk 12,33
