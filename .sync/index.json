@@ -301,6 +301,13 @@
     "contentRevision": "sha256:cffda96d06ad3dd4d5eca095e2e0ec54d434de2f31ff837f780b96f978e504db"
   },
   {
+    "workId": "60192d46-4e90-4a60-eb33-08df52bb1a7c",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Predigt gegen Auxentius über die Übergabe der Basiliken",
+    "directory": "werke/Ambrosius von Mailand/Predigt gegen Auxentius über die Übergabe der Basiliken",
+    "contentRevision": "sha256:f7d8cb7913e64fddccd301cc7f58829eb66148fa499524a12f6b3314fe98c576"
+  },
+  {
     "workId": "6b56d52d-025e-4e49-c393-08df346fe1ab",
     "authorName": "Ambrosius von Mailand",
     "title": "Sechstagewerk, Buch 1",
@@ -819,6 +826,20 @@
     "contentRevision": "sha256:68508ae036eb298e3cbcc531c45ad95d7803befb798b2a5b2fd33c69eece3f8f"
   },
   {
+    "workId": "215faf77-8038-4a60-eb68-08df52bb1a7c",
+    "authorName": "Athanasius",
+    "title": "Verteidigung seiner Flucht",
+    "directory": "werke/Athanasius/Verteidigung seiner Flucht",
+    "contentRevision": "sha256:12ef1f131eb714cea4bf2cc4d1af92301283572612549e8449a5ca00fbf248c8"
+  },
+  {
+    "workId": "21ed875d-ba8a-490f-eb39-08df52bb1a7c",
+    "authorName": "Athanasius",
+    "title": "Verteidigung vor Kaiser Constantius",
+    "directory": "werke/Athanasius/Verteidigung vor Kaiser Constantius",
+    "contentRevision": "sha256:5e568a33dd555d093520d4218cbe030456b4ef3e86508609adc0d8547d2bdab5"
+  },
+  {
     "workId": "2e35db1a-c6f2-429c-cfee-08ddcb61d370",
     "authorName": "Athanasius",
     "title": "Über die Inkarnation des Wortes",
@@ -929,6 +950,13 @@
     "title": "9. Schrift von der wörtlichen Auslegung von Genesis",
     "directory": "werke/Augustinus/Die wörtliche Auslegung von Genesis/9. Schrift von der wörtlichen Auslegung von Genesis",
     "contentRevision": "sha256:3bfd03ea127a7ec4cd49eed267ba7025f5c6454d8beeb44245a83d0debcf3fd9"
+  },
+  {
+    "workId": "1ebf9f39-096c-4148-eb38-08df52bb1a7c",
+    "authorName": "Augustinus",
+    "title": "Brief 185 an Bonifatius – Über die Zurechtweisung der Donatisten",
+    "directory": "werke/Augustinus/Brief 185 an Bonifatius – Über die Zurechtweisung der Donatisten",
+    "contentRevision": "sha256:62d394eec60a8b702c18e631169a76fa3891bcea0a8adb72911e7978619eeed8"
   },
   {
     "workId": "fc9d6aeb-76b2-4e64-13da-08df504f7662",
@@ -1421,6 +1449,13 @@
     "contentRevision": "sha256:da0c9affe2a7ee3415fbfbe474b409fb7da89a1515bc37c471a9cf3edc569091"
   },
   {
+    "workId": "cd9e261e-e20d-4702-eb65-08df52bb1a7c",
+    "authorName": "Augustinus",
+    "title": "Über die Arbeit der Mönche",
+    "directory": "werke/Augustinus/Über die Arbeit der Mönche",
+    "contentRevision": "sha256:efde324a7968dddc4c77a108d3431c77152b915c7d0aa2c5f0185a0c69e95290"
+  },
+  {
     "workId": "cab3b610-e606-4d32-61cc-08df382da9a2",
     "authorName": "Augustinus",
     "title": "Über die Bergpredigt des Herrn, Buch 1",
@@ -1433,6 +1468,13 @@
     "title": "Über die Bergpredigt des Herrn, Buch 2",
     "directory": "werke/Augustinus/Über die Bergpredigt des Herrn/Über die Bergpredigt des Herrn, Buch 2",
     "contentRevision": "sha256:5e08bf1175539e1abf73a95f78006b044d7b6c25ecb147e9b44824fcd8f209c9"
+  },
+  {
+    "workId": "6d641d2b-2c43-4846-eb3d-08df52bb1a7c",
+    "authorName": "Augustinus",
+    "title": "Über die Häresien an Quodvultdeus",
+    "directory": "werke/Augustinus/Über die Häresien an Quodvultdeus",
+    "contentRevision": "sha256:5e5f39e1f2aeb138f899dc3ca3560f05159eecc5f62b46d10a2457c2e94b40b9"
   },
   {
     "workId": "73d18b68-3f9c-4f2e-21c9-08df23296889",
@@ -2401,6 +2443,13 @@
     "contentRevision": "sha256:f42157c08cdedb86338a771f82ff1323179bc07c8529730e2ba44aff74d352ad"
   },
   {
+    "workId": "3d320200-f0bd-47e2-6635-08dea9eff3bb",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 58",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 58",
+    "contentRevision": "sha256:6e22f673eabd3214d0814498a95b54d74ee012b521c1ac84e308c667b55a7724"
+  },
+  {
     "workId": "ecafd7ee-d7c2-4173-e276-08dd2f5b6104",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 60 - Schauspieler abgelehnt",
@@ -2413,6 +2462,13 @@
     "title": "Brief 62 – Freikauf der Gefangenen",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 62 – Freikauf der Gefangenen",
     "contentRevision": "sha256:59e383415185c7f828a92cc0e9058df2d2c084145534c12fdadcb360166598e9"
+  },
+  {
+    "workId": "dc1a6ded-80b6-44b1-e275-08dd2f5b6104",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 63 – Über das Sakrament des Kelches des Herrn",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 63 – Über das Sakrament des Kelches des Herrn",
+    "contentRevision": "sha256:0ff2ce12e2a1d7ad16a58d6ab0b6ab25f5fe0d8f5271d1cfbe9ea5a20df6a9e1"
   },
   {
     "workId": "7fe87615-7cd3-48ec-b9d1-08dd081b599a",
@@ -3171,11 +3227,25 @@
     "contentRevision": "sha256:bc7cdfed5c211ba48d41ec5976b4631737552373adae9dd3e6f8ee5f8881ed01"
   },
   {
+    "workId": "096c7d0f-feb1-4b7b-eb2f-08df52bb1a7c",
+    "authorName": "Gaudentius von Brescia",
+    "title": "14. Predigt – Über die Verheißung des Beistands",
+    "directory": "werke/Gaudentius von Brescia/Predigten/14. Predigt – Über die Verheißung des Beistands",
+    "contentRevision": "sha256:e3698e5bc4c880ad818b1229a7c49e153468708af95a57e269e0ecb1ac17acb1"
+  },
+  {
     "workId": "29a038a6-3b4b-42b2-9307-08df2ab9dfd2",
     "authorName": "Gaudentius von Brescia",
     "title": "2. Predigt über das Pascha und die Sakramente",
     "directory": "werke/Gaudentius von Brescia/Predigten/2. Predigt über das Pascha und die Sakramente",
     "contentRevision": "sha256:8fad0e0b368f4292ac382a5efb0145fe18343d6a1cd88c307c6a84ed385a7856"
+  },
+  {
+    "workId": "91648637-4c29-4307-eb31-08df52bb1a7c",
+    "authorName": "Gaudentius von Brescia",
+    "title": "21. Predigt – Gedenkrede auf Filastrius",
+    "directory": "werke/Gaudentius von Brescia/Predigten/21. Predigt – Gedenkrede auf Filastrius",
+    "contentRevision": "sha256:aaf0af9c53b0c0768b45a1d19f40c22a780cba0a0aab9fc238dafbad8b2838f6"
   },
   {
     "workId": "b8a482cc-01ce-4010-ef97-08df374b6d26",
@@ -4240,6 +4310,13 @@
     "title": "Vorrede zum Pentateuch (an Desiderius)",
     "directory": "werke/Hieronymus/Vorrede zum Pentateuch (an Desiderius)",
     "contentRevision": "sha256:ae450385f25afbeef1ed8fc802e2e7608ad863513899363ae9c28bd6285bcfba"
+  },
+  {
+    "workId": "956dc89e-e4f1-472d-eb32-08df52bb1a7c",
+    "authorName": "Hieronymus",
+    "title": "Vorrede zum Propheten Daniel",
+    "directory": "werke/Hieronymus/Vorrede zum Propheten Daniel",
+    "contentRevision": "sha256:7fa8dc305d14b5b0baaeb739a003445602dcc6b7141ce292d1c06d6845494b2b"
   },
   {
     "workId": "fef40bb5-2365-4f8b-68b5-08df29e2ae28",
@@ -5548,7 +5625,7 @@
     "authorName": "Johannes Chrysostomus",
     "title": "34. Homilie über Matthäus",
     "directory": "werke/Johannes Chrysostomus/Homilien über Matthäus/34. Homilie über Matthäus",
-    "contentRevision": "sha256:c0939b3c5a750c6ae491c112b1975a5d1f678a13908eabef40a8878d52a5f538"
+    "contentRevision": "sha256:95f75d0455675cecf1f6eeda8903525b0d8422d23482f263ce547882cfec42f8"
   },
   {
     "workId": "6490a8a0-525d-4810-3101-08df44243c92",
@@ -7035,6 +7112,13 @@
     "contentRevision": "sha256:a5813a7ce5a423a2fc530d66a391ad83f9bc3ef5076184b452f473074277c7b0"
   },
   {
+    "workId": "21057a9c-3dab-45c6-eb6a-08df52bb1a7c",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Gegen die Zirkusspiele und das Theater",
+    "directory": "werke/Johannes Chrysostomus/Gegen die Zirkusspiele und das Theater",
+    "contentRevision": "sha256:ef2da01394aa00ce788bcb4c4fb55ebcf69d4f43500a9d3eb00392e05a51cda5"
+  },
+  {
     "workId": "58b85d91-0a13-4b85-6190-08df382da9a2",
     "authorName": "Johannes Chrysostomus",
     "title": "Homilie über das Wort: Vater, wenn es möglich ist",
@@ -7112,6 +7196,13 @@
     "contentRevision": "sha256:2b3f2ef8e9323b59d73c60eade1ecee7f11d9f8751c5c063994baf227aa02d97"
   },
   {
+    "workId": "c018c33b-752d-4674-eb35-08df52bb1a7c",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Über die Kalenden des Januar",
+    "directory": "werke/Johannes Chrysostomus/Über die Kalenden des Januar",
+    "contentRevision": "sha256:917f90ad87d93d1261c07f38d14c263b8a64fc4732f8dfca44effbd11b9c4150"
+  },
+  {
     "workId": "5d0ef19c-2832-4f37-a9a5-08df05e0dd31",
     "authorName": "Johannes Chrysostomus",
     "title": "Über die Unklarheit der Prophezeiungen",
@@ -7159,6 +7250,27 @@
     "title": "5. Mystagogische Katechese",
     "directory": "werke/Johannes II. von Jerusalem/Mystagogische Katechesen/5. Mystagogische Katechese",
     "contentRevision": "sha256:c81152ed9850c20c83517890b3ed53238c916342b19fbae3364703ed1c36ef28"
+  },
+  {
+    "workId": "9892a09b-4ae3-4228-eb42-08df52bb1a7c",
+    "authorName": "Julianus Pomerius",
+    "title": "Über das beschauliche Leben, Buch 1",
+    "directory": "werke/Julianus Pomerius/Über das beschauliche Leben/Über das beschauliche Leben, Buch 1",
+    "contentRevision": "sha256:ddb7bd2f1706a06335b66e258cb23a0280a564ce539d257a63000dcbe0833c3f"
+  },
+  {
+    "workId": "b1fe26a2-d086-491b-eb41-08df52bb1a7c",
+    "authorName": "Julianus Pomerius",
+    "title": "Über das beschauliche Leben, Buch 2",
+    "directory": "werke/Julianus Pomerius/Über das beschauliche Leben/Über das beschauliche Leben, Buch 2",
+    "contentRevision": "sha256:a2167d63194cddc04a8ea025960f6a425777122f42f7c34ea3f75404808e76bb"
+  },
+  {
+    "workId": "aefb9c69-e051-47e5-eb43-08df52bb1a7c",
+    "authorName": "Julianus Pomerius",
+    "title": "Über das beschauliche Leben, Buch 3",
+    "directory": "werke/Julianus Pomerius/Über das beschauliche Leben/Über das beschauliche Leben, Buch 3",
+    "contentRevision": "sha256:59b0fc8438d18ca6fcc574dadabd1e3d3d112f2d1b3f21bd20d2f163502d749a"
   },
   {
     "workId": "62637b44-83c9-4153-dd5d-08df2b9ee8d8",
@@ -9534,6 +9646,27 @@
     "contentRevision": "sha256:ab9e014306cf5b8bb702e95d621468fcbfb0531dc1f618fc6f24d38833f96442"
   },
   {
+    "workId": "4044b410-625f-40d1-eb36-08df52bb1a7c",
+    "authorName": "Pacian von Barcelona",
+    "title": "1. Brief an Sympronian",
+    "directory": "werke/Pacian von Barcelona/Briefe an Sympronian/1. Brief an Sympronian",
+    "contentRevision": "sha256:8d04e178d2bec3083149a12574a43aa6353a878989a13c019bfc712c7d211ac1"
+  },
+  {
+    "workId": "93828bfb-ffbc-423f-eb37-08df52bb1a7c",
+    "authorName": "Pacian von Barcelona",
+    "title": "2. Brief an Sympronian",
+    "directory": "werke/Pacian von Barcelona/Briefe an Sympronian/2. Brief an Sympronian",
+    "contentRevision": "sha256:0463ec760cd83338438b646ed0391876cf69f3ddeb2e4e651ee6685f0b266a95"
+  },
+  {
+    "workId": "c9ec0ea4-875a-4260-eb3a-08df52bb1a7c",
+    "authorName": "Pacian von Barcelona",
+    "title": "3. Brief an Sympronian",
+    "directory": "werke/Pacian von Barcelona/Briefe an Sympronian/3. Brief an Sympronian",
+    "contentRevision": "sha256:f2f6c53533b7ff9484c9e49b16d419cf85321d738545696f823005b59c604ddb"
+  },
+  {
     "workId": "1d743c25-7884-4cfa-35bb-08df28a55220",
     "authorName": "Pacian von Barcelona",
     "title": "Ermahnung zur Buße",
@@ -10038,6 +10171,90 @@
     "contentRevision": "sha256:408faf70d1ba8a8b608a8ecc30620a853120dd366d424b956a1af3bb31def1af"
   },
   {
+    "workId": "4f28c96f-9cbd-4bf7-eb5a-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 1",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 1",
+    "contentRevision": "sha256:46692cd80bacb36995987d58b7ea38d5e7fd4b86aabfaf467e9f5d7e4586b9f5"
+  },
+  {
+    "workId": "fcd094c0-cc57-47ab-eb62-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 10",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 10",
+    "contentRevision": "sha256:5b1c14ea3340f68008b8e0f56b233edc39ab12a2260c7d0f1a7494ef638e6996"
+  },
+  {
+    "workId": "b9092699-a6d7-4f12-eb63-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 11",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 11",
+    "contentRevision": "sha256:dc5d1b78b473df0756c898e167d223e519afbabce72024328dd2b33a310adcbd"
+  },
+  {
+    "workId": "b0bc60fe-4870-4c64-eb64-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 12",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 12",
+    "contentRevision": "sha256:c5b903cc4054dab832f1349137021136c71047c7aa952b628807e2728f18a763"
+  },
+  {
+    "workId": "c6f9bd88-9f9d-4901-eb5b-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 2",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 2",
+    "contentRevision": "sha256:bc65ac0ca27a1d7afeb00a3c222eb5416c753a2e61209b942af7ac264074a2b9"
+  },
+  {
+    "workId": "35f1c925-e3c0-4397-eb5c-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 3",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 3",
+    "contentRevision": "sha256:dc36a8af289f87804b1eb1f0655bf9b316853dfd4225e6c2d0bd127dc29d6d08"
+  },
+  {
+    "workId": "027bbbb9-c648-47b0-eb59-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 4",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 4",
+    "contentRevision": "sha256:18053fb05eea9d5eb083039744f765a5030678bcdd74301fc707ee8138422c52"
+  },
+  {
+    "workId": "eeffee92-6336-4282-eb5d-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 5",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 5",
+    "contentRevision": "sha256:189e58a2d0bcbd656d6b02836a266cf223b0bb85203d5aadc9898263b4f8bca9"
+  },
+  {
+    "workId": "01c15c45-14b9-4621-eb5e-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 6",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 6",
+    "contentRevision": "sha256:7688e8bdf1548e7072a8f235a1c446baa355979fda0b85d3d49c156b8f74203f"
+  },
+  {
+    "workId": "e339cce1-0227-48e1-eb5f-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 7",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 7",
+    "contentRevision": "sha256:deb8cc58d91eb45e2e1c7158d1311cbb84617c7a7e04378df2d6fbf7a6698dae"
+  },
+  {
+    "workId": "8fc3ab75-3626-4f4f-eb60-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 8",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 8",
+    "contentRevision": "sha256:c45743a765ed0494edb9850e2095cbad5ca1a89cb7c015540901493c742244c8"
+  },
+  {
+    "workId": "c8f6ac1e-b44c-4528-eb61-08df52bb1a7c",
+    "authorName": "Philostorgios",
+    "title": "Kirchengeschichte im Auszug des Photios, Buch 9",
+    "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 9",
+    "contentRevision": "sha256:368f0e0ff75a36b49a386368f3b90fce0bb9dcc404391922cda7573d39cfff58"
+  },
+  {
     "workId": "de3c6551-de7d-4507-6125-08df2a82baf6",
     "authorName": "Phoebadius von Agen",
     "title": "Gegen die Arianer",
@@ -10127,6 +10344,13 @@
     "title": "Apologie (Fragment)",
     "directory": "werke/Quadratus von Athen/Apologie (Fragment)",
     "contentRevision": "sha256:74764241504747d6d78b0fd22fbcdab6363eebaf9e970b923e395f54ed1c8bf0"
+  },
+  {
+    "workId": "67872fe8-cc2c-4ea2-2094-08dead0f2325",
+    "authorName": "Rufinus von Aquila",
+    "title": "Apologie gegen Hieronymus, Buch 1",
+    "directory": "werke/Rufinus von Aquila/Apologie gegen Hieronymus/Apologie gegen Hieronymus, Buch 1",
+    "contentRevision": "sha256:05ed5fec55dd47e88f442ed746c43618eeaf3769b81a25dd6d0a0b8d69abb981"
   },
   {
     "workId": "7f673bee-6deb-446e-e02f-08df52555739",
@@ -10232,6 +10456,20 @@
     "title": "Mystische Auslegung des Predigers",
     "directory": "werke/Salonius von Genf/Mystische Auslegung des Predigers",
     "contentRevision": "sha256:76c586088b016af79f4bd6c7a5388b1add8dc107e839f1064aae85bae699ecf4"
+  },
+  {
+    "workId": "24d6f269-31cf-4be8-eb6b-08df52bb1a7c",
+    "authorName": "Salvian von Marseille",
+    "title": "Gegen die Habgier, Buch 1",
+    "directory": "werke/Salvian von Marseille/Gegen die Habgier/Gegen die Habgier, Buch 1",
+    "contentRevision": "sha256:a3bdabd10fe72dcd77d16ae034d8505119d92787bcff71f60fcdec6e884c6afd"
+  },
+  {
+    "workId": "057b885b-b436-4a1b-eb66-08df52bb1a7c",
+    "authorName": "Salvian von Marseille",
+    "title": "Gegen die Habgier, Buch 3",
+    "directory": "werke/Salvian von Marseille/Gegen die Habgier/Gegen die Habgier, Buch 3",
+    "contentRevision": "sha256:fbe8716f124a02f42dabaa1c9514dd8e48e03b4511312c258c5d563a211a6c59"
   },
   {
     "workId": "202f42b8-73c9-4556-19ae-08df47d17bd6",
@@ -10470,6 +10708,20 @@
     "title": "Brief an Eusebius (Epistula I)",
     "directory": "werke/Sulpicius Severus/Briefe/Brief an Eusebius (Epistula I)",
     "contentRevision": "sha256:143f4ca28250482c89603520157f064af28b1199b9d0bc0b1964847448d611a1"
+  },
+  {
+    "workId": "29b078cb-ae50-4e4a-eb3c-08df52bb1a7c",
+    "authorName": "Sulpicius Severus",
+    "title": "Chronik, Buch 1",
+    "directory": "werke/Sulpicius Severus/Chronik/Chronik, Buch 1",
+    "contentRevision": "sha256:34a761e76e02b70ccfaf2aea4818b96bf154b1df8bdd3de17538b7026e4bd3be"
+  },
+  {
+    "workId": "da496b8b-950e-4be9-eb3b-08df52bb1a7c",
+    "authorName": "Sulpicius Severus",
+    "title": "Chronik, Buch 2",
+    "directory": "werke/Sulpicius Severus/Chronik/Chronik, Buch 2",
+    "contentRevision": "sha256:00f66d47b6b646381ad18aae95162f5fda0865199bae9e1afa37bd0acfede903"
   },
   {
     "workId": "5e1a0d68-f824-4e31-978e-08df1efbfc61",
@@ -10815,6 +11067,13 @@
     "contentRevision": "sha256:73fea3e25c980657bc40884816d936ef12e0754615b6595f748ffcbb2554434a"
   },
   {
+    "workId": "280f2b11-bdd0-4ede-eb44-08df52bb1a7c",
+    "authorName": "Theophilus von Alexandria",
+    "title": "Kanonische Schriften",
+    "directory": "werke/Theophilus von Alexandria/Kanonische Schriften",
+    "contentRevision": "sha256:472d7ab3d271d49b4a23d9a881728c8723cdaf9003294cba77dc5e33f103c6b1"
+  },
+  {
     "workId": "bbbc84a8-e965-4f93-9586-08deb3464589",
     "authorName": "Theophilus von Antioch",
     "title": "An Autolycus, Buch 1",
@@ -10834,6 +11093,13 @@
     "title": "An Autolycus, Buch 3",
     "directory": "werke/Theophilus von Antioch/An Autolycus/An Autolycus, Buch 3",
     "contentRevision": "sha256:2284ae8b26e57662d86eb9452c392209e03ac4e4cfc07b4d07d7c2cf7386101b"
+  },
+  {
+    "workId": "34a21167-97e3-4e92-eb40-08df52bb1a7c",
+    "authorName": "Timotheus von Alexandria",
+    "title": "Kanonische Antworten",
+    "directory": "werke/Timotheus von Alexandria/Kanonische Antworten",
+    "contentRevision": "sha256:c4a81fc476c639d6756f6db0e8aef9a2f9e183648fcb1fd2df1e33fa8835e0df"
   },
   {
     "workId": "814637e5-4e17-4407-ef7e-08df374b6d26",
@@ -10897,6 +11163,13 @@
     "title": "Gegen Novatian",
     "directory": "werke/Unbekannt/Gegen Novatian",
     "contentRevision": "sha256:56cca5793d1f463bc9bff81a69eebfdc8b823ab4afbafdf0fe6390dbbec1ae36"
+  },
+  {
+    "workId": "e1f4bdb6-f973-4569-eb69-08df52bb1a7c",
+    "authorName": "Unbekannt",
+    "title": "Gegen die Häresie des Artemon (erhaltene Fragmente)",
+    "directory": "werke/Unbekannt/Gegen die Häresie des Artemon (erhaltene Fragmente)",
+    "contentRevision": "sha256:3e39b9dc773e98edbd1ef6ca5a78acfda244ea9d876047c43661d010dc98df02"
   },
   {
     "workId": "dc2d0128-1690-41e0-19a6-08df47d17bd6",
@@ -11018,6 +11291,13 @@
     "contentRevision": "sha256:9fad53679aaf939291d5d2fabfcd832d67df2de32e66806ffc404dc4f34044aa"
   },
   {
+    "workId": "2002020b-f3d6-41a2-eb3e-08df52bb1a7c",
+    "authorName": "Unbekannt",
+    "title": "Sprüche der Wüstenväter (koptische Sammlung)",
+    "directory": "werke/Unbekannt/Sprüche der Wüstenväter (koptische Sammlung)",
+    "contentRevision": "sha256:13f5317fd3b3da8f0bac5fc08f4507ea40e03c01aa583dc1fdaeeef635c241e9"
+  },
+  {
     "workId": "76ab8e3c-ed77-474b-19c1-08df47d17bd6",
     "authorName": "Unbekannt",
     "title": "Streitgespräch gegen die Juden",
@@ -11079,6 +11359,153 @@
     "title": "Über die Osterberechnung",
     "directory": "werke/Unbekannt/Über die Osterberechnung",
     "contentRevision": "sha256:869d95b448a81a368eef0aa31970a173e56f75e58c82e2855dbbd1a5877f3a46"
+  },
+  {
+    "workId": "9c9116ef-e58b-4603-eb34-08df52bb1a7c",
+    "authorName": "Unbekannt",
+    "title": "Über die Wiedertaufe (De rebaptismate)",
+    "directory": "werke/Unbekannt/Über die Wiedertaufe (De rebaptismate)",
+    "contentRevision": "sha256:3e70feafa35f4c5c4329a4e06905f02fdbaaf2161dbd79fcd869dd7b8d1c66da"
+  },
+  {
+    "workId": "54b3a6cd-5f02-49a9-eb45-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "1. Homilie über den Wert der Zucht",
+    "directory": "werke/Valerian von Cimiez/Homilien/1. Homilie über den Wert der Zucht",
+    "contentRevision": "sha256:dc40e3e8dd7dc0e3ca8c369f29c6b4645800f78d9c1aaab9f7e461d9feb11ebc"
+  },
+  {
+    "workId": "716d42bf-b594-4caf-eb4e-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "10. Homilie über die Schmarotzer",
+    "directory": "werke/Valerian von Cimiez/Homilien/10. Homilie über die Schmarotzer",
+    "contentRevision": "sha256:bf2d880e58e2c539ff6e059ed934024fa73cc1cc53d2aa0f1099b5e1e330effe"
+  },
+  {
+    "workId": "b8bc3516-6fb5-4647-eb4f-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "11. Homilie über das Rühmen im Herrn",
+    "directory": "werke/Valerian von Cimiez/Homilien/11. Homilie über das Rühmen im Herrn",
+    "contentRevision": "sha256:a7154066d7269858aadcdf2fbb1568fcc59c45712b7e95436083646731e34239"
+  },
+  {
+    "workId": "24205466-d11f-4902-eb50-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "12. Homilie über die Bewahrung des Friedens",
+    "directory": "werke/Valerian von Cimiez/Homilien/12. Homilie über die Bewahrung des Friedens",
+    "contentRevision": "sha256:71c32ee520e85ce5e705f29aa1384c2254b8df6a00041e786c5b67d884525b93"
+  },
+  {
+    "workId": "178796bc-a138-49fb-eb52-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "14. Homilie über die Demut",
+    "directory": "werke/Valerian von Cimiez/Homilien/14. Homilie über die Demut",
+    "contentRevision": "sha256:9de1d8e571541597417dc32bf8fde9750b582da0087a400f52e737db22038e6a"
+  },
+  {
+    "workId": "326faae3-f3c1-4a05-eb53-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "15. Homilie über das Martyrium",
+    "directory": "werke/Valerian von Cimiez/Homilien/15. Homilie über das Martyrium",
+    "contentRevision": "sha256:062700d153402d987276e5eb7424f63fef981fa4b81214971ec7c26570550592"
+  },
+  {
+    "workId": "3b405fac-838e-4abd-eb54-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "16. Homilie über das Martyrium",
+    "directory": "werke/Valerian von Cimiez/Homilien/16. Homilie über das Martyrium",
+    "contentRevision": "sha256:c03f6d5004f424d8100dced913d791de293588229b02f75f12ed5928220ef36d"
+  },
+  {
+    "workId": "5cf3eb7b-22a2-45e7-eb55-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "17. Homilie über das Martyrium",
+    "directory": "werke/Valerian von Cimiez/Homilien/17. Homilie über das Martyrium",
+    "contentRevision": "sha256:71da7bbbc2b7d193ab494ab3a25659d07139db3fbb6e5919b2a4fd79eb468e94"
+  },
+  {
+    "workId": "d83b7cbc-41e5-46cc-eb56-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "18. Homilie über die Makkabäer",
+    "directory": "werke/Valerian von Cimiez/Homilien/18. Homilie über die Makkabäer",
+    "contentRevision": "sha256:f7838a8f14892ea146041a4c029521397a1f839c64c0a47c5df94de085301d31"
+  },
+  {
+    "workId": "24669199-a3cd-4d4a-eb57-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "19. Homilie über die Fastenzeit",
+    "directory": "werke/Valerian von Cimiez/Homilien/19. Homilie über die Fastenzeit",
+    "contentRevision": "sha256:777f1f6797dfbf735275896d1a54e1c49902489d2586f5625e596684ed239075"
+  },
+  {
+    "workId": "d281c8fa-fc20-455a-eb46-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "2. Homilie über den engen Weg",
+    "directory": "werke/Valerian von Cimiez/Homilien/2. Homilie über den engen Weg",
+    "contentRevision": "sha256:ebcbc98d64ec75c843a338e08eedcd078b8400c84db0db9a9ba6487dc1b8a87d"
+  },
+  {
+    "workId": "8667a4c7-3f9a-4b4a-eb58-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "20. Homilie über die Habgier",
+    "directory": "werke/Valerian von Cimiez/Homilien/20. Homilie über die Habgier",
+    "contentRevision": "sha256:65e673c23adc4dc8ce9dea41987257dce5e8d33412a0516967591f02a22dd1c9"
+  },
+  {
+    "workId": "055664f6-38e5-4e75-eb47-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "3. Homilie über den engen Weg",
+    "directory": "werke/Valerian von Cimiez/Homilien/3. Homilie über den engen Weg",
+    "contentRevision": "sha256:04bf3316d6cc57ced96464ef30d4b894d9ad5c160fab3e5839ccf45c7463c109"
+  },
+  {
+    "workId": "dd6a3e19-d33a-4739-eb48-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "4. Homilie über unerfüllte Versprechen",
+    "directory": "werke/Valerian von Cimiez/Homilien/4. Homilie über unerfüllte Versprechen",
+    "contentRevision": "sha256:0c4e304d352f7d6097a7bc4b4a862890788397722372aa940d4c72e41b26eb81"
+  },
+  {
+    "workId": "ff23ffbd-aeed-4e05-eb49-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "5. Homilie über ungezügeltes Reden",
+    "directory": "werke/Valerian von Cimiez/Homilien/5. Homilie über ungezügeltes Reden",
+    "contentRevision": "sha256:31891f06ad06a6f7fe149b01fb034dcf61fc1a64c3393fbbcec7d37628a4c6ec"
+  },
+  {
+    "workId": "3d394d1e-e9f3-4630-eb4a-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "6. Homilie über unnütze Worte",
+    "directory": "werke/Valerian von Cimiez/Homilien/6. Homilie über unnütze Worte",
+    "contentRevision": "sha256:1797c56f6fc42af7999f37abb8a4bbf3f52b69ed77d253826c92376212b22a56"
+  },
+  {
+    "workId": "3b5c3626-31a6-44ee-eb4b-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "7. Homilie über die Barmherzigkeit",
+    "directory": "werke/Valerian von Cimiez/Homilien/7. Homilie über die Barmherzigkeit",
+    "contentRevision": "sha256:ddb85b0f41fb1d9c8cfd46a10b71f1c6fde7ac144f2011b5b5aff696c535880b"
+  },
+  {
+    "workId": "07c72635-7b79-45ca-eb4c-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "8. Homilie über die Barmherzigkeit",
+    "directory": "werke/Valerian von Cimiez/Homilien/8. Homilie über die Barmherzigkeit",
+    "contentRevision": "sha256:3edc1cd7f4ca4867919320083ed0e700f5945a26b0bbe93fcd6d53b684bec51d"
+  },
+  {
+    "workId": "4089a898-e366-4f7d-eb4d-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "9. Homilie über die Barmherzigkeit",
+    "directory": "werke/Valerian von Cimiez/Homilien/9. Homilie über die Barmherzigkeit",
+    "contentRevision": "sha256:d39f132606122fd1ca0bae187de6fc2658d700ab8035ca938d0998aaf5c9e5f1"
+  },
+  {
+    "workId": "c366b97c-fc2e-4f3e-eb30-08df52bb1a7c",
+    "authorName": "Venantius Fortunatus",
+    "title": "Vexilla regis prodeunt – Hymnus auf das heilige Kreuz",
+    "directory": "werke/Venantius Fortunatus/Vexilla regis prodeunt – Hymnus auf das heilige Kreuz",
+    "contentRevision": "sha256:f531402f041466005a96388c7301935f7f5a27df699c311b9e12c82f1e1b74e3"
   },
   {
     "workId": "677d7a4d-af40-4462-e277-08dd2f5b6104",
@@ -11196,8 +11623,8 @@
     "workId": "974af723-aa94-44a0-efa0-08df374b6d26",
     "authorName": "Zeno von Verona",
     "title": "Schriften über Exodus (Buch 2, 54–68)",
-    "directory": "werke/Zeno von Verona/Schriften über Exodus (Buch 2, 54–68)",
-    "contentRevision": "sha256:dbb9e4b35a520b9fe75caed3eca3b36f9cee0df21ba12daa5fadf1162f35fefe"
+    "directory": "werke/Zeno von Verona/Buch 2/Schriften über Exodus (Buch 2, 54–68)",
+    "contentRevision": "sha256:08c0f6e35ce46a21e17b856b4473a69357d4ed9ce74108ce01537122ce9208cd"
   },
   {
     "workId": "7dafb392-9e48-4f27-19c4-08df47d17bd6",

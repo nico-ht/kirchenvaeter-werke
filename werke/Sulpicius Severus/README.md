@@ -7,6 +7,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Werksammlungen
 
 - [Briefe](Briefe/) · 3 Werke
+- [Chronik](Chronik/) · 2 Werke
 
 ## Einzelwerke
 

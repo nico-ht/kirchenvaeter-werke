@@ -22,3 +22,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Vorrede zum Buch Judit](Vorrede%20zum%20Buch%20Judit/) · 1 Kapitel
 - [Vorrede zum Buch Tobit](Vorrede%20zum%20Buch%20Tobit/) · 1 Kapitel
 - [Vorrede zum Pentateuch (an Desiderius)](Vorrede%20zum%20Pentateuch%20%28an%20Desiderius%29/) · 1 Kapitel
+- [Vorrede zum Propheten Daniel](Vorrede%20zum%20Propheten%20Daniel/) · 1 Kapitel

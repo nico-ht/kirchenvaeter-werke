@@ -24,5 +24,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Einzelwerke
 
 - [Dass Frauen nicht mit Männern zusammenwohnen sollen](Dass%20Frauen%20nicht%20mit%20M%C3%A4nnern%20zusammenwohnen%20sollen/) · 12 Kapitel
+- [Gegen die Zirkusspiele und das Theater](Gegen%20die%20Zirkusspiele%20und%20das%20Theater/) · 1 Kapitel
 - [Zwei Ermahnungen an den gefallenen Theodor](Zwei%20Ermahnungen%20an%20den%20gefallenen%20Theodor/) · 24 Kapitel
 - [Über Eitelkeit und den richtigen Weg für Eltern, ihre Kinder zu erziehen](%C3%9Cber%20Eitelkeit%20und%20den%20richtigen%20Weg%20f%C3%BCr%20Eltern%2C%20ihre%20Kinder%20zu%20erziehen/) · 90 Kapitel
+- [Über die Kalenden des Januar](%C3%9Cber%20die%20Kalenden%20des%20Januar/) · 6 Kapitel
