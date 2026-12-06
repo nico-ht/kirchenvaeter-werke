@@ -1,0 +1,14 @@
+# 2\. Homilie über den engen Weg – Kapitel 3: Wie Buße von der Last alter Schuld befreit und den steilen Weg zum Himmel erleichtert
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/2-homilie-ueber-den-engen-weg#kapitel-9019b4ef-cdb1-40dc-4f90-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn ihr also wollt, dass euch die Tür zum Himmel offensteht, müsst ihr alles wegräumen und für alles Buße tun, was ihr achtlos und ungebührlich immer wieder getan habt, zum Verderben eures Lebens\. Doch ohne dein Herz von der Last der Laster zu befreien und nach der verbindlichen Ordnung eines frommen Lebens jedem schuldhaften Unrecht Einhalt zu gebieten, wirst du nur schwer Zugang zu dem finden, was der Herr denen bereitet hat, die an ihn glauben[^bible-057ab865-d32d-4631-a1e8-1920e433ea21]\. Es hilft dir aber nichts, zu meinen, du folgtest den Pfaden des steilen, rauen Weges, wenn dich der Irrtum deiner Seele am Weitergehen hindert\. Stellt euch nun, wenn ihr mögt, zwei Menschen vor, die bergauf gehen\. Der eine trägt eine schwere Last, der andere stützt sich nur auf einen leichten Stock\. Dann werdet ihr sehen, wer leichter nach oben gelangt\. Seht zuerst auf den, den die Last niederdrückt\. Ihr werdet sehen, wie seine schwankenden Füße hastig nach hinten weichen und wie er mit gebeugten Knien geht, sodass man meint, er kehre um\. Mal sieht es aus, als ginge er bergab, mal, als stürze er\. Jeden Augenblick wird er auf dem abschüssigen Weg mit dem ganzen Körper so sehr in die Gegenrichtung geworfen, dass ihm allein der Zwang, weiterzugehen, beinahe mehr Verzweiflung als Mühe bereitet\. Wendet nun den Blick auf den, dem keine Last auf den Schultern liegt\. Ihr seht, wie frei er ausschreitet, wie leicht er barfuß durch steiles Gelände geht und wie leicht er auf steinigem Grund mit schwankendem Tritt Halt findet\. Mal läuft er leichtfüßig und aufrecht bergauf, mal trägt ihn seine ganze Lebhaftigkeit hierhin und dorthin\. So zeigt er, dass schwieriges Gelände einen unbelasteten Körper nicht behindert und dass niemandem ein Weg, so steil er auch sein mag, Mühe macht, wenn sein Geist von den Lasten des Unrechts befreit wird, die auf ihm liegen\. Ähnlich verhält es sich, ihr Lieben, mit denen, die von ihren ungerechten Taten belastet sind, und mit denen, die von ihrer alten Schuld befreit sind und für die ihre Bußtränen sprechen\. Wer also ohne Furcht vor das Gericht treten will, muss ablegen, was ihn belastet\. Und wer die himmlischen Güter besitzen will, muss die irdischen gering achten\.
+
+## Bibelverweise
+
+[^bible-057ab865-d32d-4631-a1e8-1920e433ea21]: 1Kor 2,9
