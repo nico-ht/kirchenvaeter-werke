@@ -1,0 +1,10 @@
+# 10\. Homilie über die Schmarotzer – Kapitel 4: Christus trennt die Christen von heidnischen Vergnügungen, doch auch ihnen bleiben Schauspiele, die Kummer lindern
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/10-homilie-ueber-die-schmarotzer#kapitel-4e247523-dee8-4299-4fc2-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn es euch recht ist, will ich euch unbedenkliche Vergnügungen zeigen, die einem Gemüt, das sich verzehrt, leicht alle Traurigkeit nehmen können\. Seht nur, wie erstaunlich die Anfänge des Sprechens bei kleinen Kindern sind\! Da formt zuerst ein noch undeutlicher Laut das Wort für die Mutter, und im Wimmern einer anderen Silbe nimmt der Name des Vaters seinen Anfang\. Wer freut sich da nicht, wenn bei diesen mühsamen ersten Sprechversuchen die ungeübte Zunge den Lauten in die Quere kommt, die sich den Lippen entringen, und der bebende Mund die Worte abreißen lässt, die tropfenweise aus ihm kommen? Solltest du aber an Schauspielen Gefallen finden, so gibt es da die Pferderennen\. Sie sind zwar mitunter gefährlich, aber doch recht unterhaltsam, wenn die Pferde unter den Schlägen dahinjagen und dabei entweder vor dem Wind scheuen oder ihn mit sich fortreißen\. Nicht wenig Freude bereiten auch die Jagd und der Wettstreit der Hunde, bei denen bekanntlich weder Gefahr noch Schaden drohen: Da ist der eine Hund im Wettlauf dem langohrigen Hasen dicht auf den Fersen, während der andere mit feiner Nase nach der Fährte eines Hirsches sucht, der sich verborgen hält\. Doch all das müssen wir der Welt überlassen, in der die Ausschweifung im alten Irrtum weiterbrodelt\. Für uns aber gehört sich etwas anderes: Unser Christus hat uns an seine Gesetze gebunden und von jener Torheit des abergläubischen Heidentums getrennt\. Freilich fehlt es auch uns nicht an Schauspielen, die den Kummer lindern und einem von Sorgen bedrängten Gemüt Freude genug bereiten\.
