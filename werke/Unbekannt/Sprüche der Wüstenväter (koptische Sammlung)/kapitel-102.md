@@ -1,0 +1,10 @@
+# Sprüche der Wüstenväter \(koptische Sammlung\) – Kapitel 102: Der Vorwurf seiner Mutter treibt den nachlässigen Mönch zur Reue, weil er die Scham vor Christus fürchtet
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/sprueche-der-wuestenvaeter-koptische-sammlung#kapitel-f8eee412-3e33-4a51-4ee4-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da sagte er: „Ich will meine Seele retten\.“ Sie aber mühte sich, ihn davon abzubringen\. Doch sie konnte sich nicht gegen ihn durchsetzen und ließ ihn schließlich gehen\. Als er fortgegangen und Mönch geworden war, wurde er nachlässig und führte ein schlechtes Leben\. Einige Zeit nach dem Tod seiner Mutter wurde er so schwer krank, dass er in Trance fiel und vor das Gericht entrückt wurde\. Dort fand er seine Mutter unter denen, über die Gericht gehalten wurde\. Als sie ihn sah, war sie bestürzt und sagte zu ihm: „Wie kommt es, mein Sohn, dass auch du hierherkommst und auch über dich Gericht gehalten wird? Wo sind jetzt deine Worte: ‚Ich will meine Seele retten‘?“ Was er da hörte, beschämte ihn\. Er stand bedrückt da und konnte ihr zu seiner Verteidigung nichts sagen\. Doch Gott, der die Menschen liebt, fügte es so, dass er von seiner Krankheit genas, nachdem er … gesehen hatte\. … begriff er in seinem …, dass diese Heimsuchung … von Gott kam\. Da schloss er sich ganz allein ein\. Dort blieb er nun, auf sein Heil bedacht, und weinte über das, was er früher aus Nachlässigkeit getan hatte\. Seine Reue ging so tief, dass viele ihn baten, sich ein wenig Ruhe zu gönnen, damit ihm das viele Weinen nicht schade\. Er aber wollte sich nicht trösten lassen und sagte: „Wenn ich schon den Vorwurf meiner Mutter nicht ertragen konnte, wie soll ich dann am Tag des Gerichts vor Christus und all seinen Engeln die Scham ertragen?“

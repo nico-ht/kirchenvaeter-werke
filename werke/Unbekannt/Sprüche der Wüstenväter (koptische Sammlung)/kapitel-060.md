@@ -1,0 +1,10 @@
+# Sprüche der Wüstenväter \(koptische Sammlung\) – Kapitel 60: Der verleumdete Einsiedler sorgt für die Frau und zieht nach ihrem Geständnis vor der Abbitte des Dorfes in die Sketis
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/sprueche-der-wuestenvaeter-koptische-sammlung#kapitel-486199e0-e73c-4dc0-4eba-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„… Sie führten mich durch alle Straßen des Dorfes, schlugen mich und riefen: ‚Dieser Mönch hat unserer Tochter die Jungfräulichkeit genommen\. Schlagt ihn\!‘ Sie schlugen mich, und ich wäre beinahe gestorben\. Da sagte einer aus Mitleid: ‚Wie lange wollt ihr noch auf diesen fremden Mönch einschlagen?‘ Der Mann, der mir diente, ging beschämt hinter mir her\. Sie hatten ihn nämlich beschimpft und zu ihm gesagt: ‚Ist das der Einsiedler, für den du Zeugnis ablegst? Sieh dir an, was er getan hat\!‘ Die Eltern des Mädchens sagten: ‚Wir lassen ihn erst frei, wenn er einen Bürgen dafür stellt, dass er sie ernährt\.‘ Ich sagte es dem Mann, der mir diente, und er bürgte für mich\. Ich ging in meine Zelle\. … Körbe … ‚… Du musst ein wenig mehr arbeiten, damit du sie ernähren kannst\.‘ So arbeitete ich Nacht und Tag und schickte ihr, was ich erarbeitete\. Als für die Unglückliche die Zeit der Geburt kam, lag sie lange in den Wehen, brachte das Kind aber nicht zur Welt\. Da fragten sie: ‚Was ist denn los?‘ Sie antwortete: ‚Ich weiß es genau: Ich habe den Einsiedler verleumdet und über ihn gelogen\. Er hat mir nichts getan\. Es war vielmehr der und der junge Mann\.‘ Da kam der Mann, der mir diente, und sagte: ‚Die Frau konnte ihr Kind nicht zur Welt bringen, bis sie gestand, der Einsiedler habe nichts mit ihr gehabt, sondern sie habe über ihn gelogen\. Und nun will das ganze Dorf hierherkommen, um Abbitte zu leisten\.‘ Als ich das hörte, kam ich hierher in die Sketis, damit die Leute mich nicht bedrängten\. Das ist der Grund, weshalb ich hierhergekommen bin\.“
