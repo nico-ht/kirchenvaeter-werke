@@ -1,0 +1,17 @@
+# 2\. Brief an Sympronian – Kapitel 4: Warum ein Bischof Dichter zitieren darf: Paulus tat es, und jede Sprache ist Gottes Gabe
+
+Autor: Pacian von Barcelona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/pacian-von-barcelona/2-brief-an-sympronian#kapitel-6ba67538-1fcd-48c2-4d4c-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aber was soll diese Kritik, der du dich so eifrig widmest? Als hätte ich mich an einen Rhetor gewandt, als müsste ich eine Wissenschaft abhandeln oder Verse Vergils auslegen\! Was hatte ich denn gesagt? Oder welche Verse Vergils hatte ich ausgelegt? Nachdem ich mehrere Häretiker genannt hatte, fügte ich hinzu: „Et quos fama recondit obscura\.“ Und wie kommst du darauf, dass das ein Zitat aus einem Vers Vergils ist, wenn du Vergil gar nicht kennst? Ich habe den Vers aber nicht in seiner Wortfolge wiedergegeben, denn ich sagte: „Quos fama recondit obscura“, so wie wir beim Sprechen aus der Fülle der menschlichen Sprache ganz selbstverständlich auch einmal etwas sagen, was schon früher gesagt worden sein mag\. Du dagegen zitierst den Vers noch einmal in seiner ursprünglichen Wortfolge, in seinem Rhythmus\. Lag dir so viel mehr an Vergil, dass du es für einen Frevel hieltest, auch nur das Geringste an seinem Vers zu ändern? Dabei hatte ich das schon als kleines Kind gelernt\. Was ist daran verwunderlich, dass ich zufällig auf etwas stieß, das ich kannte? Treibt dich also, Bruder, ein solcher Tatendrang, dass du nun endlich selbst genau das liest, obwohl du vor Scham darüber errötet bist, dass andere es einst gelesen hatten? Du kannst einem, der auf Latein unterrichtet worden ist, ebenso gut vorwerfen, dass er Latein spricht, wie einem Griechen, dass er Griechisch spricht, einem Parther, dass er Parthisch spricht, oder einem Karthager, dass er Punisch spricht\. Meder, Ägypter und Hebräer haben je ihre eigene Sprache, wie es der Fülle des Herrn entspricht, der die Sprache zu einem Einklang von hundertzwanzig Zungen gefügt hat\. Ein Bischof zitiert einen Dichtervers\! Was denn? Schämt sich der Apostel Paulus etwa dafür, dass er jenen athenischen Vers zitiert und auch gutgeheißen hat? Denn in der Apostelgeschichte formuliert er es so: „So haben auch einige eurer eigenen Dichter gesagt[^bible-d3ddca00-80bf-445b-867c-8c394e42c217]: ‚Denn wir sind seine Nachkommen\.[^bible-d3ddca00-80bf-445b-867c-8c394e42c217]‘ Da wir also Gottes Nachkommen sind[^bible-d87b5129-ce92-4093-b096-0b30026d431d] …“ Und zu Titus sagte er wiederum: „Einer von ihnen, sogar ein Prophet aus ihren eigenen Reihen, sagte[^bible-29325174-8004-46bf-b081-9b0c658e2459]: ‚Die Kreter sind immer Lügner, böse Bestien, träge Bäuche\.[^bible-29325174-8004-46bf-b081-9b0c658e2459]‘“ Und er fügte hinzu: „Dieses Zeugnis ist wahr\.[^bible-ffcbd726-dc80-4d96-9c29-1fde19812114]“ Für unseren Irrtum können wir uns also auf eine Autorität berufen\. Wir sind auch keine Rhetoren; vielmehr glauben wir, dass jedes Wort, das wir gebrauchen, Gottes reiche Gabe ist\. Latium, Ägypten, Athen, Thraker, Araber und Spanier erkennen Gott an\. Der Heilige Geist versteht alle Sprachen\.
+
+## Bibelverweise
+
+[^bible-29325174-8004-46bf-b081-9b0c658e2459]: Tit 1,12
+[^bible-d3ddca00-80bf-445b-867c-8c394e42c217]: Apg 17,28
+[^bible-d87b5129-ce92-4093-b096-0b30026d431d]: Apg 17,29
+[^bible-ffcbd726-dc80-4d96-9c29-1fde19812114]: Tit 1,13
