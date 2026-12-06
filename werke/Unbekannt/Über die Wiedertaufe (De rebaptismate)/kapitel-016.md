@@ -1,0 +1,15 @@
+# Über die Wiedertaufe \(De rebaptismate\) – Kapitel 16: Die vorgetäuschte Feuertaufe vollendet die Taufe nicht, sondern bringt die Getauften um das bereits Empfangene
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/ueber-die-wiedertaufe-de-rebaptismate#kapitel-b45fe75c-9d38-4089-4d30-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch da der erste Teil dieser Erörterung nun dargelegt zu sein scheint, sollten wir wegen der Häretiker auch auf den nächsten Teil eingehen\. Denn da sich uns diese Frage nun einmal stellt, dürfen wir sie keinesfalls übergehen, damit nicht etwa ein Häretiker in seiner Verschlagenheit die Schlichteren unter unseren Brüdern anzugreifen wagt\. Denn Johannes sagte, wir müssten im Heiligen Geist und im Feuer getauft werden[^bible-bf2f622a-3854-492d-8a3e-4e867a78875a]\. Weil er „und Feuer[^bible-bf2f622a-3854-492d-8a3e-4e867a78875a]“ hinzufügte, haben es einige Verzweifelte gewagt, in ihrer Verderbtheit so weit zu gehen\. Deshalb suchen überaus listige Leute nach Wegen, die Taufe der Heiligkeit auf diese Weise zu verderben, zu entweihen und sogar unwirksam zu machen\. Ihre Vorstellung geht auf Simon den Magier zurück\. Sie setzen diesen Gedanken auf mancherlei verkehrte Weise in die Tat um und gehen dabei verschiedene Irrwege\. Zu diesem Simon sprach Simon Petrus in der Apostelgeschichte: „Dein Geld soll mit dir zugrunde gehen, weil du gemeint hast, die Gnade Gottes ließe sich mit Geld erwerben; du hast an diesem Werk weder Anteil noch Los, denn dein Herz ist vor Gott nicht aufrichtig[^bible-90217cc5-441b-438a-b652-6268ca55912c]\.“ All das tun solche Leute, weil sie die Schlichteren oder Neugierigeren täuschen wollen\. Einige von ihnen versuchen darzulegen, dass nur sie eine unversehrte und vollkommene Taufe spenden, nicht wie wir eine verstümmelte und verkürzte\. Ihre Taufe machen sie, wie es heißt, auf diese Weise kenntlich: Kaum sind sie ins Wasser hinabgestiegen, erscheint Feuer auf dem Wasser\. Ob sich das nun mit irgendeinem Kunstgriff bewerkstelligen lässt \(mehrere Kunstgriffe dieser Art sollen von Anaxilaus stammen\), ob es etwas Natürliches gibt, wodurch das geschehen kann, ob sie es zu sehen meinen oder ob das Wirken und das magische Gift irgendeines bösartigen Wesens dem Wasser Feuer entreißen können: Einen solchen Trug und Kunstgriff erklären sie dennoch für eine vollkommene Taufe\. Wenn Gläubige gezwungen worden sind, diese Taufe zu empfangen, besteht gewiss kein Zweifel, dass sie verloren haben, was sie besaßen\. Es ist wie bei einem Soldaten, der nach seinem Eid aus seinem Lager desertiert und im so ganz anderen Lager des Feindes einen Eid ganz anderer Art ablegen will: Es liegt auf der Hand, dass er damit nicht mehr an seinen alten Eid gebunden ist\.
+
+## Bibelverweise
+
+[^bible-90217cc5-441b-438a-b652-6268ca55912c]: Apg 8,20–Apg 8,21
+[^bible-bf2f622a-3854-492d-8a3e-4e867a78875a]: Mt 3,11

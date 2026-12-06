@@ -1,0 +1,14 @@
+# Über die Wiedertaufe \(De rebaptismate\) – Kapitel 11: Im Martyrium rettet auch ohne Wassertaufe das Bekenntnis zu Christus selbst, nicht das Bekenntnis zu seinem Namen allein
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/ueber-die-wiedertaufe-de-rebaptismate#kapitel-9db23798-ddff-434d-4d2b-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und welches Urteil willst du über jemanden fällen, der das Wort hört, dann etwa wegen des Namens Christi festgenommen wird, sich sogleich zu Christus bekennt und bestraft wird, ehe es ihm vergönnt ist, mit Wasser getauft zu werden? Willst du ihn für verloren erklären, weil er nicht mit Wasser getauft worden ist? Oder meinst du, es könnte ihm doch etwas von außen zum Heil verhelfen, obwohl er nicht mit Wasser getauft ist? Dem Urteil, er sei verloren, steht der Ausspruch des Herrn entgegen: „Wer sich vor den Menschen zu mir bekennt, zu dem werde auch ich mich vor meinem Vater bekennen, der im Himmel ist[^bible-fd0af199-9ffe-4c7b-a578-69db52987b67]\.“ Denn es kommt nicht darauf an, ob einer, der sich zum Herrn bekennt, ein Hörer des Wortes oder ein Gläubiger ist, solange er sich zu eben dem Christus bekennt, zu dem er sich bekennen soll\. Denn der Herr selbst bekennt sich seinerseits vor seinem Vater zu ihm[^bible-fd0af199-9ffe-4c7b-a578-69db52987b67] und ehrt so seinen Bekenner mit der Herrlichkeit seines Martyriums, wie er es versprochen hat\. Doch darf man das gewiss nicht zu großzügig auslegen, etwa so, als könne jeder Häretiker den Namen Christi bekennen, obwohl er Christus selbst leugnet und an einen anderen Christus glaubt\. Dabei erklärt Christus doch, dass ihm das überhaupt nichts nützen kann\. Denn der Herr hat gesagt, dass wir uns vor den Menschen zu ihm bekennen müssen[^bible-fd0af199-9ffe-4c7b-a578-69db52987b67]\. Das ist ohne ihn und ohne Verehrung seines Namens nicht möglich\. Darum muss beides dem Bekenner zur Seite stehen, unversehrt, lauter, unbefleckt und unangetastet\. Dabei darf es keinen Unterschied machen, ob der Bekenner selbst ein Gerechter oder ein Sünder, ein vollkommener oder ein unvollkommener Christ ist, sofern er sich nicht gescheut hat, den Herrn unter größter Gefahr für sich selbst zu bekennen\. Das widerspricht der vorangegangenen Erörterung nicht, denn dort bleibt Zeit, vieles zu berichtigen, was schlecht ist, und manches wird schon dem bloßen Namen unseres Herrn zugestanden\. Das Martyrium hingegen kann nur im Herrn und durch den Herrn selbst vollendet werden\. Darum kann niemand Christus ohne seinen Namen bekennen, und ohne Christus selbst kann der Name Christi niemandem zum Bekenntnis verhelfen\.
+
+## Bibelverweise
+
+[^bible-fd0af199-9ffe-4c7b-a578-69db52987b67]: Mt 10,32

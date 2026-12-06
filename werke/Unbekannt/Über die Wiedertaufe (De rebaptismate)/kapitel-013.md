@@ -1,0 +1,21 @@
+# Über die Wiedertaufe \(De rebaptismate\) – Kapitel 13: Das Martyrium rettet nicht, wenn der Glaube an den wahren Gott und Christus und die Liebe zu ihnen fehlen
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/ueber-die-wiedertaufe-de-rebaptismate#kapitel-1b082a57-10f1-4f2d-4d2d-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn jeder von uns wird es für notwendig halten, dass ein Mensch in dieser Hinsicht nach dem beurteilt wird, was sich zuletzt bei ihm findet; alles, was er zuvor getan hat, wird ausgelöscht und getilgt\. Darum gilt: Auch wenn sich im Martyrium in einem Augenblick so viel wandelt, dass in kürzester Zeit alles anders werden kann, soll sich niemand etwas vormachen, dem die Gelegenheit zu einer herrlichen Rettung entgangen ist, wenn er sich etwa durch eigene Schuld davon ausgeschlossen hat\. Ähnlich erging es Lots Frau, die in der Not nichts weiter tat, als entgegen dem Gebot des Engels zurückzublicken, und zu einer Salzsäule wurde[^bible-67179148-876e-4317-bab6-617b715bd8fb]\. Derselbe Grundsatz gilt für den Häretiker, der getötet wird, weil er den Namen Christi bekennt\. Hat er etwas Falsches über Gott oder Christus gedacht, kann er nach seinem Tod nichts mehr berichtigen, auch wenn er sich selbst getäuscht hat, indem er an einen anderen Gott oder an einen anderen Christus glaubte\. Er ist kein Bekenner Christi, sondern bekennt nur dessen Namen\. Denn auch der Apostel sagt weiter: „Und wenn ich meinen Leib hingebe, damit ich im Feuer verbrannt werde, aber keine Liebe habe, nützt es mir nichts[^bible-58f19269-70b4-4abf-9ae7-db7a16544aed]\.“ Denn diese Tat nützt dem nichts, dem die Liebe jenes Gottes und Christi fehlt, von denen das Gesetz, die Propheten und das Evangelium so künden: „Du sollst den Herrn, deinen Gott, lieben mit deinem ganzen Herzen, mit deinem ganzen Verstand und mit all deinem Denken[^bible-d0d07657-6d19-410c-9687-f459cc0634b5]; und du sollst deinen Nächsten lieben wie dich selbst\. Denn an diesen beiden Geboten hängen das ganze Gesetz und die Propheten[^bible-bef5a648-5675-41e1-85f3-a9595501c8ec]\.“ So sagte auch der Evangelist Johannes: „Und jeder, der liebt, ist aus Gott geboren und kennt Gott; denn Gott ist Liebe[^bible-52dbf545-e4f1-4f13-b620-012604587dc0]\.“ Ebenso sagt Gott: „Denn Gott hat die Welt so sehr geliebt, dass er seinen einziggeborenen Sohn gab, damit jeder, der an ihn glaubt, nicht verloren geht, sondern ewiges Leben hat[^bible-fea42262-4685-407c-81af-e852794a8d29]\.“ Daran zeigt sich deutlich: Wer diese Liebe nicht in sich trägt, die Liebe, mit der Gott und Christus uns lieben und mit der wir sie lieben, dem nützen sein leeres Bekenntnis und sein Leiden nichts\. Sie machen nur eines offenkundig: Er ist ein Häretiker, der an einen anderen Gott glaubt oder einen anderen Christus annimmt als den, den die Schriften des Alten und des Neuen Testaments eindeutig bezeugen\. Sie verkünden ganz unmissverständlich den allmächtigen Vater, den Schöpfer aller Dinge, und seinen Sohn\. Denn es wird ihnen ergehen wie einem, der von einem anderen Gott Rettung erwartet\. Zuletzt aber werden sie, anders als sie meinen, von Christus, dem Sohn Gottes, des allmächtigen Vaters und Schöpfers, den sie gelästert haben, zu ewiger Strafe[^bible-cafb71a0-ba73-484b-87cf-07f47bbec217] verurteilt\. Das geschieht, wenn Gott beginnt, nach dem Evangelium durch Christus Jesus über das Verborgene der Menschen zu richten[^bible-4a283974-64da-4ab0-83a5-68069149ba3f]\. Denn sie haben nicht an ihn geglaubt, obwohl sie in seinem Namen gewaschen wurden\.
+
+## Bibelverweise
+
+[^bible-4a283974-64da-4ab0-83a5-68069149ba3f]: Röm 2,16
+[^bible-52dbf545-e4f1-4f13-b620-012604587dc0]: 1Joh 4,7–1Joh 4,8
+[^bible-58f19269-70b4-4abf-9ae7-db7a16544aed]: 1Kor 13,3
+[^bible-67179148-876e-4317-bab6-617b715bd8fb]: Gen 19,17–Gen 19,26
+[^bible-bef5a648-5675-41e1-85f3-a9595501c8ec]: Mt 22,39–Mt 22,40
+[^bible-cafb71a0-ba73-484b-87cf-07f47bbec217]: Mt 25,46
+[^bible-d0d07657-6d19-410c-9687-f459cc0634b5]: Mt 22,37
+[^bible-fea42262-4685-407c-81af-e852794a8d29]: Joh 3,16
