@@ -1,0 +1,10 @@
+# 3\. Homilie über den engen Weg – Kapitel 5: Wer Gott mit reinem Herzen dient und die Einheit der Dreieinigkeit bekennt, gelangt auf dem engen Weg zum ewigen Leben
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/3-homilie-ueber-den-engen-weg#kapitel-d8935a60-7993-435b-4f98-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn wir also, ihr Lieben, in der Kirche zusammenkommen, soll vor allem der Glaube, gestärkt durch den Beistand der Wahrheit, das Innerste unseres Herzens in Besitz nehmen\. Denn Gott liebt ein reines, makelloses Herz, das weder von Falschheit beherrscht noch in Meineide verstrickt ist, das sich nicht verstellt und nicht schwankt\. Vollkommene Leichtigkeit zeigt sich ja entweder in der Liebe zur Heiligkeit oder im Streben nach Zucht\. Das heißt, beim Opfern eine makellose Gabe darzubringen und dem Herrn mit ganzem Herzen treu gedient zu haben\. So aber sieht unser Dienst aus: Ruf dir stets die Wohltaten unseres Christus in Erinnerung und schreib jeden Fortschritt, den du im frommen Mühen des Glaubens gemacht hast, dem zu, dem du deine Freiheit verdankst\. Halte bei allem die Gebote der Gerechtigkeit und diene dem einen Gott, doch wahre dabei die Ehre der Dreieinigkeit\. Glaube, dass es nur einen Glauben und eine Taufe gibt, und bekenne, dass Vater, Sohn und Heiliger Geist in ihrer Herrlichkeit ein und dasselbe Wesen haben\. Glaube nicht, dass eine der Personen mit einem Willen, der von dem der anderen getrennt ist, den Vorrang hat oder herrscht\. Glaube vielmehr, dass Vater, Sohn und Heiliger Geist ein und dieselbe Macht und ein und dieselbe Kraft haben\. So wirst du jenen steilen und engen Weg bewältigen, um ewig zu leben, und gewiss erlangen, was im Himmel für gerechte Mühen verheißen ist, wenn du diese Stufen der Zucht durchläufst und deine Lebenstage nach dieser Regel ordnest\.
