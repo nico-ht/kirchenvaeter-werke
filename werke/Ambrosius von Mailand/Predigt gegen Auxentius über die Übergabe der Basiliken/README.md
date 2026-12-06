@@ -1,0 +1,45 @@
+# Predigt gegen Auxentius über die Übergabe der Basiliken
+
+Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/predigt-gegen-auxentius-ueber-die-uebergabe-der-basiliken) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Warum der Prediger die Kirche nicht freiwillig verlässt: Er fürchtet Gott mehr als den Kaiser](kapitel-001.md)
+- [Kapitel 2: Der Prediger wehrt sich gegen Gewalt nur mit Tränen und nimmt Strafe auf sich, statt den Kaisern nachzugeben](kapitel-002.md)
+- [Kapitel 3: Über Glaubensfragen ist in der Kirche zu verhandeln, nicht vor dem Kaiser, dessen Gesetz gegen den Glauben steht](kapitel-003.md)
+- [Kapitel 4: Der Bischof fürchtet um die Gemeinde und will sich der leiblichen Prüfung seines Glaubens selbst stellen](kapitel-004.md)
+- [Kapitel 5: Der Bischof gibt Eigenes gern heraus, doch die Gefäße der Kirche muss er auch zum Wohl des Kaisers hüten](kapitel-005.md)
+- [Kapitel 6: Der Bischof scheut den geistlichen Wettkampf nicht: Wunden um Christi willen verlängern das Leben](kapitel-006.md)
+- [Kapitel 7: Weil Christus allmächtig ist, wird sich sein Wille erfüllen, und es steht uns nicht zu, ihn zu durchkreuzen](kapitel-007.md)
+- [Kapitel 8: „Der Herr braucht es“: Ruft Christus den Prediger zu sich, soll die Gemeinde ihn aus Liebe ziehen lassen](kapitel-008.md)
+- [Kapitel 9: Den Diener Christi bewahrt nicht körperlicher Schutz, sondern die Vorsehung des Herrn](kapitel-009.md)
+- [Kapitel 10: Die offenen Türen der Basilika zeigen, wie menschliche Wachsamkeit versagt und der Herr dennoch schützt](kapitel-010.md)
+- [Kapitel 11: Elischas Beispiel zeigt, wie unsichtbare Engel die Diener Christi auf Gebet hin beschützen](kapitel-011.md)
+- [Kapitel 12: Petrus flieht nicht und schläft im Kerker ohne Furcht, bis ein Engel ihn vorerst dem Tod entreißt](kapitel-012.md)
+- [Kapitel 13: Petrus kehrt um, weil er erkennt, dass Christus in ihm erneut gekreuzigt werden soll](kapitel-013.md)
+- [Kapitel 14: Wie bei Christus selbst bestimmt sein Wille auch bei seinen Dienern die Stunde, in der man sie ergreifen kann](kapitel-014.md)
+- [Kapitel 15: Man bietet dem Prediger eine bequeme Abreise an, doch er rechnet mit Leiden um Christi willen](kapitel-015.md)
+- [Kapitel 16: Der Prediger bleibt trotz Todesdrohungen: Auxentius missbraucht ein Prophetenbild zur Verfolgung katholischer Bischöfe](kapitel-016.md)
+- [Kapitel 17: Wenn schon Nabot sein väterliches Erbe nicht preisgab, dürfen wir erst recht die Kirche Christi nicht hergeben](kapitel-017.md)
+- [Kapitel 18: Um das Glaubenserbe seiner Vorgänger zu wahren, lässt sich der Bischof vom Kaiser eher das Leben nehmen als den Glauben](kapitel-018.md)
+- [Kapitel 19: Die Arianer nennen das Lob Christi Aufruhr, weil sie es nicht ertragen, dass der von ihnen Geschmähte gepriesen wird](kapitel-019.md)
+- [Kapitel 20: Wenn die Kinder schweigen, preisen andere Christus: Sie sind die Steine, die auf ihm als Eckstein ruhen](kapitel-020.md)
+- [Kapitel 21: Christus vertreibt aus dem Tempel, wer kirchliche Ehren oder die Seelen der Gläubigen verkaufen will](kapitel-021.md)
+- [Kapitel 22: Mercurius nennt sich Auxentius, um die Menschen zu täuschen, doch der neue Name verbirgt seine Falschheit nicht](kapitel-022.md)
+- [Kapitel 23: Christus vertreibt die Frevler, Auxentius verfolgt die Heiligen und trägt die Blutschuld im Herzen](kapitel-023.md)
+- [Kapitel 24: Nicht das Gesetz, sondern der Glaube an Christus eint die Kirche und macht den Menschen gerecht](kapitel-024.md)
+- [Kapitel 25: Christus ist vom Vater gezeugt, nicht geschaffen, und trägt den Fluch des Gesetzes für uns im Fleisch](kapitel-025.md)
+- [Kapitel 26: Auxentius unterliegt selbst vor seinen eigenen Richtern, die ihm auch ohne einen Prozessgegner keinen Glauben schenken](kapitel-026.md)
+- [Kapitel 27: Auxentius wählt heidnische Richter, obwohl Paulus Christen verbietet, ihre Streitfälle vor Ungläubige zu bringen](kapitel-027.md)
+- [Kapitel 28: Auxentius bestreitet Gottes Volk das Recht zu urteilen, obwohl es Gottes Gesetz im Herzen trägt](kapitel-028.md)
+- [Kapitel 29: Man will den Bischof wieder vor den Kaiserhof bringen, wo man ihm den Zulauf des Volkes zur Last legte](kapitel-029.md)
+- [Kapitel 30: Mit der Basilika für den Kaiser locken Ambrosius’ Gegner ihn in eine Falle wie einst die Fragesteller Christus](kapitel-030.md)
+- [Kapitel 31: Christi Wort über den Tribut zieht die Grenze: Dem Kaiser gehört der Denar, nicht die Basilika](kapitel-031.md)
+- [Kapitel 32: Christus ist das einzige Bild Gottes in der Kirche: In ihm zeigt sich die Einheit der Dreifaltigkeit](kapitel-032.md)
+- [Kapitel 33: Der Bischof widersetzt sich der Einziehung der Kirchengüter nicht und findet Schutz in den Gebeten der Armen](kapitel-033.md)
+- [Kapitel 34: In den Hymnen bekennt das ganze Volk die Dreifaltigkeit, und aus Schülern werden Lehrer](kapitel-034.md)
+- [Kapitel 35: Nach Christi Vorbild gehorchen heißt, dem Kaiser den Tribut zu geben, ihm aber Gottes Kirche nicht zu überlassen](kapitel-035.md)
+- [Kapitel 36: Es ehrt den Kaiser, ihn Sohn der Kirche zu nennen: Er gehört zu ihr und steht nicht über ihr](kapitel-036.md)
+- [Kapitel 37: Wer wie Auxentius eine zweite Taufe fordert, verachtet die eine Taufe, die Christus vom Himmel gebracht hat](kapitel-037.md)

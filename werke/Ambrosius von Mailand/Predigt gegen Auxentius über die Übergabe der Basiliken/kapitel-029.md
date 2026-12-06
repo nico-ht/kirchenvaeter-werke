@@ -1,0 +1,10 @@
+# Predigt gegen Auxentius über die Übergabe der Basiliken – Kapitel 29: Man will den Bischof wieder vor den Kaiserhof bringen, wo man ihm den Zulauf des Volkes zur Last legte
+
+Autor: Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/predigt-gegen-auxentius-ueber-die-uebergabe-der-basiliken#kapitel-d0b9e1a6-3994-4890-4d18-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Von allen Seiten in die Enge getrieben, greift er zu den Listen seiner Väter\. Er will auf kaiserlicher Seite Unmut schüren, indem er behauptet, ein junger Mann, ein Katechumene, der die heiligen Schriften nicht kennt, solle Recht sprechen, und zwar im Konsistorium\. Im vergangenen Jahr, als der Kaiser die Basilika an sich bringen wollte, wurde ich in den Palast gerufen, und die Sache wurde in Gegenwart der führenden Männer vor dem Konsistorium verhandelt\. Als hätte ich mich damals beim Anblick des kaiserlichen Hofes einschüchtern lassen und nicht die Standhaftigkeit gezeigt, die ein Bischof zeigen muss, oder als wäre ich mit geschmälerten Ansprüchen fortgegangen\! Erinnern sie sich nicht, wie das Volk, sobald es erfuhr, dass ich in den Palast gegangen war, mit solcher Wucht herandrängte, dass man seinem Ansturm nicht standhalten konnte? Und wie alle bereit waren, für den Glauben an Christus ihr Leben hinzugeben, als ein Offizier mit einigen leicht bewaffneten Soldaten herauskam, um die Menge zu zerstreuen? Bat man mich nicht, das Volk mit einer langen Ansprache zu beruhigen? Gab ich nicht mein Wort, dass niemand in die Basilika der Kirche eindringen würde? Und obwohl man mich gebeten hatte, diesen guten Dienst zu leisten, benutzte man doch den Umstand, dass das Volk zum Palast gekommen war, um Unmut gegen mich zu schüren\. In diese Lage wollen sie mich jetzt wieder bringen\.
