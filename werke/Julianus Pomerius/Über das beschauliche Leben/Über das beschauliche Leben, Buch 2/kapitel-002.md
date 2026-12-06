@@ -1,0 +1,23 @@
+# Über das beschauliche Leben, Buch 2 – Kapitel 2: Wahre Priester tragen die Last ihres Volkes und wachen mit Strenge und Geduld über seine Seelen
+
+Autor: Julianus Pomerius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/julianus-pomerius/ueber-das-beschauliche-leben-buch-2#kapitel-2bf2c86a-fb66-448e-4f2f-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Damit meine Worte nicht als bloß menschliche Vermutung abgetan werden und ihre Wirkung verlieren, weil man ihnen zu wenig Glauben schenkt, will ich anhand göttlicher Zeugnisse zu zeigen versuchen, dass das wahr ist, was ich mit der Hilfe des Herrn darzulegen beschlossen habe\. Zuvor möchte ich aber ein paar Worte zum Lob der wahren Priester sagen, die Lehrer der Kirchen sind\. Denn gerade ihnen ist die Sorge um die Heilung der Seelen anvertraut\. Sie tragen die Last des ihnen anvertrauten Volkes zu seinem Wohl und flehen wegen der Sünden aller unermüdlich zu Gott, als wären es ihre eigenen\. Wie ein Aaron bringen sie Weihrauch dar[^bible-77919f21-6678-4c1c-955a-b9baa12ae122]: den Weihrauch eines zerknirschten Herzens und eines gebeugten Geistes[^bible-ab89a102-957e-495e-9573-f2ca4cc4a466]\. Damit wird Gott besänftigt, und so wenden sie den Zorn des kommenden Strafgerichts vom Volk ab[^bible-77919f21-6678-4c1c-955a-b9baa12ae122]\. Durch Gottes Gnade werden sie zu Verkündern seines Willens, nach den Aposteln zu Gründern der Kirchen Christi, zu Führern des gläubigen Volkes, zu Verfechtern der Wahrheit und zu Feinden verkehrter Lehre\. Allen Guten sind sie lieb; wer sich aber seiner Schuld bewusst ist, den schreckt schon ihr bloßer Anblick\. Sie verteidigen die Unterdrückten, sind Väter derer, die im katholischen Glauben wiedergeboren wurden, und verkünden das Himmlische\. In den unsichtbaren Kämpfen bilden sie die vordersten Schlachtreihen\. Sie sind Vorbilder in guten Werken[^bible-1a361c76-c10e-4a88-8bdd-4e6ba70df2c1]; an ihnen werden die Tugenden sichtbar, und sie sind ein Vorbild für die Gläubigen[^bible-72ecbc13-7ec9-4e4e-b9d8-090d30b5fabe]\. Sie sind die Zierde der Kirche, in ihnen erstrahlt die Kirche umso heller\. Sie sind die festesten Säulen[^bible-b905f3db-b044-4092-b6d3-d88624b954ab], die auf Christus gegründet sind und auf denen die ganze Schar der Gläubigen ruht\. Sie sind die Tore der ewigen Stadt[^bible-644b828f-0aef-46b6-9ec2-1ab4fa45fcef], durch die alle, die an Christus glauben, zu Christus gelangen\. Sie sind die Torhüter, denen die Schlüssel zum Himmelreich gegeben wurden[^bible-e9f37da0-7e7a-42a1-928c-23d88e88f3c8]\. Sie sind auch die Verwalter des königlichen Hauses: Nach ihrem Ermessen werden am Hof des ewigen Königs die Ränge und Aufgaben der Einzelnen verteilt\.
+
+Sie haben sich das Priesteramt nicht dadurch verdient, dass sie darum warben, sondern dadurch, dass sie ein geistliches Leben führten\. Nicht die Fürsprache von Menschen, die ihnen gewogen waren, hat sie erhoben, sondern Gottes Gabe\. Auf ihre hohe Stellung als Vorsteher bilden sie sich nichts ein\. Die Ehre, die sie empfangen haben, bläht sie nicht auf; vielmehr nimmt die ihnen auferlegte Arbeit sie in Anspruch\. In ihrer hohen Stellung denken sie nicht an ihren Vorrang, sondern an ihre Bürde\. Sie rühmen sich nicht der Würde ihres Amtes, sondern schwitzen unter der Last, die sie darin zu tragen haben\. Solche Männer nennt die göttliche Schrift Wächter[^bible-47308116-6240-4d27-8d90-59c2c1d8506c]\. Sie wachen über das Tun aller und prüfen mit frommem Eifer, wie jeder zu Hause mit den Seinen und in der Stadt mit seinen Mitbürgern lebt\. Wen sie als gut erkannt haben, den bestärken sie, indem sie ihn ehren\. Bei wem sie Verfehlungen entdecken, den bessern sie durch Zurechtweisung\. Wollen sich die Betreffenden aber nicht bessern lassen, so ertragen sie sie mit Gleichmut\. Überreiche Frucht werden sie ernten: entweder durch ihre Strenge, wenn die Zurechtgewiesenen Fortschritte machen, oder durch ihre Geduld, selbst wenn diejenigen, die sie ertragen, sich nicht bessern lassen wollen\.
+
+## Bibelverweise
+
+[^bible-1a361c76-c10e-4a88-8bdd-4e6ba70df2c1]: Tit 2,7
+[^bible-47308116-6240-4d27-8d90-59c2c1d8506c]: Hes 3,17
+[^bible-644b828f-0aef-46b6-9ec2-1ab4fa45fcef]: Offb 21,12
+[^bible-72ecbc13-7ec9-4e4e-b9d8-090d30b5fabe]: 1Tim 4,12
+[^bible-77919f21-6678-4c1c-955a-b9baa12ae122]: Num 16,46–Num 16,48
+[^bible-ab89a102-957e-495e-9573-f2ca4cc4a466]: Ps 50,19
+[^bible-b905f3db-b044-4092-b6d3-d88624b954ab]: Gal 2,9
+[^bible-e9f37da0-7e7a-42a1-928c-23d88e88f3c8]: Mt 16,19
