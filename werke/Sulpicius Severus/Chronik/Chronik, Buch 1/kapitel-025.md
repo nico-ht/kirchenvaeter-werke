@@ -1,0 +1,21 @@
+# Chronik, Buch 1 – Kapitel 25: Gott lässt Gideon mit nur dreihundert Männern siegen, damit Israel den Sieg nicht der eigenen Tapferkeit zuschreibt
+
+Autor: Sulpicius Severus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/chronik-buch-1#kapitel-c5ea4f23-9fff-45f1-4e09-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als also die Midianiter, wie oben berichtet, über sie herrschten, wandten sie sich an den Herrn\. Sie flehten ihn an, sich ihrer wie sonst in seiner Milde zu erbarmen, und fanden Erbarmen bei ihm[^bible-8874f32e-c339-4fdc-a119-1485ca03c726]\. Damals lebte unter den Hebräern ein Mann namens Gideon, ein Gerechter, den Gott liebte und an dem er Gefallen fand\. Als Gideon vom Erntefeld nach Hause zurückkehrte, stand der Engel neben ihm und sagte: „Der Herr ist mit dir, du starker, tapferer Krieger\![^bible-bf8d9f87-a588-4bdc-a961-50bd00fde032]“ Doch Gideon klagte mit demütiger Stimme, der Herr sei nicht mit ihm, denn die Gefangenschaft laste schwer auf seinem Volk\. Unter Tränen erinnerte er sich an die Wunder des Herrn, der sie aus dem Land Ägypten geführt hatte[^bible-5c91184e-e7a0-4ad7-9b62-306eb585c331]\. Da sagte der Engel: „Geh in dem Geist, in dem du gesprochen hast, und befreie das Volk aus der Gefangenschaft\![^bible-587e9bd0-efd4-44dc-b085-4fa7fb85c778]“ Gideon aber erklärte, mit seiner geringen Kraft könne er eine so schwere Aufgabe nicht übernehmen, da er doch ein ganz unbedeutender Mann sei[^bible-81a9c156-dfe4-43c2-a445-a4e397be0e8b]\. Der Engel drängte ihn jedoch weiter, nicht daran zu zweifeln, dass sich vollbringen lasse, was der Herr gesagt hatte[^bible-d44096e7-8bb2-4ad6-b61c-b63880fce485]\. Darauf brachte Gideon ein Opfer dar und stürzte den Altar um, den die Midianiter dem Abbild Baals geweiht hatten[^bible-409271d6-4ef3-42f8-a7d3-146e3fc04c4c]\. Dann ging er zu seinen Leuten und schlug sein Lager in der Nähe des feindlichen Lagers auf\. Doch auch das Volk der Amalekiter hatte sich den Midianitern angeschlossen[^bible-088f4812-55c6-48de-98a7-f4b6b64fe483], während Gideon nicht mehr als zweiunddreißigtausend Mann zusammengebracht hatte\. Vor Beginn der Schlacht aber sagte Gott zu ihm, das seien mehr Männer, als er ihn in den Kampf führen lassen wolle\. Wenn Gideon so viele einsetze, würden die Hebräer, wie es ihrer gewohnten Bosheit entspreche, den Ausgang der Schlacht nicht Gott, sondern ihrer eigenen Tapferkeit zuschreiben\. Deshalb solle er denen, die gehen wollten, Gelegenheit dazu geben\. Als das den Leuten bekannt gegeben wurde, verließen zweiundzwanzigtausend das Lager\. Von den zehntausend, die geblieben waren, behielt Gideon jedoch auf Gottes Anweisung nur dreihundert bei sich; die übrigen schickte er vom Schlachtfeld fort\. Zur mittleren Nachtwache drang er in das feindliche Lager ein und befahl allen seinen Männern, in die Trompeten zu stoßen\. So versetzte er die Feinde in großen Schrecken\. Keiner hatte den Mut, Widerstand zu leisten; sie flohen vielmehr schmählich, wohin sie nur konnten\. Die Hebräer aber stießen überall auf sie und hieben die Flüchtenden nieder\. Gideon setzte den Königen über den Jordan nach, nahm sie gefangen und ließ sie töten\. In jener Schlacht sollen hundertzwanzigtausend Feinde gefallen und fünfzehntausend gefangen genommen worden sein\. Darauf bot man Gideon mit Zustimmung aller die Königswürde an\. Er lehnte jedoch ab und zog es vor, als Gleicher unter seinen Mitbürgern zu leben, statt über sie zu herrschen\. Nachdem das Volk so der Gefangenschaft entkommen war, die sieben Jahre lang auf ihm gelastet hatte, genoss es nun vierzig Jahre Frieden\.
+
+## Bibelverweise
+
+[^bible-088f4812-55c6-48de-98a7-f4b6b64fe483]: Ri 6,33
+[^bible-409271d6-4ef3-42f8-a7d3-146e3fc04c4c]: Ri 6,19–Ri 6,28
+[^bible-587e9bd0-efd4-44dc-b085-4fa7fb85c778]: Ri 6,14
+[^bible-5c91184e-e7a0-4ad7-9b62-306eb585c331]: Ri 6,13
+[^bible-81a9c156-dfe4-43c2-a445-a4e397be0e8b]: Ri 6,15
+[^bible-8874f32e-c339-4fdc-a119-1485ca03c726]: Ri 6,1–Ri 6,7
+[^bible-bf8d9f87-a588-4bdc-a961-50bd00fde032]: Ri 6,12
+[^bible-d44096e7-8bb2-4ad6-b61c-b63880fce485]: Ri 6,16
