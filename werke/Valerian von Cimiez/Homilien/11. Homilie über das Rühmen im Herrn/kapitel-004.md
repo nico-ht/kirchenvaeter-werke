@@ -1,0 +1,20 @@
+# 11\. Homilie über das Rühmen im Herrn – Kapitel 4: Wir wollen das Gute, Christus vollbringt es, und darum gehört es Gott
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/11-homilie-ueber-das-ruehmen-im-herrn#kapitel-f306c7d3-1e58-47dd-4fc7-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Torheit ist es aber, wenn ein Mensch das, was er sich erarbeitet hat, für sein Eigentum hält, obwohl er selbst der Macht eines anderen untersteht\. Seht, da jubelt einer bald über seinen Reichtum, bald seufzt er unter seiner Armut\. Wenn unsere Güter in unserer Hand liegen, warum endet dann die Not nicht, sobald wir es wollen, oder warum bleibt uns der Reichtum nicht erhalten, solange wir es wollen? Eben noch richtet einen die Kraft der Gesundheit auf, dann quälen ihn die Schmerzen der Krankheit\. Läge es in der Macht des Menschen, unser Leben zu erhalten, geriete niemals ein Bettler in Gefahr, und kein Kranker würde sterben\. Jeder gehe doch einmal den Anfängen seines Lebens nach und frage nach dem Urheber des Menschengeschlechts: Wer hat den Leib geformt, wer seine Glieder zusammengefügt, wer den Stoff der Erde belebt, damit er dem Menschen diene[^bible-594b70c8-e24d-4283-86fc-05989eb0164d]? Hat nicht der Herr all das geordnet, wobei die Weisheit dafür Sorge trug[^bible-daba5b0b-ced1-4e27-890b-be4c5a0fc6d5]? Wenn uns also schon nicht gehört, was wir sind, wie kann uns dann gehören, was wir haben? Torheit ist es, dir selbst den Schmuck der Tugenden zuzuschreiben, wenn du doch einem anderen die Wohltat des Lebens verdankst\. Seht, den einen hebt sein Ansehen empor, der andere bildet sich etwas auf seinen unversehrten Leib ein\. Der eine schreibt seinen Reichtum der eigenen Arbeit zu, der andere sein Wissen den Nächten, in denen er wach blieb und studierte\. Wir können freilich nicht bestreiten, dass man sich den Schmuck eines frommen Lebens durch wachsamen Eifer erwirbt\. Doch Gott ist dort, wo das Herz von lauterer Frömmigkeit erfüllt ist\. So sagt der Apostel: „Sucht ihr einen Beweis dafür, dass Christus in mir spricht?[^bible-ee0fc302-6715-4631-b519-d320960f1ccb]“ Wo man nicht Gottes Hilfe sucht, gerät menschlicher Eifer bedenklich ins Wanken\. Denn der Glaube gerät ohne Zweifel in Gefahr, wenn ihn Gottes Beistand nicht schützt\. Es ist also an uns, das Gute zu wollen, an Christus aber, es zu vollbringen\. Denn der Apostel sagt: „Den Willen habe ich, aber ich finde keinen Weg, das Gute zu vollbringen\.[^bible-074e5eab-70ac-4770-83ae-f25ccaa809bd]“ Du siehst also: Der Wille zum guten Werk muss von uns ausgehen, seine Vollendung aber hängt von Gottes Macht ab\. Wie kann da ein Sterblicher das Gute, das geschieht, allein seinem eigenen Eifer zuschreiben? Der Prophet sagt doch: „Keiner tut Gutes, nicht ein Einziger\.[^bible-82a66269-f414-426a-82d1-9164cd140141]“ Und ebenso lehrt der Evangelist, dass niemand gut ist außer Gott allein[^bible-7d1c327c-2536-443e-80cd-8d8cb0141b20]\. Ihr seht also: Wenn wir je als gut erscheinen, dann üben wir Gottes Güte\. Hört, was der Apostel sagt: „Ihr seid Gottes Tempel, sofern Gottes Geist in euch wohnt\.[^bible-0cdc4101-a503-48a1-b6a7-1f54fef3e5af]“ „Wir sind Gottes Tempel[^bible-0cdc4101-a503-48a1-b6a7-1f54fef3e5af]“, gewiss, aber nur, wenn wir gut handeln\. Wenn also der Mensch Gottes Tempel ist[^bible-0cdc4101-a503-48a1-b6a7-1f54fef3e5af], dann kann das, was wir im Tempel haben, nur Gott gehören\.
+
+## Bibelverweise
+
+[^bible-074e5eab-70ac-4770-83ae-f25ccaa809bd]: Röm 7,18
+[^bible-0cdc4101-a503-48a1-b6a7-1f54fef3e5af]: 1Kor 3,16
+[^bible-594b70c8-e24d-4283-86fc-05989eb0164d]: Gen 2,7
+[^bible-7d1c327c-2536-443e-80cd-8d8cb0141b20]: Lk 18,19
+[^bible-82a66269-f414-426a-82d1-9164cd140141]: Ps 13,3
+[^bible-daba5b0b-ced1-4e27-890b-be4c5a0fc6d5]: Weish 9,2
+[^bible-ee0fc302-6715-4631-b519-d320960f1ccb]: 2Kor 13,3
