@@ -1,0 +1,17 @@
+# 17\. Homilie über das Martyrium – Kapitel 6: Das Evangelium lehrt, die Laster zu bezwingen und durch Tugend zur Gemeinschaft der Heiligen zu gelangen
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/17-homilie-ueber-das-martyrium#kapitel-10edc209-8cd0-46cd-4fef-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Um all das zu bezwingen, brauchen wir freilich die Unterweisung des Evangeliums\. Dort heißt es: „Wenn dein Auge dich zu Fall bringt, reiß es aus[^bible-a009ff35-3040-451f-adfa-f6825068b8f3]\.“ Sich das Auge auszureißen[^bible-a009ff35-3040-451f-adfa-f6825068b8f3] heißt: die Laster in Zucht nehmen, die Begierden des Fleisches auslöschen und durch das Streben nach Selbstzucht die Zügellosigkeit im eigenen Leben niederhalten\. Sieh, das Kampffeld liegt vor dir: Die Verlockungen der Wollust fordern dich heraus, und wie es so oft geschieht, täuschen dich Schönheit und Schmuck\. Wenn du das überwinden willst, musst du mit Eifer für die Keuschheit kämpfen\. Denk an Thekla, die ihre Keuschheit mitten in den Flammen und unter rasenden wilden Tieren bewahrte\. Sie verachtete den Schmuck dieser Welt so sehr, dass sie trotz ihrer Verlobung das Ehebett verschmähte, um die Keuschheit zu bewahren, die sie liebte\. Die Jungfräulichkeit, zu der sie sich bekannt hatte, festigte sie im Kampf und bewahrte sie durch ihren Sieg unversehrt\. Oft fordern uns Jähzorn und innere Wut zum Kampf heraus: Kränkungen stacheln uns auf, Schmähungen reizen uns\. Lernt, worum wir uns bemühen müssen, um das zu überwinden\. Wappnen wir unsere Herzen, damit wir geduldig standhalten\. Was wir mit unseren Worten nicht erreichen können, soll uns hier das Wort des Evangeliums lehren: „Wer dich auf die rechte Wange schlägt, dem halte auch die andere hin[^bible-cda29a8e-928b-4859-a434-e1d9487bfc41]\.“ Ihr seht: Wer die Kränkung hinnimmt, hat gesiegt\. Denn wer sich an das eben angeführte Gebot hält und selbst dann keinen Zorn kennt, wenn ihm Unrecht geschieht, trägt gewiss keine geringe Siegeskrone davon\. Manchmal geben uns die Augen etwas ein, wonach unser Inneres gar nicht sucht\. Oft verrät auch die Zunge selbst ihre eigenen Verfehlungen und stößt laut Schändliches und Unanständiges aus\. Hier müssen wir uns die Tugenden so zunutze machen, dass wir uns im Schweigen üben und die Worte der Liebe zurückhalten\. Im Wortstreit ist Maßhalten im Reden der Gipfel der Tugend\. Hört, was der Prophet dazu sagt: „Stell, Herr, eine Wache vor meinen Mund, damit mein Herz sich nicht bösen Worten zuwendet[^bible-478075b1-5a2a-4201-aebf-4f34a9c36a00]\.“ Darum gilt es, die Habgier zu besiegen, den Jähzorn zum Schweigen zu bringen, die Wollust in Zucht zu nehmen und den Mund mit einem Band zu zügeln, das ihn rings umschließt[^bible-dc38de7b-1892-4912-b38b-82d6dfff39ba]\. Über diese Stufen führt der Weg zum Paradies; durch die Verdienste dieser Tugenden gelangt man in die Gemeinschaft der Heiligen\.
+
+## Bibelverweise
+
+[^bible-478075b1-5a2a-4201-aebf-4f34a9c36a00]: Ps 140,3–Ps 140,4
+[^bible-a009ff35-3040-451f-adfa-f6825068b8f3]: Mt 18,9
+[^bible-cda29a8e-928b-4859-a434-e1d9487bfc41]: Mt 5,39
+[^bible-dc38de7b-1892-4912-b38b-82d6dfff39ba]: Ps 140,3
