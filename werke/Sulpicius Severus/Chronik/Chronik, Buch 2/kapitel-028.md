@@ -1,0 +1,16 @@
+# Chronik, Buch 2 – Kapitel 28: Nero verfolgt als Erster die Christen, während in Rom die Wunder der Apostel viele zum Glauben führen
+
+Autor: Sulpicius Severus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/chronik-buch-2#kapitel-683e3138-0371-414d-4dd9-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Lukas berichtete von den Taten der Apostel bis zu der Zeit, als Paulus unter Kaiser Nero nach Rom gebracht wurde[^bible-77e5b1be-7c4f-45d2-87af-f2db78531b26]\. Was Nero angeht, so will ich nicht sagen, dass er der schlimmste aller Könige war, sondern dass er zu Recht für niederträchtiger gehalten wurde als alle anderen Menschen, ja selbst als die wilden Tiere\. Er war es, der als Erster eine Verfolgung begann, und ich bin nicht sicher, ob er sie nicht auch als Letzter fortführen wird, sofern wir denn annehmen, dass er, wie viele zu glauben geneigt sind, unmittelbar vor dem Kommen des Antichristen noch einmal auftreten wird\. Unser Gegenstand gäbe mir Anlass, seine Laster etwas ausführlicher darzustellen, wenn es nicht dem Zweck dieses Werks zuwiderliefe, auf ein so umfangreiches Thema einzugehen\. Ich begnüge mich mit der Feststellung, dass er sich in jeder Hinsicht als überaus abscheulich und grausam erwies und schließlich sogar so weit ging, seine eigene Mutter zu ermorden\. Danach heiratete er auch noch einen gewissen Pythagoras, und zwar mit dem Zeremoniell einer feierlichen Eheschließung\. Dem Kaiser wurde der Brautschleier angelegt; auch die übliche Mitgift, das Brautbett und die Hochzeitsfackeln fehlten nicht\. Kurz, auch alle übrigen Bräuche wurden eingehalten\. Selbst bei Frauen betrachtet man dergleichen nicht ohne ein gewisses Schamgefühl\. Was aber seine übrigen Taten betrifft, weiß ich nicht, ob ihre Schilderung mehr Scham oder mehr Trauer hervorrufen würde\. Er versuchte als Erster, den Christennamen auszulöschen: Die Laster sind den Tugenden stets feind, und die Bösen sehen in allen guten Menschen stets einen Vorwurf gegen sich selbst\. Denn damals hatte sich unsere göttliche Religion in der Stadt schon weit verbreitet\. Petrus übte dort das Bischofsamt aus\. Auch Paulus war dort: Man hatte ihn nach Rom gebracht, weil er gegen das ungerechte Urteil des Statthalters beim Kaiser Berufung eingelegt hatte[^bible-3cc4563d-eceb-40ea-b25c-62b267e11213]\. Damals kamen Scharen von Menschen zusammen, um Paulus zu hören[^bible-9f0e9f00-fb15-4c3c-9770-68b508e29d35]\. Unter dem Eindruck der Wahrheit, die sie erkennen durften, und der Wunder, die die Apostel damals so häufig wirkten, wandten sie sich der Verehrung Gottes zu\. Denn damals kam es zu jener bekannten und berühmten Begegnung von Petrus und Paulus mit Simon\. Durch seine Zauberkünste hatte sich Simon, von zwei Dämonen getragen, in die Luft erhoben \(um zu beweisen, dass er ein Gott sei\)\. Doch die Gebete der Apostel schlugen die Dämonen in die Flucht, und Simon stürzte vor den Augen des ganzen Volkes zu Boden und zerschellte\.
+
+## Bibelverweise
+
+[^bible-3cc4563d-eceb-40ea-b25c-62b267e11213]: Apg 25,11
+[^bible-77e5b1be-7c4f-45d2-87af-f2db78531b26]: Apg 28,16
+[^bible-9f0e9f00-fb15-4c3c-9770-68b508e29d35]: Apg 28,23
