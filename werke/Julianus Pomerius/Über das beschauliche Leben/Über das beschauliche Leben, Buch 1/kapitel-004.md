@@ -1,0 +1,26 @@
+# Über das beschauliche Leben, Buch 1 – Kapitel 4: Die Heiligen sind trotz ungleicher Verdienste gleichermaßen vollkommen selig, weil jedem sein Lohn genügt
+
+Autor: Julianus Pomerius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/julianus-pomerius/ueber-das-beschauliche-leben-buch-1#kapitel-bcdcbf4c-607c-4d58-4f49-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das ist das beschauliche Leben, das selige Leben\. Alle, die durch die Vollendung guter Werke dahin gelangen, werden den seligen Engeln gleich sein[^bible-083f5a20-ba3c-4103-9f81-59d9c312ebbf] und zusammen mit Gott ohne Ende herrschen[^bible-3929edbd-8757-482f-98a8-bf1c7497eb84]\. Was sie hier geglaubt haben, werden sie dort sehen\. Sie werden mit reinem Herzen die Substanz ihres Schöpfers schauen[^bible-6f3ef749-f16c-4aba-b9eb-c182f904514e] und in ewiger Freude jubeln\. Ganz ergriffen von göttlicher Liebe und von der Liebe zueinander, werden sie in Seligkeit für immer mit ihrem Gott und miteinander verbunden bleiben\. Wenn sie ihre Körper unvergänglich und unsterblich zurückerhalten[^bible-bf2cb6ef-3882-41e2-b776-5082d8ccc347], werden sie das Bürgerrecht der himmlischen Heimat erlangen[^bible-8c60524b-0df4-42f9-8a48-43be94d21f83]\. Sie werden für immer Bürger dieser Heimat sein und den verheißenen Lohn empfangen\. Dort werden sie von solcher Freude erfüllt sein und die himmlischen Freuden in solcher Fülle empfangen, dass sie dem, der sie belohnt, für so große Gaben danken, ohne dass ihnen der Genuss all dieser Güter je zum Überdruss wird\. Dort wird jedem das Innere der anderen so offen vor Augen liegen wie ein Gesicht den leiblichen Augen\. Denn die Herzen der Menschen werden dort so vollkommen rein sein, dass sie Grund haben, Gott dafür zu danken, dass er sie gereinigt hat, aber keinen, an irgendwelchen Sündenflecken Anstoß zu nehmen und darüber zu erröten\. Denn dort wird es weder Sünden noch Sünder geben, und wer dort ist, wird nicht mehr sündigen können\. Den vollkommen Seligen wird dann nichts Geheimes verborgen bleiben\. Sie werden, was weit mehr ist, mit reinem Herzen Gott selbst schauen[^bible-6f3ef749-f16c-4aba-b9eb-c182f904514e]\. Denn das menschliche Geschöpf wird so vollkommen sein, dass es sich nicht mehr zum Besseren oder zum Schlechteren verändern kann\.
+
+Die menschliche Substanz wird zur Ähnlichkeit mit ihrem Schöpfer[^bible-54f540a8-4184-4b09-a079-417a955a6586] erhoben\. Alle Güter, die sie von Natur aus empfangen und durch die Sünde verdorben hatte, werden in besserer Gestalt wiederhergestellt: Verstand ohne Irrtum, Gedächtnis ohne Vergessen, Denken ohne Abschweifen, Liebe ohne Heuchelei[^bible-7fc901d0-6fa3-4529-9dad-dccec0fd913b], Sinneswahrnehmung ohne Störung, Unversehrtheit ohne Gebrechen, Wohlbefinden ohne Schmerz, Leben ohne Tod[^bible-25dbde56-4c92-4848-a843-32f608173ac6], Leichtigkeit ohne Hindernisse, Sättigung ohne Überdruss und vollkommene Gesundheit ohne Krankheit\. Denn was hier Bisse wilder Tiere den menschlichen Körpern geraubt oder unvorhergesehene Unglücksfälle ihnen genommen haben, was verschiedenste Krankheiten ihnen entrissen oder menschliche Grausamkeit ihnen abgeschnitten hat, welche Gebrechen ihnen Feuer oder irgendetwas anderes zugefügt hat und was ihnen das Alter versagt hat, das selbst Gesunden zur Last fällt: All diese und ähnliche Schäden am Körper wird dort die eine Auferstehung beheben\. In den Körpern, die mit all ihren Gliedern wiederhergestellt sind, wird unvergängliche Gesundheit herrschen\.
+
+Darum werden alle, die dort sind, bei allen Unterschieden in ihren Verdiensten doch in ein und derselben Vollkommenheit selig sein\. Denn jedem wird sein Lohn genügen, und da sie durch ihren Lohn bereits vollkommen sind, werden sie nichts darüber hinaus fassen können\. Wie nämlich alle, die sich satt gegessen haben, gleichermaßen satt sind, auch wenn sie nicht gleich viel gegessen haben, sondern jeder so viel, wie er konnte, so werden auch alle Heiligen, selbst wenn sie sich im Rang voneinander unterscheiden, in ein und derselben Seligkeit vollkommen sein, weil sie in ein und derselben Vollkommenheit selig sein werden\. In jenem Land so großer Seligkeit aber wird niemand für sich höhere Verdienste beanspruchen, denn dort wird es keine Anmaßung geben\. Auch wird keiner, der niedriger steht, einen beneiden, der höher steht, denn Neid wird es dort nicht geben können\. Darum werden dort trotz der Unterschiede zwischen den Wohnungen[^bible-3be9995e-9a6e-4063-8589-38b9fb54bb83] alle, die ein und dasselbe Glück des Himmelreichs teilen, in ein und derselben Vollkommenheit ganz und gar gleich sein\.
+
+## Bibelverweise
+
+[^bible-083f5a20-ba3c-4103-9f81-59d9c312ebbf]: Lk 20,36
+[^bible-25dbde56-4c92-4848-a843-32f608173ac6]: Offb 21,4
+[^bible-3929edbd-8757-482f-98a8-bf1c7497eb84]: Offb 22,5
+[^bible-3be9995e-9a6e-4063-8589-38b9fb54bb83]: Joh 14,2
+[^bible-54f540a8-4184-4b09-a079-417a955a6586]: Gen 1,26
+[^bible-6f3ef749-f16c-4aba-b9eb-c182f904514e]: Mt 5,8
+[^bible-7fc901d0-6fa3-4529-9dad-dccec0fd913b]: Röm 12,9
+[^bible-8c60524b-0df4-42f9-8a48-43be94d21f83]: Phil 3,20
+[^bible-bf2cb6ef-3882-41e2-b776-5082d8ccc347]: 1Kor 15,53
