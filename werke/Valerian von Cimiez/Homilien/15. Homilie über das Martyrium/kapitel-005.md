@@ -1,0 +1,18 @@
+# 15\. Homilie über das Martyrium – Kapitel 5: Nach dem Vorbild des Märtyrers bereitet der tägliche Kampf gegen die Laster auf das Martyrium vor
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/15-homilie-ueber-das-martyrium#kapitel-72899f89-c39f-4543-4fe4-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn wir bedächten, meine Lieben, wie viel wir der Tapferkeit unseres Mitbürgers, des Märtyrers, verdanken, dann würde unsere Zunge nie müde, unseren Gott zu loben, und unser Mund ließe nie von diesem Dienst ab\. Seht, wie sehr sich jene mühen, die Wasser aus der Fremde trinken und voller Durst nach weit entfernten Quellen suchen\. Daran seht ihr, was für ein Vorzug es ist, wenn ein Gut von seinem eigenen Wasser durchströmt wird\. Und es lässt sich nicht ermessen, wie sehr es einem Erbgut zugutekommt, wenn einmal auf eigenem Grund entspringt, was man anderswo mit solchem Eifer sucht\. Seht, der Herr der Heerscharen, auf den ihr Tag für Tag vertrauen könnt, hat euch eine lebendige Quelle geschenkt, die nicht versiegt[^bible-e9e7eb1c-92aa-4fde-8d01-d74125c3fe75] und deren Wasser weder herb noch bitter ist\. Wer daraus trinken will, wird immer nach Gerechtigkeit dürsten[^bible-b0f96369-4586-4a2c-bdb1-9928e5b2c6e3] und nie vom Gesetz der himmlischen Gebote abweichen\. Wenn ihr also wollt, meine Lieben, dass uns in der himmlischen Wohnstatt der Anteil zuteilwird, den der Herr den Siegern verheißen hat[^bible-dca6ca2c-af29-4557-a752-a860a2cd0e5b], dann lasst uns zuerst in unserem Bekenntnis dem Glauben des heiligen Märtyrers nacheifern und ihm auf dem Weg der Tapferkeit folgen\. Lasst uns nicht zögern, aus Liebe zum Herrn den blutigen Händen des Henkers die Brust entgegenzuhalten\. Wer freiwillig in den Kampf zieht, den schützt im Gefecht bald die Siegeskrone\. Doch während dies den Seligen zuteilwird und den Glücklichen für ihre Verdienste verliehen wird, lasst uns unterdessen dem widerstehen, was dem gegenwärtigen Heil der Seele entgegensteht\. An Gelegenheiten, Tag für Tag zu siegen, fehlt es dir nicht, wenn du den Begierden des Fleisches widerstehen[^bible-1aa69d55-4759-4459-888e-787929f56d68] willst\. Sieh dich um: Wie heftig toben rings um dich die Kämpfe, die die Verfehlungen entfesseln, und wie zahlreich sind die Laster zur Schlacht aufmarschiert\! Von hier greift der Hochmut unseren Glauben an, von dort der Neid\. Mal gibt die Trunkenheit der Ausschweifung Nahrung, mal stachelt die Gier das Herz zu jeder Art von Falschheit an\. Diese Gier ist unter anderem darauf aus, Zwist zu säen, Streit anzuzetteln und Feindschaften zu stiften\. Gegen diese Legionen müssen wir also mit geistlichen Waffen kämpfen[^bible-9cd0e406-712b-42fa-b684-d198242af379] und Tag und Nacht in der Schlachtreihe stehen, bis die Laster entweder weichen oder sich beugen und in der Umkehr Zuflucht suchen\. Haben wir sie überwunden, können wir ohne Zweifel auch jenen Kampf aufnehmen, in dem es um die höchste Siegespalme geht, die des Martyriums\. Wer aber wollte dort nicht kämpfen, wer sich nicht um den Sieg bemühen, wo der Mensch nicht nur aus den Verdiensten früherer Mühen lernt, sondern auch aus den Beispielen der Tugend, die er vor Augen hat?
+
+## Bibelverweise
+
+[^bible-1aa69d55-4759-4459-888e-787929f56d68]: 1Petr 2,11
+[^bible-9cd0e406-712b-42fa-b684-d198242af379]: 2Kor 10,4
+[^bible-b0f96369-4586-4a2c-bdb1-9928e5b2c6e3]: Mt 5,6
+[^bible-dca6ca2c-af29-4557-a752-a860a2cd0e5b]: Offb 21,7
+[^bible-e9e7eb1c-92aa-4fde-8d01-d74125c3fe75]: Jes 58,11
