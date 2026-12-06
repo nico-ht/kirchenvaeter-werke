@@ -1,0 +1,10 @@
+# Kirchengeschichte im Auszug des Photios, Buch 3 – Kapitel 26: Das Kreuzzeichen über Jerusalem stärkt Constantius, Magnentius nimmt sich nach der zweiten Niederlage das Leben
+
+Autor: Philostorgios
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/philostorgios/kirchengeschichte-im-auszug-des-photios-buch-3#kapitel-278b6a92-4888-4aeb-5045-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Constantius errang einen Sieg über den Tyrannen\. Auch bei dieser Gelegenheit erschien ihm das Zeichen des Kreuzes\. Es war von gewaltiger Größe, und der Glanz seiner Strahlen übertraf auf wunderbare Weise sogar die Helligkeit des Tages\. Es erschien in Jerusalem etwa zur dritten Stunde des Tages, den man Pfingsttag nennt\. Man sah, wie sich dieses Zeichen, das keine Menschenhand gezeichnet hatte, vom Kalvarienberg bis hin zum Ölberg erstreckte\. Ein großer Regenbogen umgab es dabei von allen Seiten wie eine Krone\. Der Regenbogen stand für die Barmherzigkeit Jesu Christi, der gekreuzigt und in den Himmel aufgenommen worden war, die Krone für den Sieg des Kaisers\. Selbst den Soldaten entging dieses prächtige und ehrwürdige Zeichen nicht\. Doch obwohl beide Heere es deutlich sahen, versetzte es Magnentius und seine Anhänger, die abergläubischen Bräuchen verfallen waren, in maßlosen Schrecken; Constantius und seinem Heer dagegen verlieh es unbezwingbaren Mut\. Nach dieser Niederlage gegen Constantius erstarkte Magnentius jedoch nach und nach wieder und trat ihm in einer zweiten Schlacht entgegen\. Er wurde vernichtend geschlagen, verlor fast sein ganzes Heer und floh nach Lyon\. Zunächst tötete er unter dem Deckmantel des Wohlwollens seinen Bruder, um ihn davor zu bewahren, dass der Feind ihm Schaden zufügte\. Schließlich stürzte er sich in das Schwert, das er sich an die Brust gesetzt hatte, und starb so von eigener Hand, nachdem er etwa vier Jahre lang die angemaßte Herrschaft ausgeübt hatte\.

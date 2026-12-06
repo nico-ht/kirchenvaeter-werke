@@ -1,0 +1,18 @@
+# Kirchengeschichte im Auszug des Photios, Buch 3 – Kapitel 10: Philostorgius vermutet das Paradies im Osten: Der Pison fließe von dort offen ab, der Nil auf verborgenem Weg
+
+Autor: Philostorgios
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/philostorgios/kirchengeschichte-im-auszug-des-photios-buch-3#kapitel-c98feb5e-f3a1-4ac4-5035-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Philostorgius stützt sich ganz auf Vermutungen, wenn er schreibt, das Paradies habe im Osten gelegen[^bible-a7786dff-8f14-4368-87eb-0a28c8e09590]\. Zu dieser Vermutung kommt er erstens, weil die Gebiete südlich davon durchweg bewohnt sind, bis hin zum äußeren Meer, auf das die Sonne mit ihren senkrechten Strahlen brennt \(das ist die sogenannte mittlere oder heiße Zone\)\. Sein zweiter Grund ist der Lauf des Flusses, der heute Hyphasis heißt, in der Heiligen Schrift aber Pison[^bible-46b53f0d-ec6e-45e2-897c-558a2a6fa28a]\. Der Fluss selbst entspringt im Paradies[^bible-8aaa11c3-dcc1-42dd-acb3-05feaf820b67] und scheint aus den nördlichen Gegenden des Ostens nach Süden hinabzufließen und dort, gegenüber der Insel Taprobana, sein Wasser in den Ozean zu ergießen\. An seinen Ufern findet man die Frucht oder Blüte, die unter dem Namen Karyophyllum bekannt ist\. Die Bewohner jener Gegenden glauben, dass sie früher im Paradies wuchs\. Außerdem ist das ganze Land oberhalb ihrer Wohnorte besonders öde und unfruchtbar\. Da aber der Fluss diese Frucht hervorbringt, scheint klar, dass er auf seiner ganzen Länge oberirdisch verläuft und nirgends ein unterirdisches Bett hat\. Sonst könnte er die Pflanze, die dort wächst, nicht hervorbringen\. Der Fluss lässt noch ein weiteres Zeichen seiner oberirdischen Verbindung mit dem Paradies erkennen\. Denn es heißt, wer selbst bei brennendstem Fieber in seinem Wasser bade, werde sofort wieder gesund\. Tigris und Euphrat[^bible-66b07145-df06-4b87-86b8-878dbf556201] dagegen fließen unterirdisch und treten dann wieder zutage\. Anders als der Hyphasis können sie deshalb in ihrem Wasser nichts von dem mitführen, was jene Gegenden hervorbringen\. Nein, nicht einmal der Nil\. Und doch wird auch vom Nil in den Offenbarungsworten des Mose gesagt, dass er aus dem Paradies fließt[^bible-8aaa11c3-dcc1-42dd-acb3-05feaf820b67]\. Dort heißt er Ghion[^bible-af455235-1ccb-4b57-86e0-20b0bd22cd1e], während die Griechen ihn Aegyptius nannten\. Wenn man hier eine Vermutung wagen darf, dann entspringt dieser Fluss im Paradies[^bible-8aaa11c3-dcc1-42dd-acb3-05feaf820b67]\. Noch bevor er bewohntes Land erreicht, versickert sein Wasser im Sand\. Von dort bahnt er sich im Verborgenen einen Weg ins Indische Meer und beschreibt dort eine Art Kreis \(denn wer weiß darüber schon etwas Genaues?\)\. Dann fließt er unter der ganzen dazwischenliegenden Landmasse hindurch und gelangt auf verborgenem Weg ins Rote Meer\. Auf dessen anderer Seite tritt er schließlich unterhalb des Berges wieder zutage, der nach dem Mond benannt ist\. Dort soll er zwei große Quellen bilden, die nicht weit voneinander entfernt liegen und ihr Wasser aus der Tiefe hoch emporschießen lassen\. Dann stürzt der Fluss über einen steilen Felsrücken hinab und fließt durch Äthiopien nach Ägypten\.
+
+## Bibelverweise
+
+[^bible-46b53f0d-ec6e-45e2-897c-558a2a6fa28a]: Gen 2,11
+[^bible-66b07145-df06-4b87-86b8-878dbf556201]: Gen 2,14
+[^bible-8aaa11c3-dcc1-42dd-acb3-05feaf820b67]: Gen 2,10
+[^bible-a7786dff-8f14-4368-87eb-0a28c8e09590]: Gen 2,8
+[^bible-af455235-1ccb-4b57-86e0-20b0bd22cd1e]: Gen 2,13

@@ -1,0 +1,10 @@
+# Kirchengeschichte im Auszug des Photios, Buch 3 – Kapitel 22: Constantius bestätigt den von Constantia erhobenen Veteranis, setzt ihn aber unter Aufstandsverdacht ab und versorgt ihn
+
+Autor: Philostorgios
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/philostorgios/kirchengeschichte-im-auszug-des-photios-buch-3#kapitel-a8009526-99b2-45f9-5041-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Er sagt, Constans sei wegen seines Eifers für Athanasius vom Tyrannen Magnentius getötet worden\. Nach seinem Tod blieb Constantius einige Zeit in Edessa in Mesopotamien, weil der Krieg gegen die Perser seine Anwesenheit dort erforderte\. In dieser Zeit fürchtete Constantia, die ältere Schwester der beiden und Witwe Hanniballians, der Tyrann Magnentius könnte das ganze Reich unter seine Herrschaft bringen\. Deshalb rief sie Veteranis, einen der Befehlshaber der Reiterei, zum Caesar aus\. Sie schien dabei aus eigenem Recht zu handeln, denn ihr Vater hatte ihr zu Lebzeiten die Kaiserkrone aufgesetzt und sie zur Augusta ernannt\. Sobald Constantius davon erfuhr, schickte er Veteranis unverzüglich die Krone und bestätigte ihm damit seinen Königstitel\. Danach aber zog er mit einem Heer nach Westen, um gegen Magnentius vorzugehen, und gab dabei vor, mit Veteranis ein freundschaftliches Gespräch führen zu wollen\. Da Veteranis ihm einigen Anlass gegeben hatte, einen Aufstand zu vermuten, nahm Constantius ihn fest und entzog ihm das Kaisergewand\. Weitere Beschränkungen erlegte er ihm jedoch nicht auf; er ließ ihn sogar an seiner Tafel speisen\. Schließlich verbannte er ihn nach Prusa in Bithynien und wies ihm ein ausgedehntes, prächtiges Landgut zu\. Damit sorgte er dafür, dass es ihm an keiner der Annehmlichkeiten fehlen konnte, die das Glück eines Lebens als Privatmann ausmachen\.
