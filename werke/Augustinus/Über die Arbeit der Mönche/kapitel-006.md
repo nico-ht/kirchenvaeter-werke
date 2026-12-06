@@ -1,0 +1,22 @@
+# Über die Arbeit der Mönche – Kapitel 6: Jesus lässt sich von Frauen versorgen und gewährt den Aposteln Unterhalt durch die Hörer des Evangeliums
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/ueber-die-arbeit-der-moenche#kapitel-591f31bd-e143-4056-50af-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wer nun meint, die Apostel könnten es nicht so gehalten haben, dass Frauen, die ein heiliges Leben führten, sie bei der Verkündigung des Evangeliums überall begleiteten, um aus ihrem Vermögen für den Unterhalt der Apostel zu sorgen[^bible-473e590d-cf5d-4ecf-a761-482a7aa2fa61], der höre das Evangelium und lerne, wie sie darin dem Beispiel des Herrn selbst folgten\. Unser Herr fühlte nämlich mit den Schwachen, wie er es in seiner Barmherzigkeit immer tat\. Obwohl ihm Engel hätten dienen können, hatte er einen Beutel, in den das Geld gelegt werden sollte, das zum Lebensunterhalt nötig war und gewiss von guten und gläubigen Menschen gegeben wurde\. \(Diesen Beutel vertraute er Judas an[^bible-0e8594f9-d8da-459d-ac8d-650f54da603b], damit wir lernen, in der Kirche selbst Diebe zu dulden, wenn wir ihnen nicht aus dem Weg gehen können\. Denn über ihn steht geschrieben: „Er stahl, was hineingelegt wurde\.[^bible-0e8594f9-d8da-459d-ac8d-650f54da603b]“\) Er wollte auch, dass Frauen ihm folgten, um das Nötige vorzubereiten und ihm zu reichen[^bible-4ca28f72-619e-4a0b-ae1a-a3384e061419]\. Damit zeigte er, was das Volk Gottes als Bevölkerung der Provinzen den Verkündern des Evangeliums und den Dienern Gottes als Soldaten schuldete\. Wer also wie der Apostel Paulus nicht in Anspruch nehmen wollte, was ihm zustand[^bible-6f1e95f0-be97-472f-a95d-bffa1727364e], konnte der Kirche umso mehr geben, indem er den ihm zustehenden Sold nicht einforderte, sondern sich seinen täglichen Lebensunterhalt durch eigene Arbeit verdiente\. Denn der Wirt, zu dem der Verwundete gebracht worden war, hatte die Zusage erhalten: „Was immer du darüber hinaus ausgibst, werde ich dir bei meiner Rückkehr erstatten\.[^bible-1b9b3ea5-e033-4aba-bd85-209cd060585b]“ Der Apostel Paulus hat also „darüber hinaus ausgegeben[^bible-1b9b3ea5-e033-4aba-bd85-209cd060585b]“, indem er, wie er selbst bezeugt, auf eigene Kosten Kriegsdienst leistete[^bible-60ee48a8-4f46-4e8a-8a3e-c104db5a6c30]\. Im Evangelium steht nämlich geschrieben: „Danach zog er selbst durch Städte und Dörfer, predigte und verkündete die frohe Botschaft vom Reich Gottes\. Mit ihm zogen die Zwölf und einige Frauen, die von bösen Geistern und Gebrechen geheilt worden waren: Maria, die Magdalene genannt wird, aus der sieben Dämonen ausgefahren waren, Johanna, die Frau des Chuza, des Verwalters des Herodes, Susanna und viele andere, die ihn aus ihrem Vermögen unterstützten\.[^bible-4ca28f72-619e-4a0b-ae1a-a3384e061419]“ Die Apostel folgten diesem Beispiel des Herrn, um die Nahrung zu erhalten, die ihnen zustand\. Darüber spricht der Herr selbst ganz offen: „Wenn ihr unterwegs seid[^bible-8f676f34-e1fc-4a50-bb90-255c1e4ba098]“, sagte er, „verkündet: ‚Das Himmelreich ist nahe\.‘ Heilt die Kranken, weckt die Toten auf, macht Aussätzige rein, treibt Dämonen aus\. Umsonst habt ihr empfangen, umsonst sollt ihr geben\. Tragt weder Gold noch Silber noch Geld in euren Beuteln und nehmt auf die Reise weder eine Tasche noch zwei Gewänder noch Schuhe noch einen Stab mit; denn dem Arbeiter steht seine Nahrung zu\.[^bible-6e680521-9137-4485-9935-fdecd24add63]“ Seht, hier ordnet der Herr genau das an, wovon der Apostel spricht\. Denn er sagte ihnen, sie sollten all das nicht mitnehmen[^bible-54a0f14c-45c8-4c0b-93cb-2256e19ea249], damit sie es bei Bedarf von denen erhielten, denen sie das Reich Gottes verkündeten\.
+
+## Bibelverweise
+
+[^bible-0e8594f9-d8da-459d-ac8d-650f54da603b]: Joh 12,6
+[^bible-1b9b3ea5-e033-4aba-bd85-209cd060585b]: Lk 10,35
+[^bible-473e590d-cf5d-4ecf-a761-482a7aa2fa61]: 1Kor 9,5
+[^bible-4ca28f72-619e-4a0b-ae1a-a3384e061419]: Lk 8,1–Lk 8,3
+[^bible-54a0f14c-45c8-4c0b-93cb-2256e19ea249]: Mt 10,9–Mt 10,10
+[^bible-60ee48a8-4f46-4e8a-8a3e-c104db5a6c30]: 1Kor 9,7
+[^bible-6e680521-9137-4485-9935-fdecd24add63]: Mt 10,7–Mt 10,10
+[^bible-6f1e95f0-be97-472f-a95d-bffa1727364e]: 1Kor 9,15
+[^bible-8f676f34-e1fc-4a50-bb90-255c1e4ba098]: Mt 10,7

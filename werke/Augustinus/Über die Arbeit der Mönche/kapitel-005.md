@@ -1,0 +1,20 @@
+# Über die Arbeit der Mönche – Kapitel 5: Paulus darf als Apostel vom Evangelium leben und sich von Glaubensschwestern, nicht Ehefrauen, versorgen lassen
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/ueber-die-arbeit-der-moenche#kapitel-99348c52-7386-4bd1-50ae-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich würde diese Worte jedoch noch eingehender und sorgfältiger prüfen und erörtern, hätte ich nicht andere, weit eindeutigere Stellen aus seinen Briefen zur Hand\. Der Vergleich mit ihnen macht auch diese Worte noch deutlicher; gäbe es sie nicht, würden die anderen Stellen genügen\. An die Korinther nämlich schreibt er über dieselbe Sache: „Bin ich nicht frei? Bin ich nicht ein Apostel? Habe ich nicht Christus Jesus, unseren Herrn, gesehen? Seid nicht ihr mein Werk im Herrn? Wenn ich für andere kein Apostel bin, so bin ich es für euch ganz gewiss\. Denn ihr seid im Herrn das Siegel meines Apostelamts\. Das ist meine Verteidigung vor denen, die mich befragen\. Haben wir nicht das Recht, zu essen und zu trinken? Haben wir nicht das Recht, eine Frau, die eine Schwester ist, mitzunehmen, wie es auch die anderen Apostel, die Brüder des Herrn und Kephas tun?[^bible-0b34bad4-7b0d-46f6-8989-fa688d401001]“ Seht, wie er zunächst zeigt, was ihm erlaubt ist und dass er dieses Recht als Apostel hat\. Denn damit beginnt er: „Bin ich nicht frei? Bin ich nicht ein Apostel?[^bible-7cf58cb5-b37c-4012-852a-c57d7efffb5b]“ Dass er Apostel ist, belegt er mit den Worten: „Habe ich nicht Christus Jesus, unseren Herrn, gesehen? Seid nicht ihr mein Werk im Herrn?[^bible-7cf58cb5-b37c-4012-852a-c57d7efffb5b]“ Nachdem er das gezeigt hat, legt er dar, dass ihm dasselbe erlaubt ist wie den anderen Aposteln: Er muss nicht mit eigenen Händen arbeiten[^bible-c12bd0a2-6040-4e99-b62f-1f0c78cc0c87], sondern darf vom Evangelium leben, wie der Herr es angeordnet hat[^bible-74790de1-8806-493e-a083-97904ff2ce12]\. Das zeigt er im Folgenden ganz unmissverständlich\. Denn zu diesem Zweck zogen auch gläubige Frauen, die irdischen Besitz hatten, mit ihnen und sorgten mit ihrem Besitz für sie[^bible-4a9d3a09-7082-4ff8-94e7-da33999fd644], damit ihnen nichts von dem fehlte, was sie in diesem Leben brauchten\. Der selige Paulus weist nach, dass er tatsächlich tun durfte, was auch die anderen Apostel taten\. Später erwähnt er aber, dass er darauf verzichtet hat, von diesem Recht Gebrauch zu machen[^bible-b6642471-fa57-46fc-9bc7-1e666ae8cc45]\. Manche haben das nicht verstanden und in seiner Frage „Haben wir nicht das Recht, eine Schwester, eine Frau, mitzunehmen?[^bible-78577026-ffce-49a6-a2b0-e0698bcaed81]“ die Worte nicht als „eine Frau, die eine Schwester ist[^bible-78577026-ffce-49a6-a2b0-e0698bcaed81]“, sondern als „eine Schwester, eine Ehefrau[^bible-78577026-ffce-49a6-a2b0-e0698bcaed81]“ gedeutet\. Die Mehrdeutigkeit des griechischen Wortes hat sie in die Irre geführt, weil im Griechischen für „Ehefrau“ und „Frau“ dasselbe Wort steht\. Dabei hat sich der Apostel so ausgedrückt, dass ihnen dieser Irrtum nicht hätte unterlaufen dürfen\. Denn er sagt nicht bloß „eine Frau“, sondern „eine Schwester, eine Frau[^bible-78577026-ffce-49a6-a2b0-e0698bcaed81]“, und auch nicht „nehmen“ \(wie bei einer Heirat\), sondern „mitnehmen[^bible-78577026-ffce-49a6-a2b0-e0698bcaed81]“ \(wie auf einer Reise\)\. Andere Ausleger dagegen haben sich durch diese Mehrdeutigkeit nicht irreführen lassen und das Wort als „Frau[^bible-78577026-ffce-49a6-a2b0-e0698bcaed81]“, nicht als „Ehefrau“ verstanden\.
+
+## Bibelverweise
+
+[^bible-0b34bad4-7b0d-46f6-8989-fa688d401001]: 1Kor 9,1–1Kor 9,5
+[^bible-4a9d3a09-7082-4ff8-94e7-da33999fd644]: Lk 8,3
+[^bible-74790de1-8806-493e-a083-97904ff2ce12]: 1Kor 9,14
+[^bible-78577026-ffce-49a6-a2b0-e0698bcaed81]: 1Kor 9,5
+[^bible-7cf58cb5-b37c-4012-852a-c57d7efffb5b]: 1Kor 9,1
+[^bible-b6642471-fa57-46fc-9bc7-1e666ae8cc45]: 1Kor 9,12
+[^bible-c12bd0a2-6040-4e99-b62f-1f0c78cc0c87]: 1Kor 9,6
