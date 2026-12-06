@@ -1,0 +1,19 @@
+# 4\. Homilie über unerfüllte Versprechen – Kapitel 5: Gott fordert die gelobten Gaben nicht aus Bedürftigkeit, sondern um die Seele des Gebenden zu schmücken
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/4-homilie-ueber-unerfuellte-versprechen#kapitel-db47b3b3-dfef-4ee4-4f9d-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Darum mahne ich euch, meine Lieben: Wer weiß, dass er dem Herrn ein Gelübde abgelegt hat, soll es sofort erfüllen[^bible-33562460-cb49-4236-b516-5605fb9dba9e]\. Wer freilich nicht imstande ist, ein Versprechen einzulösen, soll es gar nicht erst geben[^bible-d3a609cb-9df2-42e4-ab77-85f4b211cb43]\. Wir bauschen hier nicht, wie manche meinen, Verfehlungen aus Hartherzigkeit auf\. Wir sprechen vielmehr von der Treue, die wir bei manchen durch die Seuche der Eitelkeit gefährdet sehen\. Denn viele, und das ist noch schlimmer, haben vom Preis ihrer Freiheit etwas zurückbehalten und dem Herrn nicht den ganzen Geldbetrag dargebracht[^bible-e3d72c4b-c68d-4098-bf04-4febc8692f77]: Sie haben ihm in ihrem Glaubensleben nur halbe Treue erwiesen\. Hört, was der Prophet sagt: „Legt Gelübde ab und entrichtet eurem Gott die Gaben[^bible-2935288b-5017-4136-b2e3-94be9bd4be1c]\.“ „Legt Gelübde ab[^bible-2935288b-5017-4136-b2e3-94be9bd4be1c]“: Damit rät er den einen zur Umkehr\. „Entrichtet[^bible-2935288b-5017-4136-b2e3-94be9bd4be1c]“: Damit fordert er von den anderen ein, was sie schulden: die Heiligkeit, die sie versprochen haben\. Wer sich aber, wie du siehst, der Welt verschreibt und dem gegenwärtigen Leben mehr zugetan ist als der ewigen Herrlichkeit, bei dem ist es mit der Frömmigkeit nicht weit her\. Du zeigst erst dann, dass du dem Herrn bei deiner Opfergabe nichts unterschlagen hast, wenn du tust, was die Gerechtigkeit verlangt, die Lauterkeit liebst und die Heiligkeit, die du versprochen hast, auch wirklich lebst\. Wer aber erkennt, dass er den Herrn belogen hat[^bible-6f908c51-36d7-43c7-9f97-a807d4093661], der muss vor dem Ende des Hananias oder dem seiner Frau[^bible-88ffffb8-182b-4468-9646-6735267f83b0] erschrecken\. „Legt Gelübde ab und entrichtet eurem Gott die Gaben[^bible-2935288b-5017-4136-b2e3-94be9bd4be1c]\.“ Es ist nicht fehl am Platz, dass der Prophet hier weiter auf die Frage der Freigebigkeit eingeht, denn die einschlägigen Zeugnisse mahnen uns\. Gestehen wir doch denen, die keine Frucht bringen, einmal zu, dass dieses Wort erkennen lässt, was den bewegt, der hier etwas fordert\. Fordert Gott etwa etwas von dir, weil es ihm fehlt? Was aber fehlt dem, der alles besitzt? Braucht Gott es etwa für sich, weil du in deiner Bedrängnis Gold versprichst oder in deinen Schmerzen Silber zusagst? Oder bringt jemand Edelsteine oder Kleider dar, weil Gott sie braucht? Deine Gabe wird von dir verlangt, damit du selbst in deinem Gold glänzt, du selbst in deinem Silber strahlst, du selbst mit deinen Edelsteinen geschmückt wirst und du selbst deine Seide trägst\. Mit deinen Gaben will der Herr deine Seele schmücken, die er durch das Laster des Hochmuts, der Bosheit, der Habgier oder der Ausschweifung entstellt sieht\. „Legt Gelübde ab und entrichtet dem Herrn, eurem Gott, die Gaben[^bible-2935288b-5017-4136-b2e3-94be9bd4be1c]\.“
+
+## Bibelverweise
+
+[^bible-2935288b-5017-4136-b2e3-94be9bd4be1c]: Ps 75,12
+[^bible-33562460-cb49-4236-b516-5605fb9dba9e]: Dtn 23,22
+[^bible-6f908c51-36d7-43c7-9f97-a807d4093661]: Apg 5,4
+[^bible-88ffffb8-182b-4468-9646-6735267f83b0]: Apg 5,5–Apg 5,10
+[^bible-d3a609cb-9df2-42e4-ab77-85f4b211cb43]: Pred 5,4
+[^bible-e3d72c4b-c68d-4098-bf04-4febc8692f77]: Apg 5,2–Apg 5,3
