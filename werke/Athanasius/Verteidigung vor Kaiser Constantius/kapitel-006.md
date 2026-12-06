@@ -1,0 +1,16 @@
+# Verteidigung vor Kaiser Constantius – Kapitel 6: Warum Athanasius Magnentius keine Briefe schrieb: Er kannte ihn nicht, und Magnentius hatte seine Freunde getötet
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/verteidigung-vor-kaiser-constantius#kapitel-83f0344a-e950-4445-4d68-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die zweite Anklage: der Briefwechsel mit Magnentius
+
+Was die zweite Verleumdung angeht, der zufolge ich dem Tyrannen Briefe geschrieben haben soll \(seinen Namen will ich nicht aussprechen\), so flehe ich Euch an: Lasst die Sache untersuchen und verhandeln, wie es Euch richtig erscheint, und betraut damit, wen Ihr für geeignet haltet\. Diese maßlose Anklage bringt mich so aus der Fassung, dass ich überhaupt nicht weiß, was ich tun soll\. Glaubt mir, überaus frommer Fürst: Ich habe die Sache immer wieder erwogen, konnte aber nicht glauben, dass jemand so von Sinnen sein könnte, eine solche Lüge vorzubringen\. Doch als die Arianer auch diese Anklage wie schon die erste überall verbreiteten und sich damit brüsteten, Euch eine Abschrift des Briefes übergeben zu haben, war ich umso erstaunter\. Ich verbrachte schlaflose Nächte damit, mich gegen die Anklage zu wehren, als stünde ich vor meinen Anklägern\. Dabei stieß ich unvermittelt einen lauten Schrei aus und begann sogleich zu beten\. Unter Seufzen und Tränen bat ich darum, dass Ihr mich wohlwollend anhören würdet\. Und nun, da ich durch die Gnade des Herrn bei Euch wohlwollendes Gehör gefunden habe, weiß ich wieder nicht, wie ich meine Verteidigung beginnen soll\. Denn sooft ich versuche zu sprechen, hält mich das Entsetzen über die Tat davon ab\. Im Fall Eures verstorbenen Bruders hatten die Verleumder für ihre Behauptungen immerhin einen glaubhaften Vorwand: Ich hatte Zutritt zu ihm erhalten, und er hatte mir die Ehre erwiesen, Euch, seinem ihm zugetanen Bruder, über mich zu schreiben\. Oft hatte er mich zu sich rufen lassen und mich geehrt, wenn ich kam\. Was aber den Verräter Magnentius angeht: „Der Herr ist Zeuge, und sein Gesalbter ist Zeuge[^bible-80cca107-5b1c-42f2-bdcf-9984196731ac]“; ich kenne ihn nicht und war nie mit ihm bekannt\. Wie hätten dann zwei Menschen, die einander so völlig fremd waren, Briefe miteinander wechseln können? Was für einen Grund hätte ich gehabt, einem solchen Mann zu schreiben? Wie hätte ich meinen Brief beginnen können, wenn ich ihm geschrieben hätte? Hätte ich sagen können: „Du hast gut daran getan, den Mann zu ermorden, der mich geehrt hat und dessen Güte ich nie vergessen werde“? Oder: „Ich billige, dass du unsere christlichen Freunde und treuesten Brüder umgebracht hast“? Oder: „Ich billige, dass du die Menschen abgeschlachtet hast, die mich in Rom so freundlich aufgenommen haben, etwa Eure verstorbene Tante Eutropia, deren Wesen ihrem Namen entsprach, den ehrenwerten Abuterius, den überaus treuen Spirantius und viele andere vortreffliche Menschen“?
+
+## Bibelverweise
+
+[^bible-80cca107-5b1c-42f2-bdcf-9984196731ac]: 1Sam 12,5

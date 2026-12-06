@@ -1,0 +1,12 @@
+# Verteidigung vor Kaiser Constantius – Kapitel 24: Die Gemeinde drängt Syrianus zur Rückfrage beim Kaiser: Ohne schriftlichen Befehl soll die Kirche unbehelligt bleiben
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/verteidigung-vor-kaiser-constantius#kapitel-32171e6f-3c73-42e5-4d7a-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+
+
+Über diesen Brief berieten sich meine Gegner mit den Amtsträgern\. War es da nicht vernünftig, dass ich, nachdem ich diesen Brief erhalten hatte, von ihnen verlangte, ihre Schreiben vorzulegen, und mich weigerte, auf bloße Vorwände einzugehen? Und stand es nicht in direktem Widerspruch zum Sinn Eurer Anweisungen an mich, dass sie mir die Befehle Eurer Frömmigkeit nicht vorlegten? Da sie mir also keine Schreiben von Euch vorlegten, hielt ich es für unwahrscheinlich, dass man ihnen nur mündlich etwas mitgeteilt hatte, zumal mir Euer Gnaden in dem Brief aufgetragen hatten, auf solche Leute nicht zu hören\. Ich handelte also recht, frommster Augustus: Wie ich aufgrund Eurer Schreiben in meine Heimat zurückgekehrt war, so wollte ich sie auch nur auf Euren Befehl hin wieder verlassen\. Ich wollte mich nicht dem späteren Vorwurf aussetzen, ich hätte die Kirche im Stich gelassen\. Ging mir dagegen Euer Befehl zu, so hatte ich einen Grund, mich zurückzuziehen\. Das verlangte meine ganze Gemeinde für mich\. Sie zog mit den Presbytern zu Syrianus, und mit ihnen zog, um nicht zu viel zu sagen, der größte Teil der Stadt\. Auch Maximus, der Präfekt von Ägypten, war anwesend\. Sie baten Syrianus, er möge mir entweder Euren Willen schriftlich mitteilen oder die Kirchen unbehelligt lassen, während das Volk selbst in dieser Sache eine Gesandtschaft zu Euch entsende\. Als sie auf ihrer Forderung bestanden, sah Syrianus schließlich ein, dass sie vernünftig war, und stimmte zu\. Er schwor bei Eurem Wohlergehen, dass er der Unruhe ein Ende machen und die Angelegenheit Eurer Frömmigkeit vorlegen werde \(Hilarius war dabei und wurde Zeuge des Schwurs\)\. Die Wachen des Dux wie auch die des Präfekten von Ägypten wissen, dass dies wahr ist\. Auch der Prytane der Stadt erinnert sich an die Worte\. Daran werdet Ihr erkennen, dass ich mich Euren Befehlen nicht widersetzt habe und dass es auch sonst niemand getan hat\.

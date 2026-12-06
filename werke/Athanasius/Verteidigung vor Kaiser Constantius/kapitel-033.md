@@ -1,0 +1,18 @@
+# Verteidigung vor Kaiser Constantius – Kapitel 33: Die Arianer misshandeln die Christus geweihten Jungfrauen und berufen sich auf einen angeblichen Befehl des Kaisers
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/verteidigung-vor-kaiser-constantius#kapitel-b1b178f6-cbee-461a-4d83-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das Verhalten der Arianer gegenüber den geweihten Jungfrauen
+
+Der Sohn Gottes, unser Herr und Erlöser Jesus Christus, ist um unseretwillen Mensch geworden, hat den Tod vernichtet[^bible-a0957dca-a624-4c78-b241-f3bf0b80e4e7] und uns Menschen aus der Knechtschaft der Vergänglichkeit befreit[^bible-20dcd198-889b-477f-bfdf-7439dce132a7]\. Zu all seinen anderen Wohltaten hat er uns auch dies geschenkt: Im Stand der Jungfräulichkeit haben wir auf Erden ein Abbild der Heiligkeit der Engel\. Deshalb pflegt die katholische Kirche diejenigen, die diese Tugend erlangt haben, Bräute Christi zu nennen\. Auch die Heiden bekunden beim Anblick dieser Frauen ihre Bewunderung für sie als Tempel des Wortes\. Denn diese heilige und himmlische Lebensform gibt es tatsächlich nirgends außer bei uns Christen\. Das ist ein sehr starkes Argument dafür, dass bei uns die echte und wahre Religion zu finden ist\. Euer überaus frommer Vater Konstantin Augustus seligen Angedenkens erwies den Jungfrauen mehr Ehre als allen anderen, und Eure Frömmigkeit hat ihnen in mehreren Briefen die Titel „ehrenwerte Frauen“ und „heilige Frauen“ gegeben\. Nun aber haben sich diese trefflichen Arianer, die mich verleumdet und gegen die meisten Bischöfe Verschwörungen angezettelt haben, die Zustimmung und Mitwirkung der Amtsträger gesichert\. Sie entkleideten die Jungfrauen zuerst und ließen sie dann an den sogenannten Hermetarien aufhängen\. Bei drei verschiedenen Gelegenheiten geißelten sie die Frauen so heftig an den Rippen, dass nicht einmal wirkliche Verbrecher je dergleichen erlitten haben\. Um den Juden von damals einen Gefallen zu tun, stieß Pilatus unserem Erlöser eine Lanze in die eine Seite[^bible-845f6044-cbf5-493d-9083-a86d8d533987]\. Diese Leute haben den Wahnsinn des Pilatus noch übertroffen: Sie haben unserem Erlöser nicht nur die eine, sondern beide Seiten gegeißelt\. Denn die Glieder der Jungfrauen gehören in besonderer Weise dem Erlöser\. Alle schaudern schon, wenn sie solche Taten auch nur schildern hören\. Diese Leute allein schreckten nicht davor zurück, jene unbefleckten Glieder zu entblößen und zu geißeln, die die Jungfrauen einzig und allein Christus, unserem Erlöser, geweiht hatten\. Doch schlimmer als alles andere ist dies: Als alle ihnen diese äußerste Grausamkeit vorwarfen, zeigten sie nicht die geringste Scham, sondern gaben vor, Eure Frömmigkeit habe es befohlen\. So grenzenlos ist ihre Anmaßung, so voll sind sie von bösen Gedanken und Absichten\. Von einer solchen Tat hat man bei früheren Verfolgungen nie gehört\. Und selbst wenn so etwas schon einmal geschehen sein sollte, ziemte es sich gewiss weder, dass die Jungfräulichkeit unter der Herrschaft Eurer Majestät, da Ihr doch Christ seid, solche Misshandlung und Entehrung erlitt, noch dass diese Leute ihre eigene Grausamkeit Eurer Frömmigkeit zur Last legten\. Eine solche Bosheit ist allein den Häretikern eigen: den Sohn Gottes zu lästern und seinen heiligen Jungfrauen Gewalt anzutun\.
+
+## Bibelverweise
+
+[^bible-20dcd198-889b-477f-bfdf-7439dce132a7]: Röm 8,21
+[^bible-845f6044-cbf5-493d-9083-a86d8d533987]: Joh 19,34
+[^bible-a0957dca-a624-4c78-b241-f3bf0b80e4e7]: 2Tim 1,10

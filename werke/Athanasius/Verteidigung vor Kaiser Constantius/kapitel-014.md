@@ -1,0 +1,12 @@
+# Verteidigung vor Kaiser Constantius – Kapitel 14: Keine Kirchweihe: Weil die anderen Kirchen zu klein waren, feierte das Volk Ostern in der unfertigen großen Kirche
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/verteidigung-vor-kaiser-constantius#kapitel-4a3798e1-826a-427d-4d70-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der dritte Vorwurf: Nutzung einer ungeweihten Kirche
+
+Da sie mich aber mit der Behauptung angezeigt haben, in der großen Kirche sei schon vor ihrer Fertigstellung die Eucharistie gefeiert worden, will ich Eurer Frömmigkeit auch auf diesen Vorwurf antworten; denn meine Gegner zwingen mich dazu\. Ich gebe zu, dass es so geschehen ist\. Denn ich habe in dem, was ich bisher gesagt habe, nicht gelogen und werde auch jetzt nicht leugnen, was geschehen ist\. Doch die Dinge liegen ganz anders, als sie es dargestellt haben\. Gestattet mir, Euch zu erklären, frommster Augustus, dass wir keinen Tag der Kirchweihe begangen haben \(das wäre gewiss nicht erlaubt gewesen, ohne zuvor eine Anordnung von Euch erhalten zu haben\) und dass wir auch nicht im Voraus geplant hatten, so zu handeln\. Weder ein Bischof noch ein anderer Geistlicher wurde zur Mitwirkung eingeladen; denn bis zur Fertigstellung des Baus fehlte noch vieles\. Die Versammlung war nicht einmal vorher angekündigt worden\. Eine solche Ankündigung hätte ihnen einen Grund geben können, uns anzuzeigen\. Jeder weiß, wie es dazu kam\. Hört mich dennoch mit Eurer gewohnten Gerechtigkeit und Geduld an\. Es war das Osterfest, und es hatte sich eine überaus große Menschenmenge versammelt, wie christliche Könige sie in all ihren Städten gern sehen würden\. Als sich nun zeigte, dass es zu wenige Kirchen gab, um alle aufzunehmen, geriet das Volk in nicht geringe Unruhe\. Die Leute wollten sich in der großen Kirche versammeln dürfen, wo sie alle für Eure Unversehrtheit beten konnten\. Und das taten sie auch\. Denn obwohl ich sie mahnte, noch eine Weile zu warten und den Gottesdienst in den anderen Kirchen zu feiern, so unbequem das für sie auch sein mochte, wollten sie nicht auf mich hören\. Sie waren vielmehr bereit, aus der Stadt hinauszugehen und sich an einsamen Orten unter freiem Himmel zu versammeln\. Sie hielten es für besser, die Mühen des Weges auf sich zu nehmen, als das Fest unter so beschwerlichen Umständen zu feiern\.
