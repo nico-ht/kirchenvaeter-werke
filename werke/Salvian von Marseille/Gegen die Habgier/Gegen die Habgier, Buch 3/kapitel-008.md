@@ -1,0 +1,14 @@
+# Gegen die Habgier, Buch 3 – Kapitel 8: Auch Kinderlose haben jemanden, für den sie ihr Vermögen einsetzen können: ihre eigene Seele
+
+Autor: Salvian von Marseille
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/salvian-von-marseille/gegen-die-habgier-buch-3#kapitel-ee61cf1b-77b4-4533-50da-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch die Eltern sagen natürlich, sie täten das nicht aus Verachtung für Gott, sondern aus gutem Grund und mit Bedacht\. „Wem sollen denn die Kinderlosen“, fragen sie, „die Substanz hinterlassen, die ihnen selbst hinterlassen wurde?“ Ich werde euch sagen, wem\. Ich werde weder die Armen Gottes nennen, von denen ich schon gesprochen habe, noch Fremde oder Menschen, die weit entfernt sind, damit das nicht etwa hart oder unmenschlich erscheint\. Ich meine Menschen, die euch lieb sind und untrennbar zu euch gehören und die selbst ihr, die ihr viele Kinder habt, zu Recht euren Kindern vorzieht\. Die Menschen selbst, sage ich, ihr zutiefst ungläubigen Eltern: Sie selbst, sage ich, sind es, die wir meinen\. Kann es für irgendjemanden etwas geben, das ihm näher ist als er sich selbst? Kann ihm etwas lieber sein? Jedem von euch legen wir seine eigene Seele ans Herz, sein eigenes Heil, seine eigene Hoffnung\. Und ihr nennt euch fromm, weil ihr eure Kinder liebt? Es lässt sich wahrhaftig nichts nennen, das härter wäre als ihr, nichts Unmenschlicheres, nichts so Grausames, nichts so Gottloses\. Denn ihr lasst euch durch nichts dazu bewegen, euch selbst zu lieben\. „Haut“, sagt der Teufel in der Heiligen Schrift, „Haut für Haut, und alles, was ein Mensch hat, wird er für seine Seele geben\.[^bible-919b4730-4bed-446d-9c5c-2fb9a410c50a]“ Selbst der Teufel hat nicht bestritten, dass dem Menschen seine Seele das Liebste ist\. Und doch räumt gerade er, der alle Menschen ganz von der Liebe zu ihrer eigenen Seele abzubringen sucht, ein, dass jedem seine Seele das Liebste sein sollte\. Was ist das also für ein Wahnsinn, dass ihr eure Seelen geringschätzt, die selbst der Teufel für kostbar hält? Was ist das für ein Wahnsinn, dass ihr sie geringschätzt, wo doch selbst der, der sie wertlos zu machen sucht, sagt, sie müssten euch lieb sein? Wer also seine Seele vernachlässigt, liebt sich selbst noch weniger, als er es nach dem Urteil des Teufels sollte\. Seht also hin, ihr, die ihr meint, gottesfürchtige Menschen hätten niemanden, dem sie ihre Substanz hinterlassen könnten\. Seht es euch an, und sei es nur aus der Sicht des Teufels: Seht, ob Menschen, die sich selbst haben, wirklich niemanden haben\.
+
+## Bibelverweise
+
+[^bible-919b4730-4bed-446d-9c5c-2fb9a410c50a]: Hi 2,4
