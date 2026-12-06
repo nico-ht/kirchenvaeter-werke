@@ -1,0 +1,17 @@
+# 16\. Homilie über das Martyrium – Kapitel 3: Wer sich im Glauben entschließt, das Leiden auf sich zu nehmen, kann auch körperlicher Schwäche standhalten
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/16-homilie-ueber-das-martyrium#kapitel-dd4a1a18-e329-4a79-4fe7-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So machtvoll also wirkt der Herr durch seine Heiligen, dass er mit der Vollmacht des Gerichts das Treiben teuflischer Bosheit durch verborgene, verwundende Schläge und unsichtbare Tränen zuschanden macht\. Die heimlichen Verlockungen zum Frevel lässt er gleichsam von einem Folterknecht züchtigen und hält sie so im Zaum\. Welcher verständige Mensch könnte das mit ansehen, ohne sogleich anzuklagen, was immer er in sich an Unglauben findet, und im Bewusstsein seiner eigenen Lage das Andenken der Heiligen durch unablässigen Dienst gebührend zu ehren? Wer sieht, dass ihnen nach Prüfung ihrer Siegespalmen das Gericht anvertraut worden ist, kann ja leicht ermessen, welchen Rang sie beim Herrn haben und welche Ehre wir ihnen schulden\. Darum, ihr Lieben, sollen wir ihrem Beispiel nacheifern, ihrem Glauben folgen[^bible-08af4ab4-1a8e-4a32-a0b6-66b5b1c30b24] und ihre Tapferkeit nachahmen\. Das ist für niemanden schwer\. Denn wenn ihr an die Krone denkt, die euch als Lohn verheißen ist, wird es euch leichtfallen, die Misshandlungen der Verfolgung zu überwinden\. Seht, der Herr sagt: „Wer standhaft bleibt, dem werde ich die Siegeskrone geben[^bible-09fb1e77-64c1-4acc-9c86-89a4f54e8e60]\.“ Darum soll niemand, wenn es dazu kommt, vor dem Rasseln der Ketten zurückschrecken oder vor der Qual, in finsteren Verliesen reglos im Fußblock zu stecken, den man für die Gottlosen bereithält\. Alles, was zum Töten aufgeboten wird, weicht ohne Zweifel zurück, sofern nur der Wille zum Kampf wächst\. Alle Hoffnung auf den Sieg ruht also auf Glauben und Willen\. Denn wenn der Wille dem Glauben folgt, lässt der Glaube den Willen niemals im Stich\. Wer aber die Misshandlung freiwillig auf sich genommen hat, wird die körperliche Qual kaum spüren\. Damit es dir in der Schlachtreihe leichter fällt, unbesorgt voranzuschreiten, musst du dir stets die Taten der Heiligen vor Augen halten\. Denn selbst in den schwersten Schlachten fehlt es dem Kämpfer nicht an Trost, wenn er unter den tapfersten Männern nach Vorbildern sucht\. Seht, der Herr sagt: „Nimm dein Kreuz auf dich und folge mir[^bible-48648201-b991-40f0-96f6-b316c505fdae]\.“ Doch vielleicht eignet sich das nicht für alle, weil ein Körper, der oft verwöhnt wurde, unter Misshandlungen nachgibt\. Wer angesichts der Schwäche seines Körpers verzweifelt, nehme Zuflucht zu den Waffen der Gerechtigkeit[^bible-a828090e-ece2-4369-a6d0-70764f98a680], die dem freiwillig geleisteten Dienst zugerechnet wird\. Wen aber der Wille zum Kampf gerüstet hat, der hält dem Ansturm des heranrückenden Feindes leicht stand\. Und wen die Kraft der Seelen schützt, der erschrickt auch nicht vor dem Schwert des blutbefleckten Liktors\.
+
+## Bibelverweise
+
+[^bible-08af4ab4-1a8e-4a32-a0b6-66b5b1c30b24]: Hebr 13,7
+[^bible-09fb1e77-64c1-4acc-9c86-89a4f54e8e60]: Offb 2,10
+[^bible-48648201-b991-40f0-96f6-b316c505fdae]: Mt 16,24
+[^bible-a828090e-ece2-4369-a6d0-70764f98a680]: 2Kor 6,7
