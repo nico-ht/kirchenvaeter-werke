@@ -1,0 +1,12 @@
+# Verteidigung seiner Flucht – Kapitel 26: Athanasius folgt auf der Flucht den Heiligen, während das Leben seiner Verfolger ihren Lehren entspricht
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/verteidigung-seiner-flucht#kapitel-0b280108-bb1e-4889-50ff-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+
+
+Darauf bedacht, einen solchen Verstoß zu vermeiden, richtete ich mein Handeln nach diesen Beispielen\. Die Gunst, die mir der Herr erwiesen hat, und die Hilfe, die er mir gewährt hat, schätze ich nicht gering, so sehr diese Leute auch in ihrem Wahnsinn gegen uns mit den Zähnen knirschen mögen\. Denn da unser Rückzug so verlief, wie wir es beschrieben haben, kann meines Erachtens niemand, der ein gesundes Urteil hat, auch nur das Geringste daran beanstanden: Der Heiligen Schrift zufolge haben uns die Heiligen dieses Vorbild hinterlassen, damit wir daraus lernen\. Diese Leute aber lassen offenbar keine Gräueltat aus und werden auch nichts unterlassen, was ihre eigene Bosheit und Grausamkeit offenbaren könnte\. Ihr Leben entspricht denn auch ganz ihrem Geist und den Torheiten ihrer Lehren: Keine Sünde, die man ihnen vorwerfen könnte, ist so abscheulich, dass sie sie nicht schamlos begehen\. Leontius zum Beispiel wurde wegen seines vertrauten Umgangs mit einer jungen Frau namens Eustolium getadelt, und man verbot ihm, mit ihr zusammenzuleben\. Da verstümmelte er sich ihretwegen, um ungehindert mit ihr Umgang pflegen zu können\. Den Verdacht räumte er damit jedoch nicht aus; vielmehr wurde ihm gerade deswegen der Rang eines Presbyters aberkannt\. \(Der Häretiker Constantius setzte allerdings mit Gewalt durch, dass man ihn zum Bischof ernannte\.\) Narcissus wurde nicht nur vieler anderer Verfehlungen beschuldigt, sondern auch dreimal von verschiedenen Konzilien seines Ranges enthoben\. Und nun gehört er zu ihnen, dieser überaus niederträchtige Mensch\. Auch Georg wurde wegen seiner Bosheit als Presbyter abgesetzt\. Er hatte sich zwar selbst zum Bischof ernannt, wurde aber auf dem großen Konzil von Sardica ein zweites Mal abgesetzt\. Über all das hinaus war sein ausschweifendes Leben allgemein bekannt, denn selbst seine eigenen Freunde verurteilen ihn dafür, dass er Ziel und Glück des Lebens darin sieht, die schändlichsten Verbrechen zu begehen\.

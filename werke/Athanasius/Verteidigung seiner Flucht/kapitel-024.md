@@ -1,0 +1,16 @@
+# Verteidigung seiner Flucht – Kapitel 24: Beim Überfall des Syrianus bleibt Athanasius in der Kirche, bis die Gemeinde in Sicherheit ist
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/verteidigung-seiner-flucht#kapitel-9cfce999-4452-401c-50fd-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Überfall des Syrianus
+
+Das müsste genügen, um dem Wahn dieser gottlosen Leute ein Ende zu setzen und zu beweisen, dass sie nichts anderes wollen, als aus Streitsucht zu schmähen und zu beleidigen\. Da sie es aber schon einmal gewagt haben, gegen Christus zu kämpfen, und sich nun so eifrig einmischen, sollen sie sich doch bei ihren eigenen Freunden erkundigen und von ihnen erfahren, wie ich mich zurückgezogen habe\. Denn die Arianer hatten sich unter die Soldaten gemischt, um sie gegen mich aufzuhetzen und ihnen, da die Soldaten mich nicht kannten, zu zeigen, wer ich war\. Und obwohl diesen Leuten jedes Mitgefühl fehlt, werden sie gewiss vor lauter Scham verstummen, wenn sie erfahren, wie es zuging\. Es war Nacht, und einige aus dem Volk hielten zur Vorbereitung auf die Kommunion am folgenden Tag eine Nachtwache, als der Heerführer Syrianus, wie ich oben berichtet habe, plötzlich mit mehr als fünftausend bewaffneten Soldaten über uns herfiel\. Sie hatten die Schwerter gezogen und führten Bögen, Speere und Keulen mit sich\. Mit ihnen umstellte er die Kirche und postierte sie dicht am Gebäude, damit niemand die Kirche verlassen und an ihnen vorbeikommen konnte\. Ich hielt es für unvernünftig, das Volk in einem solchen Tumult im Stich zu lassen, statt mich um seinetwillen selbst in Gefahr zu begeben\. Deshalb setzte ich mich auf meinen Thron und bat den Diakon, einen Psalm zu lesen, und das Volk, darauf zu antworten: „Denn seine Barmherzigkeit währt ewig[^bible-65a18537-331e-4b72-8a7c-be77f4e3f586]\.“ Danach sollten sich alle zurückziehen und nach Hause gehen\. Als aber der Heerführer mit Gewalt eingedrungen war und die Soldaten den Altarraum umstellt hatten, um uns festzunehmen, riefen die Geistlichen und die noch anwesenden Laien laut und verlangten, dass auch wir uns zurückziehen sollten\. Ich aber weigerte mich und erklärte, ich würde erst gehen, wenn sie alle fort wären\. Daraufhin stand ich auf, forderte zum Gebet auf und bat sie dann, alle vor mir hinauszugehen\. Ich sagte, es sei besser, dass ich selbst in Gefahr geriete, als dass jemand von ihnen zu Schaden käme\. Als also die meisten hinausgegangen waren und die übrigen ihnen folgten, kamen die Mönche, die bei uns waren, und einige Geistliche auf uns zu und zogen uns fort\. Und so \(die Wahrheit ist meine Zeugin\) kamen wir unter der Führung des Herrn zwischen den Soldaten hindurch, während einige von ihnen um den Altarraum standen und andere um die Kirche herumgingen\. Unter seinem Schutz zogen wir uns unbemerkt zurück und priesen Gott von ganzem Herzen dafür, dass wir das Volk nicht preisgegeben, sondern es zuerst fortgeschickt hatten und uns dann selbst retten und den Händen derer entkommen konnten, die nach uns suchten\.
+
+## Bibelverweise
+
+[^bible-65a18537-331e-4b72-8a7c-be77f4e3f586]: Ps 135,1

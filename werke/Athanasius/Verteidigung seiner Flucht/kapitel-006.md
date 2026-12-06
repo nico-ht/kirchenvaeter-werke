@@ -1,0 +1,12 @@
+# Verteidigung seiner Flucht – Kapitel 6: Georg verschärft die Verfolgung in Alexandria und lässt Christen wegen ihrer verweigerten Gemeinschaft angreifen
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/verteidigung-seiner-flucht#kapitel-6036fe2b-a20d-44bc-50eb-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Georgs Übergriffe auf die Alexandriner
+
+Danach wandten sie sich erneut gegen Alexandria und versuchten abermals, uns zu töten\. Diesmal gingen sie noch schlimmer vor als zuvor\. Denn plötzlich war die Kirche von Soldaten umstellt, und Kriegslärm trat an die Stelle der Gebete\. Dann kam noch während der Fastenzeit Georg von Kappadokien, den sie geschickt hatten, und richtete mit den Untaten, zu denen sie ihn angeleitet hatten, noch mehr Unheil an\. Denn nach der Osterwoche wurden Jungfrauen ins Gefängnis geworfen, Bischöfe von Soldaten in Ketten abgeführt und die Häuser von Waisen und Witwen geplündert\. Man nahm ihnen die Brotlaibe weg\. Häuser wurden überfallen, Christen nachts hinausgetrieben und ihre Wohnungen versiegelt\. Die Brüder von Geistlichen gerieten wegen ihrer Brüder in Lebensgefahr\. Diese Übergriffe waren schon schrecklich genug, doch es folgten noch schrecklichere\. Denn in der Woche nach dem heiligen Pfingstfest zog das Volk nach dem Fasten zum Friedhof hinaus, um zu beten, weil alle sich weigerten, mit Georg Gemeinschaft zu halten\. Als dieser verkommene Mensch davon erfuhr, hetzte er den Befehlshaber Sebastian, einen Manichäer, gegen sie auf\. Obwohl es der Tag des Herrn war, rückte Sebastian sogleich mit einer großen Schar bewaffneter Soldaten zum Angriff auf das Volk vor, mit gezückten Schwertern, Bögen und Speeren\. Er traf nur noch wenige beim Gebet an \(die meisten waren wegen der späten Stunde schon gegangen\) und verübte Übergriffe, wie sie sich für einen Schüler dieser Männer geziemten\. Er steckte einen Holzstoß in Brand, stellte einige Jungfrauen in die Nähe des Feuers und versuchte, sie zu der Aussage zu zwingen, sie seien arianischen Glaubens\. Als er aber sah, dass sie die Oberhand gewannen und sich vom Feuer nicht beeindrucken ließen, zog er sie auf der Stelle nackt aus und schlug sie so heftig ins Gesicht, dass sie eine Zeit lang kaum wiederzuerkennen waren\.
