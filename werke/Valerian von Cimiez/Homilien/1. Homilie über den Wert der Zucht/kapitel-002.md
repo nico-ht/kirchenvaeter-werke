@@ -1,0 +1,15 @@
+# 1\. Homilie über den Wert der Zucht – Kapitel 2: Zucht zügelt die Laster durch die Furcht vor Strafe und Gottes Gericht
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/1-homilie-ueber-den-wert-der-zucht#kapitel-ddc4ede2-cb34-4e1e-4f87-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das haben wir vorgebracht, damit ihr lernt, den Weisungen des Evangeliums zu gehorchen und die himmlischen Gebote zu befolgen\. Was aber der vernunftbegabten, nach Gottes Bild geschaffenen[^bible-d4e7c110-7e2e-44a6-a5c6-ebbede9ddb15] Seele zuträglich ist, kann der Mensch leicht erkennen, wenn er sieht, dass selbst die Elemente den durch Gottes Willen geheiligten Ordnungen der Zucht gehorchen\. Hört, was der Prophet sagt: „Dient dem Herrn in Furcht und jubelt ihm mit Zittern zu\. Nehmt die Zucht an, damit der Herr nicht etwa zornig wird und ihr vom rechten Weg ins Verderben geratet\.[^bible-c1c7ffcd-3d90-42ca-959d-e25e792310dd]“ Die Furcht tut in allen Fällen gut daran, der Zucht zu gehorchen\. Gerade weil sie sich vor drohendem Unheil oder vor dem Zorn der Richter zu hüten weiß, vermag sie das Heil zu bewahren\. Was ließe also ein Ehebrecher unbefleckt? Was wäre vor einem Dieb sicher? Was stünde einem Räuber nicht offen? Wer würde nicht vor den Höhlen an der Küste und den verborgenen Winkeln der Wälder zurückschrecken? Was würde die Anmaßung nicht in Besitz nehmen, wenn die Zucht nicht durch die Furcht vor Strafe die Raserei der Menschen zügelte? Und wäre für das Leben keine Ordnung festgesetzt, würde die Natur gewiss nie aufhören zu sündigen\. Es gibt nichts, wozu die Gefräßigkeit nicht raten würde, wenn die Zucht ihr recht gäbe\. Es gibt nichts, was die Ausschweifung nicht zugrunde richten würde, wenn die Zucht dich verließe, weil du die Laster liebst\. Es gibt nichts, was das Herz in seinem Verlangen, zu haben und zu besitzen, nicht an sich bringen würde, wenn die Zucht das Laster der Habgier nicht verurteilte\. Die Furcht vor der Zucht hält alle Laster am Boden\. So gibt es nichts mehr, wofür sich der Glaube je schämen müsste, wenn der Mensch auf Gottes kommendes Gericht blickt und sich vor Augen hält, dass er Rechenschaft ablegen muss\. Auch für die Flamme, die Verbrechen ahndet, bleibt kein Raum zum Wüten, wenn du im Blick auf die Zucht entweder deine Gedanken auf das Ehrenhafte richtest oder dem Schändlichen Einhalt gebietest\. Viele nennen es Grausamkeit, wenn aus Liebe zur Zucht das begangene Verbrechen durch die Bestrafung des Räubers geahndet wird\. Dabei richtet sich der Urteilsspruch des Richters doch nach gerechten Gesetzen und reicht nicht nur den Menschen von heute die Hand, sondern auch denen, die nach ihnen kommen\.
+
+## Bibelverweise
+
+[^bible-c1c7ffcd-3d90-42ca-959d-e25e792310dd]: Ps 2,11–Ps 2,12
+[^bible-d4e7c110-7e2e-44a6-a5c6-ebbede9ddb15]: Gen 1,27
