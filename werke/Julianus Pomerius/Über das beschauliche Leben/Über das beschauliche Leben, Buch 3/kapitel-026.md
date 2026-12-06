@@ -1,0 +1,10 @@
+# Über das beschauliche Leben, Buch 3 – Kapitel 26: Zur Gerechtigkeit gehört die rechte Ordnung im Menschen: Nur wo die Seele Gott gehorcht, gehorcht ihr der Leib
+
+Autor: Julianus Pomerius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/julianus-pomerius/ueber-das-beschauliche-leben-buch-3#kapitel-81ccf5c0-4ee7-46cf-4f78-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn wir also in diesem Leben die Gerechtigkeit zu verwirklichen suchen, deren eigentliche Aufgabe es ist, jedem das Seine zu geben, dann wollen wir uns selbst Gott zurückgeben, der uns geschaffen hat, und nicht zulassen, dass über uns herrscht, was uns von Natur aus untergeordnet ist\. Die Vernunft soll über die Laster herrschen, der Körper soll der Seele unterstehen und die Seele Gott\. Dann ist der Mensch ganz und gar vollkommen\. So geben auch wir, die wir an der Gerechtigkeit Anteil gewonnen haben, jedem das Seine, wenn wir das Niedere dem Besseren und die Genüsse des Fleisches den Tugenden unterordnen\. Wie wir im Denken das Lebendige über das Leblose stellen, das Empfindungsfähige über das Lebendige, das Vernunftbegabte über das Empfindungsfähige und das Unsterbliche über das Sterbliche, so sollen wir, um recht zu leben, das Nützliche dem Lustvollen vorziehen, das Ehrenhafte dem Nützlichen, das Heilige dem Ehrenhaften und alles Vollkommene dem Heiligen\. Doch der Körper kann dem Geist ebenso wenig gehorchen wie das Begehren der Vernunft, wenn nicht Gott, der den Geist selbst und den Körper geschaffen hat, an unseren Gedanken Gefallen findet, in uns ruht und wie ein wahrer Bauer auf seinem Acker, unserem Herzen, sein Werk voranbringt, um selbst alles, was der Glaube dort pflanzt und die Hingabe begießt, zur vollen Reife heranwachsen zu lassen\. So macht er uns, die wir uns ihm freiwillig unterwerfen, die bösen Begierden untertan, damit an unseren Taten selbst sichtbar wird, wer in uns wohnt und wessen Wille in uns geschieht\.
