@@ -1,0 +1,10 @@
+# 6\. Homilie über unnütze Worte – Kapitel 1: Wie Habgier und Trunkenheit weitere Laster hervorbringen und einander Vorschub leisten
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/6-homilie-ueber-unnuetze-worte#kapitel-5c792e4e-e895-4257-4fa0-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sooft wir, meine Lieben, mit dem Eifer, den die uns anvertraute Aufgabe verlangt, über die rechte Lebensführung sprachen, ließen wir im Bemühen, den schwerwiegenderen Dingen nachzugehen, manches außer Acht\. Manchen mögen diese Dinge geringfügig erscheinen; geht man ihnen aber genauer nach, zeigt sich, dass sie mit vielen Vergehen verknüpft sind\. Jetzt gilt es, ihnen die Hand zu reichen und uns sorgfältig um Heilung zu bemühen, damit jedes dieser Übel erkennt, welche Verfehlungen aus seiner eigenen Schwäche erwachsen\. Geht also, wenn ihr mögt, der Reihe nach durch, was der Strafe dient oder der Freude schmeichelt\. Dann werdet ihr sehen: Nicht nur in wilden Drachen herrscht verderbliches Gift, auch in den winzigen Leibern der Bienen liegt Gift verborgen\. Oft haben wir gesagt, meine Lieben, dass Trunkenheit und Habgier zu den Quellen der Laster gehören\. Aus ihnen entspringen reißende Ströme von Sünden, die den größten Teil der Menschheit mit sich in die Tiefe ziehen\. Denn auf der einen Seite nährt die Trunkenheit den Strudel der Völlerei, auf der anderen entfacht die Habgier die Raserei, in der man schamlos an sich reißt, was anderen gehört\. Die Habgier ist nämlich die Mutter des Hochmuts, die Trunkenheit die Mutter der Ausschweifung\. Die eine hat die Falschheit zur Gefährtin, die andere die Schändlichkeit\. Sie sind darauf aus, Morde zu begehen, Ehebrüche einzufädeln und die Grundfesten von Freundschaften zu zerstören\. Dabei geht es zu wie bei einem schmutzigen Handel: Die Habgier steuert den Lohn für die heimliche Liebe bei, die Trunkenheit bietet die Gelegenheit dazu\.

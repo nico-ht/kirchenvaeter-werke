@@ -1,0 +1,10 @@
+# 6\. Homilie über unnütze Worte – Kapitel 4: Was als harmloser Scherz daherkommt, kann den anderen beschämen und Streit entfachen
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/6-homilie-ueber-unnuetze-worte#kapitel-ae0cc5fd-3c93-4856-4fa5-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aber vielleicht sagst du, das alles wiege nicht viel und sei leicht zu tragen\. Das stimmt\. Denn mit solchen Worten ist es, als würdest du einem anderen leichte Federn ins Haar stecken oder als würdest du seinen ganzen Schopf, der in der Pracht der ersten Jugend glänzt, mit flüssiger Asche besprenkeln oder mit etwas weißem Staub bestreuen\. Damit beschwerst du den Kopf zwar nicht, entstellst ihn aber\. Ähnlich ist es, wenn du jemandem zum Spaß die Haare abschneidest: Das tut ihm zwar nicht weh, entstellt ihn aber sehr\. Achtet also darauf, meine Lieben, dass keiner den anderen mit Gerede wie auf der Bühne verletzt und mit Theaterworten seinen Bruder beschämt, indem er dessen Ansehen antastet\. Allzu viel Witz auf der Zunge bringt ja leicht die Gemüter in Wallung, und eine Rede, die sich mit Heiterkeit gürtet, zieht leicht eine Beschimpfung als Antwort nach sich\. So speit selbst ein kleiner Funke Flammen und entfacht, aus dem Nichts entstanden, oft große Brände\. Unnützes Gerede wird von seinem Urheber genährt, der selbst recht müßig ist\. Da wir nun von Theaterworten gesprochen haben, sollte ich um der Unterweisung willen vielleicht auch das nicht verschweigen, was mit unnützen Worten neugierige Ohren einfängt und das Verborgene tief in der Brust erschüttert, während es mit wohlklingenden Hieben schmeichelt\. Das sind jene Verfehlungen, von denen wir vorhin sagten, dass sie mit einer Art Honigsüße zubereitet werden\. Das ist jenes Tun, bei dem man, wie wir sagten, mit beigemischter Süße bittere Wundschmerzen bereitet\.
