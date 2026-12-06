@@ -1,0 +1,25 @@
+# Apologie gegen Hieronymus, Buch 1 – Kapitel 34: Hieronymus’ Gegendeutung: Das „zuvor“ meint freiwillige Hoffnung vor Christi Wiederkunft
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-1#kapitel-d61328f6-5044-4f15-ffaa-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aber schonen wir ihn jetzt\. Der Gelehrsamkeit gebührt Achtung, und wie er selbst sagt, darf man es bei einem großen Werk nicht als Fehler anrechnen, wenn einer einschläft\. Er selbst freilich schont niemanden und schlägt, wen er will, weniger mit Gründen für das, was er sagt, als mit der ‚Peitsche seiner Zunge[^bible-c7201291-ce05-41a0-8818-d2226613af27]‘\. Und wenn ihm einer nicht genug schmeichelt, wird der gleich in hundert Büchern, die er schreibt und in alle Richtungen verschickt, zum Häretiker erklärt\. Folgen wir dennoch nicht seinem Beispiel, sondern dem des Patriarchen David[^bible-828bce9f-3c96-4996-b76c-38942b35edaa], der seinen Feind Saul in der Höhle in seiner Gewalt hatte und ihm die Kehle hätte durchschneiden können, es aber nicht wollte, sondern ihn verschonte[^bible-59de9d8e-830c-4ea6-a0ac-67a534815698]\. Dass auch wir ihn schon mehr als einmal verschont haben, nicht nur mit Worten, sondern auch in der Tat, weiß er in seinem Herzen und Gewissen, auch wenn er es nicht zugeben will\. Verzeihen wir also dem, der nicht zu verzeihen weiß und über die Worte eines anderen urteilt, ohne jede menschliche Rücksicht\. Führen wir ihn fürs Erste aus dieser Höhle, bis er in jene fällt, aus der er nicht mehr herauskann, selbst wenn wir alle es wollten und uns darum bemühten\.
+
+Er soll also erklären, wie das möglich ist: Weiter oben, wo derjenige, der zeigen wollte, dass Gott gerecht ist, diese Lehre bekräftigte, sprach er von einem anderen\. War damit wirklich ein anderer gemeint, und zwar einer von der Art, wie er ihn jetzt verurteilt sehen will? Wie kann er dann hier, wo er das Gegenteil vertritt und das oben Gesagte nicht gelten lässt, mit dem anderen sich selbst gemeint haben? Vielleicht weiß er ja selbst, dass er beim Schreiben so dachte, auch wenn er das nicht klar zu Papier bringen konnte\. Sehen wir ihm das also nach und nehmen wir an, dass er hier selbst der andere ist, der die Lehre nicht gelten lässt, dass die Seelen schon existierten und bereits auf Christus hofften[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb], ehe wir im Leib lebten\. Nehmen wir uns denselben Abschnitt noch einmal vor und verfolgen wir genauer, worauf er nun wieder hinauswill\.
+
+Er sagt also: ‚Ein anderer dagegen kann die Lehre nicht hinnehmen, dass wir schon existierten und „bereits auf Christus hofften[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb]“, ehe wir in diesem Leib lebten\. Er deutet die Stelle stattdessen so: Bei der Ankunft des Herrn und Retters, wenn sich in seinem Namen jedes Knie beugen wird, im Himmel, auf der Erde und in der Unterwelt, und jede Zunge bekennen wird, dass der Herr Jesus Christus in der Herrlichkeit Gottes des Vaters ist[^bible-2dcfb26c-876c-43b4-8223-5eec66900fad], wenn ihm alles unterworfen sein wird[^bible-86c81fda-57f1-42ef-a4fe-2ad57add219f], werden sich die einen freiwillig unterwerfen, die anderen aus Zwang\. Diejenigen, die schon auf ihn gehofft haben[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb], bevor er in seiner Majestät erscheint, werden zum Lob seiner Herrlichkeit da sein[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb], und man wird sie die nennen, die schon zuvor gehofft haben[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb]\. Wer sich dagegen zu jener Zeit, in der weder der Teufel noch seine Engel[^bible-8553925a-f197-4a33-a259-e1d1d5a09b8a] leugnen können, dass er herrscht, als einer erweist, der aus Zwang glaubt, der hofft zwar, aber nicht zum Lob seiner Herrlichkeit[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb]\. Das sehen wir schon jetzt zum Teil Wirklichkeit werden, denn wer Gott freiwillig folgt, erhält einen anderen Lohn als der, der ihm aus Zwang folgt\. Doch ob unter einem Vorwand oder in Wahrheit, wenn nur Christus verkündet wird[^bible-a625e750-c975-4c9e-a8fe-258d1f9adff5]\! Nur müssen beide, der Hoffende und der, der schon zuvor gehofft hat[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb], wissen, dass sie je nach Art ihrer Hoffnung unterschiedlichen Lohn empfangen werden\.‘
+
+## Bibelverweise
+
+[^bible-2dcfb26c-876c-43b4-8223-5eec66900fad]: Phil 2,10–Phil 2,11
+[^bible-59de9d8e-830c-4ea6-a0ac-67a534815698]: 1Sam 24,4–1Sam 24,8
+[^bible-6ec9001d-01bb-4eb4-bb91-f058dfab63cb]: Eph 1,12
+[^bible-828bce9f-3c96-4996-b76c-38942b35edaa]: Apg 2,29
+[^bible-8553925a-f197-4a33-a259-e1d1d5a09b8a]: Mt 25,41
+[^bible-86c81fda-57f1-42ef-a4fe-2ad57add219f]: 1Kor 15,28
+[^bible-a625e750-c975-4c9e-a8fe-258d1f9adff5]: Phil 1,18
+[^bible-c7201291-ce05-41a0-8818-d2226613af27]: Hi 5,21

@@ -1,0 +1,10 @@
+# Apologie gegen Hieronymus, Buch 1 – Kapitel 5: Aquileia bekennt die Auferstehung „dieses Fleisches“, doch die Verleumder verlangen, jedes Glied zu nennen
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-1#kapitel-b097784f-f1bf-4875-ff8d-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch um die Sache noch glaubhafter zu machen, füge ich noch etwas hinzu und lege, von den Verleumdern dazu genötigt, ein einzigartiges und herausragendes Geheimnis unserer Kirche offen\. Denn alle Kirchen überliefern das Geheimnis des Glaubensbekenntnisses so, dass sie nach der „Vergebung der Sünden“ die „Auferstehung des Fleisches“ hinzufügen\. Weil aber Gottes Geist die künftigen Verleumdungen gegen uns voraussah, fügt die heilige Kirche von Aquileia dort, wo sie die Auferstehung des Fleisches überliefert, die Silbe eines einzigen Pronomens hinzu\. Wo die anderen „Auferstehung des Fleisches“ sagen, sagen wir „Auferstehung dieses Fleisches“\. Indem wir am Ende des Glaubensbekenntnisses, wie es Brauch ist, die Stirn mit dem Siegelzeichen berühren und mit dem Mund die Auferstehung dieses Fleisches bekennen, eben des Fleisches, das wir berührt haben, wollen wir der giftigen Zunge jeden Weg versperren, uns zu verleumden\. Gibt es ein vollständigeres Bekenntnis als dieses? Gibt es eine vollkommenere Darlegung als diese? Doch diese überaus umsichtige Vorkehrung des Heiligen Geistes hat uns, wie ich sehe, nichts genützt\. Böse Zungen finden noch immer Gelegenheit zur Verleumdung\. „Wenn du nicht jedes einzelne Glied beim Namen nennst“, sagt er, „wenn du nicht den Kopf samt seinen Haaren, die Hände, die Füße, den Bauch und das, was unter dem Bauch liegt, ganz genau bezeichnest, hast du die Auferstehung des Fleisches geleugnet\.“

@@ -1,0 +1,26 @@
+# Apologie gegen Hieronymus, Buch 1 – Kapitel 27: Rufinus liest Hieronymus’ „ein anderer“ als Zustimmung zur Erwählung nach Verdiensten der Seelen vor ihrem Sturz
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-1#kapitel-9c48abc8-f6da-4ff8-ffa3-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Bis hierher hat er eine Deutung vorgelegt, aber nicht gesagt, wem sie zuzuschreiben ist\. Er hat lediglich durch das, was folgt, das Vorangegangene verworfen\. Denn im Folgenden sagt er: „Ein anderer dagegen sucht zu zeigen, dass Gott gerecht ist\.“ Damit macht er deutlich, dass die erste Deutung Gottes Gerechtigkeit nicht erweist\. Das ist gewiss gottlos\. Durch den aber, den er den anderen nennt, legt er folgendes Zeugnis ab: Dieser sucht mit seiner Behauptung zu zeigen, dass Gott gerecht ist\. Zweifellos will er dessen Behauptung vor aller Welt als unbestreitbar und katholisch erweisen\.
+
+Sehen wir aber, was dieser andere sagt, der verkündet, dass Gott gerecht ist\. „Ein anderer dagegen“, sagt er, „sucht zu zeigen, dass Gott gerecht ist, weil er jeden Einzelnen nicht nach einem Vorentscheid aufgrund seines Wissens, sondern nach dem Verdienst der Erwählten erwählt\. Dieser andere sagt, vor den sichtbaren Geschöpfen, dem Himmel, der Erde, den Meeren und allem, was darin ist, habe es andere, unsichtbare Geschöpfe gegeben, darunter auch Seelen\. Aus gewissen Gründen, die Gott allein kennt, seien sie hinabgestürzt worden, in dieses Tal der Tränen[^bible-36d70835-c3c5-4fa6-b911-9b292077d95a], an diesen Ort unserer Bedrängnis, an dem wir in der Fremde leben\. Hier betete der Heilige darum, an seinen früheren Wohnsitz zurückkehren zu dürfen, und sagte: ‚Weh mir, denn mein Aufenthalt in der Fremde zieht sich hin\! Ich habe bei den Bewohnern Kedars gewohnt\. Lange weilte meine Seele in der Fremde\.[^bible-1c83e89f-15fc-4d36-8255-47725dd2f4a4]‘ Und an anderer Stelle: ‚Ich elender Mensch, wer wird mich vom Leib dieses Todes befreien?[^bible-d554ea5a-5cfd-4822-88d8-5a5af829d83a]‘ Und anderswo: ‚Es ist besser, zurückzukehren und bei Christus zu sein\.[^bible-095fc835-648b-4479-91a3-678cc4dfd42d]‘ Und an anderer Stelle: ‚Bevor ich gedemütigt wurde, habe ich gesündigt\.[^bible-e29d29a7-1030-4338-a36e-c8741cab36fc]‘ Und Ähnliches mehr\.“
+
+„Bevor also die Seelen, sagen sie, in die Welt hinabgestürzt wurden …“ Du sagst „sagen sie“, Meister, aber du sagst nicht, wer die Leute sind, die da sagen, die Seelen hätten schon existiert, bevor sie in die Welt hinabgestürzt wurden\. „Hatte ich also nicht recht“, erwidert er, „als ich sagte, dass du ein Maulwurf bist und nicht siehst? Ich habe doch schon weiter oben gesagt, dass diejenigen das sagen, die behaupten, Gott sei gerecht\. Hättest du Verstand, würdest du gewiss begreifen, dass ich selbst damit gemeint bin\. Denn so gottlos bin ich nicht, dass ich mich als einen anderen hinstelle und mich von denen abgrenze, die verteidigen, dass Gott gerecht ist\. Das tun ja alle, die bei gesundem Verstand sind\.“
+
+Sag also, sag, Meister: Was sagen die, die du bist? „Bevor also die Seelen, sagen sie, in die Welt hinabgestürzt wurden und die Welt aus den Seelen entstand, wobei sie selbst samt ihren Bewohnerinnen in die tiefste Tiefe gestürzt wurde, erwählte Gott Paulus und seinesgleichen, die vor ihm heilig und makellos waren[^bible-25d4ce34-c2e9-4b20-8153-4aabb90f72a8]\. Niemand aber wird erwählt, wenn nicht mehrere zur Wahl stehen\. Wo einige geringer sind, da findet eine Erwählung statt\. Wie nun in der babylonischen Gefangenschaft, als Nebukadnezar das Volk nach Chaldäa verschleppte, die Propheten gesandt wurden, Hesekiel, Daniel und die drei jungen Männer sowie Haggai und Sacharja, nicht weil sie selbst die Gefangenschaft verdient hätten, sondern damit sie den Gefangenen zum Trost da wären, so seien auch bei jenem Sturz der Welt diejenigen ausgesandt worden, die Gott erwählt hatte, bevor die Welt entstand[^bible-25d4ce34-c2e9-4b20-8153-4aabb90f72a8]\. Sie sollten die sündigen Seelen unterweisen und belehren, damit diese durch ihre Predigt dorthin zurückkehrten, von wo sie herabgestürzt waren\. Das sei es, was Mose im neunundachtzigsten Psalm sagt: ‚Herr, du bist uns von Geschlecht zu Geschlecht zur Zuflucht geworden, bevor die Berge fest gegründet wurden und die Erde und der Erdkreis entstanden\.[^bible-04647c7f-cf56-4325-bfb1-c9d053e8f4fb]‘ Das heißt: Noch bevor die Welt entstand und die ganze Schöpfung ihren Anfang nahm, war Gott seinen Heiligen eine Zuflucht\.“[^bible-04647c7f-cf56-4325-bfb1-c9d053e8f4fb]
+
+## Bibelverweise
+
+[^bible-04647c7f-cf56-4325-bfb1-c9d053e8f4fb]: Ps 90,1–Ps 90,2
+[^bible-095fc835-648b-4479-91a3-678cc4dfd42d]: Phil 1,23
+[^bible-1c83e89f-15fc-4d36-8255-47725dd2f4a4]: Ps 120,5–Ps 120,6
+[^bible-25d4ce34-c2e9-4b20-8153-4aabb90f72a8]: Eph 1,4
+[^bible-36d70835-c3c5-4fa6-b911-9b292077d95a]: Ps 84,7
+[^bible-d554ea5a-5cfd-4822-88d8-5a5af829d83a]: Röm 7,24
+[^bible-e29d29a7-1030-4338-a36e-c8741cab36fc]: Ps 119,67

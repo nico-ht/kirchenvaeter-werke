@@ -1,0 +1,10 @@
+# Apologie gegen Hieronymus, Buch 1 – Kapitel 12: Wie Rufinus laut seinen Vorreden Origenes nach dessen eigener katholischer Glaubensregel übersetzt
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-1#kapitel-49f7c02d-bd8e-4f29-ff94-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+In den kurzen Vorreden zu beiden Werken aber, vor allem in der Vorrede zu der kleinen Schrift des Pamphilus, die ich zuerst übersetzt hatte, legte ich zuallererst meinen Glauben dar\. Ich erklärte ausdrücklich, dass ich für meinen Teil so glaube, wie es dem katholischen Glauben entspricht\. Wenn ich aber etwas läse oder übersetzte, so täte ich das, ohne von den Grundsätzen meines Glaubens abzuweichen\. In den Büchern Über die Prinzipien wies ich außerdem auf Folgendes hin: Darin fanden sich Aussagen über den Glauben, die ganz im Einklang mit der katholischen Lehre standen, wie die Kirche sie verkündet, daneben aber auch Aussagen, die ihnen widersprachen, obwohl es um ein und dieselbe Sache ging\. Deshalb schien es mir richtig, diese Aussagen stets nach der Regel wiederzugeben, die der Verfasser selbst bei der Darlegung der katholischen Auffassung formuliert hatte\. Was sich als Widerspruch zu seinen eigenen Aussagen erwies, wollte ich entweder als Einschub von fremder Hand verwerfen \(von solchen Einschüben zeugt ja die Klage in seinem Brief\) oder doch übergehen, da es nichts zur Erbauung im Glauben beitrug\. Es scheint mir aber nicht überflüssig, auch die betreffenden Stellen aus meinen kurzen Vorreden selbst einzufügen, damit nichts von dem, was wir sagen, ohne Zeugnis bleibt\. Damit es beim Lesen der Stellen, die wir jetzt von anderswo in diese Schrift einfügen, nicht zu Verwechslungen kommt, stehen neben den Abschnitten, die von mir stammen, einfache Zeichen, neben denen meines Anklägers doppelte\.

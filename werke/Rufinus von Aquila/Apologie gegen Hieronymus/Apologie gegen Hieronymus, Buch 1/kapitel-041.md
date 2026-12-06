@@ -1,0 +1,41 @@
+# Apologie gegen Hieronymus, Buch 1 – Kapitel 41: Hieronymus verurteilt, was er selbst aus Paulus herausliest: Menschen und Engel werden wieder eine Herde
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-1#kapitel-6e775e62-b04a-4103-ffb1-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Siehst du, welch großen Unterschied er zwischen der Natur der Seelen und der Natur der Engel macht? So groß, sagt er, wie ‚zwischen dem einen Schaf und den übrigen Schafen[^bible-1128e9b5-cc64-4fb3-ba28-18de0dcfa9d1]‘ und ‚zwischen der einen Drachme und den übrigen Drachmen[^bible-a3c62256-d0c8-420a-a444-ad50cf8622d2]‘\. Doch wenig später fügt er noch hinzu: ‚Das Wort Damit er die beiden in sich selbst zu einem neuen Menschen schaffe[^bible-c4006b43-d807-4a15-99a6-819f45c60997] scheint zwar eher zu der vorigen Auslegung zu passen, die sich auf die Juden und die Heiden bezieht\. Der Leser wird es aber so mit seiner eigenen Deutung in Einklang bringen: Er wird sagen, dass der Mensch, der nach Gottes Bild und Gleichnis geschaffen wurde[^bible-b199548f-436b-451e-803d-4888783c9290], nach der Versöhnung dieselbe Gestalt zurückerhält, die die Engel jetzt haben und die er selbst verloren hat\. Als neuen Menschen[^bible-c4006b43-d807-4a15-99a6-819f45c60997] aber bezeichnet er den, der täglich erneuert wird[^bible-08739d2d-604b-407a-878e-7225ec7d5aa8] und in einer neuen Welt wohnen wird\.‘ Wie sich die übrigen Schafe von dem einen Schaf[^bible-1128e9b5-cc64-4fb3-ba28-18de0dcfa9d1] und die eine Drachme von den übrigen Drachmen[^bible-a3c62256-d0c8-420a-a444-ad50cf8622d2] unterscheiden, so, sagt er, seien auch die Seelen mit den Engeln zusammen\. Und er sagt, dass der Mensch einst dieselbe Gestalt hatte, die die Engel jetzt haben, dass er sie verloren hat und sie in Zukunft wieder haben wird\.
+
+Wenn sich der Mensch weder seiner Natur noch seiner Art noch seiner Gestalt nach von den Engeln unterscheidet, wie kann dann ein gelehrter Mann seine eigenen Ansichten unter fremdem Namen verurteilen, ohne sich im Geringsten zu schämen – zumal du doch darauf bestehst, dass man dies nicht nach der gängigen Auslegung, sondern im Sinne des Apostels sagen muss? Sehen wir aber, was an derselben Stelle noch hinzukommt\. Wenig später sagt er: ‚Und die Wiederherstellung des „neuen Menschen[^bible-c4006b43-d807-4a15-99a6-819f45c60997]“ wird erst dann ganz und gar vollendet sein, wenn das Himmlische und das Irdische vereint sind[^bible-5eb0b5fa-4f10-46e4-b7d8-09450ae9bda6] und wir in einem Geist[^bible-66d021c2-8161-45e2-8c5b-4886ab229679], eines Sinnes und eines Urteils[^bible-02157de4-bf2b-49ad-9abb-43de271fdfdc], zum Vater gekommen sind[^bible-66d021c2-8161-45e2-8c5b-4886ab229679]\.
+
+Auch in einem anderen Brief \(sofern man ihn überhaupt anerkennt\) deutet Paulus für alle verständigen Leser etwas in dieser Art an\. Dort sagt er: ‚Sie alle empfingen ein Zeugnis für ihren Glauben, erhielten aber nicht das Verheißene, weil Gott für uns etwas Besseres vorgesehen hatte, damit sie nicht ohne uns vollendet würden[^bible-4e656435-fe55-40d8-9468-42c60f3a3e99]‘\. Darum seufzt die ganze Schöpfung mit uns[^bible-bbb58a8d-aad0-401a-9449-434eb1c6e701], die wir in diesem Zelt seufzen[^bible-6d355027-2edd-4d3d-87e1-4bf5f40e16f8]\. Sie leidet mit uns[^bible-bbb58a8d-aad0-401a-9449-434eb1c6e701], die wir aus Furcht vor Gott im Mutterleib empfangen haben und in Wehen liegen[^bible-cce1f07c-229a-45ed-b661-a11e68fe8efe] und die Offenbarung der Söhne Gottes erwarten[^bible-257da7dd-a56c-479f-bd7b-20dbf92bbd6f], damit sie von der Nichtigkeit der Knechtschaft befreit wird, der sie jetzt unterworfen ist[^bible-a37774b7-d5f1-4400-93a5-a3a1e58cbaeb], und es einen Hirten und eine Herde gibt[^bible-c1c77e20-26e6-438f-b8bc-183de24c17c0] und sich das Gebet erfüllt, in dem der Herr sagt: ‚Dein Wille geschehe wie im Himmel, so auch auf Erden[^bible-4e99d0d6-15d5-4285-8fc6-90d3afceea22]‘\.‘ ‚Das Himmlische und das Irdische[^bible-5eb0b5fa-4f10-46e4-b7d8-09450ae9bda6]‘, also die Engel und die Menschen, sollen, wie du sagst, künftig so wiederhergestellt werden, wie sie einst dieselbe Gestalt trugen und einen gemeinsamen Schafpferch hatten[^bible-c1c77e20-26e6-438f-b8bc-183de24c17c0]\.
+
+Denn Christus ist gekommen, um aus beiden eine einzige Herde zu machen[^bible-14c154fe-ad8a-4212-ab3d-e180548b524f]\. Und du sagst, die Menschen würden entweder das sein, was die Engel jetzt sind, oder das, was die Menschen selbst, also die Seelen, einst waren\. Wie konntest du dich da, frage ich dich, so freundschaftlich, nein, längst nicht mehr freundschaftlich, sondern wie ein Possenreißer über die Weiber lustig machen, die sich auf Bauch und Schenkel klopften und bestritten, dass sie nach der Auferstehung wieder in einem gebrechlichen Leib sein würden? Sie würden vielmehr den Engeln gleichen[^bible-d91c2110-dbb5-4d7e-9d26-35f4b6258b96] oder genau dasselbe sein wie die Engel\. Und mit solchem Spott wirfst du den Frauen vor, sie sagten, was man aus jenen deinen erlesenen Kommentaren schwarz auf weiß anführt\. Kommt dir das nicht vor wie bei einem, der einen anderen des Diebstahls bezichtigt und dabei genau das Diebesgut, um dessentwillen er ihn anklagt, in den Falten seines eigenen Gewands versteckt? Er hält eine lange Rede, zieht mit großem Pathos gegen den Dieb her, ruft Zeugen auf und leistet obendrein einen Eid\. Und nach all dem zieht man ihm genau das Diebesgut aus dem Gewand, dessentwegen er den anderen schon überführt zu haben glaubte\.
+
+Dann wirfst du anderen vor, dass sie auf Fragen nach solchen Dingen weder bereitwillig noch sofort antworten, sondern zögern und sich eher mit einem Wink als mit Worten äußern\. Dabei sagst du selbst vom Apostel, er deute in seinem Brief für verständige Leser etwas in dieser Art an\. Wenn Paulus es nicht offen ausspricht, sondern nur andeutet, und das nicht für jedermann, sondern für verständige Leser, warum verspottest du uns Arme, o unser Büßer, wenn wir sagen, wir wüssten nicht oder seien im Zweifel darüber, was der Apostel nicht offen ausgesprochen hat, wir verstünden es nicht unmittelbar, sondern erfassten es eher zwischen den Zeilen und deuteten es deshalb auch eher an, als es offen auszusprechen? Nun, wenn dir offenbart worden ist, was kein Auge gesehen und kein Ohr gehört hat und was keinem Menschen ins Herz gestiegen ist[^bible-9ccc7373-cf7b-4018-aa42-7aaac1f5ee24], wenn für dich das Vollkommene gekommen und das Stückwerk aufgehoben ist[^bible-a7751018-fa7b-4eb4-9efd-e2aeb51a2438], dann ruf es laut aus und verkünde es\! Sprich du offen aus, was der Apostel, wie du sagst, nur angedeutet hat\. Du verurteilst ja jetzt nicht nur das, was er nach deiner eigenen Darstellung angedeutet, sondern sogar das, was er bekräftigt hat\. Denn all das, was du jetzt mit dem Bann belegt wissen willst, hattest du bei der Auslegung der Worte des Apostels selbst vertreten und so gelehrt, als sei es in seine Gedanken eingewoben\.
+
+## Bibelverweise
+
+[^bible-02157de4-bf2b-49ad-9abb-43de271fdfdc]: 1Kor 1,10
+[^bible-08739d2d-604b-407a-878e-7225ec7d5aa8]: 2Kor 4,16
+[^bible-1128e9b5-cc64-4fb3-ba28-18de0dcfa9d1]: Lk 15,4
+[^bible-14c154fe-ad8a-4212-ab3d-e180548b524f]: Joh 10,16
+[^bible-257da7dd-a56c-479f-bd7b-20dbf92bbd6f]: Röm 8,19
+[^bible-4e656435-fe55-40d8-9468-42c60f3a3e99]: Hebr 11,39–Hebr 11,40
+[^bible-4e99d0d6-15d5-4285-8fc6-90d3afceea22]: Mt 6,10
+[^bible-5eb0b5fa-4f10-46e4-b7d8-09450ae9bda6]: Kol 1,20
+[^bible-66d021c2-8161-45e2-8c5b-4886ab229679]: Eph 2,18
+[^bible-6d355027-2edd-4d3d-87e1-4bf5f40e16f8]: 2Kor 5,4
+[^bible-9ccc7373-cf7b-4018-aa42-7aaac1f5ee24]: 1Kor 2,9
+[^bible-a37774b7-d5f1-4400-93a5-a3a1e58cbaeb]: Röm 8,20–Röm 8,21
+[^bible-a3c62256-d0c8-420a-a444-ad50cf8622d2]: Lk 15,8
+[^bible-a7751018-fa7b-4eb4-9efd-e2aeb51a2438]: 1Kor 13,10
+[^bible-b199548f-436b-451e-803d-4888783c9290]: Gen 1,26
+[^bible-bbb58a8d-aad0-401a-9449-434eb1c6e701]: Röm 8,22
+[^bible-c1c77e20-26e6-438f-b8bc-183de24c17c0]: Joh 10,16
+[^bible-c4006b43-d807-4a15-99a6-819f45c60997]: Eph 2,15
+[^bible-cce1f07c-229a-45ed-b661-a11e68fe8efe]: Jes 26,18
+[^bible-d91c2110-dbb5-4d7e-9d26-35f4b6258b96]: Lk 20,36

@@ -1,0 +1,10 @@
+# Apologie gegen Hieronymus, Buch 1 – Kapitel 3: Hieronymus erwidert Lob mit Schmähungen, doch in der erzwungenen Antwort zählt Wahrheit statt Redekunst
+
+Autor: Rufinus von Aquila
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/rufinus-von-aquila/apologie-gegen-hieronymus-buch-1#kapitel-6f8dfe15-09dd-4c1b-ff8b-08df52556330).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch bevor ich mich gegen die übrigen Vorwürfe verteidige, gestehe ich ihm vor allem eines zu: Er hat die Wahrheit gesagt, als er behauptete, er vergelte keine Schmähung mit Schmähung\. Das ist durchaus wahr: Mit Beschimpfungen und Schmähungen antwortet er ja nicht auf Schmähungen, sondern auf Segensworte und Lob\. Auch hält er nicht, wie er sagt, dem, der ihn auf die rechte Wange schlägt, die andere hin\. Vielmehr schlägt er dem, der ihm die Wange tätschelt und streichelt, unvermittelt die Zähne ins Fleisch\. Wir haben doch seine Beredsamkeit und seinen Eifer gelobt \(freilich nur beim Übersetzen aus dem Griechischen\) und seinen Glauben nie angegriffen\. Er aber verurteilt bei uns beides\. Darum soll auch er es uns nachsehen, wenn wir uns vielleicht einmal etwas zu schroff oder zu ungefeilt ausdrücken\. Er hat ja einen Ungeübten zur Antwort gereizt, obwohl er wusste, dass dieser nicht über so viel Redekunst und Beredsamkeit verfügt, dass er jemanden treffen und verwunden will und doch den Anschein erwecken kann, dieser sei weder verwundet noch getroffen\. Diese Art von Beredsamkeit soll man also von ihm verlangen: Schon ein leises Gerücht genügt, und er eilt wie ein Zensor herbei, um zu tadeln oder zu schelten\. Wer dagegen die Makel loswerden will, die man ihm anhängt, und sich zur Antwort gezwungen sieht, fragt sich nicht, wie elegant und kunstvoll er antworten kann, sondern wie er der Wahrheit gemäß antwortet\.
