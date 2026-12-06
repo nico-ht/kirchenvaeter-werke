@@ -1,0 +1,18 @@
+# 3\. Brief an Sympronian – Kapitel 25: Matthäus spricht vom Binden und Lösen unabhängig vom Taufauftrag: Die Vollmacht gilt nicht nur für Ungetaufte
+
+Autor: Pacian von Barcelona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/pacian-von-barcelona/3-brief-an-sympronian#kapitel-0ddceb18-e31e-40b6-4d9e-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wie scharfsinnig du nun den Punkt abtust, den ich vorgebracht habe\! Den Bischöfen wurde die Vollmacht gegeben: Alles, was sie auf Erden binden, wird auch im Himmel gebunden sein, und alles, was sie auf Erden lösen, wird auch im Himmel gelöst sein[^bible-8a431ca7-9144-4c81-9fb1-c5b2259f558b]\. Du sagst, das beziehe sich nicht auf die Gläubigen, sondern auf die Katechumenen: Bei Menschen also, die erst noch getauft werden sollen, habe man Sünden entweder lösen oder festhalten[^bible-8d4c7b27-a6bb-4cc2-af15-25d86ed60fe8] dürfen\. Schließlich fügst du Worte zweier Evangelisten so zusammen, dass sie wie eine einzige Aussage erscheinen, und behauptest obendrein, Johannes habe ergänzt, was Matthäus weniger ausführlich dargelegt habe\. Demnach habe der Herr bei Matthäus gesagt: „Geht daher hin und lehrt alle Völker, indem ihr sie im Namen des Vaters und des Sohnes und des Heiligen Geistes tauft[^bible-cfc4ac76-a8f6-48ea-bafb-492bf6219392]\.“ Bei Johannes aber habe er seine Worte vervollständigt, indem er sprach: „Wem ihr die Sünden vergebt, dem sind sie vergeben; und wessen Sünden ihr festhaltet, die bleiben festgehalten[^bible-8d4c7b27-a6bb-4cc2-af15-25d86ed60fe8]\.“ So soll es scheinen, als beziehe sich dieses Lösen oder Binden auf die Heiden, die erst noch getauft werden sollen, weil der erste Evangelist zuerst von den Heiden gesprochen, der zweite aber die Worte um das Lösen und Binden „ergänzt“ habe\. Was sagst du dazu? Teilen die beiden Evangelisten den Sinn ihrer Aussagen etwa so unter sich auf, dass jeder nur die Hälfte wiedergibt und das Gesagte jeweils nur halb vollständig ist? Fehlte es etwa dem einen wie dem anderen an Ausdrucksvermögen oder an Verstand? Oder hat nicht der Heilige Geist bei allen den ganzen Menschen erfüllt, den beabsichtigten Sinn vollständig entfaltet und selbst den Wortlaut bis ins Einzelne bestimmt? Niemand fügt dem Testament eines Menschen noch etwas hinzu, wenn es einmal bestätigt ist[^bible-acc5e906-ad82-4ed5-a74a-809260a9073b]\. Soll da ein anderer Bund den Bund Gottes ändern[^bible-4371b0ea-e823-4618-9424-aca6ba0df592]? Was für ein Verlangen nach dem Sieg treibt euch dazu, so etwas zu wagen? Was ist dann mit dem Wort, das der Herr, wie Matthäus selbst berichtet, vor seinem Leiden gesprochen hatte? „Alles, was ihr auf Erden bindet, wird im Himmel gebunden sein, und alles, was ihr auf Erden löst, wird im Himmel gelöst sein[^bible-8a431ca7-9144-4c81-9fb1-c5b2259f558b]\.“ Unser Herr hatte das beim heiligen Matthäus vorausgesagt und dabei die Heiden mit keinem Wort erwähnt\. Warum fügt ihr dann dem Matthäusevangelium den Abschnitt aus Johannes hinzu, in dem dieser festgehalten hat, was nur bei ihm steht, und zwar so, dass es von den Heiden getrennt bleibt? Hätte er es auf die Heiden beziehen wollen, hätte er es doch mit dem verbinden können, was er selbst an anderer Stelle festgehalten hat\.
+
+## Bibelverweise
+
+[^bible-4371b0ea-e823-4618-9424-aca6ba0df592]: Gal 3,17
+[^bible-8a431ca7-9144-4c81-9fb1-c5b2259f558b]: Mt 18,18
+[^bible-8d4c7b27-a6bb-4cc2-af15-25d86ed60fe8]: Joh 20,23
+[^bible-acc5e906-ad82-4ed5-a74a-809260a9073b]: Gal 3,15
+[^bible-cfc4ac76-a8f6-48ea-bafb-492bf6219392]: Mt 28,19

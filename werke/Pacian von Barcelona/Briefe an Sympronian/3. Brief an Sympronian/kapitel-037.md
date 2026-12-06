@@ -1,0 +1,18 @@
+# 3\. Brief an Sympronian – Kapitel 37: Paulus schließt den korinthischen Sünder aus, damit er Buße tut, und spricht ihn später los
+
+Autor: Pacian von Barcelona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/pacian-von-barcelona/3-brief-an-sympronian#kapitel-b2a78551-10db-413b-4daa-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Dennoch“, sagst du, „hat der Apostel den verurteilt, der sich verfehlt hat\. Denn im ersten Brief an die Korinther sagt er: ‚Denn ich bin zwar leiblich abwesend, aber im Geist anwesend und habe über den, der eine solche Tat begangen hat, bereits das Urteil gefällt: Wenn ihr versammelt seid, soll ein solcher Mensch im Namen unseres Herrn Jesus Christus und mit der Macht unseres Herrn Jesus Christus dem Satan ausgeliefert werden, zur Vernichtung des Fleisches, damit der Geist am Tag des Herrn Jesus gerettet wird\.[^bible-83fdd973-89b0-4233-9334-03a59f277b3b]‘“ Beachte zunächst, Bruder: Er verurteilt nicht die, mit denen dieser Mann in Gemeinschaft steht\. Nur derjenige, der diese Tat begangen hat, wird dem Satan ausgeliefert[^bible-83fdd973-89b0-4233-9334-03a59f277b3b]; nur er wird aus der Gemeinschaft ausgeschlossen\. Der Friede der Heiligen bleibt dabei ganz gewahrt\. Ihr verurteilt wegen eines einzigen Sünders alle Kirchen\. Weiter siehst du, dass gerade dieser Sünder, der Blutschande begangen hat, nicht dem Tod, sondern dem Satan ausgeliefert wird[^bible-acc77fc9-8d96-45a1-85db-63f14a54e955], damit er sich bessert, Schläge erleidet und Buße tut\. Schließlich sagt er „zur Vernichtung des Fleisches[^bible-acc77fc9-8d96-45a1-85db-63f14a54e955]“, nicht aber zur Vernichtung der Seele und auch nicht des Geistes, sondern allein zur Vernichtung des Fleisches[^bible-acc77fc9-8d96-45a1-85db-63f14a54e955]\. Gemeint sind Prüfungen, nämlich Bedrängnisse im Fleisch und die Entkräftung der Glieder\. So sagt er an anderer Stelle über die, die sich nicht enthalten: „Solche Menschen werden jedoch Bedrängnis im Fleisch haben\.[^bible-5601acd2-ad24-4d11-83d4-e3e05a55a341]“ Willst du es wissen? Im zweiten Brief an die Korinther spricht derselbe Paulus eben diesen Übeltäter los\. Denn über ihn sagt er: „Für einen solchen Menschen genügt die Strafe, die ihm viele auferlegt haben\. Ihr sollt ihm also vielmehr vergeben und ihn trösten, damit ein solcher Mensch nicht etwa von allzu großer Trauer verschlungen wird\. Darum bitte ich euch, eure Liebe zu ihm zu bekräftigen\.[^bible-b1903f70-628c-413a-940d-842afeceff99]“ Und weiter unten: „Wem ihr etwas vergebt, dem vergebe auch ich\. Denn wenn ich etwas vergeben habe, dann habe ich es, wem auch immer ich vergeben habe, um euretwillen in der Person Christi getan, damit Satan uns gegenüber keinen Vorteil gewinnt\.[^bible-d450b969-bbe5-40ae-acea-75531b0c2fc3]“ Siehst du, wie nachsichtig der Apostel ist, wie er selbst seine eigenen Urteile mildert? Siehst du, wie überaus milde er ist, wie weit entfernt von eurem Stolz? Unterscheidet sich seine Haltung nicht grundlegend von der, die Novatian zur Schau stellt? Ist er nicht vielmehr auf das gemeinsame Leben und das Heil aller bedacht?
+
+## Bibelverweise
+
+[^bible-5601acd2-ad24-4d11-83d4-e3e05a55a341]: 1Kor 7,28
+[^bible-83fdd973-89b0-4233-9334-03a59f277b3b]: 1Kor 5,3–1Kor 5,5
+[^bible-acc77fc9-8d96-45a1-85db-63f14a54e955]: 1Kor 5,5
+[^bible-b1903f70-628c-413a-940d-842afeceff99]: 2Kor 2,6–2Kor 2,8
+[^bible-d450b969-bbe5-40ae-acea-75531b0c2fc3]: 2Kor 2,10–2Kor 2,11

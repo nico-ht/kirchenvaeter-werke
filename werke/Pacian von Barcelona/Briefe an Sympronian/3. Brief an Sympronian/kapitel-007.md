@@ -1,0 +1,18 @@
+# 3\. Brief an Sympronian – Kapitel 7: Die Kirche verleugnet den Glauben nicht, wenn sie Abgefallene wieder aufnimmt, denn jeder trägt seine eigene Schuld
+
+Autor: Pacian von Barcelona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/pacian-von-barcelona/3-brief-an-sympronian#kapitel-effe9b03-3363-4e0d-4d8c-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Die Kirche ist ein Volk, das den Namen Christi nicht verleugnet\.“ Gibt es denn bei uns keine Bekenner, keine Märtyrer, keine unbefleckten und makellosen Priester, die sich in Gefängnissen, in Ketten, im Feuer und unter dem Schwert bewährt haben? „Die gab es“, wirst du sagen, „aber sie sind zugrunde gegangen, weil sie jene aufgenommen haben, die den Glauben verleugnet hatten\.“ Ich erwähne nicht, ja, ich mache nicht einmal geltend, dass euer eigener Novatian, als er noch in der Kirche lebte, ein Buch über die Aufnahme derer, die den Glauben verleugnet hatten, oder der Abgefallenen geschrieben, empfohlen und gelesen hat\. Wen wirst du indes davon überzeugen können, dass die ganze Kirche zugrunde gegangen ist, weil sie die Abgefallenen aufgenommen hat? Dass das Volk derer, die Büßende aufnehmen, durch diese Aufnahme selbst zum Verleugner des Glaubens geworden ist? Aber selbst wenn das Volk hier oder dort zu nachsichtig gewesen sein sollte: Haben dann auch die anderen Völker, die dieses Vorgehen nicht billigten, sondern sich an den Brauch und den Frieden hielten, den Christennamen verloren? Hör die Stimme Jeremias: „In jenen Tagen werden sie nicht sagen: ‚Die Väter haben eine saure Traube gegessen, und den Kindern sind die Zähne stumpf geworden\.‘ Vielmehr wird jeder für seine eigene Schuld sterben\.[^bible-688acc83-0cd3-49ae-b516-87d725bca97c]“ Auch der Herr schweigt nicht, sondern spricht durch den Mund Hesekiels: „Mir gehört die Seele des Vaters ebenso wie die Seele des Sohnes: Die Seele, die sündigt, wird sterben\.[^bible-17d5f9e1-c126-456d-b7e7-e1064d419e14]“ Und weiter: „Der Sohn wird die Schuld des Vaters nicht tragen, und der Vater wird die Schuld des Sohnes nicht tragen\. Die Gerechtigkeit des Gerechten wird auf ihm ruhen\.[^bible-98d7050f-6f52-4518-b60c-dc2fa40a3e61]“ Du selbst führst dieses Beispiel an: „Selbst wenn diese drei Männer, Noah, Daniel und Hiob, darin wären, würden sie weder Sohn noch Tochter retten; nur sie selbst würden gerettet\.[^bible-1eb4700b-cadb-4d05-98bf-9971afb1d486]“ Sieh: Die mitten unter Sünder gestellt sind und andere nicht retten können, werden selbst gerettet\.[^bible-1eb4700b-cadb-4d05-98bf-9971afb1d486] Du dagegen legst die ganze Welt in die Ketten einiger weniger; du verurteilst die ganze Kirche wegen der Schwäche eines kleinen Teils\. Wie? Sind die bei euch, die Novatus herangebildet hat, die Evaristus ausgewählt hat, die Nicostratus unterrichtet hat und die Novatian unterwiesen hat, etwa alle Heilige? Bist du den Dornen und dem Dornengestrüpp entkommen? Hast du kein Unkraut unter deinem Getreide?[^bible-f81e6c30-7bd8-4c6f-b9b5-25741ab02407] Ist dein Weizen schon gereinigt? Wird der, der ihn reinigt, auch wirklich zu dir kommen? Wirst du als Einziger keine Spreu haben? Doch komm, fahre mit dem Übrigen fort\.
+
+## Bibelverweise
+
+[^bible-17d5f9e1-c126-456d-b7e7-e1064d419e14]: Hes 18,4
+[^bible-1eb4700b-cadb-4d05-98bf-9971afb1d486]: Hes 14,18
+[^bible-688acc83-0cd3-49ae-b516-87d725bca97c]: Jer 31,29–Jer 31,30
+[^bible-98d7050f-6f52-4518-b60c-dc2fa40a3e61]: Hes 18,20
+[^bible-f81e6c30-7bd8-4c6f-b9b5-25741ab02407]: Mt 13,24–Mt 13,30
