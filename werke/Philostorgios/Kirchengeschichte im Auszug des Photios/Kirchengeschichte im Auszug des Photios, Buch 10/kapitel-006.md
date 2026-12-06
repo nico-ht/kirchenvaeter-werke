@@ -1,0 +1,10 @@
+# Kirchengeschichte im Auszug des Photios, Buch 10 – Kapitel 6: Theodosius verbannt Eunomius, dessen Person und vor allem dessen Briefe Philostorgius rühmt
+
+Autor: Philostorgios
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/philostorgios/kirchengeschichte-im-auszug-des-photios-buch-10#kapitel-3d62d380-2092-453c-508d-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Kaiser Theodosius feststellte, dass einige Kämmerer seines Hofes von den eunomianischen Lehren befallen waren, verwies er sie aus seinem Palast\. Eunomius selbst ließ er aus der Stadt Chalkedon verbannen und nach Halmyris ins Exil schicken\. Halmyris ist ein Ort in Mösien an der Donau\. Doch schon bald darauf nahmen die Barbaren, die die zugefrorene Donau überquert hatten, den Ort ein\. Von dort wird Eunomius nach Caesarea in Kappadokien geschickt\. Da er aber bei den Einwohnern von Caesarea unbeliebt wurde, weil er früher einige Bücher gegen ihren Bischof Basilius geschrieben hatte, durfte er auf seinem Landsitz leben, den man die Dakoroenischen Felder nannte\. An dieser Stelle schreibt Philostorgius, er sei mit zwanzig Jahren nach Konstantinopel gekommen und habe Eunomius gesehen\. Er hebt ihn mit seinem Lob in den Himmel und erklärt, seine Klugheit und Tugend seien vollkommen gewesen\. Auch seine äußere Erscheinung schildert er: Gesicht, Körper und Glieder seien voller Anmut und Würde gewesen\. Auch die Reden, die Eunomius von den Lippen strömten, vergleicht er mit Perlen, obwohl er kurz darauf, noch dazu wider Willen, eingesteht, dass Eunomius lispelte\. Und er schämt sich nicht, dieses Lispeln zu einem Zeichen großer Anmut und Eleganz zu erheben\. Auch der weiße Aussatz, der sein Gesicht wie mit Brandmalen und Brandnarben zeichnete, verlieh seiner Person noch mehr Majestät\. Und so sehr Philostorgius auch die übrigen Schriften des Eunomius lobt, betont er doch, dass dessen Briefe alle seine anderen Werke an Wert weit übertreffen\.
