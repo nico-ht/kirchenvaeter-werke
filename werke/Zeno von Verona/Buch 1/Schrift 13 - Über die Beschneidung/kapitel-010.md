@@ -1,0 +1,10 @@
+# Schrift 13 \- Über die Beschneidung – Kapitel 10: Die geistliche Beschneidung kehrt den Sündenfall um: Sie beginnt bei Maria und erneuert Adam und Eva
+
+Autor: Zeno von Verona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/zeno-von-verona/schrift-13-ueber-die-beschneidung#kapitel-afe56de3-56c1-4ba2-6ba4-08df532aa35b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir haben von der ersten Beschneidung gesprochen, der Beschneidung am Fleisch, die den Juden eigen ist\. Nun wollen wir kurz von der zweiten sprechen, unserer geistlichen Beschneidung\. Sie hat solche Kraft, dass sie bei einer Frau ihren Anfang nahm, was bei der ersten unmöglich war\. So beginnt denn die Heilung durch die Beschneidung bei der Frau, die zuerst gesündigt hatte\. Der Teufel hatte sich mit seiner Einflüsterung durch das Ohr eingeschlichen und Eva verwundet und getötet\. Darum tritt Christus durch das Ohr in Maria ein und schneidet alle Laster aus dem Herzen heraus\. Und indem er von einer Jungfrau geboren wird, heilt er die Wunde der Frau\. Seht das Zeichen des Heils: Auf die Versehrung folgte Unversehrtheit, auf die Geburt Jungfräulichkeit\. Ebenso wird Adam durch das Kreuz des Herrn beschnitten\. Und weil beide Geschlechter durch eine Frau, die als Einzige das todbringende Holz berührt hatte, dem Tod verfallen waren, wurde umgekehrt durch einen Mann, der am Holz hing, das ganze Menschengeschlecht lebendig gemacht\. Damit nicht der Eindruck entsteht, der Anfang sei nicht ganz in seinen ursprünglichen Zustand zurückversetzt worden, wird der erste Mann am Kreuz vollendet\. Und nachdem er in heilsamen Schlaf versetzt worden ist, geschieht Ähnliches: Der Lanzenstoß reißt ihm keine Rippe aus der Seite; vielmehr strömt aus ihr durch Wasser und Blut, das heißt durch Taufe und Martyrium, der geistliche Leib der geistlichen Frau hervor, damit Adam durch Christus und Eva durch die Kirche auf die rechte Weise erneuert werden\.

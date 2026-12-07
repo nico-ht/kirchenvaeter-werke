@@ -1,0 +1,10 @@
+# Schrift 13 \- Über die Beschneidung – Kapitel 1: Warum die Beschneidung keinen Ruhm begründet: Sie hinterlässt eine Narbe, hindert aber nicht am Sündigen
+
+Autor: Zeno von Verona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/zeno-von-verona/schrift-13-ueber-die-beschneidung#kapitel-58dbaf24-e1fe-4478-6b9b-08df532aa35b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Geliebte Brüder, es scheint mir geboten, so sorgfältig wie möglich darzulegen, was es mit der Beschneidung auf sich hat\. Der hochselige Paulus hat sie nicht nur in der heutigen Lesung, sondern auch an mehreren anderen Stellen erwähnt\. Die Darlegung soll dazu dienen, dass der Christ die Wahrheit erkennt und der Jude seinen Irrtum\. Denn der Jude brüstet sich immer wieder lautstark damit, die Beschneidung sei der Adel seines Volkes, sie sei die Kraft des himmlischen Sakraments, sie sei die rechtmäßige Mutter des ewigen Lebens, sie sei die immerwährende Teilhaberin am kommenden Reich, ohne die überhaupt niemand zur Erkenntnis Gottes gelangen könne\. Darum muss man, wie ich meine, zuallererst bestimmen, was die Beschneidung ist\. Erst dann lässt sich richtig erkennen, wie sie beschaffen ist\. Die Beschneidung, Brüder, ist eine Narbe, die das Messer im Kreis zieht und dabei mit einer kreisrunden Wunde Schaden anrichtet\. Wenn der Jude darin Ruhm sieht, dann ist, um vom Übrigen zu schweigen, der Ruhm dessen größer, der seiner Göttin zu Ehren \(wohlgemerkt einer schändlichen, lüsternen Alten\) in noch schändlicheren Mysterienriten nicht bloß ein kleines Stück Haut von demselben Glied geopfert hat, sondern das Glied selbst, das er an der Wurzel abgeschnitten hatte\. Der Grund dafür ist, dass der Jude nach dem Sakrament mit diesem Körperteil noch sündigen kann, der andere aber von da an mit diesem Körperteil nicht mehr sündigen kann\.

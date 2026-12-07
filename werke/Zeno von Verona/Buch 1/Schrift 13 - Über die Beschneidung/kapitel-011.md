@@ -1,0 +1,22 @@
+# Schrift 13 \- Über die Beschneidung – Kapitel 11: Die Beschneidung im Geist befreit alle von Lastern; im Glauben zählt allein, Gottes Willen zu tun
+
+Autor: Zeno von Verona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/zeno-von-verona/schrift-13-ueber-die-beschneidung#kapitel-c07aa3e3-afe1-4d8f-6ba5-08df532aa35b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Durch dieses Sakrament, Brüder, werden wir beschnitten, Männer wie Frauen\. Nicht ein Siegel kennzeichnet uns, sondern dieses Zeichen des Heiligen Geistes\. Durch diese Beschneidung verlieren wir nichts; vielmehr erfahren wir, dass wir durch himmlische Gaben wachsen\. Wir vergießen unser Blut nicht in einem unfruchtbaren Ritus, sondern bewahren das Blut der Scham\. Doch oft vergießen wir es mit Eifer, wenn wir in der Verfolgung für den Namen des Herrn sterben und so den Teufel vernichten\. Schließlich schneiden wir ab, was wir gar nicht hätten haben sollen und was, wie wir erkennen, der Feind den Menschen hinzugefügt hat\. Denn der Herr sagt: „Das Himmelreich gleicht einem Mann, der auf seinem Acker guten Samen säte\. Während aber die Leute schliefen, kam sein Feind und säte Unkraut unter den Weizen[^bible-a9416f9d-98e8-4eeb-af90-d83c3f46a3b8]\.“ Dieses Unkraut müssen wir durch die Beschneidung samt den Wurzeln ausreißen, damit wir, von der Verunreinigung durch die unheilvolle Saat befreit, in der Fülle der Saat des Vaters unversehrt bleiben\. Wenn es darum geht, dem Menschen das Heil zu gewähren, steht dieser Beschneidung, sage ich, weder der Tag noch die Nacht entgegen, weder die Stunde noch das Geschlecht, weder das Alter noch der Stand, weder der Ort noch die Herkunft\. Vielmehr erweist sie sich jederzeit und in allem als herrlich\. Die erste Beschneidung schneidet nämlich Fleisch weg, die zweite die Laster der Seele: jene mit dem Messer, diese mit dem Geist[^bible-211e23db-8057-4bd7-a4f9-31ed36dffee4]; jene beschneidet einen Teil, diese den ganzen Menschen; jene nur das männliche Geschlecht, diese beide Geschlechter\. Jene schneidet die Vorhaut weg, ein kleines Stück Haut; diese die Vorhaut aller weltlichen Begierden\. Jene dient dem achten Tag[^bible-d5d3b733-382f-4669-bab2-fa700fb8874f], dieser aber dienen die Zeiten, die Tage, die Stunden und alle Augenblicke\. Vor dem achten Tag oder danach hilft jene nicht einmal einem Kind, das im Sterben liegt; diese aber gewährt beiden Geschlechtern ihre heilsame Gabe von der Wiege bis zum Tod, in welchem Alter er auch eintritt\. Jene freut sich am Blut, diese an der Gnade; jene am Bild, diese an der Wahrheit; jene am Verlust, diese am Gewinn\. Jene lebt unter dem Gesetz gefangen[^bible-d1f24af0-3fa8-43ad-9245-0a36fc6b8651], diese gewährt allen in Christus die Freiheit[^bible-c2896948-5d04-4fff-aa22-4de598e2485c] des lauteren Glaubens\. Ihr also, die ihr beschnitten worden seid, um das Fleisch abzulegen, nicht mit einer von Hand vollzogenen Beschneidung, sondern mit der Beschneidung unseres Herrn Jesus Christus[^bible-8e3dd9d3-5eed-403e-9944-7fa6ae51ef7f]: Setzt alles daran, dass eure Unversehrtheit keinen Schaden nimmt, dass die geistliche Vorhaut der hereinbrechenden Sünden, die zu eurem Unheil wieder angenommene Nacktheit, nicht abermals der Verurteilung verfällt wie bei Adam und Eva[^bible-ca6a5a55-35fc-4bff-8d6b-f711d4e53dbf] und dass nicht der Eindruck entsteht, der neue Mensch habe etwas vom Juden oder vom Heiden an sich[^bible-6fe6d6fa-8fe7-43eb-8596-4945f7f219ad]\. Denn beide sind fleischlich, beide ohne Frucht\. Daher steht außer Zweifel, dass weder das Unbeschnittensein noch die Beschneidung etwas zählt, sondern allein das Befolgen des Willens Gottes[^bible-4072895c-fbd5-419a-ba15-4284fd6c5521] für die nötig ist, die im Glauben leben\.
+
+## Bibelverweise
+
+[^bible-211e23db-8057-4bd7-a4f9-31ed36dffee4]: Röm 2,28–Röm 2,29
+[^bible-4072895c-fbd5-419a-ba15-4284fd6c5521]: 1Kor 7,19
+[^bible-6fe6d6fa-8fe7-43eb-8596-4945f7f219ad]: Kol 3,10–Kol 3,11
+[^bible-8e3dd9d3-5eed-403e-9944-7fa6ae51ef7f]: Kol 2,11
+[^bible-a9416f9d-98e8-4eeb-af90-d83c3f46a3b8]: Mt 13,24–Mt 13,25
+[^bible-c2896948-5d04-4fff-aa22-4de598e2485c]: Gal 2,4
+[^bible-ca6a5a55-35fc-4bff-8d6b-f711d4e53dbf]: Gen 3,7–Gen 3,19
+[^bible-d1f24af0-3fa8-43ad-9245-0a36fc6b8651]: Gal 3,23
+[^bible-d5d3b733-382f-4669-bab2-fa700fb8874f]: Lev 12,3
