@@ -1,0 +1,19 @@
+# Schrift 10 – Über Abraham I – Kapitel 2: Gottes Opfergebot prüft Abrahams Glauben, und Vater und Sohn fügen sich ihm mit Freude
+
+Autor: Zeno von Verona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/zeno-von-verona/schrift-10-ueber-abraham-i#kapitel-c8434903-605d-466e-6b84-08df532aa35b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dem sorgenvollen alten Mann wird sein einziger Sohn als Opfer abverlangt[^bible-7b024011-8d15-482f-bd29-7a4145ccbcd8]\. Er ist noch ein kleines Kind, dem umso mehr Zuwendung und Mitleid gebührt\. Wäre er infolge menschlicher Gebrechlichkeit körperlich erkrankt oder hätte ihn das Ende ereilt, das jedem Menschen bevorsteht, so hätte der Vater bei solchem Unglück kaum weiterleben können, wenn sein Sohn in so jungen Jahren gestorben wäre\. Eben dieses Kind also, an dessen Leben das Herz des Vaters wie das der Mutter hing, fordert Gottes Stimme als Opfer, um seinen Glauben zu prüfen[^bible-7347d4d8-3c43-49c9-a3ac-a9dc9a51338e]\. Gott sprach: „Ich will, Abraham, dass du mir auf dem Berg deinen Sohn mit eigener Hand opferst[^bible-7b024011-8d15-482f-bd29-7a4145ccbcd8]\. Dieses Opfer gefällt mir; mit diesem Blut wirst du mich besänftigen\. Dieser Sohn steht mir für meine heiligen Riten zu\. Jetzt befehle ich dir, ihn zu opfern\.“ Kein Schatten zieht über die Stirn des zutiefst ergebenen Abraham\. Der Schmerz entlockt dem Vater keine Tränen; vielmehr jubelt er und freut sich\. Er fürchtet nicht, man könnte ihm den Mord am eigenen Sohn zur Last legen\. Ihm liegt vielmehr daran, seiner Hingabe zu folgen\. Er freut sich, dass Gott es befohlen hat\. Er bereitet seinen Sohn als Opfer vor, ja er beeilt sich, das Opfer zu vollziehen, damit ihm der Aufschub nicht zur Sünde wird\. Was für die heiligen Riten nötig ist, wird sogleich bereitgelegt; sie steigen auf den Berg[^bible-3b0dace1-a9db-4ae0-8b22-1017a4fe4273]\. Als für die heilige Handlung und das Opfer alles hergerichtet ist, wird der Sohn herbeigeführt\. Er freut sich ebenso wie sein Vater, von dessen Rechten er den Todesstoß empfangen soll[^bible-0d3bd096-b983-44b1-95a2-0ceca35c7d9b]\. Noch bevor er auf dem Berg ankam, hatte der Sohn seinen Vater gefragt, wo das Opfer sei, das dieser herrichten und darbringen wollte[^bible-6e6d3744-5b52-4135-9fff-31057184e043]\. Der Vater war sich des Glaubens seines Geschlechts gewiss und zweifelte nicht an seinem Sohn\. So eröffnete er ihm, dass der Herr ihn selbst als Opfer verlangt hatte[^bible-7b024011-8d15-482f-bd29-7a4145ccbcd8], und sagte ihm, was er seinerseits dem Herrn versprochen hatte\. Der Junge freute sich über den festen Glauben seines Vaters und war selbst noch fester im Glauben\. Er weigerte sich nicht zu sterben: Gott, der ihm das Leben gegeben hatte, gebot ihm den Tod\. Der Vater freut sich, und auch der Sohn freut sich\. In dieser Freude bindet der Vater seinem einzigen Kind die Hände[^bible-e378fe0e-f2eb-4f12-b432-b11f13e0a9dc], die es ihm umso bereitwilliger zum Binden hinhält\. Auch die Füße bindet er ihm fest[^bible-e378fe0e-f2eb-4f12-b432-b11f13e0a9dc], damit das Opfer in der Unruhe des Todeskampfes nicht um sich tritt\. Denn der vortreffliche Vater ist unbesorgt und fürchtet doch, dem Schmerz könnte beim Sterben noch Raum bleiben\.
+
+## Bibelverweise
+
+[^bible-0d3bd096-b983-44b1-95a2-0ceca35c7d9b]: Gen 22,9–Gen 22,10
+[^bible-3b0dace1-a9db-4ae0-8b22-1017a4fe4273]: Gen 22,3–Gen 22,6
+[^bible-6e6d3744-5b52-4135-9fff-31057184e043]: Gen 22,7
+[^bible-7347d4d8-3c43-49c9-a3ac-a9dc9a51338e]: Gen 22,1–Gen 22,2
+[^bible-7b024011-8d15-482f-bd29-7a4145ccbcd8]: Gen 22,2
+[^bible-e378fe0e-f2eb-4f12-b432-b11f13e0a9dc]: Gen 22,9
