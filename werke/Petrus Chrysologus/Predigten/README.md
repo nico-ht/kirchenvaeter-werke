@@ -56,4 +56,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [156. Predigt über Epiphanie und die Magier](156.%20Predigt%20%C3%BCber%20Epiphanie%20und%20die%20Magier/) · 1 Kapitel
 - [157. Predigt über die Magier](157.%20Predigt%20%C3%BCber%20die%20Magier/) · 1 Kapitel
 - [158. Predigt über die Magier](158.%20Predigt%20%C3%BCber%20die%20Magier/) · 1 Kapitel
+- [160. Predigt zum Erscheinungsfest](160.%20Predigt%20zum%20Erscheinungsfest/) · 1 Kapitel
 - [167. Predigt über die Predigt Johannes des Täufers und die Buße](167.%20Predigt%20%C3%BCber%20die%20Predigt%20Johannes%20des%20T%C3%A4ufers%20und%20die%20Bu%C3%9Fe/) · 1 Kapitel

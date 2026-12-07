@@ -13,5 +13,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Brief an Alexander von Alexandria (Fragment)](Brief%20an%20Alexander%20von%20Alexandria%20%28Fragment%29/) · 5 Kapitel
 - [Brief an Constantia](Brief%20an%20Constantia/) · 8 Kapitel
+- [Brief an Euphration von Balaneai (Fragmente)](Brief%20an%20Euphration%20von%20Balaneai%20%28Fragmente%29/) · 5 Kapitel
 - [Über die Märtyrer in Palästina (Kurzfassung)](%C3%9Cber%20die%20M%C3%A4rtyrer%20in%20Pal%C3%A4stina%20%28Kurzfassung%29/) · 13 Kapitel

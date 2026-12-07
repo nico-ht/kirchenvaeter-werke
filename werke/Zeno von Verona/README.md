@@ -6,5 +6,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Buch 1](Buch%201/) · 11 Werke
-- [Buch 2](Buch%202/) · 1 Werk
+- [Buch 1](Buch%201/) · 15 Werke
+- [Buch 2](Buch%202/) · 62 Werke

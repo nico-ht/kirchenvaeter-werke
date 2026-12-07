@@ -7,6 +7,13 @@
     "contentRevision": "sha256:4e4cf43a605a5cb87e364d149f66825627359e371de75a6bf7d781909f958003"
   },
   {
+    "workId": "75a5a55f-1524-495d-eb75-08df52bb1a7c",
+    "authorName": "Alexander von Alexandria",
+    "title": "Brief an den Klerus von Alexandria und der Mareotis",
+    "directory": "werke/Alexander von Alexandria/Brief an den Klerus von Alexandria und der Mareotis",
+    "contentRevision": "sha256:0b99e5cde50655db09fad67653f5ce3d95bb70146f86c4764f6ff4f6a06c47c8"
+  },
+  {
     "workId": "504be243-cdfe-49e2-f4c7-08df1be94294",
     "authorName": "Ambrosiaster",
     "title": "Kommentar zum 1. Korintherbrief",
@@ -707,6 +714,13 @@
     "contentRevision": "sha256:829e6de327915c718c250f58ad3988ac2ba5450320c88312b4e0de984f39be23"
   },
   {
+    "workId": "e7077fb5-6c32-4f8b-eb74-08df52bb1a7c",
+    "authorName": "Arius",
+    "title": "Glaubenserklärung des Arius und seiner Mitunterzeichner an Alexander von Alexandria",
+    "directory": "werke/Arius/Glaubenserklärung des Arius und seiner Mitunterzeichner an Alexander von Alexandria",
+    "contentRevision": "sha256:6e0f88dd23254a6284426ed31a3f780f4238c9c4d0aee91cce5b7b82d42ccbef"
+  },
+  {
     "workId": "341386b2-c386-45ee-a01b-08ddb5cd62ea",
     "authorName": "Arnobius der Jüngere",
     "title": "Kommentar zu den Psalmen",
@@ -955,8 +969,8 @@
     "workId": "1ebf9f39-096c-4148-eb38-08df52bb1a7c",
     "authorName": "Augustinus",
     "title": "Brief 185 an Bonifatius – Über die Zurechtweisung der Donatisten",
-    "directory": "werke/Augustinus/Brief 185 an Bonifatius – Über die Zurechtweisung der Donatisten",
-    "contentRevision": "sha256:62d394eec60a8b702c18e631169a76fa3891bcea0a8adb72911e7978619eeed8"
+    "directory": "werke/Augustinus/Briefe/Brief 185 an Bonifatius – Über die Zurechtweisung der Donatisten",
+    "contentRevision": "sha256:f6e06e758e2173cdc78d7a5d7a8a463a2a3a91a200718051d9d76456d911180b"
   },
   {
     "workId": "fc9d6aeb-76b2-4e64-13da-08df504f7662",
@@ -2576,6 +2590,13 @@
     "contentRevision": "sha256:6ef39fe13f8b66f47c7bdcf4ba8f200260ac002348b825bc5d0f3ecbc11d4a53"
   },
   {
+    "workId": "44c00706-b237-41ec-eb6f-08df52bb1a7c",
+    "authorName": "Damasus von Rom",
+    "title": "Briefe und römische Synodaldokumente (Epistolae)",
+    "directory": "werke/Damasus von Rom/Briefe und römische Synodaldokumente (Epistolae)",
+    "contentRevision": "sha256:5e0647fe3abc7b0ed57ef6a1f7494073c02b039dd05e623ee55c447c42c98d4f"
+  },
+  {
     "workId": "a94f0791-1c85-44ab-ad2b-08deb5f20bc2",
     "authorName": "Didascalia Apostolorum",
     "title": "Didascalia Apostolorum",
@@ -2842,11 +2863,25 @@
     "contentRevision": "sha256:c121f2a0c26dc2fa99bd48604aebcc0fadaea568a12bf1af1ecf11b6dfba8621"
   },
   {
+    "workId": "98243222-3a67-41c7-eb7b-08df52bb1a7c",
+    "authorName": "Eusebius",
+    "title": "Brief an Alexander von Alexandria (Fragment)",
+    "directory": "werke/Eusebius/Brief an Alexander von Alexandria (Fragment)",
+    "contentRevision": "sha256:9cb3cc263f8f3118ec1c301fdcb9773844abdc11c6b6c1fa95ff89b93c3b5a04"
+  },
+  {
     "workId": "8a6cf785-800c-49a2-b596-08dd0f21e34f",
     "authorName": "Eusebius",
     "title": "Brief an Constantia",
     "directory": "werke/Eusebius/Brief an Constantia",
     "contentRevision": "sha256:178f6cd67c1dbf518fa5c2b38549d237599f1431e25f03c521ad795b802ae8a3"
+  },
+  {
+    "workId": "0c10eabc-e8ff-4954-eb7a-08df52bb1a7c",
+    "authorName": "Eusebius",
+    "title": "Brief an Euphration von Balaneai (Fragmente)",
+    "directory": "werke/Eusebius/Brief an Euphration von Balaneai (Fragmente)",
+    "contentRevision": "sha256:90958955500563ad8b24dbd6ecfd4be788f710a3a632c2955bd5527498b16f22"
   },
   {
     "workId": "3aa40306-3805-45f3-e4d6-08dd0635942f",
@@ -3050,6 +3085,13 @@
     "title": "Über die Märtyrer in Palästina (Kurzfassung)",
     "directory": "werke/Eusebius/Über die Märtyrer in Palästina (Kurzfassung)",
     "contentRevision": "sha256:d68cb176e74a2465628dbd0773f726af22bb9339fefaf560adb93c604629e8c9"
+  },
+  {
+    "workId": "920e027d-b9c1-4f6c-eb73-08df52bb1a7c",
+    "authorName": "Eusebius von Nikomedien",
+    "title": "Brief an Paulinus von Tyrus",
+    "directory": "werke/Eusebius von Nikomedien/Brief an Paulinus von Tyrus",
+    "contentRevision": "sha256:519632badbc21110f15fb9560ab18cdc331b101443760663036fa0bce0b911eb"
   },
   {
     "workId": "d8395827-b08e-466e-d005-08df29550049",
@@ -3281,6 +3323,27 @@
     "title": "7. Predigt",
     "directory": "werke/Gaudentius von Brescia/Predigten/7. Predigt",
     "contentRevision": "sha256:2adde4ff91a4a55f65f6fcfef1197f1499fb3467733b630f30bb1a6d5be9453d"
+  },
+  {
+    "workId": "20d2971f-983c-45c0-eb76-08df52bb1a7c",
+    "authorName": "Gennadius von Konstantinopel",
+    "title": "Synodaler Rundbrief gegen die Simonie",
+    "directory": "werke/Gennadius von Konstantinopel/Synodaler Rundbrief gegen die Simonie",
+    "contentRevision": "sha256:5718d1e2d8c9cf7b6dfc71abf2de4b9127ef35006dedd46614b122d1863b6ff8"
+  },
+  {
+    "workId": "2394a265-e16a-4631-eb77-08df52bb1a7c",
+    "authorName": "Georg von Laodicea",
+    "title": "Brief an Alexander von Alexandria (Fragment)",
+    "directory": "werke/Georg von Laodicea/Brief an Alexander von Alexandria (Fragment)",
+    "contentRevision": "sha256:772e163f4613dbcc758147f3d86c91d2dbe106e4cca2a6379a644d983a3c21f5"
+  },
+  {
+    "workId": "f3eac708-f3cd-4e28-eb78-08df52bb1a7c",
+    "authorName": "Georg von Laodicea",
+    "title": "Brief an die Arianer in Alexandria (Fragment)",
+    "directory": "werke/Georg von Laodicea/Brief an die Arianer in Alexandria (Fragment)",
+    "contentRevision": "sha256:5e11fb7cc3aada9bd7b582def2e2f24155efcbb3017ef6dc3473847f4610a537"
   },
   {
     "workId": "294e72b1-9cdd-40e0-1cdb-08df40afae0d",
@@ -7721,6 +7784,13 @@
     "contentRevision": "sha256:bb89d9dd67ea268b9688aa51e136b237aafc1303a309d55019d8d0c4633b7c48"
   },
   {
+    "workId": "5ca4704a-b437-45f2-eb70-08df52bb1a7c",
+    "authorName": "Liberius von Rom",
+    "title": "Briefe, Aussprüche und zugehörige Dokumente (Epistolae et dicta)",
+    "directory": "werke/Liberius von Rom/Briefe, Aussprüche und zugehörige Dokumente (Epistolae et dicta)",
+    "contentRevision": "sha256:971b01439b6b78e9f3b196771d1a117085db148b2f1b9b84125d45a93c715e34"
+  },
+  {
     "workId": "8574fa1e-cd27-45b0-9fed-08dedab9088e",
     "authorName": "Lucifer von Calaris",
     "title": "Niemand darf in Abwesenheit gerichtet oder verurteilt werden, Buch 1",
@@ -7768,6 +7838,13 @@
     "title": "Kommentar zum Galaterbrief, Buch 2",
     "directory": "werke/Marius Victorinus/Kommentar zum Galaterbrief/Kommentar zum Galaterbrief, Buch 2",
     "contentRevision": "sha256:6946db41789c64d3368f21a8d3332ef3b165cd1bf1e5049f3351063bc2f3ef34"
+  },
+  {
+    "workId": "a657f175-0dd2-4938-0101-08df530b9d4b",
+    "authorName": "Marius Victorinus",
+    "title": "Über die Annahme des Wortes homoousios",
+    "directory": "werke/Marius Victorinus/Über die Annahme des Wortes homoousios",
+    "contentRevision": "sha256:aa61a5c0250121324534ca5e020e828ebae11437d16ac7814cd51fe5533eb64c"
   },
   {
     "workId": "9cad1e76-1f2f-4399-70cb-08df3a508666",
@@ -7922,6 +7999,13 @@
     "title": "Über die Natur des Menschen",
     "directory": "werke/Nemesius von Emesa/Über die Natur des Menschen",
     "contentRevision": "sha256:47e4e5ef0bd7398a9e482350ba6742c81babfab874613452bad27e540458571e"
+  },
+  {
+    "workId": "5e193384-334f-4283-eb71-08df52bb1a7c",
+    "authorName": "Nestorius",
+    "title": "Der Basar des Herakleides, Buch 1",
+    "directory": "werke/Nestorius/Der Basar des Herakleides/Der Basar des Herakleides, Buch 1",
+    "contentRevision": "sha256:a2ac405cb242208eaf721469859a208a67591e300065c62240cfd348711c0369"
   },
   {
     "workId": "4ce1955b-9151-4e16-2949-08df34102cbd",
@@ -9646,6 +9730,13 @@
     "contentRevision": "sha256:ab9e014306cf5b8bb702e95d621468fcbfb0531dc1f618fc6f24d38833f96442"
   },
   {
+    "workId": "1ec4377f-a5c6-451c-eb6e-08df52bb1a7c",
+    "authorName": "Pachomius",
+    "title": "Unterweisungen des Pachomius (koptische Fassung)",
+    "directory": "werke/Pachomius/Unterweisungen des Pachomius (koptische Fassung)",
+    "contentRevision": "sha256:a8cfcd1ddf4dcf7dbb1456f622a54c64c093d4dfa3d3ace8aa41859c85d60395"
+  },
+  {
     "workId": "4044b410-625f-40d1-eb36-08df52bb1a7c",
     "authorName": "Pacian von Barcelona",
     "title": "1. Brief an Sympronian",
@@ -9700,6 +9791,13 @@
     "title": "Brief an Akakios von Beröa über die Wiederaufnahme der Gemeinschaft",
     "directory": "werke/Papst Innozenz I/Brief an Akakios von Beröa über die Wiederaufnahme der Gemeinschaft",
     "contentRevision": "sha256:4ab44a5fb695a528a4bb8bb37f910f2132d300c8c6670223abeccecf7572b1f1"
+  },
+  {
+    "workId": "738e5f66-b03b-4d31-0102-08df530b9d4b",
+    "authorName": "Papst Innozenz I.",
+    "title": "Brief an Theophilus über Johannes Chrysostomus",
+    "directory": "werke/Papst Innozenz I/Brief an Theophilus über Johannes Chrysostomus",
+    "contentRevision": "sha256:c3ab78125cd5097520986523693d2dc4abdb44a4b7b7a8eb71a910239edf13e6"
   },
   {
     "workId": "2100370b-0465-4e4d-4b2e-08df38325ec5",
@@ -9854,6 +9952,13 @@
     "title": "16. Predigt über die zwei Besessenen",
     "directory": "werke/Petrus Chrysologus/Predigten/16. Predigt über die zwei Besessenen",
     "contentRevision": "sha256:6c0ee3661bfd62f105cae92a8fb09abeacabce50466a82fc682f450c4c75009e"
+  },
+  {
+    "workId": "35264db3-4c04-49bf-0103-08df530b9d4b",
+    "authorName": "Petrus Chrysologus",
+    "title": "160. Predigt zum Erscheinungsfest",
+    "directory": "werke/Petrus Chrysologus/Predigten/160. Predigt zum Erscheinungsfest",
+    "contentRevision": "sha256:873ad319c35de042f705da0bbc121cdffc9cce0676cc6254d340cc653db4305c"
   },
   {
     "workId": "8f55df8a-b6e1-406b-02f5-08df3837a918",
@@ -10283,6 +10388,13 @@
     "contentRevision": "sha256:0223dcf9e224628973ac8e597e82ac07434f2914dfbb7986fe7f4391b7381310"
   },
   {
+    "workId": "f614ef24-cab4-467e-e588-08df53c5ac47",
+    "authorName": "Potamius von Lissabon",
+    "title": "Brief an Athanasius",
+    "directory": "werke/Potamius von Lissabon/Brief an Athanasius",
+    "contentRevision": "sha256:30435903c6afe6b67bb4a64ec16eecfde7dbfb7f541f1d510a367dd7c717436f"
+  },
+  {
     "workId": "e88d2d84-9a1e-4718-9306-08df2ab9dfd2",
     "authorName": "Potamius von Lissabon",
     "title": "Über Lazarus",
@@ -10465,11 +10577,25 @@
     "contentRevision": "sha256:a3bdabd10fe72dcd77d16ae034d8505119d92787bcff71f60fcdec6e884c6afd"
   },
   {
+    "workId": "39a2cb52-dace-43e8-eb6c-08df52bb1a7c",
+    "authorName": "Salvian von Marseille",
+    "title": "Gegen die Habgier, Buch 2",
+    "directory": "werke/Salvian von Marseille/Gegen die Habgier/Gegen die Habgier, Buch 2",
+    "contentRevision": "sha256:2fb6662c64acef40c23e8a7412787d73284b6eb69b368dcd3b6ce908593ea537"
+  },
+  {
     "workId": "057b885b-b436-4a1b-eb66-08df52bb1a7c",
     "authorName": "Salvian von Marseille",
     "title": "Gegen die Habgier, Buch 3",
     "directory": "werke/Salvian von Marseille/Gegen die Habgier/Gegen die Habgier, Buch 3",
     "contentRevision": "sha256:fbe8716f124a02f42dabaa1c9514dd8e48e03b4511312c258c5d563a211a6c59"
+  },
+  {
+    "workId": "7aac68d5-396f-4bfa-eb6d-08df52bb1a7c",
+    "authorName": "Salvian von Marseille",
+    "title": "Gegen die Habgier, Buch 4",
+    "directory": "werke/Salvian von Marseille/Gegen die Habgier/Gegen die Habgier, Buch 4",
+    "contentRevision": "sha256:23ea10aedd8f229133df7daace47fed4491bf2fffefef840552c248b5405b95b"
   },
   {
     "workId": "202f42b8-73c9-4556-19ae-08df47d17bd6",
@@ -10917,7 +11043,7 @@
     "authorName": "Tertullian",
     "title": "Über die Kleidung der Frauen, Buch 1",
     "directory": "werke/Tertullian/Über die Kleidung der Frauen/Über die Kleidung der Frauen, Buch 1",
-    "contentRevision": "sha256:ed4a08500fd9abd1576c0ccb25c4d35802c52b4bad843074361da5ec307e8e19"
+    "contentRevision": "sha256:8b32341609a39ccb5ae0dfaeffbf5e1bdbfc28ee0295f8979d9ee402771a5c8b"
   },
   {
     "workId": "873dbdc2-df28-47bd-4369-08decf6e5e28",
@@ -11121,6 +11247,13 @@
     "title": "Akten des Maximilian von Theveste",
     "directory": "werke/Unbekannt/Akten des Maximilian von Theveste",
     "contentRevision": "sha256:b38e03f5e0190d142ab7afc00ddea3eb0f3fbb08cab671d406f8797be95d560f"
+  },
+  {
+    "workId": "a53c45bf-ff4e-477b-eb7c-08df52bb1a7c",
+    "authorName": "Unbekannt",
+    "title": "Ausgewählte Religionsdekrete aus dem Codex Theodosianus",
+    "directory": "werke/Unbekannt/Ausgewählte Religionsdekrete aus dem Codex Theodosianus",
+    "contentRevision": "sha256:317f4ef81dd89898241e672533bd0f5b0a95175f6661df961b547a1d2cf87a69"
   },
   {
     "workId": "38f5d4f1-83ee-4250-0580-08df01ed0f99",
@@ -11340,6 +11473,13 @@
     "contentRevision": "sha256:b572c6c5241d7d2d6adca84f469a1c93a304d1c3ac8097ebf35093aa85041153"
   },
   {
+    "workId": "6f3b5214-33d9-413d-eb79-08df52bb1a7c",
+    "authorName": "Unbekannt",
+    "title": "Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)",
+    "directory": "werke/Unbekannt/Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)",
+    "contentRevision": "sha256:c18e3494f1274745c1f7c9a26a2dc672cd2e6d9c634083dbf11caa5a6a92c6bb"
+  },
+  {
     "workId": "1b10a810-b053-4977-9bac-08df505d1c19",
     "authorName": "Unbekannt",
     "title": "Über den Tag des Herrn, Fassung A",
@@ -11394,6 +11534,13 @@
     "title": "12. Homilie über die Bewahrung des Friedens",
     "directory": "werke/Valerian von Cimiez/Homilien/12. Homilie über die Bewahrung des Friedens",
     "contentRevision": "sha256:71c32ee520e85ce5e705f29aa1384c2254b8df6a00041e786c5b67d884525b93"
+  },
+  {
+    "workId": "9957e412-d850-4387-eb51-08df52bb1a7c",
+    "authorName": "Valerian von Cimiez",
+    "title": "13. Homilie über die Bewahrung des Friedens",
+    "directory": "werke/Valerian von Cimiez/Homilien/13. Homilie über die Bewahrung des Friedens",
+    "contentRevision": "sha256:72d34a0945ce837702af64dd525d3224f0ab0fad430988bd160d028f0471b883"
   },
   {
     "workId": "178796bc-a138-49fb-eb52-08df52bb1a7c",
@@ -11550,11 +11697,74 @@
     "contentRevision": "sha256:edf733d36140f4e2cfa7c6e8a7f34989834f779752f62922a8307292af320a1f"
   },
   {
+    "workId": "e5e6e6cb-ad18-481e-62fc-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 1 – Über die Genesis gegen die Arianer",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 1 – Über die Genesis gegen die Arianer",
+    "contentRevision": "sha256:79bc2d6d545e35a024fcfb88453add4caad068d7ac9f046845a1c21a2ce1b506"
+  },
+  {
     "workId": "50d1ee6b-3a20-4be3-1916-08dd59d317fa",
     "authorName": "Zeno von Verona",
     "title": "Schrift 10 - Habsucht 2",
     "directory": "werke/Zeno von Verona/Buch 1/Schrift 10 - Habsucht 2",
     "contentRevision": "sha256:abf740e27195f23ccd8615d907211bd002466a5630c0f583e5083e2d3b3b9413"
+  },
+  {
+    "workId": "38c1d88b-fd95-4818-6303-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 10 – Über Abraham I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 10 – Über Abraham I",
+    "contentRevision": "sha256:eaf87a33668aa0f89a6605a77aaed831cb2f7fa31f5805733affe02553cf24ad"
+  },
+  {
+    "workId": "0846d505-48a2-47b8-1cfe-08dd7c21a0c5",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 11 - Habsucht 3",
+    "directory": "werke/Zeno von Verona/Buch 1/Schrift 11 - Habsucht 3",
+    "contentRevision": "sha256:07d6bff87dde6dc3d95535b19a1928aab5e62594aa94567e8bf280398ceb90a7"
+  },
+  {
+    "workId": "193c7d73-d4ea-4e00-6304-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 11 – Über Abraham II",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 11 – Über Abraham II",
+    "contentRevision": "sha256:02434f66996725090ea1539291b0347d9ff10c4966145d2501a0c5eaa84e77ea"
+  },
+  {
+    "workId": "6190d4ee-07a8-402c-6305-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 12 – Über Abraham III",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 12 – Über Abraham III",
+    "contentRevision": "sha256:0f1f85eb53bebf0e08e53d82279f6634a2e8f0e16fef8c4e2f6d164ab75b37ec"
+  },
+  {
+    "workId": "e6cf4544-1421-427e-62fa-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 12 – Über Geist und Leib",
+    "directory": "werke/Zeno von Verona/Buch 1/Schrift 12 – Über Geist und Leib",
+    "contentRevision": "sha256:891731d18e2797c86735654065661f59cb2de55c948588de31ef5cfb9fd4660a"
+  },
+  {
+    "workId": "54ca792b-22d3-4306-481f-08deae7e3625",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 13 - Über die Beschneidung",
+    "directory": "werke/Zeno von Verona/Buch 1/Schrift 13 - Über die Beschneidung",
+    "contentRevision": "sha256:340cf7ef1abc51e0565eb80bdedbc239da83011ba0d9483ae73d7a556715d86d"
+  },
+  {
+    "workId": "2536b4fd-811a-45bc-6306-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 13 – Über Jakobs Traum",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 13 – Über Jakobs Traum",
+    "contentRevision": "sha256:082d9563c6d1d1a437899cfb4fcb6121739dd78d4ed3b5583194a0ceb5280a4f"
+  },
+  {
+    "workId": "7efbbd74-5895-446f-1af3-08dee57549b8",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 14 - Über Juda",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 14 - Über Juda",
+    "contentRevision": "sha256:79c201e1d7c8d9e41f771533920fa1ffca98b2b4a7ee70a183841417744cb3c6"
   },
   {
     "workId": "eb3a9b5f-921d-4c8a-9308-08df2ab9dfd2",
@@ -11564,11 +11774,123 @@
     "contentRevision": "sha256:a627ad7dc9aeab6006e5898c928bfbf4788e15290c385e56e2a34338ea91a0d0"
   },
   {
+    "workId": "b3f8d3e8-77af-46fa-6307-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 15 – Über Ijob",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 15 – Über Ijob",
+    "contentRevision": "sha256:024e69d9761e19de0aff5702df796d99e74d0f160fd1055cce5f20c8c243eb35"
+  },
+  {
+    "workId": "4ea5cd3d-416d-458b-6308-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 16 – Über Susanna",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 16 – Über Susanna",
+    "contentRevision": "sha256:8c7805533fbdf20ad7fb359c8b8253757f6ca77c2dfcd3b13410adc1957493d8"
+  },
+  {
+    "workId": "cd24b378-651d-4d20-62fb-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 16 – Über die Auferstehung",
+    "directory": "werke/Zeno von Verona/Buch 1/Schrift 16 – Über die Auferstehung",
+    "contentRevision": "sha256:7cff041ff35363329da15314a6ae1eaa4a5eccd999c9b3a8cc853233fcbff2ab"
+  },
+  {
+    "workId": "3bda5f29-908d-4c1f-6309-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 18 – Zum Gedenktag des heiligen Arcadius",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 18 – Zum Gedenktag des heiligen Arcadius",
+    "contentRevision": "sha256:1986394960c495da556f2f9c043f0c0fe256121c0d21a0f974097ed3ffe65d4b"
+  },
+  {
+    "workId": "23f80a00-ff4e-45a0-630a-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 19 – Lasst uns den Menschen machen nach unserem Bild",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 19 – Lasst uns den Menschen machen nach unserem Bild",
+    "contentRevision": "sha256:873f516940dae0e4b9fb25684c549f2572ca60f9ddb2bdb70849fa4c7a753c49"
+  },
+  {
     "workId": "c6725ca1-9bce-47b3-5921-08dd47626c49",
     "authorName": "Zeno von Verona",
     "title": "Schrift 2 - Hoffnung, Glaube und Liebe",
     "directory": "werke/Zeno von Verona/Buch 1/Schrift 2 - Hoffnung, Glaube und Liebe",
     "contentRevision": "sha256:ac456ef72beff185a169f54c6c72fe18508b0faf89ed898f47586c1f737dd751"
+  },
+  {
+    "workId": "72d32ead-4ed2-452d-62fd-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 2 – Über die Genesis",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 2 – Über die Genesis",
+    "contentRevision": "sha256:52f66f58e88da432862bceeb3ef3b0e6c5fbe8efd42e4410ed8cdc512200ab7e"
+  },
+  {
+    "workId": "4cc541d2-d80b-42f6-630b-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 20 – Eine weitere Auslegung zur Erschaffung des Menschen",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 20 – Eine weitere Auslegung zur Erschaffung des Menschen",
+    "contentRevision": "sha256:be35eeb8d6704ed99ae142438ce63ea765876f47e320eca49d37890c8f1c04ff"
+  },
+  {
+    "workId": "13fd8648-4525-4a85-630c-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 21 – Über den hundertsten Psalm",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 21 – Über den hundertsten Psalm",
+    "contentRevision": "sha256:673694f219865fd479c8357c257e3af2ab184739ddbdd8bd0f58beccedbafed0"
+  },
+  {
+    "workId": "96571b88-1c23-48bc-630d-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 22 – Über Jesaja I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 22 – Über Jesaja I",
+    "contentRevision": "sha256:2bb38ea3c1f4ff33230dcf799321f60531718abc9fd73b4bca0efc496c13d4ce"
+  },
+  {
+    "workId": "53ed408b-6a86-4d73-630e-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 23 – Über Jesaja II",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 23 – Über Jesaja II",
+    "contentRevision": "sha256:04baa0686b3d711cb251caedd70e1520232ce8ce825a8f3ab12a6b397fdc37d9"
+  },
+  {
+    "workId": "2d682e24-8239-4225-630f-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 24 – Über Jesaja III",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 24 – Über Jesaja III",
+    "contentRevision": "sha256:e9852e826b123d79d19236305989f237e78591c47e17706ca8d212eecca23f4e"
+  },
+  {
+    "workId": "4d1fd17f-15e3-48ca-6310-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 25 – Über Jesaja IV",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 25 – Über Jesaja IV",
+    "contentRevision": "sha256:583c399edc673f36dc6d99cf60d4814889275d01499e14456b4cacbcb126c2a3"
+  },
+  {
+    "workId": "d4203405-4669-4fb4-6311-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 26 – Über Jesaja V",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 26 – Über Jesaja V",
+    "contentRevision": "sha256:f6a71a4eb5860fe608cfe1857d29961203d3c85a3d01c806a7282ebcbddfc02e"
+  },
+  {
+    "workId": "f21553d6-d302-42e4-6312-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 27 – Über Jesaja VI",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 27 – Über Jesaja VI",
+    "contentRevision": "sha256:57c23827f2ee6e5fbee2c52e5137b21cba3f996a5238ab77fae3bd84895777d9"
+  },
+  {
+    "workId": "8f2bfe89-26a9-41a7-6313-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 28 – Über Jesaja VII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 28 – Über Jesaja VII",
+    "contentRevision": "sha256:a4af58a18f985e003f1cbeea39f53b266ad62def8fd73ae69d080e24d46a4a3b"
+  },
+  {
+    "workId": "3b90d5fd-db43-4b3a-6314-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 29 – Über Jesaja VIII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 29 – Über Jesaja VIII",
+    "contentRevision": "sha256:fec78f74811ed06296343598e61f53d02c5d1438b54d8613563e11ec42ad2876"
   },
   {
     "workId": "9efb4277-ea8a-4406-1abb-08dd47dad99d",
@@ -11578,11 +11900,165 @@
     "contentRevision": "sha256:df10b8af025d495ec08243d0f9de156bae53a1fabcc31f118f3c040f0fea5761"
   },
   {
+    "workId": "8b002147-e8f1-40b5-62fe-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 3 – Über die ewige Zeugung des Gottessohnes I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 3 – Über die ewige Zeugung des Gottessohnes I",
+    "contentRevision": "sha256:d75ff0084d3dbae1f5f003dbe39a66c5672082230aff7569ade4ff25218c4d93"
+  },
+  {
+    "workId": "82015e58-070f-47f3-6315-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 30 – Einladung zum Taufbrunnen I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 30 – Einladung zum Taufbrunnen I",
+    "contentRevision": "sha256:acd2b0eac19050b0b599e6aad1d6cb354859fd341e80bdc8eed7e387ed91aa07"
+  },
+  {
+    "workId": "a5829d15-bf69-4cd0-6316-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 31 – Einladung zum Taufbrunnen II",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 31 – Einladung zum Taufbrunnen II",
+    "contentRevision": "sha256:7fd1ff34a5248f9b657825f52f4c06aa49172362130d6368072b743f43e355ec"
+  },
+  {
+    "workId": "076e2108-9c6a-4a94-6317-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 32 – Einladung zum Taufbrunnen III",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 32 – Einladung zum Taufbrunnen III",
+    "contentRevision": "sha256:4d01dd2240060917e12b2105a3a5c964bed365e7188b544891c7a1af16b454da"
+  },
+  {
+    "workId": "63840cc4-c429-4584-6318-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 33 – Einladung zum Taufbrunnen IV",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 33 – Einladung zum Taufbrunnen IV",
+    "contentRevision": "sha256:76aba814df350a22b29c3665aea0cabc63416b01b90c01d572a432e9d4411d4b"
+  },
+  {
+    "workId": "22c1799e-acc8-4603-6319-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 34 – Einladung zum Taufbrunnen V",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 34 – Einladung zum Taufbrunnen V",
+    "contentRevision": "sha256:d6a74fbe3237889b748c6ea05583a612c414a160c10534d328dce148203c02b8"
+  },
+  {
+    "workId": "a7d11f2b-0817-4305-631a-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 35 – Einladung zum Taufbrunnen VI",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 35 – Einladung zum Taufbrunnen VI",
+    "contentRevision": "sha256:28e4dd2834dc0d8bcc4c0d72cbacffaee5e7136770c3a0ba21381ac11ddabf97"
+  },
+  {
+    "workId": "a2075908-b227-48b7-631b-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 36 – Einladung zum Taufbrunnen VII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 36 – Einladung zum Taufbrunnen VII",
+    "contentRevision": "sha256:ab3b214c53ab136a27c2b4c096fc127c977ce5b73754719a2d93c8759b8af4e2"
+  },
+  {
+    "workId": "ae1cd1af-bed6-4f0c-631c-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 37 – Einladung zum Taufbrunnen VIII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 37 – Einladung zum Taufbrunnen VIII",
+    "contentRevision": "sha256:1a7113e108f977ed65d692ddd9d16cbd0b24adb41eb1d182693350fa825487b5"
+  },
+  {
+    "workId": "1ec6a199-94df-47ab-631d-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 38 – An die Neugetauften I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 38 – An die Neugetauften I",
+    "contentRevision": "sha256:4f00ef0cf8510a248f669fdb386ed253b3d577bfb112f97606bb6860a9859c9c"
+  },
+  {
+    "workId": "0222a1ca-ed0e-421d-631e-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 39 – An die Neugetauften II",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 39 – An die Neugetauften II",
+    "contentRevision": "sha256:852a1a624a638518e176d1d9e80093332f8e851b4c72afe37e697d19b03c5332"
+  },
+  {
     "workId": "46e9dec3-d223-4217-c5c0-08dd484bc1b3",
     "authorName": "Zeno von Verona",
     "title": "Schrift 4 - Die Keuschheit",
     "directory": "werke/Zeno von Verona/Buch 1/Schrift 4 - Die Keuschheit",
     "contentRevision": "sha256:95115084a476ca8ba6ebd46e93b5f98db40bbe33d4862558a345cf7901111724"
+  },
+  {
+    "workId": "e6796071-de3f-4699-62ff-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 4 – Über die ewige Zeugung des Gottessohnes II",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 4 – Über die ewige Zeugung des Gottessohnes II",
+    "contentRevision": "sha256:4d72d25fe80e854a8c4234f9ef771983146dea6a63a25ed80383efd9b1fafebc"
+  },
+  {
+    "workId": "4f93e7e5-54b9-48a3-631f-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 40 – An die Neugetauften III",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 40 – An die Neugetauften III",
+    "contentRevision": "sha256:560381f2ad0d596d3bf918e5d804f8fba03076b1866393ce9d8bb3d8672ee243"
+  },
+  {
+    "workId": "3674817f-6265-476f-6320-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 41 – An die Neugetauften IV",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 41 – An die Neugetauften IV",
+    "contentRevision": "sha256:02d5f042c7bb4d18f2d9a5ff72cea840905b9d9c77b56e8466b949b953cd5169"
+  },
+  {
+    "workId": "220cadef-91ae-45b3-6321-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 42 – An die Neugetauften V",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 42 – An die Neugetauften V",
+    "contentRevision": "sha256:1f90596a223f90cc5e57bc6abbc0884a95e0cd20dd2bf5801404f79a85be142b"
+  },
+  {
+    "workId": "1f1e46f0-2f5c-431a-bd58-08df2ca19583",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 43 – An die Neugetauften",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 43 – An die Neugetauften",
+    "contentRevision": "sha256:97a8213c02977fa77f161b1961fa0766bfc5e96253f337c714ad92040b631282"
+  },
+  {
+    "workId": "80af5918-f1a4-41fe-6322-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 44 – An die Neugetauften VII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 44 – An die Neugetauften VII",
+    "contentRevision": "sha256:8364f6aec05f30a822f8625fa8a146864e269b3b0d63860ae5f51b6786d3786c"
+  },
+  {
+    "workId": "43024edc-b4d2-45fd-6323-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 45 – Über Ostern I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 45 – Über Ostern I",
+    "contentRevision": "sha256:fe4c096422f61e4b071aabc46e0c984ee769a9b245dfae9fe60c11c0aeeb34ab"
+  },
+  {
+    "workId": "ba2612ee-bf21-48cf-6324-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 46 – Über Ostern II",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 46 – Über Ostern II",
+    "contentRevision": "sha256:7e168b792a7a7d11db3708e59bd8dc8490a3006cf945e7c93f24aa2c4efad63e"
+  },
+  {
+    "workId": "3ab4ddb9-a21e-4c58-6325-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 47 – Über Ostern III",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 47 – Über Ostern III",
+    "contentRevision": "sha256:b14749a234a8c3c00b2f1f3dddbd93981006e76d28a541e035310d15a9dd1e7d"
+  },
+  {
+    "workId": "b6e9275e-7b59-430b-6326-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 48 – Über Ostern IV",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 48 – Über Ostern IV",
+    "contentRevision": "sha256:27edf27373e28a51ccffb0eee196f58a88d0f296446e5b01b0af124ce62923ab"
+  },
+  {
+    "workId": "5777702d-62e5-4311-6327-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 49 – Über Ostern V",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 49 – Über Ostern V",
+    "contentRevision": "sha256:718167a06a23a9ae03a924a1d021780924a26670534eb0183b5dfb3644de0bc0"
   },
   {
     "workId": "22885147-3147-4846-c197-08dd487807e7",
@@ -11592,11 +12068,60 @@
     "contentRevision": "sha256:bb004658bcb099024d5e63a016ea7f49376360eff3e9565748a4890417fe06d3"
   },
   {
+    "workId": "98175af4-b36a-452c-6300-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 5 – Über den Glauben an die ewige Zeugung des Gottessohnes",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 5 – Über den Glauben an die ewige Zeugung des Gottessohnes",
+    "contentRevision": "sha256:daac30e4facb219330d3adf81f9faf87bef28b32c7d6bd21b2570d55593c10b3"
+  },
+  {
+    "workId": "3c6d4663-a1d0-4f7d-6328-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 50 – Über Ostern VI",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 50 – Über Ostern VI",
+    "contentRevision": "sha256:54fea131ce3d4092d758f5ab8e5d07fbf1424dd53c74cb28264d645d262a038a"
+  },
+  {
+    "workId": "aafe2d91-f752-40ba-6329-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 51 – Über Ostern VII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 51 – Über Ostern VII",
+    "contentRevision": "sha256:edd22ba2cd50f75edc2b375a813bddcfe4917518e7f6be3f84c1f0ec97b3a2ed"
+  },
+  {
+    "workId": "11a25617-e73c-4424-632a-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 52 – Über Ostern VIII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 52 – Über Ostern VIII",
+    "contentRevision": "sha256:324be493c8ff9c2305b8f7894ad29321e94a3109b2e9d2e5217f9106e6de172e"
+  },
+  {
+    "workId": "c475dd8f-d13e-4437-632b-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 53 – Über Ostern IX",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 53 – Über Ostern IX",
+    "contentRevision": "sha256:03dd78c9ed7b53744ac52418743ec78e5068bf5e257b945ca09ebfc47d34ce07"
+  },
+  {
     "workId": "a59ed1b4-baa7-44e2-b01d-08dd4946bf57",
     "authorName": "Zeno von Verona",
     "title": "Schrift 6 - Geduld",
     "directory": "werke/Zeno von Verona/Buch 1/Schrift 6 - Geduld",
     "contentRevision": "sha256:d0b02d231e6f55f5e45fcc852038c94ef5049d33b6883974504df3ef5acc9260"
+  },
+  {
+    "workId": "f9ebca2a-7dc1-483f-6301-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 6 – Wenn Christus das Reich dem Vater übergibt",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 6 – Wenn Christus das Reich dem Vater übergibt",
+    "contentRevision": "sha256:c1a190912a97bca727a1138191ecab68497fdaf4026d23a67f35cf251b09f566"
+  },
+  {
+    "workId": "02b2584a-e917-4da6-632c-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 69 – Über Daniel I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 69 – Über Daniel I",
+    "contentRevision": "sha256:0226fb639a931b37a1d7a9124b5ab131d26be9573e0c32b5b7e9b2a02497f22f"
   },
   {
     "workId": "a1f173a1-43e4-4198-a802-08dd4b9f0322",
@@ -11606,6 +12131,69 @@
     "contentRevision": "sha256:8a2acf2b7b6d3860095d7dafe6529b4d61e2dac2a56f806cd9a37dd0e239066e"
   },
   {
+    "workId": "af97a6ea-c7ce-4680-6302-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 7 – Über die Geburt des Herrn I",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 7 – Über die Geburt des Herrn I",
+    "contentRevision": "sha256:bd609a2e5f2432ba43ca04bf6c14a20e30246d570ccda6b37ab48bbbffdae78f"
+  },
+  {
+    "workId": "3b85f748-9117-474c-632d-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 70 – Über Daniel II",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 70 – Über Daniel II",
+    "contentRevision": "sha256:2c32c94754b9f23339625cceea96c0f0e9bf1bab420b3d9b116fac30d1d6f241"
+  },
+  {
+    "workId": "3dfaf304-6af4-4fb5-632e-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 71 – Über Daniel III",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 71 – Über Daniel III",
+    "contentRevision": "sha256:1c03cc2b9cd20e0310e6d724d3f70001e85b32b41ae7a08e5f4623277e7e994e"
+  },
+  {
+    "workId": "409dc57b-e3d4-4fa8-632f-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 72 – Über Daniel IV",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 72 – Über Daniel IV",
+    "contentRevision": "sha256:06508184c37241917e7c6a313ad0f2303be115486893f6fb339abf62f9ec16de"
+  },
+  {
+    "workId": "b6f61a12-bb46-4618-6330-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 73 – Über Daniel V",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 73 – Über Daniel V",
+    "contentRevision": "sha256:46cb9d5da50d257f33094a2bea3a4dcf2f64551242483de2a66dbbec57b76e0d"
+  },
+  {
+    "workId": "d2fced47-37c4-4ecc-6331-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 74 – Über Daniel VI",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 74 – Über Daniel VI",
+    "contentRevision": "sha256:29779061d10bb164cad536900a79d13173d1be818503294eb3303c2dc88d44b8"
+  },
+  {
+    "workId": "d0321002-1218-410c-6332-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 75 – Über Daniel VII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 75 – Über Daniel VII",
+    "contentRevision": "sha256:4167ffc2336048dce166e585931c28218ca7ffa2f35ab17efb580801b6274d08"
+  },
+  {
+    "workId": "34dd34cc-5b64-42a1-6333-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 76 – Über Daniel VIII",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 76 – Über Daniel VIII",
+    "contentRevision": "sha256:ee174a4ac337f47ff00c80467a879c392f727b8e9ce9534e38f5510cfad169b0"
+  },
+  {
+    "workId": "4797d137-5f93-473b-6334-08df532aa56c",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 77 – Über Daniel IX",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 77 – Über Daniel IX",
+    "contentRevision": "sha256:b457d4f647c52f574c71cb7405ebdc21037f57f4d9c07b8c070c432c495f3d21"
+  },
+  {
     "workId": "d5bbd161-2b42-48f5-d6d0-08dd57ef5a1c",
     "authorName": "Zeno von Verona",
     "title": "Schrift 8 - Furcht",
@@ -11613,11 +12201,25 @@
     "contentRevision": "sha256:053ba508e6032b7e2c2f5785003ad1c17fe440045db509e92a0846f89f0c972e"
   },
   {
+    "workId": "c6c78acf-63bc-4742-59b8-08deb3e82ecc",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 8 - Über die Geburt des Herrn 2",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 8 - Über die Geburt des Herrn 2",
+    "contentRevision": "sha256:cc63f1cb15792c798f3c2922cc4ef8557dad4e05c9f9dc8c33a3bb0d8b8c85a1"
+  },
+  {
     "workId": "9ea0e7eb-b1d7-4583-d6bc-08dd5904dfa2",
     "authorName": "Zeno von Verona",
     "title": "Schrift 9 - Habsucht 1",
     "directory": "werke/Zeno von Verona/Buch 1/Schrift 9 - Habsucht 1",
     "contentRevision": "sha256:f33f7381cf082c5b10119cea0a5b8fef4eeb61890014341d07d505992a80e08b"
+  },
+  {
+    "workId": "0ddc01b3-3e29-4209-59b9-08deb3e82ecc",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 9 - Über die Geburt und Majestät des Herrn",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 9 - Über die Geburt und Majestät des Herrn",
+    "contentRevision": "sha256:8ffe88e7da14223faf1151921de38d86a76b41ada45c2f896ee30876772fd905"
   },
   {
     "workId": "974af723-aa94-44a0-efa0-08df374b6d26",

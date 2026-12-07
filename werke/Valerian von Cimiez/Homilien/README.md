@@ -20,6 +20,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [10. Homilie über die Schmarotzer](10.%20Homilie%20%C3%BCber%20die%20Schmarotzer/) · 5 Kapitel
 - [11. Homilie über das Rühmen im Herrn](11.%20Homilie%20%C3%BCber%20das%20R%C3%BChmen%20im%20Herrn/) · 7 Kapitel
 - [12. Homilie über die Bewahrung des Friedens](12.%20Homilie%20%C3%BCber%20die%20Bewahrung%20des%20Friedens/) · 7 Kapitel
+- [13. Homilie über die Bewahrung des Friedens](13.%20Homilie%20%C3%BCber%20die%20Bewahrung%20des%20Friedens/) · 7 Kapitel
 - [14. Homilie über die Demut](14.%20Homilie%20%C3%BCber%20die%20Demut/) · 7 Kapitel
 - [15. Homilie über das Martyrium](15.%20Homilie%20%C3%BCber%20das%20Martyrium/) · 5 Kapitel
 - [16. Homilie über das Martyrium](16.%20Homilie%20%C3%BCber%20das%20Martyrium/) · 5 Kapitel

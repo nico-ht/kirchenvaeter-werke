@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Briefe](Briefe/) · 2 Werke
+- [Briefe](Briefe/) · 3 Werke
 - [Die wörtliche Auslegung von Genesis](Die%20w%C3%B6rtliche%20Auslegung%20von%20Genesis/) · 12 Werke
 - [Fragen zum Heptateuch](Fragen%20zum%20Heptateuch/) · 7 Werke
 - [Gegen die Akademiker](Gegen%20die%20Akademiker/) · 3 Werke
@@ -16,7 +16,6 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
-- [Brief 185 an Bonifatius – Über die Zurechtweisung der Donatisten](Brief%20185%20an%20Bonifatius%20%E2%80%93%20%C3%9Cber%20die%20Zurechtweisung%20der%20Donatisten/) · 11 Kapitel
 - [Fragen zu den Evangelien, Buch 1: Fragen zu Matthäus](Fragen%20zu%20den%20Evangelien%2C%20Buch%201%20Fragen%20zu%20Matth%C3%A4us/) · 47 Kapitel
 - [Redewendungen im Heptateuch, Buch 2: Redewendungen in Exodus](Redewendungen%20im%20Heptateuch%2C%20Buch%202%20Redewendungen%20in%20Exodus/) · 35 Kapitel
 - [Unvollendetes Buch über die wörtliche Auslegung der Genesis](Unvollendetes%20Buch%20%C3%BCber%20die%20w%C3%B6rtliche%20Auslegung%20der%20Genesis/) · 16 Kapitel
