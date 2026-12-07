@@ -1,0 +1,14 @@
+# Gegen die Habgier, Buch 2 – Kapitel 15: Äußere Feinde schaden nur dem Leib, doch wer sich im Sterben selbst enterbt, schadet seiner Seele auf ewig
+
+Autor: Salvian von Marseille
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/salvian-von-marseille/gegen-die-habgier-buch-2#kapitel-9a618d2e-175b-44b4-511f-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da es sich so verhält, sagt mir bitte, ihr alle, die ihr Christus liebt: Kann es überhaupt Menschen geben, die so erbarmungslos und so grausam gegen ihre Feinde sind wie diese gegen sich selbst? Denn niemand ist so wild und unmenschlich, dass er nicht wenigstens dann davon ablässt, seine Gegner zu verfolgen, wenn es für sie schon keine Hoffnung mehr gibt und sie im Sterben liegen\. Diese aber verfolgen sich selbst noch im Sterben\. Ist es nicht Verfolgung, wenn ein Mensch sich selbst enterbt, sich aller seiner Güter beraubt und sich gleichsam selbst in die Verbannung treibt? Kann es eine schlimmere geben? Und das geschieht nicht nach allgemeinem Brauch oder auf gewohnte Weise, sondern auf eine neue und überaus grausame Art\. Denn alle Verbannten werden zwar dem Leib nach fortgeschickt, doch ihr Geist wird nicht mit verbannt\. Auch wenn ihr Fleisch gefangen ist, bleiben sie im Herzen doch frei, wenn sie es wollen\. Wovon wir hier aber sprechen, ist eine neue Art der Verbannung, eine Qual: Hier wird die Seele selbst in die Verbannung geschickt, hier wird der Geist seiner eigenen Habe beraubt\. O wie viel weniger schlimm sind doch die Feinde von außen, die leiblichen Feinde\! Denn jene sind nur Feinde des Leibes, ihr aber seid auch Feinde der Seele\. Verglichen mit euren Untaten wiegt der Hass jener Feinde also leicht\. Denn alles, was in dieser Welt Schaden anrichtet, ist leicht zu ertragen\. Was einem aber in der Ewigkeit die Kehle durchschneiden wird, das wiegt schwer, das bringt Verderben\. Darum sagt der Retter selbst: „Fürchtet euch nicht vor denen, die den Leib töten können, die Seele aber nicht[^bible-c1732409-4bb5-4154-8585-a739ab6ce5ec]\.“ Leicht zu ertragen ist also der Hass, der dem Leib schadet, der Seele aber nicht[^bible-c1732409-4bb5-4154-8585-a739ab6ce5ec]\. Denn wenn der Leib verletzt wird, nimmt die Seele keinen Schaden, und die Leiden des Fleisches tun der Seligkeit des Geistes keinen Abbruch\. Was den ganzen Menschen ohne Ende verdammen wird, das also ist das Übel, das sich nicht sühnen lässt, das sich überhaupt nicht ermessen lässt\. Darum sind eure Feinde für euch weniger schlimm als ihr selbst\. Denn der Tod setzt jeder Feindschaft ein Ende\. Ihr aber geht so gegen euch selbst vor, dass ihr eurer eigenen Feindschaft nicht einmal nach dem Tod entkommt\.
+
+## Bibelverweise
+
+[^bible-c1732409-4bb5-4154-8585-a739ab6ce5ec]: Mt 10,28
