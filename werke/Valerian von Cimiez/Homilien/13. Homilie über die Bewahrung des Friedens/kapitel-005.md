@@ -1,0 +1,17 @@
+# 13\. Homilie über die Bewahrung des Friedens – Kapitel 5: Feindesliebe bleibt nicht bei der Gesinnung stehen, sondern bewährt sich in tätiger Hilfe und aufrichtiger Fürbitte
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/13-homilie-ueber-die-bewahrung-des-friedens#kapitel-d1ea8eb0-77a5-44b5-4fd6-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wie viel aber der eine durch seine Geduld gewinnt, wenn nur der andere tobt, lässt sich gar nicht ermessen\. Denn wer sich zur Wehr setzt, zieht doppelt so viele Schläge auf sich; wer dagegen die Hände zurückhält, während der andere zuschlägt, erspart sich einen schlimmeren Streit\. „Tut denen Gutes, die euch hassen\![^bible-de7b95e3-8781-4410-9c6f-0d58fcd6729a]“ Der erste Schritt ist der, von dem wir schon gesprochen haben: deinen Feind zu lieben[^bible-de7b95e3-8781-4410-9c6f-0d58fcd6729a]\. Der zweite ist, deinem Feind Gutes zu tun[^bible-de7b95e3-8781-4410-9c6f-0d58fcd6729a]\. Denn beim ersten wird dir gezeigt, wie du gesinnt sein sollst, beim zweiten wird von dir eine Tat der Barmherzigkeit verlangt\. Es ist nämlich etwas anderes, einen Feind zu lieben, als einem Menschen in seiner Not beizustehen\. Deine Liebe richtet also bei deinem Feind wenig aus, wenn du den hungern lässt, den du zu lieben behauptest\. Hört, was Paulus sagt: „Wenn dein Feind Hunger hat, gib ihm zu essen; wenn er Durst hat, gib ihm zu trinken\. Denn wenn du das tust, häufst du glühende Kohlen auf seinen Kopf\.[^bible-c915106e-b1ff-4143-80bb-33dd1de9a599]“ Hier steht, soweit ich sehe, die Barmherzigkeit im Dienst der Grausamkeit\. Warum also sollte einer nicht unbesorgt sein Geld für seine Feinde ausgeben, wenn doch die Stunde der versprochenen Vergeltung auf ihn wartet? Wer zögert, Erbarmen zu zeigen, weiß gewiss nicht, wie man zürnt\. Das Glück eines Sieges wird aber ohne Zweifel noch übertroffen, wenn man seinen Feind gerettet und das Unrecht vergolten hat\. An eben dieser Stelle heißt es weiter: „Betet für die, die euch verleumden\![^bible-a1596ab4-b504-4a2c-b483-67013eb28771]“ Hier redet der Herr ohne Zweifel denen ins Gewissen, die es im Herzen nicht ehrlich meinen\. Denn er wusste, dass eine Liebe, die nur aus Worten besteht, und selbst eine großzügige Gabe oft nicht willkommen sind\. Dass du also das Almosen, das dich rächt, nicht widerwillig gegeben hast, zeigst du, wenn du die Wunden deines Feindes in inständigem Gebet dem himmlischen Arzt anvertraust und unter vielen Tränen um rettende Hilfe flehst\. „Liebt eure Feinde\![^bible-de7b95e3-8781-4410-9c6f-0d58fcd6729a]“ Wenn uns geboten ist, unsere Feinde zu lieben[^bible-de7b95e3-8781-4410-9c6f-0d58fcd6729a], wie steht es dann, meint ihr, um einen, der seinen Bruder in gottloser Feindseligkeit verfolgt, ohne dass ihn irgendein Unrecht dazu gereizt hätte? Von einem solchen Menschen hat der Apostel, wie mir scheint, gesagt: „Wer seinen Bruder ohne Grund hasst, ist ein Mörder\.[^bible-e3600ab8-e694-4431-b356-65de22e8375c]“ Und tatsächlich: Wenn einer einen Unschuldigen mit seinem Hass verfolgt, ist es, als hätte er einen Menschen getötet\.
+
+## Bibelverweise
+
+[^bible-a1596ab4-b504-4a2c-b483-67013eb28771]: Lk 6,28
+[^bible-c915106e-b1ff-4143-80bb-33dd1de9a599]: Röm 12,20
+[^bible-de7b95e3-8781-4410-9c6f-0d58fcd6729a]: Lk 6,27
+[^bible-e3600ab8-e694-4431-b356-65de22e8375c]: 1Joh 3,15

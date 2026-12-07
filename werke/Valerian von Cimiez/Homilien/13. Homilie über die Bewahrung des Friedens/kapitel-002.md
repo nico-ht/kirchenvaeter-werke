@@ -1,0 +1,10 @@
+# 13\. Homilie über die Bewahrung des Friedens – Kapitel 2: Wie Demut, Frieden und rechtes Handeln im christlichen Gesetz die Strenge des alten Rechts mildern
+
+Autor: Valerian von Cimiez
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerian-von-cimiez/13-homilie-ueber-die-bewahrung-des-friedens#kapitel-6bef8f8f-8639-476e-4fd3-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nicht ohne Grund, meine Lieben, wollte unser Christus, dass die Gebote des gegenwärtigen und des Alten Testaments einen einzigen Leib bilden\. Er wusste, dass kein Teil ohne die Hilfe des anderen Bestand haben kann, und so ist es tatsächlich\. Denn wo ein Richter Strenge walten lässt, muss Güte sie stets mäßigen\. So besteht jeder Trank, meine Lieben, mit dem die Heilkunst den Menschen Hoffnung auf Genesung gibt, aus bitteren und süßen Zutaten\. Fehlt einem Arzt aber das nötige Wissen, um den Trank richtig zu mischen, so bereitet er den Kranken auf der Suche nach einem Heilmittel tödliche Gifte\. Wenn er die herben Kräutersäfte nicht im rechten Gewichtsverhältnis zu mischen weiß, fachen diese Gifte von außen her alle Schmerzen noch an\. Ebenso ist auch das Gesetz, meine Lieben, das dem christlichen Recht sein Maß gibt, aus Bitterem und Süßem bereitet, das heißt aus alten und gegenwärtigen Vorschriften\. Denn den Sündern ist es zuwider, für die Gerechten dagegen ist es ganz aus süßen Worten gefügt\. Das geht so weit, dass es den Gerechten das Himmelreich verheißt, den Sündern aber mit dem Höllenfeuer droht\. Wer nun so weise ist, hier durch die Zugabe von Demut und Frieden das rechte Maß der Mischung zu wahren, wird dabei durch das strengere Recht keinen Schaden erleiden\. Denn wie sich jeder herbe Trank durch die Süße des Honigs leicht mildern lässt, so ist es auch nicht schwer, die Bitterkeit des alten Rechts durch rechtschaffenes Handeln zu mildern\.
