@@ -1,0 +1,18 @@
+# Schrift 12 – Über Geist und Leib – Kapitel 1: Warum der Herr schon vor seiner Menschwerdung Menschensohn heißt, ohne im Himmel als Mensch geboren zu sein
+
+Autor: Zeno von Verona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/zeno-von-verona/schrift-12-ueber-geist-und-leib#kapitel-d64b0c54-5487-4cdc-6b5d-08df532aa35b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wer das Buch des Mose über die Entstehung der Natur immer wieder zur Hand nimmt und darin liest, um das heilige Gesetz kennenzulernen oder anzugreifen, könnte uns mit einer verfänglichen Frage zum Wort des Apostels zusetzen\. Wir erleben ja täglich, wie viel Freude die Leute an spitzfindigen Wortgefechten haben\. Der Apostel sagt: „Der erste Mensch ist aus dem Lehm der Erde, der zweite aus dem Himmel[^bible-2ab886a8-8047-41da-bdda-04dea6d8a56f]\.“ Nun steht doch außer Zweifel, dass Gott nur einen einzigen Menschen aus dem Lehm der Erde formte[^bible-4b202758-ef70-4ba3-91ee-485e3e09812a] und ihm eine Frau aus der Seite löste, zum Trost in der Ehe[^bible-b59cfd27-7525-4f80-9913-e22c60289d89]\. Von diesen beiden stammt das ganze Menschengeschlecht ab\. Aus demselben Buch lässt sich dagegen weder nachweisen, dass der Himmlische dort erwähnt wird, noch dass er geschaffen oder geboren wurde\. Hinzu kommt, dass schon die Reihenfolge der Nennung verkehrt ist\. Denn es ist widersinnig und absurd, dass der Zweite unsterblich und der Sterbliche der Erste sein soll: Unsterblichkeit lässt keine zeitliche Abfolge zu, Sterblichkeit dagegen schon\. Ist aber der Himmlische der Erste, wozu musste dann auch noch ein Irdischer geschaffen werden? Ein ähnliches Wort aus dem Evangelium lässt sich mit einem Einwand derselben Art angreifen\. Es steht nämlich geschrieben: „Niemand ist in den Himmel hinaufgestiegen außer dem, der vom Himmel herabgestiegen ist, dem Menschensohn, der im Himmel war[^bible-e29fb5b6-7b65-46bf-b953-a9635d0f287e]\.“ Wie könnte ein Menschensohn im Himmel geboren werden, um vom Himmel herabzusteigen? Und welches Menschen Sohn könnte er sein? Dem Himmel sind doch sowohl die Wohnstatt als auch die Natur des Menschen fern\. Nun schärfe deinen Verstand, Leser, und du wirst die Wahrheit finden\. Wer im Himmel war, ist vom Himmel herabgestiegen[^bible-e29fb5b6-7b65-46bf-b953-a9635d0f287e]\. Wer herabgestiegen ist, ist derselbe, der auch in den Himmel hinaufgestiegen ist[^bible-695c0b40-cb90-4bc4-9f7a-277451ef7ca9]: der Menschensohn, der im Himmel war[^bible-e29fb5b6-7b65-46bf-b953-a9635d0f287e], Menschensohn dem Namen nach, nicht der Natur nach\. Denn der Herr hat sich nicht zweimal mit Fleisch bekleidet\. Doch so musste er verkündet werden, weil er es vorab, noch ehe er war, was er werden wollte, durch ein Vorausbild ebenso wie durch zahlreiche Weissagungen kundgetan hatte\. Die Bezeichnung „Sohn Gottes“ bezieht sich also auf den unaussprechlichen Ursprung, die Bezeichnung „Menschensohn“ auf das Mysterium\. Ich will versuchen, das Verborgene dieses Mysteriums mit einer klaren Darlegung wie mit einem Schlüssel zu erschließen, damit jeder ohne Mühe Gottes Vorsehung und die Kraft der Verbindung von Fleisch und Seele erkennen kann und ebenso, wo das höchste Gut des Menschen liegt\.
+
+## Bibelverweise
+
+[^bible-2ab886a8-8047-41da-bdda-04dea6d8a56f]: 1Kor 15,47
+[^bible-4b202758-ef70-4ba3-91ee-485e3e09812a]: Gen 2,7
+[^bible-695c0b40-cb90-4bc4-9f7a-277451ef7ca9]: Eph 4,9–Eph 4,10
+[^bible-b59cfd27-7525-4f80-9913-e22c60289d89]: Gen 2,21–Gen 2,22
+[^bible-e29fb5b6-7b65-46bf-b953-a9635d0f287e]: Joh 3,13
