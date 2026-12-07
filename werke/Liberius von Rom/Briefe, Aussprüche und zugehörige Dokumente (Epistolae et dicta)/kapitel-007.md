@@ -1,0 +1,19 @@
+# Briefe, Aussprüche und zugehörige Dokumente \(Epistolae et dicta\) – Kapitel 7: Liberius weiß sich den Verbannten in ihrem Bekenntnis verbunden und bittet sie um Gebet und Nachricht aus Mailand
+
+Autor: Liberius von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/liberius-von-rom/briefe-aussprueche-und-zugehoerige-dokumente-epistolae-et-dicta#kapitel-8e2f4a0f-a8a7-4f25-517e-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Brief von Papst Liberius an Eusebius, Dionysius und Lucifer, die in der Verbannung leben\. Er beglückwünscht sie zum Ruhm ihres Bekenntnisses, vertraut sich ihren Gebeten an und bittet sie, ihm über alles zu berichten, was sich in Mailand zugetragen hat\.
+
+Auch wenn der Feind des Menschengeschlechts unter dem Deckmantel des Friedens umso heftiger gegen die Glieder der Kirche gewütet zu haben scheint, so hat doch euer herausragender und einzigartiger Glaube gezeigt, dass ihr euch schon hier vor Gott bewährt habt, ihr im Herrn so geliebten Priester\. Schon jetzt hat er euch als Märtyrer für die künftige Herrlichkeit ausgewiesen\. Zwischen dem Schmerz darüber, dass ihr fern seid, und der Freude über euren Ruhm weiß ich einfach nicht, mit welchen Worten des Lobes, mit welch jubelnder Stimme ich die Verdienste eurer Tapferkeit verkünden soll\. Nur eines weiß ich: Mein Trost wird für euch glaubhafter sein, wenn ihr glaubt, dass ich mit euch zusammen in die Verbannung gestoßen worden bin\. Noch immer warte ich in Ungewissheit darauf, und es schmerzt mich sehr, dass ein so harter Zwang mich einstweilen von eurer Gemeinschaft trennt\. Ich hatte mir ja gewünscht, ihr überaus treuen Brüder, mich als Erster für euch alle hinzugeben[^bible-c0353931-5da2-4872-8247-e4c30d090d73], damit ihr vielmehr an mir ein Beispiel solchen Ruhmes hättet\. Doch darin mag die Siegespalme für eure Verdienste liegen: Ihr habt im Glauben standgehalten und so als Erste den strahlenden Ruhm des Bekenntnisses erlangt\. Darum bitte ich euch, ihr Lieben: Glaubt, dass ich bei euch bin\. Spürt, dass ich euch in dieser Verbundenheit nicht fern bin, und versteht, wie sehr es mich schmerzt, einstweilen von eurer Gemeinschaft getrennt zu sein\. Wie großen Ruhm ihr erlangt habt, könnt ihr umso besser daran erkennen: Wer in einer Verfolgung gekrönt wurde, konnte allein die blutigen Schwerter des Verfolgers zu spüren bekommen\. Ihr dagegen, in allem ergebene Soldaten Gottes, habt sogar falsche Brüder[^bible-925b1a8a-632d-4c5c-8f9c-4bb9ba8d886e] als Feinde erlebt und den Sieg über ihre Treulosigkeit davongetragen\. Je mehr ihre Gewalt in dieser Welt wachsen konnte, desto größer ist, wie sich zeigt, die Ehre, die sie den heiligen Priestern damit als Lohn einbringen\.
+
+Seid also der himmlischen Verheißung gewiss\. Da ihr Gott näher gekommen seid, hebt mich, euren Mitpriester und Diener Gottes, mit euren Gebeten zum Herrn empor, damit wir die Anstürme, die über uns hereinbrechen, einigermaßen ertragen können\. Sie schlagen uns ja schon dann, wenn wir Tag für Tag von ihnen hören, immer schwerere Wunden\. So möge der Herr mich euch gleichzumachen geruhen, ohne dass der Glaube verletzt oder der Bestand der katholischen Kirche angetastet wird\. Weil ich verlässlicher erfahren möchte, was sich bei der Zusammenkunft selbst zugetragen hat, bitte ich euch inständig, heilige Brüder: Schreibt mir alles wahrheitsgetreu\. So kann mich euer Zuspruch umso mehr stärken, sei es im Herzen, das von den verschiedenen Gerüchten gequält wird, sei es am Leib, dessen Kräfte schon nachgelassen haben\. Gott möge euch unversehrt erhalten, meine Herren und Brüder\.
+
+## Bibelverweise
+
+[^bible-925b1a8a-632d-4c5c-8f9c-4bb9ba8d886e]: 2Kor 11,26
+[^bible-c0353931-5da2-4872-8247-e4c30d090d73]: 2Kor 12,15
