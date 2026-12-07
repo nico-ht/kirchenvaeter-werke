@@ -1,0 +1,10 @@
+# Unterweisungen des Pachomius \(koptische Fassung\) – Kapitel 45: Auch Weltentsagung schützt nicht vor dem Gericht: Christus fordert Rechenschaft für den Umgang mit den Brüdern
+
+Autor: Pachomius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/pachomius/unterweisungen-des-pachomius-koptische-fassung#kapitel-c9e79f24-9085-453d-5155-08df52bb1b20).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch seht, nun liegt der Kampf vor uns\. Lassen wir nicht nach, damit wir der Sünde nicht als Sklaven dienen\. Wir sind dazu eingesetzt worden, der Welt zu leuchten\. Niemand soll durch uns zu Fall kommen\. Legen wir uns Schweigen auf, denn viele sind dadurch gerettet worden\. Seid nüchtern, Brüder\! Rechnen wir nicht miteinander ab, damit man nicht mit uns abrechnet, wenn die Stunde der Strafen kommt\. Selbst wenn ihr jungfräulich lebt, selbst wenn ihr der Welt entsagt habt, selbst wenn ihr Einsiedler seid, wird er dennoch zu uns sagen: ‚Gebt mir, was mir gehört, samt Zinsen\!‘ Er wird uns Vorwürfe machen und sagen: ‚Wo ist das Gewand für den Hochzeitssaal? Wo ist das Licht der Lampen? Wenn du mein Sohn bist, wo bleibt dann die Ehrfurcht vor mir? Wenn du mich in dieser Welt gehasst hast, dann geh fort von mir, denn ich kenne dich nicht\. Wenn du deinen Bruder gehasst hast, dann bist du meinem Reich fremd\. Wenn du mit deinem Bruder im Streit gelegen und ihm nicht vergeben hast, dann wird man dir die Hände auf den Rücken binden, dir die Füße fesseln und dich hinaus in die Finsternis werfen\. Dort wird es Weinen und Zähneknirschen geben\. Wenn du deinen Bruder geschlagen hast, wird man dich in die Hände erbarmungsloser Engel geben, und sie werden dich für immer mit Peitschen aus Feuer geißeln\. Du hast meinem Bild keine Beachtung geschenkt\. Du hast mich geschmäht, mich verhöhnt und mich beschämt\. Darum werde ich dir keine Beachtung schenken, wenn dich die Not bedrängt\.
