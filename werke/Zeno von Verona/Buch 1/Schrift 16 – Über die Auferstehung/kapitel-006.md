@@ -1,0 +1,14 @@
+# Schrift 16 – Über die Auferstehung – Kapitel 6: Maßlose Totenklage widerspricht der Hoffnung auf Auferstehung, die den Tod als Übergang in ein besseres Leben begreift
+
+Autor: Zeno von Verona
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/zeno-von-verona/schrift-16-ueber-die-auferstehung#kapitel-4f1f476f-16b2-4837-6b6b-08df532aa35b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn das so ist, warum glaubst du, Christ, dann nicht an die kommende Auferstehung? Warum beklagst du so hartnäckig die, die aus dem Verderben dieser Welt in ein besseres Dasein hinübergehen? Was für ein Frevel\! Da rast eine Mutter in heidnischer Verblendung wie von Sinnen am Leichnam ihres Kindes\. Sie hat sich das Kleid zerrissen, das Haar zerrauft und die Wangen zerkratzt; ihre ganze Brust ist blau von den vielen Schlägen\. Und sie denkt nicht an die Mutter der Makkabäer\. Als Antiochus wütete, hat jene, gewappnet mit der Hoffnung auf das Kommende, bereitwillig alle sieben Söhne auf einmal \(ich will nicht sagen: zu Grabe getragen, sondern vielmehr\) durch ihr Zureden selbst getötet, ihnen zum Heil[^bible-35c2e936-1760-43e9-8794-5c84c60a34f6]\. Denn sie vertraute in ihrer Frömmigkeit darauf, ihre Söhne für Gott geboren zu haben, nicht für die Welt\. Da beteuert eine Frau, sie könne die Einsamkeit nach dem Verlust ihres Mannes nicht ertragen\. Sie klagt über die kalte Seite des Bettes, das ihr nun so schmerzlich weit geworden ist\. Mit gehässigen Worten schürt sie Hass gegen Gott\. Mit unheiligem Geheul unterbricht sie bisweilen sogar die heiligen Feiern, bei denen Gottes Priester ihm gewöhnlich die Entschlafenen anvertrauen\. Sie entstellt ihr ganzes Äußeres mit widerlichem Schmutz und drückt den laut beklagten Leichnam an sich\. Mit immer neuen Küssen wärmt sie seine kalten Lippen\. Sie wäscht den ganzen Leib mit einem Regen von Tränen und bedeckt ihn mit ihrem eigenen Haar, das sie dafür opfert\. Mit ihren jämmerlichen Worten treibt sie selbst die, die der Verlust gar nicht betrifft, zu noch heftigerem Weinen\. Je reicher sie ist, desto mehr stellt sie ihren Schmerz zur Schau\. Dabei wird die Unglückliche vor lauter Schmerz gleich darauf wieder heiraten \(wenn es doch nur bei diesem einen Mal bliebe\!\)\. Hier, ja hier sehe ich nicht, wie sich jemand rechtfertigen könnte\. Denn es findet sich gewiss jemand, der sagen kann: „Wenn es eine Auferstehung gibt, warum klagst du? Wenn du es aus Liebe zu deinem Mann tust, warum heiratest du dann später wieder?“ Es ist abscheulich, Brüder, weder der Ehe in Liebe verbunden noch Gott im Glauben treu zu bleiben\. Dieser Vorwurf gilt auch den Männern\.
+
+## Bibelverweise
+
+[^bible-35c2e936-1760-43e9-8794-5c84c60a34f6]: 2Makk 7,20–2Makk 7,29
