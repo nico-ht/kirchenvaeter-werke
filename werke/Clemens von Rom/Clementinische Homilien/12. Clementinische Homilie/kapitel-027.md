@@ -1,0 +1,10 @@
+# 12\. Clementinische Homilie – Kapitel 27: Gott richtet aus Erbarmen mit den Opfern, doch gerechtes Richten setzt Vollmacht und Vorauswissen voraus
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-12#kapitel-e772ae09-298c-4607-4164-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da fragte ich: „Ist also auch Gott, der, wie du uns lehrst, einst richten wird, kein Menschenfreund?“ Petrus erwiderte: „Du sagst genau das Gegenteil\. Gerade weil er richten wird, ist er ein Menschenfreund\. Denn er liebt die, die Unrecht erlitten haben, und hat Erbarmen mit ihnen\. Darum bestraft er die, die Unrecht getan haben\.“ Ich fragte: „Bin ich also ein Menschenfreund, wenn auch ich den Guten Gutes tue, die aber, die Unrecht tun, entsprechend dem Unrecht bestrafe, das sie anderen Menschen angetan haben?“ Petrus antwortete: „Wenn du neben dem Vorauswissen auch die Vollmacht zu richten hättest, würdest du damit recht handeln\. Aufgrund der dir erteilten Vollmacht würdest du die Menschen verurteilen, die Gott geschaffen hat, und dank deines Vorauswissens würdest du dich beim Richten nicht irren: Die einen würdest du als Gerechte freisprechen, die anderen als Ungerechte verurteilen\.“ Darauf sagte ich: „Was du sagst, ist richtig und wahr\. Denn ohne Vorauswissen kann niemand richtig urteilen\. Mitunter scheinen Menschen gut zu sein, tun aber heimlich Verbotenes; andere sind gut, werden jedoch wegen der Verleumdungen ihrer Feinde für böse gehalten\. Selbst wenn jemand mit der Vollmacht, zu foltern und zu verhören, Gericht hält, ist damit noch nicht gewährleistet, dass er in jedem Fall gerecht urteilt\. Denn manche waren Mörder, hielten aber die Folter aus und wurden als Unschuldige freigelassen\. Andere dagegen waren unschuldig, hielten die Folter aber nicht aus, legten ein falsches Geständnis ab und wurden als Schuldige bestraft\.“

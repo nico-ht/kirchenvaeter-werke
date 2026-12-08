@@ -1,0 +1,10 @@
+# 12\. Clementinische Homilie – Kapitel 10: Clemens’ Vater lässt ihn in Rom zurück, sucht die Vermissten auf See und bleibt selbst verschollen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-12#kapitel-3a5c037e-7bb2-4d59-4153-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als mein Vater das hörte, war er wie betäubt vor Kummer\. Er wusste nicht, wohin er sich wenden sollte, um nach ihnen zu suchen\. So nahm er mich mit und ging nach Portus hinunter\. Dort fragte er immer wieder viele Leute, wo sich vor vier Jahren ein Schiffbruch ereignet habe, den sie selbst gesehen oder von dem sie gehört hätten\. Jeder nannte einen anderen Ort\. Darauf fragte mein Vater weiter, ob sie den Leichnam einer Frau gesehen hätten, der zusammen mit kleinen Kindern an Land gespült worden sei\. Als er hörte, sie hätten an vielen Orten viele Leichen gesehen, stöhnte er auf\. Doch die Sorge um die Seinen ließ ihm keine Ruhe, und er fragte wider alle Vernunft weiter: Er versuchte ja, ein so weites Meer abzusuchen\. Aber man konnte es ihm nachsehen, denn aus Liebe zu denen, die er suchte, ließ er sich von leeren Hoffnungen täuschen\. Schließlich vertraute er mich der Obhut anderer an und ließ mich, damals zwölf Jahre alt, in Rom zurück\. Er selbst ging unter Tränen nach Portus hinunter, bestieg ein Schiff und stach in See, um nach ihnen zu suchen\. Seitdem habe ich bis heute keinen Brief von ihm bekommen und weiß auch nicht mit Sicherheit, ob er noch lebt oder tot ist\. Ich vermute eher, dass auch er irgendwo gestorben ist: Entweder ist er dem Kummer erlegen oder er hat Schiffbruch erlitten\. Dafür spricht, dass seit seiner Abreise nun schon das zwanzigste Jahr angebrochen ist und ich in all der Zeit nichts Sicheres über ihn gehört habe\.“
