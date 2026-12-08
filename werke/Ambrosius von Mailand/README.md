@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Briefe](Briefe/) · 1 Werk
+- [Briefe](Briefe/) · 2 Werke
 - [Die Klagen Hiobs und Davids](Die%20Klagen%20Hiobs%20und%20Davids/) · 4 Werke
 - [Die Sakramente](Die%20Sakramente/) · 6 Werke
 - [Kain und Abel](Kain%20und%20Abel/) · 2 Werke

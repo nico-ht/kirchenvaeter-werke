@@ -8,4 +8,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werke
 
+- [Brief 57 an Kaiser Eugenius](Brief%2057%20an%20Kaiser%20Eugenius/) · 12 Kapitel
 - [Brief 69](Brief%2069/) · 7 Kapitel

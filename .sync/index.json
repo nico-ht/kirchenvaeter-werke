@@ -112,6 +112,13 @@
     "contentRevision": "sha256:2287400253d8ca366692313b242d6cab3e2cc698600238e4f6b0aad403d54fb2"
   },
   {
+    "workId": "dbcda2ef-3176-44ed-e809-08df54365b84",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Brief 57 an Kaiser Eugenius",
+    "directory": "werke/Ambrosius von Mailand/Briefe/Brief 57 an Kaiser Eugenius",
+    "contentRevision": "sha256:e64571d4aa5d59f98f4df2f6d34d40a7ebb05c96ca081774ff244d89fed4354a"
+  },
+  {
     "workId": "00470617-d0c8-4c27-329f-08dd341bea74",
     "authorName": "Ambrosius von Mailand",
     "title": "Brief 69",
@@ -2359,6 +2366,62 @@
     "contentRevision": "sha256:8f9cc75e2b514023edb2d7c2934f3f46f98eb5e73a1a0e97fbbecd45166a52ee"
   },
   {
+    "workId": "46aa14d1-4733-4b8d-fdf9-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "1. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/1. Clementinische Homilie",
+    "contentRevision": "sha256:6c4562d2759a4d705bc6294fdd7cadc2680e56566cc6620526a2497232bb5c65"
+  },
+  {
+    "workId": "cd8441d8-f508-4263-fe00-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "12. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/12. Clementinische Homilie",
+    "contentRevision": "sha256:d247c3915b34bd3c5fbd9cb2e1999cdad224cb8e1c919689dbfed4061dc532fd"
+  },
+  {
+    "workId": "f9afc14c-06b9-4d9b-fe01-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "14. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/14. Clementinische Homilie",
+    "contentRevision": "sha256:78f3d991ca7234ce43f137f89532070cdac2ec8bd44730aae2603a6624efc734"
+  },
+  {
+    "workId": "f8dfbef9-dee4-4080-fe02-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "15. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/15. Clementinische Homilie",
+    "contentRevision": "sha256:8cd21a5c5478c88c64e9f47241d39609bb4d5511c88a5596770eea61eb042102"
+  },
+  {
+    "workId": "be1c6de9-5e88-4505-fe03-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "16. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/16. Clementinische Homilie",
+    "contentRevision": "sha256:c266dd6600facda824068e8ab870847d2ee571fddcec20847c54845e51a502ce"
+  },
+  {
+    "workId": "2649862a-0468-4398-fe04-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "17. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/17. Clementinische Homilie",
+    "contentRevision": "sha256:f7c31e530a1b85d7280b40b4d132fc830d76f2637d06ae60e7f7a0b1dbec010e"
+  },
+  {
+    "workId": "7ae69846-c221-409f-fe05-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "18. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/18. Clementinische Homilie",
+    "contentRevision": "sha256:8c19b4e769b4b284ab270528f51468a4b0a285c3d2777428dcb008501eaf7fe5"
+  },
+  {
+    "workId": "8a05bfed-3425-42b7-fe06-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "19. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/19. Clementinische Homilie",
+    "contentRevision": "sha256:b54a00b2f4bbb8b4445fa2626acbba0e4a4333829727d93942ac534ffcbe2918"
+  },
+  {
     "workId": "2eedf9dd-e4a5-4800-726f-08dd13dac526",
     "authorName": "Clemens von Rom",
     "title": "2. Brief über die Jungfräulichkeit",
@@ -2371,6 +2434,62 @@
     "title": "2. Clemens",
     "directory": "werke/Clemens von Rom/2. Clemens",
     "contentRevision": "sha256:daa32480a245adbb13433f822483a48483a11081c46ca73fd6a1e0bfc28689d0"
+  },
+  {
+    "workId": "849e30b7-8506-477f-fdfc-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "2. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/2. Clementinische Homilie",
+    "contentRevision": "sha256:9e1d2def64bb831034e3eb5c36b6757a29edec6cadefe00289d623f7516c7965"
+  },
+  {
+    "workId": "e261ac8d-adab-41f4-fe07-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "20. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/20. Clementinische Homilie",
+    "contentRevision": "sha256:4dd9bfcc28a4270e4588d40fee8343760f1fd8d2454748caa0b0a2a76d5dca74"
+  },
+  {
+    "workId": "dd4436ac-a682-48d5-fdfd-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "4. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/4. Clementinische Homilie",
+    "contentRevision": "sha256:38140e1d35c8e298005c612b70538a324a2aabfbeb5702520ef2a7a685ffafa4"
+  },
+  {
+    "workId": "1c37cc68-8dd9-469a-fdfe-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "5. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/5. Clementinische Homilie",
+    "contentRevision": "sha256:960fdd2234a0c54e7bae06379e83cd8c2faa717abad5e24250f2c886141eb5ba"
+  },
+  {
+    "workId": "98b4a10c-e951-4901-fdff-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "6. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/6. Clementinische Homilie",
+    "contentRevision": "sha256:796b558d2095f6dd6a037b706a705320c40f05ee4ea345f4345bfdffcc3ea5b3"
+  },
+  {
+    "workId": "cbf0574e-4ac6-4cf2-fdf6-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "Beschwörung (Contestatio)",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/Beschwörung (Contestatio)",
+    "contentRevision": "sha256:712cd594105dd34b6f35587d8a6f9ea6efe9b4f16076f0ea272af364e94ffa46"
+  },
+  {
+    "workId": "733880ff-a9ea-40c2-fdf8-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "Brief des Clemens an Jakobus",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/Brief des Clemens an Jakobus",
+    "contentRevision": "sha256:33ea7bb7d4b7bfbbdef3bc5feb2b59277fd4eda009e2d54ffe6f7dbe8d5628fa"
+  },
+  {
+    "workId": "1e30f7b7-5cf3-4fbe-fdf5-08df549df7f4",
+    "authorName": "Clemens von Rom",
+    "title": "Brief des Petrus an Jakobus",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/Brief des Petrus an Jakobus",
+    "contentRevision": "sha256:336e1136646db6d6246606c219870f5f823d21e178377dc571fa36dc06f300da"
   },
   {
     "workId": "bbdf6254-f995-4761-89b9-08de3c1236d5",
@@ -7854,6 +7973,27 @@
     "contentRevision": "sha256:228e07a727744085bde4472b33dc5082b4d6211958d401ca85f5337e66c649bf"
   },
   {
+    "workId": "aa86bf95-6d96-4823-fdfb-08df549df7f4",
+    "authorName": "Martin I. von Rom",
+    "title": "Brief 17 aus dem Exil",
+    "directory": "werke/Martin I. von Rom/Brief 17 aus dem Exil",
+    "contentRevision": "sha256:dc3a05fd79ff9d5f3837ae8d295488a397df6aa040ca87f04ca32f7e83747a71"
+  },
+  {
+    "workId": "43de0ff7-1fae-48b0-fdf7-08df549df7f4",
+    "authorName": "Martin von Braga",
+    "title": "Über das Pascha",
+    "directory": "werke/Martin von Braga/Über das Pascha",
+    "contentRevision": "sha256:7375748590f1a43c82d22128a3dc38e147ce2baf1c0f0cb51763a9542c615ced"
+  },
+  {
+    "workId": "177e723a-1164-40c2-e807-08df54365b84",
+    "authorName": "Martin von Braga",
+    "title": "Über den Zorn",
+    "directory": "werke/Martin von Braga/Über den Zorn",
+    "contentRevision": "sha256:cbc182bab5320527512cc27369197b4f56170c9dbec28796dce921a2ae1f7fdc"
+  },
+  {
     "workId": "ca22fa4c-1b96-41dc-8259-08df38b108ae",
     "authorName": "Martin von Braga",
     "title": "Über die Besserung der Landleute",
@@ -8006,6 +8146,13 @@
     "title": "Der Basar des Herakleides, Buch 1",
     "directory": "werke/Nestorius/Der Basar des Herakleides/Der Basar des Herakleides, Buch 1",
     "contentRevision": "sha256:a2ac405cb242208eaf721469859a208a67591e300065c62240cfd348711c0369"
+  },
+  {
+    "workId": "9515deef-142f-4fa9-eb72-08df52bb1a7c",
+    "authorName": "Nestorius",
+    "title": "Der Basar des Herakleides, Buch 2",
+    "directory": "werke/Nestorius/Der Basar des Herakleides/Der Basar des Herakleides, Buch 2",
+    "contentRevision": "sha256:0922bd8f320b8f53fc75a541406520b09f5b51f0c6c9accfa3dddefb298f5792"
   },
   {
     "workId": "4ce1955b-9151-4e16-2949-08df34102cbd",
@@ -10654,11 +10801,25 @@
     "contentRevision": "sha256:01e8f88d8ce600bddafe38eb610d7d5e6b5506c15aea2ef244011a9775164d0b"
   },
   {
+    "workId": "5ebc1ee2-6186-41b5-e808-08df54365b84",
+    "authorName": "Sedulius",
+    "title": "A solis ortus cardine",
+    "directory": "werke/Sedulius/A solis ortus cardine",
+    "contentRevision": "sha256:c41d0206a7db162a94d6b1544203053def45c71908d8ccdfc2febcc654ca342b"
+  },
+  {
     "workId": "62f6137d-5226-4ec4-e830-08de248cd454",
     "authorName": "Serapion von Thmuis",
     "title": "Über den Vater und den Sohn",
     "directory": "werke/Serapion von Thmuis/Über den Vater und den Sohn",
     "contentRevision": "sha256:2f0b87b1c3e81da4cbcd81d06b9eb74663527917e771a218a5a7176b58c4dbae"
+  },
+  {
+    "workId": "d3d47e2e-ddc7-4956-fdf4-08df549df7f4",
+    "authorName": "Severian von Gabala",
+    "title": "Homilie zu Psalm 96",
+    "directory": "werke/Severian von Gabala/Homilie zu Psalm 96",
+    "contentRevision": "sha256:2eb06af63a3d1a772be0bdfb152eca9cd54d98d2147a8f19aa7c1724e56a4a1d"
   },
   {
     "workId": "4ed8feca-63ca-485d-13d9-08df504f7662",
@@ -10680,6 +10841,20 @@
     "title": "Predigt über „Gott sah alles, was er gemacht hatte“",
     "directory": "werke/Severian von Gabala/Predigt über „Gott sah alles, was er gemacht hatte“",
     "contentRevision": "sha256:a8baab1a50900048e5c5d67c137627e1abe625388e52c54943fc6c0828c64139"
+  },
+  {
+    "workId": "b2b25465-e440-43f5-fdf2-08df549df7f4",
+    "authorName": "Severian von Gabala",
+    "title": "Wie Adam seine Seele empfing und über das Leiden Christi",
+    "directory": "werke/Severian von Gabala/Wie Adam seine Seele empfing und über das Leiden Christi",
+    "contentRevision": "sha256:a13dde88f473727907bec610a8d0f5031cc2e7503ac89d4a51651aa47504897d"
+  },
+  {
+    "workId": "8a745985-a4a3-4355-fdf3-08df549df7f4",
+    "authorName": "Severian von Gabala",
+    "title": "Über den Glauben, das Naturgesetz und den Heiligen Geist",
+    "directory": "werke/Severian von Gabala/Über den Glauben, das Naturgesetz und den Heiligen Geist",
+    "contentRevision": "sha256:4c7f9f6aa973553948f83b1f26de6c0116c3d94b006433d6b58620a5cd24cfb9"
   },
   {
     "workId": "dfa76ed5-5bb0-4d3b-3633-08df5254b530",
@@ -11438,6 +11613,13 @@
     "contentRevision": "sha256:0d59e922b124ffdbdf59305fcdbdc96dd9c9053af66dae4ba2961e122fa97375"
   },
   {
+    "workId": "42a186e8-d2d6-4966-e80a-08df54365b84",
+    "authorName": "Unbekannt",
+    "title": "Vom Baum des Lebens",
+    "directory": "werke/Unbekannt/Vom Baum des Lebens",
+    "contentRevision": "sha256:67c0a612ae093873d1eae50d80d02de32e237472dca843140376ae455203034b"
+  },
+  {
     "workId": "da012c97-77fd-4904-d39b-08dd5a4cf805",
     "authorName": "Unbekannt",
     "title": "Vom Untergang Jerusalems, Buch 1",
@@ -11646,6 +11828,13 @@
     "title": "9. Homilie über die Barmherzigkeit",
     "directory": "werke/Valerian von Cimiez/Homilien/9. Homilie über die Barmherzigkeit",
     "contentRevision": "sha256:d39f132606122fd1ca0bae187de6fc2658d700ab8035ca938d0998aaf5c9e5f1"
+  },
+  {
+    "workId": "cb7dfeb9-54a2-4444-fdfa-08df549df7f4",
+    "authorName": "Valerius von Bierzo",
+    "title": "Lob der Egeria",
+    "directory": "werke/Valerius von Bierzo/Lob der Egeria",
+    "contentRevision": "sha256:ca08a9bfa39594d3eacd4369b43426b029565453a10623f634d00138ccb9b822"
   },
   {
     "workId": "c366b97c-fc2e-4f3e-eb30-08df52bb1a7c",

@@ -1,0 +1,16 @@
+# Lob der Egeria – Kapitel 1: Wie Egerias Pilgerfahrt zu den heiligen Stätten die Kraft der Tugend in weiblicher Schwachheit zeigt
+
+Autor: Valerius von Bierzo
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/valerius-von-bierzo/lob-der-egeria#kapitel-edb95dd7-50c5-49b8-40bd-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Brief zum Lob der hochseligen Egeria, von Valerius den Mönchsbrüdern im Bierzo übermittelt
+
+Ich bitte euch, heilige Brüder, die ihr Gott gefallt: Bedenkt mit wachem Herzen, wie sehr man sich in vielerlei Werken üben muss, um den Lohn des Himmelreichs zu erlangen\. Wenn wir die Taten betrachten, in denen sich die Tugenden der überaus tapferen und heiligen Männer zeigen, bewundern wir umso mehr, mit welch unbeirrbarer Kraft die Tugend in weiblicher Schwachheit wirkt\. Davon erzählt die außergewöhnliche Geschichte der hochseligen Egeria, die stärker war als alle Männer, die in der Welt leben\.
+
+Als also einst die lebenspendenden Anfänge des katholischen Glaubens und der unermessliche Lichtglanz der heiligen Religion endlich auch hier im äußersten Westen aufleuchteten, wohin sie erst spät vorgedrungen waren, wurde ebenjene hochselige Ordensfrau Egeria von brennender Sehnsucht nach Gottes Gnade ergriffen\. Die Macht des erhabenen Herrn stand ihr bei, als sie sich mit aller Kraft und furchtlosem Herzen auf den unermesslich weiten Weg durch die ganze Welt machte\. So gelangte sie Schritt für Schritt unter der Führung des Herrn zu den ersehnten, hochheiligen Stätten seiner Geburt, seines Leidens und seiner Auferstehung und zu den Leibern unzähliger heiliger Märtyrer in verschiedenen Provinzen und Städten\. Ihr Ziel war es, dort zu beten und aus dem, was sie erfuhr, Erbauung zu schöpfen\.
+
+Je mehr sie von der heiligen Lehre in sich aufnahm, desto heftiger loderte in ihrem Herzen die unbeschreibliche Flamme ihres heiligen Verlangens\. Daher durchforschte sie mit aller Gründlichkeit sämtliche Bücher des Alten und des Neuen Testaments\. Voll Eifer brach sie zu den Stätten der großen heiligen Wunder auf, die sie dort verzeichnet fand\. Sie lagen in den verschiedensten Gegenden der Welt, in Provinzen und Städten, auf Bergen und in anderen Einöden\. So viele Jahre ihre Pilgerfahrt auch dauerte, mit Gottes Hilfe erkundete sie doch jede dieser Stätten\. Schließlich gelangte sie in den Osten, wo sie voll tiefster Sehnsucht die hochberühmten Klöster besuchte, in denen die heiligen thebäischen Mönche in Gemeinschaft lebten, und ebenso die heiligen Klausen der Einsiedler\. Vom vielfachen Segen der Heiligen beschirmt und von der süßen Speise der Liebe gestärkt, wandte sie sich von dort aus allen Provinzen Ägyptens zu und forschte mit größter Sorgfalt nach allen Orten, an denen das Volk Israel auf seiner einstigen Wanderung gewohnt hatte\. In ihrer Schilderung pries sie all diese Provinzen aufs Schönste: Sie beschrieb im Einzelnen die Ausdehnung und die außerordentliche Fruchtbarkeit jeder Provinz, die eindrucksvollen Befestigungen der Städte und deren vielfältige Schönheiten\.

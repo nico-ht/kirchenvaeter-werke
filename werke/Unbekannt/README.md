@@ -31,6 +31,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Pseudo-Hippolyt: Predigt auf das heilige Pascha](Pseudo-Hippolyt%20Predigt%20auf%20das%20heilige%20Pascha/) · 63 Kapitel
 - [Sprüche der Wüstenväter (koptische Sammlung)](Spr%C3%BCche%20der%20W%C3%BCstenv%C3%A4ter%20%28koptische%20Sammlung%29/) · 126 Kapitel
 - [Streitgespräch gegen die Juden](Streitgespr%C3%A4ch%20gegen%20die%20Juden/) · 1 Kapitel
+- [Vom Baum des Lebens](Vom%20Baum%20des%20Lebens/) · 1 Kapitel
 - [Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)](Zeugnisse%20%C3%BCber%20einen%20Brief%20des%20Paulinus%20von%20Tyrus%20%28Urkunde%209%29/) · 4 Kapitel
 - [Über den Tag des Herrn, Fassung A](%C3%9Cber%20den%20Tag%20des%20Herrn%2C%20Fassung%20A/) · 6 Kapitel
 - [Über die Herrlichkeit des Martyriums](%C3%9Cber%20die%20Herrlichkeit%20des%20Martyriums/) · 30 Kapitel
