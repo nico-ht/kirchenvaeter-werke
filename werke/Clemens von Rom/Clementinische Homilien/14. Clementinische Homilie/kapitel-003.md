@@ -1,0 +1,10 @@
+# 14\. Clementinische Homilie – Kapitel 3: Weil ihm seine Frömmigkeit nicht half, hält der Alte das Schicksal für von Geburt an unabänderlich
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-14#kapitel-bc5e4925-af60-4492-416d-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Darauf begann der alte Mann zu sprechen: ‚Als ich sah, wie ihr euch nach dem Bad im Meer an den versteckten Ort zurückzogt, schlich ich näher und beobachtete euch\. Ich wollte sehen, was ihr tun würdet, sobald ihr dort im Verborgenen wärt\. Als ich euch beten sah, zog ich mich zurück\. Doch ihr tatet mir leid, und so wartete ich, um euch beim Herauskommen anzusprechen und davon abzubringen, euch täuschen zu lassen\. Denn es gibt weder einen Gott noch eine Vorsehung\. Vielmehr ist alles dem Schicksal unterworfen, das mit der Geburt feststeht\. Was ich selbst erlitten habe, hat mich fest davon überzeugt, und ich prüfe diese Lehre schon seit Langem eingehend\. Lass dich also nicht täuschen, mein Kind\. Ob du betest oder nicht, du musst erleiden, was dir von Geburt an bestimmt ist\. Denn wenn Gebete oder gute Taten etwas ausrichten könnten, stünde ich selbst besser da\. Wenn du dich nun von meinem ärmlichen Gewand hier nicht täuschen lässt, wirst du nicht bezweifeln, was ich sage\. Einst lebte ich im Überfluss, brachte den Göttern viele Opfer dar und gab auch den Bedürftigen viel\. Und doch konnte ich trotz meiner Gebete und meiner Frömmigkeit dem Los, das mir bestimmt war, nicht entgehen\.‘ Ich fragte: ‚Was hast du denn erlitten?‘ Er antwortete: ‚Das muss ich jetzt nicht erzählen\. Vielleicht erfährst du zum Schluss, wer ich bin, von wem ich abstamme und in welche Lebensumstände ich geraten bin\. Jetzt aber möchte ich, dass du davon überzeugt bist: Alles ist dem Schicksal unterworfen, das mit der Geburt feststeht\.‘
