@@ -1,0 +1,10 @@
+# 4\. Clementinische Homilie – Kapitel 21: Auch unentdeckter Ehebruch richtet Schaden an: Er kann die Erbfolge durchbrechen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-4#kapitel-7423da7e-505e-4360-410d-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+‚Aber warum‘, so der Einwand, ‚wird ein Mann nicht eifersüchtig, gerät nicht in Zorn, stiftet keinen Aufruhr und fängt keinen Krieg an, wenn er nichts vom Ehebruch seiner Frau weiß? Solche Taten sind also nicht von Natur aus böse\. Erst die unvernünftige Vorstellung der Menschen lässt sie als etwas Schreckliches erscheinen\.‘ Ich dagegen sage: Auch wenn es nicht zu diesen schlimmen Folgen kommt, kann der vertraute Umgang mit dem Ehebrecher die Frau dazu bringen, ihren Mann zu verlassen oder sogar Ränke gegen ihn zu schmieden, während sie noch mit ihm zusammenlebt, oder dem Ehebrecher zu geben, was ihr Mann sich mit Mühe erworben hat\. Wird sie während der Abwesenheit ihres Mannes vom Ehebrecher schwanger, will sie womöglich das Kind in ihrem Leib abtreiben, weil sie die Schande fürchtet, wenn der Ehebruch ans Licht kommt\. So kann sie zur Mörderin ihres Kindes werden oder bei der Abtreibung sogar mit ihm umkommen\. Wird sie dagegen vom Ehebrecher schwanger, während ihr Mann bei ihr ist, und bringt sie das Kind zur Welt, dann kennt das herangewachsene Kind seinen Vater nicht und hält den für seinen Vater, der es nicht ist\. So hinterlässt der Mann, der nicht sein Vater ist, bei seinem Tod seinen Besitz dem Kind eines anderen\. Und wie viele andere Übel bringt der Ehebruch von Natur aus immer wieder hervor\! Die verborgenen Übel aber kennen wir nicht\. Denn wie ein tollwütiger Hund die völlig unsichtbare Tollwut auf jeden überträgt, den er berührt, und ihn dadurch tötet, so kappt auch das verborgene Übel des Ehebruchs die Erbfolge, selbst wenn es unerkannt bleibt\.
