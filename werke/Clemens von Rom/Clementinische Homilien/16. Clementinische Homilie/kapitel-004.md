@@ -1,0 +1,10 @@
+# 16\. Clementinische Homilie – Kapitel 4: Der Vater vermutet bei Simon den eigenen Vielgötterglauben, will aber nach der Kraft der Argumente urteilen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-16#kapitel-29d5b45a-b490-42fa-4185-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und der Vater antwortete: „Dräng mich nicht, dir ohne Prüfung zuzustimmen, nur damit es den Anschein hat, ich sei ein Richter, der auf die Wahrheit bedacht ist\. Wenn du aber die Wahrheit hören willst: Ich bin von vornherein eher für deine Auffassung eingenommen\.“ Simon fragte: „Wie kannst du dafür eingenommen sein, wenn du gar nicht weißt, was ich denke?“ Der Vater erwiderte: „Das lässt sich leicht erkennen\. Hör, wie ich darauf komme: Du hast versprochen, Petrus, der sagt, es gebe nur einen Gott, der Lüge zu überführen\. Wer nun ankündigt, jemanden, der das behauptet, der Lüge zu überführen, sagt ganz offensichtlich nicht dasselbe wie dieser, sofern er selbst die Wahrheit sagt\. Denn sagt er dasselbe wie der, der lügt, dann lügt er auch selbst\. Behauptet und beweist er aber das Gegenteil, dann sagt er die Wahrheit\. Wenn du also den, der sagt, es gebe nur einen Gott, einen Lügner nennst, dann nur deshalb, weil du glaubst, dass es viele Götter gibt\. Dass es viele Götter gibt, sage aber auch ich\. Da ich also schon vor eurem Streitgespräch dasselbe sage wie du, bin ich eher zu deinen Gunsten voreingenommen\. Deshalb brauchst nicht du dir meinetwegen Sorgen zu machen, sondern Petrus, denn ich vertrete nach wie vor die gegenteilige Auffassung\. Ich hoffe aber, nach eurem Streitgespräch meine Voreingenommenheit abzulegen und als Richter, der auf die Wahrheit bedacht ist, dem Argument zuzustimmen, das sich durchsetzt\.“ Als der Vater das gesagt hatte, erhoben sich aus der Menge leise Beifallsrufe für die Art, wie er gesprochen hatte\.
