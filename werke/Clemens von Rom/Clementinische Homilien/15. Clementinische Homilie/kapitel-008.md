@@ -1,0 +1,10 @@
+# 15\. Clementinische Homilie – Kapitel 8: Wer sich frei für die geringeren Güter entscheidet, erleidet kein Unrecht, wenn ihm die größeren entgehen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-15#kapitel-92f03378-d79b-48fe-417e-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn du also hören willst, wie es sich genau verhält: Diejenigen, von denen du eben gesagt hast, dass ihnen Unrecht geschieht, tun vielmehr selbst Unrecht\. Denn wer sich für das Künftige entschieden hat, lebt im Gegenwärtigen mit den Bösen zusammen und genießt vieles ebenso wie sie \(das Leben selbst, das Licht, Brot, Wasser, Kleidung und dergleichen mehr\)\. Wer dagegen deiner Meinung nach Unrecht tut, wird im Künftigen überhaupt nicht mit den Guten zusammen sein\.“ Der Vater antwortete darauf: „Jetzt, da du mich davon überzeugt hast, dass denen, die Unrecht tun, selbst Unrecht geschieht und dass vielmehr die im Vorteil sind, denen Unrecht geschieht, erscheint mir das Ganze erst recht als höchst ungerecht\. Denn die, die anscheinend Unrecht tun, gestehen denen, die sich für das Künftige entschieden haben, vieles zu\. Die aber, denen anscheinend Unrecht geschieht, tun selbst Unrecht: Denen, die ihnen hier etwas zugestanden haben, gewähren sie dort nichts Entsprechendes\.“ Petrus erwiderte: „Auch das ist kein Unrecht\. Denn jeder hat das Recht, sich für das Gegenwärtige oder für das Künftige zu entscheiden, ob es nun um geringe oder um große Güter geht\. Wer nach eigenem Urteil und Entschluss wählt, dem geschieht kein Unrecht\. Das gilt, sage ich, selbst dann, wenn er die geringeren Güter wählt, denn die größeren standen ihm zur Wahl\. Es standen ihm ja auch die geringeren zur Wahl\.“ Der Vater sagte: „Du hast recht\. Das hat ja auch einer der griechischen Weisen gesagt: ‚Wer gewählt hat, trägt die Schuld; Gott trifft keine Schuld\.‘
