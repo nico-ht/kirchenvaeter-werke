@@ -1,0 +1,14 @@
+# 19\. Clementinische Homilie – Kapitel 19: Gewohnheit kann das Empfinden für Unrecht trüben, doch dass es Unrecht gibt, rechtfertigt die Erwartung eines Gerichts
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-19#kapitel-fded11d3-d161-4dee-41d4-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Petrus erwiderte: „Wenn das Begehren einen dazu treiben will, einem anderen zu schaden, muss man sich selbst strafen, indem man sich beherrscht\. Dabei muss man wissen, dass der Böse die Bösen töten kann, denn er hat schon am Anfang die Macht über sie erhalten\. Doch für die, die Böses getan haben, ist das noch kein Übel\. Wirklich schlimm ist vielmehr, dass ihre Seelen nach der Tötung weiterbestehen und Strafe erleiden\. Zu Recht ist ja gesagt worden, dass es seine Richtigkeit hat, wenn es dem so ergeht, der im Voraus zum Unheil bestimmt worden ist\. Darum muss man es, wie gesagt, vermeiden, einem anderen um eines kurzen Vergnügens willen Unrecht zu tun, damit man sich nicht selbst um eines geringen Vergnügens willen ewige Strafe zuzieht\.“ Simon entgegnete: „Gibt es dann womöglich von Natur aus nichts Böses oder Gutes, sondern machen erst Gesetz und Gewohnheit den Unterschied? Bei den Persern ist es üblich, Mütter, Schwestern und Töchter zu heiraten; bei anderen dagegen ist das als etwas denkbar Schlimmes verboten\.
+
+Wenn also nicht für alle feststeht, was böse ist, kann man kein Gericht von Gott erwarten\.“ Petrus sagte: „Das kannst du nicht begründen\. Denn für alle ist es offenkundig, dass es abscheulich ist, mit der eigenen Mutter zu schlafen, auch wenn die Perser, die nur einen Teil des Ganzen ausmachen, aus schlechter Gewohnheit das Unrecht ihrer abscheulichen Tat nicht erkennen\. So verkehren auch die Britannier ganz offen vor aller Augen miteinander, ohne sich zu schämen\. Andere essen Menschenfleisch, ohne sich zu ekeln, wieder andere essen Hundefleisch, und noch andere tun Dinge, die man nicht aussprechen mag\. Man darf also nicht nach einem Empfinden urteilen, das durch Gewohnheit von dem abgebracht worden ist, was der Natur entspricht\. Ermordet zu werden ist ja ein Übel, auch wenn das nicht alle sagen: Niemand will es selbst erleiden\. Und niemand freut sich, wenn er selbst durch einen Diebstahl gestraft wird\.
+
+Wenn also auch nur einer, wer es auch sei, zugibt, dass es Verfehlungen gibt, dann folgt daraus zwingend, dass man mit Recht auch ein drittes Gericht über die Verfehlungen erwarten kann\.“ Nachdem Petrus das gesagt hatte, antwortete Simon: „Sag mir: Meinst du, dass es sich mit dem Bösen so verhält?“

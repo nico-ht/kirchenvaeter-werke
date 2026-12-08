@@ -1,0 +1,10 @@
+# 19\. Clementinische Homilie – Kapitel 17: Die ewige Materie stellt Gottes Alleinherrschaft nicht infrage, doch Simon fragt nach der Ebenbürtigkeit des Bösen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-19#kapitel-697311ac-ba89-4027-41d2-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Simon fragte: „Wenn er aber von jeher existiert, hebt er nicht auch damit die Alleinherrschaft auf, da noch eine andere Macht \(die der Materie\) mitherrscht?“ Petrus erwiderte: „Sind sie ihrem Wesen nach verschieden, dann unterscheiden sie sich auch in ihrer Macht, und der Stärkere herrscht über den Schwächeren\. Sind sie aber von demselben Wesen, dann sind sie gleich mächtig und in gleicher Weise gut oder böse\. Dass sie nicht gleich mächtig sind, zeigt sich daran, dass der Schöpfer der Materie die Gestalt gab, die er der Welt geben wollte\. Und man kann doch nicht behaupten, sie habe von jeher als Substanz bestanden und nicht als Materie, gleichsam als Gottes Vorratskammer\. Denn man kann nicht sagen: ‚Es gab eine Zeit, in der Gott nichts besaß\.‘ Vielmehr hat er von jeher allein über die Materie geherrscht\. Deshalb ließe sich auch unter dieser Annahme zu Recht von einer ewigen Alleinherrschaft sprechen: Es gibt sowohl den Herrscher als auch das, worüber er herrscht\.“ Simon fragte: „Was folgt daraus? Hat der Böse sich selbst erschaffen? Und darin soll sich Gottes Güte zeigen, dass er ihn nicht schon während seiner Entstehung vernichtete, obwohl er wusste, dass der Böse Unheil bringen würde, und ihn, solange er noch unvollendet war, hätte vernichten können? Denn wenn er mit einem Mal entstanden ist, noch dazu als vollendetes Wesen, dann bekämpft er den Schöpfer gerade deshalb, weil er ihm mit einem Mal an Macht ebenbürtig geworden ist\.“

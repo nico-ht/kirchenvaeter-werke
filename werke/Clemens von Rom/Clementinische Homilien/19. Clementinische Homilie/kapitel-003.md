@@ -1,0 +1,12 @@
+# 19\. Clementinische Homilie – Kapitel 3: Petrus hält sich an die Schrift, Simon fragt auch ohne Schriftbeleg, ob der Böse entstanden oder unentstanden ist
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-19#kapitel-af8202b9-3232-47d3-41c4-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Darauf sagte Simon: „Da du nun so redlich warst, einzuräumen, dass es den Bösen gibt, sag uns anhand der Schriften, wie er entstanden ist \(wenn er überhaupt entstanden ist\), durch wen und warum\.“ Petrus erwiderte: „Verzeih mir, Simon, dass ich nicht zu sagen wage, was nicht geschrieben steht\. Wenn du behauptest, es stehe geschrieben, dann zeig es\. Wenn aber auch du es nicht zeigen kannst, weil es nicht geschrieben steht, warum bringen wir uns dann mit Behauptungen über das, was nicht geschrieben steht, in Gefahr? Glauben wir etwa gar nicht, dass wir nicht nur für das gerichtet werden, was wir tun, sondern auch für das, was wir im Glauben sagen, und reden wir deshalb umso dreister über Gott?“ Simon begriff, dass Petrus damit auf seine Vermessenheit zielte, und sagte: „Lass mich die Gefahr auf mich nehmen\. Aber nimm das, was du Gotteslästerung nennst, nicht zum Vorwand, dich zurückzuziehen\.
+
+Ich merke nämlich, dass du dich zurückziehen willst, um nicht vor der Menge widerlegt zu werden\. Mal tust du, als hättest du Angst, Gotteslästerungen zu hören, mal sagst du \(weil nicht geschrieben steht, wie, durch wen und warum der Böse entstanden ist\), man dürfe nicht mehr zu sagen wagen, als in der Schrift steht\. Darum bestätigst du in deiner Vorsicht auch nur, dass es ihn gibt\. Doch mit diesen Winkelzügen täuschst du dich selbst\. Du merkst nicht: Wenn es Gotteslästerung ist, der Frage nach dem Bösen auf den Grund zu gehen, dann liegt die Schuld bei mir, dem Ankläger, und nicht bei dir, der du Gott verteidigst\. Und wenn das, wonach wir fragen, nicht geschrieben steht und du der Frage deshalb nicht nachgehen willst, gibt es doch gangbare Wege, auf denen sich das Gesuchte nicht weniger gut zeigen lässt als anhand der Schriften\. Nimm nur diese Frage: Muss der Böse, von dem auch du sagst, dass es ihn gibt, nicht entweder entstanden oder unentstanden sein?“
