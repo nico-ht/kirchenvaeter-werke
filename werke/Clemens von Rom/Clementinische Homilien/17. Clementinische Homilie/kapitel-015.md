@@ -1,0 +1,10 @@
+# 17\. Clementinische Homilie – Kapitel 15: Petrus widerspricht Simon: Auch Gottlose können wahre Träume empfangen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-17#kapitel-9a2a6261-ed17-420e-41a5-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Simon sagte: „Auch wenn du sagst, dass Erscheinungen nicht immer die Wahrheit sagen: Visionen und Träume, die von Gott gesandt sind, lügen jedenfalls nicht, ganz gleich, worüber sie sprechen wollen\.“ Petrus antwortete: „Du hast recht: Wenn sie von Gott gesandt sind, lügen sie nicht\. Nur ist nicht klar, ob der Traum, den jemand gesehen hat, von Gott gesandt war\.“ Simon erwiderte: „Wenn der, der ihn gesehen hat, gerecht ist, dann hat er etwas Wahres gesehen\.“ Petrus sagte: „Du hast recht\. Aber wer ist gerecht, wenn er eine Vision braucht, um zu erfahren, was er erfahren muss, und zu tun, was er tun muss?“ Simon entgegnete: „Räum mir ein, dass nur ein Gerechter eine wahre Vision sehen kann, dann antworte ich dir darauf\. Für mich steht nämlich fest, dass ein Gottloser keinen wahren Traum sieht\.“ Petrus erwiderte: „Das ist falsch\. Ich kann es ohne die Schrift und aus der Schrift beweisen, aber ich verspreche nicht, dich zu überzeugen\. Denn wer sein Herz an eine schlechte Frau gehängt hat, wendet sich nicht einer anderen zu, die in jeder Hinsicht gut ist, um mit ihr in rechtmäßiger Ehe zu leben\. Mitunter wissen solche Männer sogar selbst, welche die bessere ist, und lieben doch die schlechtere, weil ihr Herz schon an ihr hängt\. Du merkst nicht, dass es dir ähnlich geht\.“ Simon sagte: „Lass das beiseite und komm zu dem, was du zu beweisen versprochen hast\. Ich halte es nämlich für unmöglich, dass Gott gottlosen Menschen auf irgendeine Weise Träume eingibt\.“

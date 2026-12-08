@@ -1,0 +1,10 @@
+# 17\. Clementinische Homilie – Kapitel 6: Jesus verzichtete auf Beweise, weil seine Hörer ihn verstanden und seine Verkündigungszeit begrenzt war
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-17#kapitel-6f398280-dfe7-4060-419c-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Petrus, Simon steht draußen und trägt der Menge dies und Ähnliches vor\. Damit bringt er, wie mir scheint, die meisten in Unruhe\. Geh deshalb sofort hinaus und widerlege seine falschen Behauptungen mit der Kraft der Wahrheit\.“ Nachdem Zachäus das gesagt hatte, betete Petrus wie gewohnt und ging hinaus\. Er stellte sich an dieselbe Stelle wie am Vortag, begrüßte die Menge, wie es unter Gottesfürchtigen üblich war, und begann zu sprechen: „Als wahrer Prophet \(davon werde ich euch zu gegebener Zeit noch überzeugen\) sprach unser Herr Jesus in knappen, bestimmten Worten über das, worauf es in Wahrheit ankommt\. Das hatte zwei Gründe: Zum einen sprach er zu Gottesfürchtigen, die solchen Feststellungen Glauben zu schenken wussten \(denn was er sagte, war ihnen von ihrer Lebensweise her nicht fremd\)\. Zum anderen war ihm für seine Verkündigung eine Frist gesetzt\. Deshalb verzichtete er auf Beweisführungen, um nicht die ganze ihm zugemessene Zeit für Erörterungen aufzuwenden\. Hätte er sich mit der Erklärung einiger weniger Aussagen aufgehalten, hätte er das, was sich mit geistiger Anstrengung verstehen lässt und worauf es in Wahrheit ankommt, nicht in größerem Umfang vortragen können\. Denn wenn er sich zu etwas äußerte, das er zur Sprache bringen wollte, sprach er zu einem Volk, das ihn verstehen konnte\. Zu diesem Volk gehören auch wir\. Nur selten kam es vor, dass wir etwas von dem, was er gesagt hatte, nicht verstanden\. Dann fragten wir ihn im kleinen Kreis, damit wir bei keinem seiner Worte dumm blieben\.

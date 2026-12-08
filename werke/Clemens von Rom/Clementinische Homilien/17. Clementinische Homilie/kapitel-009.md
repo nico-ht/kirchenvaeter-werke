@@ -1,0 +1,10 @@
+# 17\. Clementinische Homilie – Kapitel 9: Gott ist die Mitte des Alls, von der die sechs unendlichen Ausdehnungen ausgehen und in der sie enden
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-17#kapitel-66cbc12a-3154-419b-419f-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Es gibt also nur einen, der wirklich Gott ist\. Er thront in höherer Gestalt und ist auf doppelte Weise das Herz: das Herz dessen, was oben ist, und das Herz dessen, was unten ist\. Von ihm aus, wie von einem Mittelpunkt, durchdringt ein Wesen, aus dem die belebende, körperlose Kraft hervorquillt, alles mitsamt den Sternen, den einzelnen Dingen des Himmels, der Luft, des Wassers, der Erde und des Feuers und allem, was es sonst noch geben mag\. In der Höhe ist dieses Wesen unendlich, in der Tiefe grenzenlos, in der Breite unermesslich\. In dreifacher Weise dehnt es die von Gott ausgehende, lebenspendende und vernunftbegabte Natur ins Unendliche aus\. Dieses von ihm aus nach allen Seiten Unendliche muss also ein Herz sein, das den in sich trägt, der wirklich über allem steht und einen Umriss hat\. Wo immer er auch ist, nimmt er, wie im Unendlichen, die Mitte ein und bildet die Grenze des Alls\. Von ihm gehen also die Ausdehnungen aus, die ihrer Natur nach sechs Unendlichkeiten sind\. Eine von ihnen nimmt bei ihm ihren Anfang und reicht nach oben in die Höhe, eine nach unten in die Tiefe, eine nach rechts, eine nach links, eine nach vorn und eine nach hinten\. Er blickt auf sie als auf eine Zahl, die nach allen Seiten gleich ist, und vollendet die Welt in sechs Zeitabschnitten\. Er selbst ist die Ruhe und hat die kommende, endlose Weltzeit zum Abbild\. Er ist Anfang und Ende, denn in ihm finden die sechs Unendlichkeiten ihr Ende, und von ihm erhalten sie ihre Ausdehnung ins Unendliche\.
