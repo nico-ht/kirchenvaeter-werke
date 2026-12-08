@@ -1,0 +1,10 @@
+# 1\. Clementinische Homilie – Kapitel 20: Selbst wenn Petrus im Streit unterliegt, bleibt die vom Propheten bezeugte Wahrheit unberührt
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-1#kapitel-078b09a6-ce7b-4fec-40ba-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und doch beruhigte er mich: Er erklärte mir, wer der Prophet ist und wie man ihn findet, und machte es mir tatsächlich möglich, ihn zu finden\. Durch die Rede des Propheten führte er mir die Wahrheit vor Ohren, deutlicher noch als das, was man vor Augen sieht\. Das verblüffte mich so sehr, dass ich mich fragte, wie es sein konnte, dass niemand gesehen hatte, was alle suchten, obwohl es doch vor ihnen lag\. Die Abhandlung über den Propheten schrieb ich aber auf seine Anweisung hin nieder, und er ließ dir den Band von Cäsarea des Straton aus zusenden\. Wie er sagte, hattest du ihm den Auftrag gegeben, Jahr für Jahr seine Gespräche und Taten aufzuzeichnen und dir die Aufzeichnungen zu schicken\. Und doch genügte dieser eine, der erste Tag: Obwohl er gerade erst anfing, über den Propheten der Wahrheit zu sprechen, verschaffte er mir in allen Fragen Gewissheit\. Dann sagte er: „Achte von nun an auf die Streitgespräche, die ich mit meinen Gegnern führe\. Und selbst wenn ich den Kürzeren ziehe, fürchte ich nicht, dass du an der Wahrheit zweifelst, die dir überliefert wurde\. Du weißt ja, dass dann nur ich als unterlegen erscheine, nicht aber die Sache, die uns durch den Propheten überliefert wurde\. Doch hoffe ich, auch bei der Prüfung der Argumente im Gespräch mit verständigen Menschen nicht den Kürzeren zu ziehen \(ich meine die, denen die Wahrheit am Herzen liegt\)\. Sie können unterscheiden, welche Reden überzeugend, kunstvoll und gefällig sind und welche schlicht und einfach sind und sich allein auf die Wahrheit stützen, die sie zum Ausdruck bringen\.“

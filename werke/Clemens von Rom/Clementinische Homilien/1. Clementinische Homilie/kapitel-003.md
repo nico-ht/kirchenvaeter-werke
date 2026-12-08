@@ -1,0 +1,10 @@
+# 1\. Clementinische Homilie – Kapitel 3: Im Streit der Philosophen entscheiden die Verfechter, was als wahr gilt, doch Clemens sucht weiter nach Gewissheit
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-1#kapitel-e1eeac9c-0790-42ce-40a9-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Solche Gedanken beschäftigten mich also von Kindheit an\. Um etwas Gewisses zu erfahren, besuchte ich den Unterricht der Philosophen\. Dort sah ich nichts anderes: Man widerlegte und begründete Lehrsätze, stritt und suchte recht zu behalten, zog kunstvoll Schlüsse und ersann Prämissen\. Mal setzte sich, um ein Beispiel zu nennen, die Ansicht durch, die Seele sei unsterblich, mal die Ansicht, sie sei sterblich\. Wenn sich also die Auffassung durchsetzte, sie sei unsterblich, freute ich mich; setzte sich dagegen die Auffassung durch, sie sei sterblich, war ich traurig\. Noch mehr aber entmutigte mich, dass ich mir über keine der beiden Auffassungen Gewissheit verschaffen konnte\. Immerhin merkte ich, dass es von den Verfechtern der Thesen abhing, ob man die jeweiligen Ansichten für falsch oder wahr hielt\. Wie es tatsächlich um ihren Wahrheitsgehalt stand, trat dabei nicht zutage\. Als ich schließlich begriff, dass man aus den vertretenen Thesen keine sichere Erkenntnis gewann, sondern dass die Ansichten je nach ihren Verfechtern in einem anderen Licht erschienen, schwirrte mir bei alledem erst recht der Kopf\. Darum seufzte ich aus tiefster Seele\. Denn ich konnte weder etwas mit Gewissheit feststellen noch, wie ich schon gesagt habe, die Sorge um solche Fragen abschütteln, obwohl ich es wollte\. Denn so oft ich mir auch einschärfte, die Sache ruhen zu lassen, kehrte der Gedanke an solche Fragen, ich weiß nicht wie, unmerklich zurück, und ich empfand dabei Freude\.
