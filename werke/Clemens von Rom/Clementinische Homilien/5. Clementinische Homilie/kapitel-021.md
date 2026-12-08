@@ -1,0 +1,10 @@
+# 5\. Clementinische Homilie – Kapitel 21: Eros ist kein Schöpfer der Götter: Das Begehren ist eine Leidenschaft des Liebenden selbst
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-5#kapitel-9aef7574-4fe2-4e24-4126-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Antwortbrief an Appion, angeblich von seiner Geliebten: „Ich wundere mich, wie du mich erst für meine Weisheit loben und mir dann schreiben kannst, als wäre ich dumm\. Denn du wolltest mich dazu bringen, deine Leidenschaft zu teilen, und hast deshalb deine Beispiele den Mythen über die Götter entnommen\. Dabei hast du dich nicht gescheut, Eros zu lästern, der, wie du sagst, der Älteste von allen ist, älter als alle Götter und Menschen\. Damit wolltest du meine Seele verderben und meinen Körper schänden\. Denn der Eros, der sich in den Begierden regt, ist nicht der Urheber der Götter\. Wenn er nämlich aus freien Stücken begehrt, ist er sich selbst Leiden und Strafe; wer aber aus freien Stücken leidet, kann kein Gott sein\. Wenn er dagegen wider Willen nach Vereinigung verlangt, dabei unsere Seelen durchzieht und durch unsere Körper, gleichsam durch Werkzeuge, zu Vereinigungen mit den nur dem Denken zugänglichen Wesen getrieben wird, dann ist der, der dieses Verlangen in ihm weckt und ihn treibt, größer als er\. Wird aber der, der ihn treibt, seinerseits von einem anderen Verlangen getrieben, dann findet sich wieder ein anderer, der größer ist als er und ihn treibt\. So setzt sich die Reihe der Liebenden ins Unendliche fort, was unmöglich ist\. Demnach gibt es weder einen, der treibt, noch einen, der getrieben wird\. Das Begehren ist vielmehr eine Leidenschaft des Liebenden selbst: Sie wächst, wenn er hofft, und lässt nach, wenn er die Hoffnung verliert\.

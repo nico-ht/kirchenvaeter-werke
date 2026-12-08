@@ -1,0 +1,10 @@
+# 5\. Clementinische Homilie – Kapitel 10: Der Liebesbrief rechtfertigt Ehebruch als Gehorsam gegenüber Eros, ohne den nichts entstehen kann
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-5#kapitel-6479fb60-ecb7-425e-411b-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Der Liebende an die Geliebte \(ohne Namensnennung wegen der Gesetze, die von dummen Menschen stammen\)\. Auf Geheiß des Eros, des Kindes, das älter ist als alle anderen, grüße ich dich\. Ich habe erkannt, dass du dich der Philosophie widmest und dir um der Tugend willen das Leben der Besseren zum Vorbild nimmst\. Wer aber wäre besser, wenn nicht unter allen Wesen die Götter und unter den Menschen die Philosophen? Denn nur sie wissen, welche Taten von Natur aus schlecht oder gut sind und welche, ohne es wirklich zu sein, nur deshalb dafür gelten, weil die Gesetze es so festlegen\. So halten zum Beispiel manche den sogenannten Ehebruch für eine schlechte Tat, obwohl er in jeder Hinsicht gut ist\. Denn er geschieht auf Geheiß des Eros, damit das Leben viele Nachkommen hervorbringt\. Eros aber ist der älteste aller Götter\. Denn ohne Eros kann sich nichts verbinden und nichts entstehen: weder die Elemente noch die Götter, weder die Menschen noch die vernunftlosen Tiere noch irgendetwas anderes\. Wir alle sind ja Werkzeuge des Eros\. Der Meister selbst aber, der durch uns wirkt und in den Seelen all dessen weilt, was gezeugt wird, ist der Geist\. Darum verlangen wir nicht aus eigenem Antrieb danach, seinen Willen zu tun, sondern erst, wenn er es uns befiehlt\. Wenn wir aber dieses Verlangen empfinden, weil er es will, und dann versuchen, es um der sogenannten Keuschheit willen zu zügeln, wie könnten wir uns da dem Ältesten aller Götter und Menschen widersetzen, ohne uns der schwersten Gottlosigkeit schuldig zu machen?

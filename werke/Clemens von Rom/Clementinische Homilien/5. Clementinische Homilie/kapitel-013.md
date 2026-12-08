@@ -1,0 +1,10 @@
+# 5\. Clementinische Homilie – Kapitel 13: Zeus zeugt in Tiergestalt, als Gold oder Regen und selbst in der Gestalt fremder Ehemänner Nachkommen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-5#kapitel-3e9502ae-5c44-41c6-411e-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Außerdem vereinigt er sich mit seiner Schwester, die aus Uranos und Thalassa hervorging, weil Kronos Uranos entmannt hatte … Eros und Kypris, die man auch Didone nennt\. In der Gestalt eines Satyrs vereinigt er sich auch mit Antiope, der Tochter des Nykteus\. Von ihr stammen Amphion und Zethos\. Mit Alkmene, der Frau des Amphitryon, schläft er in der Gestalt ihres Mannes; von ihr stammt Herakles\. Aigina, der Tochter des Asopos, nähert er sich als Adler, und sie bringt Aiakos zur Welt\. Mit Amaltheia, der Tochter des Phokos, teilt er in Bärengestalt das Bett\. Als Gold ergoss er sich über Danaë, die Tochter des Akrisios, und aus ihr flog Perseus empor\. Bei Kallisto, der Tochter des Lykaon, wurde er zum wilden Löwen und zeugte noch einen Sohn: Arkas\. Mit Europa, der Tochter des Phoinix, vereinigte er sich in Gestalt eines Stiers; von ihr stammen Minos, Rhadamanthys und Sarpedon\. Mit Eurymedusa, der Tochter des Acheloos, vereinigte er sich als Ameise; von ihr stammt Myrmidon\. Zur Braut des Hersaios kam er als Geier; von ihr stammen die Paliken auf Sizilien\. Mit der erdgeborenen Himalia vereinigte er sich auf Rhodos in Gestalt eines Regengusses\. Von ihr stammen Spartaios, Kronios und Kytos\. Kassiepeia nahm er in der Gestalt ihres Mannes Phoinix zur Braut\. Sie gebar ihm Atymnios\. Mit Nemesis, der Tochter des Thestios, die auch für Leda gehalten wurde, zeugte er als Schwan oder Gans Helena\. Darauf nahm er die Gestalt eines Sterns an und brachte Kastor und Polydeukes hervor\. Bei Lamia verwandelte er sich in einen Wiedehopf\.
