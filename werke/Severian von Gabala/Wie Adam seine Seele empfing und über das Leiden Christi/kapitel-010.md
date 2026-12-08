@@ -1,0 +1,14 @@
+# Wie Adam seine Seele empfing und über das Leiden Christi – Kapitel 10: Adam, Eva und ihre Nachkommen zeigen: Verschiedene Weisen des Entstehens bedeuten keinen Unterschied im Wesen
+
+Autor: Severian von Gabala
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/severian-von-gabala/wie-adam-seine-seele-empfing-und-ueber-das-leiden-christi#kapitel-c99baea5-1877-4591-406b-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und sieh die allweise Weisheit\! Aus einem formt er zwei, um aus den beiden durch ihre Vereinigung wieder einen hervorzubringen\. Aus Adam machte er die Frau\. Aus einem machte er zwei\. Und derselbe macht nun aus den beiden wieder einen\. Denn was aus Frau und Mann geboren wird, bildet einen einzigen Leib\. Das Wort ist menschlich, sein Sinn aber göttlich\. Erkläre, wie sie gebaut wurde, und du wirst doch nicht herausfinden, wie die Rippe gebaut wurde\. Wie hat er den einen geformt und die andere gebaut? Ist es etwa dasselbe, aus Erde zu formen und aus einer Rippe zu bauen? Gott formte Adam aus Erde\. Eva erschuf er aus einer Rippe\. Kain und Abel bringt er durch die Verbindung von Frau und Mann hervor, ebenso die übrigen Menschen\. So sind die einen durch Geburt entstanden; der eine wurde geformt, die andere wurde gebaut\. Die Bezeichnungen sind nicht gleich\. Ist damit das Wesen geteilt? Keineswegs\.
+
+Das zu sagen ist hier angebracht, denn die Häretiker behaupten, das Gezeugte und das Ungezeugte glichen einander nicht; zwischen den Dingen selbst bestehe vielmehr ein ebenso großer Abstand wie zwischen den Bezeichnungen\. Sag also, worin sich Adam von seinen Nachkommen unterscheidet\. Adam ist nämlich sowohl gezeugt als auch ungezeugt: gezeugt, insofern er entstand, ungezeugt, insofern er nicht gezeugt wurde\. Er entstand und wurde geformt, aber nicht gezeugt\. Die Frau dagegen wurde weder gezeugt noch geformt\. Nimm das Wort noch einmal auf und halte seinen Sinn fest: Adam wurde geformt, nicht gezeugt\. Die Frau wurde gebaut: Sie wurde weder aus Erde geformt noch wie Kain aus dem Mutterleib geboren\. Die übrigen aber wurden weder geformt noch gebaut, sondern gezeugt\. Da also die Begriffe in ihrer Bedeutung so weit auseinanderliegen \(geformt zu werden ist ja das eine, gebaut zu werden etwas anderes und gezeugt zu werden wieder etwas anderes\), zeig mir, worin sich Adam seinem Wesen nach von Eva und von dem unterscheidet, der aus ihnen hervorging\.
+
+Wenn sie sich aber den Bezeichnungen nach unterscheiden, dem Wesen nach jedoch nicht, was ist daran verwunderlich? Wenn du die Bezeichnungen immer wieder hin und her wendest, lauten sie zwar verschieden, stimmen aber in der Wahrheit überein\.
