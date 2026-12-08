@@ -1,0 +1,10 @@
+# Brief des Clemens an Jakobus – Kapitel 14: Christus steuert das Schiff der Gemeinde, das allein an Sünden zerschellt und durch erhörte Gebete den Hafen erreicht
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/brief-des-clemens-an-jakobus#kapitel-40b2f998-b2ab-40e5-40a0-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn die Gemeinde in ihrem ganzen Gefüge gleicht einem großen Schiff, das Menschen aus vielen Gegenden durch einen heftigen Sturm trägt\. Sie alle wollen in ein und derselben Stadt eines guten Königreichs wohnen\. Für euch soll also Gott der Herr dieses Schiffes sein\. Der Steuermann soll für Christus stehen, der Ausguck am Bug für den Bischof, die Seeleute für die Ältesten, die Aufseher an den Bordseiten für die Diakone und diejenigen, die die Passagiere an Bord nehmen, für diejenigen, die unterweisen\. Die Passagiere stehen für die Schar der Brüder, die Tiefe des Meeres für die Welt und die Gegenwinde für die Versuchungen\. Den Verfolgungen, Gefahren und Bedrängnissen aller Art entsprechen die Sturmwogen\. Die Landwinde, die von den Sturzbächen her wehen, und die Böen entsprechen den Reden der Verführer und der falschen Propheten; die Landspitzen und schroffen Küstenabschnitte den hochgestellten Richtern, die mit Schrecklichem drohen\. Stellen, an denen zwei Meere zusammentreffen, und Gegenden voller wilder Tiere stehen für Menschen, die unvernünftig sind und an den Verheißungen der Wahrheit zweifeln\. Die Heuchler sollt ihr euch als Piraten vorstellen\. Doch seht allein in den Sünden den gewaltigen Strudel, die Charybdis des Tartaros, den mörderischen Aufprall und das tödliche Auseinanderbrechen des Schiffes\. Damit ihr also auf eurer Fahrt mit günstigem Wind sicherer in den Hafen der erhofften Stadt getragen werdet, betet so, dass ihr erhört werdet\. Gebete aber werden durch gute Taten erhört\.
