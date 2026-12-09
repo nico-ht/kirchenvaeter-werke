@@ -1,0 +1,10 @@
+# 13\. Clementinische Homilie – Kapitel 10: Mattidias Bitte für ihre Gastgeberin zeigt: Wer an die Gabe der Taufe glaubt, rät auch seinen Lieben dazu
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-13#kapitel-4964e00f-d7d4-4a48-5824-08deb3e82cbf).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da sagte ich: „Sag uns, welche ihrer Worte ihren Glauben erkennen ließen\.“ Petrus antwortete: „Sie bat darum, dass ihre Gastgeberin und Wohltäterin zusammen mit ihr getauft wird\. Sie hätte nicht darum gebeten, dass die Frau, die ihr am Herzen liegt, diese Gabe empfängt, wenn sie nicht selbst schon vorher in der Taufe eine große Gabe gesehen hätte\. Deshalb tadle ich viele, die sich haben taufen lassen und sagen, sie glauben, aber nichts tun, was des Glaubens würdig wäre, und nicht einmal die Menschen, die sie lieben \(ich meine ihre Frauen, Söhne oder Freunde\), zur Taufe auffordern\. Denn wenn sie glaubten, dass Gott bei der Taufe in Verbindung mit guten Werken ewiges Leben schenkt, würden sie die Menschen, die sie lieben, ohne Zögern auffordern, sich taufen zu lassen\. Aber einer von euch wird sagen: ‚Sie lieben sie doch und kümmern sich um sie\.‘ Das ist ein einfältiger Einwand\. Denn warum klagen sie und haben Mitleid, wenn sie ihre Lieben krank sehen oder mitansehen, wie diese zur Hinrichtung abgeführt werden oder anderes Schweres erleiden? Genauso würden sie, wenn sie glaubten, dass ewiges Feuer auf die wartet, die Gott nicht verehren, nicht aufhören, ihre Lieben zu mahnen\. Oder sie würden, wenn sie sähen, dass diese nicht auf sie hören, sogar um sie trauern wie um Ungläubige, fest davon überzeugt, dass ihnen diese Strafe bevorsteht\. Jetzt werde ich nach der Gastgeberin schicken und sie befragen, um herauszufinden, ob sie das Gesetz lieben will, das wir vermitteln\. Je nachdem werden wir tun, was nötig ist\.
