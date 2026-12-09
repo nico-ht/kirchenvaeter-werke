@@ -1,0 +1,16 @@
+# Gegen die Ruhmsucht – Kapitel 3: Wer selbst mit guten Taten auf Menschenlob aus ist, verkennt sich und bringt sich um den Lohn bei Gott
+
+Autor: Martin von Braga
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/martin-von-braga/gegen-die-ruhmsucht#kapitel-0f52de70-dc5a-4ae3-f883-08df550ff114).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denen aber, die sich aneignen, was droben ist, bleibt, wie mir scheint, nichts als die Hölle\. Denn sie können nirgends mehr hinauf: Gerade weil sie immer weiter aufsteigen, bleibt ihnen nur noch der Abstieg\. Alle streben ja nach Ruhm, wenn auch nicht auf demselben Weg\. Die einen wollen für die Ehren gelobt werden, die sie angenommen haben, die anderen für die, die sie ausgeschlagen haben\. Manche brüsten sich mit ihren Purpurstreifen, andere mit dem armseligsten Tuch\. Der eine will gefallen, weil er im Luxus lebt, der andere, weil er sparsam lebt\. Kurz: Der eine will mit seinen Lastern gefallen, der andere mit seinen Tugenden\. Alle sind überall darauf aus, ihren Ruf weiter zu verbreiten\. Diese Prahlsucht ist gerade deshalb so schwer zu heilen, weil sie sich nicht nur unter die Laster mischt, sondern auch unter die Tugenden\. Sie hindert den Menschen nämlich daran, sich selbst so zu erkennen, wie er wirklich ist\. Denn wenn er sich über das Lob anderer freut, folgt auf die Freude der Überschwang, auf den Überschwang aber folgen Aufgeblasenheit und Selbstüberschätzung\. Er schreibt sich ja mehr zu, als er an sich wahrnimmt\. So macht uns nicht nur die Schmeichelei der anderen elend, sondern auch unsere eigene\. Denn keiner gesteht sich die Wahrheit über sich selbst ein; vielmehr macht jeder seinen Ruhm vom Urteil anderer abhängig\. Wenn man ihn glücklich, groß und mächtig nennt, glaubt er es, nicht weil er es wirklich ist, sondern weil man es von ihm sagt\. Das ist jenes tödliche Laster, von dem der Herr im Evangelium zu den Juden spricht\. „Wie könnt ihr glauben[^bible-714e2552-9c23-46d7-a720-b047a78be69c]“, fragt er, „wenn ihr Ruhm voneinander annehmt und nicht den Ruhm sucht, der von Gott allein kommt?[^bible-714e2552-9c23-46d7-a720-b047a78be69c]“ Der Herr zeigt damit: Wer bei den Menschen Ruhm sucht, hat von Gott nichts zu erwarten\. Deshalb sagt er auch über die Heuchler, die Almosen geben: „Das tun sie, um von den Menschen gerühmt zu werden\. Amen, ich sage euch: Sie haben ihren Lohn erhalten\.[^bible-d81288f8-83d6-4207-af29-78408d4ca88d]“ Das heißt: das Lob der Menschen, und das nur in diesem Leben\. „Seid nicht[^bible-07ee88cd-b8f0-4b9c-86fd-a93de31dcc42]“, mahnt uns auch der Apostel Paulus, „auf leeren Ruhm aus\![^bible-07ee88cd-b8f0-4b9c-86fd-a93de31dcc42]“ Leer nennt er den Ruhm, den der Bettler auf Bettlerart gegen Zins verleiht\. Leer und hohl nennt er ihn: Wird um dieses Ruhmes willen etwas Gutes getan, so bringt sich der Mensch um die Frucht all seiner Mühen, indem er sich das Gute selbst zuschreibt\.
+
+## Bibelverweise
+
+[^bible-07ee88cd-b8f0-4b9c-86fd-a93de31dcc42]: Gal 5,26
+[^bible-714e2552-9c23-46d7-a720-b047a78be69c]: Joh 5,44
+[^bible-d81288f8-83d6-4207-af29-78408d4ca88d]: Mt 6,2
