@@ -1,0 +1,14 @@
+# Regel für ein rechtschaffenes Leben – Kapitel 1: Vier Tugenden führen auch Laien nach dem natürlichen Gesetz zu einem rechtschaffenen Leben
+
+Autor: Martin von Braga
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/martin-von-braga/regel-fuer-ein-rechtschaffenes-leben#kapitel-b2852535-b49f-4f3b-f876-08df550ff114).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dem überaus ruhmreichen und friedvollen König Miro, der sich durch seine Frömmigkeit im katholischen Glauben auszeichnet: Martin, ein demütiger Bischof\.
+
+Ich weiß wohl, gnädigster König, wie brennend deine Seele dürstet, wie unersättlich sie nach den Bechern der Weisheit verlangt und wie begierig du nach den Strömen suchst, aus denen die Bäche der Sittenlehre fließen\. Darum hältst du mich Geringen in deinen Briefen immer wieder dazu an, deiner Hoheit oft zu schreiben und dir ein paar Worte des Rates oder der Ermahnung vorzulegen, wie sie auch ausfallen mögen\. Doch auch wenn du das in deinem löblichen frommen Eifer von mir verlangst, weiß ich, dass besonnene Leute es mir, der ich so wenig zu bieten habe, sogleich als dreiste Anmaßung auslegen würden, wenn ich mich nach Belieben allzu oft oder mit belanglosen Worten an die Majestät des Königs wendete\. Um also weder beim Reden die Freiheit zu missbrauchen, die mir deine fromme Einladung gewährt, noch durch Schweigen deinem Wunsch erst recht entgegenzustehen, habe ich diese kleine Schrift getrost zur Lesung vor verständigen Hörern vorgelegt\. Sie ist nicht mit zur Schau gestellten Spitzfindigkeiten ausgeschmückt, sondern in aller Schlichtheit klar abgefasst\. Ich habe sie nicht eigens zu deiner Unterweisung geschrieben, denn du verfügst von Natur aus über eine scharfsinnige Weisheit\. Sie ist vielmehr für alle geschrieben, die in deinen Diensten stehen: Sie sollen diese Worte lesen, verstehen und beherzigen\. Die Schrift trägt den Titel „Regel für ein rechtschaffenes Leben“\. Diesen Titel habe ich gewählt, weil sie nicht zu jenen schwierigen und vollkommenen Taten anleitet, die nur wenige herausragende Gottesverehrer vollbringen\. Sie mahnt vielmehr zu dem, was auch Laien, die recht und rechtschaffen leben, erfüllen können, und zwar auch ohne die Gebote der göttlichen Schriften, allein nach dem natürlichen Gesetz menschlicher Einsicht\.
+
+Viele Weise haben vier Arten der Tugend bestimmt\. Mit ihnen geschmückt kann die menschliche Seele zu einem rechtschaffenen Leben gelangen\. Die erste ist die Klugheit, die zweite die Seelengröße, die dritte die Selbstbeherrschung, die vierte die Gerechtigkeit\. So formt jede von ihnen durch die ihr im Folgenden zugeordneten Pflichten einen rechtschaffenen Mann von gutem Charakter\.
