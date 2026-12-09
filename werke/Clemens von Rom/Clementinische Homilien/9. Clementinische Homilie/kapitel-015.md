@@ -1,0 +1,10 @@
+# 9\. Clementinische Homilie – Kapitel 15: Im Traum erscheinen nicht die leblosen Götterbilder, sondern Dämonen oder Gestalten aus Angst und Verlangen
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-9#kapitel-5529027a-0bb5-4d3f-4265-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn wie gefährliche Schlangen mit ihrem Atem Sperlinge an sich ziehen, so ziehen auch die Dämonen die Menschen, die an ihrem Tisch mitessen, in den Bann ihres eigenen Willens \(durch Speise und Trank haben sie sich ja mit dem Geist dieser Menschen vermischt\)\. Dabei nehmen sie im Traum die Gestalt der Götterbilder an, um die Täuschung noch zu verstärken\. Ein Götterbild ist ja kein Lebewesen und hat auch keinen göttlichen Geist\. Der Dämon, der da erschien, hat sich nur der Gestalt des Bildes bedient\. Wie vielen anderen sind die Dämonen ebenso im Traum erschienen, und doch stimmten die Berichte der Träumenden nicht überein, als sie einander im Wachen begegneten und ihre Träume verglichen? Was im Traum erscheint, ist also nicht das Götterbild selbst\. Solche Erscheinungen gehen vielmehr entweder auf einen Dämon zurück oder auf die Seele, die ihren Ängsten und ihrem Verlangen Gestalt gibt\. Denn wenn die Angst ihren Geist trifft, gebiert die Seele im Traum diese Gestalten\. Wenn ihr aber meint, die Götterbilder seien lebendig und könnten deshalb dergleichen bewirken, dann stellt sie auf eine Waage, bringt den Balken mit dem Gegengewicht auf der anderen Schale ins Gleichgewicht und fordert sie auf, schwerer oder leichter zu werden\. Geschieht das, dann sind sie lebendig\. Doch es geschieht nicht\. Und selbst wenn es geschähe, wäre so etwas deshalb noch kein Gott\. Denn auch der Finger eines Dämons kann das bewirken\. Auch Würmer bewegen sich, und doch nennt man sie nicht Götter\.
