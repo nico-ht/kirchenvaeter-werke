@@ -1,0 +1,10 @@
+# 7\. Clementinische Homilie – Kapitel 7: Auf dem engen Weg des Glaubens ist Rettung trotz Straucheln möglich, doch wer das Gute nicht einmal sucht, geht zugrunde
+
+Autor: Clemens von Rom
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/clementinische-homilie-7#kapitel-dd135df6-2a39-4907-4240-08df549df859).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da ich nun diese guten und bösen Taten kenne, lege ich sie euch im Voraus als zwei Wege dar\. Ich zeige euch, auf welchem die Menschen zugrunde gehen und auf welchem sie, von Gott geführt, gerettet werden\. Der Weg derer, die zugrunde gehen, ist zwar breit und ganz eben, führt aber ohne jede Mühe ins Verderben; der Weg derer, die gerettet werden, ist dagegen eng und rau, rettet aber am Ende die, die ihn unter Mühen zurückgelegt haben\. Am Eingang dieser beiden Wege sitzen Unglaube und Glaube\. Den Weg des Unglaubens gehen jene, die den Vergnügungen den Vorzug gegeben und es darüber versäumt haben, auch nur nach dem zu suchen, was ihnen nützt\. Sie wissen jedoch nicht, dass Gottes Absichten nicht denen der Menschen gleichen\. Denn zunächst einmal kennt Gott die Gedanken aller, und jeder muss sich nicht nur für das verantworten, was er unternimmt, sondern schon für das, was er denkt\. Wer sich bemüht, Gutes zu denken, und daran scheitert, verhält sich jedoch weit weniger gottlos als jemand, der sich gar nicht erst um das Gute bemüht\. Denn Gott selbst hat beschlossen, dass derjenige, der das Gute kennt und dennoch strauchelt, eine maßvolle Strafe erhält, wie sie menschlichen Verfehlungen entspricht, und danach gerettet wird\. Wer sich dagegen von vornherein nicht einmal darum gekümmert hat, zu erkennen, was besser ist, und nicht zu der Gottesverehrung gelangt, die Gott selbst festgelegt hat, wird, selbst wenn er unzählige andere gute Taten vollbringt, wegen seiner Nachlässigkeit angeklagt und durch die schwerste Strafe gänzlich ausgelöscht\.
