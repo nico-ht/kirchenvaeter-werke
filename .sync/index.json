@@ -14,6 +14,13 @@
     "contentRevision": "sha256:0b99e5cde50655db09fad67653f5ce3d95bb70146f86c4764f6ff4f6a06c47c8"
   },
   {
+    "workId": "c5a3d413-511b-4781-97dd-08df1efbfc61",
+    "authorName": "Alexander von Alexandria",
+    "title": "Rundbrief an die katholischen Kirchen",
+    "directory": "werke/Alexander von Alexandria/Rundbrief an die katholischen Kirchen",
+    "contentRevision": "sha256:ce3ca20b4a2ab581321368e5fcee4b83010db0336bc912e62eede421fb7f06dd"
+  },
+  {
     "workId": "504be243-cdfe-49e2-f4c7-08df1be94294",
     "authorName": "Ambrosiaster",
     "title": "Kommentar zum 1. Korintherbrief",
@@ -124,6 +131,13 @@
     "title": "Brief 69",
     "directory": "werke/Ambrosius von Mailand/Briefe/Brief 69",
     "contentRevision": "sha256:b93f759ac9eac6d5858397479e8eb9c673204870d1978844f5f4e4a7a5164fdf"
+  },
+  {
+    "workId": "1ff08e25-ac1e-4c6a-8273-08df550ff090",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Deus creator omnium",
+    "directory": "werke/Ambrosius von Mailand/Deus creator omnium",
+    "contentRevision": "sha256:770e731a29969b2687d48837b2e384ced530d0e2a7cc4e03c076f0b38740c01e"
   },
   {
     "workId": "b3e48dbf-acb1-4377-680c-08df341a0b73",
@@ -2380,6 +2394,13 @@
     "contentRevision": "sha256:d247c3915b34bd3c5fbd9cb2e1999cdad224cb8e1c919689dbfed4061dc532fd"
   },
   {
+    "workId": "ab9e80a0-b27e-4923-59c1-08deb3e82ecc",
+    "authorName": "Clemens von Rom",
+    "title": "13. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/13. Clementinische Homilie",
+    "contentRevision": "sha256:05331d5fff6a9d52f682218da74545acdeb713141ab7a617b51a40d73118f959"
+  },
+  {
     "workId": "f9afc14c-06b9-4d9b-fe01-08df549df7f4",
     "authorName": "Clemens von Rom",
     "title": "14. Clementinische Homilie",
@@ -2469,6 +2490,27 @@
     "title": "6. Clementinische Homilie",
     "directory": "werke/Clemens von Rom/Clementinische Homilien/6. Clementinische Homilie",
     "contentRevision": "sha256:796b558d2095f6dd6a037b706a705320c40f05ee4ea345f4345bfdffcc3ea5b3"
+  },
+  {
+    "workId": "6bf48e75-3812-453f-2b76-08dee4b0ff15",
+    "authorName": "Clemens von Rom",
+    "title": "7. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/7. Clementinische Homilie",
+    "contentRevision": "sha256:2ca1c0f3ab7a3c8fd614a34c71e1642968a544324f974e5036490bfa5b716698"
+  },
+  {
+    "workId": "606f50a9-576c-40db-912a-08df200aaa32",
+    "authorName": "Clemens von Rom",
+    "title": "8. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/8. Clementinische Homilie",
+    "contentRevision": "sha256:ba9d94784a2259857fb675327f55c858c62829a72001d72b2df92b7e4e1c4de8"
+  },
+  {
+    "workId": "63f6a23a-2769-49dd-9129-08df200aaa32",
+    "authorName": "Clemens von Rom",
+    "title": "9. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/9. Clementinische Homilie",
+    "contentRevision": "sha256:e69f3b08569184cdcef7eba0e4cc28b0fc2c5e930cbd4805b8fa5cde2d43d22f"
   },
   {
     "workId": "cbf0574e-4ac6-4cf2-fdf6-08df549df7f4",
@@ -3393,6 +3435,13 @@
     "title": "14. Predigt – Über die Verheißung des Beistands",
     "directory": "werke/Gaudentius von Brescia/Predigten/14. Predigt – Über die Verheißung des Beistands",
     "contentRevision": "sha256:e3698e5bc4c880ad818b1229a7c49e153468708af95a57e269e0ecb1ac17acb1"
+  },
+  {
+    "workId": "42d30a0b-ec1a-4923-9144-08df200aaa32",
+    "authorName": "Gaudentius von Brescia",
+    "title": "17. Predigt",
+    "directory": "werke/Gaudentius von Brescia/Predigten/17. Predigt",
+    "contentRevision": "sha256:e15ae74d72c52cc616997d74dd7a52eaa935235a8a4d47812d3f7588ddcb4b8d"
   },
   {
     "workId": "29a038a6-3b4b-42b2-9307-08df2ab9dfd2",
@@ -7980,6 +8029,20 @@
     "contentRevision": "sha256:dc3a05fd79ff9d5f3837ae8d295488a397df6aa040ca87f04ca32f7e83747a71"
   },
   {
+    "workId": "fa4198c3-b790-4c66-8274-08df550ff090",
+    "authorName": "Martin von Braga",
+    "title": "Gegen die Ruhmsucht",
+    "directory": "werke/Martin von Braga/Gegen die Ruhmsucht",
+    "contentRevision": "sha256:0b9b2fceadd818508ee5d03803f80cc309ed66cc7e1224184777929fd3380fdc"
+  },
+  {
+    "workId": "2234008a-7f59-4197-8272-08df550ff090",
+    "authorName": "Martin von Braga",
+    "title": "Regel für ein rechtschaffenes Leben",
+    "directory": "werke/Martin von Braga/Regel für ein rechtschaffenes Leben",
+    "contentRevision": "sha256:a0bcb7c629d46c962f19fca6c3d98959c75881298793522b06fe5bcc5168b11d"
+  },
+  {
     "workId": "43de0ff7-1fae-48b0-fdf7-08df549df7f4",
     "authorName": "Martin von Braga",
     "title": "Über das Pascha",
@@ -11963,6 +12026,13 @@
     "contentRevision": "sha256:a627ad7dc9aeab6006e5898c928bfbf4788e15290c385e56e2a34338ea91a0d0"
   },
   {
+    "workId": "ceef317e-c211-4952-9146-08df200aaa32",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 15 - Die drei Gattungen von Opfern",
+    "directory": "werke/Zeno von Verona/Buch 1/Schrift 15 - Die drei Gattungen von Opfern",
+    "contentRevision": "sha256:d292e3cb905df6c83305b60b17b5deca82bd0181c9d93537b7208b602fc7326d"
+  },
+  {
     "workId": "b3f8d3e8-77af-46fa-6307-08df532aa56c",
     "authorName": "Zeno von Verona",
     "title": "Schrift 15 – Über Ijob",
@@ -11982,6 +12052,13 @@
     "title": "Schrift 16 – Über die Auferstehung",
     "directory": "werke/Zeno von Verona/Buch 1/Schrift 16 – Über die Auferstehung",
     "contentRevision": "sha256:7cff041ff35363329da15314a6ae1eaa4a5eccd999c9b3a8cc853233fcbff2ab"
+  },
+  {
+    "workId": "44434de7-2b35-4b3f-9147-08df200aaa32",
+    "authorName": "Zeno von Verona",
+    "title": "Schrift 17 - Jona, der Prophet",
+    "directory": "werke/Zeno von Verona/Buch 2/Schrift 17 - Jona, der Prophet",
+    "contentRevision": "sha256:daa644fcc808ab8a604940ee5f4574b7b7638686ddfb5fa67d87533ca8c82f62"
   },
   {
     "workId": "3bda5f29-908d-4c1f-6309-08df532aa56c",

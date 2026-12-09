@@ -22,4 +22,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Schrift 12 – Über Geist und Leib](Schrift%2012%20%E2%80%93%20%C3%9Cber%20Geist%20und%20Leib/) · 9 Kapitel
 - [Schrift 13 - Über die Beschneidung](Schrift%2013%20-%20%C3%9Cber%20die%20Beschneidung/) · 11 Kapitel
 - [Schrift 14 – Über den geistlichen Bau des Hauses Gottes](Schrift%2014%20%E2%80%93%20%C3%9Cber%20den%20geistlichen%20Bau%20des%20Hauses%20Gottes/) · 6 Kapitel
+- [Schrift 15 - Die drei Gattungen von Opfern](Schrift%2015%20-%20Die%20drei%20Gattungen%20von%20Opfern/) · 6 Kapitel
 - [Schrift 16 – Über die Auferstehung](Schrift%2016%20%E2%80%93%20%C3%9Cber%20die%20Auferstehung/) · 14 Kapitel

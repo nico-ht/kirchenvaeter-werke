@@ -20,6 +20,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Deus creator omnium](Deus%20creator%20omnium/) · 1 Kapitel
 - [Predigt gegen Auxentius über die Übergabe der Basiliken](Predigt%20gegen%20Auxentius%20%C3%BCber%20die%20%C3%9Cbergabe%20der%20Basiliken/) · 37 Kapitel
 - [Über Elija und das Fasten](%C3%9Cber%20Elija%20und%20das%20Fasten/) · 22 Kapitel
 - [Über Naboth](%C3%9Cber%20Naboth/) · 17 Kapitel

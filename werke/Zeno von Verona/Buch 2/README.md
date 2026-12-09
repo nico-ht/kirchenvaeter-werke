@@ -24,6 +24,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Schrift 14 - Über Juda](Schrift%2014%20-%20%C3%9Cber%20Juda/) · 4 Kapitel
 - [Schrift 15 – Über Ijob](Schrift%2015%20%E2%80%93%20%C3%9Cber%20Ijob/) · 2 Kapitel
 - [Schrift 16 – Über Susanna](Schrift%2016%20%E2%80%93%20%C3%9Cber%20Susanna/) · 1 Kapitel
+- [Schrift 17 - Jona, der Prophet](Schrift%2017%20-%20Jona%2C%20der%20Prophet/) · 3 Kapitel
 - [Schrift 18 – Zum Gedenktag des heiligen Arcadius](Schrift%2018%20%E2%80%93%20Zum%20Gedenktag%20des%20heiligen%20Arcadius/) · 4 Kapitel
 - [Schrift 19 – Lasst uns den Menschen machen nach unserem Bild](Schrift%2019%20%E2%80%93%20Lasst%20uns%20den%20Menschen%20machen%20nach%20unserem%20Bild/) · 1 Kapitel
 - [Schrift 20 – Eine weitere Auslegung zur Erschaffung des Menschen](Schrift%2020%20%E2%80%93%20Eine%20weitere%20Auslegung%20zur%20Erschaffung%20des%20Menschen/) · 1 Kapitel
