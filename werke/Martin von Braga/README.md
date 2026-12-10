@@ -6,6 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Ermahnung zur Demut](Ermahnung%20zur%20Demut/) · 1 Kapitel
 - [Gegen die Ruhmsucht](Gegen%20die%20Ruhmsucht/) · 7 Kapitel
 - [Regel für ein rechtschaffenes Leben](Regel%20f%C3%BCr%20ein%20rechtschaffenes%20Leben/) · 10 Kapitel
 - [Über das Pascha](%C3%9Cber%20das%20Pascha/) · 9 Kapitel

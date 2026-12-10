@@ -119,6 +119,13 @@
     "contentRevision": "sha256:2287400253d8ca366692313b242d6cab3e2cc698600238e4f6b0aad403d54fb2"
   },
   {
+    "workId": "4dc440c9-c99b-4c88-ae29-08df55ed0845",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Brief 50 an Chromatius über Bileam",
+    "directory": "werke/Ambrosius von Mailand/Briefe/Brief 50 an Chromatius über Bileam",
+    "contentRevision": "sha256:b1c7fe895471cb01214ec7108f157ed9d9c6b1a34c7061fc7607e3226c9c337a"
+  },
+  {
     "workId": "dbcda2ef-3176-44ed-e809-08df54365b84",
     "authorName": "Ambrosius von Mailand",
     "title": "Brief 57 an Kaiser Eugenius",
@@ -208,6 +215,13 @@
     "title": "Die Sakramente, Buch 6",
     "directory": "werke/Ambrosius von Mailand/Die Sakramente/Die Sakramente, Buch 6",
     "contentRevision": "sha256:ea4ba24f0ce2b3f31bede98443fe8f5c2900bb5c8b4367e43a49052de706fd9b"
+  },
+  {
+    "workId": "f6c389b3-a344-4d94-9b48-08df55c99fe8",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Iam surgit hora tertia – Zur dritten Stunde",
+    "directory": "werke/Ambrosius von Mailand/Iam surgit hora tertia – Zur dritten Stunde",
+    "contentRevision": "sha256:7d719c630ccbad032e6e612ae25a4c08e648eb8ba36069446c650e605303b34a"
   },
   {
     "workId": "5c31cad1-7e14-4b20-bcd7-08df20c6ce7a",
@@ -2149,6 +2163,13 @@
     "contentRevision": "sha256:7a355f3938b96db3725904b1578a6d907b9795819c174983ae12e2dd75cb07af"
   },
   {
+    "workId": "d85f5b30-6d52-4324-ae27-08df55ed0845",
+    "authorName": "Boethius",
+    "title": "Wie die Dinge durch ihr Sein gut sind",
+    "directory": "werke/Boethius/Wie die Dinge durch ihr Sein gut sind",
+    "contentRevision": "sha256:f4e55c5b8e1f5068ef552ba2e76fc1806d566a87aaec9c619a7169c425c4ee9f"
+  },
+  {
     "workId": "b214413c-5d02-4720-4b40-08df38325ec5",
     "authorName": "Chromatius von Aquileia",
     "title": "Predigt über die acht Seligpreisungen",
@@ -2387,6 +2408,20 @@
     "contentRevision": "sha256:6c4562d2759a4d705bc6294fdd7cadc2680e56566cc6620526a2497232bb5c65"
   },
   {
+    "workId": "779e7a37-8213-433f-912b-08df200aaa32",
+    "authorName": "Clemens von Rom",
+    "title": "10. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/10. Clementinische Homilie",
+    "contentRevision": "sha256:80037a985b7be9071600e0fb8a458529dab66e433649a64a63c3db6b007b251a"
+  },
+  {
+    "workId": "a47a7019-8bbe-4b3e-97c1-08df1efbfc61",
+    "authorName": "Clemens von Rom",
+    "title": "11. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/11. Clementinische Homilie",
+    "contentRevision": "sha256:13b7eae7c8d208ef79a3aa512d56214b5e9caf4da450805b0a311e06104bc75b"
+  },
+  {
     "workId": "cd8441d8-f508-4263-fe00-08df549df7f4",
     "authorName": "Clemens von Rom",
     "title": "12. Clementinische Homilie",
@@ -2469,6 +2504,13 @@
     "title": "20. Clementinische Homilie",
     "directory": "werke/Clemens von Rom/Clementinische Homilien/20. Clementinische Homilie",
     "contentRevision": "sha256:4dd9bfcc28a4270e4588d40fee8343760f1fd8d2454748caa0b0a2a76d5dca74"
+  },
+  {
+    "workId": "d96291ae-1736-4184-2b75-08dee4b0ff15",
+    "authorName": "Clemens von Rom",
+    "title": "3. Clementinische Homilie",
+    "directory": "werke/Clemens von Rom/Clementinische Homilien/3. Clementinische Homilie",
+    "contentRevision": "sha256:b21e4d388313ab06d5dcbc117a2cc3d8cbec6f24c3c1cc947e0bc723cf0fcb0f"
   },
   {
     "workId": "dd4436ac-a682-48d5-fdfd-08df549df7f4",
@@ -8029,6 +8071,13 @@
     "contentRevision": "sha256:dc3a05fd79ff9d5f3837ae8d295488a397df6aa040ca87f04ca32f7e83747a71"
   },
   {
+    "workId": "4295d094-c875-41cb-ae26-08df55ed0845",
+    "authorName": "Martin von Braga",
+    "title": "Ermahnung zur Demut",
+    "directory": "werke/Martin von Braga/Ermahnung zur Demut",
+    "contentRevision": "sha256:aeae3263331464e4364d444107be6402299c9d4a16b58aa848b4678a3cc99574"
+  },
+  {
     "workId": "fa4198c3-b790-4c66-8274-08df550ff090",
     "authorName": "Martin von Braga",
     "title": "Gegen die Ruhmsucht",
@@ -10024,6 +10073,13 @@
     "contentRevision": "sha256:d0ed88500c89d77150cbb1fdfccdd6b4234739ee912f32dcda704c69faec5d25"
   },
   {
+    "workId": "65c1b9eb-8c66-4011-ae28-08df55ed0845",
+    "authorName": "Paschasius von Rom",
+    "title": "Antwortbrief an Eugippius über das Leben Severins",
+    "directory": "werke/Paschasius von Rom/Antwortbrief an Eugippius über das Leben Severins",
+    "contentRevision": "sha256:1de8bec4a5266b9b86a75aee82dedc47469732bc02e48aaed5d56b58918d7955"
+  },
+  {
     "workId": "e12358c2-0b64-4f56-7bc9-08de2c2242f2",
     "authorName": "Patrick",
     "title": "Brief an die Soldaten von Coroticus",
@@ -10871,6 +10927,13 @@
     "contentRevision": "sha256:c41d0206a7db162a94d6b1544203053def45c71908d8ccdfc2febcc654ca342b"
   },
   {
+    "workId": "79266798-37c8-439e-ae25-08df55ed0845",
+    "authorName": "Sedulius",
+    "title": "Cantemus, socii – Elegie auf Christus",
+    "directory": "werke/Sedulius/Cantemus, socii – Elegie auf Christus",
+    "contentRevision": "sha256:31e32a2ab870832f05e2f4c21f3ad8adee8f7abf079dcbb4fa38dce4ade60ef5"
+  },
+  {
     "workId": "62f6137d-5226-4ec4-e830-08de248cd454",
     "authorName": "Serapion von Thmuis",
     "title": "Über den Vater und den Sohn",
@@ -10939,6 +11002,13 @@
     "title": "Rundbrief über die Ereignisse auf Menorca",
     "directory": "werke/Severus von Menorca/Rundbrief über die Ereignisse auf Menorca",
     "contentRevision": "sha256:38e4b1fea551fc1a5906a5837f3485f34f4223cb8d2090c4847e788498745bce"
+  },
+  {
+    "workId": "385fabe1-c4d5-4df7-9b49-08df55c99fe8",
+    "authorName": "Sidonius Apollinaris",
+    "title": "Brief an Mamertus über die Bittage",
+    "directory": "werke/Sidonius Apollinaris/Brief an Mamertus über die Bittage",
+    "contentRevision": "sha256:54dcbd92d07b3e1df194f5663e43644797f529cf380492fc5068b51725e63228"
   },
   {
     "workId": "6c52c2b4-61cf-4429-0895-08df4e280a78",

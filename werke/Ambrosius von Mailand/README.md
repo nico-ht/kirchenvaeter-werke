@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Briefe](Briefe/) · 2 Werke
+- [Briefe](Briefe/) · 3 Werke
 - [Die Klagen Hiobs und Davids](Die%20Klagen%20Hiobs%20und%20Davids/) · 4 Werke
 - [Die Sakramente](Die%20Sakramente/) · 6 Werke
 - [Kain und Abel](Kain%20und%20Abel/) · 2 Werke
@@ -21,6 +21,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Einzelwerke
 
 - [Deus creator omnium](Deus%20creator%20omnium/) · 1 Kapitel
+- [Iam surgit hora tertia – Zur dritten Stunde](Iam%20surgit%20hora%20tertia%20%E2%80%93%20Zur%20dritten%20Stunde/) · 1 Kapitel
 - [Predigt gegen Auxentius über die Übergabe der Basiliken](Predigt%20gegen%20Auxentius%20%C3%BCber%20die%20%C3%9Cbergabe%20der%20Basiliken/) · 37 Kapitel
 - [Über Elija und das Fasten](%C3%9Cber%20Elija%20und%20das%20Fasten/) · 22 Kapitel
 - [Über Naboth](%C3%9Cber%20Naboth/) · 17 Kapitel

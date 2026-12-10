@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Clementinische Homilien](Clementinische%20Homilien/) · 20 Werke
+- [Clementinische Homilien](Clementinische%20Homilien/) · 23 Werke
 - [Erkenntnisse des Clemens](Erkenntnisse%20des%20Clemens/) · 10 Werke
 
 ## Einzelwerke
