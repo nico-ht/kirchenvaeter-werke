@@ -13,7 +13,7 @@ Es sei denn, jemand meint, auch das vierte Wort gehöre in den Nachsatz des Bedi
 
 Und die Priester konnten vor der Wolke nicht stehen bleiben, um ihren Dienst zu verrichten, denn die Herrlichkeit des Herrn erfüllte das Haus\.[^bible-1904c4d4-56be-466d-8438-ccdedf867222]‘ Über die Herrlichkeit des Mose heißt es im Exodus: ‚Als Mose vom Berg herabstieg, hielt er die beiden Tafeln des Bundes in den Händen\. Beim Abstieg vom Berg wusste Mose nicht, dass die Haut seines Gesichts im Gespräch mit ihm den Glanz der Herrlichkeit angenommen hatte\.[^bible-115a83e5-2765-42ad-9127-4a61af698f3f] Und Aaron und alle Söhne Israels sahen Mose, und auf der Haut seines Gesichts lag der Glanz der Herrlichkeit\. Da fürchteten sie sich, ihm nahezukommen\.[^bible-4b5dd636-d920-42b0-a354-382bb6ff731a]‘ Was hier mit Herrlichkeit gemeint ist, machen auch diese Worte aus dem Evangelium nach Lukas deutlich: ‚Und während er betete, veränderte sich das Aussehen seines Gesichts\. Auch sein Gewand verwandelte sich: Es wurde weiß und leuchtete wie ein Blitz\.[^bible-f378997c-365c-403c-994d-2e5d36afd601]
 
-Und siehe, zwei Männer sprachen mit ihm\. Es waren Mose und Elija\.[^bible-670f7b2a-c00f-4360-8a78-1646dbe02203] Sie erschienen in Herrlichkeit und sprachen von seinem Weggang, den er in Jerusalem vollziehen sollte\.[^bible-e57571a8-e937-4a73-bced-4d4655766b21]‘
+Und siehe, zwei Männer sprachen mit ihm\. Es waren Mose und Elias\.[^bible-670f7b2a-c00f-4360-8a78-1646dbe02203] Sie erschienen in Herrlichkeit und sprachen von seinem Weggang, den er in Jerusalem vollziehen sollte\.[^bible-e57571a8-e937-4a73-bced-4d4655766b21]‘
 
 ## Bibelverweise
 
