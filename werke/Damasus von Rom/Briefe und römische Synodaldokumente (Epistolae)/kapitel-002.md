@@ -15,9 +15,9 @@ Eines allerdings wundert uns: Unter den Unseren soll es einige geben, die zwar d
 
 Wir haben keine Möglichkeit, euch mit unseren Bemühungen auch nur ein wenig Erleichterung zu verschaffen\. Doch könnt ihr, ihr Hochseligen, daraus großen Trost schöpfen, wenn ihr die Unversehrtheit unseres Glaubens erkennt und euch rühmt, eines Sinnes zu sein\. Auch dürft ihr, wie es sich gehört, voll und ganz darauf vertrauen, dass wir uns um die Glieder sorgen\. Denn wir halten in jeder Hinsicht unverbrüchlich am Glauben des Konzils von Nicäa fest, ohne Verstellung in den Worten und ohne Verfälschung im Sinn\. Wir trennen den Heiligen Geist in keiner Weise ab, sondern verehren ihn zusammen mit dem Vater und dem Sohn als vollkommen in allem: in Macht, Ehre, Majestät und Gottheit\. So sind wir auch gewiss, dass die Fülle des Wortes Gottes einen vollkommenen, das heißt einen ganzen Menschen angenommen und gerettet hat\. Dieses Wort ist nicht ausgesprochen, sondern gezeugt; es bleibt nicht so im Vater, dass es nicht wäre, sondern besteht in seiner Fülle von Ewigkeit zu Ewigkeit\.
 
-Hier endet dieser Brief, die Darlegung der römischen Synode, die unter Papst Damasus tagte\. Die Darlegung wurde in den Osten gesandt\. Auf der Synode, die in Antiochia zusammentrat, bekennt die ganze Kirche des Ostens einmütig denselben Glauben\. Alle stimmen so dem oben dargelegten Glauben zu und bestätigen ihn, jeder mit seiner eigenen Unterschrift\.
+Hier endet dieser Brief, die Darlegung der römischen Synode, die unter Papst Damasus tagte\. Die Darlegung wurde in den Osten gesandt\. Auf der Synode, die in Antiochien zusammentrat, bekennt die ganze Kirche des Ostens einmütig denselben Glauben\. Alle stimmen so dem oben dargelegten Glauben zu und bestätigen ihn, jeder mit seiner eigenen Unterschrift\.
 
-Ich, Meletius, Bischof von Antiochia, stimme allem oben Geschriebenen zu: So glaube und denke ich\. Wer aber anders denkt, sei mit dem Bann belegt\.
+Ich, Meletius, Bischof von Antiochien, stimme allem oben Geschriebenen zu: So glaube und denke ich\. Wer aber anders denkt, sei mit dem Bann belegt\.
 
 Ich, Eusebius, Bischof von Samosata, stimme allem oben Geschriebenen zu: So glaube und denke ich\. Wer aber anders denkt, sei mit dem Bann belegt\.
 
@@ -33,7 +33,7 @@ Ich, Diodor, Bischof von Tarsus, bekenne mich zum oben Gesagten und habe unterze
 
 Ebenso haben weitere 146 Bischöfe des Ostens unterzeichnet\. Ihre Unterschriften werden bis heute im Original im Archiv der römischen Kirche aufbewahrt\.
 
-Hier endet die Niederschrift der Synode von Rom und Antiochia\.
+Hier endet die Niederschrift der Synode von Rom und Antiochien\.
 
 ## Bibelverweise
 

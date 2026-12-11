@@ -17,7 +17,7 @@ Der erste Sitz des Apostels Petrus ist also die römische Kirche\. Sie hat weder
 
 Der zweite Sitz liegt in Alexandria\. Der Evangelist Markus weihte ihn im Namen des seligen Petrus, dessen Schüler er war\. Vom Apostel Petrus nach Ägypten gesandt, verkündete Markus dort das Wort der Wahrheit und vollendete sein ruhmvolles Martyrium\.
 
-In Antiochia liegt der dritte Sitz ihres hochseligen Apostels Petrus\. Dieser Sitz steht in Ehren, weil Petrus zunächst dort wohnte, bevor er nach Rom kam, und weil dort für das junge Volk erstmals der Name ‚Christen‘ aufkam[^bible-c0e5507c-da4f-4944-84c3-5d29a2e06630]\.“
+In Antiochien liegt der dritte Sitz ihres hochseligen Apostels Petrus\. Dieser Sitz steht in Ehren, weil Petrus zunächst dort wohnte, bevor er nach Rom kam, und weil dort für das junge Volk erstmals der Name ‚Christen‘ aufkam[^bible-c0e5507c-da4f-4944-84c3-5d29a2e06630]\.“
 
 
 
