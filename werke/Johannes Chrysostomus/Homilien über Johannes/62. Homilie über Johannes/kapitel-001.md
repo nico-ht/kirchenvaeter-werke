@@ -9,9 +9,9 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 
 
-„Nun war ein Mann namens Lazarus krank\. Er stammte aus Betanien, dem Ort, in dem Maria und ihre Schwester Marta lebten\. Es war jene Maria, die den Herrn mit Salböl salbte\.[^bible-b9db4ecc-0e1e-40ff-8ae0-ce4364c89310]“
+„Nun war ein Mann namens Lazarus krank\. Er stammte aus Bethanien, dem Ort, in dem Maria und ihre Schwester Martha lebten\. Es war jene Maria, die den Herrn mit Salböl salbte\.[^bible-b9db4ecc-0e1e-40ff-8ae0-ce4364c89310]“
 
-Viele Menschen nehmen Anstoß, wenn sie sehen, dass jemand, der Gott gefällt, Schweres erleidet, etwa krank wird, in Armut gerät oder Ähnliches durchmacht\. Sie wissen nicht, dass gerade diejenigen, die Gott besonders lieb sind, solche Dinge zu ertragen haben\. Denn auch Lazarus war einer von Christi Freunden und war krank\.[^bible-c93d3e8d-9af1-403d-8477-e89ec3ad377f] Die Schwestern ließen Christus jedenfalls sagen: „Sieh, der, den du liebst, ist krank\.[^bible-c93d3e8d-9af1-403d-8477-e89ec3ad377f]“ Doch betrachten wir die Stelle von Anfang an\. „Ein Mann[^bible-6e14bedd-8076-47d9-8837-80d8e528b7fe]“, heißt es, „war krank, Lazarus aus Betanien\.[^bible-6e14bedd-8076-47d9-8837-80d8e528b7fe]“ Der Verfasser hat weder grundlos noch zufällig erwähnt, woher Lazarus stammte\. Er hatte einen Grund dafür, den er uns später nennen wird\. Bleiben wir vorerst bei der Stelle, die vor uns liegt\.
+Viele Menschen nehmen Anstoß, wenn sie sehen, dass jemand, der Gott gefällt, Schweres erleidet, etwa krank wird, in Armut gerät oder Ähnliches durchmacht\. Sie wissen nicht, dass gerade diejenigen, die Gott besonders lieb sind, solche Dinge zu ertragen haben\. Denn auch Lazarus war einer von Christi Freunden und war krank\.[^bible-c93d3e8d-9af1-403d-8477-e89ec3ad377f] Die Schwestern ließen Christus jedenfalls sagen: „Sieh, der, den du liebst, ist krank\.[^bible-c93d3e8d-9af1-403d-8477-e89ec3ad377f]“ Doch betrachten wir die Stelle von Anfang an\. „Ein Mann[^bible-6e14bedd-8076-47d9-8837-80d8e528b7fe]“, heißt es, „war krank, Lazarus aus Bethanien\.[^bible-6e14bedd-8076-47d9-8837-80d8e528b7fe]“ Der Verfasser hat weder grundlos noch zufällig erwähnt, woher Lazarus stammte\. Er hatte einen Grund dafür, den er uns später nennen wird\. Bleiben wir vorerst bei der Stelle, die vor uns liegt\.
 
 Zu unserem Nutzen sagt er uns auch, wer die Schwestern des Lazarus waren und was Maria \(der anderen\) voraushatte\. Er fährt nämlich fort: „Es war jene Maria, die den Herrn mit Salböl salbte\.[^bible-146b50de-e06c-456e-888b-ee3450fc2a3f]“ Hier fragen manche zweifelnd: „Wie konnte der Herr dulden, dass eine Frau so etwas tat?“ Zunächst muss man verstehen, dass es sich weder um die Hure[^bible-1880950c-9dbd-41ef-bb20-d07fd3113963] handelt, von der Matthäus berichtet, noch um die Hure[^bible-a1cbe3f9-cacb-4ebd-83ff-65f600c48441], von der Lukas berichtet, sondern um eine andere Frau\. Jene waren Huren voller Laster; Maria aber war von ernstem Wesen und voller Eifer\. Ihr Eifer zeigte sich ja darin, wie sie Christus als Gast empfing[^bible-435138a2-1fcb-4643-9020-ba763e566c4a]\. Der Evangelist will auch zeigen, dass die Schwestern ihn ebenfalls liebten und dass er dennoch Lazarus sterben ließ[^bible-4aa1dc48-7105-446c-a8e4-079b4230f5f9]\. Warum aber schickten sie Boten[^bible-c93d3e8d-9af1-403d-8477-e89ec3ad377f], statt ihren kranken Bruder zurückzulassen und wie der Hauptmann[^bible-7e1ba3d1-b769-4418-8b92-1763e2e60b09] und der königliche Beamte[^bible-6f4b0d2b-489c-43d4-90ad-c3eb6f811f52] selbst zu Christus zu kommen? Sie vertrauten Christus sehr und fühlten sich ihm eng verbunden\.
 
@@ -19,7 +19,7 @@ Außerdem waren sie schwache Frauen, die der Kummer niederdrückte\. Dass sie ni
 
 
 
-„Jesus liebte Marta, ihre Schwester und Lazarus[^bible-2ce9b430-5a20-4b7d-b4c9-99bc0556a285]\.“
+„Jesus liebte Martha, ihre Schwester und Lazarus[^bible-2ce9b430-5a20-4b7d-b4c9-99bc0556a285]\.“
 
 Dass wir niemals unzufrieden oder ungehalten sein sollen, wenn gute Menschen und solche, die Gott lieb sind, krank werden\.
 
@@ -61,7 +61,7 @@ Sie fürchteten also auch um ihn, vor allem aber um sich selbst, denn sie waren 
 
 „Hat der Tag nicht zwölf Stunden[^bible-a60ad749-e48e-415d-8a8f-3baf2345d9be]?“
 
-Damit meint er entweder: „Wer sich keines Unrechts bewusst ist, dem wird nichts Schreckliches widerfahren\. Nur wer Böses tut, wird leiden\. Wir brauchen uns also nicht zu fürchten, denn wir haben nichts getan, wofür wir den Tod verdienen\.“ Oder er meint: „Wer ‚das Licht dieser Welt sieht[^bible-a60ad749-e48e-415d-8a8f-3baf2345d9be]‘, ist in Sicherheit\. Und wenn schon der in Sicherheit ist, der das Licht dieser Welt sieht[^bible-a60ad749-e48e-415d-8a8f-3baf2345d9be], dann erst recht, wer bei mir ist, sofern er sich nicht von mir trennt\.“ Nachdem er ihnen mit diesen Worten Mut gemacht hat, fügt er hinzu, dass sie einen dringenden Grund haben, dorthin zu gehen\. Dabei macht er ihnen klar, dass sie nicht nach Jerusalem, sondern nach Betanien gehen werden[^bible-7f37c96b-7fcb-471e-8053-83c5fe5ae8ac]\.
+Damit meint er entweder: „Wer sich keines Unrechts bewusst ist, dem wird nichts Schreckliches widerfahren\. Nur wer Böses tut, wird leiden\. Wir brauchen uns also nicht zu fürchten, denn wir haben nichts getan, wofür wir den Tod verdienen\.“ Oder er meint: „Wer ‚das Licht dieser Welt sieht[^bible-a60ad749-e48e-415d-8a8f-3baf2345d9be]‘, ist in Sicherheit\. Und wenn schon der in Sicherheit ist, der das Licht dieser Welt sieht[^bible-a60ad749-e48e-415d-8a8f-3baf2345d9be], dann erst recht, wer bei mir ist, sofern er sich nicht von mir trennt\.“ Nachdem er ihnen mit diesen Worten Mut gemacht hat, fügt er hinzu, dass sie einen dringenden Grund haben, dorthin zu gehen\. Dabei macht er ihnen klar, dass sie nicht nach Jerusalem, sondern nach Bethanien gehen werden[^bible-7f37c96b-7fcb-471e-8053-83c5fe5ae8ac]\.
 
 
 
