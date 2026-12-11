@@ -1,4 +1,4 @@
-# Schrift 8 \- Furcht – Kapitel 3
+# Schrift 8 \- Furcht – Kapitel 3: Gottesfurcht überwindet die Schrecken des Todes und macht unsterblich
 
 Autor: Zeno von Verona
 
@@ -7,7 +7,7 @@ Autor: Zeno von Verona
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/zeno-von-verona/schrift-8-furcht#kapitel-927356a4-e602-4c5c-5864-08dd57efb046).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Mit Hilfe dieser Furcht vor Gott besiegte Daniel, unbewaffnet, den Drachen, der das Volk erschreckte; und als er in die Löwengrube geworfen wurde und dem Tod gegenüberstand, aß er Nahrung – er, der gewohnt war zu fasten, wenn er nicht in tödlicher Gefahr war\. In dieser Furcht des Herrn zögerte Jona nicht, sich freiwillig dem Schiffbruch zu überlassen; sein Fall war bedauernswert, aber noch bedauernswerter war sein Begräbnis im gähnenden Maul des Seeungeheuers\. Doch durch dies erreichte er das Ufer, nach dem er sich sehnte, noch bevor er es mit seinen Augen sah\. Er war in seinem Grab glücklicher als auf seinem Schiff\.
+Mit Hilfe dieser Furcht vor Gott besiegte Daniel, unbewaffnet, den Drachen, der das Volk erschreckte; und als er in die Löwengrube geworfen wurde und dem Tod gegenüberstand, aß er Nahrung – er, der gewohnt war zu fasten, wenn er nicht in tödlicher Gefahr war\. In dieser Furcht des Herrn zögerte Jonas nicht, sich freiwillig dem Schiffbruch zu überlassen; sein Fall war bedauernswert, aber noch bedauernswerter war sein Begräbnis im gähnenden Maul des Seeungeheuers\. Doch durch dies erreichte er das Ufer, nach dem er sich sehnte, noch bevor er es mit seinen Augen sah\. Er war in seinem Grab glücklicher als auf seinem Schiff\.
 
 Während des Gebets bebte der Berg, aber nur der Berg zitterte – nicht die Apostel\. Petrus wurde von den Wellen des Meeres getragen, doch er sank nicht; er ging auf ihnen\. Die Tiefen des Meeres wichen zurück, um ihn nicht zu verschlingen, denn er fürchtete sich nicht; dennoch leugnete das Meer nicht vollständig seine Natur, damit er nicht glaubte, er sei mit eigener Kraft darüber gegangen\.
 

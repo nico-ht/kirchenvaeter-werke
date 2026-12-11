@@ -6,4 +6,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Commonitorium](Commonitorium/) · 33 Kapitel
 - [Über die Orthodoxie](%C3%9Cber%20die%20Orthodoxie/) · 11 Kapitel

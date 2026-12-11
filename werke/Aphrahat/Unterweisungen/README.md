@@ -17,6 +17,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [8. Unterweisung – Über die Auferstehung der Toten](8.%20Unterweisung%20%E2%80%93%20%C3%9Cber%20die%20Auferstehung%20der%20Toten/) · 25 Kapitel
 - [9. Unterweisung – Über die Demut](9.%20Unterweisung%20%E2%80%93%20%C3%9Cber%20die%20Demut/) · 14 Kapitel
 - [10. Unterweisung – Über die Hirten](10.%20Unterweisung%20%E2%80%93%20%C3%9Cber%20die%20Hirten/) · 9 Kapitel
+- [11. Unterweisung – Über die Beschneidung](11.%20Unterweisung%20%E2%80%93%20%C3%9Cber%20die%20Beschneidung/) · 12 Kapitel
 - [12. Unterweisung – Über das Pascha](12.%20Unterweisung%20%E2%80%93%20%C3%9Cber%20das%20Pascha/) · 13 Kapitel
 - [13. Unterweisung – Über den Sabbat](13.%20Unterweisung%20%E2%80%93%20%C3%9Cber%20den%20Sabbat/) · 13 Kapitel
 - [14. Unterweisung – Eine Bittschrift](14.%20Unterweisung%20%E2%80%93%20Eine%20Bittschrift/) · 50 Kapitel

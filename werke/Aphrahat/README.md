@@ -6,4 +6,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Unterweisungen](Unterweisungen/) · 21 Werke
+- [Unterweisungen](Unterweisungen/) · 22 Werke

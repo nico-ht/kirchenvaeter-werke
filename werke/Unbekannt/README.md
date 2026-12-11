@@ -14,6 +14,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Akten des Maximilian von Theveste](Akten%20des%20Maximilian%20von%20Theveste/) · 3 Kapitel
 - [Ausgewählte Religionsdekrete aus dem Codex Theodosianus](Ausgew%C3%A4hlte%20Religionsdekrete%20aus%20dem%20Codex%20Theodosianus/) · 74 Kapitel
 - [Brief von Aristeas](Brief%20von%20Aristeas/) · 11 Kapitel
+- [Buch der Stufen (Liber Graduum)](Buch%20der%20Stufen%20%28Liber%20Graduum%29/) · 31 Kapitel
 - [Das Martyrium der heiligen Märtyrerinnen Perpetua und Felicitas](Das%20Martyrium%20der%20heiligen%20M%C3%A4rtyrerinnen%20Perpetua%20und%20Felicitas/) · 7 Kapitel
 - [Das Martyrium des Pionius und seiner Gefährten](Das%20Martyrium%20des%20Pionius%20und%20seiner%20Gef%C3%A4hrten/) · 23 Kapitel
 - [Das Protoevangelium von Jakobus](Das%20Protoevangelium%20von%20Jakobus/) · 25 Kapitel
