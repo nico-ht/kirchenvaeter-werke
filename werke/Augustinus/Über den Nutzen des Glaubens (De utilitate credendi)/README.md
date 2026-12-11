@@ -13,7 +13,7 @@ Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/aug
 - [Kapitel 5: Angriffe auf die Verfasser des Alten Testaments widerlegen nicht die nützliche Auslegung der Kirche](kapitel-005.md)
 - [Kapitel 6: Warum das Verständnis des Alten Testaments Wohlwollen gegenüber seinen Verfassern voraussetzt](kapitel-006.md)
 - [Kapitel 7: Die Religionssuche soll bei der katholischen Kirche beginnen, ohne ihre Wahrheit schon vorauszusetzen](kapitel-007.md)
-- [Kapitel 8](kapitel-008.md)
+- [Kapitel 8: Augustins Weg durch Zweifel und Gebet führt ihn als Lernenden zurück zur katholischen Kirche](kapitel-008.md)
 - [Kapitel 9: Glaube muss der religiösen Einsicht vorausgehen, ist aber nicht mit Leichtgläubigkeit gleichzusetzen](kapitel-009.md)
 - [Kapitel 10: Auch wer Gott durch Vernunft erkennen kann, soll zum Schutz der anderen den Glaubensweg gehen](kapitel-010.md)
 - [Kapitel 11: Wer einer Autorität glaubt, ohne Wissen zu beanspruchen, verfällt nicht dem Irrtum des Meinens](kapitel-011.md)
