@@ -303,7 +303,7 @@ Orthodoxer: „Vielmehr sagen wir, dass allein der Leib das Sehvermögen verlore
 
 Eranistes: „Das sagen wir\.“
 
-Orthodoxer: „Und wenn wir wiederum hören, wie Amazja zum Propheten Amos sagt: ‚Seher, geh in das Land Juda[^bible-fd8b62b4-e5a2-4bd3-90cb-bea1189addc6]‘, und ebenso, wie Saul fragt: ‚Wo ist das Haus des Schauenden?[^bible-3889947f-e018-4753-a14c-9edd15aec86c]‘, denken wir dabei an nichts Körperliches\.“
+Orthodoxer: „Und wenn wir wiederum hören, wie Amazja zum Propheten Amos sagt: ‚Seher, geh in das Land Judas[^bible-fd8b62b4-e5a2-4bd3-90cb-bea1189addc6]‘, und ebenso, wie Saul fragt: ‚Wo ist das Haus des Schauenden?[^bible-3889947f-e018-4753-a14c-9edd15aec86c]‘, denken wir dabei an nichts Körperliches\.“
 
 Eranistes: „Nein, keineswegs\.“
 
@@ -737,7 +737,7 @@ Orthodoxos: „Wenn er also zusammen mit dem Körper die Seele angenommen hat un
 
 Eranistes: „Und wo hat der Herr gezeigt, dass der Körper dargebracht wird? Oder wollt ihr uns wieder euer viel bemühtes Zeugnis vorhalten: ‚Zerstört diesen Tempel, und in drei Tagen werde ich ihn aufrichten[^bible-6c9a9dab-2d2b-4cb7-97ab-47a1c7137ea6]‘? Und wollt ihr uns hochtrabend den Evangelisten anführen, der sagt: ‚Er aber sprach vom Tempel seines Körpers\. Und als er von den Toten auferweckt worden war, erkannten seine Jünger, dass Jesus dies gesagt hatte, und glaubten der Schrift und dem Wort, das Jesus gesprochen hatte[^bible-7276cb95-e3d9-48ec-91f5-56e7f84ba37f]‘?“
 
-Orthodoxos: „Wenn ihr solche Feindschaft gegen die göttlichen Worte hegt, die das große Geheimnis des Heilswirkens verkünden, warum streicht ihr dann solche Worte nicht wie Marcion, Valentinus und Mani? Denn genau das haben auch sie getan\. Wenn euch das aber dreist und frevelhaft erscheint, dann macht die Worte des Herrn nicht lächerlich, sondern folgt den Aposteln, die nach der Auferstehung glaubten[^bible-98d7fee1-7619-4442-a651-8d739fb14ac0], dass die Gottheit den Tempel aufgerichtet hatte, den die Juden zerstört hatten\.“
+Orthodoxos: „Wenn ihr solche Feindschaft gegen die göttlichen Worte hegt, die das große Geheimnis des Heilswirkens verkünden, warum streicht ihr dann solche Worte nicht wie Markion, Valentinus und Mani? Denn genau das haben auch sie getan\. Wenn euch das aber dreist und frevelhaft erscheint, dann macht die Worte des Herrn nicht lächerlich, sondern folgt den Aposteln, die nach der Auferstehung glaubten[^bible-98d7fee1-7619-4442-a651-8d739fb14ac0], dass die Gottheit den Tempel aufgerichtet hatte, den die Juden zerstört hatten\.“
 
 Eranistes: „Wenn du ein stichhaltiges Zeugnis hast, dann hör auf zu schmähen und erfülle dein Versprechen\.“
 
