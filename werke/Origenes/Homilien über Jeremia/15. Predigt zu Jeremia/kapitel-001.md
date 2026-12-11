@@ -7,7 +7,7 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/15-predigt-zu-jeremia#kapitel-8a05ec36-b5b7-4191-77af-08df44cc0222).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Jeremia 15,10 und 17,5
+Jeremias 15,10 und 17,5
 
 Zu „Weh mir[^bible-fe30af34-9378-481e-93d1-757d7f39b40c]“, nochmals aus einer anderen Sicht, und zu „Verflucht ist, wer auf einen Menschen vertraut und sich auf das Fleisch seines Arms stützen wird[^bible-a5aa57ac-4f6f-4ede-ae9f-2d98b0093603]\.“
 
