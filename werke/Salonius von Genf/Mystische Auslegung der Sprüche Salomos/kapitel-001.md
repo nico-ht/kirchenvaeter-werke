@@ -67,7 +67,7 @@ Veranus: „Was bewirkt dagegen die heilige Furcht?“
 
 Salonius: „Sie lässt die Weisheit wachsen, denn ‚die vollkommene Liebe treibt die Furcht hinaus[^bible-f84e5032-26db-4377-b3bb-c99649711121]‘, nämlich die knechtische\. Doch ‚die heilige Furcht bleibt in alle Ewigkeit[^bible-4686c77d-cd40-4175-9cbe-c8bded2a6fbe]‘\.“
 
-Veranus: „Was meint Salomon, wenn er sagt: ‚Vergeblich wird ein Netz vor den Augen der Gefiederten ausgeworfen[^bible-6c283157-0aef-4d19-b2ea-0684bc7af945]‘? Werden Vögel nicht oft mit Netzen gefangen?“
+Veranus: „Was meint Salomo, wenn er sagt: ‚Vergeblich wird ein Netz vor den Augen der Gefiederten ausgeworfen[^bible-6c283157-0aef-4d19-b2ea-0684bc7af945]‘? Werden Vögel nicht oft mit Netzen gefangen?“
 
 Salonius: „Allerdings\.“
 
@@ -75,7 +75,7 @@ Veranus: „Wer sind also diese ‚Gefiederten[^bible-6c283157-0aef-4d19-b2ea-06
 
 Salonius: „Die heiligen und auserwählten Männer\. Sie haben die Flügel des Glaubens, der Hoffnung und der Liebe[^bible-4cdcf1e7-d45a-40e2-8bf6-79d444b55609] sowie der übrigen Tugenden\. Mit diesen Flügeln fliegen sie empor, um das Himmlische zu schauen\. Sie haben auch geistliche Augen, mit denen sie die Nachstellungen des alten Feindes voraussehen und sich vor Sünden hüten\. ‚Vergeblich[^bible-6c283157-0aef-4d19-b2ea-0684bc7af945]‘ also, das heißt ohne Erfolg, ‚wird ein Netz vor den Augen der Gefiederten ausgeworfen[^bible-6c283157-0aef-4d19-b2ea-0684bc7af945]\.‘ Das heißt: Den heiligen und auserwählten Männern wird die Schlinge gelegt, mit der ihnen der Teufel nachstellt\. Denn wer sein Leben im Himmel führt[^bible-c785b4db-f3f7-4acf-973a-e874e3463d49], kann die Nachstellungen des Teufels auf Erden leicht abwehren\.“
 
-Veranus: „Welche Weisheit meint Salomon, wenn er sagt: ‚Die Weisheit predigt draußen, auf den Plätzen hat sie ihre Stimme erhoben[^bible-8f140b71-86f0-42ed-85ed-d5e2613c6c04]‘?“
+Veranus: „Welche Weisheit meint Salomo, wenn er sagt: ‚Die Weisheit predigt draußen, auf den Plätzen hat sie ihre Stimme erhoben[^bible-8f140b71-86f0-42ed-85ed-d5e2613c6c04]‘?“
 
 Salonius: „Die Weisheit Christi Jesu, der, wie der Apostel sagt, ‚Gottes Kraft und Gottes Weisheit[^bible-f7478361-f295-49d4-8584-d4901efbc76d]‘ ist\.“
 
@@ -115,7 +115,7 @@ Veranus: „Woher weißt du, dass das die wahre Weisheit des Menschen ist?“
 
 Salonius: „Weil im Buch Hiob geschrieben steht: ‚Sieh, die Furcht des Herrn, eben das ist Weisheit; und sich vom Bösen abzuwenden ist Einsicht[^bible-f45c0d5a-7299-4b03-af24-af7aa1301f0c]\.‘“
 
-Veranus: „Wer ist der Mensch, von dem Salomon sagt: ‚Selig ist der Mensch, der Weisheit findet[^bible-354d585f-a682-40b7-a46c-d7ddff66cf10]‘?“
+Veranus: „Wer ist der Mensch, von dem Salomo sagt: ‚Selig ist der Mensch, der Weisheit findet[^bible-354d585f-a682-40b7-a46c-d7ddff66cf10]‘?“
 
 Salonius: „Der gläubige und katholische Christ\.“
 
@@ -131,7 +131,7 @@ Veranus: „Was meint er mit den Worten: ‚Ihre Wege sind schön, alle ihre Pfa
 
 Salonius: „Die Wege der Weisheit sind die Taten, die der Herr im Fleisch vollbracht hat, oder seine Lehren, die in den Büchern des Evangeliums stehen\. Diese Wege sind schön[^bible-5a7f71e9-4c1a-4f29-bcc0-465f51fdb645], weil sie göttlich sind\. Die Pfade der Weisheit sind die Weisungen und Gebote des Herrn, die zum ewigen Frieden führen\. Friedlich sind sie[^bible-5a7f71e9-4c1a-4f29-bcc0-465f51fdb645], weil alle Gebote des Herrn zum ewigen Frieden führen\.“
 
-Veranus: „Von welchem Gesetz oder welchem Rat spricht Salomon, wenn er sagt: ‚Halte dich an das Gesetz und den Rat[^bible-247ce767-0ae6-4e8d-90c1-aa22a75cf4eb]‘?“
+Veranus: „Von welchem Gesetz oder welchem Rat spricht Salomo, wenn er sagt: ‚Halte dich an das Gesetz und den Rat[^bible-247ce767-0ae6-4e8d-90c1-aa22a75cf4eb]‘?“
 
 Salonius: „Er meint das Gesetz und den Rat der Weisheit des Herrn Jesus Christus\.“
 
@@ -147,7 +147,7 @@ Veranus: „Was meint er mit den Worten: ‚Jeder Spötter ist dem Herrn ein Gr�
 
 Salonius: „Ein Spötter ist, wer Gottes Worte verfälscht, indem er sie verkehrt versteht und lehrt\. Ein Spötter ist, wer seinen arglosen und armen Mitmenschen mit Hohn seine Verachtung zeigt\. Ein Spötter ist, wer Gottes große Verheißungen geringschätzt, als wären sie unbedeutend, und die Strafe der ewigen Verdammnis abtut, als wäre sie erträglich\. All diese Menschen verabscheut der Herr, mit den Arglosen aber hält er Zwiesprache[^bible-0d5f3953-df78-400b-85b4-5902d5f43c84], denn die Gnade der himmlischen Weisheit erleuchtet sie, weil in ihnen keine Falschheit ist\.“
 
-Veranus: „Warum sagt Salomon: ‚Auch ich war ein Sohn meines Vaters, noch zart und für meine Mutter der einzige Sohn[^bible-409dc89a-d81e-4c92-9105-92fbd80048d9]‘? Wie konnte er für seine Mutter der einzige Sohn[^bible-409dc89a-d81e-4c92-9105-92fbd80048d9] sein, wenn doch vor ihm schon ein Bruder von derselben Mutter zur Welt gekommen war[^bible-18b2bb7d-37d4-4b8b-9e98-48b80b99622f], wie die Heilige Schrift im Buch der Könige bezeugt?“
+Veranus: „Warum sagt Salomo: ‚Auch ich war ein Sohn meines Vaters, noch zart und für meine Mutter der einzige Sohn[^bible-409dc89a-d81e-4c92-9105-92fbd80048d9]‘? Wie konnte er für seine Mutter der einzige Sohn[^bible-409dc89a-d81e-4c92-9105-92fbd80048d9] sein, wenn doch vor ihm schon ein Bruder von derselben Mutter zur Welt gekommen war[^bible-18b2bb7d-37d4-4b8b-9e98-48b80b99622f], wie die Heilige Schrift im Buch der Könige bezeugt?“
 
 Salonius: „Es stimmt, dass vor ihm schon ein Bruder von derselben Mutter zur Welt gekommen war, doch der starb bald[^bible-18b2bb7d-37d4-4b8b-9e98-48b80b99622f]\. Er schied ohne Namen aus diesem Leben, als hätte es ihn nie gegeben\. Darum bezeichnet er sich als den einzigen Sohn[^bible-409dc89a-d81e-4c92-9105-92fbd80048d9]\.“
 
@@ -171,11 +171,11 @@ Veranus: „Wen meint er mit dem Grausamen, und von welchen Jahren spricht er?�
 
 Salonius: „Mit den Jahren meint er die Lebenszeit, mit dem Grausamen den Teufel\. Der Sinn ist: Überlass die Lebenszeit, die Gott dir gegeben hat, nicht durch einen schlechten Lebenswandel dem Teufel[^bible-af54a76b-4800-44d6-9f6f-961d459597b1]\.“
 
-Veranus: „Aus welcher Zisterne sollen wir Wasser trinken und aus welchem Brunnen die Ströme, wenn Salomon sagt: ‚Trink Wasser aus deiner Zisterne und die Ströme deines Brunnens[^bible-4b90da98-ea57-4648-8a30-9c588b3f4a59]‘?“
+Veranus: „Aus welcher Zisterne sollen wir Wasser trinken und aus welchem Brunnen die Ströme, wenn Salomo sagt: ‚Trink Wasser aus deiner Zisterne und die Ströme deines Brunnens[^bible-4b90da98-ea57-4648-8a30-9c588b3f4a59]‘?“
 
 Salonius: „Mit der Zisterne meint er die katholische Lehre, also die Lehre des Alten und des Neuen Testaments\. Der Brunnen steht für die Tiefe und Höhe eben dieser katholischen Lehre\. Mit dem Wasser meint er die Erkenntnis, mit den Strömen ihre Fülle und ihren Reichtum, also die verschiedenen Bedeutungen der Heiligen Schrift\. Mit diesen Worten lehrt er, dass wir uns vor der Lehre der Häretiker hüten und der Lektüre der Heiligen Schrift widmen sollen\. Der Sinn ist: ‚Trink Wasser aus deiner Zisterne[^bible-4b90da98-ea57-4648-8a30-9c588b3f4a59]‘, das heißt: Bewahre die Lehre, die du anderen verkündigst, und setze sie in die Tat um\. ‚Und die Ströme deines Brunnens[^bible-4b90da98-ea57-4648-8a30-9c588b3f4a59]‘ heißt: In dir soll die Fülle deiner Rede oder deiner Erkenntnis in guten Werken überströmen\.“
 
-Veranus: „Warum sagt Salomon: ‚Leite deine Quellen nach draußen und verteile dein Wasser auf den Plätzen[^bible-5f09d4f7-0737-4152-bc3a-5473e1449240]‘, wenn er gleich darauf hinzufügt: ‚Behalte es für dich allein, damit Fremde keinen Anteil an dir haben[^bible-d13ad91b-7538-471d-b23b-0f5b5a6cc8a4]‘? Wenn wir unsere Quellen nach draußen leiten und das Wasser auf den Plätzen verteilen[^bible-5f09d4f7-0737-4152-bc3a-5473e1449240], wie können wir dann das Wasser für uns allein behalten[^bible-d13ad91b-7538-471d-b23b-0f5b5a6cc8a4]?“
+Veranus: „Warum sagt Salomo: ‚Leite deine Quellen nach draußen und verteile dein Wasser auf den Plätzen[^bible-5f09d4f7-0737-4152-bc3a-5473e1449240]‘, wenn er gleich darauf hinzufügt: ‚Behalte es für dich allein, damit Fremde keinen Anteil an dir haben[^bible-d13ad91b-7538-471d-b23b-0f5b5a6cc8a4]‘? Wenn wir unsere Quellen nach draußen leiten und das Wasser auf den Plätzen verteilen[^bible-5f09d4f7-0737-4152-bc3a-5473e1449240], wie können wir dann das Wasser für uns allein behalten[^bible-d13ad91b-7538-471d-b23b-0f5b5a6cc8a4]?“
 
 Salonius: „Auch wenn der Wortlaut einen Widerspruch vermuten lässt, liegt keiner vor, denn diese Sätze lassen sich nur geistlich verstehen\. Darum leiten wir unsere Quellen nach draußen[^bible-5f09d4f7-0737-4152-bc3a-5473e1449240], wenn wir anderen die Kraft der Verkündigung einflößen, wenn wir ihnen die Worte der Heiligen Schrift verkünden\. Auf den Plätzen verteilen wir das Wasser[^bible-5f09d4f7-0737-4152-bc3a-5473e1449240], wenn wir vor dem Volk predigen\. Das Wort platea für einen Platz leitet sich nämlich von der Breite ab; es stammt aus dem Griechischen\. Wir verteilen also das Wasser auf den Plätzen[^bible-5f09d4f7-0737-4152-bc3a-5473e1449240], wenn wir die Worte der Erkenntnis vor vielen Hörern ausbreiten und die göttlichen Worte jedem seiner Art gemäß zuteilen\.“
 
@@ -187,7 +187,7 @@ Veranus: „Was meint er mit den Worten: ‚Damit Fremde keinen Anteil an dir ha
 
 Salonius: „Mit ‚Fremden[^bible-d2d4ffd1-3ce1-4c35-a1ce-be8e7f2b3306]‘ meint er Dämonen\. Von ihnen sagt der Psalmist: ‚Fremde haben sich gegen mich erhoben, und Starke haben mir nach dem Leben getrachtet[^bible-15f9aabc-616f-47d4-a767-b42d80d53099]‘, und so weiter\. Denn wenn wir uns aus Hochmut aufblähen und mit unserer Verkündigung nach eitlem Ruhm trachten, geben wir den Bösen, das heißt den unreinen Geistern, Anteil an unserer Verkündigung und machen sie zu unseren Gefährten\.“
 
-Veranus: „Von wem spricht Salomon, wenn er sagt: ‚Denn ein Apostat, ein nichtsnutziger Mensch, geht mit verdrehtem Mund umher[^bible-d986349b-148a-4a5a-91de-1ca75ac32378]‘?“
+Veranus: „Von wem spricht Salomo, wenn er sagt: ‚Denn ein Apostat, ein nichtsnutziger Mensch, geht mit verdrehtem Mund umher[^bible-d986349b-148a-4a5a-91de-1ca75ac32378]‘?“
 
 Salonius: „Mit ‚Apostat[^bible-d986349b-148a-4a5a-91de-1ca75ac32378]‘ meint er einen Schismatiker, der die Einheit der Kirche zu zerreißen sucht\.“
 
@@ -605,7 +605,7 @@ Salonius: „‚Der Löwe, das stärkste der Tiere, der vor keinem erschrickt, d
 
 Veranus: „Für wen steht dieser Löwe?“
 
-Salonius: „Für den, von dem geschrieben steht: ‚Gesiegt hat der Löwe aus dem Stamm Juda[^bible-73ffc6f8-a83a-4798-b757-aaf64b3d3e94] …‘ Gemeint ist der Herr Jesus Christus\. Er wird das stärkste der Tiere[^bible-8b91d3fa-2065-4c93-9699-7a13626825c9] genannt, weil das Schwache Gottes stärker ist als die Menschen[^bible-f5cc8c60-26dc-43ea-9d8c-88e23d0d23ca]\.“
+Salonius: „Für den, von dem geschrieben steht: ‚Gesiegt hat der Löwe aus dem Stamm Judas[^bible-73ffc6f8-a83a-4798-b757-aaf64b3d3e94] …‘ Gemeint ist der Herr Jesus Christus\. Er wird das stärkste der Tiere[^bible-8b91d3fa-2065-4c93-9699-7a13626825c9] genannt, weil das Schwache Gottes stärker ist als die Menschen[^bible-f5cc8c60-26dc-43ea-9d8c-88e23d0d23ca]\.“
 
 Veranus: „Worin besteht das Schwache Gottes[^bible-f5cc8c60-26dc-43ea-9d8c-88e23d0d23ca]?“
 
