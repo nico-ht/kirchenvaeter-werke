@@ -165,7 +165,7 @@ Was sollen wir denen antworten, die uns entgegenhalten: „Warum hat Gott die al
 
 Das ist eine weitreichende Frage, doch wir müssen uns mit einer kurzen Antwort begnügen: Gott kann nicht deshalb als veränderlich gelten, weil diese Dinge entsprechend den Erfordernissen der Zeiten geändert wurden\. Auch das Jahr durchläuft verschiedene Jahreszeiten und das Leben verschiedene Altersstufen\. Deshalb ändert sich aber nicht der Plan der göttlichen Vorsehung, die all dies eingerichtet hat\. Ebenso ändern sich die Grundsätze des Ackerbaus nicht, wenn ein Bauer im Sommer andere Anweisungen zur Feldarbeit gibt als im Winter\. Nicht der Handelnde zeigt sich darin als ein anderer, sondern die Zeit, in der er handelt, ist eine andere\. Gott gebietet also, was für die jeweilige Zeit angemessen ist\. So hat er auch diese Opfer nicht angeordnet, um selbst daran Gefallen zu finden, sondern, wie alles Übrige, zum Nutzen der Menschen\. Und gerade deshalb ist er wahrhaft Herr, weil er unsere Güter nicht braucht[^bible-830ba7b8-3e97-4fb7-9ab4-bb3f130d382d]\. Damit aber niemand meint, dieser Wechsel der heiligen Zeichen sei neu und unvermittelt eingeführt worden, war er schon lange zuvor durch göttliche Prophetenworte angekündigt worden\. Darin heißt es: „Ich werde keine Kälber aus deinem Haus annehmen und keine Böcke aus deinen Herden\.[^bible-a95ac6ab-2578-4aec-ac3c-997cda83a43a]“ Zum Schluss wollen wir kurz zusammenfassen, warum Gott wollte, dass ihm unterschiedliche Opfer dargebracht werden: Solange Christus noch kommen sollte, musste er durch andere heilige Zeichen im Voraus angekündigt werden als durch jene, durch die er nach seiner Ankunft verkündigt werden musste\.
 
-Wie ist es zu verstehen, dass der Heide Bileam nach dem zuverlässigen Zeugnis der heiligen Geschichte prophetisch gesprochen hat?
+Wie ist es zu verstehen, dass der Heide Balaam nach dem zuverlässigen Zeugnis der heiligen Geschichte prophetisch gesprochen hat?
 
 So sollte die Wahrheit auf vielerlei Weise bekannt werden: Sie wird überall verkündet, selbst durch Ungläubige\. Und indem dieser Mann aus den Völkern weissagte, sollte dies ein Zeichen für die Völker sein, die zum Glauben kommen würden\. Denn auch Elihu hat im Buch Hiob zweifellos vieles über die Zukunft vorhergesagt, und Kajaphas hat im Evangelium über unseren Herrn und Erlöser geweissagt[^bible-eaf40210-008c-4a34-a604-287fe0578046]\.
 
@@ -211,9 +211,9 @@ Wie konnte die Totenbeschwörerin den Schatten Samuels heraufrufen[^bible-a5e4f6
 
 Entweder zeigte der Teufel den Zuschauern damals einen falschen Schatten, oder, wenn es der wirkliche war, muss man glauben, dass ihm nur so viel gestattet war, wie ihm mit Erlaubnis des Herrn zugestanden wurde\. Es ist auch nicht verwunderlich, dass dem Teufel dergleichen aus gewissen verborgenen und geheimen Gründen oder zur Offenlegung von Prüfungen erlaubt wird\. Hat er doch auch den Erlöser auf die Zinne des Tempels gestellt[^bible-ae1e0341-c59a-49dc-ad2e-8e4b05a7dd08] und darum gebeten, Hiob auf die Probe stellen zu dürfen, und die Erlaubnis dazu erhalten[^bible-84a0d99d-0ea9-475c-b6cf-0600d0b30301]\.
 
-Wenn es nicht geschehen ist, wie werden dann dem betenden Hezekiah fünfzehn Jahre hinzugefügt[^bible-7f40fd4c-39e9-45fd-8521-5ad541427f25], gleichsam zu einer vorbestimmten Lebenszeit?
+Wenn es nicht geschehen ist, wie werden dann dem betenden Ezekias fünfzehn Jahre hinzugefügt[^bible-7f40fd4c-39e9-45fd-8521-5ad541427f25], gleichsam zu einer vorbestimmten Lebenszeit?
 
-Hezekiah stand nämlich an der Schwelle des Todes[^bible-ee28ebfa-4946-4175-8a40-811103e769f4], nicht aufgrund eines Schicksalsbeschlusses, sondern weil Gott ihn abberief und sein Urteil über ihn sprach\. Dass die Jahre seines Lebens zuvor nicht festgesetzt waren, zeigt sich gerade daran, dass man erkennt, wie sie ihm auf sein Flehen hin hinzugefügt wurden[^bible-7f40fd4c-39e9-45fd-8521-5ad541427f25]\.
+Ezekias stand nämlich an der Schwelle des Todes[^bible-ee28ebfa-4946-4175-8a40-811103e769f4], nicht aufgrund eines Schicksalsbeschlusses, sondern weil Gott ihn abberief und sein Urteil über ihn sprach\. Dass die Jahre seines Lebens zuvor nicht festgesetzt waren, zeigt sich gerade daran, dass man erkennt, wie sie ihm auf sein Flehen hin hinzugefügt wurden[^bible-7f40fd4c-39e9-45fd-8521-5ad541427f25]\.
 
 Wie ist es zu verstehen, wenn der Prophet Micha sagt: „Siehe, der Herr kommt aus seinem heiligen Ort hervor, steigt herab und schreitet über die Höhen der Erde[^bible-6bb6937c-da75-4955-b8ac-b28770a4ffce]“?
 
@@ -249,7 +249,7 @@ Mit der Bezeichnung „steinern“ beschreibt er ein hartes und ungehorsames Her
 
 Was bedeutet die Stelle in den Chronikbüchern: „Die in Jerusalem im zweiten wohnte[^bible-400d0983-b340-4623-8c9d-be73771bafa9]“?
 
-„Im zweiten[^bible-400d0983-b340-4623-8c9d-be73771bafa9]“ bedeutet: im zweiten Teil\. Hezekiah baute nämlich eine zweite Mauer um Jerusalem[^bible-0e8220cf-b638-4667-8444-feb075bcf6e7], sein Sohn Manasse eine dritte[^bible-33ce074b-04b3-4eaf-9bc4-95b14229b91a]\. Die Frau, von der hier geschrieben steht, wohnte also im zweiten Teil der Stadt[^bible-400d0983-b340-4623-8c9d-be73771bafa9]\.
+„Im zweiten[^bible-400d0983-b340-4623-8c9d-be73771bafa9]“ bedeutet: im zweiten Teil\. Ezekias baute nämlich eine zweite Mauer um Jerusalem[^bible-0e8220cf-b638-4667-8444-feb075bcf6e7], sein Sohn Manasse eine dritte[^bible-33ce074b-04b3-4eaf-9bc4-95b14229b91a]\. Die Frau, von der hier geschrieben steht, wohnte also im zweiten Teil der Stadt[^bible-400d0983-b340-4623-8c9d-be73771bafa9]\.
 
 Wohin wurde wohl die Lade des Herrn weggebracht, in der die beiden Tafeln des Bundes lagen?
 
@@ -371,7 +371,7 @@ An dieser Stelle wünscht der Prophet den Aposteln, dass sie bis zu ihrem Tod im
 
 Basan bedeutet auf Latein Beschämung\. Der Herr bekehrt uns also aus der Beschämung heraus, die in seinem Kreuz liegt\. An diesem Kreuz tauchte er seinen Fuß in Blut[^bible-443f09b5-6ba4-4336-b2b8-b1bc9c2b2ba3], während die Juden lautstark seine Kreuzigung forderten[^bible-2d2c73e9-190a-4811-bd13-2b9c0e7e259d], angestiftet von den Feinden, das heißt den Dämonen\. Dies alles ging aber vom Retter selbst aus, denn er ertrug all das aus eigenem Willen\.
 
-Wen sollen wir unter den Fürsten von Sebulon oder den Fürsten von Naftali[^bible-b9860ec8-f02c-44e3-b8ee-d80a2b2f5530] verstehen?
+Wen sollen wir unter den Fürsten von Sebulon oder den Fürsten von Nephthali[^bible-b9860ec8-f02c-44e3-b8ee-d80a2b2f5530] verstehen?
 
 Den Apostel Petrus oder Andreas, die aus eben diesen Stämmen berufen wurden, so wie auch weiter oben unter dem Namen Benjamin[^bible-b9860ec8-f02c-44e3-b8ee-d80a2b2f5530] der Apostel Paulus zu verstehen ist\.
 
