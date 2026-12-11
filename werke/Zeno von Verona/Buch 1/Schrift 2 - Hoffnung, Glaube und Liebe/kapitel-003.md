@@ -1,4 +1,4 @@
-# Schrift 2 \- Hoffnung, Glaube und Liebe – Kapitel 3
+# Schrift 2 \- Hoffnung, Glaube und Liebe – Kapitel 3: Die biblischen Glaubenszeugen zeigen die rettende Kraft des Glaubens bis hin zur Auferweckung der Toten
 
 Autor: Zeno von Verona
 
@@ -11,7 +11,7 @@ Der Glaube ist das persönlichste Gut, das wir besitzen\. Denn der Herr sagt: �
 
 Es war der Glaube, meine Brüder, der Hennoch im Leib entrückte, entgegen den Gesetzen der Natur\. Es war der Glaube, der Noah rettete, als niemand sonst überlebte, um das Ereignis der Flut zu berichten\. Es war der Glaube, der Abraham in Freundschaft mit Gott brachte\. Es war der Glaube, der Isaak unter allen anderen hervorhob\. Es war der Glaube, der Jakob befähigte, in seinem Kampf mit Gott zu bestehen\. Es war der Glaube, der Ägypten Josef unterwarf\.
 
-Es war der Glaube, der das Rote Meer für Mose in festen Grund wie Glas verwandelte\. Es war der Glaube, der auf Josuas Bitte hin die Sonne und den Mond zurückhielt und die natürliche Ordnung ihres Laufs missachtete\. Es war der Glaube, der dem unbewaffneten David den Sieg über den bewaffneten Goliath verschaffte\. Es war der Glaube, der Job daran hinderte, in Verzweiflung zu fallen, trotz seiner zahlreichen und gewaltigen Leiden\. Es war der Glaube, der dem blinden Tobias als Arzt diente\. Es war der Glaube, der die Mäuler der Löwen vor Daniel verschloss\. Es war der Glaube, der den Wal für Jona in ein Boot verwandelte\.
+Es war der Glaube, der das Rote Meer für Mose in festen Grund wie Glas verwandelte\. Es war der Glaube, der auf Jesus’ Bitte hin die Sonne und den Mond zurückhielt und die natürliche Ordnung ihres Laufs missachtete\. Es war der Glaube, der dem unbewaffneten David den Sieg über den bewaffneten Goliath verschaffte\. Es war der Glaube, der Hiob daran hinderte, in Verzweiflung zu fallen, trotz seiner zahlreichen und gewaltigen Leiden\. Es war der Glaube, der dem blinden Tobias als Arzt diente\. Es war der Glaube, der die Mäuler der Löwen vor Daniel verschloss\. Es war der Glaube, der den Wal für Jonas in ein Boot verwandelte\.
 
 Es war allein der Glaube, der dem Heer der Makkabäerbrüder den Sieg gewährte\. Es war der Glaube, der die feurigen Flammen für die drei Jünglinge in eine kühlende Brise verwandelte\. Es war der Glaube, der Petrus den Mut gab, auf dem Wasser zu gehen\. Es war der Glaube, der den Aposteln die Kraft verlieh, viele von Geschwüren und Lepra Befallene zu heilen und ihnen reine Haut wiederzugeben\.
 
