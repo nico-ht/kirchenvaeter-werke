@@ -141,7 +141,7 @@ Ein Buch über das Lied Habakuks\.
 
 Ein Buch, in dem ich das Buch des seligen Vaters Tobit allegorisch auf Christus und die Kirche hin auslege\.
 
-Ferner Kapitelüberschriften zu den Lesungen aus den fünf Büchern des Mose, aus dem Buch Josua und aus dem Richterbuch;
+Ferner Kapitelüberschriften zu den Lesungen aus den fünf Büchern des Mose, aus dem Buch Jesus und aus dem Richterbuch;
 
 aus den Königsbüchern und den Worten der Tage;
 
