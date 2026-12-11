@@ -1,0 +1,18 @@
+# Ancoratus – Kapitel 93: Christi Leiden im Fleisch wird seiner Gottheit zugerechnet, obwohl diese selbst nicht leidet
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-d4635bea-2c57-4498-ea17-08df31142136).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Was sollen wir also sagen? Ist Christus kein Mensch? Aus dem zuvor Gesagten ist für jeden klar: Wir bekennen unzweideutig, dass der Herr, Gott das Wort, nicht zum Schein, sondern wirklich Mensch geworden ist\. Er ist aber kein Mensch, der sich zur Gottheit entwickelt hat\. Denn unsere Hoffnung auf Rettung gründet nicht auf einem Menschen\. Keiner von allen Menschen seit Adam konnte die Rettung bewirken, sondern allein Gott das Wort, das Mensch geworden ist, damit unsere Hoffnung nicht auf einem Menschen ruht, sondern auf dem lebendigen und wahren Gott[^bible-573f25f2-3c87-455e-bd13-184f20fdbd7d], der Mensch geworden ist\. Denn es steht geschrieben: „Jeder Priester, der aus den Menschen genommen wird, wird für Menschen eingesetzt\.[^bible-017a9669-a71c-4bf3-85a0-c7329d397564]“ Deshalb hat der Herr bei seinem Kommen Fleisch von unserem Fleisch angenommen, und Gott das Wort ist ein Mensch wie wir geworden, um uns in seiner Gottheit die Rettung zu schenken und in seiner menschlichen Natur für uns Menschen zu leiden\. So hat er durch sein Leiden das Leiden aufgehoben und durch seinen eigenen Tod den Tod getötet\. Das Leiden wurde aber der Gottheit zugerechnet, obwohl die Gottheit dem Leiden unzugänglich ist; zugerechnet wurde es der Gottheit, weil der heilige, dem Leiden unzugängliche Gott, das Wort, es bei seinem Kommen so wollte\. Folgendes Beispiel mag dies veranschaulichen: Wenn jemand ein Gewand trägt und Blut darauf gespritzt wird, das zwar das Gewand beschmutzt, aber \[…\] den Körper seines Trägers nicht erreicht, wird der Blutfleck dennoch dem zugerechnet, der das Gewand trägt\. Ebenso hat Christus im Fleisch gelitten[^bible-93baafbb-1de4-419d-a8d1-ed13622da1cf], ich meine: in dem Menschen selbst, der dem Herrn zugehört und den der heilige Gott, das Wort, bei seinem Kommen vom Himmel selbst für sich gebildet hat\. So sagt der heilige Petrus: „Im Fleisch getötet, im Geist aber lebendig gemacht\.[^bible-23679183-3ac8-455b-9720-28f617cbad44]“ Und wiederum: „Da nun Christus für uns im Fleisch gelitten hat, wappnet auch ihr euch mit derselben Gesinnung\.[^bible-93baafbb-1de4-419d-a8d1-ed13622da1cf]“ Wie das Blut auf einem Gewand dessen Träger zugerechnet wird, so wurde ihm das Leiden des Fleisches seiner Gottheit nach zugerechnet, obwohl diese selbst nichts litt, damit die Welt ihre Hoffnung nicht auf einen Menschen setzt, sondern auf den Menschen, der dem Herrn zugehört\. Dabei nimmt die Gottheit es auf sich, dass ihr das Leiden zugerechnet wird, damit die Rettung von der dem Leiden unzugänglichen Gottheit her der Welt zugutekommt; damit das im Fleisch geschehene Leiden der Gottheit zugerechnet wird, obwohl sie selbst nichts litt; damit sich das Schriftwort erfüllt: „Denn hätten sie es erkannt, hätten sie den Herrn der Herrlichkeit nicht gekreuzigt\.[^bible-5ae3ff3e-1326-466e-aa91-2ad7c8758eea]“ Und so weiter\.
+
+## Bibelverweise
+
+[^bible-017a9669-a71c-4bf3-85a0-c7329d397564]: Hebr 5,1
+[^bible-23679183-3ac8-455b-9720-28f617cbad44]: 1Petr 3,18
+[^bible-573f25f2-3c87-455e-bd13-184f20fdbd7d]: 1Thess 1,9
+[^bible-5ae3ff3e-1326-466e-aa91-2ad7c8758eea]: 1Kor 2,8
+[^bible-93baafbb-1de4-419d-a8d1-ed13622da1cf]: 1Petr 4,1

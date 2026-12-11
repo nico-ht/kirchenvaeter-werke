@@ -1,0 +1,15 @@
+# Ancoratus – Kapitel 103: Götzendiener verehren Leidenschaften und Tiere und missachten selbst die Widerlegung durch ihre Philosophen
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-8bec85f0-fcf7-4f83-ea21-08df31142136).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zudem stellte sich jeder seine eigene Leidenschaft in entsprechenden Bildern vor Augen: Ein blutgieriger Mann gab ihr den Namen Ares, ein Ehebrecher oder eine Ehebrecherin den Namen Aphrodite, die sich vielen hingibt; ein Tyrann versah Nike mit Flügeln\. Denn wer verwahrlost war und nach irdischen Dingen gierte, zeichnete das Bild des Kronos; wer sich verweiblichte, zeichnete Kybele und Rhea, wie ich meine, wegen des Fließens beim vielfachen körperlichen Verkehr\. Ein anderer, ein unsteter Mann oder eine unstete Frau, bildete Artemis als Jägerin ab, dazu den trunksüchtigen Dionysos und den vielgeplagten Herakles; wer mit vielen verkehrte, stellte Zeus und Apollon dar\. Doch warum soll ich die ganze Fülle der zahllosen Leidenschaften aufzählen, die es unter den Menschen gibt? Die Ägypter aber gerieten mehr als alle anderen in die Irre und verehrten nicht nur ihre eigenen Leidenschaften, sondern auch Vögel und Vierbeiner[^bible-e4461379-bcdd-4702-b25e-f6054cca5893], Land\- und Wassertiere und manche ungezähmten wilden Tiere\. Sie „verkehrten[^bible-a43a8a3f-8616-4609-9b85-7b4377b125e0]“ die Rangordnung der Geschöpfe, die ihnen der heilige Gott als Sklaven übergeben hatte\. Und weil ihr Denken dem von Vieh gleicht, treiben sie die Gottlosigkeit auf die Spitze: Ohne sich zu schämen, machen sie die bei ihnen lebenden Tiere zu Göttern, den bellenden Hund, die Reptilien fressende Katze, den zügellosen Bock, das schwache Schaf, das vielzehige und höchst grimmige Krokodil, den giftfressenden Ibis, den Milan, den Habicht und den Raben, diese überaus unterwürfigen Tiere, und die krumme, äußerst widerwärtige Schlange\. Kurz gesagt: Welch große Schande für Menschen, die weder mit den Augen erkennen, was sie selbst widerlegt, noch durch das Hören zur Einsicht gelangen, noch mit dem Verstand \[…\] das nichtige Treiben bei ihnen durchschauen\! Sie sind also von einem bösen Schicksal geschlagen: Weder lassen sie sich von ihren eigenen Philosophen erleuchten, noch blicken sie gemeinsam mit denen auf die Wahrheit, die sie vor Augen führen\. Denn sie hören nicht auf Diagoras, der seinen eigenen Herakles, der aus Holz war, aus Mangel an Brennholz verfeuerte und spöttisch zu ihm sagte: „Nun komm, Herakles, und vollbringe deine dreizehnte Arbeit: Koche uns das Essen\!“ Er nahm ihn also, hackte ihn in Stücke und verspottete seinen eigenen Gott als einen Gott, den es nicht gab; unter Scherzen aß er das Mittagsmahl, das ihm vorgesetzt wurde\.
+
+## Bibelverweise
+
+[^bible-a43a8a3f-8616-4609-9b85-7b4377b125e0]: Röm 1,25
+[^bible-e4461379-bcdd-4702-b25e-f6054cca5893]: Röm 1,23

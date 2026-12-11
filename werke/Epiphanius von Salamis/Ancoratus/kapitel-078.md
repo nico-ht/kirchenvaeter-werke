@@ -1,0 +1,22 @@
+# Ancoratus – Kapitel 78: Christi Verstehen und Zunahme an Weisheit bezeugen, dass er auch den menschlichen Verstand angenommen hat
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-88e28617-6b86-4b06-ea08-08df31142136).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn es dann wiederum heißt: „Die Seele, die sündigt, wird sterben[^bible-c3e5b8ea-e7d6-489d-a4e3-87c79f62fef2]“, ist damit nicht eine Seele ohne Leib gemeint\. Oder es heißt: „Denn es waren etwa siebzig Seelen im Schiff\.[^bible-ed2e40a7-a6bc-4cc4-8708-d541e7c409b2]“ Das waren gewiss keine Seelen ohne Leib, sondern Leiber mit Seelen\. Ebenso bezeichnet man im gewöhnlichen Sprachgebrauch den Menschen häufig mit nur einem Namen: Man sagt, jemand sei Herr über achtzig Leiber, und meint damit gewiss keine Leiber ohne Seelen\. Als das Wort Fleisch wurde[^bible-5ac32634-12f4-48af-b9e2-ad5d232f475a], war es also nicht ohne Seele und auch nicht ohne alles Übrige, was zum Menschsein gehört\. Denn wenn die Schrift von einer Seele spricht, meint sie damit keine Seele ohne Leib; und wenn wir von Leibern sprechen, denken wir nicht an solche ohne Seele\. Was haben sich also diejenigen gedacht, die behaupten wollen, der Verstand sei ausgeschlossen worden? Oder was hat das der Kirche genützt? Hat es sie nicht vielmehr in Unruhe versetzt? Und wie sollte jemand, der so denkt, unser Heil nicht unvollständig machen? Denn wir können uns den Verstand nicht als etwas anderes vorstellen und ihn auch nicht als eine für sich bestehende Hypostase bezeichnen\. Vielmehr ist er das zusammengesetzte, vernünftige und denkende Vermögen in jedem, der nicht in die Irre gegangen ist, sozusagen das Denken des Menschen\. Wie die Augen im Leib, so ist der Verstand in der Seele\. Doch auch damit wollen wir keinen Streit führen, sondern meinen einfach das Denkvermögen des Menschen\.
+
+\[…\] Was also ist ein Mensch? Er ist Seele, Leib, Verstand und was es sonst noch geben mag\. Wen also ist der Herr zu retten gekommen? Gewiss den ganzen Menschen\. Folglich hat er alles, was in diesem ist, vollständig angenommen\. Denn wie hätte sich sonst an ihm erfüllt, was über ihn als Menschen mit Verstand, Leib und Seele und mit allem, was zur Menschwerdung ohne Sünde gehört, prophetisch vorausgesagt und auf ihn bezogen wurde? Das göttliche Wort legt es uns nämlich deutlich dar: „Siehe, mein geliebter Knecht, den ich erwählt habe und an dem meine Seele Gefallen gefunden hat, wird verstehen; ich werde meinen Geist auf ihn legen[^bible-d2ebaa46-fc63-4b5d-824e-cd51d4c31e28]“, und so weiter\. Wo hat sich nun dieses Verstehen erfüllt? Wenn an der Gottheit, fehlte es der Gottheit dann an Verstehen? Auf keinen Fall\! Denn dies erfüllt sich am Herrn als Menschen\. Wenn es sich aber am Herrn als Menschen erfüllt hat, wie kann er dann verstehen, wenn er ohne Verstand Mensch geworden ist? Das ist unmöglich\. Wenn sich nämlich das Wort „er wird verstehen[^bible-f2dee409-ecff-4801-92b1-f5f02283128f]“ überhaupt auf Christus bezieht und Christus Gott ist, das Wort von oben, das aus Maria Fleisch wurde[^bible-5ac32634-12f4-48af-b9e2-ad5d232f475a] und als Mensch, wie geschrieben steht, „mit uns lebte[^bible-1084a648-14aa-474a-ae7b-c166fd2499ba]“, dann hat er die Menschwerdung zu unserem Heil zweifellos mitsamt dem Verstand auf sich genommen, denn zu ihr gehört das Verstehen\. Deshalb sagt das Evangelium von ihm: „Er nahm an Weisheit zu und wuchs heran\.[^bible-e8c127af-7d94-414b-ad4e-354ae66380bd]“ Nicht die Gottheit wuchs heran, noch fehlte es ihr an Weisheit, da sie ganz Weisheit ist\. Vielmehr war es das Menschsein des Retters, das an Weisheit zunahm[^bible-e8c127af-7d94-414b-ad4e-354ae66380bd]; es war nicht ohne Verstand, denn sonst hätte es auch nicht Weisheit erlangen können\. Und er wuchs heran[^bible-e8c127af-7d94-414b-ad4e-354ae66380bd], indem das Kind kräftiger wurde, wie es tatsächlich geschah\.
+
+## Bibelverweise
+
+[^bible-1084a648-14aa-474a-ae7b-c166fd2499ba]: Bar 3,38
+[^bible-5ac32634-12f4-48af-b9e2-ad5d232f475a]: Joh 1,14
+[^bible-c3e5b8ea-e7d6-489d-a4e3-87c79f62fef2]: Hes 18,4
+[^bible-d2ebaa46-fc63-4b5d-824e-cd51d4c31e28]: Jes 52,13; Mt 12,18
+[^bible-e8c127af-7d94-414b-ad4e-354ae66380bd]: Lk 2,52
+[^bible-ed2e40a7-a6bc-4cc4-8708-d541e7c409b2]: Apg 27,37
+[^bible-f2dee409-ecff-4801-92b1-f5f02283128f]: Jes 52,13

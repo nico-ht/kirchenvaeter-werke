@@ -1,0 +1,26 @@
+# Ancoratus – Kapitel 80: Der eine Christus vereint Gottheit und vollkommenes Menschsein und sitzt mit seinem Fleisch zur Rechten des Vaters
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-0ec2e157-83b0-4f7d-ea0a-08df31142136).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aber was meinen solche Leute denn, was wir sagen, wenn wir erklären, Christus sei aus Maria als vollkommener Mensch geboren worden oder habe einen Verstand besessen? Etwa, dass wir annehmen, er sei in Sünden gefallen? Auf keinen Fall\! „Denn er beging keine Sünde, und in seinem Mund fand sich kein Trug\.[^bible-6e548142-6783-4ddd-ab74-aec97b671dad]“ Wenn er nämlich den Heiligen seine Kraft einhauchte und von denen, denen er sie einhauchte, bezeugt wird, dass sie heilig, gerecht, hochbetagt und untadelig[^bible-230ef180-2900-4c3f-960c-59cea7456553] waren, wie viel mehr gilt das dann für das Wort selbst, „in dem es der ganzen Fülle der Gottheit gefiel, körperlich zu wohnen[^bible-8bdcbc9d-8788-4fdc-ba39-ab920c30a8d6]“? Auch wenn er wirkliches Fleisch aus Maria, der immerwährenden Jungfrau, annahm, dazu eine wahrhaft menschliche Seele, einen Verstand und was es sonst noch im Menschen geben mag, hielt er doch als Gott all dies in sich zusammen, sodass es weder zur Bosheit hin auseinanderstrebte noch vom Bösen zerrüttet, von der Lust gefangen oder von Adams Fehltritt erfasst wurde\. Deshalb sagt der Apostel: „Aus einer Frau geboren, unter dem Gesetz geboren\.[^bible-e9ae93dd-b032-4b01-9c87-f5531b1e954f]“ Und wiederum: „Seiner Gestalt nach als Mensch erkannt\.[^bible-8795d1a9-d9bb-46f9-bd03-336843f7756a]“ Die Ausdrücke „seiner Gestalt nach[^bible-8795d1a9-d9bb-46f9-bd03-336843f7756a]“ und „als Mensch[^bible-8795d1a9-d9bb-46f9-bd03-336843f7756a]“ sowie „geboren[^bible-e9ae93dd-b032-4b01-9c87-f5531b1e954f]“ und „unter dem Gesetz[^bible-e9ae93dd-b032-4b01-9c87-f5531b1e954f]“ bezeichnen, wenn man beide Aussagen zusammennimmt, Vollkommenheit und Freiheit von Leidenschaften: „geboren[^bible-e9ae93dd-b032-4b01-9c87-f5531b1e954f]“ bezeichnet sein vollkommenes Menschsein, „unter dem Gesetz[^bible-e9ae93dd-b032-4b01-9c87-f5531b1e954f]“, dass es nicht nur zum Schein war, „seiner Gestalt nach[^bible-8795d1a9-d9bb-46f9-bd03-336843f7756a]“ die Wirklichkeit seiner Erscheinung und „als Mensch[^bible-8795d1a9-d9bb-46f9-bd03-336843f7756a]“ seine Sündlosigkeit\.
+
+Da es sich also so verhält, soll sich niemand durch leere Mythen täuschen lassen\. Denn wenn er, der oben wahrhaft vom Vater geboren wurde, auch wahrhaft aus Maria geboren wurde, dann ist er oben wirklich und ist auch unten wirklich\. Und wenn er unten unvollkommen ist, dann ist er auch oben unvollkommen\. Ist er aber oben vollkommen, dann ist er auch unten vollkommen\. Er wohnte nicht in einem anderen vollkommenen Menschen, sondern brachte alles in sich selbst zur Vollkommenheit\. Und er stand von den Toten auf, nicht länger aufgeteilt in den Leib im Grab, die Gottheit und die Seele in der Unterwelt, nicht mehr der Berührung unterworfen, nicht mehr festgehalten, sondern er trat bei verschlossenen Türen ein[^bible-80f9741d-6989-4daa-8361-ed0d6e50c736]\. Doch ließ er sich von Thomas betasten[^bible-1c7cbdb1-d531-4b22-8e08-5717926467f4], damit man ihn nicht für ein Trugbild hielt, sondern als Wirklichkeit erkannte\. An ihn glaubte Thomas[^bible-ae55abea-65d4-4d48-8174-3dee08f1f0cb], nachdem sich das vorausgesagte Wort erfüllt hatte: „Mit meinen Händen suchte ich Gott und wurde nicht getäuscht\.[^bible-9b823423-2c4d-4c8e-a7a8-02dee2dc4f50]“ Ein und derselbe ist Gott, ein und derselbe ist Mensch\. Er hat keine Vermengung bewirkt, sondern die beiden zu einem gemischt\. Er ist nicht ins Nichtsein übergegangen, sondern hat dem irdischen Leib Anteil an der Kraft der Gottheit verliehen, beide zu einer Kraft vereint und zu einer Gottheit zusammengeführt\. Er ist ein Herr, ein Christus, nicht zwei Christusse und auch nicht zwei Götter\. In ihm ist ein geistlicher Leib[^bible-d03995f0-2e9f-4340-9217-8b87792d7564], in ihm die unbegreifliche Gottheit\. Was gelitten hat, ist nicht verwest; was nicht leiden kann, ist unvergänglich; das Ganze ist Unvergänglichkeit\. Er ist Gott und Herr und sitzt zur Rechten des Vaters[^bible-c047a131-2443-4997-8af5-4aa4ace9f831]\. Er hat das Fleisch nicht zurückgelassen, sondern alles zu einem und das Ganze zu einer Gottheit vereint und sitzt zur Rechten des Vaters[^bible-c047a131-2443-4997-8af5-4aa4ace9f831]\.
+
+## Bibelverweise
+
+[^bible-1c7cbdb1-d531-4b22-8e08-5717926467f4]: Joh 20,27
+[^bible-230ef180-2900-4c3f-960c-59cea7456553]: Lk 1,6–Lk 1,7
+[^bible-6e548142-6783-4ddd-ab74-aec97b671dad]: 1Petr 2,22
+[^bible-80f9741d-6989-4daa-8361-ed0d6e50c736]: Joh 20,26
+[^bible-8795d1a9-d9bb-46f9-bd03-336843f7756a]: Phil 2,7
+[^bible-8bdcbc9d-8788-4fdc-ba39-ab920c30a8d6]: Kol 1,19; Kol 2,9
+[^bible-9b823423-2c4d-4c8e-a7a8-02dee2dc4f50]: Ps 76,3
+[^bible-ae55abea-65d4-4d48-8174-3dee08f1f0cb]: Joh 20,28–Joh 20,29
+[^bible-c047a131-2443-4997-8af5-4aa4ace9f831]: Mk 16,19
+[^bible-d03995f0-2e9f-4340-9217-8b87792d7564]: 1Kor 15,44
+[^bible-e9ae93dd-b032-4b01-9c87-f5531b1e954f]: Gal 4,4

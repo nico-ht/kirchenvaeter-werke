@@ -1,0 +1,10 @@
+# Ancoratus – Kapitel 85: Heidnische Mythen von Auferweckung und leiblicher Strafe widerlegen den Unglauben an die Auferstehung
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-8d68a192-0545-4ea1-ea0f-08df31142136).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich muss mich aber über das durch und durch irregeleitete Denken der ungläubigen Griechen und anderer Barbaren wundern: Sie schämen sich nicht, in ihren Mythen überall Auferstehung darzustellen und immer wieder von Auferstehung zu singen\. So berichten ihre Mythen von Alkestis, der Tochter des Pelias, die für ihren Mann Admetos starb und nach drei Tagen von Herakles auferweckt und aus den unzugänglichen Tiefen heraufgeführt wurde; ebenso von Pelops, dem Sohn des Tantalos, der auferweckt wurde, nachdem sein eigener Vater ihn ihren fälschlich so genannten Göttern als Fleisch vorgesetzt hatte\. Amphiaraos, der Sohn des Oikles, wurde von Asklepios wieder zum Leben erweckt, Glaukos, der Sohn des Minos, von Polyeidos, dem Sohn des Koiranos, durch ein Kraut\. Kastor kam durch seinen Bruder Polydeukes wieder zum Leben, der sich freiwillig entschloss, das Leben im täglichen Wechsel mit ihm zu teilen, und Protesilaos durch Laodameia\. Sie berichten aber auch, dass Sisyphos und Tantalos und die Töchter des Kaukasos, die sie Erinnyen genannt haben, zusammen mit Teiresias in den Tartaros gestürzt wurden, um dort ihre Strafe zu erleiden: der eine durch einen Felsblock, der andere unter einem Rad\. Andere wurden auf andere Weise bestraft und werden noch immer bestraft\. Sie sind demnach nicht ins Nichtsein übergegangen, sondern bestehen in Körpern fort\. Wenn sie nämlich keine Körper hatten, wie konnten sie dann unter einem Felsblock und einem Rad bestraft werden? Viel ließe sich darüber sagen, um unseren Glauben zu bekräftigen und sie zu widerlegen\.

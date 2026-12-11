@@ -1,0 +1,19 @@
+# Ancoratus – Kapitel 88: Gott kann den Leib ohne Seele auferwecken, vereint aber zum gerechten Gericht Leib und Seele wieder
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-fd9531c1-e144-4d24-ea12-08df31142136).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir wissen aber, dass „Gott alles möglich ist[^bible-dff56a29-4b4f-4032-8aff-c9aa857f294f]“\. Er kann auch einen Körper ohne Seele hervorbringen und Körper, die verschwunden sind, wieder lebendig werden lassen und bewirken, dass sie sich ohne Seelen von selbst bewegen, wenn er will\. So hat er schon durch den hochheiligen Hesekiel gehandelt\. Denn er sagte zu dem heiligen Propheten: „Sprich, Menschensohn, dass sich Knochen zu Knochen und Gelenk zu Gelenk fügt\.[^bible-b7facb9f-e651-4785-9638-ac8316ebcd0d]“ Da konnte man über Gottes Macht staunen: Obwohl die Seelen noch nicht in die Knochen hineingegeben worden waren und die Knochen noch trocken waren, erhielten sie auf Gottes Befehl die Fähigkeit, sich zu bewegen[^bible-702f5526-8564-455a-adc7-0d512ef1ec99]\. Doch nicht nur das: Die Knochen wurden auch mit Einsicht und einem keineswegs gewöhnlichen Wissen erfüllt\. Denn die Knochen der Füße wanderten nicht aus Vergesslichkeit in die Nähe der Teile des Kopfes, noch irrten die Halswirbel auf der Suche nach ihrem Platz bei den Fußgelenken umher\. Vielmehr setzte sich jeder Knochen in Bewegung[^bible-6a4d29c6-8fff-4f64-97aa-23fd34cea32d], ging mit Einsicht seinen Weg und fügte sich an das zu ihm gehörende Gelenk[^bible-6a4d29c6-8fff-4f64-97aa-23fd34cea32d]\. Wenn Gott also will, kann er auch einen Körper ohne Seele auferwecken\. Denn darin zeigte er seine Macht: Durch seinen Befehl an Hesekiel ließ er zuerst das wieder lebendig werden, was die Menschen für hoffnungslos hielten\.[^bible-702f5526-8564-455a-adc7-0d512ef1ec99] Er sagte auch nicht: „Sprich, Menschensohn, dass zuerst der Geist kommt\.“ Vielmehr machte er zunächst um des Glaubens willen das Schwierige leicht, ich meine das Zusammenfügen der Körper[^bible-702f5526-8564-455a-adc7-0d512ef1ec99], und befahl erst dann den Seelen, in eben diese Körper einzutreten[^bible-829a9f2e-f77a-4644-8abb-b61a2f49245d]\. „Und es erhob sich[^bible-d7c842b7-fda1-498b-8f14-420caffb77ca]“, heißt es, „eine große Versammlung\.[^bible-d7c842b7-fda1-498b-8f14-420caffb77ca]“ Ich sagte also, dass Gott auch einen Körper ohne Seele wieder lebendig werden lassen kann, wie zuvor gezeigt wurde\. Doch der Körper kann nicht für sich allein gerichtet werden\. Denn er hat gegenüber Gottes Gericht eine berechtigte Verteidigung\. Auch er sagt nämlich: „Von jener Seele ging die Sünde aus; ich war nicht schuld\. Habe ich denn, seit ich zerfallen bin und sie mich verlassen hat, etwa Ehebruch oder Unzucht begangen, gestohlen, Götzendienst getrieben oder irgendeine solche Verfehlung begangen?“ Nach der Lehre der Streitsüchtigen wird Gottes Gericht also wirkungslos sein\. Darum erweckt der gerechte Richter den Körper wieder und gibt seine Seele in ihn zurück, so wie Körper und Seele zuvor zusammen einen von Gott geschaffenen Menschen bildeten\. So wird Gottes Gericht gerecht sein, da beide entweder an der Strafe für die Sünde teilhaben oder aufgrund der Tugend an der † Gottesfurcht und an der Belohnung, die den Heiligen künftig zuteilwird\.
+
+## Bibelverweise
+
+[^bible-6a4d29c6-8fff-4f64-97aa-23fd34cea32d]: Hes 37,7
+[^bible-702f5526-8564-455a-adc7-0d512ef1ec99]: Hes 37,7–Hes 37,8
+[^bible-829a9f2e-f77a-4644-8abb-b61a2f49245d]: Hes 37,9–Hes 37,10
+[^bible-b7facb9f-e651-4785-9638-ac8316ebcd0d]: Hes 37,4–Hes 37,7
+[^bible-d7c842b7-fda1-498b-8f14-420caffb77ca]: Hes 37,10
+[^bible-dff56a29-4b4f-4032-8aff-c9aa857f294f]: Mt 19,26

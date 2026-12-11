@@ -1,0 +1,10 @@
+# Ancoratus – Kapitel 47: Licht und Feuer veranschaulichen die Zeugung ohne Verlust; Vater, Sohn und Geist bleiben unterschieden
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-a44b5957-5447-40e2-8c6b-08df310c632f).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Um nun diejenigen zu überzeugen, die so denken, wollen wir ihre schlechte Verteidigung anhand vergleichbarer Dinge zurückweisen, ohne zu behaupten, diese seien Gott gleich\. Es gibt ein Geschöpf, das unendlich und zehntausendfach hinter seinem eigenen Herrn zurücksteht\. Viele Menschen, die in der Einöde Feuer brauchen, füllen Wasser in ein Glasgefäß und legen leicht entzündlichen Stoff bereit, aus Leinen oder Werg\. Sie stellen sich der Sonne gegenüber; der Lichtschein strahlt vom Glas auf den darunterliegenden Stoff, und sogleich wird vom Feuer der Sonne Feuer aufgenommen und entzündet\. Ist die Sonne durch diese Teilhabe an ihrer Substanz etwa zerteilt worden? Hat sie einen Verlust erlitten? Ist sie kleiner geworden? „Nein“, sagen sie\. Wenn nun schon sie als Geschöpf nicht vermindert wurde, wie viel mehr hat dann Gott, der unendlich, unbegreiflich und unbefleckt ist, als Geist aus sich selbst den göttlichen Logos gezeugt, unaussprechlich, unbegreiflich und unvergänglich, in Unvergänglichkeit: nicht durch Leiden, nicht durch Teilung, nicht durch einen Verlust, sondern als Vollkommener den Vollkommenen in Vollkommenheit\. Auch die Natur des Feuers entzündet viele Lampen von einer einzigen, ohne dass die erste vermindert wird\. Umgekehrt kann dieselbe Substanz auch aus vielen einzelnen bestehen, ich meine aus Lampen oder Fackeln\. Doch beim Göttlichen ist es nicht so, keinesfalls\. Denn der Logos ist nicht wieder in den Vater eingegangen und mit ihm verschmolzen, sondern der Vater ist Vater, der Sohn Sohn und der Heilige Geist Heiliger Geist\.

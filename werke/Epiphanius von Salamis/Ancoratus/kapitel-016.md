@@ -1,0 +1,20 @@
+# Ancoratus – Kapitel 16: Den Betenden offenbart der Geist die Dreiheit und zeigt, dass weder Sohn noch Geist unwissend sind
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-56605669-b2db-4bd9-9e6e-08df30fe1a40).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Vater erforscht also die innersten Kammern des Leibes und kennt sie[^bible-a3185cfd-9062-5d43-ae00-901ccf597458]; der Geist erforscht die Tiefen Gottes und kennt sie[^bible-e3121ad5-d0b3-52c8-839d-10ec86b88bfc]\. Denn er offenbart den Heiligen die Geheimnisse Gottes, lehrt sie, Gott aus tiefster Erkenntnis zu verherrlichen, und zeigt den Seinen, dass Gott unbegreiflich ist\. Der Geist ist Gott also nicht wesensfremd\. Denn von Engeln oder Erzengeln hat die Schrift nicht gesagt, dass sie die Tiefen Gottes erforschen[^bible-e3121ad5-d0b3-52c8-839d-10ec86b88bfc]\. Der Sohn Gottes sagt ja: „Niemand kennt den Tag oder die Stunde, weder die Engel des Himmels noch der Sohn, sondern nur der Vater\.[^bible-c8ef465b-196f-5eaa-b737-287291560fad]“ Die Dummen aber, die nicht mit dem Heiligen Geist geschmückt sind, meinen, im Vater sei nichts, was nicht in der Gottheit des Sohnes sei\. \[Lücke im griechischen Text\] Denn „wie der Vater Leben in sich selbst hat, so hat auch der Sohn Leben in sich selbst[^bible-4f7c4d7c-f4ff-512c-97d5-0f650a71cc80]“, und „alles, was mein Vater hat, ist mein[^bible-532b316b-0307-5223-a1c0-43f79f6273bf]“, sagt derselbe heilige Logos Gottes\. Was aber gehört dem Vater, wenn nicht dies: Gott zu sein, kommt dem Vater zu und ebenso dem Sohn; das Leben gehört dem Vater und ebenso dem Sohn; das Licht gehört dem Vater und selbstverständlich auch dem Sohn; die Unsterblichkeit dem Vater und ebenso dem Sohn; die Unbegreiflichkeit dem Vater und dem Sohn\. Alles, was dem Vater gehört, gehört dem Sohn\.[^bible-532b316b-0307-5223-a1c0-43f79f6273bf] Wenn ihm also alles gehört, was dem Vater gehört, dann ist auch die Erkenntnis, die im Vater ist, im Sohn und im Heiligen Geist vorhanden\. Wenn aber jemand meint, der Sohn kenne den Tag nicht, dann soll der Unwissende lernen und aufhören zu lästern\. Ich lege ihm nämlich Erkenntnis vor, und er wird erkennen\. Sage mir, Geliebter, denn ich nenne dich geliebt: Ich hasse niemanden außer dem Teufel, den Werken des Teufels und dem falschen Glauben\. Für dich aber bete ich, dass du zur Wahrheit Gottes kommst und dich nicht durch die Lästerung gegen Gott selbst zugrunde richtest\. Denn tief sind die Worte des heiligen Gottes, und durch die Gnadengaben wird im Heiligen Geist die Erkenntnis gegeben\. „Dem einen nämlich[^bible-df23e4be-ea92-5c3a-93ce-ad84406c40d8]“, heißt es, „wird ein Wort der Weisheit gegeben, dem anderen ein Wort der Lehre[^bible-df23e4be-ea92-5c3a-93ce-ad84406c40d8]“, und so weiter; „derselbe Geist aber teilt jedem zu, wie er will\.[^bible-98d9ec8f-725a-5e9d-8269-90241a9ea3c4]“ So zeigt die Schrift dir auch die Vollmacht des Heiligen Geistes\. Wenn nämlich derselbe Geist allen die Gnadengaben gibt, wie er will[^bible-98d9ec8f-725a-5e9d-8269-90241a9ea3c4], dann bitte den Vater, dir den Sohn zu offenbaren, und bitte den Sohn, dir den Vater zu offenbaren\. Bitte wiederum den Vater, dir den Sohn zu geben, dir den Heiligen Geist zu offenbaren und dir zu gewähren, ihn in dir zu haben\. Dann wird der Heilige Geist, der dir gegeben ist, dir die ganze Erkenntnis des Vaters, des Sohnes und des Heiligen Geistes offenbaren, damit du lernst, dass weder im Sohn noch im Heiligen Geist irgendeine Unwissenheit ist\.
+
+## Bibelverweise
+
+[^bible-4f7c4d7c-f4ff-512c-97d5-0f650a71cc80]: Joh 5,26
+[^bible-532b316b-0307-5223-a1c0-43f79f6273bf]: Joh 16,15
+[^bible-98d9ec8f-725a-5e9d-8269-90241a9ea3c4]: 1Kor 12,11
+[^bible-a3185cfd-9062-5d43-ae00-901ccf597458]: Spr 20,27
+[^bible-c8ef465b-196f-5eaa-b737-287291560fad]: Mk 13,32
+[^bible-df23e4be-ea92-5c3a-93ce-ad84406c40d8]: 1Kor 12,8
+[^bible-e3121ad5-d0b3-52c8-839d-10ec86b88bfc]: 1Kor 2,10

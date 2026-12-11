@@ -1,0 +1,19 @@
+# Ancoratus – Kapitel 54: Paulus’ Weg vom Himmel hinab ins Paradies bezeugt dessen irdische Wirklichkeit
+
+Autor: Epiphanius von Salamis
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/epiphanius/ancoratus#kapitel-6fa7abdd-158d-41b8-8c72-08df310c632f).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch spiele nicht wieder Theater und sage: „Die Propheten sahen zwar, aber nicht mit den Augen, sondern im Denken; sie verstanden nur gleichsam und sahen nicht\.“ Gerade deshalb sagt Jesaja genau: „Ich Elender, denn ich bin tief getroffen\! Ich bin ein Mensch mit unreinen Lippen und wohne in einem Volk mit unreinen Lippen, und ich habe den Herrn Zebaoth gesehen\.[^bible-318bd851-1bd6-5b66-aeef-d0d73e01dfa3]“ Er sagte nicht: „Ich sah ihn im Denken“, sondern: „mit meinen Augen[^bible-318bd851-1bd6-5b66-aeef-d0d73e01dfa3]“\. Sie sahen also und sahen nicht, sondern jeder, soweit er konnte\. Sie sahen aber in Wahrheit; sie sahen ihn nicht entsprechend der Unendlichkeit seiner Unbegreiflichkeit\. So legen viele auch das Paradies allegorisch aus, wie der von Gott geschlagene Origenes der Welt lieber ein Trugbild als die Wahrheit bringen wollte\. Er sagt: „Es gibt kein Paradies auf der Erde\.“ Dabei beruft er sich auf das Wort des heiligen Apostels: „Ich kenne einen Menschen vor vierzehn Jahren, ob im Leib, weiß ich nicht, oder außerhalb des Leibes, weiß ich nicht, Gott weiß es, der bis zum dritten Himmel entrückt wurde\.[^bible-90abcf15-2c5d-5652-ab41-bbc14d1b16ed]“ Doch lies nicht falsch und sage, es bedeute ein Drittel des Luftraums\. Denn mit „bis zum dritten Himmel[^bible-90abcf15-2c5d-5652-ab41-bbc14d1b16ed]“ spricht er nicht von einem Drittel, sondern zählt drei\. Weiter sagt er: „Ich kenne diesen Menschen, der ins Paradies entrückt wurde und Worte hörte, die ein Mensch nicht aussprechen darf\.[^bible-b2be2fcc-e757-5a89-b524-2178f25a5e56]“ Ehre sei dem allmächtigen Gott, der alles auf jede Weise klar darlegt und bis ins Einzelne erläutert, damit die Wahrhaftigen \[Lücke im griechischen Text\] nicht fehlgehen\. Er verband nämlich den Himmel und das Paradies nicht in einer einzigen kurzen Aussage, sondern sagt: „Ich kenne einen Menschen, der bis zum dritten Himmel entrückt wurde[^bible-90abcf15-2c5d-5652-ab41-bbc14d1b16ed]“, und wiederum: „ins Paradies entrückt[^bible-fe2d94f2-5916-5503-940a-22fdc501854a]“\. Der Ausdruck mit dem Artikel unterscheidet eine andere Person und bezeichnet einen Wechsel an einen anderen Ort\. Es ist, wie wenn jemand einen Berg und eine Ebene vor sich hätte, die den Berg umgibt, und auf die andere Seite des Berges in dieselbe Ebene gelangen wollte\. Will er nun durch die Ebene an den Ort jenseits des Berges gehen, den er erreichen möchte, so ist ihm das möglich\. Will er aber zuerst auf den Berg steigen und vom Berg wieder an den Ort in der Ebene jenseits des Berges gelangen, so ist ihm auch das möglich\. So verstehe auch das Wort des Apostels: Er ist zuerst in den Himmel hinaufgestiegen[^bible-90abcf15-2c5d-5652-ab41-bbc14d1b16ed] und dann ins Paradies hinabgestiegen[^bible-fe2d94f2-5916-5503-940a-22fdc501854a], gemäß dem Wort: „Mein Geliebter ging in seinen Garten hinab\.[^bible-f4dfe5a0-9323-5114-bb5a-4e5bfc70959f]“ \[Lücke im griechischen Text\] Auch der Retter sagt: „Heute wirst du mit mir im Paradies sein\.[^bible-4f3f5b57-4991-5829-8dff-f4dee1f4cb36]“
+
+## Bibelverweise
+
+[^bible-318bd851-1bd6-5b66-aeef-d0d73e01dfa3]: Jes 6,5
+[^bible-4f3f5b57-4991-5829-8dff-f4dee1f4cb36]: Lk 23,43
+[^bible-90abcf15-2c5d-5652-ab41-bbc14d1b16ed]: 2Kor 12,2
+[^bible-b2be2fcc-e757-5a89-b524-2178f25a5e56]: 2Kor 12,3–2Kor 12,4
+[^bible-f4dfe5a0-9323-5114-bb5a-4e5bfc70959f]: Hld 6,2
+[^bible-fe2d94f2-5916-5503-940a-22fdc501854a]: 2Kor 12,4
