@@ -1,4 +1,4 @@
-# 3\. Predigt zu Genesis – Kapitel 4
+# 3\. Predigt zu Genesis – Kapitel 4: Die Beschneidung des Fleisches ist ein Vorausbild der geistlichen Beschneidung des Herzens
 
 Autor: Origenes
 
@@ -15,7 +15,7 @@ Wir, daher, unterwiesen durch den Apostel Paulus, sagen, dass, wie viele andere 
 
 Aber die Neuheit des Ausdrucks könnte vielleicht nicht nur die Juden, sondern sogar einige unserer Brüder abschrecken\. Denn Paulus, der die „Beschneidung des Herzens“ einführt, scheint Dinge anzunehmen, die unmöglich sind\. Wie soll es möglich sein, dass ein Glied beschnitten wird, das, von den inneren Eingeweiden bedeckt, selbst vor den Augen der Menschen verborgen liegt?
 
-Lassen wir uns daher zu den Worten der Propheten zurückkehren, damit, mit der Hilfe eurer Gebete, diese Angelegenheiten, über die wir fragen, von dort klar werden\. Der Prophet Ezechiel sagt: „Kein Unbekannter, der im Herzen unbeschnitten und im Fleisch unbeschnitten ist, soll in mein Heiligtum eintreten\.“ Und ebenso sagt der Prophet an anderer Stelle nicht weniger tadelnd: „Alle Fremden sind im Fleisch unbeschnitten, aber die Söhne Israels sind im Herzen unbeschnitten\.“[^bible-ee782977-e6ff-481e-afd5-1e6e3fd4e2af] Es wird also darauf hingewiesen, dass, es sei denn, jemand ist im Herzen und im Fleisch beschnitten, „er nicht in das Heiligtum“ Gottes eintreten soll\.
+Lassen wir uns daher zu den Worten der Propheten zurückkehren, damit, mit der Hilfe eurer Gebete, diese Angelegenheiten, über die wir fragen, von dort klar werden\. Der Prophet Hesekiel sagt: „Kein Unbekannter, der im Herzen unbeschnitten und im Fleisch unbeschnitten ist, soll in mein Heiligtum eintreten\.“ Und ebenso sagt der Prophet an anderer Stelle nicht weniger tadelnd: „Alle Fremden sind im Fleisch unbeschnitten, aber die Söhne Israels sind im Herzen unbeschnitten\.“[^bible-ee782977-e6ff-481e-afd5-1e6e3fd4e2af] Es wird also darauf hingewiesen, dass, es sei denn, jemand ist im Herzen und im Fleisch beschnitten, „er nicht in das Heiligtum“ Gottes eintreten soll\.
 
 ## Bibelverweise
 
