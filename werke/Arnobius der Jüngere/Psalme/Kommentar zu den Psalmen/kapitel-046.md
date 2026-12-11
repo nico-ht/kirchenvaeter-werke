@@ -7,7 +7,7 @@ Autor: Arnobius der Jüngere
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/arnobius-der-juengere/kommentar-zu-den-psalmen#kapitel-b98c04ae-64e6-412c-7499-08df499d7458).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Auf das Ende hin\. Für die Söhne Korachs\. Ein Psalm Davids[^bible-68c54093-201c-46dd-9415-6dca22e9e27f]\.
+Auf das Ende hin\. Für die Söhne Kores\. Ein Psalm Davids[^bible-68c54093-201c-46dd-9415-6dca22e9e27f]\.
 
 Ihr Völker alle, klatscht in die Hände, jubelt Gott mit Freudenrufen zu\! Denn der Herr ist erhaben und furchtgebietend, ein großer König über die ganze Erde\. Er hat uns die Völker unterworfen und die Nationen unter unsere Füße gelegt\. Er hat für uns sein Erbe erwählt, die Gestalt Jakobs, die er liebte\. Gott stieg unter Jubel hinauf, der Herr beim Schall der Posaune\. Singt unserem Gott, singt unserem König, singt\! Denn Gott ist König der ganzen Erde\. Singt mit Weisheit\! Gott wird über die Nationen herrschen, Gott sitzt auf seinem heiligen Thron\. Die Fürsten der Völker haben sich mit dem Gott Abrahams versammelt, denn die mächtigen Götter der Erde haben sich sehr hoch erhoben[^bible-949d665c-39d2-42a2-b081-30fa86c7f761]\.
 

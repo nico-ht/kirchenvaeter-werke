@@ -7,7 +7,7 @@ Autor: Arnobius der Jüngere
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/arnobius-der-juengere/kommentar-zu-den-psalmen#kapitel-bef92f39-7818-4e80-74b6-08df499d7458).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Psalm 75\. Für das Ende, mit Gesängen\. Ein Lied gegen die Assyrer, ein Psalm Asafs[^bible-cb77995a-2f41-4703-a957-3c5cae3c787b]\.
+Psalm 75\. Für das Ende, mit Gesängen\. Ein Lied gegen die Assyrer, ein Psalm Asaphs[^bible-cb77995a-2f41-4703-a957-3c5cae3c787b]\.
 
 Gott ist in Judäa bekannt, in Israel ist sein Name groß\. Im Frieden entstand seine Stätte und auf Zion seine Wohnung\. Dort zerbrach er die Mächte, den Bogen, den Schild, das Schwert und den Krieg\. Von den ewigen Bergen her lässt du wunderbar Licht erstrahlen\. Alle, die im Herzen unverständig sind, gerieten in Unruhe\. Sie schliefen ihren Schlaf, und keiner der reichen Männer fand etwas in seinen Händen\. Dein Schelten, Gott Jakobs, ließ die in Schlaf sinken, die ihre Pferde bestiegen hatten\. Du bist furchtbar, und wer hält dir stand, sobald du zürnst? Vom Himmel her hast du dein Urteil hören lassen\. Die Erde bebte und wurde still, als Gott sich zum Gericht erhob, um alle Sanftmütigen der Erde zu retten\. Denn das Denken des Menschen wird dich preisen, und was von seinem Denken bleibt, wird dir zu Ehren ein Fest feiern\. Legt dem Herrn, eurem Gott, Gelübde ab und erfüllt sie, ihr alle, die ihr rings um ihn Gaben darbringt: dem Furchtbaren, ihm, der den Fürsten den Geist nimmt und den alle Könige der Erde fürchten[^bible-3695d4c1-f978-4f6b-8a45-30e6290e4afa]\.
 

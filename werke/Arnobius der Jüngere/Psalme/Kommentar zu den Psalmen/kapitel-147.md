@@ -7,7 +7,7 @@ Autor: Arnobius der Jüngere
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/arnobius-der-juengere/kommentar-zu-den-psalmen#kapitel-823519de-bf9d-42d3-7500-08df499d7458).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Psalm 147\. Halleluja von Haggai und Sacharja\.
+Psalm 147\. Halleluja von Haggai und Zacharias\.
 
 Lobe den Herrn, Jerusalem, lobe deinen Gott, Zion[^bible-68d090fb-ba33-4dbe-a7cb-67e8b351ec6a]\. Denn er hat die Riegel deiner Tore verstärkt und deine Kinder in dir gesegnet[^bible-3e61e971-0e19-4dc1-9b98-fc97a323018f]\. Er hat an deinen Grenzen Frieden geschaffen und sättigt dich mit dem Fett des Weizens[^bible-9cc74744-bdac-4093-b9e9-dcfb6977e06a]\. Er sendet seinen Spruch zur Erde, schnell eilt sein Wort dahin[^bible-c99c4560-d0c2-4114-a98b-01f1a3a72500]\. Er gibt Schnee wie Wolle und streut Nebel wie Asche[^bible-720e8346-38cb-431b-a219-afaa59e21c29]\. Er wirft sein Eis wie Brocken hin\. Wer kann vor seiner Kälte bestehen[^bible-949f5896-732e-4d09-922c-6df8b5edc72b]? Er wird sein Wort aussenden und all das schmelzen lassen\. Sein Hauch wird wehen, und die Wasser werden fließen[^bible-9fd39862-d1b3-4f73-8546-e1edb99e3a6f]\. Er verkündet Jakob sein Wort, Israel seine gerechten Weisungen und seine Urteile[^bible-1bd2ecc3-e2f7-49c9-b6db-c536e687661b]\. So hat er an keinem der anderen Völker gehandelt; seine Urteile hat er ihnen nicht offenbart[^bible-6fd692ee-f0b2-47cc-b1be-4678b983990e]\.
 

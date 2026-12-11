@@ -7,7 +7,7 @@ Autor: Arnobius der Jüngere
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/arnobius-der-juengere/kommentar-zu-den-psalmen#kapitel-2bdb62bb-eb88-4e14-74bc-08df499d7458).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Psalm 81\. Ein Psalm Asafs[^bible-24a75f5e-0fb1-4338-82f1-75990750f5b7]\.
+Psalm 81\. Ein Psalm Asaphs[^bible-24a75f5e-0fb1-4338-82f1-75990750f5b7]\.
 
 Gott stand in der Versammlung der Götter; mitten unter ihnen hält er Gericht über die Götter\. Wie lange urteilt ihr ungerecht und begünstigt die Sünder? Verschafft dem Bedürftigen und der Waise Recht, gebt dem Geringen und dem Armen recht\. Rettet den Armen und befreit den Bedürftigen aus der Hand des Sünders\. Sie haben nichts erkannt und nichts verstanden; sie gehen im Dunkeln umher\. Alle Grundfesten der Erde werden erschüttert\. Ich habe gesagt: Ihr seid Götter, ihr alle seid Söhne des Höchsten\. Ihr aber werdet sterben wie Menschen und stürzen wie einer der Fürsten\. Erhebe dich, Gott, richte die Erde, denn du wirst unter allen Völkern dein Erbe antreten[^bible-410ba5f4-b2b7-42d5-b641-746a97e3948f]\.
 

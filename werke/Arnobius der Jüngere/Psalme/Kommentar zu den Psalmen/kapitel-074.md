@@ -7,7 +7,7 @@ Autor: Arnobius der Jüngere
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/arnobius-der-juengere/kommentar-zu-den-psalmen#kapitel-ab5b9f05-6ee5-40d9-74b5-08df499d7458).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Psalm 74\. Zum Ende\. Zerstöre nicht, oder: Verderbe nicht\. Ein Psalmlied Asafs[^bible-21cf0921-dc3f-4a35-bdfb-40352a368c7f]\.
+Psalm 74\. Zum Ende\. Zerstöre nicht, oder: Verderbe nicht\. Ein Psalmlied Asaphs[^bible-21cf0921-dc3f-4a35-bdfb-40352a368c7f]\.
 
 Wir werden vor dir bekennen, Gott, wir werden bekennen und deinen Namen anrufen\. Wir werden deine Wunder erzählen\. Wenn mir die Zeit gegeben ist, werde ich selbst gerechte Urteile sprechen\. Die Erde ist zerflossen und mit ihr alle, die auf ihr wohnen\. Ich habe ihre Säulen gefestigt\. Zu den Frevlern sagte ich: „Tut kein Unrecht“, und zu denen, die sich verfehlen: „Erhebt euer Horn nicht\. Streckt euer Horn nicht hoch empor und sagt nichts Unrechtes gegen Gott\.“ Denn es kommt weder von Osten noch von Westen noch von den Bergen der Wüste: Gott ist der Richter\. Den einen erniedrigt er, den anderen erhöht er, denn in der Hand des Herrn ist ein Becher mit unverdünntem Wein, voll von gemischtem Trank\. Er neigte ihn von hier nach dort, doch sein Bodensatz wurde nicht ausgegossen\. Alle Sünder der Erde werden trinken\. Ich aber werde es für immer verkünden und dem Gott Jakobs singen\. Alle Hörner der Sünder werde ich zerbrechen, und die Hörner des Gerechten werden jubeln[^bible-83b15ec6-5030-42ff-abf1-f248ceabe2bc]\.
 

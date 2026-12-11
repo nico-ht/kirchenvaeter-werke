@@ -7,7 +7,7 @@ Autor: Arnobius der Jüngere
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/arnobius-der-juengere/kommentar-zu-den-psalmen#kapitel-87d566a3-985b-4628-7501-08df499d7458).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Psalm 148\. Halleluja von Haggai und Sacharja\.
+Psalm 148\. Halleluja von Haggai und Zacharias\.
 
 Lobt den Herrn von den Himmeln her, lobt ihn in den Höhen\. Lobt ihn, all seine Engel, lobt ihn, all seine Mächte\. Lobt ihn, Sonne und Mond, lobt ihn, alle Sterne und du, Licht\. Lobt ihn, ihr Himmel der Himmel, und die Wasser über den Himmeln sollen den Namen des Herrn loben\. Denn er selbst sprach, und sie entstanden; er selbst befahl, und sie wurden erschaffen\. Er gab ihnen Bestand für immer und ewig; er erließ ein Gebot, das nicht vergehen wird\. Lobt den Herrn von der Erde her: ihr Drachen und all ihr Abgründe; Feuer, Hagel, Schnee, Eis und Sturmwind, die ihr sein Wort ausführt; ihr Berge und alle Hügel, ihr fruchttragenden Bäume und alle Zedern; ihr wilden Tiere und alles Vieh, ihr Schlangen und gefiederten Vögel; ihr Könige der Erde und alle Völker, ihr Fürsten und alle Richter der Erde\. Junge Männer und Jungfrauen, die Alten mit den Jungen sollen den Namen des Herrn loben, denn allein sein Name ist erhaben\. Sein Lob steht über Himmel und Erde, und er hat das Horn seines Volkes erhöht\. Ein Loblied gilt all seinen Heiligen, den Kindern Israels, dem Volk, das ihm nahekommt\.[^bible-6cd886dc-54a8-4e84-bbaf-93e8789ce78a]
 
