@@ -1,0 +1,15 @@
+# Commonitorium – Kapitel 18: Tertullians Anerkennung montanistischer Weissagungen untergräbt die Autorität seiner früheren Schriften
+
+Autor: Vinzenz von Lerins
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/vinzenz-von-lerins/commonitorium#kapitel-b55e0e51-b486-4f3f-f052-08df40affd7e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch auch bei Tertullian verhält es sich ebenso\. Denn wie jener unter den Griechen, so muss dieser unter den Lateinern ohne Weiteres als der Erste unter all unseren Lehrern gelten\. Wer war denn gelehrter als dieser Mann, wer in göttlichen und menschlichen Dingen bewanderter? Mit einer erstaunlichen geistigen Fassungskraft umspannte er die gesamte Philosophie und sämtliche Philosophenschulen, deren Gründer und Verfechter, alle ihre Lehren sowie die ganze Vielfalt der Geschichtsschreibung und der Wissenschaften\. Zeichnete er sich nicht durch einen so gewichtigen und kraftvollen Geist aus, dass er kaum etwas zu bezwingen unternahm, was er nicht entweder mit seinem Scharfsinn durchbrach oder mit seiner Wucht zerschmetterte? Und wer könnte erst die Vorzüge seiner Sprache gebührend würdigen? Ihre Argumente greifen mit einer kaum zu beschreibenden zwingenden Folgerichtigkeit ineinander, sodass sie selbst den zur Zustimmung drängt, den sie nicht zu überzeugen vermag\. Beinahe jedes Wort ist eine gewichtige Aussage, jeder Gedanke ein Sieg\. Das wissen Markion, Apelles, Praxeas, Hermogenes, die Juden, die Heiden, die Gnostiker und die übrigen\. Ihre Gotteslästerungen schlug er mit den vielen gewaltigen Bänden seiner Werke wie mit Blitzschlägen nieder\. Und doch hielt auch er nach alledem, auch er, sage ich, Tertullian, zu wenig an der katholischen Lehre fest, das heißt am allgemeinen und althergebrachten Glauben\. Weit beredter als glücklich, änderte er später seine Auffassung und tat schließlich das, was der selige Bekenner Hilarius an einer Stelle über ihn schreibt: „Durch seinen späteren Irrtum entzog er seinen anerkennenswerten Schriften die Autorität\.“ Und auch er wurde zu einer großen Versuchung in der Kirche\. Doch über ihn will ich nicht mehr sagen\. Nur daran will ich erinnern: Entgegen dem Gebot des Mose erklärte er die neuen Rasereien des Montanus, die in der Kirche aufkamen, und jene wahnsinnigen Träume wahnsinniger Frauen von einer neuartigen Lehre zu wahren Weissagungen\. Damit verdiente er es, dass auch von ihm und seinen Schriften gesagt wurde: „Wenn in deiner Mitte ein Prophet auftritt\.[^bible-32b759fc-254f-4467-899f-ba1bc12a56dd]“ Und gleich darauf: „Du sollst nicht auf die Worte jenes Propheten hören\.[^bible-4a9aa828-ab72-42fb-aacd-22c1237e5b31]“ Warum? „Weil euer Herr euch prüft, ob ihr ihn liebt oder nicht\.[^bible-4a9aa828-ab72-42fb-aacd-22c1237e5b31]“ So heißt es dort\.
+
+## Bibelverweise
+
+[^bible-32b759fc-254f-4467-899f-ba1bc12a56dd]: Dtn 13,2
+[^bible-4a9aa828-ab72-42fb-aacd-22c1237e5b31]: Dtn 13,4
