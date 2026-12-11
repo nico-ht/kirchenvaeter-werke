@@ -6,7 +6,7 @@ Athenagoras von Athen
 
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athenagoras/ein-plaedoyer-fuer-die-christen) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-- [Einleitung: An Marcus Aurelius und Commodus: Der Philosophentitel steht über den Siegestiteln](kapitel-000.md)
+- [Einleitung](kapitel-000.md)
 - [Kapitel 1: Christen fordern rechtliche Prüfung statt Verfolgung allein wegen ihres Namens](kapitel-001.md)
 - [Kapitel 2: Wie bei Philosophen ist auch bei Christen das Leben zu prüfen, nicht der Name zu verurteilen](kapitel-002.md)
 - [Kapitel 3: Sind die drei Verbrechensvorwürfe erfunden, müssen Leben und Lehre der Christen geprüft werden](kapitel-003.md)
