@@ -43,7 +43,7 @@ Die auf die Wahrheit sehen, sagt er, nahmen die Lebensweise des Johannes und Chr
 
 Denn auch wenn die Juden nicht an Christus glaubten, weder durch das Fasten und das Wüstenleben des Johannes noch durch die herablassende Lebensweise und den heilsplanmäßigen Wandel Christi, des Herrn selbst, so „wurde“ doch er, der alles weise vollbringt, indem er nichts unterließ, was zu ihrem Nutzen und Heil beitrug, von ihnen „gerechtfertigt“, und sie haben nichts mehr, was sie ihm vorwerfen könnten\. Denn er hat alles erfüllt, was an ihm lag, und ihnen nicht einmal einen Schatten von Unverstand oder Undankbarkeit als Entschuldigung gelassen\.
 
-«Da begann er, den Städten Vorwürfe zu machen», als sie weder durch die Zeichen noch durch die Lehre Nutzen gehabt hatten\.
+«Da begann er, den Städten Vorwürfe zu machen[^bible-2a0a2fd7-1458-51ae-a29e-cb58253d68ff]», als sie weder durch die Zeichen noch durch die Lehre Nutzen gehabt hatten\.
 
 Der Vorwurf ist ein Schlag des Wortes, der an die Sünde erinnert, besonders den Undankbaren und den, der empfangene Wohltat vergisst\.
 
@@ -51,9 +51,9 @@ Dann macht er Vorwürfe und droht, damit sie wenigstens so beschämt würden\. M
 
 Darum werden diese bitterer bestraft werden als jene\.
 
-«Und du, Kafarnaum\.[^bible-f65e3030-aa72-56f6-a0c3-8d2aa26683d7]» Da er in Kafarnaum viele Zeichen gewirkt hatte, sagte er zu ihm: Erhebe dich nicht\. Denn auch wenn du in deinem Hochmut meinst, bis an die Höhe des Himmels zu reichen, „wirst du“ in den Hades „hinabgestoßen werden“\. Denn wegen des Unglaubens fiel es „einen ungeheuren Fall“\. „In Sodom“ aber geschahen keine Zeichen, weil für jede Zeit das Passende angeordnet ist\. Denn als es nötig war, wurde er Fleisch und wirkte die Zeichen\.
+«Und du, Kapernaum\.[^bible-f65e3030-aa72-56f6-a0c3-8d2aa26683d7]» Da er in Kapernaum viele Zeichen gewirkt hatte, sagte er zu ihm: Erhebe dich nicht\. Denn auch wenn du in deinem Hochmut meinst, bis an die Höhe des Himmels zu reichen, „wirst du“ in den Hades „hinabgestoßen werden“\. Denn wegen des Unglaubens fiel es „einen ungeheuren Fall“\. „In Sodom“ aber geschahen keine Zeichen, weil für jede Zeit das Passende angeordnet ist\. Denn als es nötig war, wurde er Fleisch und wirkte die Zeichen\.
 
-Wäre er aber damals Fleisch geworden und hätte dort diese Zeichen gewirkt, so wäre Sodom nicht zerstört worden\. Das „es wird erträglicher sein“ bedeutet, es ertragen zu können; und er lehrt, dass es Unterschiede in den Strafen gibt\.
+Wäre er aber damals Fleisch geworden und hätte dort diese Zeichen gewirkt, so wäre Sodom nicht zerstört worden\. Das „es wird erträglicher sein[^bible-c93e71bf-48cd-50d4-ada9-b3b6cf3c941d]“ bedeutet, es ertragen zu können; und er lehrt, dass es Unterschiede in den Strafen gibt\.
 
 «Ich preise dich, Vater\.[^bible-4f34e498-4de6-58fa-8bd5-13597660636d]» Das „Ich preise dich[^bible-4f34e498-4de6-58fa-8bd5-13597660636d]“ verstehe ich im Sinn von: Ich danke dir\.
 
@@ -63,7 +63,7 @@ Vor den „Weisen“ wird es verborgen, die die zweite Weisheit haben\. „Ja, V
 
 Oder er nennt die Heiden Unmündige, weil sie aus grenzenloser Unbildung in die Irre gegangen waren\. Was er sagt, ist also dies: „Ich danke dir, Vater[^bible-5234d983-d65a-5401-a131-d19dc4685d20]“, dass die, welche in den Schriften erfahren zu sein schienen und den Rang von Lehrern hatten, ungehorsam waren, die aber, die in den Dingen des Gesetzes unerfahren zu sein schienen, sich überzeugen ließen\. Nicht „über das Verderben“ jener freut er sich, und er dankt nicht dafür, dass sie dies nicht gelernt haben, sondern dass diese erkannten, was die Weisen nicht erkannten, weil sie es verschmähten und nicht wollten\. Er sagt das nicht als einer, der sich freut, sondern weil es ein großes Gut ist, dass die Bösen die Kraft der göttlichen Dinge nicht erkennen, damit sie nicht, nachdem sie sie erkannt und verschmäht haben, in größere Strafe fallen\.
 
-Dann zeigt er, dass auch dies vorausgehender „Wille des Vaters“ ist\. Ihm nämlich kommt es zu, für das Geschehene zu danken und sich darüber zu freuen, dem Vater aber, zu zeigen, dass auch er dies nicht auf Bitten hin getan hat, sondern aus eigenem Antrieb\. Denn so sagt er: „So hat es dir gefallen“, das heißt, so war es dir recht\. Indem er „Wohlgefallen“ sagte, zeigte er, dass das „Geheimnis“ um Christus dem Vater vorher bekannt war\.
+Dann zeigt er, dass auch dies vorausgehender „Wille des Vaters“ ist\. Ihm nämlich kommt es zu, für das Geschehene zu danken und sich darüber zu freuen, dem Vater aber, zu zeigen, dass auch er dies nicht auf Bitten hin getan hat, sondern aus eigenem Antrieb\. Denn so sagt er: „So hat es dir gefallen[^bible-108fe5f7-4dac-51df-8f92-d42202b32c63]“, das heißt, so war es dir recht\. Indem er „Wohlgefallen“ sagte, zeigte er, dass das „Geheimnis“ um Christus dem Vater vorher bekannt war\.
 
 Da er den Übergang des Wortes „zu den Heiden“ wegen des Ungehorsams Israels voraussah, besingt und verherrlicht er den Vater für uns, denen die Wohltat zuteil werden sollte\. Er dankt dem Vater, seinem eigenen, aber dem Herrn „des Himmels und der Erde[^bible-e15d4bc4-8e29-5aa2-8a79-e40fb0e289e0]“ als einer, der die Gestalt der Knechte annimmt und dem Gebieter die Danksagung für die Knechte darbringt\. Er sagt, nach dem Wohlgefallen des Vaters sei das Geheimnis um ihn vor Israel, dem weisen Volk, verborgen, den früher unverständigen Heiden aber werde es enthüllt werden\.
 
@@ -151,8 +151,10 @@ Leicht ist der Kampf für die Gottesfurcht, da er die größte Hilfe hat\.
 
 ## Bibelverweise
 
+[^bible-108fe5f7-4dac-51df-8f92-d42202b32c63]: Mt 11,26
 [^bible-1863defc-5768-5cb0-986a-b065a8187a9a]: Mk 1,4
 [^bible-1877edb2-9851-56d5-a9dc-c9bdd9c73041]: Mt 11,4
+[^bible-2a0a2fd7-1458-51ae-a29e-cb58253d68ff]: Mt 11,20
 [^bible-4f34e498-4de6-58fa-8bd5-13597660636d]: Mt 11,25
 [^bible-5234d983-d65a-5401-a131-d19dc4685d20]: Joh 11,41
 [^bible-785087cb-44f6-5f14-a80d-ce6119e09582]: Mt 11,7
@@ -163,6 +165,7 @@ Leicht ist der Kampf für die Gottesfurcht, da er die größte Hilfe hat\.
 [^bible-bd527e7f-386b-571d-922e-7b4c0650b948]: Mt 11,27
 [^bible-bfb462b6-2daa-55b3-838d-f901d5f45833]: 1Kor 1,24
 [^bible-c55ff847-8d2a-5325-a2ca-55ae5696fb47]: Mt 11,18
+[^bible-c93e71bf-48cd-50d4-ada9-b3b6cf3c941d]: Mt 11,22
 [^bible-e15d4bc4-8e29-5aa2-8a79-e40fb0e289e0]: Mt 11,25
 [^bible-e40088ba-5ecc-541f-9116-c075a39cabcb]: Mt 11,30
 [^bible-f5fda780-7971-55d2-a0bd-7717988e1dd6]: Lk 7,35

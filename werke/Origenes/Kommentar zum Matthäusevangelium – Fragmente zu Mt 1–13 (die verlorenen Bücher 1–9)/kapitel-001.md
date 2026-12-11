@@ -11,7 +11,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 ⟨…⟩
 
-⟨«Jakob aber zeugte Joseph, den Mann Marias\.»⟩ Joseph wird in den Stammbaum aufgenommen, weil die Schriften Stammbäume von Männern aufstellen und nicht von Frauen; vielfach ergänzt nämlich der Mann der Frau, was ihr fehlt, so wie Jakob für Rahel, als er Joseph nach den Träumen Ehrerbietung erweisen sollte\.
+⟨«Jakob aber zeugte Josef, den Mann Marias\.[^bible-4dd35956-f4a5-5d59-bb06-fd59a789c306]»⟩ Josef wird in den Stammbaum aufgenommen, weil die Schriften Stammbäume von Männern aufstellen und nicht von Frauen; vielfach ergänzt nämlich der Mann der Frau, was ihr fehlt, so wie Jakob für Rachel, als er Josef nach den Träumen Ehrerbietung erweisen sollte\.
 
 
 
@@ -21,5 +21,6 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 ## Bibelverweise
 
+[^bible-4dd35956-f4a5-5d59-bb06-fd59a789c306]: Mt 1,16
 [^bible-c7c6fbd0-6239-544e-a353-b5cecf9852da]: Mt 1,1
 [^bible-e53ab7a6-7779-5c78-94ed-2aacc6632100]: Gen 2,4
