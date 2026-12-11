@@ -363,7 +363,7 @@ die irdischen Wohnungen verließ und die himmlischen betrat[^bible-dc9a83f6-29de
 
 Schließlich steht geschrieben, dass dorthin, „wohin einst vor langer Zeit Henoch aufgestiegen war[^bible-dc9a83f6-29de-4e3a-9fe2-dece314e3ee2]“,
 
-nach langer Zeit Elia auf einem Wagen folgte[^bible-cc794a23-69f8-4322-a91c-e24fedd01a82]
+nach langer Zeit Elias auf einem Wagen folgte[^bible-cc794a23-69f8-4322-a91c-e24fedd01a82]
 
 und mit einem feurigen Viergespann emporfuhr und hineingelangte[^bible-cc794a23-69f8-4322-a91c-e24fedd01a82],
 
