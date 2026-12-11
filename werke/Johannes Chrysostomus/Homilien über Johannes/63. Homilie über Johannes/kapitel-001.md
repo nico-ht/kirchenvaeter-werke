@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 
 
-„Jesus war aber noch nicht in den Ort gekommen, sondern hielt sich dort auf, wo Marta ihm begegnet war\. Die Juden nun, die bei ihr waren[^bible-b5c068ea-335e-48f1-8313-85c7a1e7c506]“, und so weiter\.
+„Jesus war aber noch nicht in den Ort gekommen, sondern hielt sich dort auf, wo Martha ihm begegnet war\. Die Juden nun, die bei ihr waren[^bible-b5c068ea-335e-48f1-8313-85c7a1e7c506]“, und so weiter\.
 
 Die Philosophie ist ein großes Gut\. Ich meine die Philosophie, die wir bei uns haben\. Denn die Heiden haben nichts als Worte und Fabeln, und in diesen Fabeln steckt nichts wirklich Weises, da es diesen Leuten bei allem, was sie tun, um ihr Ansehen geht\. Wahre Weisheit ist also ein großes Gut, und sie bringt uns schon hier Lohn\. Denn wer den Reichtum verachtet, zieht daraus sogleich Gewinn: Er wird von überflüssigen und unnützen Sorgen befreit\. Wer den Ruhm mit Füßen tritt, empfängt dafür sogleich seinen Lohn: Er ist niemandes Sklave, sondern lebt in wahrer Freiheit\. Und wer sich nach den himmlischen Dingen sehnt, empfängt dafür seinen Lohn: Alles Gegenwärtige gilt ihm nichts, und er überwindet jeden Kummer ohne Mühe\. Seht zum Beispiel, wie diese Frau schon hier ihren Lohn dafür empfing, dass sie nach der wahren Weisheit handelte\.
 
