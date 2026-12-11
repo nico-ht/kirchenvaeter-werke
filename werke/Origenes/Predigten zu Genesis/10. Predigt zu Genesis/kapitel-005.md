@@ -1,4 +1,4 @@
-# 10\. Predigt zu Genesis – Kapitel 5
+# 10\. Predigt zu Genesis – Kapitel 5: Die Ehen der Heiligen an den Brunnen bedeuten die Vereinigung der Seele mit Gottes Wort durch die Schrift
 
 Autor: Origenes
 
@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Um vieles zu übergehen – denn jetzt ist nicht die Stunde für eine gründliche Betrachtung des Textes, sondern die Zeit, die Kirche Gottes zu erbauen und sehr träge, untätige Hörer durch die Beispiele der Heiligen und durch mystische Deutungen wachzurütteln – folgt Rebekka dem Diener und kommt zu Isaak\. Die Kirche folgte gewiss dem prophetischen Wort und kommt zu Christus\. Wo findet sie ihn? Es heißt: „wandelnd“, „am Brunnen des Eides“\. Niemals wird man von den Brunnen ferngehalten; niemals bleibt man abseits von den Wassern\. Rebekka wird „an einem Brunnen“ gefunden\. Rebekka findet wiederum Isaak „an einem Brunnen“\. Dort schaute sie zum ersten Mal sein Angesicht\. Dort „stieg sie von den Kamelen ab“[^bible-002e2001-cd38-4e84-9f0b-d37890a4fb86]\. Dort sieht sie den Isaak, auf den der Diener sie hingewiesen hatte\.
 
-Meinst du, das seien die einzigen Worte über Brunnen? Auch Jakob geht zu einem Brunnen und findet dort Rahel\. Dort wird sie ihm bekannt als „lieb in seinen Augen und schön von Gestalt“[^bible-da1c21c9-78eb-4212-95ef-b00fba4e7eb0]\. Auch Mose findet Zippora, die Tochter Reguëls, an einem Brunnen\.
+Meinst du, das seien die einzigen Worte über Brunnen? Auch Jakob geht zu einem Brunnen und findet dort Rachel\. Dort wird sie ihm bekannt als „lieb in seinen Augen und schön von Gestalt“[^bible-da1c21c9-78eb-4212-95ef-b00fba4e7eb0]\. Auch Mose findet Zippora, die Tochter Reguëls, an einem Brunnen\.
 
 Bist du noch nicht dahin bewegt zu verstehen, dass diese Worte geistlich gesprochen sind? Oder meinst du, es geschehe jedes Mal durch Zufall, dass die Patriarchen zu Brunnen gehen und am Wasser zu ihrer Ehe kommen? Wer so denkt, ist „ein natürlicher Mann“ und „nimmt nicht wahr, was vom Geist Gottes ist“\. [^bible-c6e61f92-67f0-4537-a57a-ae8a7795576e]Wer will, mag bei solchen Auffassungen bleiben, er bleibe „ein natürlicher Mensch“\. Ich aber, in der Nachfolge des Apostels Paulus, sage, dass dies „Allegorien“ sind, und ich sage, dass die Ehen der Heiligen die Vereinigung der Seele mit dem Wort Gottes bedeuten: „Denn wer sich mit dem Herrn verbindet, ist ein Geist\.“[^bible-670be65a-7287-4dea-9472-32d4c8395890] Gewiss ist jedoch, dass diese Vereinigung der Seele mit dem Wort nicht anders zustande kommt als durch Unterweisung in den göttlichen Schriften, die bildhaft Brunnen genannt werden\.
 
