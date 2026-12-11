@@ -1,4 +1,4 @@
-# Über die Erschaffung der Welt – Kapitel 5
+# Über die Erschaffung der Welt – Kapitel 5: Die sieben Schöpfungstage zeigen Christi Geistesgaben und weisen auf seine Herrschaft im siebten Jahrtausend
 
 Autor: Victorinus
 
@@ -7,7 +7,7 @@ Autor: Victorinus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/victorinus/ueber-die-erschaffung-der-welt#kapitel-7da7ffd2-3e2c-4f43-e598-08dd2f5bc8e8).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-So bittet David im sechsten Psalm für den achten Tag den Herrn, dass Er ihn nicht in Seiner Zornheit zurechtweist noch ihn in Seiner Wut richtet; denn dies ist in der Tat der achte Tag des zukünftigen Gerichts, das über die Ordnung der siebenfache Anordnung hinausgehen wird\. Auch Jesus, der Sohn des Nave, der Nachfolger Mose, brach selbst den Sabbat; denn am Sabbat befahl er den Kindern Israels, die Stadtmauern von Jericho mit Posaunen zu umschreiten und Krieg gegen die Fremden zu erklären\. Auch Matthias, der Fürst von Juda, brach den Sabbat; denn er erschlug am Sabbat den Statthalter des Antiochus, des Königs von Syrien, und unterwarf die Fremden, indem er ihnen nachsetzte\.
+So bittet David im sechsten Psalm für den achten Tag den Herrn, dass Er ihn nicht in Seiner Zornheit zurechtweist noch ihn in Seiner Wut richtet; denn dies ist in der Tat der achte Tag des zukünftigen Gerichts, das über die Ordnung der siebenfache Anordnung hinausgehen wird\. Auch Jesus, der Sohn des Nave, der Nachfolger Mose, brach selbst den Sabbat; denn am Sabbat befahl er den Kindern Israels, die Stadtmauern von Jericho mit Posaunen zu umschreiten und Krieg gegen die Fremden zu erklären\. Auch Matthias, der Fürst von Judas, brach den Sabbat; denn er erschlug am Sabbat den Statthalter des Antiochus, des Königs von Syrien, und unterwarf die Fremden, indem er ihnen nachsetzte\.
 
 Und in Matthäus lesen wir, dass geschrieben steht, dass auch Jesaja und die übrigen seiner Kollegen den Sabbat brachen \- damit der wahre und gerechte Sabbat im siebten Jahrtausend der Jahre gehalten wird\. Daher rechnete der Herr jedem dieser sieben Tage tausend Jahre zu; denn so lautet die Warnung: „In Deinen Augen, o Herr, sind tausend Jahre wie ein Tag\.“[^bible-6d07b6d3-f7d1-4122-8135-0bca415f720e] Daher ist in den Augen des Herrn jede tausend Jahre festgelegt, denn ich finde, dass die Augen des Herrn sieben sind\. Woher, wie ich erzählt habe, dieser wahre Sabbat im siebten Jahrtausend der Jahre sein wird, wenn Christus mit Seinen Auserwählten herrschen wird\.
 
