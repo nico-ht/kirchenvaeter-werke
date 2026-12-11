@@ -7,4 +7,4 @@ Autor: Theodor von Mopsuestia
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodor-von-mopsuestia/fragmente-zum-kommentar-zu-matthaeus#kapitel-f686119a-d3ff-4c9a-0f37-08df382daa4d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Wie Elija am Ende des gegenwärtigen Lebens kommen und mein künftiges Erscheinen vom Himmel her verkünden wird, so hat auch dieser dem Alten ein Ende gesetzt und meine Ankunft als frohe Botschaft verkündet\. Unter ihm wird eine neue Ordnung entstehen, die das Künftige im Voraus abbildet\.“
+„Wie Elias am Ende des gegenwärtigen Lebens kommen und mein künftiges Erscheinen vom Himmel her verkünden wird, so hat auch dieser dem Alten ein Ende gesetzt und meine Ankunft als frohe Botschaft verkündet\. Unter ihm wird eine neue Ordnung entstehen, die das Künftige im Voraus abbildet\.“
