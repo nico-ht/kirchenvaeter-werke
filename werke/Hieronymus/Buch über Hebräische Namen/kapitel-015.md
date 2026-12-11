@@ -181,4 +181,4 @@ Tanis: Niedriges gebietend\.
 
 
 
-Sacharja: des Herrn gedenkend\.
+Zacharias: des Herrn gedenkend\.

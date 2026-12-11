@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Ã
 
 
 
-Elia: Gott, der Herr\.
+Elias: Gott, der Herr\.
 
 Maleachi: mein Engel\.
 

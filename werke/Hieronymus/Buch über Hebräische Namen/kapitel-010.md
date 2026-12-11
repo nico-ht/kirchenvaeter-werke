@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 
 
-Hanna: seine Gnade\.
+Anna: seine Gnade\.
 
 Aphek: neuer Zorn oder unablässig\.
 
@@ -143,7 +143,7 @@ Gibea: Hügel\.
 
 Gilgal: Wälzen oder Offenbarung\.
 
-Goliat: offenbart oder auswandernd\.
+Goliath: offenbart oder auswandernd\.
 
 Gallim: Auswandernde oder Offenbarte\.
 

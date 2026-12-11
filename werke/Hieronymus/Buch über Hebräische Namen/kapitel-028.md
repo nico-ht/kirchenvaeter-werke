@@ -139,7 +139,7 @@ Garab: Krätze, oder langer Aufenthalt in der Fremde\.
 
 Gamuel: Vergeltung\.
 
-Jeremia: der Erhabene des Herrn\.
+Jeremias: der Erhabene des Herrn\.
 
 Jekonja: Vorbereitung des Herrn, oder so geworden\.
 
@@ -155,7 +155,7 @@ Jonathan: Gabe des Herrn, oder er gab eine Taube\.
 
 Juchal: mächtig\.
 
-Johanan: er schenkte, oder Gabe des Herrn\.
+Johannes: er schenkte, oder Gabe des Herrn\.
 
 Jaser: einer, der geholfen hat\.
 

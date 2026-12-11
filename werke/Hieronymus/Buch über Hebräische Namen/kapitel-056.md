@@ -21,7 +21,7 @@ David: begehrenswert\.
 
 Eva: Unheil oder Wehe oder jedenfalls Leben\.
 
-Efraim: fruchttragend oder Fülle\.
+Ephraim: fruchttragend oder Fülle\.
 
 Manasse: einer, der vergessen hat\.
 

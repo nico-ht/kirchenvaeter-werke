@@ -373,7 +373,7 @@ Saphira: erzählend, oder schriftkundig, oder Schreiberin; nach dem Syrischen ab
 
 Stephanus: eure Richtschnur, oder euer Ziel, auf das Spieß und Wurfgeschosse gerichtet werden\.
 
-Sichem: Schultern\.
+Sychem: Schultern\.
 
 Sinai oder Sinii bedeutet entweder der Zweite, oder Gebot und sein Maß, oder auch Versuchung\.
 

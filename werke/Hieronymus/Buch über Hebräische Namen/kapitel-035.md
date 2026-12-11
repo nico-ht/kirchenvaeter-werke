@@ -43,7 +43,7 @@ Nazareth: Reinheit\.
 
 Salim: Fäuste, oder Handflächen, oder Wasserquellen, was im Griechischen kürzer mit einem Wort für „Sprudelndes“ ausgedrückt wird\.
 
-Sichar: Einschließung, oder Zweig\. Doch hat sich im Sprachgebrauch die entstellte Lesung Sichar statt Sichem durchgesetzt, das mit „Schultern“ übersetzt wird\.
+Sichar: Einschließung, oder Zweig\. Doch hat sich im Sprachgebrauch die entstellte Lesung Sichar statt Sychem durchgesetzt, das mit „Schultern“ übersetzt wird\.
 
 Siloah: gesandt\.[^bible-3d09e728-b8b8-4955-8c5d-3fd2eabb243d]
 

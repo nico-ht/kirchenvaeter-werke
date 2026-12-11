@@ -91,7 +91,7 @@ Chamos: Versammlung oder wie für einen Berührenden oder Tastenden\.
 
 Charith: Teilung oder Erkenntnis\.
 
-Chanaan: errötend oder Händler\.
+Kanaan: errötend oder Händler\.
 
 Dachar: Durchbohrende\.
 
@@ -137,9 +137,9 @@ Ela: verflucht oder ihm selbst\.
 
 Esaion: Wille oder Ratschluss der Trauer\.
 
-Elia: Gott, der Herr\.
+Elias: Gott, der Herr\.
 
-Elisae \(Elisa\): Heil meines Gottes\.
+Elisae \(Elisäus\): Heil meines Gottes\.
 
 
 
@@ -281,7 +281,7 @@ Sarua: Aussatz\.
 
 Sesae: feines Leinen des Sacktuchs oder Freude des Sacktuchs\.
 
-Sichem: Schulter\.
+Sychem: Schulter\.
 
 Schemaja: den Herrn hörend\.
 

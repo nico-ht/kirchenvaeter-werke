@@ -23,7 +23,7 @@ Halleluja: Lobt den Herrn\.
 
 
 
-Bileam: verblendetes Volk\.
+Balaam: verblendetes Volk\.
 
 Balak: einer, der zerschmettert\.
 
@@ -75,7 +75,7 @@ Magog: vom Dach oder: Was ist ein Dach?
 
 Nikolaiten: Ausgießung oder dahinsiechende Kirche oder Dummheit der dahinsiechenden Kirche\.
 
-Naftali: eines Verweilenden\.
+Nephthali: eines Verweilenden\.
 
 
 

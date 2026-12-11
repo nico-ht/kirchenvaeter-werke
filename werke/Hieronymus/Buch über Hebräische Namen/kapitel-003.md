@@ -43,7 +43,7 @@ Amethi: mein Unwille\.
 
 Adama: Erdboden, Erde oder irdisch\.
 
-Arpachschad: der die Verwüstung heilt\.
+Arphaxad: der die Verwüstung heilt\.
 
 Aram: erhaben\.
 
@@ -159,7 +159,7 @@ Basemat: in den Namen, sich verfehlend, kommend oder hingestellt\.
 
 Bilha: alt geworden\.
 
-Bileam: ohne Volk, ohne ihre Substanz oder in ihnen\.
+Balaam: ohne Volk, ohne ihre Substanz oder in ihnen\.
 
 Benjamin: Sohn der rechten Hand\.
 
@@ -185,7 +185,7 @@ Kittäer: die Wahnsinnigen oder die Erstarrten\.
 
 Karnajim: Hörner\.
 
-Kadesch: heilig oder verändert\.
+Kades: heilig oder verändert\.
 
 Keniter: die Besitzenden\.
 
@@ -199,7 +199,7 @@ Kedar: Finsternis oder Trauer\.
 
 Kedma: östlich oder vorausgehend\.
 
-Kehat: Backenzähne oder Geduld\.
+Kaath: Backenzähne oder Geduld\.
 
 Bis hierher sind die Namen mit einfachem C zu lesen; von nun an mit hinzugefügtem Hauchlaut, also wie das griechische Chi\.
 
@@ -321,7 +321,7 @@ Ezer: Formung oder Gebilde\.
 
 Eschban: Feuer in ihnen\.
 
-Efraim: fruchttragend oder wachsend\.
+Ephraim: fruchttragend oder wachsend\.
 
 Hezron: einen Pfeil sehend\.
 
@@ -329,7 +329,7 @@ Aschbel: nichtiges oder altes Feuer\.
 
 Bisher waren die Namen mit kurzem E am Anfang zu lesen, von nun an mit langem E\.
 
-Elischa: mein Gott, sein Heil, zur Insel oder Heil meines Gottes\.
+Elisäus: mein Gott, sein Heil, zur Insel oder Heil meines Gottes\.
 
 Elam: des Zeitalters oder des Erdkreises\.
 
@@ -425,9 +425,9 @@ Gilead: Haufen des Zeugnisses oder Übersiedlung des Zeugnisses\. Darüber haben
 
 Gatam: er lachte beim Berühren\.
 
-Goschen: sich ihrem Tasten nähernd oder Nähe\.
+Gesem: sich ihrem Tasten nähernd oder Nähe\.
 
-Gerschon: Fremder dort oder ihre Vertreibung\.
+Gedson: Fremder dort oder ihre Vertreibung\.
 
 Gera: Wiederkäuen oder Aufenthalt in der Fremde\.
 
@@ -595,7 +595,7 @@ Midianiter: richtend\.
 
 Manasse: Tod oder Notwendigkeit\.
 
-Merari: bitter oder Bitterkeiten\.
+Merarei: bitter oder Bitterkeiten\.
 
 Malkiel: Gott ist mein König\.
 
@@ -627,7 +627,7 @@ Nabdeel: Gott dienend oder Bär Gottes\.
 
 Nafisch: Erfrischung oder Seele\.
 
-Naftali: er hat mich bewahrt, er hat mir Raum geschaffen, oder auch: er hat mich umschlungen\.
+Nephthali: er hat mich bewahrt, er hat mir Raum geschaffen, oder auch: er hat mich umschlungen\.
 
 Nahat: ruhend\.
 
@@ -673,7 +673,7 @@ Rebekka: viel Geduld, sie hat viel empfangen, oder Geduld\.
 
 Reuma oder Ruma: etwas sehend oder erhaben\.
 
-Rahel: Schaf, den Anfang sehend, Vision des Verbrechens oder Gott sehend\. Dass Namen so gegensätzliche Bedeutungen annehmen, ergibt sich aus den Unterschieden in Betonung und Buchstaben\.
+Rachel: Schaf, den Anfang sehend, Vision des Verbrechens oder Gott sehend\. Dass Namen so gegensätzliche Bedeutungen annehmen, ergibt sich aus den Unterschieden in Betonung und Buchstaben\.
 
 Ruben: sehender Sohn oder in der Mitte sehend\.
 
@@ -689,7 +689,7 @@ Worauf wir zu Beginn bei den Vokalen hingewiesen haben, muss man nun auch beim B
 
 Zilla: sein Schatten\.
 
-Set: Setzung, gesetzt, Becher, Gras, Same oder Auferstehung\.
+Seth: Setzung, gesetzt, Becher, Gras, Same oder Auferstehung\.
 
 Sem: Name oder benannt\.
 
@@ -717,7 +717,7 @@ Serug: Riemen oder vollkommen\.
 
 Sarai: meine Fürstin\.
 
-Sichem: Schultern oder Mühe\.
+Sychem: Schultern oder Mühe\.
 
 Soor: klein oder mittäglich\.
 
@@ -743,7 +743,7 @@ Simeon: Erhörung oder Name der Wohnstätte\.
 
 Salem: Frieden oder zurückgebend\.
 
-Sichimorum: Schultern\. Es ist derselbe Ort wie Sichem, doch wird der Name der lateinischen und griechischen Lautgestalt angepasst\.
+Sichimorum: Schultern\. Es ist derselbe Ort wie Sychem, doch wird der Name der lateinischen und griechischen Lautgestalt angepasst\.
 
 Sebeon: bei fortbestehendem Unrecht\.
 

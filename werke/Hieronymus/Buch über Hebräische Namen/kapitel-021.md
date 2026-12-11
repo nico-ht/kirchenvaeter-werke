@@ -11,6 +11,6 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). √
 
 Amittai: meine Wahrheit oder mein Getreuer\.
 
-Jona: Taube oder Trauernder\.
+Jonas: Taube oder Trauernder\.
 
 Joppe: Sch√∂nheit\.

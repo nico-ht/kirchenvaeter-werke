@@ -49,7 +49,7 @@ Bartholomäus: Sohn dessen, der die Wasser aufhängt, oder Sohn dessen, der mich
 
 Bethsaida: Haus der Feldfrüchte, oder Haus der Jäger\.
 
-Barjona: Sohn der Taube\. Der Name ist sowohl syrisch als auch hebräisch\. Denn Bar heißt auf Syrisch Sohn, und Jona heißt in beiden Sprachen Taube\.
+Barjona: Sohn der Taube\. Der Name ist sowohl syrisch als auch hebräisch\. Denn Bar heißt auf Syrisch Sohn, und Jonas heißt in beiden Sprachen Taube\.
 
 Bethphage: Haus der Mündung der Täler, oder Haus der Wange\. Der Name ist syrisch, nicht hebräisch\. Manche meinen, er bedeute Haus der Kiefer\.
 
@@ -95,7 +95,7 @@ Eliu: dieser ist mein Gott, oder: dieses Gottes, der mein Gott ist\.
 
 Eliezer: mein Gott ist Helfer\.
 
-Elia: Gott, der Herr\.
+Elias: Gott, der Herr\.
 
 Eli Eli lama azabthani[^bible-4a14bff6-bf73-4f68-9b77-818433ab89c1]: „Mein Gott, mein Gott, warum hast du mich verlassen?[^bible-4a14bff6-bf73-4f68-9b77-818433ab89c1]“
 
@@ -131,7 +131,7 @@ Joram: wo der Erhabene ist, oder der erhaben ist, besser aber: er wird erhöht w
 
 Jotam: vollendet, oder vollkommen\.
 
-Hezekiah: der Starke des Herrn, oder der Herr wird stärken\.
+Ezekias: der Starke des Herrn, oder der Herr wird stärken\.
 
 Josia: wo der Weihrauch des Herrn ist, oder in dem der Weihrauch des Herrn ist, oder Heil des Herrn; man kann auch Stärke des Herrn sagen\.
 
@@ -145,7 +145,7 @@ Josef: er hat hinzugefügt, oder hinzufügend\.
 
 Jerusalem: Schau des Friedens, oder er wird sich vollkommen fürchten\.
 
-Jeremia: der Erhabene des Herrn\.
+Jeremias: der Erhabene des Herrn\.
 
 Johannes: dem Gnade zuteilwird, oder Gnade des Herrn\.
 
@@ -163,7 +163,7 @@ Manasse: vergesslich\.
 
 Mattan: Gabe, oder geschenkt\.
 
-Die meisten meinen, Mariam bedeute: diese erleuchten mich, oder die Erleuchtende, oder Myrrhe des Meeres\. Das scheint mir jedoch keineswegs richtig\. Besser ist es, den Namen als Stern des Meeres oder bitteres Meer zu deuten\. Man muss auch wissen, dass Maria auf Syrisch Herrin heißt\.
+Die meisten meinen, Maria bedeute: diese erleuchten mich, oder die Erleuchtende, oder Myrrhe des Meeres\. Das scheint mir jedoch keineswegs richtig\. Besser ist es, den Namen als Stern des Meeres oder bitteres Meer zu deuten\. Man muss auch wissen, dass Maria auf Syrisch Herrin heißt\.
 
 Matthäus: einst geschenkt\.
 
@@ -179,7 +179,7 @@ Nazareth: Blüte, oder sein Strauch, oder Reinheit, oder abgesondert, oder behü
 
 Nazoräer: rein\.
 
-Naftali: abgesondert, oder getrennt, oder er hat mich umgewandt, oder er hat mich umschlungen\.
+Nephthali: abgesondert, oder getrennt, oder er hat mich umgewandt, oder er hat mich umschlungen\.
 
 
 
@@ -191,9 +191,9 @@ Hosanna: rette, auf Griechisch: rette doch\. Beide Namen sind mit langem O zu le
 
 Raama: die Hohe, oder die Erhöhte\.
 
-Rahel: Schaf, oder Gott schauend\.
+Rachel: Schaf, oder Gott schauend\.
 
-Raab: die Weite, oder die Erweiterte\.
+Rahab: die Weite, oder die Erweiterte\.
 
 Rachab: aufsteigend, oder aufgescheucht, oder sehend\.
 
@@ -237,7 +237,7 @@ Sebulon: Wohnstätte\. Man kann auch Substanz der Wohnstätte sagen\.
 
 Zebedäus: beschenkt, oder dieser fließt\.
 
-Sacharja: Erinnerung an den Herrn, oder einer, der an den Herrn denkt\.
+Zacharias: Erinnerung an den Herrn, oder einer, der an den Herrn denkt\.
 
 Zachäus: gerechtfertigt, oder gerecht, oder einer, der gerechtfertigt werden soll\. Das ist syrisch, nicht hebräisch\.
 

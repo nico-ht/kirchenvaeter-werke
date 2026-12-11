@@ -129,7 +129,7 @@ Baschan: Heuschrecke oder Fett\. Denn was gewöhnlich mit Schmach oder Verwirrun
 
 Balak: leckend, zerschmetternd oder einhüllend\.
 
-Bileam: verblendetes Volk, sie hinabstürzend oder ohne Volk\.
+Balaam: verblendetes Volk, sie hinabstürzend oder ohne Volk\.
 
 Beor: in der Haut\.
 
@@ -175,7 +175,7 @@ Kades\-Barnea: verwandelt und auserwählt oder wandelbar\.
 
 Kirjatajim: ihr Dorf oder ihre Stadt\.
 
-Korach: Kahlheit\.
+Kore: Kahlheit\.
 
 Kemuel: Auferstehung Gottes oder Gott wird stehen\.
 
@@ -477,7 +477,7 @@ Soni: Scharlach oder meine Pupille\. Sela: Bitte oder bittend\.
 
 Semron: der Name hat gesehen, oder: sein Wächter\.
 
-Sichem: Schulter\.
+Sychem: Schulter\.
 
 Semidae: mein Name ist Erkenntnis\.
 

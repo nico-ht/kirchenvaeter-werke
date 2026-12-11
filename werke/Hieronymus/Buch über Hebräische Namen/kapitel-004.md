@@ -45,9 +45,9 @@ Bezalel: im Schatten Gottes\.
 
 Baal\-Zefon: einen Wachtturm besitzend\.
 
-Kehat: Geduld, Backenzähne, behauend oder zusammenfügend\.
+Kaath: Geduld, Backenzähne, behauend oder zusammenfügend\.
 
-Kadesch: heilig\.
+Kades: heilig\.
 
 Chanani: Händler, hier ein armer Mann, vorbereitet oder Demut\.
 
@@ -143,7 +143,7 @@ Gomor: ein Maß von drei attischen Choinikes\.
 
 Israel bedeutet: Gott sehen, oder ein Mann oder ein Geist, der Gott sieht\. Auch darüber haben wir in den Büchern über hebräische Streitfragen ausführlicher gesprochen\.
 
-Jitro: für diesen überflüssig\.
+Jothor: für diesen überflüssig\.
 
 Jebusi: beschuht oder meine Krippe\.
 
@@ -173,7 +173,7 @@ Mose: berührend, tastend, aus dem Wasser genommen oder Aufnahme\.
 
 Midian: aus dem Gericht\.
 
-Merari: Bitteres oder Bitterkeiten\.
+Merarei: Bitteres oder Bitterkeiten\.
 
 Machli: aus Schwäche, mein Reigen oder von Anfang an\.
 
@@ -185,7 +185,7 @@ Migdol: wer ist groß? Oder: Turm\.
 
 Moab: vom Vater\.
 
-Mirjam: die mich erleuchtet, die sie erleuchtet, Myrrhe des Meeres oder Stern des Meeres\.
+Maria: die mich erleuchtet, die sie erleuchtet, Myrrhe des Meeres oder Stern des Meeres\.
 
 Mara: Bitterkeit\.
 
@@ -195,7 +195,7 @@ Man: was?
 
 
 
-Naftali: Weite\.
+Nephthali: Weite\.
 
 Nefeg: Glut, Kohle oder Verführung\.
 

@@ -57,7 +57,7 @@ Kirjatajim: ihre Stadt\.
 
 Kedar: traurig, oder Finsternis\.
 
-Kadesch: verändert\.
+Kades: verändert\.
 
 Cur: Frost\.
 
@@ -93,7 +93,7 @@ Diospolis \(Alexandria\): einer, der ablehnt; treffender aber nach dem Griechisc
 
 Esemel: Elektrum\.
 
-Elisa: zur Insel hin, oder Gott ist Retter\.
+Elisäus: zur Insel hin, oder Gott ist Retter\.
 
 Elbon: voller Kraft, oder Kraft Gottes\.
 

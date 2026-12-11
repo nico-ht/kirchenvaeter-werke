@@ -11,11 +11,11 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Adam: Mensch\.
 
-Bileam: nichtiges Volk\.
+Balaam: nichtiges Volk\.
 
 Kain: Besitz\.
 
-Korach: Kahlheit oder Eis\.
+Kore: Kahlheit oder Eis\.
 
 Diabolo: dem Dahinfließenden oder dem im Sklavengefängnis Eingeschlossenen\.
 

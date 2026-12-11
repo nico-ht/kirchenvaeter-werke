@@ -75,7 +75,7 @@ Gomorra: Furcht des Volkes oder Blindheit\.
 
 Gaius: beweglich oder aus dem Tal\.
 
-Juda: bekennend oder verherrlichend\.
+Judas: bekennend oder verherrlichend\.
 
 Jesus: Retter\.
 

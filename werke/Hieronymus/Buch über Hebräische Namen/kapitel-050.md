@@ -53,7 +53,7 @@ Josef: einer, der hinzufügt, oder Zuwachs\.
 
 Jericho: Mond oder sein Duft\.
 
-Jiftach: Er hat geöffnet oder dessen, der öffnet\.
+Jephtha: Er hat geöffnet oder dessen, der öffnet\.
 
 Levi: hinzugefügt\.
 
@@ -69,7 +69,7 @@ Noah: Ruhe oder ruhend\.
 
 
 
-Raab bedeutet Hunger, wenn es mit Ajin als mittlerem Buchstaben geschrieben wird; mit He bedeutet es Ansturm, mit Chet Weite\.
+Rahab bedeutet Hunger, wenn es mit Ajin als mittlerem Buchstaben geschrieben wird; mit He bedeutet es Ansturm, mit Chet Weite\.
 
 
 

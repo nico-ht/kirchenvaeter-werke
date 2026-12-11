@@ -39,7 +39,7 @@ Beroth: Brunnen\.
 
 Barne: Sohn des Wandels\.
 
-Bileam: verblendetes Volk oder Verschlingen\.
+Balaam: verblendetes Volk oder Verschlingen\.
 
 Cademoth: vom Anfang des Todes oder Anfang des Todes\.
 
@@ -143,7 +143,7 @@ Seboim: Rehe, Damhirsch oder sein Standort ist das Meer\.
 
 Sames: demütiges Gebot\.
 
-Sina: Versuchung oder Dornbusch, allerdings nur, wenn der Name mit dem Buchstaben Samech geschrieben wird\.
+Sinai: Versuchung oder Dornbusch, allerdings nur, wenn der Name mit dem Buchstaben Samech geschrieben wird\.
 
 
 

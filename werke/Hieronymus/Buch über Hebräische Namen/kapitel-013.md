@@ -147,7 +147,7 @@ Eloth: Zeichen des Widders oder Widderstoß\.
 
 Elam \(Ela\): Volk Gottes oder vor den Türen\.
 
-Elia: Gottes, des Herrn\.
+Elias: Gottes, des Herrn\.
 
 Eljakim: Auferstehung Gottes\.
 
@@ -185,7 +185,7 @@ Joadina \(Joadan\): Verwöhnte des Herrn oder die Verwöhnte oder die Zarte\.
 
 Jactel \(Jectehel\): Versammlung Gottes oder Hilfe Gottes\.
 
-Jona: Taube oder wo ist der Beschenkte? Oder: leidend\.
+Jonas: Taube oder wo ist der Beschenkte? Oder: leidend\.
 
 Jachalia: Stärke des Herrn\.
 

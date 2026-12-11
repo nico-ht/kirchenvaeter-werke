@@ -75,7 +75,7 @@ Berith: Bund\.
 
 Baalthamar: eine Palme besitzend\.
 
-Booz: in Stärke oder in dem Kraft ist\.
+Boas: in Stärke oder in dem Kraft ist\.
 
 Cenez: verächtlicher Besitz\.
 

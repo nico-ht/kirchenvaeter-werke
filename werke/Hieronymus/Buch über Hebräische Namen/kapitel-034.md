@@ -29,7 +29,7 @@ Agge \(Nagge\): Fest\.
 
 Addai \(Addi\): stark\. Der Name ist eine gezwungene Bildung aus dem Wort Schaddai\.
 
-Arpachschad: Verwüstung heilend\.
+Arphaxad: Verwüstung heilend\.
 
 Adam: Mensch, oder irdisch, oder Einheimischer\.
 
@@ -69,7 +69,7 @@ Er: wachend, oder Wache\.
 
 Enam: ihr Auge\.
 
-Elisa: Heil meines Gottes\.
+Elisäus: Heil meines Gottes\.
 
 
 
@@ -93,7 +93,7 @@ Ituräa: gebirgig\. Das ist syrisch\.
 
 Jordan: ihr Abstieg, oder ihre Ergreifung, oder das Gericht sehend\.
 
-Joni \(Jona\): meine Taube\.
+Joni \(Jonas\): meine Taube\.
 
 Jannai \(Janne\): vorbereitet\.
 
@@ -101,7 +101,7 @@ Jojarim: der Herr erhöht, oder er erhöht\.
 
 Jered: herabsteigend, oder beherrschend, wie es auf Griechisch heißt\.
 
-Jona: Taube\.
+Jonas: Taube\.
 
 Johanna: der Herr ist seine Gnade, oder der Herr ist barmherzig\.
 
@@ -185,7 +185,7 @@ Salem: er hat gesandt\.
 
 Sem: Name\.
 
-Set: gesetzt, oder setzend, oder er hat gesetzt, oder Becher, oder Spross, oder Auferstehung\.
+Seth: gesetzt, oder setzend, oder er hat gesetzt, oder Becher, oder Spross, oder Auferstehung\.
 
 Sarepta: verbrannt, oder Brotnot\. Der Name ist aus dem Hebräischen und dem Syrischen zusammengesetzt\.
 
