@@ -1,4 +1,4 @@
-# Brief 67 \- falsche Bischöfe – Kapitel 1
+# Brief 67 \- falsche Bischöfe – Kapitel 1: Gottes Gebot fordert reine Priester: Basilides und Martial dürfen ihr Amt nicht ausüben
 
 Autor: Cyprian von Karthago
 
@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/brief-67-falsche-bischoefe#kapitel-b2545439-4d7b-4c64-8eb3-08dd07e8078e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Cyprian, Caecilius, Primus, Polycarp, Nicomedes, Lucilianus, Successus, Sedatus, Fortunatus, Januarius, Secundinus, Pomponius, Honoratus, Victor, Aurelius, Sattius, Petrus, ein weiterer Januarius, Saturninus, ein weiterer Aurelius, Venantius, Quietus, Rogatianus, Tenax, Felix, Faustinus, Quintus, ein weiterer Saturninus, Lucius, Vincentius, Libosus, Geminius, Marcellus, Iambus, Adelphius, Victoricus und Paulus, an Felix, den Presbyter, und an die Gemeinden, die in Legio und Asturica wohnen, ebenso an Laelius, den Diakon, und die Gemeinde, die in Emerita wohnt, Brüder im Herrn, Grüße\.
+Cyprian, Caecilius, Primus, Polykarp, Nicomedes, Lucilianus, Successus, Sedatus, Fortunatus, Januarius, Secundinus, Pomponius, Honoratus, Victor, Aurelius, Sattius, Petrus, ein weiterer Januarius, Saturninus, ein weiterer Aurelius, Venantius, Quietus, Rogatianus, Tenax, Felix, Faustinus, Quintus, ein weiterer Saturninus, Lucius, Vincentius, Libosus, Geminius, Marcellus, Iambus, Adelphius, Victoricus und Paulus, an Felix, den Presbyter, und an die Gemeinden, die in Legio und Asturica wohnen, ebenso an Laelius, den Diakon, und die Gemeinde, die in Emerita wohnt, Brüder im Herrn, Grüße\.
 
 Als wir zusammenkamen, geliebte Brüder, lasen wir eure Briefe, die ihr uns gemäß der Integrität eures Glaubens und eurer Gottesfurcht durch Felix und Sabinus, unsere Mitbischöfe, geschrieben habt\. Darin teiltet ihr uns mit, dass Basilides und Martial, die mit den Zeugnissen der Götzenverehrung befleckt und mit dem Bewusstsein böser Taten gebunden sind, das Episkopat nicht halten und das Priestertum Gottes nicht verwalten dürfen; und ihr wünscht, dass euch erneut eine Antwort auf diese Dinge geschrieben wird, und eure Sorge, die nicht weniger gerecht als notwendig ist, sollte entweder durch den Trost oder durch die Hilfe unseres Urteils gelindert werden\.
 
