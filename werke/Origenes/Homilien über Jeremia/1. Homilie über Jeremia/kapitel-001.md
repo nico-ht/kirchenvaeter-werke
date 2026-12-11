@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 
 
-Wann begann Jeremia zu prophezeien, zur Zeit welcher Könige prophezeite er, und was wurde ihm damals vom Herrn gesagt?
+Wann begann Jeremias zu prophezeien, zur Zeit welcher Könige prophezeite er, und was wurde ihm damals vom Herrn gesagt?
 
 Gott ist bereit, Gutes zu tun, zögert aber, diejenigen zu bestrafen, die Strafe verdienen\. Zwar kann er die, die er verurteilt hat, bestrafen, ohne etwas zu sagen und ohne sie vorher zu warnen, doch das tut er nie\. Denn wenn er ein Urteil fällt, spricht er es aus, und mit seinen Worten will er den, dem die Verurteilung droht, dazu bewegen, ihr zu entgehen\. Viele Beispiele solcher Urteile lassen sich aus der Schrift anführen\. Für jetzt wird es aber genügen, einige wenige zu nennen, um die Vision des eben gelesenen Abschnitts zu erschließen\.
 
