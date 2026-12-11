@@ -15,7 +15,7 @@ Es sind, wie ich meine, zwei Steintafeln, weil es zwei Testamente gibt oder weil
 
 Der Schuldschein steht für die schriftliche Vereinbarung, die der sündige Mensch durch die Hand des Unrechts mit dem Teufel schließt\. Beim Apostel heißt es: „Der Schuldschein der Sünde, der gegen uns gerichtet war\.[^bible-ad2c08b4-bff7-4409-a806-d84edf07318a]“
 
-Der Bund ist das Bündnis, das Gottes Gnade mit dem Menschen eingeht\. Im Psalm heißt es: „Ich sah Menschen, die sich nicht an den Bund hielten\.[^bible-c6d51eec-f890-45a6-a125-b9c29df503b0]“ Das Testament ist die Bekräftigung des göttlichen Willens\. Beim Propheten heißt es: „Und ich werde mein Testament für das Haus Juda bekräftigen\.[^bible-d3c194fe-897a-4c00-a6b8-54e374b81cf8]“ Der eiserne Griffel[^bible-5c15c97e-c7ec-4c70-8407-3f80033a42f8] steht für einen machtvollen Ausspruch des göttlichen Wortes\.
+Der Bund ist das Bündnis, das Gottes Gnade mit dem Menschen eingeht\. Im Psalm heißt es: „Ich sah Menschen, die sich nicht an den Bund hielten\.[^bible-c6d51eec-f890-45a6-a125-b9c29df503b0]“ Das Testament ist die Bekräftigung des göttlichen Willens\. Beim Propheten heißt es: „Und ich werde mein Testament für das Haus Judas bekräftigen\.[^bible-d3c194fe-897a-4c00-a6b8-54e374b81cf8]“ Der eiserne Griffel[^bible-5c15c97e-c7ec-4c70-8407-3f80033a42f8] steht für einen machtvollen Ausspruch des göttlichen Wortes\.
 
 Die Vorhaut steht für die heidnische Lebensweise\. Beim Apostel heißt es: „Ist jemand als Unbeschnittener berufen worden, soll er sich nicht beschneiden lassen[^bible-a3ddea08-62d8-4609-a7b4-8c8e8f390d13]“, das heißt: Auch wer aus den Völkern zum Glauben an Christus kommt, soll sich nicht am Körper beschneiden lassen\.
 
