@@ -7,7 +7,7 @@ Autor: Theodoret von Kyrrhos
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/fragen-zu-exodus#kapitel-ca9ee6cc-e6a4-4d5e-9607-08df374b6e6f).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Woran erkannte die Tochter des Pharao, dass das Kind ein Hebräer war[^bible-198dbb22-5e59-4e82-b5bf-6f5e7cf7637f]? Das zeigte die Beschneidung\. Daraus wird deutlich, dass sich die Ägypter damals nicht beschneiden ließen\. Erst später nahmen sie sich die Hebräer zum Vorbild und übernahmen das Gesetz der Beschneidung\. Deshalb sagte auch der Gott des Alls durch Jeremia: „Ich werde alle heimsuchen, die an ihrer Vorhaut beschnitten sind, Ägypten und die Söhne Edoms[^bible-d7283837-076f-49a2-971b-54391c6bd8c7]“, und so weiter\.
+Woran erkannte die Tochter des Pharao, dass das Kind ein Hebräer war[^bible-198dbb22-5e59-4e82-b5bf-6f5e7cf7637f]? Das zeigte die Beschneidung\. Daraus wird deutlich, dass sich die Ägypter damals nicht beschneiden ließen\. Erst später nahmen sie sich die Hebräer zum Vorbild und übernahmen das Gesetz der Beschneidung\. Deshalb sagte auch der Gott des Alls durch Jeremias: „Ich werde alle heimsuchen, die an ihrer Vorhaut beschnitten sind, Ägypten und die Söhne Edoms[^bible-d7283837-076f-49a2-971b-54391c6bd8c7]“, und so weiter\.
 
 ## Bibelverweise
 
