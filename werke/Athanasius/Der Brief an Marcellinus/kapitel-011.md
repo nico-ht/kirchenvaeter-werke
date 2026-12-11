@@ -1,4 +1,4 @@
-# Der Brief an Marcellinus – Kapitel 11
+# Der Brief an Marcellinus – Kapitel 11: Wer Psalmen singt, spricht sie als eigene Worte – ausgenommen die Weissagungen über den Erlöser
 
 Autor: Athanasius
 
@@ -11,7 +11,7 @@ Auch dies ist eine erstaunliche Sache in den Psalmen\. In den anderen Büchern b
 
 Im Gegensatz dazu jedoch nimmt derjenige, der dieses Buch – den Psalter – aufnimmt, die Prophezeiungen über den Erlöser mit Bewunderung und Anbetung auf, wie es in den anderen Schriften üblich ist, während er die anderen Psalme als seine eigenen Worte erkennt\. Derjenige, der hört, wird tief berührt, als spräche er selbst, und wird von den Worten der Lieder ergriffen, als wären es seine eigenen Lieder\. Und um die Klarheit des Ausdrucks zu gewährleisten, zögere nicht, wie der selige Apostel sagt, die Dinge, die sie sagen, zu wiederholen\.
 
-Die meisten Worte gehören den Patriarchen und wurden als ihre eigenen gesprochen\. Mose sprach, und Gott antwortete, und sowohl Elia als auch Elisa, die auf dem Berg Karmel standen, riefen den Herrn an und sagten: „So wahr der Herr lebt, vor dem ich heute stehe\.“[^bible-d785e33e-03fa-46f5-a96c-cff86c1359e1] Die Hauptworte der heiligen Propheten sind die, die den Erlöser betreffen\. Danach beziehen sich viele auf sowohl die Heiden als auch Israel\.
+Die meisten Worte gehören den Patriarchen und wurden als ihre eigenen gesprochen\. Mose sprach, und Gott antwortete, und sowohl Elias als auch Elisäus, die auf dem Berg Karmel standen, riefen den Herrn an und sagten: „So wahr der Herr lebt, vor dem ich heute stehe\.“[^bible-d785e33e-03fa-46f5-a96c-cff86c1359e1] Die Hauptworte der heiligen Propheten sind die, die den Erlöser betreffen\. Danach beziehen sich viele auf sowohl die Heiden als auch Israel\.
 
 Dennoch würde niemand jemals die Worte der Patriarchen als seine eigenen aussprechen, noch würde sich jemand wagen, die eigenen Worte Moses zu imitieren; die Worte Abrahams über seinen Sklaven und Ismael sowie die Dinge, die den großen Isaak betreffen, würde niemand, selbst wenn ihn das gleiche Bedürfnis überkommen sollte, mutig als seine eigenen aussprechen\. Und wenn jemand mit den Leidenden mitfühlen und zu einem bestimmten Zeitpunkt den Wunsch nach etwas Besserem hegen sollte, würde er niemals wie Mose sprechen: „Offenbare Dich mir\!“ und erneut: „Wenn Du ihre Sünde vergibst, vergib sie; und wenn Du nicht vergibst, tilge mich aus Deinem Buch, das Du geschrieben hast\.“
 
