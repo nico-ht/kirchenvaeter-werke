@@ -7,7 +7,7 @@ Autor: Augustinus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/fragen-zu-den-evangelien-buch-1-fragen-zu-matthaeus#kapitel-3d640ac2-0ca3-4fd3-3907-08df38321db2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Der Herr sagte: „Elija wird gewiss kommen und alles wiederherstellen\.[^bible-c5e92058-8397-4b28-9b56-d638b24bac9c]“ Das bedeutet entweder, dass er diejenigen wieder aufrichtet, die durch die Verfolgung des Antichristen erschüttert worden sind, oder dass er selbst durch seinen Tod begleicht, was er schuldet\.
+Der Herr sagte: „Elias wird gewiss kommen und alles wiederherstellen\.[^bible-c5e92058-8397-4b28-9b56-d638b24bac9c]“ Das bedeutet entweder, dass er diejenigen wieder aufrichtet, die durch die Verfolgung des Antichristen erschüttert worden sind, oder dass er selbst durch seinen Tod begleicht, was er schuldet\.
 
 ## Bibelverweise
 
