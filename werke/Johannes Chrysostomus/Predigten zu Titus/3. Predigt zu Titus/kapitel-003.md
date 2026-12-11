@@ -1,4 +1,4 @@
-# 3\. Predigt zu Titus – Kapitel 3
+# 3\. Predigt zu Titus – Kapitel 3: Gott lässt sich auf menschliche Vorstellungen ein und stellt unseren Nutzen über seine eigene Würde
 
 Autor: Johannes Chrysostomus
 
@@ -13,7 +13,7 @@ So handelt auch Gott, wie im Fall der Weisen, nicht durch einen Engel, einen Pro
 
 Wie es die Propheten vorschlugen\. Sprechen diese Propheten also die Wahrheit? Nein; aber er widerlegt und verwirrt sie aus ihren eigenen Mündern\. Wiederum, im Fall der Hexe, weil Saul an sie glaubte, ließ er ihn durch sie hören, was ihm widerfahren sollte\. Warum also stoppte Paulus den Mund des Geistes, der sagte: „Diese Männer sind die Diener des höchsten Gottes, die uns den Weg des Heils zeigen\.“
 
-Und warum hinderte Christus die Dämonen daran, von Ihm zu sprechen? In diesem Fall gab es einen Grund, da die Wunder geschahen\. Denn hier war es nicht ein Stern, der Ihn verkündete, sondern Er selbst; und die Dämonen wurden nicht verehrt; denn es war kein Bild, das sprach, sodass es verboten werden sollte\. Er ließ auch Bileam segnen und hielt ihn nicht zurück\. So beugt Er sich überall herab\.
+Und warum hinderte Christus die Dämonen daran, von Ihm zu sprechen? In diesem Fall gab es einen Grund, da die Wunder geschahen\. Denn hier war es nicht ein Stern, der Ihn verkündete, sondern Er selbst; und die Dämonen wurden nicht verehrt; denn es war kein Bild, das sprach, sodass es verboten werden sollte\. Er ließ auch Balaam segnen und hielt ihn nicht zurück\. So beugt Er sich überall herab\.
 
 Und welches Wunder? Denn Er ließ irrige und unwürdige Meinungen über sich selbst gelten, wie die, dass Er einst ein Körper und sichtbar war\. Dem widerspricht Er, indem Er sagt: „Gott ist ein Geist\.“[^bible-f9b7b928-2b71-4a97-8dbf-2607157a652f]
 
