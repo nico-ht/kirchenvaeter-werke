@@ -43,9 +43,9 @@ Der Herr wird für immer über uns herrschen[^bible-31b75d70-b7bb-4789-9f45-eca3
 
 Die Streitwagen und Reiter des Pharaos zogen ins Meer[^bible-5ba883e4-2959-44ad-b0df-ab1ba9e6687d], um uns einzuholen, und die Wasser strömten über sie zurück und bedeckten sie\.[^bible-5ba883e4-2959-44ad-b0df-ab1ba9e6687d]“
 
-‚Mirjam, die Prophetin, nahm …[^bible-dbfc7c83-0730-4d83-a941-11b3f696a8b7]‘ Auf welche Weise hat sie geweissagt? Oder ehrte die Schrift sie mit dem Titel einer Prophetin, wie Jesajas Frau[^bible-7992d4eb-24f4-4162-bfdb-235d25f1bf21], weil sie zwar keine Prophetin, aber eine gerechte Frau war?
+‚Maria, die Prophetin, nahm …[^bible-dbfc7c83-0730-4d83-a941-11b3f696a8b7]‘ Auf welche Weise hat sie geweissagt? Oder ehrte die Schrift sie mit dem Titel einer Prophetin, wie Jesajas Frau[^bible-7992d4eb-24f4-4162-bfdb-235d25f1bf21], weil sie zwar keine Prophetin, aber eine gerechte Frau war?
 
-So teilte sich das Volk an jenem Tag in zwei Gruppen, um dem ein wunderbares Loblied zu singen, der das Meer geteilt und noch am selben Tag ihre Verfolger darin versenkt hatte[^bible-4496ef61-95a5-436f-8995-8ee6db80c8e0]\. Mose führte die Männer beim Gesang an und Mirjam die Frauen[^bible-81807c6e-ce34-4b64-9dcc-4c851ca09096]: ‚Preist den herrlichen Herrn, der herrlich gehandelt hat[^bible-1715e17a-de38-470e-aff0-2cacaf729a00]: Mühelos vernichtete er sie, indem er all diese Plagen über sie brachte, während er selbst ruhte\.‘
+So teilte sich das Volk an jenem Tag in zwei Gruppen, um dem ein wunderbares Loblied zu singen, der das Meer geteilt und noch am selben Tag ihre Verfolger darin versenkt hatte[^bible-4496ef61-95a5-436f-8995-8ee6db80c8e0]\. Mose führte die Männer beim Gesang an und Maria die Frauen[^bible-81807c6e-ce34-4b64-9dcc-4c851ca09096]: ‚Preist den herrlichen Herrn, der herrlich gehandelt hat[^bible-1715e17a-de38-470e-aff0-2cacaf729a00]: Mühelos vernichtete er sie, indem er all diese Plagen über sie brachte, während er selbst ruhte\.‘
 
 ## Bibelverweise
 

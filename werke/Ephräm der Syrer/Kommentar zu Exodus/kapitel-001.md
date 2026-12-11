@@ -13,7 +13,7 @@ Ein neuer König tritt auf, der die Säuglinge töten lässt[^bible-aa01da93-158
 
 Als er erwachsen ist, geht er zu seinen Brüdern hinaus[^bible-66f55054-9b88-40ae-87d9-74938f82511d], um zu sehen, ob ihre Erlösung durch ihn geschehen wird[^bible-ad60a62c-d9da-48c4-8f78-efec0c80fce1]\. Er tötet einen Ägypter und weist einen Hebräer zurecht, der ihn anzeigt\. Darum flieht er nach Midian[^bible-24e987cb-32ea-4136-83af-35293229fd1b]\.
 
-Er setzt sich an einen Brunnen und rettet einige Mädchen vor Misshandlungen\. Er kommt in Jitros Haus und wird sein Schwiegersohn, indem er dessen Tochter Zippora heiratet[^bible-f9b05434-0344-4910-b453-8fb27bfacc5f]\.
+Er setzt sich an einen Brunnen und rettet einige Mädchen vor Misshandlungen\. Er kommt in Jothors Haus und wird sein Schwiegersohn, indem er dessen Tochter Zippora heiratet[^bible-f9b05434-0344-4910-b453-8fb27bfacc5f]\.
 
 Der Pharao stirbt, und die Israeliten stöhnen unter ihrer harten Knechtschaft\. Sie beten und werden erhört[^bible-ff748e22-237a-4f8a-a64a-623dce70743d]\.
 
@@ -35,13 +35,13 @@ Sie verlassen Ägypten in Eile, bewaffnet und mit dem Gold, dem Silber und den K
 
 Das Meer teilt sich, und die Hebräer ziehen hindurch, während die Ägypter ertrinken[^bible-3fd4606e-f81f-4895-8f92-6d15113dd71a]\.
 
-Mirjam singt am Meer ein Loblied[^bible-28fdb1ca-6e5e-4f02-9f78-bd2e213700b0]\. Sie wandern drei Tage lang ohne Wasser[^bible-a3356459-9f7c-427b-9790-b612482ad778]\.
+Maria singt am Meer ein Loblied[^bible-28fdb1ca-6e5e-4f02-9f78-bd2e213700b0]\. Sie wandern drei Tage lang ohne Wasser[^bible-a3356459-9f7c-427b-9790-b612482ad778]\.
 
 Gott macht in Mauret bitteres Wasser durch einen Baum süß[^bible-6f891516-d80e-4276-919d-5313f9cb7778]\. Er lässt Manna herabkommen und Wachteln aufsteigen[^bible-693e1389-37c4-44e3-bfec-e50f46f1ab69]\. Am Horeb lässt er für sie Wasser aus einem Felsen fließen[^bible-a2de434e-9ccd-46a5-8355-e9f08f8820c4]\.
 
 Amalek kommt, um gegen sie zu kämpfen[^bible-3748b350-a51f-47f4-9436-2cf2ea3e10bb]\.
 
-Jitro, der Schwiegervater von Mose, besucht ihn[^bible-7505fbb5-00df-4019-bf56-81c6784a4e04]\.
+Jothor, der Schwiegervater von Mose, besucht ihn[^bible-7505fbb5-00df-4019-bf56-81c6784a4e04]\.
 
 Auf dem Berg Sinai wird ihnen das Gesetz gegeben[^bible-d2dca720-5385-4618-b571-6fe3f6c0954a]\. Gott steigt auf den Berg Sinai herab[^bible-977883ac-07cc-4c5a-8c13-2bbc194b1877]\. Dort gibt er ihnen Gesetze und Rechtsbestimmungen[^bible-8c4bdf38-b7ed-423f-a5af-e8eb1e52f249]\. Mose steigt auf den Berg, um die Tafeln herunterzuholen[^bible-4166d88c-9477-433b-8e2b-6dec8c84f665]\.
 
