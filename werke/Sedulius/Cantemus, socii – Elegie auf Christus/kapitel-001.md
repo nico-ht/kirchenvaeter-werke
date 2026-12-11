@@ -99,7 +99,7 @@ Du besiegst die Völker, indem du Gott mit dem Versprechen einer Gabe ehrst[^bib
 
 die Liebe zu deiner Tochter bezwingst du, indem du Gott ehrst[^bible-58d43d02-a600-4035-9e75-0d906ae0130d]\.
 
-Du bist der ganze Stolz der Deinen, du, der du Goliat erschlägst[^bible-8f75be0e-046b-4c8a-956a-a91231e73570];
+Du bist der ganze Stolz der Deinen, du, der du Goliath erschlägst[^bible-8f75be0e-046b-4c8a-956a-a91231e73570];
 
 du, der du die Welt besiegst[^bible-cc76ab91-da46-43f5-86c1-e1e4201f57ff], bist der ganze Stolz der Deinen\.
 
