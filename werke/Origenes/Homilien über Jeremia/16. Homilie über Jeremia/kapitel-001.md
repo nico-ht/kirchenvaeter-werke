@@ -7,7 +7,7 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-16-homilie-ueber-jeremia#kapitel-95895fba-4590-44d0-7774-08df44cc0222).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Jeremia 16,16–17,1
+Jeremias 16,16–17,1
 
 Zu „‚Seht, ich sende viele Fischer aus‘, spricht der Herr“ bis „Die Sünde Judas ist mit einem eisernen Griffel geschrieben, mit diamantener Spitze; sie ist auf die Tafel ihres Herzens eingegraben\.“
 
