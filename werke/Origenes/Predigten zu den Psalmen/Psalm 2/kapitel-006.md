@@ -1,4 +1,4 @@
-# Psalm 2 – Kapitel 6
+# Psalm 2 – Kapitel 6: Christus zerschmettert das Sündhafte in der Seele und führt sie so zur Umkehr
 
 Autor: Origenes
 
@@ -17,7 +17,7 @@ Es ist auch aus dem Vorangegangenen klar: „Wegen der Zerknirschung deines Geis
 
 Denn es steht im siebenundsiebzigsten Psalm: „Als Er sie schlug, suchten sie Ihn, und sie kehrten um und kamen früh zu Gott\. Und sie erinnerten sich, dass Gott ihr Helfer war, und der Höchste Gott ihr Erlöser\.“[^bible-5f1aad0e-5da7-4332-9c2f-d8c6203db685]
 
-Daher ist es nicht absurd, so erschlagen und zerbrochen zu werden wie ein Gefäß des Töpfers\. Denn die Sünder, insofern sie Sünder sind, werden, wie der Prophet Jeremia sagt, wie irdene Gefäße gerechnet, die Werke der Hände eines Töpfers\.
+Daher ist es nicht absurd, so erschlagen und zerbrochen zu werden wie ein Gefäß des Töpfers\. Denn die Sünder, insofern sie Sünder sind, werden, wie der Prophet Jeremias sagt, wie irdene Gefäße gerechnet, die Werke der Hände eines Töpfers\.
 
 Wenn Er gemäß der Verheißung Gottes regiert, dann ist Christus König\. Ein König ist jedoch derjenige, der mit einer eisernen Rute regiert und zugleich der gute Hirte ist\.
 

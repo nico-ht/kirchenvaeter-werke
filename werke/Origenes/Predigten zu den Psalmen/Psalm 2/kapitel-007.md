@@ -1,4 +1,4 @@
-# Psalm 2 – Kapitel 7
+# Psalm 2 – Kapitel 7: Auch die Heiligen sind als Könige und Richter der Erde zur Selbstbeherrschung und Unterweisung gerufen
 
 Autor: Origenes
 
@@ -15,13 +15,13 @@ Das Wort „lasst euch unterweisen“ kann nun entweder bedeuten: „unterwerft 
 
 Auf diese Frage – über die viele zögern – müssen wir antworten: Vielleicht gibt es einige, die, weil sie wie Kinder sind, widerwillig zu dieser Disziplin gezogen werden\. Und diese sind es, von denen der Prophet sagt: „Wenn seine Kinder mein Gesetz verlassen und nicht in meinen Urteilen wandeln; wenn sie meine Gerechtigkeiten entweihen und meine Gebote nicht halten: Ich werde ihre Ungerechtigkeiten mit einem Stock besuchen und ihre Sünden mit Schlägen\. Aber meine Barmherzigkeit werde ich ihm nicht entziehen“[^bible-04cb127e-6b5d-4b17-b29c-2f120967326b]\.
 
-Vielleicht gibt es auch andere, die, nachdem sie sich ihrer eigenen Fehltritte bewusst geworden sind, sich dem Heiler übergeben – weil sie Heilung benötigen – und sich den bittersten Mitteln aussetzen, durch die sie besser werden können\. Ich denke, dass aus dieser Gruppe diejenigen stammen, von denen es in Jesaja heißt: „Sie werden andere gerecht richten durch ihre eigenen gerechten Taten – diejenigen, die sich selbst nicht gehorchen würden, selbst wenn sie durch Feuer verbrannt würden“\. Ebenso spricht Jeremia von denen, die beten und sagen: „Korrigiere uns, o Herr, aber doch im Gericht, und nicht in Deinem Zorn, damit Du uns nicht zu Nichts machst“[^bible-eaa77720-93e6-4aec-b2fb-fce28e98f084]\.
+Vielleicht gibt es auch andere, die, nachdem sie sich ihrer eigenen Fehltritte bewusst geworden sind, sich dem Heiler übergeben – weil sie Heilung benötigen – und sich den bittersten Mitteln aussetzen, durch die sie besser werden können\. Ich denke, dass aus dieser Gruppe diejenigen stammen, von denen es in Jesaja heißt: „Sie werden andere gerecht richten durch ihre eigenen gerechten Taten – diejenigen, die sich selbst nicht gehorchen würden, selbst wenn sie durch Feuer verbrannt würden“\. Ebenso spricht Jeremias von denen, die beten und sagen: „Korrigiere uns, o Herr, aber doch im Gericht, und nicht in Deinem Zorn, damit Du uns nicht zu Nichts machst“[^bible-eaa77720-93e6-4aec-b2fb-fce28e98f084]\.
 
 Denn obwohl sie die übermäßige Strenge und Bitterkeit der Strafen ablehnen, lehnen sie die Strafe insgesamt keineswegs ab\. Lasst uns auch fragen, ob dies nicht die Stimme derjenigen ist, die bereitwillig bestraft werden: „Ich will die Zorn des Herrn tragen, weil ich gegen Ihn gesündigt habe, bis Er meine Sache richtet“\.
 
 Vielleicht werden daher selbst diejenigen, die die Erde richten, nicht belehrt, es sei denn, sie übergeben sich der Zucht\. Da wir jedoch eher geneigt sind, die Könige als fromme Männer zu verstehen, die zur Klugheit eingeladen werden, lasst uns ebenso auch die betrachten, die die Erde richten\.
 
-Dies finden wir als angemessen für die Heiligen – sie werden richten\. Denn die Männer von Ninive werden im Gericht aufstehen und die Männer dieser Generation verurteilen, weil sie Buße taten auf die Predigt Jonas; und siehe, ein Größerer als Jona ist hier, sagt der Erlöser\. Ebenso wird die Königin des Südens im Gericht aufstehen und die Männer dieser Generation verurteilen, weil sie von den Enden der Erde kam, um die Weisheit Salomos zu hören; und siehe, ein Größerer als Salomo ist hier\.
+Dies finden wir als angemessen für die Heiligen – sie werden richten\. Denn die Männer von Ninive werden im Gericht aufstehen und die Männer dieser Generation verurteilen, weil sie Buße taten auf die Predigt Jonas; und siehe, ein Größerer als Jonas ist hier, sagt der Erlöser\. Ebenso wird die Königin des Südens im Gericht aufstehen und die Männer dieser Generation verurteilen, weil sie von den Enden der Erde kam, um die Weisheit Salomos zu hören; und siehe, ein Größerer als Salomo ist hier\.
 
 Die Niniviten und die Königin des Südens gehören also zu denjenigen, die die richten werden, die, nachdem sie den Erlöser gehört haben, nicht zu einem besseren Lebenswandel umkehrten, sondern die Lehre Jesu verachteten\.
 
