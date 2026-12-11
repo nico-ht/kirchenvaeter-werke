@@ -1,4 +1,4 @@
-# Kirchengeschichte Buch 2 – Kapitel 23
+# Kirchengeschichte Buch 2 – Kapitel 23: Jakobus der Gerechte bekennt öffentlich Christus, statt ihn zu verleugnen, und erleidet das Martyrium
 
 Autor: Rufinus von Aquila
 
@@ -27,7 +27,7 @@ Da begannen die Schriftgelehrten und Pharisäer zueinander zu sagen: „Wir habe
 
 Sie gingen also hinauf, stürzten ihn hinunter und sagten zueinander: „Lasst uns Jakobus den Gerechten steinigen\.“ Und sie begannen, ihn mit Steinen zu bewerfen, weil er, nachdem er hinabgestürzt worden war, nicht starb, sondern sich umwandte, niederkniete und sagte: „Ich bitte dich, Herr, Gott und Vater, vergib ihnen diese Sünde; denn sie wissen nicht, was sie tun\.“
 
-Während sie ihn also von oben mit Steinen überschütteten und er so betete, rief einer der Priester aus der Sippe der Söhne Rekabs – von denen der Prophet Jeremia bezeugt hat –: „Hört auf damit, bitte\! Was tut ihr da? Dieser Gerechte, den ihr steinigt, betet für euch\!“
+Während sie ihn also von oben mit Steinen überschütteten und er so betete, rief einer der Priester aus der Sippe der Söhne Rekabs – von denen der Prophet Jeremias bezeugt hat –: „Hört auf damit, bitte\! Was tut ihr da? Dieser Gerechte, den ihr steinigt, betet für euch\!“
 
 Doch einer von ihnen, ein Vollstrecker, riss den Knüppel an sich, mit dem sie das Gewebe auspressen, und schlug ihn auf den Kopf\. So vollendete er sein Martyrium, und man bestattete ihn an derselben Stelle nahe beim Tempel\. Er wurde ein Zeuge für Juden und Heiden der Wahrheit, dass Jesus der Christus ist\. Nicht lange danach begann Vespasian seinen Angriff\.
 
