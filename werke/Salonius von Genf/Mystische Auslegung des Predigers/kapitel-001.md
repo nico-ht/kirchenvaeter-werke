@@ -7,13 +7,13 @@ Autor: Salonius von Genf
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/salonius-von-genf/mystische-auslegung-des-predigers#kapitel-3b99efe4-27f1-4495-46cf-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Veranus: „Wie viele Namen hatte Salomon?“
+Veranus: „Wie viele Namen hatte Salomo?“
 
-Salonius: „Drei, wie die Heiligen Schriften ganz deutlich zeigen: Salomon, Ydida und Ecclesiastes\.“
+Salonius: „Drei, wie die Heiligen Schriften ganz deutlich zeigen: Salomo, Ydida und Ecclesiastes\.“
 
 Veranus: „Warum wurde er so genannt?“
 
-Salonius: „Salomon, das heißt ‚der Friedfertige‘, wurde er genannt, weil in seinem Reich Frieden herrschte[^bible-141be418-436d-4a0a-bd30-5f5631bfbf49]\. Ydida, das heißt ‚der Geliebte des Herrn‘, hieß er, weil der Herr ihn liebte[^bible-3e6de727-52ce-4e2a-92e6-32d4bd3df9a5]\.“
+Salonius: „Salomo, das heißt ‚der Friedfertige‘, wurde er genannt, weil in seinem Reich Frieden herrschte[^bible-141be418-436d-4a0a-bd30-5f5631bfbf49]\. Ydida, das heißt ‚der Geliebte des Herrn‘, hieß er, weil der Herr ihn liebte[^bible-3e6de727-52ce-4e2a-92e6-32d4bd3df9a5]\.“
 
 Veranus: „Aus welcher Sprache stammt der Name Ecclesiastes?“
 
@@ -23,17 +23,17 @@ Veranus: „Wie sagt man Kohelet oder Ecclesiastes auf Latein?“
 
 Salonius: „Ecclesiastes nennt man im eigentlichen Sinn den, der die Versammlung, also die Kirche, zusammenruft\. Darum lässt sich Ecclesiastes im Lateinischen treffend mit Concionator, also Redner, wiedergeben\. Denn er hält eine Ansprache, das heißt, er spricht zum Volk\. Seine Worte richten sich nicht eigens an einen Einzelnen, sondern an alle\. Einen solchen Redner kann man in der heiligen Kirche also Prediger nennen\.“
 
-Veranus: „Wie viele Bücher hat Salomon verfasst?“
+Veranus: „Wie viele Bücher hat Salomo verfasst?“
 
 Salonius: „Nur drei, so viele, wie er Namen hatte: die Sprüche, den Prediger und das Hohelied\.“
 
-Veranus: „Was sagt Salomon in den Sprüchen, und was lehrt er im Prediger oder im Hohelied?“
+Veranus: „Was sagt Salomo in den Sprüchen, und was lehrt er im Prediger oder im Hohelied?“
 
 Salonius: „In den Sprüchen lehrt er ein kleines Kind und unterweist es mit verschiedenen Lehrsprüchen wie einen Sohn\. Im Prediger dagegen unterrichtet er schon einen Mann im reifen Alter, damit dieser versteht, dass es unter den Dingen dieser Welt nichts Bleibendes, nichts Ruhmvolles oder Großes gibt\. Vielmehr ist alles, was wir sehen, von kurzer Dauer, vergänglich und nichtig\. Im Hohelied führt er den Mann, der nun zur Vollendung gelangt, in allem vollkommen und mit vielerlei Tugenden geschmückt ist, in die Arme des Bräutigams, unseres Herrn Jesus Christus\.“
 
-Veranus: „Auf wen weist jener Salomon, der auch Ydida und Ecclesiastes heißt, im geistlichen Sinn hin?“
+Veranus: „Auf wen weist jener Salomo, der auch Ydida und Ecclesiastes heißt, im geistlichen Sinn hin?“
 
-Salonius: „Auf den Herrn Jesus Christus\. Er ist unser Salomon, das heißt: Indem er durch sein Blut alles zum Frieden führte[^bible-427158ab-7957-4be5-b89d-2e3d14ee5444], hat er beide eins gemacht[^bible-2453e751-d01f-42a6-8b7b-3b825ac80783]\. Das heißt, aus zwei Völkern hat er sich eine einzige Kirche erbaut\. ‚Christus[^bible-2453e751-d01f-42a6-8b7b-3b825ac80783]‘, sagt darum der Apostel, ‚ist unser Friede\. Er hat beide eins gemacht[^bible-2453e751-d01f-42a6-8b7b-3b825ac80783]\.‘ Er selbst ist Ydida, das heißt der Sohn, den der Vater über alles liebt\. Über ihn sagte der Vater selbst zu den Jüngern: ‚Das ist mein geliebter Sohn, an dem ich Wohlgefallen gefunden habe[^bible-304b63dc-463a-4940-8129-2d7371740262]\.‘ Er ist auch Ecclesiastes, das heißt unser Redner\. Aus aller Welt ruft er die Versammlung zusammen, nämlich die heilige Kirche\. An sie richtet er das Wort: ‚Lernt von mir, denn ich bin sanftmütig und von Herzen demütig, und ihr werdet Ruhe finden für eure Seelen[^bible-eff64426-e710-4851-b24b-3b2ca1e5852d]\.‘ Er ist der Sohn Davids[^bible-7f9823eb-a0ae-42b6-8629-4dc26865940d], zu dem die Blinden im Evangelium riefen: ‚Hab Erbarmen mit uns, Sohn Davids[^bible-2adb6120-3167-493e-8d8b-06498711f294]\.‘ Er ist auch der König von Jerusalem[^bible-7f9823eb-a0ae-42b6-8629-4dc26865940d], nicht vom irdischen, sondern vom himmlischen Jerusalem, das unser aller Mutter ist[^bible-cf95affb-e58e-4e7e-926d-4be8fdd04bc7]\.“
+Salonius: „Auf den Herrn Jesus Christus\. Er ist unser Salomo, das heißt: Indem er durch sein Blut alles zum Frieden führte[^bible-427158ab-7957-4be5-b89d-2e3d14ee5444], hat er beide eins gemacht[^bible-2453e751-d01f-42a6-8b7b-3b825ac80783]\. Das heißt, aus zwei Völkern hat er sich eine einzige Kirche erbaut\. ‚Christus[^bible-2453e751-d01f-42a6-8b7b-3b825ac80783]‘, sagt darum der Apostel, ‚ist unser Friede\. Er hat beide eins gemacht[^bible-2453e751-d01f-42a6-8b7b-3b825ac80783]\.‘ Er selbst ist Ydida, das heißt der Sohn, den der Vater über alles liebt\. Über ihn sagte der Vater selbst zu den Jüngern: ‚Das ist mein geliebter Sohn, an dem ich Wohlgefallen gefunden habe[^bible-304b63dc-463a-4940-8129-2d7371740262]\.‘ Er ist auch Ecclesiastes, das heißt unser Redner\. Aus aller Welt ruft er die Versammlung zusammen, nämlich die heilige Kirche\. An sie richtet er das Wort: ‚Lernt von mir, denn ich bin sanftmütig und von Herzen demütig, und ihr werdet Ruhe finden für eure Seelen[^bible-eff64426-e710-4851-b24b-3b2ca1e5852d]\.‘ Er ist der Sohn Davids[^bible-7f9823eb-a0ae-42b6-8629-4dc26865940d], zu dem die Blinden im Evangelium riefen: ‚Hab Erbarmen mit uns, Sohn Davids[^bible-2adb6120-3167-493e-8d8b-06498711f294]\.‘ Er ist auch der König von Jerusalem[^bible-7f9823eb-a0ae-42b6-8629-4dc26865940d], nicht vom irdischen, sondern vom himmlischen Jerusalem, das unser aller Mutter ist[^bible-cf95affb-e58e-4e7e-926d-4be8fdd04bc7]\.“
 
 Veranus: „Was meint der Prediger mit den Worten ‚Nichtigkeit der Nichtigkeiten, und alles ist nichtig[^bible-58fe719f-9599-4372-8838-f2b2b99e06ce]‘, wo es doch im Buch Genesis heißt: ‚Gott sah alles, was er gemacht hatte, und es war sehr gut[^bible-2d67baad-924e-4bad-a6b9-c39a15902e6a]‘? Wenn alles, was Gott gemacht hat, sehr gut ist[^bible-2d67baad-924e-4bad-a6b9-c39a15902e6a], wie kann dann alles nichtig[^bible-58fe719f-9599-4372-8838-f2b2b99e06ce] sein, ja nicht nur nichtig[^bible-58fe719f-9599-4372-8838-f2b2b99e06ce], sondern sogar Nichtigkeit der Nichtigkeiten[^bible-58fe719f-9599-4372-8838-f2b2b99e06ce]?“
 
@@ -113,7 +113,7 @@ Salonius: „Die Ursache für übermäßige Sorge und schlimme Unruhe liegt nich
 
 Veranus: „Was will er mit den Worten ‚Alles hat seine Zeit[^bible-ea3ea550-5f50-4300-997e-88943624edd0]‘ zeigen? Wenn aber alles seine Zeit hat[^bible-ea3ea550-5f50-4300-997e-88943624edd0], hat dann auch die Substanz der ewigen Gottheit ihre Zeit?“
 
-Salonius: „Keineswegs\. Denn das unaussprechliche, ewige Wesen der göttlichen Majestät, das alles aus dem Nichts geschaffen hat, lässt sich von keinem Ort umschließen, von keiner Zeit einengen und von keinem Raum begrenzen\. Um zu zeigen, wovon er gesprochen hat, fügt Salomon deshalb gleich hinzu: ‚Und alles unter dem Himmel vergeht, jedes in seiner Frist[^bible-ea3ea550-5f50-4300-997e-88943624edd0]\.‘ Er will nämlich zeigen, dass alles in der Welt in Gegensätzen zueinander steht, dass nichts von dem, was unter dem Himmel ist, ewig währt und dass all dies seine Zeit hat[^bible-ea3ea550-5f50-4300-997e-88943624edd0]\.“
+Salonius: „Keineswegs\. Denn das unaussprechliche, ewige Wesen der göttlichen Majestät, das alles aus dem Nichts geschaffen hat, lässt sich von keinem Ort umschließen, von keiner Zeit einengen und von keinem Raum begrenzen\. Um zu zeigen, wovon er gesprochen hat, fügt Salomo deshalb gleich hinzu: ‚Und alles unter dem Himmel vergeht, jedes in seiner Frist[^bible-ea3ea550-5f50-4300-997e-88943624edd0]\.‘ Er will nämlich zeigen, dass alles in der Welt in Gegensätzen zueinander steht, dass nichts von dem, was unter dem Himmel ist, ewig währt und dass all dies seine Zeit hat[^bible-ea3ea550-5f50-4300-997e-88943624edd0]\.“
 
 Veranus: „Was meint er mit dem Pflanzen oder Ausreißen, wenn er sagt: ‚Zeit zu pflanzen und Zeit auszureißen, was gepflanzt wurde[^bible-1f96e2d5-d453-48f4-9518-628486c7e9d5]‘? Geht es etwa darum, Bäume oder Kräuter zu pflanzen oder auszureißen?“
 
@@ -125,7 +125,7 @@ Salonius: „Gewiss nicht\. Eine Zeit zu töten und eine Zeit zu heilen[^bible-0
 
 Veranus: „Von welchem Niederreißen oder Aufbauen spricht er, wenn er sagt: ‚Zeit niederzureißen und Zeit aufzubauen[^bible-0f585f2c-5f3c-4bc9-bc8f-7ecf6b221323]‘? Geht es etwa darum, Häuser zu bauen und niederzureißen? Was würde es uns denn nützen, wenn er das sagte? Wer weiß denn nicht, dass die einen Häuser niederreißen und die anderen welche bauen?“
 
-Salonius: „Salomon spricht hier nicht von Häusern, sondern davon, das Böse niederzureißen und das Gute aufzubauen\. Denn zuerst muss man das Böse niederreißen und erst dann das Gute aufbauen, wie der Psalmist sagt: ‚Wende dich vom Bösen ab und tu Gutes[^bible-444ce005-940d-4df0-8a71-eaffc60cbeb9]\.‘ Er will also sagen: Es gibt eine Zeit, niederzureißen, was böse ist, und eine Zeit, aufzubauen, was gut ist[^bible-0f585f2c-5f3c-4bc9-bc8f-7ecf6b221323]\. Denn Gott hat uns in diesem Leben Zeit gegeben, das Böse niederzureißen und das Gute aufzubauen\. Das heißt: Zuerst sollen wir durch Umkehr die Sünden in uns tilgen, dann aber durch heilige Sehnsucht die Bauwerke der Tugenden errichten\.“
+Salonius: „Salomo spricht hier nicht von Häusern, sondern davon, das Böse niederzureißen und das Gute aufzubauen\. Denn zuerst muss man das Böse niederreißen und erst dann das Gute aufbauen, wie der Psalmist sagt: ‚Wende dich vom Bösen ab und tu Gutes[^bible-444ce005-940d-4df0-8a71-eaffc60cbeb9]\.‘ Er will also sagen: Es gibt eine Zeit, niederzureißen, was böse ist, und eine Zeit, aufzubauen, was gut ist[^bible-0f585f2c-5f3c-4bc9-bc8f-7ecf6b221323]\. Denn Gott hat uns in diesem Leben Zeit gegeben, das Böse niederzureißen und das Gute aufzubauen\. Das heißt: Zuerst sollen wir durch Umkehr die Sünden in uns tilgen, dann aber durch heilige Sehnsucht die Bauwerke der Tugenden errichten\.“
 
 Veranus: „Warum sagt er: ‚Zeit zu weinen und Zeit zu lachen, Zeit zu klagen und Zeit zu tanzen[^bible-f2668e57-bc5f-46ec-9946-9015c709b262]‘? Wer weiß denn nicht, dass wir zu einer Zeit weinen und zu einer anderen lachen[^bible-f2668e57-bc5f-46ec-9946-9015c709b262]? Und was ist damit gewonnen, dass er sagt: ‚Zeit zu tanzen[^bible-f2668e57-bc5f-46ec-9946-9015c709b262]‘? Wollte er etwa zeigen, dass wir uns mit Tänzen vergnügen sollen?“
 
@@ -133,7 +133,7 @@ Salonius: „Keineswegs\! Wir sollen keine Possen treiben\. Die Zeit zu weinen l
 
 Veranus: „Was meint er, wenn er sagt: ‚Zeit, Steine zu verstreuen, und Zeit, sie zu sammeln[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7]‘? Was nützt es denn, Steine zu verstreuen, oder was nützt es, sie zu sammeln, wenn nicht gerade jemand ein Haus bauen will?“
 
-Salonius: „Davon spricht Salomon nicht, sondern von der Zerstreuung und Sammlung der Völker\. Denn mit den Steinen sind die Völker gemeint\. Daher das Wort des Johannes: ‚Gott kann aus diesen Steinen Söhne Abrahams erwecken[^bible-91c824fa-3eef-4955-9223-927bb4a3d334]\.‘ Vor dem Kommen des Herrn war die Zeit, Steine zu verstreuen[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7]\. Denn die Heiden blieben nicht in der Einheit des Glaubens, sondern wandten sich von Gott ab und wurden zerstreut, weil sie verschiedene Götter anbeteten und mancherlei Götzen verehrten\. Nach dem Kommen des Herrn aber war die Zeit, die Steine zu sammeln[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7]\. Denn der Apostel sagt: ‚Als die Fülle der Zeit gekommen war, sandte Gott seinen Sohn, von einer Frau geboren und dem Gesetz unterstellt, um die zu erlösen, die unter dem Gesetz standen, damit wir die Sohnschaft empfangen[^bible-07bcb45e-9428-470e-b1b4-6918ff9186f1]\.‘ Da begann er nämlich, die Steine zu sammeln[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7]: Nachdem das Geheimnis seines Leidens und seiner Auferstehung vollendet war, sandte er seine Apostel in die ganze Welt mit den Worten: ‚Geht, lehrt alle Völker und tauft sie im Namen des Vaters und des Sohnes und des Heiligen Geistes[^bible-77494615-d9ef-4d98-8420-4b70d76a3625]\.‘ Dann vollzog sich am vierzigsten Tag das Geheimnis seiner Himmelfahrt[^bible-e49f02aa-4774-4c66-b8a9-458e6d89d7aa]\. Sobald die Apostel die Kunde von seinem Namen weit und breit in der Welt verbreitet hatten, wurden die Steine gesammelt[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7], das heißt die Heiden, die durch ihre unterschiedlichen Götzenkulte zerstreut waren\. Denn sie kamen zur Besinnung, verabscheuten die Götzen und fanden in der Einheit des Glaubens zusammen\.“
+Salonius: „Davon spricht Salomo nicht, sondern von der Zerstreuung und Sammlung der Völker\. Denn mit den Steinen sind die Völker gemeint\. Daher das Wort des Johannes: ‚Gott kann aus diesen Steinen Söhne Abrahams erwecken[^bible-91c824fa-3eef-4955-9223-927bb4a3d334]\.‘ Vor dem Kommen des Herrn war die Zeit, Steine zu verstreuen[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7]\. Denn die Heiden blieben nicht in der Einheit des Glaubens, sondern wandten sich von Gott ab und wurden zerstreut, weil sie verschiedene Götter anbeteten und mancherlei Götzen verehrten\. Nach dem Kommen des Herrn aber war die Zeit, die Steine zu sammeln[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7]\. Denn der Apostel sagt: ‚Als die Fülle der Zeit gekommen war, sandte Gott seinen Sohn, von einer Frau geboren und dem Gesetz unterstellt, um die zu erlösen, die unter dem Gesetz standen, damit wir die Sohnschaft empfangen[^bible-07bcb45e-9428-470e-b1b4-6918ff9186f1]\.‘ Da begann er nämlich, die Steine zu sammeln[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7]: Nachdem das Geheimnis seines Leidens und seiner Auferstehung vollendet war, sandte er seine Apostel in die ganze Welt mit den Worten: ‚Geht, lehrt alle Völker und tauft sie im Namen des Vaters und des Sohnes und des Heiligen Geistes[^bible-77494615-d9ef-4d98-8420-4b70d76a3625]\.‘ Dann vollzog sich am vierzigsten Tag das Geheimnis seiner Himmelfahrt[^bible-e49f02aa-4774-4c66-b8a9-458e6d89d7aa]\. Sobald die Apostel die Kunde von seinem Namen weit und breit in der Welt verbreitet hatten, wurden die Steine gesammelt[^bible-0c4f15e1-61cb-46bb-8868-91cccfe52de7], das heißt die Heiden, die durch ihre unterschiedlichen Götzenkulte zerstreut waren\. Denn sie kamen zur Besinnung, verabscheuten die Götzen und fanden in der Einheit des Glaubens zusammen\.“
 
 Veranus: „Warum sagt er weiter: ‚Zeit zu lieben und Zeit zu hassen[^bible-e95ff323-67bf-48e2-8d3b-af30627a4be8]‘? Der Apostel Johannes sagt doch: ‚Wer seinen Bruder hasst, ist ein Mörder[^bible-a03dcdb7-799a-439b-9c94-84e2ddf4bdc4]\.‘ Und im Evangelium heißt es: ‚Wer sein Leben in dieser Welt hasst, bewahrt es für das ewige Leben[^bible-cc89f18a-cd48-4662-ba56-868d9a63e9f6]\.‘ Und weiter: ‚Wer seinen Vater und seine Mutter, seine Brüder und Schwestern, seine Frau und seine Kinder, ja auch sein eigenes Leben nicht hasst, kann nicht mein Jünger sein[^bible-7dcfd748-14d7-48e8-99de-1bcdf4b529d7]\.‘ Sag also: Wann ist die Zeit zu lieben[^bible-e95ff323-67bf-48e2-8d3b-af30627a4be8], und wann ist die Zeit zu hassen[^bible-e95ff323-67bf-48e2-8d3b-af30627a4be8]?“
 
@@ -191,7 +191,7 @@ Veranus: „Wie kommt es, dass seine Augen vom Reichtum nicht satt werden[^bible
 
 Salonius: „Weil er stets unser Heil ersehnt\.“
 
-Veranus: „Wofür steht die dreifache Schnur[^bible-290bab29-ee78-44f8-9d41-0ea6918586e2], von der Salomon sagt: ‚Eine dreifache Schnur lässt sich nur schwer zerreißen[^bible-290bab29-ee78-44f8-9d41-0ea6918586e2]‘?“
+Veranus: „Wofür steht die dreifache Schnur[^bible-290bab29-ee78-44f8-9d41-0ea6918586e2], von der Salomo sagt: ‚Eine dreifache Schnur lässt sich nur schwer zerreißen[^bible-290bab29-ee78-44f8-9d41-0ea6918586e2]‘?“
 
 Salonius: „Sie steht für die Einheit des Vaters, des Sohnes und des Heiligen Geistes\. Denn in der Gottheit gibt es drei Personen, aber nur eine Natur\.“
 
@@ -199,7 +199,7 @@ Veranus: „Warum sagt er dann: ‚Sie lässt sich nur schwer zerreißen[^bible-
 
 Salonius: „Nein, niemals, denn die Natur der heiligen Dreieinigkeit ist unteilbar\. ‚Nur schwer[^bible-290bab29-ee78-44f8-9d41-0ea6918586e2]‘ bedeutet hier vielmehr ‚unmöglich‘, denn die Natur der Gottheit lässt sich nicht spalten\.“
 
-Veranus: „Wer ist das arme und weise Kind[^bible-72dbe9f6-fa2a-417e-a759-8148038ba36d], von dem Salomon sagt: ‚Ein armes und weises Kind ist besser als ein dummer alter König[^bible-72dbe9f6-fa2a-417e-a759-8148038ba36d]‘?“
+Veranus: „Wer ist das arme und weise Kind[^bible-72dbe9f6-fa2a-417e-a759-8148038ba36d], von dem Salomo sagt: ‚Ein armes und weises Kind ist besser als ein dummer alter König[^bible-72dbe9f6-fa2a-417e-a759-8148038ba36d]‘?“
 
 Salonius: „Es ist der Herr Jesus Christus\. Er wird wegen seiner Unschuld und Lauterkeit ein Kind genannt, denn er hat keine Sünde begangen, und in seinem Mund fand sich kein Trug[^bible-dc77ccac-3abd-4a7f-9aaf-d8dabf1d5b36]\. Dieses Kind wurde um unseres Heils willen arm, obwohl es reich war[^bible-678b5a2a-44a5-48e6-a0f3-edf240b149a4]\. Es ist wahrhaft weise, denn in ihm wohnt die ganze Fülle der Gottheit leibhaftig[^bible-866b82f5-cf4f-4f5a-b732-5cba0223f4a3]\.“
 
@@ -223,7 +223,7 @@ Veranus: „Was meint er mit den Worten: ‚Besser ist es, zu sehen, was man beg
 
 Salonius: „Wer mit den Augen des Geistes zwischen Gut und Böse unterscheidet, sieht, was er begehren soll[^bible-4d186b3d-cd33-4864-90b1-c2c6bdc432be], nämlich das Gute, und was er zurückweisen soll, nämlich das Böse\. Wer aber dem Willen seines Herzens und seinen Begierden folgt, verlangt oft nach dem, was er nicht kennt[^bible-4d186b3d-cd33-4864-90b1-c2c6bdc432be], denn er will erfassen, was er nicht erfassen kann\.“
 
-Veranus: „Von wem spricht Salomon, wenn er sagt: ‚Wer kommen wird, ist schon beim Namen genannt, und man weiß, dass er ein Mensch ist[^bible-b4321c45-b202-4bbf-9a14-688a5b1a5f86]‘?“
+Veranus: „Von wem spricht Salomo, wenn er sagt: ‚Wer kommen wird, ist schon beim Namen genannt, und man weiß, dass er ein Mensch ist[^bible-b4321c45-b202-4bbf-9a14-688a5b1a5f86]‘?“
 
 Salonius: „Vom Herrn Jesus Christus\. Sein Name wurde im Voraus genannt[^bible-b4321c45-b202-4bbf-9a14-688a5b1a5f86], und zwar in den Heiligen Schriften, weil er selbst von der Jungfrau Fleisch angenommen hat\. Den Propheten und den Heiligen Gottes war bekannt, dass er als wahrer Mensch kommen würde\.“
 
@@ -303,9 +303,9 @@ Veranus: „Was bedeutet es, wenn er sagt: ‚Deine Kleider sollen jederzeit wei
 
 Salonius: „Dieser Satz ist nicht wörtlich, sondern geistlich zu verstehen\. Die Kleider stehen nämlich für die Tugenden, mit denen die Seele bekleidet und geschmückt wird\. Das Öl dagegen steht für ein Werk der Barmherzigkeit, also für ein Almosen, oder auch für geistliche Freude\. Der Sinn ist also: ‚Deine Kleider sollen jederzeit weiß sein[^bible-412cebe6-b641-4629-815e-2ccd703ae991]‘, das heißt: Was immer du an Gutem tust, soll rein und unbefleckt sein, damit es Gott wohlgefällig sein kann\. Lass in den Werken der Barmherzigkeit nie nach und bemühe dich, stets geistliche Freude zu haben\.“
 
-Veranus: „Was sind das für Fliegen, von denen Salomon sagt: ‚Sterbende Fliegen verderben den Wohlgeruch der Salbe[^bible-514896e5-84c0-437c-a281-6ebf73887265]‘?“
+Veranus: „Was sind das für Fliegen, von denen Salomo sagt: ‚Sterbende Fliegen verderben den Wohlgeruch der Salbe[^bible-514896e5-84c0-437c-a281-6ebf73887265]‘?“
 
-Salonius: „Salomon meint ganz gewiss Fliegen im geistlichen Sinn\.“
+Salonius: „Salomo meint ganz gewiss Fliegen im geistlichen Sinn\.“
 
 Veranus: „Was sind das für geistliche Fliegen?“
 
@@ -327,7 +327,7 @@ Veranus: „Wie kommt der Geist des Teufels über uns[^bible-a1c91713-c09b-4b30-
 
 Salonius: „Indem er uns dazu verleitet, Böses zu denken\. Wenn also auf Eingebung des Teufels ein böser Gedanke in unserem Herzen aufkommt[^bible-a1c91713-c09b-4b30-af69-57db249d3183], dürfen wir ihm keinen Raum geben[^bible-569812cc-fc0e-4f36-add9-c8f183aede7b], sondern müssen ihn entschlossen bekämpfen, damit wir den bösen Gedanken nicht etwa in die Tat umsetzen\. Man kann es auch so verstehen: Wenn du Demut, Reinheit, Keuschheit, Geduld und Liebe in dir hast und der Teufel dir Hochmut, Begierde, Unreinheit, Zorn und Hass eingibt, dann gilt: ‚Verlass deinen Platz nicht[^bible-a1c91713-c09b-4b30-af69-57db249d3183]\.‘ Das heißt: Gib die Demut nicht auf und werde nicht hochmütig\. So ist auch das Übrige zu verstehen\.“
 
-Veranus: „Warum sagt Salomon: ‚Weh dir, Land, dessen König jung ist und dessen Fürsten schon am Morgen essen[^bible-1edca0a8-293f-41bd-b9ec-b9b7e7331a48]‘? War das Land Israel etwa nicht glücklich, obwohl es einen jungen König hatte, nämlich David, der dreißig Jahre alt war, als er die Herrschaft antrat[^bible-f8136b2c-2614-409d-81b1-3e79c4226525]? Und war nicht Josia, der schon in seiner Jugend zu regieren begann[^bible-8b44701d-928e-4519-9ce3-b42dbeb509a8], ein guter König?“
+Veranus: „Warum sagt Salomo: ‚Weh dir, Land, dessen König jung ist und dessen Fürsten schon am Morgen essen[^bible-1edca0a8-293f-41bd-b9ec-b9b7e7331a48]‘? War das Land Israel etwa nicht glücklich, obwohl es einen jungen König hatte, nämlich David, der dreißig Jahre alt war, als er die Herrschaft antrat[^bible-f8136b2c-2614-409d-81b1-3e79c4226525]? Und war nicht Josia, der schon in seiner Jugend zu regieren begann[^bible-8b44701d-928e-4519-9ce3-b42dbeb509a8], ein guter König?“
 
 Salonius: „David war wirklich ein guter König, und Josia war es auch\. Aber weh dem Land, dessen König jung ist[^bible-1edca0a8-293f-41bd-b9ec-b9b7e7331a48]\. Gemeint ist ein König, dessen Weisheit gering und schwach ist und dessen fleischliche Klugheit den jugendlichen Begierden[^bible-f6eed7f1-c1f5-443c-a31a-afadd408b410] folgt und Gerechtigkeit, Wahrheit und Recht hasst\.“
 
