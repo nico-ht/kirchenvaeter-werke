@@ -9,4 +9,4 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Caius hatte die Macht nicht ganz vier Jahre inne, als er von Kaiser Claudius abgelöst wurde\. Unter ihm wurde die Welt von einer Hungersnot heimgesucht, die von Schriftstellern, die mit unserer Religion völlig unbekannt sind, in ihren Geschichten festgehalten wurde\. So fand die Prophezeiung des Agabus, die in den Apostelgeschichten aufgezeichnet ist, ihre Erfüllung, wonach die ganze Welt von einer Hungersnot betroffen sein sollte\.
 
-Und Lukas erwähnt in den Apostelgeschichten, nachdem er die Hungersnot zur Zeit Claudius' erwähnt hat, dass die Brüder von Antiochia, jeder nach seiner Fähigkeit, den Brüdern in Judäa durch die Hände von Paulus und Barnabas sendeten, und fügt den folgenden Bericht hinzu\.
+Und Lukas erwähnt in den Apostelgeschichten, nachdem er die Hungersnot zur Zeit Claudius' erwähnt hat, dass die Brüder von Antiochien, jeder nach seiner Fähigkeit, den Brüdern in Judäa durch die Hände von Paulus und Barnabas sendeten, und fügt den folgenden Bericht hinzu\.

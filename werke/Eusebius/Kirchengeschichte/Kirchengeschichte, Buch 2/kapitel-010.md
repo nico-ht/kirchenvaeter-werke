@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 In jener Zeit \(es ist klar, dass hier die Zeit Claudius' gemeint ist\) streckte König Herodes seine Hände aus, um einige aus der Gemeinde zu quälen\. Und er tötete Jakobus, den Bruder des Johannes, mit dem Schwert\.
 
-In Bezug auf diesen Jakobus erzählt Klemens im siebten Buch seiner Hypotyposes eine erwähnenswerte Geschichte, die er von denen erhalten hat, die vor ihm lebten\. Er berichtet, dass derjenige, der Jakobus zum Gericht führte, als er ihn sein Zeugnis ablegen sah, bewegt wurde und gestand, dass auch er ein Christ sei\.
+In Bezug auf diesen Jakobus erzählt Clemens im siebten Buch seiner Hypotyposes eine erwähnenswerte Geschichte, die er von denen erhalten hat, die vor ihm lebten\. Er berichtet, dass derjenige, der Jakobus zum Gericht führte, als er ihn sein Zeugnis ablegen sah, bewegt wurde und gestand, dass auch er ein Christ sei\.
 
 Beide wurden daher, so sagt er, gemeinsam weggeführt; und auf dem Weg bat er Jakobus, ihm zu vergeben\. Und Jakobus, nachdem er einen Moment nachgedacht hatte, sagte: „Friede sei mit dir“ und küsste ihn\. So wurden sie beide zur gleichen Zeit enthauptet\.
 
