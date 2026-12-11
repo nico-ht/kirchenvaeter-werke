@@ -85,7 +85,7 @@ und zeigte das heilige Haupt[^bible-69b0a129-8322-492f-bcfd-8006de9e013b]\.
 Als die Magier das sahen,
 holten sie ihre Gaben aus dem Morgenland hervor,
 warfen sich nieder und brachten unter Gebeten
-Weihrauch, Myrrhe und königliches Gold dar[^bible-b02a3d07-60bd-41c9-8832-1a61ba30d665]\.
+[^bible-b02a3d07-60bd-41c9-8832-1a61ba30d665]Weihrauch, Myrrhe und königliches Gold dar[^bible-b02a3d07-60bd-41c9-8832-1a61ba30d665]\.
 
 Erkenne die leuchtenden Zeichen
 deiner Macht und deines Königtums,
@@ -233,7 +233,7 @@ dreimal vier Steine gesetzt und fest verankert[^bible-95d4898d-1c25-404b-8699-04
 Sinnbilder der Apostel\.
 
 Mit Recht bezeugen also die Magier,
-dass sie den Herrscher über Juda gesehen haben[^bible-27830dfc-fc39-4b4c-862c-359e38e718f6];
+dass sie den Herrscher über Judas gesehen haben[^bible-27830dfc-fc39-4b4c-862c-359e38e718f6];
 denn die Taten der früheren Führer
 haben das Bild Christi vorgezeichnet\.
 
@@ -242,7 +242,7 @@ die über Jakobs Geschlecht herrschten,
 und König der herrschenden Kirche,
 des neuen wie des alten Tempels\.
 
-Ihn verehren die Nachkommen Efraims,
+Ihn verehren die Nachkommen Ephraims,
 ihn das heilige Haus Manasses;
 zu ihm blicken alle Stämme auf,
 die Nachkommen der zweimal sechs Brüder\.

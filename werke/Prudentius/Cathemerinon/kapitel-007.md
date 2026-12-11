@@ -37,7 +37,7 @@ So wird der Geist mit erwachtem Scharfsinn klar erkennen
 und frei aufatmen;
 umso besser wird er zum Vater aller Dinge beten\.
 
-Solche Enthaltsamkeit ließ Elia groß werden,
+Solche Enthaltsamkeit ließ Elias groß werden,
 den Priester alter Zeit, den Gast im dürren Land\.
 Von ihm erzählt man, dass er, fern von allem Lärm und abgesondert,
 das Getümmel der Verbrechen verachtete
@@ -127,9 +127,9 @@ und ihren alten Unfug bezwingen und brechen wollen\.
 Der Schrecken, der sich durch Bitten besänftigen lässt, hält seinen Schlag zurück,
 und das ausgesprochene Urteil wird für kurze Zeit ausgesetzt\.
 
-Der milde Rächer ruft den Propheten Jona,
+Der milde Rächer ruft den Propheten Jonas,
 damit er hingeht und die drohende Strafe ankündigt[^bible-62628c3f-837b-4b69-90b9-df11c5839e11]\.
-Doch Jona wusste, dass der drohende Richter
+Doch Jonas wusste, dass der drohende Richter
 lieber rettet als schlägt und straft[^bible-b9570ad7-d7e5-4e8f-a316-ce04e7219209];
 deshalb machte er sich heimlich auf die Flucht nach Tarsus[^bible-a277156e-a9a6-4986-b102-04526b60dd93]\.
 
