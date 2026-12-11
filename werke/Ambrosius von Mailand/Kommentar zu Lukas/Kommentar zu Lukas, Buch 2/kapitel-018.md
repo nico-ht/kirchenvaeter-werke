@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Und sie fragte mit Recht, wie es geschehen sollte[^bible-f4d6bd7f-b3c5-47ac-9174-4fe3179fc13a]\. Denn sie hatte gelesen, dass eine Jungfrau ein Kind zur Welt bringen würde[^bible-1a783cfe-2fd6-4e1d-8ab9-8030e134c555], nicht aber, wie sie es zur Welt bringen würde\. Sie hatte gelesen, wie ich schon sagte: „Siehe, die Jungfrau wird in ihrem Schoß empfangen[^bible-1a783cfe-2fd6-4e1d-8ab9-8030e134c555]\.“ Erst im Evangelium aber sagte der Engel, wie sie empfangen würde[^bible-ca86bdee-6bbf-47c0-a421-fea6fc022a0b]\.
 
-„In jenen Tagen aber machte sich Maria auf und eilte ins Bergland, in eine Stadt in Juda\. Sie ging in das Haus des Zacharias und begrüßte Elisabeth[^bible-18effc24-5ea1-4395-8c0c-5bc40869128f]\.“
+„In jenen Tagen aber machte sich Maria auf und eilte ins Bergland, in eine Stadt in Judas\. Sie ging in das Haus des Zacharias und begrüßte Elisabeth[^bible-18effc24-5ea1-4395-8c0c-5bc40869128f]\.“
 
 ## Bibelverweise
 
