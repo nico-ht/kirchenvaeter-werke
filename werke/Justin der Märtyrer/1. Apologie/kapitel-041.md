@@ -7,8 +7,8 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/1-apologie#kapitel-bb20160b-deb1-4bc9-4f7f-08dd0bd65d0d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und erneut hat der Geist der Prophezeiung durch denselben David angedeutet, dass Christus, nachdem Er gekreuzigt worden ist, herrschen wird\. Er sprach folgendermaßen: "Singt dem Herrn, alle Länder, und verkündet Tag für Tag Seine Rettung\. Denn groß ist der Herr und hoch zu loben, zu fürchten über alle Götter\. Denn alle Götter der Nationen sind Götzen der Teufel; aber Gott hat die Himmel gemacht\. Ehre und Lob stehen vor Seinem Angesicht, Stärke und Ruhm sind in der Wohnung Seiner Heiligkeit\. Gebt Ehre dem Herrn, dem ewigen Vater\. Nehmt Gnade an, tretet in Seine Gegenwart ein und betet in Seinen heiligen Höfen\. Lass die ganze Erde vor Seinem Angesicht fürchten; sie soll fest stehen und nicht erschüttert werden\. Lass sie sich unter den Nationen freuen\. Der Herr hat vom Baum her regiert\."[^bible-827cd771-d06e-499f-9c94-0262025a2b92]
+Und wieder hat der prophetische Geist durch eine andere Prophezeiung desselben David angezeigt, dass Christus nach seiner Kreuzigung als König herrschen wird, und sprach so: „Singt dem Herrn, ganze Erde, und verkündet Tag für Tag seine Rettung\! Denn groß ist der Herr und hoch zu loben, furchterregend über alle Götter\. Denn alle Götter der Völker sind Götzenbilder von Dämonen, Gott aber hat die Himmel gemacht\. Herrlichkeit und Lob sind vor seinem Angesicht, Kraft und Ruhm am Ort seines Heiligtums\. Gebt dem Herrn, dem Vater der Zeitalter, die Ehre\! Nehmt Gnade an, tretet vor sein Angesicht und betet in seinen heiligen Vorhöfen an\! Die ganze Erde erbebe vor seinem Angesicht, sie stehe fest und wanke nicht\. Sie sollen sich unter den Völkern freuen: Der Herr ist König geworden vom Holz her\.[^bible-fd635115-5bdb-5a66-934e-c9723e78a2e6]“
 
 ## Bibelverweise
 
-[^bible-827cd771-d06e-499f-9c94-0262025a2b92]: Ps 96,1–Ps 96,10
+[^bible-fd635115-5bdb-5a66-934e-c9723e78a2e6]: Ps 95,1–Ps 95,10

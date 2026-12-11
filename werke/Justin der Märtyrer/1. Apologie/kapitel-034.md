@@ -7,8 +7,8 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/1-apologie#kapitel-1e982564-50f7-459c-4f78-08dd0bd65d0d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und hört, in welchem Teil der Erde Er geboren werden sollte, wie ein anderer Prophet, Micha, voraussagte\. Er sprach: "Und du, Bethlehem, im Land Juda, bist nicht der geringste unter den Fürsten Judas; denn aus dir wird ein Herrscher hervorgehen, der mein Volk weiden wird\." [^bible-8cf2140b-492a-485b-a187-6601eda93ce2]Nun gibt es ein Dorf im Land der Juden, fünfunddreißig Stadien von Jerusalem entfernt, in dem Jesus Christus geboren wurde, wie ihr auch aus den Aufzeichnungen der Steuererhebung unter Cyrenius, eurem ersten Statthalter in Judäa, entnehmen könnt\.
+Hört nun auch, an welchem Ort der Erde er geboren werden sollte, wie es ein anderer Prophet, Micha, vorausgesagt hat\. Er sagte: „Und du, Bethlehem, Land Judas, du bist keineswegs die geringste unter den Führern von Judas, denn aus dir wird ein Führer hervorgehen, der mein Volk weiden wird\.[^bible-bdb52f6e-5f49-54d4-a6d3-494784f3ba7e]“ Es gibt nun ein Dorf im Land der Judäer, 35 Stadien von Jerusalem entfernt, in dem Jesus Christus geboren wurde\. Das könnt ihr selbst aus den Steuerlisten entnehmen, die unter Quirinius angelegt wurden, eurem ersten Statthalter in Judäa\.
 
 ## Bibelverweise
 
-[^bible-8cf2140b-492a-485b-a187-6601eda93ce2]: Mi 5,2
+[^bible-bdb52f6e-5f49-54d4-a6d3-494784f3ba7e]: Mi 5,1
