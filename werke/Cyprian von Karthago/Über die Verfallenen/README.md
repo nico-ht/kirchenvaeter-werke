@@ -19,7 +19,7 @@ Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyp
 - [Kapitel 11: Die Liebe zum Besitz hinderte viele an der Flucht; ihn den Armen zu geben macht frei für die Nachfolge](kapitel-011.md)
 - [Kapitel 12: Besitzverlust um Gottes Reich willen ist nicht zu fürchten, sondern wegen des verheißenen Lohns zu wünschen](kapitel-012.md)
 - [Kapitel 13: Wer trotz standhaften Geistes unter der Folter nachgibt, kann rasch Vergebung finden](kapitel-013.md)
-- [Kapitel 14](kapitel-014.md)
+- [Kapitel 14: Priesterliche Zurechtweisung heilt wie ein schmerzhafter Eingriff, während Schmeichelei die Sünde nährt](kapitel-014.md)
 - [Kapitel 15: Kommunion ohne Reue und Sühne bringt den Gefallenen keinen wahren Frieden, sondern neue Schuld](kapitel-015.md)
 - [Kapitel 16: Trügerische Nachgiebigkeit unterbricht die Buße der Gefallenen und versperrt ihnen den Weg zum Heil](kapitel-016.md)
 - [Kapitel 17: Allein der Herr vergibt; die Verdienste der Märtyrer haben erst am Gerichtstag Gewicht](kapitel-017.md)
