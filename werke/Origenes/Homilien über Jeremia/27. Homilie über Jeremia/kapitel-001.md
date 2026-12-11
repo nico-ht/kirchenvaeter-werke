@@ -7,7 +7,7 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-27-homilie-ueber-jeremia#kapitel-b75f22ca-5ab9-493d-7793-08df44cc0222).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Jeremia 27,23–29 \(50,23–29\) \(aus der lateinischen Übersetzung des Hieronymus\)
+Jeremias 27,23–29 \(50,23–29\) \(aus der lateinischen Übersetzung des Hieronymus\)
 
 Es geht um das Schriftwort: „Wie wurde der Hammer der ganzen Erde zerbrochen und zermalmt? Wie wurde Babylon ins Verderben gestürzt?[^bible-42e6fdad-f67d-4741-9701-d7b57da86b6d]“ bis zu der Stelle, an der es heißt: „Vergeltet ihr nach ihren Werken und tut ihr alles, was sie getan hat; denn sie hat sich gegen den Herrn Gott, den Heiligen Israels, erhoben\.[^bible-dc4985c1-04cb-40a4-90f9-08066a49a939]“
 
