@@ -7,7 +7,7 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-14-homilie-ueber-jeremia#kapitel-c1895f02-0627-4b0f-7762-08df44cc0222).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Jeremia 15,10–19
+Jeremias 15,10–19
 
 Über „Weh mir, Mutter[^bible-18183e2c-bf35-4221-9e1a-805cda596ad7]“ bis: „‚Darum‘, so spricht der Herr, ‚wenn du umkehrst, werde ich dich wiederherstellen[^bible-656ba521-379e-49e1-b80c-190a10e0bf76]\.‘“
 
