@@ -20,7 +20,7 @@ Und warum sollten wir die Dinge aufzählen, in denen sich die Unwissenden über 
 
 Die Ehre des Heiligen ist jedoch Gott, auf den er vertraut – und nicht zufällig geglaubt, sondern durch den Glauben, der als Gerechtigkeit gerechnet wird\. Durch diesen Glauben ist es möglich, Zeichen der Gegenwart Gottes und der Gemeinschaft Seiner Macht zu erkennen\. So war zum Beispiel die Ehre Moses Gott, der ihm ins Gesicht Zeugnis gab von der Freundschaft des Propheten, und das in Gegenwart des gesamten Volkes der Hebräer und der Ägypter auf offenkundige Weise\.
 
-Die Ehre des Propheten Elia war ebenfalls Gott – der den Sohn der Witwe auferweckte und um Regen betete, und im Moment des Bittens die Bitte erfüllte\. Wahrlich, derjenige, der „Gott“ sagt, spricht zu Recht: „Die Mich verherrlichen, die will Ich verherrlichen\.“[^bible-40fc8edb-520a-4a18-b683-a07be0b7090b]
+Die Ehre des Propheten Elias war ebenfalls Gott – der den Sohn der Witwe auferweckte und um Regen betete, und im Moment des Bittens die Bitte erfüllte\. Wahrlich, derjenige, der „Gott“ sagt, spricht zu Recht: „Die Mich verherrlichen, die will Ich verherrlichen\.“[^bible-40fc8edb-520a-4a18-b683-a07be0b7090b]
 
 Es ist auch nicht gering, dass Gott die Ehre derer ist, die Seinen wunderbaren Kräften dienen – ebenso zu denken an diejenigen, die durch Tugend verherrlicht werden, deren Ehre nichts anderes ist als der Vater, der sie in den Seelen derer, die Ihm nahe sind, durch ihre Aufnahme von Ihm hervorgebracht hat\.
 
