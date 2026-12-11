@@ -23,4 +23,4 @@ Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cle
 - [Kapitel 15: Häresien sind kein Grund, den Glauben abzulehnen, sondern fordern gründliche Wahrheitssuche anhand der Schrift](kapitel-015.md)
 - [Kapitel 16: Wahre Erkenntnis folgt dem Zusammenhang der Schrift und der apostolischen Überlieferung, nicht eigenen Meinungen](kapitel-016.md)
 - [Kapitel 17: Die eine ursprüngliche Kirche spiegelt Gottes Einheit; Häresien sind spätere Verfälschungen](kapitel-017.md)
-- [Kapitel 18: Auszug: Stromata VII, Kapitel 16, Absatz über die Heilung häretischer Selbstüberhebung](kapitel-018.md)
+- [Kapitel 18: Reine Tiere stehen für Glauben und Schrifterkenntnis; die Stromata verbergen ihre Lehren vor Uneingeweihten](kapitel-018.md)
