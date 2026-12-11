@@ -1,4 +1,4 @@
-# Kommentar zu Psalm 1 – Kapitel 48
+# Kommentar zu Psalm 1 – Kapitel 48: Gott führt durch Prüfungen zur Umkehr und macht die Seele für Tugend und Gnade empfänglich
 
 Autor: Ambrosius von Mailand
 
@@ -15,7 +15,7 @@ Daher werden sie durch das Versagen der Gottlosigkeit aufhören, das zu sein, wa
 
 Woraus gesagt wird: „Und Er wird mich ins Licht bringen“\. Denn das Feuer schmilzt auch Wachs, und es wird flüssig, damit es gereinigt werden kann; und auch wir werden durch Feuer geprüft\. Und wenn alles Materielle verzehrt ist, wird der Rauch gereinigt – und doch wird die Natur nicht zerstört\.
 
-So auch die Seele, die von jedem Makel gereinigt ist, vergeht nicht ins Nichts, sondern ins Sein – weshalb Bileam sagt: „Lass meine Seele den Tod der Gerechten sterben“, das heißt, dass sein Fall sterben möge und einige Gewohnheiten der Gottlosigkeit vergehen, aber in das Leben und die Gewohnheit der Gerechten verwandelt werden\. Denn Gott will, dass alle Dinge gerettet werden\.
+So auch die Seele, die von jedem Makel gereinigt ist, vergeht nicht ins Nichts, sondern ins Sein – weshalb Balaam sagt: „Lass meine Seele den Tod der Gerechten sterben“, das heißt, dass sein Fall sterben möge und einige Gewohnheiten der Gottlosigkeit vergehen, aber in das Leben und die Gewohnheit der Gerechten verwandelt werden\. Denn Gott will, dass alle Dinge gerettet werden\.
 
 Woraus auch Salomo sagt: „Gott hat den Tod nicht gemacht, noch erfreut Er sich an der Zerstörung der Lebenden“[^bible-ea28127b-9639-4b87-8794-9a9fe56bb152]\. Er hat die Seele geschaffen, um zu existieren; Er hat den Menschen zur Unvergänglichkeit erschaffen, den Er in Seinem eigenen Bild gemacht hat\. Aber die Menschen, die sich von der Gabe der Natur abwenden, setzen sich dem Tod aus, sodass sie, irdisch, verderben mögen\.
 

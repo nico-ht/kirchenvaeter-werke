@@ -1,4 +1,4 @@
-# Kommentar zu Psalm 1 – Kapitel 36
+# Kommentar zu Psalm 1 – Kapitel 36: An den fremden Flüssen leidet Gottes Volk Gefangenschaft – größere Schuld bringt härtere Strafe
 
 Autor: Ambrosius von Mailand
 
@@ -7,7 +7,7 @@ Autor: Ambrosius von Mailand
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/kommentar-zu-psalm-1#kapitel-b76aa21d-6dac-469e-14d0-08dd77aa2ebb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Es gibt auch eine andere Tradition, die besagt, dass es Wasser gibt, von dem Jeremia uns verbietet zu trinken, indem er sagt: „Was hast du mit dem Weg Ägyptens zu tun, um das Wasser von Geon zu trinken?“ Es gibt auch den Tigris, einen Fluss, der an den Assyrern vorbeifließt\. Und es gibt den Euphrat, der in Richtung Babylon fließt\. Und es gibt Phison, der in lateinischer Übersetzung „Mundwechsel“ genannt wird, der das Land von Evilath umschlingt, wo es Gold gibt, und das Gold dieses Landes ist gut, und es gibt den Karfunkelstein und den Prasastein\.
+Es gibt auch eine andere Tradition, die besagt, dass es Wasser gibt, von dem Jeremias uns verbietet zu trinken, indem er sagt: „Was hast du mit dem Weg Ägyptens zu tun, um das Wasser von Geon zu trinken?“ Es gibt auch den Tigris, einen Fluss, der an den Assyrern vorbeifließt\. Und es gibt den Euphrat, der in Richtung Babylon fließt\. Und es gibt Phison, der in lateinischer Übersetzung „Mundwechsel“ genannt wird, der das Land von Evilath umschlingt, wo es Gold gibt, und das Gold dieses Landes ist gut, und es gibt den Karfunkelstein und den Prasastein\.
 
 Zu Recht wird dort der Mund gewechselt, sodass der Glaube an die Verheißungen nicht festgehalten wird, sondern Täuschung im Mund ist, wo es gutes Gold gibt – denn Habgier bricht den Glauben und bewahrt nicht die Einfachheit der Worte\. Auch kostbare Ornamente zerschmettern den Verstand und die Seele, sodass im Herzen etwas anderes ist als im Wort\.
 
