@@ -19,7 +19,7 @@ Gott schuf[^bible-32eba07f-dd80-4eb2-b0db-8a598f01e004] also die erste Schöpfun
 
 Deshalb hat Gott auch den Anfang kenntlich gemacht, nämlich den Herrentag, damit du das Ende der vergangenen Schöpfung erkennst\. Der Apostel schreibt ja über die frühere Schöpfung: „Als aber die Zeit erfüllt war, sandte Gott seinen Sohn[^bible-86dfd01c-0176-46e1-99f9-a46c264995df]\.“ Und an anderer Stelle: „Am Ende der Zeitalter[^bible-5aee7369-1578-4ad1-8a0e-68a33a6f76f4]“\. Die erste Schöpfung ist also erfüllt und vollendet, und zwar zu keiner anderen Zeit als der, von der die Propheten sagten: „In den letzten Tagen werde ich von meinem Geist ausgießen[^bible-f22020bf-4239-48cb-98ce-89a3e012ecd7]\.“
 
-Wenn aber die ersten Tage zu Ende gehen, brechen andere an, wie Jeremia sagt: „Siehe, es kommen Tage, spricht der Herr[^bible-59f0a37f-0376-4776-bb60-f764320bb644]\.“ Mit dem Ende der ersten Schöpfung nahm folgerichtig eine andere ihren Anfang\. Darum ist „der Herr nach dem Sabbat auferstanden[^bible-1b0f8de3-0568-472e-959e-88b90ecdb2f2]“\.
+Wenn aber die ersten Tage zu Ende gehen, brechen andere an, wie Jeremias sagt: „Siehe, es kommen Tage, spricht der Herr[^bible-59f0a37f-0376-4776-bb60-f764320bb644]\.“ Mit dem Ende der ersten Schöpfung nahm folgerichtig eine andere ihren Anfang\. Darum ist „der Herr nach dem Sabbat auferstanden[^bible-1b0f8de3-0568-472e-959e-88b90ecdb2f2]“\.
 
 ## Bibelverweise
 
