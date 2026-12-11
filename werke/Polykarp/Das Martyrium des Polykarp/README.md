@@ -6,11 +6,11 @@ Polykarp
 
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/polykarp/das-martyrium-des-polykarp) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-- [Kapitel 1](kapitel-001.md)
+- [Kapitel 1: Polykarp wartet wie Christus auf die Auslieferung: Wahre Liebe sucht auch die Rettung aller Brüder](kapitel-001.md)
 - [Kapitel 2: Christi Beistand und der Blick auf das ewige Leben lassen die Märtyrer den Qualen standhalten](kapitel-002.md)
 - [Kapitel 3: Germanicus macht durch seine Standhaftigkeit Mut; die Menge verlangt die Suche nach Polykarp](kapitel-003.md)
 - [Kapitel 4: Freiwillige Auslieferung verdient kein Lob, denn das Evangelium lehrt sie nicht](kapitel-004.md)
-- [Kapitel 5](kapitel-005.md)
+- [Kapitel 5: Polykarp betet auf dem Landgut für alle Kirchen und erkennt in einer Vision seinen bevorstehenden Feuertod](kapitel-005.md)
 - [Kapitel 6: Der Verrat aus dem eigenen Haus führt Polykarp zur Teilhabe an Christus, die Verräter aber zur Strafe des Judas](kapitel-006.md)
 - [Kapitel 7: Polykarps Gelassenheit und Gebet versetzen seine Verfolger in Staunen und bewegen viele zur Reue](kapitel-007.md)
 - [Kapitel 8: Polykarp will sein Leben nicht durch Kaiserkult retten und geht trotz Misshandlung unbeirrt ins Stadion](kapitel-008.md)
