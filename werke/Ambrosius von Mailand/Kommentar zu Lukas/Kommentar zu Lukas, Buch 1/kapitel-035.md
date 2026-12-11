@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Wir brauchen kein Zeugnis dafür, dass der heilige Johannes die Herzen sehr vieler Menschen bekehrt hat[^bible-b6656a44-49d7-4ab4-9511-2314608e63b8]: Die Schriften der Propheten und die Evangelien bestätigen es uns\. Denn die „Stimme eines Rufenden in der Wüste: Bereitet dem Herrn den Weg, macht seine Pfade gerade[^bible-1a08e0a3-ec83-4f8f-82cb-592c3840bcc3]“ und die Taufen, zu denen die Menschen in Scharen kamen[^bible-751d3944-8ff4-4f6f-ab62-39197c524126], zeigen, dass das bekehrte Volk beträchtliche Fortschritte gemacht hat\. Denn wer Johannes glaubt, glaubt Christus\. Der Wegbereiter Christi predigte ja nicht von sich selbst, sondern vom Herrn\. Deshalb heißt es:
 
-„Er wird vor dem Herrn hergehen im Geist und in der Kraft Elijas[^bible-94307d8d-22d1-464b-8b07-e85516504eb9]\.“
+„Er wird vor dem Herrn hergehen im Geist und in der Kraft Elias’[^bible-94307d8d-22d1-464b-8b07-e85516504eb9]\.“
 
 ## Bibelverweise
 
