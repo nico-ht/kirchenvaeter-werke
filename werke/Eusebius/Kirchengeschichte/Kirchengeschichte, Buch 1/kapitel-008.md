@@ -41,7 +41,7 @@ Zusätzlich zu diesen Dingen verzeichnet derselbe Schriftsteller, dass er vor se
 
 So war das Ende Herodes', der eine gerechte Strafe für das Morden der Kinder von Bethlehem erlitt, was das Ergebnis seiner Pläne gegen unseren Erlöser war\.
 
-Nach diesem erschien ein Engel in einem Traum Joseph in Ägypten und befahl ihm, mit dem Kind und seiner Mutter nach Judäa zu gehen, und offenbarte ihm, dass die, die dem Kind nach dem Leben trachteten, tot seien\. Dazu fügt der Evangelist hinzu: „Als er aber hörte, dass Archelaus anstelle seines Vaters Herodes regierte, fürchtete er sich, dorthin zu gehen; dennoch, nachdem er von Gott in einem Traum gewarnt worden war, wandte er sich in die Teile Galiläas\.“[^bible-ad7d089c-a1d4-4300-92ce-aedc6c3bd8e4]
+Nach diesem erschien ein Engel in einem Traum Josef in Ägypten und befahl ihm, mit dem Kind und seiner Mutter nach Judäa zu gehen, und offenbarte ihm, dass die, die dem Kind nach dem Leben trachteten, tot seien\. Dazu fügt der Evangelist hinzu: „Als er aber hörte, dass Archelaus anstelle seines Vaters Herodes regierte, fürchtete er sich, dorthin zu gehen; dennoch, nachdem er von Gott in einem Traum gewarnt worden war, wandte er sich in die Teile Galiläas\.“[^bible-ad7d089c-a1d4-4300-92ce-aedc6c3bd8e4]
 
 ## Bibelverweise
 

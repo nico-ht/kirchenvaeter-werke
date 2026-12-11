@@ -21,7 +21,7 @@ Wenn jemand behaupten sollte, dass all jene, die das Zeugnis der Gerechtigkeit g
 
 Sie kümmerten sich nicht um die Beschneidung des Körpers, und wir tun es auch nicht\. Sie kümmerten sich nicht um die Einhaltung der Sabbate, und wir tun es auch nicht\. Sie mieden keine bestimmten Arten von Speisen, noch hielten sie die anderen Unterscheidungen ein, die Mose zuerst seinen Nachkommen überliefert hatte, um als Symbole beachtet zu werden; auch die heutigen Christen tun solche Dinge nicht\.
 
- Aber sie kannten auch den Christus Gottes sehr gut; denn es wurde bereits gezeigt, dass er Abraham erschien, dass er Isaac Offenbarungen gab, dass er mit Jakob sprach, dass er mit Mose und den nachfolgenden Propheten kommunizierte\.
+ Aber sie kannten auch den Christus Gottes sehr gut; denn es wurde bereits gezeigt, dass er Abraham erschien, dass er Isaak Offenbarungen gab, dass er mit Jakob sprach, dass er mit Mose und den nachfolgenden Propheten kommunizierte\.
 
 Daher wirst du finden, dass diese göttlich begünstigten Männer mit dem Namen Christus geehrt wurden, gemäß der Stelle, der von ihnen sagt: „Berührt meine Christusse nicht, und tut meinen Propheten kein Leid\.“
 
