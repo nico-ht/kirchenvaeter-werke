@@ -1,0 +1,30 @@
+# Kommentar zu Römer, Buch 1 – Kapitel 4: Die Propheten verheißen mit Christus auch das Evangelium; das ewige Evangelium wird erst noch offenbart
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentar-zum-roemerbrief-buch-1#kapitel-04d8a0c5-0916-4a81-01d0-08df5764dafb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Das er zuvor durch seine Propheten in den heiligen Schriften verheißen hat[^bible-538ea9da-d3f6-56cc-bfc4-28075bdb1db8]\.“ Prüfe auch du als Leser, ob dies einfach so zu verstehen ist, dass das Evangelium von Gott durch die prophetischen Schriften verheißen wurde, oder zur Unterscheidung von einem anderen Evangelium, das Johannes in der Offenbarung das ewige nennt – jenem Evangelium, das erst offenbart werden soll, wenn der Schatten vergangen und die Wahrheit gekommen ist, wenn der Tod verschlungen und die Ewigkeit wiederhergestellt ist\. Zu diesem ewigen Evangelium dürften auch jene ewigen Jahre passen, von denen der Prophet sagt: „Und ich hatte die ewigen Jahre im Sinn[^bible-2ffbe017-941f-56e6-a660-501d8d1930c1]\.“ Ihm lässt sich auch jenes Buch des Lebens zuordnen, in dem, wie es heißt, die Namen der Heiligen geschrieben stehen; ebenso bei Daniel jene Bücher, die aufgetan wurden, als sich das Gericht niedersetzte[^bible-35ab017d-7904-5f34-a24c-b1078ceaec82], oder jene Bücher, von denen es beim Propheten Hesekiel heißt, sie seien innen und außen beschrieben[^bible-eeef8e7e-e00e-56bb-b079-d26f1c186252] – von all dem wird bezeugt, dass es ‚nicht mit Tinte, sondern mit dem Geist des lebendigen Gottes[^bible-a0040c32-2e50-5e9b-a746-d24d653f256a]‘ geschrieben ist\. Auch wenn es gefährlich erscheinen mag, darüber etwas zu Papier zu bringen, darf man doch die ‚Worte der Weisen und Rätsel[^bible-d4633e9a-09ad-5769-8ab8-1bab438cc2a8]‘ nicht achtlos übergehen, sondern muss sie mit feiner Schärfe des Geistes, soweit es die Sache zulässt, gleichsam wie durch einen Spiegel betrachten\. Denn vielleicht ist der, der als fleischgewordenes Wort denen erschien, die im Fleisch leben – wie der Apostel sagt: „Er wurde im Fleisch offenbart, im Geist gerechtfertigt, er erschien den Engeln[^bible-227bb3db-db60-5a81-9bb5-4f2e4734fe4c]“ –, auch den Engeln, als er ihnen erschien, nicht ohne Evangelium erschienen\. Schließlich erschien er auch uns Menschen nicht ohne Evangelium, zu denen er, wie er sagt, gesandt ist, ‚den Armen das Evangelium zu verkünden, die Gefangenen in die Freiheit zu entlassen[^bible-c687215f-a913-5273-9ebe-bc2ca4713ba4] und ein willkommenes Jahr des Herrn auszurufen[^bible-8c4c5253-8a0e-568f-a229-fbbb4821aa7b]‘\. Wenn er also, als er uns Menschen erschien, nicht ohne Evangelium erschien, legt die Folgerichtigkeit nahe, dass er auch der Ordnung der Engel nicht ohne Evangelium erschienen ist – vielleicht mit jenem, das wir oben nach dem Zeugnis des Johannes als das ewige Evangelium angeführt haben\. Ob man aber vermuten darf, dass er auch bei den übrigen himmlischen Ordnungen etwas Ähnliches vollbracht hat, indem er ihnen in der Gestalt erschien, die jeder einzelnen Ordnung eigen ist, und Frieden verkündete – da er ja ‚durch das Blut seines Kreuzes Frieden gestiftet hat nicht nur für das, was auf der Erde, sondern auch für das, was in den Himmeln ist[^bible-a345eede-5ddb-59dc-966e-1813db8c59f3]‘ –, das prüfe auch du bei dir selbst\. „Das er durch seine Propheten in den heiligen Schriften verheißen hat[^bible-538ea9da-d3f6-56cc-bfc4-28075bdb1db8]\.“ Was durch die Propheten über Christus vorausgesagt wurde, ist zugleich als Voraussage über das Evangelium zu verstehen, auch wenn der Evangelist Markus zwischen Christus und dem Evangelium zu unterscheiden scheint, wenn er sagt: „Wer Vater und Mutter und so weiter verlassen hat um meinetwillen oder um des Evangeliums willen[^bible-804d70cc-b82e-56b3-b186-6de9c3f45424]\.“ Solltest du aber ausdrücklich nach Verheißungen des Evangeliums suchen, wirst du sie bei den Propheten in Fülle finden, etwa jenes Wort: „Der Herr wird denen, die das Evangelium verkünden, das Wort mit großer Kraft geben[^bible-9469f102-b99a-5c66-9a5c-cd6444af27ac]“, und: „Wie schön sind die Füße derer, die Gutes als frohe Botschaft verkünden\![^bible-ef5ac228-1c59-5145-98f7-e10a6326ed7c]“ Darauf blickt auch das Wort: „Über die ganze Erde ist ihr Schall ausgegangen und bis an die Enden des Erdkreises ihre Worte[^bible-293c918b-8dd1-5498-bf63-23dc57172fb7]“, und: „Schnell läuft sein Wort[^bible-1d300012-0007-5c99-a246-3d56ecb25f34]“, sowie auch: „Siehe, ich sende viele Hirten und viele Jäger, und sie werden sie fangen auf jedem Berg und auf jedem Hügel[^bible-9f5e703a-9f22-5941-b1de-6069a8f6354c]\.“ Durch Jeremia wird also über das Evangelium verheißen, was nun Paulus sagt, dass Gott es ‚durch seine Propheten in den heiligen Schriften[^bible-538ea9da-d3f6-56cc-bfc4-28075bdb1db8] über seinen Sohn[^bible-df496b94-c0e2-5e31-afae-554cfbe7f61a]‘ verheißen hat\.
+
+## Bibelverweise
+
+[^bible-1d300012-0007-5c99-a246-3d56ecb25f34]: Ps 147,4
+[^bible-227bb3db-db60-5a81-9bb5-4f2e4734fe4c]: 1Tim 3,16
+[^bible-293c918b-8dd1-5498-bf63-23dc57172fb7]: Ps 18,5
+[^bible-2ffbe017-941f-56e6-a660-501d8d1930c1]: Ps 76,6
+[^bible-35ab017d-7904-5f34-a24c-b1078ceaec82]: Dan 7,10
+[^bible-538ea9da-d3f6-56cc-bfc4-28075bdb1db8]: Röm 1,2
+[^bible-804d70cc-b82e-56b3-b186-6de9c3f45424]: Mk 10,29
+[^bible-8c4c5253-8a0e-568f-a229-fbbb4821aa7b]: Lk 4,19
+[^bible-9469f102-b99a-5c66-9a5c-cd6444af27ac]: Ps 67,12
+[^bible-9f5e703a-9f22-5941-b1de-6069a8f6354c]: Jer 16,16
+[^bible-a0040c32-2e50-5e9b-a746-d24d653f256a]: 2Kor 3,3
+[^bible-a345eede-5ddb-59dc-966e-1813db8c59f3]: Kol 1,20
+[^bible-c687215f-a913-5273-9ebe-bc2ca4713ba4]: Lk 4,18
+[^bible-d4633e9a-09ad-5769-8ab8-1bab438cc2a8]: Spr 1,6
+[^bible-df496b94-c0e2-5e31-afae-554cfbe7f61a]: Röm 1,3
+[^bible-eeef8e7e-e00e-56bb-b079-d26f1c186252]: Hes 2,10
+[^bible-ef5ac228-1c59-5145-98f7-e10a6326ed7c]: Jes 52,7

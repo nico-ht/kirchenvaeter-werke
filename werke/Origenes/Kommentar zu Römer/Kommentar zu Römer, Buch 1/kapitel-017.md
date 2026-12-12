@@ -1,0 +1,16 @@
+# Kommentar zu Römer, Buch 1 – Kapitel 17: Die Weisen erkennen Gott aus der Schöpfung, doch im Götzendienst verlieren sie sein Bild in sich selbst
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentar-zum-roemerbrief-buch-1#kapitel-acb5fe4e-c56a-4ef5-01dd-08df5764dafb).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Denn sein Unsichtbares wird seit der Erschaffung der Welt durch das, was gemacht ist, mit dem Verstand geschaut, ebenso seine ewige Kraft und Gottheit, sodass sie unentschuldbar sind\. Denn obwohl sie Gott erkannt hatten, haben sie ihn nicht als Gott gepriesen oder ihm gedankt, sondern sind in ihren Gedanken nichtig geworden, und ihr unverständiges Herz wurde verfinstert\. Indem sie behaupteten, weise zu sein, wurden sie dumm und vertauschten die Herrlichkeit des unvergänglichen Gottes mit dem Abbild nach der Gestalt eines vergänglichen Menschen sowie von Vögeln, Vierfüßern und Kriechtieren[^bible-bec6d6c4-22b4-53b1-8865-7134d0083c0f]\.“ Fast all diese einzelnen Punkte wurden im Vorhergehenden bereits erörtert\. Wir haben nämlich gesagt, dass diese Worte zwar allen Menschen gelten, die über eine natürliche Vernunft verfügen, ganz besonders aber auf die Weisen dieser Welt und auf jene zielen, die Philosophen genannt werden\. Ihre eigentliche Wissenschaft besteht ja darin, die Geschöpfe der Welt und alles, was in ihr gemacht ist, zu untersuchen und aus dem Sichtbaren mit der Vernunft auf das Unsichtbare zu schließen\. Man muss jedoch wissen, dass er hier mit dem ‚Unsichtbaren‘, das er nennt, Geschöpfe meint\. Über sie schreibt derselbe Apostel auch an einer anderen Stelle, dass alles durch ihn – das heißt durch Jesus Christus – geschaffen ist, sei es im Himmel, sei es auf der Erde, Sichtbares und Unsichtbares[^bible-a5aeebe3-6347-5521-8c0f-3c000faa1a1e]\. Und deshalb fügt er zu dem, was er als das ‚Unsichtbare‘ bezeichnet hat, hinzu: „Und seine ewige Kraft und Gottheit[^bible-8a21b8ab-a656-5866-b083-545b0e1ec14d]\.“ Die Kraft Gottes, die ewig ist, und seine Gottheit, die ebenso ewig ist, werden also durch Rückschlüsse aus der Schöpfung erkannt\. Die Kraft ist es, durch die er alles lenkt; die Gottheit ist es, durch die er das All erfüllt\. Dadurch werden sie also unentschuldbar: Obwohl sie Gott erkannt haben, da Gott sich ihnen offenbarte, verehrten sie ihn nicht, wie es ihm gebührt, und dankten ihm nicht\. Vielmehr verloren sie durch die Nichtigkeit ihrer Gedanken, während sie in Gott nach Gestalten und Bildern suchten, in sich selbst das Bild Gottes\. Und die sich im Licht der Weisheit zu rühmen schienen, stürzten in die tiefe Finsternis der Dummheit hinab\. Denn was ist so abscheulich, so dunkel und so finster, wie die Herrlichkeit Gottes in das körperliche und vergängliche Abbild einer menschlichen Gestalt umzuwandeln, wie es bei denen Brauch ist, die Götzenbilder verehren, und die Erhabenheit der göttlichen Majestät Vögeln, Vierfüßern und Kriechtieren gleichzusetzen?
+
+## Bibelverweise
+
+[^bible-8a21b8ab-a656-5866-b083-545b0e1ec14d]: Röm 1,20
+[^bible-a5aeebe3-6347-5521-8c0f-3c000faa1a1e]: Kol 1,16
+[^bible-bec6d6c4-22b4-53b1-8865-7134d0083c0f]: Röm 1,20–Röm 1,23
