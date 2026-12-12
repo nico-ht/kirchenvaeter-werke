@@ -7,6 +7,8 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-philadelphier#kapitel-d3091fa4-7f2a-47bd-5e7c-08ddc6e06252).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Auch die Priester waren gut, aber der Hohepriester, dem das Allerheiligste anvertraut ist, ist besser; ihm allein sind die verborgenen Dinge Gottes anvertraut, denn er selbst ist die Tür des Vaters, durch die Abraham, Isaak, Jakob, die Propheten, die Apostel und die Kirche eintreten\. All diese kommen in der Einheit Gottes zusammen\.
+Gut sind auch die Priester, besser aber ist der Hohepriester, dem das Allerheiligste anvertraut ist, dem allein das Verborgene Gottes anvertraut ist\. Er selbst ist die Tür zum Vater[^bible-acc2d72e-78e7-596a-8294-06ba92ff113a], durch die Abraham, Isaak, Jakob, die Propheten, die Apostel und die Kirche eintreten\. Das alles mündet in die Einheit Gottes\. Doch das Evangelium hat etwas Besonderes voraus: das Kommen unseres Herrn Jesus Christus, sein Leiden und seine Auferstehung\. Denn die geliebten Propheten haben auf ihn hin verkündigt, das Evangelium aber ist die Vollendung der Unvergänglichkeit\. Alles zusammen ist gut, wenn ihr in Liebe glaubt\.
 
-Doch das Evangelium besitzt etwas Einzigartiges, nämlich das Kommen des Erlösers, unseres Herrn Jesus Christus, sein Leiden und die Auferstehung\. Denn die geliebten Propheten predigten in Erwartung seiner Ankunft, aber das Evangelium ist das unvergängliche vollendete Werk\. All diese Dinge zusammen sind gut, wenn ihr mit Liebe glaubt\.
+## Bibelverweise
+
+[^bible-acc2d72e-78e7-596a-8294-06ba92ff113a]: Joh 10,9
