@@ -1,0 +1,33 @@
+# Brief an Patiens über die Versorgung der Hungernden – Kapitel 1: Dank für Bischof Patiens’ kostenlose Getreidehilfe für das vom Hunger getroffene Gallien und die Arverner
+
+Autor: Sidonius Apollinaris
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sidonius-apollinaris/brief-an-patiens-ueber-die-versorgung-der-hungernden#kapitel-df334806-cd08-4920-55b4-08df56a1950b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sidonius grüßt den Herrn Vater Patiens\.
+
+Der eine mag diesen, ein anderer jenen dafür halten, zu seinem eigenen Wohl zu leben\. Ich aber meine, dass vor allem der zu seinem eigenen Wohl lebt, der für das Wohl anderer lebt und der aus Mitleid mit dem Unglück und der Not der Gläubigen schon auf Erden himmlische Werke tut\. „Worauf willst du damit hinaus?“, fragst du\. Genau auf dich zielt dieser Gedanke vor allen anderen, hochgesegneter Vater\! Denn dir genügt es nicht, nur in den Nöten zu helfen, die du selbst kennst\. Vielmehr spannst du das Netz deiner Liebe bis an die äußersten Grenzen Galliens aus und hast bei den Bedürftigen stets zuerst ihre Notlage im Blick, noch bevor du ihre Person zu Gesicht bekommst\.
+
+Niemandem schadet seine Mittellosigkeit oder Schwäche, wenn er dich nicht selbst aufsuchen kann\. Denn du kommst mit deinen Händen dem zuvor, der es auf seinen Füßen nicht zu dir schafft\. Deine Wachsamkeit reicht bis in fremde Provinzen hinein, und deine Fürsorge breitet sich weit aus, um die Bedrängnis selbst der Fernen zu lindern\. Weil dich die Scham der Abwesenden häufig nicht weniger bewegt als das Klagen der Anwesenden, hast du schon oft die Tränen von Menschen getrocknet, deren Augen du nie gesehen hast\.
+
+Ich übergehe, was du täglich angesichts der Not verarmter Bürger in rastlosen Nachtwachen, Gebeten und Ausgaben auf dich nimmst\. Ich übergehe, dass du stets mit solchem Maß lebst und man dich gleichermaßen als so gastfreundlich wie als so enthaltsam kennt, dass bekanntlich der dort residierende König unaufhörlich deine Gastmähler lobt und die Königin dein Fasten\. Ich übergehe auch, mit wie viel Pracht du die dir anvertraute Kirche verschönerst, sodass jeder Betrachter unschlüssig ist, ob die neuen Bauten herrlicher emporwachsen oder die alten besser instand gesetzt werden\.
+
+Ich übergehe, dass durch dich an sehr vielen Orten die Grundmauern von Basiliken emporwachsen und ihr Schmuck sich verdoppelt\. Während vieles im Bestand des Glaubens durch deine Anordnungen zunimmt, schrumpft allein die Zahl der Häretiker\. In einer Art apostolischer Jagd fängst du die wilden Gemüter der Photinianer in den Netzen geistlicher Predigt, und die nunmehr folgsamen Barbaren weichen, sooft sie vom Wort überführt werden, nicht von deinen Spuren, bis du sie als überaus erfolgreicher Seelenfischer[^bible-c4b266fb-aa57-530b-a2fe-7ba2bdd59d44] aus dem tiefen Strudel des Irrtums herausgezogen hast\.
+
+Einiges davon teilst du vielleicht dennoch mit deinen übrigen Amtsbrüdern\. Doch das eine steht dir, wie die Rechtsgelehrten sagen, gewissermaßen als Vorzugsrecht allein zu, und nicht einmal deine Bescheidenheit kann es bestreiten: Nach der Verwüstung durch die Goten und nachdem die Saaten vom Feuer vernichtet waren, hast du auf eigene Kosten kostenloses Getreide gegen die allgemeine Not durch das verödete Gallien geschickt\. Dabei hättest du den vom Hunger ausgezehrten Völkern schon überreich geholfen, selbst wenn diese Lieferung zum Verkauf bestimmt gewesen wäre und nicht als Geschenk\! Wir sahen die Straßen eng werden vor deinen Getreidefuhren\. Wir sahen entlang der Ufer von Saône und Rhône nicht nur einen einzigen Speicher, den du als Einzelner gefüllt hattest\.
+
+Da mögen die erfundenen Sagen der Heiden zurücktreten und jener Triptolemos, der wegen der Entdeckung der neuen Ähren gleichsam in den Himmel erhoben wurde und den sein Griechenland – berühmt durch seine Baumeister, Maler und Bildhauer – in Tempeln verehrte, in Statuen formte und in Bildern darstellte\. Eine ungewisse Sage dichtet ihm an, er sei mit zwei Schiffen, denen die Dichter später die Gestalt von Drachen gaben, bei noch rohen, aus Dodona stammenden Völkern umhergezogen und habe das unbekannte Saatgut verbreitet\. Du aber hast – ganz zu schweigen von deiner Freigebigkeit im Landesinneren – aus deinen Kornspeichern statt bloß zweier Schiffe gleich zwei ganze Flüsse gefüllt, um die Städte am Tyrrhenischen Meer mit Nahrung zu versorgen\.
+
+Sollte aber der fromme Mann, dem dieses Lob gilt, an den griechischen Beispielen des eleusinischen Aberglaubens als unpassend Anstoß nehmen, dann wollen wir – bei aller Ehrfurcht vor dem tieferen geistlichen Sinn – zum Vergleich die geschichtliche Umsicht des ehrwürdigen Patriarchen Josef heranziehen\. Gegen die Missernte, die auf die sieben fruchtbaren Jahre folgen sollte[^bible-63b234bd-ccf1-51f9-a04e-7bd5149e2382], konnte er leicht Vorsorge treffen, weil er sie vorausgesehen hatte\. Nach sittlichem Maßstab ist jedoch in meinen Augen derjenige um nichts geringer, der in einer ähnlich hereinbrechenden Not nicht weissagt und dennoch zu Hilfe kommt\.
+
+Auch wenn ich deshalb nicht vollständig ermessen kann, wie großen Dank dir die Grundbesitzer von Arles, Riez, Avignon, Orange, Alba, Valence und der Stadt der Tricastiner abstatten – denn es ist schwer, die Dankgebete derer bis auf den letzten Pfennig abzumessen, von denen man weiß, dass sie ihren Lebensunterhalt ohne einen einzigen Pfennig erhalten haben –, so danke ich dir doch im Namen der Stadt der Arverner überaus herzlich\. Dass du dir vornahmst, ihr zu helfen, dazu bewog dich weder die Zugehörigkeit zur selben Provinz noch die Nähe der Stadt, weder ein günstiger Flussweg noch das Angebot einer Bezahlung\.
+
+Darum sprechen dir durch mich alle jene übergroßen Dank aus, die durch den Überfluss deines Brotes wieder genug zum Leben bekamen\. Wenn ich nun die Aufgaben dieses mir übertragenen Auftrags ausreichend erfüllt habe, werde ich vom Gesandten zum Boten\. Du sollst es gleich wissen: Durch ganz Aquitanien trägt man deinen Ruhm\. Du wirst geliebt und gelobt, ersehnt und verehrt, in allen Herzen und in allen Gebeten\. Mitten in den Übeln dieser Zeit bist du ein guter Bischof, ein guter Vater und ein gutes Erntejahr für Menschen, für die es sich gelohnt hat, dass ihr Hunger zur Probe wurde, wenn anders deine Großzügigkeit nicht hätte erprobt werden können\. Bitte gedenke unser, Herr Vater\!
+
+## Bibelverweise
+
+[^bible-63b234bd-ccf1-51f9-a04e-7bd5149e2382]: Gen 41,29–Gen 41,36
+[^bible-c4b266fb-aa57-530b-a2fe-7ba2bdd59d44]: Mt 4,19
