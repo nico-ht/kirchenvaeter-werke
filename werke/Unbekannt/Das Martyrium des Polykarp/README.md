@@ -1,10 +1,10 @@
 # Das Martyrium des Polykarp
 
-Polykarp
+Unbekannt
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/polykarp/das-martyrium-des-polykarp) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-polykarp) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Polykarp wartet wie Christus auf die Auslieferung: Wahre Liebe sucht auch die Rettung aller Brüder](kapitel-001.md)
 - [Kapitel 2: Christi Beistand und der Blick auf das ewige Leben lassen die Märtyrer den Qualen standhalten](kapitel-002.md)
