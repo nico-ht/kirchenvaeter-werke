@@ -7,4 +7,10 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-roemer#kapitel-bdc5f23f-e027-47ce-60f5-08ddc5c2d52d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ihr habt niemals jemanden beneidet; ihr habt andere gelehrt\. Und mein Wunsch ist, dass die Anweisungen, die ihr beim Lehren von Jüngern gibt, in Kraft bleiben\. Betet nur, dass ich sowohl äußerlich als auch innerlich Kraft habe, damit ich nicht nur darüber rede, sondern es auch tun möchte, damit ich nicht nur als Christ bezeichnet werde, sondern tatsächlich einer bin\. Denn wenn ich einer bin, kann ich auch so genannt werden, und dann werde ich treu sein, wenn ich für die Welt nicht mehr sichtbar bin\. Nichts, was sichtbar ist, ist gut\. Denn unser Gott, Jesus Christus, ist jetzt sichtbarer, da er im Vater ist\. Das Werk beruht nicht auf überzeugender Rhetorik; vielmehr ist das Christentum am größten, wenn es von der Welt gehasst wird\.
+Ihr habt niemals jemanden beneidet, ihr habt andere gelehrt\. Ich aber wünsche, dass auch das fest bestehen bleibt, was ihr als Lehrer euren Schülern auftragt\. Erbittet für mich nur Kraft von innen und von außen, damit ich nicht nur davon spreche, sondern es auch will – damit ich nicht nur Christ genannt werde, sondern als solcher befunden werde\. Denn wenn ich als solcher befunden werde, darf ich auch so genannt werden und dann erst treu sein, wenn ich für die Welt nicht mehr sichtbar bin\.
+
+Nichts Sichtbares ist ewig\. Denn was man sieht, ist vergänglich, was man aber nicht sieht, ist ewig\.[^bible-ed8dfd83-f4f2-5602-a7ea-1b592609cbed] Denn unser Gott Jesus Christus zeigt sich umso deutlicher, da er im Vater ist\. Nicht bloß eine Sache des Schweigens, sondern der Größe ist das Christentum\.
+
+## Bibelverweise
+
+[^bible-ed8dfd83-f4f2-5602-a7ea-1b592609cbed]: 2Kor 4,18
