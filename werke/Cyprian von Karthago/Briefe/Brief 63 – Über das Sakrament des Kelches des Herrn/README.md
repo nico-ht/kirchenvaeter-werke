@@ -4,7 +4,7 @@ Cyprian von Karthago
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/brief-63-ueber-das-sakrament-des-kelches-des-herrn) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-63) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Cyprian schreibt auf Gottes Geheiß, um Irrende zur Überlieferung des Herrn zurückzuführen](kapitel-001.md)
 - [Kapitel 2: Christus ist der wahre Weinstock: Im Kelch zu seinem Gedächtnis wird sein Blut durch Wein offenbar](kapitel-002.md)

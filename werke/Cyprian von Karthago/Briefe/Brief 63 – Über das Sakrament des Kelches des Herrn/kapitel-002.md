@@ -4,10 +4,10 @@ Autor: Cyprian von Karthago
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/brief-63-ueber-das-sakrament-des-kelches-des-herrn#kapitel-da65809c-12a4-4ac4-e580-08dd2f5bc8e8).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-63#kapitel-da65809c-12a4-4ac4-e580-08dd2f5bc8e8).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wisse daher, dass ich ermahnt worden bin, dass bei der Darbringung des Kelches die Tradition des Herrn beachtet werden muss und dass von uns nichts getan werden darf, außer dem, was der Herr zuerst in unserem Namen getan hat, nämlich dass der Kelch, der zu Seiner Erinnerung dargebracht wird, mit Wein vermischt angeboten werden soll\. Denn wenn Christus sagt: „Ich bin der wahre Weinstock\.“[^bible-6ad73bd1-a3af-4d8c-bd95-185c061e0f91], so ist das Blut Christi gewiss nicht Wasser, sondern Wein; auch kann Sein Blut, durch das wir erlöst und lebendig gemacht werden, nicht im Kelch erscheinen, wenn im Kelch kein Wein ist, durch den das Blut Christi offenbar wird, was durch das Sakrament und das Zeugnis aller Schrift erklärt wird\.
+Wisse aber, dass ich ermahnt worden bin, dass bei der Darbringung des Kelches die Überlieferung des Herrn bewahrt wird und von uns nichts anderes getan wird als das, was der Herr zuerst für uns getan hat: Der Kelch, der zu seinem Gedächtnis dargebracht wird, muss mit Wein gemischt dargebracht werden\. Denn da Christus sagt: „Ich bin der wahre Weinstock[^bible-6ad73bd1-a3af-4d8c-bd95-185c061e0f91]“, ist das Blut Christi ganz gewiss nicht Wasser, sondern Wein\. Auch kann sein Blut, durch das wir erlöst und lebendig gemacht worden sind, nicht als im Kelch vorhanden gelten, wenn im Kelch der Wein fehlt, durch den das Blut Christi gezeigt wird, das im Geheimnis und Zeugnis aller Schriften verkündet wird\.
 
 ## Bibelverweise
 
