@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Briefe](Briefe/) · 8 Werke
+- [Briefe](Briefe/) · 9 Werke
 - [Zeugnisse an Quirinus](Zeugnisse%20an%20Quirinus/) · 1 Werk
 
 ## Einzelwerke

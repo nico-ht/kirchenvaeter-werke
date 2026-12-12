@@ -119,6 +119,13 @@
     "contentRevision": "sha256:895c2f9e163772dfaf2af7bb2683e830f0b316567c94ec911fbb64ae748e9097"
   },
   {
+    "workId": "7a778b05-9ddf-4b23-120e-08df56a16a11",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Aeterne rerum conditor – Morgenhymnus",
+    "directory": "werke/Ambrosius von Mailand/Aeterne rerum conditor – Morgenhymnus",
+    "contentRevision": "sha256:7b035977c0f72faec564a3dd8946e2af529b6bd168fbc7c1762f545b0c41f643"
+  },
+  {
     "workId": "4dc440c9-c99b-4c88-ae29-08df55ed0845",
     "authorName": "Ambrosius von Mailand",
     "title": "Brief 50 an Chromatius über Bileam",
@@ -390,6 +397,13 @@
     "title": "Sechstagewerk, Buch 6",
     "directory": "werke/Ambrosius von Mailand/Sechstagewerk/Sechstagewerk, Buch 6",
     "contentRevision": "sha256:460d2beea63b51d9dccc5139d1c347256a7feae4cc18e9f78d6c4a3a57d27e84"
+  },
+  {
+    "workId": "02df9d33-6994-4b2d-93a0-08df5700db99",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Splendor paternae gloriae – Glanz der Herrlichkeit des Vaters",
+    "directory": "werke/Ambrosius von Mailand/Splendor paternae gloriae – Glanz der Herrlichkeit des Vaters",
+    "contentRevision": "sha256:35bad74026e24889350735496149b0883e1bd48652113a1d77c63180ea345ec9"
   },
   {
     "workId": "7bf2a7af-28fb-45d9-5a9d-08df1c172963",
@@ -882,6 +896,13 @@
     "contentRevision": "sha256:68508ae036eb298e3cbcc531c45ad95d7803befb798b2a5b2fd33c69eece3f8f"
   },
   {
+    "workId": "5de582ea-b312-4957-e6f7-08df5764d704",
+    "authorName": "Athanasius",
+    "title": "Trostbrief an Abt Orsisius zum Tod Theodors",
+    "directory": "werke/Athanasius/Trostbrief an Abt Orsisius zum Tod Theodors",
+    "contentRevision": "sha256:f32cebbe266a8e7725e114bdb775020f838f354eaeda907b4d2b779eb2d819ec"
+  },
+  {
     "workId": "215faf77-8038-4a60-eb68-08df52bb1a7c",
     "authorName": "Athanasius",
     "title": "Verteidigung seiner Flucht",
@@ -957,6 +978,13 @@
     "title": "3. Schrift von der wörtlichen Auslegung von Genesis",
     "directory": "werke/Augustinus/Die wörtliche Auslegung von Genesis/3. Schrift von der wörtlichen Auslegung von Genesis",
     "contentRevision": "sha256:e1ab8a650addd5e1d358052d80e479e10be71237c6cd47429033538ca5186edf"
+  },
+  {
+    "workId": "63d3040e-086c-44be-939e-08df5700db99",
+    "authorName": "Augustinus",
+    "title": "340. Predigt zum Jahrestag der Bischofsweihe",
+    "directory": "werke/Augustinus/Predigten/340. Predigt zum Jahrestag der Bischofsweihe",
+    "contentRevision": "sha256:967318ec825698d89963687f2f2f4571fb1d40531f75e4bc0ba383f59aefd8b5"
   },
   {
     "workId": "74ce86d0-5321-4359-45c3-08df133193d4",
@@ -2667,32 +2695,39 @@
     "contentRevision": "sha256:f42157c08cdedb86338a771f82ff1323179bc07c8529730e2ba44aff74d352ad"
   },
   {
-    "workId": "3d320200-f0bd-47e2-6635-08dea9eff3bb",
+    "workId": "600cf12b-0069-4290-9d46-08df57c4ebf2",
     "authorName": "Cyprian von Karthago",
-    "title": "Brief 58",
-    "directory": "werke/Cyprian von Karthago/Briefe/Brief 58",
-    "contentRevision": "sha256:7f30033f0d9d9441e827f342b557024350c92fbf8238082a3b2613a0d10d5564"
+    "title": "Brief 1 – An Klerus und Gemeinde in Furni",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 1 – An Klerus und Gemeinde in Furni",
+    "contentRevision": "sha256:3369c9be3de131466489a3448d84bd278214b9c2c73e024f826a999757beec3f"
   },
   {
     "workId": "ecafd7ee-d7c2-4173-e276-08dd2f5b6104",
     "authorName": "Cyprian von Karthago",
-    "title": "Brief 60 - Schauspieler abgelehnt",
-    "directory": "werke/Cyprian von Karthago/Briefe/Brief 60 - Schauspieler abgelehnt",
-    "contentRevision": "sha256:f569e563fea623a9e79b4cb442abfda66b09cf884963bc2d3afcb30983b258fa"
+    "title": "Brief 2 – An Eucratius (Schauspieler abgelehnt)",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 2 – An Eucratius (Schauspieler abgelehnt)",
+    "contentRevision": "sha256:1af6a9f6fbc983b4dd7fc8504f6c66affb88e11cfb085aecdeeed3ffffd6b9c4"
   },
   {
     "workId": "a3d4b962-2a93-4c64-e02b-08df52555739",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 62 – Freikauf der Gefangenen",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 62 – Freikauf der Gefangenen",
-    "contentRevision": "sha256:59e383415185c7f828a92cc0e9058df2d2c084145534c12fdadcb360166598e9"
+    "contentRevision": "sha256:663bafc9272bb7ca52acb1cc2dd890785406304dd37362b2775012a25987c247"
   },
   {
     "workId": "dc1a6ded-80b6-44b1-e275-08dd2f5b6104",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 63 – Über das Sakrament des Kelches des Herrn",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 63 – Über das Sakrament des Kelches des Herrn",
-    "contentRevision": "sha256:ee9a8394ca5313edceabbcbccd713bbb27c5b960ff97731247e6e037cd0e642d"
+    "contentRevision": "sha256:1f4d4afd795fdf359899d660cebafd81cef1e6ba2856d29d03ce158d76750b1a"
+  },
+  {
+    "workId": "3d320200-f0bd-47e2-6635-08dea9eff3bb",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 64 – An Fidus über die Kindertaufe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 64 – An Fidus über die Kindertaufe",
+    "contentRevision": "sha256:93e89c2b27e0e72cd0803354a7a8f3b01ba25be455a6daf18bba422882957615"
   },
   {
     "workId": "7fe87615-7cd3-48ec-b9d1-08dd081b599a",
@@ -2706,21 +2741,21 @@
     "authorName": "Cyprian von Karthago",
     "title": "Brief 76 – An die Bekenner in den Bergwerken",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 76 – An die Bekenner in den Bergwerken",
-    "contentRevision": "sha256:987e7887d3cf0e7df7606c12b65748afbd3f78757cd3ac2c4aeaadfa9013052e"
+    "contentRevision": "sha256:36541fc7625d402e03e3d62f37a1747f7155c554897637a39cf7eec596b85ef8"
   },
   {
     "workId": "9177d699-46f2-4452-e02d-08df52555739",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 80 – Über die Verfolgung unter Valerian",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 80 – Über die Verfolgung unter Valerian",
-    "contentRevision": "sha256:de56d9528ef485d655276906cb1d60960bb17bbd8667135d55c63c605baf57d6"
+    "contentRevision": "sha256:0712ba3877aa33e0485333dc9fb7cb5abed1feeca804effbcda23ae99c59cf33"
   },
   {
     "workId": "2f6ef46b-dbff-4588-e02e-08df52555739",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 81 – Letzter Brief an Klerus und Gemeinde",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 81 – Letzter Brief an Klerus und Gemeinde",
-    "contentRevision": "sha256:684b7c51dec0750c3e584ee131961f133f82a21bbb910c929f339b09e96cc6bc"
+    "contentRevision": "sha256:32cb80310bd9dba993ccdb3867026420fc86aa341f7f81e431a2ecfbcd4a1aae"
   },
   {
     "workId": "d365cfb6-04f1-4895-cccd-08dd2abb5377",
@@ -4606,6 +4641,13 @@
     "contentRevision": "sha256:2f21aa7dfdd90e58f9b9ae93ac3af36a61f0ca57ccfa240b1f6ade85fd006014"
   },
   {
+    "workId": "741b9e4a-6370-4c4b-93a1-08df5700db99",
+    "authorName": "Hilarius von Poitiers",
+    "title": "Brief an Abra",
+    "directory": "werke/Hilarius von Poitiers/Brief an Abra",
+    "contentRevision": "sha256:bff43c27b1316d43aba6efab45e60760ef80174d281799d9677f2c5c17482246"
+  },
+  {
     "workId": "fef40bb5-2365-4f8b-68b5-08df29e2ae28",
     "authorName": "Hilarius von Poitiers",
     "title": "Gegen Auxentius von Mailand",
@@ -4666,49 +4708,49 @@
     "authorName": "Ignatius von Antiochien",
     "title": "Brief an Polykarp",
     "directory": "werke/Ignatius von Antiochien/Briefe/Brief an Polykarp",
-    "contentRevision": "sha256:48661a341838875ac65f928bc695de92b54282338f0a17d2a5541a55920f06fb"
+    "contentRevision": "sha256:77b8ee62410dc75f90ba86faaefe6b38b50c5b323d1b78a175ea5ad285bcf12f"
   },
   {
     "workId": "b975cd1f-32de-49cb-70eb-08dd19508cd9",
     "authorName": "Ignatius von Antiochien",
     "title": "Brief an die Epheser",
     "directory": "werke/Ignatius von Antiochien/Briefe/Brief an die Epheser",
-    "contentRevision": "sha256:7ea873ff9f925a8df4af35f27823898ef2bc2b8a01dd81a1af20e1d2c87d3c3f"
+    "contentRevision": "sha256:b4ef9b8efb5333af973788548e2d41a20c5a91bd31ae2012670280da2d8b4ec9"
   },
   {
     "workId": "061859cd-4425-4f0e-70ec-08dd19508cd9",
     "authorName": "Ignatius von Antiochien",
     "title": "Brief an die Magnesier",
     "directory": "werke/Ignatius von Antiochien/Briefe/Brief an die Magnesier",
-    "contentRevision": "sha256:dda3fe9d22e1e0ba0a78998fc69afe05377f9487491ca676ee783f2949ff8919"
+    "contentRevision": "sha256:a167fc0531504223011da03ad77e2f2f6402adbdc56577448d8e60ed33bf7336"
   },
   {
     "workId": "a4e1d498-1f95-4d57-70f2-08dd19508cd9",
     "authorName": "Ignatius von Antiochien",
     "title": "Brief an die Philadelphier",
     "directory": "werke/Ignatius von Antiochien/Briefe/Brief an die Philadelphier",
-    "contentRevision": "sha256:ea3a251d3252bbdbab7feef22c773095dcde887bb2675566c398b76f73dbe2e4"
+    "contentRevision": "sha256:d00ded5464694f5e44944b84974c55ee7a3aabad3b3077029983e0885992cf2d"
   },
   {
     "workId": "aa92d2c4-87dd-4f8f-70ed-08dd19508cd9",
     "authorName": "Ignatius von Antiochien",
     "title": "Brief an die Römer",
     "directory": "werke/Ignatius von Antiochien/Briefe/Brief an die Römer",
-    "contentRevision": "sha256:ddcbbf75b058e5938627871c6b176ab361a3267df2fe135e80c5a5974e0edb1c"
+    "contentRevision": "sha256:69e6a78fd5059d0f7ac6864e0daea3a0ab96824315d23286fe8080f80c26882b"
   },
   {
     "workId": "d3bb9758-89c5-46fe-70f3-08dd19508cd9",
     "authorName": "Ignatius von Antiochien",
     "title": "Brief an die Smyrnäer",
     "directory": "werke/Ignatius von Antiochien/Briefe/Brief an die Smyrnäer",
-    "contentRevision": "sha256:2124be3772ceab302d205a44314542ba4319dc803421db77c305e01499f9422c"
+    "contentRevision": "sha256:47b5d01fceebf1bf49270bd7f01883a8eeaab15372515a2262a2b00c58b10d5c"
   },
   {
     "workId": "1519dd3e-6bb1-43fc-70f0-08dd19508cd9",
     "authorName": "Ignatius von Antiochien",
     "title": "Brief an die Trallianer",
     "directory": "werke/Ignatius von Antiochien/Briefe/Brief an die Trallianer",
-    "contentRevision": "sha256:899db4141faf8f310f1e03f370d0407e38a490d161bc6af91c3388eeae030bdd"
+    "contentRevision": "sha256:af8b17074c1af49738ce682d4461863391c2146d2fb713e8943c6f7bc1bd4ab6"
   },
   {
     "workId": "0796ccb7-603e-44fa-58ea-08def5890780",
@@ -7578,7 +7620,7 @@
     "authorName": "Justin der Märtyrer",
     "title": "2. Apologie",
     "directory": "werke/Justin der Märtyrer/2. Apologie",
-    "contentRevision": "sha256:656fc142861a8ae6472a32fbf593b3ff6c651d26e0f6dd7f88afd970047b780c"
+    "contentRevision": "sha256:a848240a80a11c828e77ef76b443789175433f2f6d9990cd2a6cfa05e24503c9"
   },
   {
     "workId": "7a308e4f-a420-4a23-124c-08dde3b93e89",
@@ -9940,11 +9982,95 @@
     "contentRevision": "sha256:127eb5b41560d50ed68b36a989f97619af5949e785b44a90d18e9ac0100e9ef6"
   },
   {
+    "workId": "a01efa19-818f-4ef2-9214-08deacf8527a",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 1",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 1",
+    "contentRevision": "sha256:fc65a644eb400901b36cbd65041251c653b5d70bacebe721ec3900f4ae242f68"
+  },
+  {
+    "workId": "d167eedd-2bea-4742-918e-08df200aaa32",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 10",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 10",
+    "contentRevision": "sha256:88d65ef27ec25f9856b7f31b6f8347a513ea5241646f9a323f5f8dd30cd8172f"
+  },
+  {
+    "workId": "89b31f4e-b1a9-463a-55b9-08dee4bd3e57",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 2",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 2",
+    "contentRevision": "sha256:8b41a291573185ca70de28d1e1facaf7b91bf0a46708c1c23123a3d8016514ae"
+  },
+  {
+    "workId": "e9b9bfda-ee3f-4228-330d-08deae0a27b1",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 3",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 3",
+    "contentRevision": "sha256:d0c1973ed3661d771863607c3dc71e117567ad2e306ddb08a3301cfab058a8e6"
+  },
+  {
+    "workId": "67726114-7547-4b61-35b7-08df28a55220",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 4",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 4",
+    "contentRevision": "sha256:b3c62b761461b49d635d5d12e292bdb692bdb6fc06533166ce77a23be9345b36"
+  },
+  {
+    "workId": "0957e2c6-022a-46ed-01a9-08dea9eae948",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 5",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 5",
+    "contentRevision": "sha256:ae6f5350e745bacc75781f298f6e99349f4a989d63a3021a851f93f9af41dad6"
+  },
+  {
+    "workId": "fe496dd6-6ad0-42a3-979b-08df1efbfc61",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 6",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 6",
+    "contentRevision": "sha256:d24db1e4366173031b5efff15c732e34a931b01b5cd9184e8609b538ebc2ea4a"
+  },
+  {
+    "workId": "6232d48d-7cd5-44a9-e6f8-08df5764d704",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 7",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 7",
+    "contentRevision": "sha256:31c9a778fc6b87adae32a2a60e76743b7f681673d0e2dfb97c459c016c77c904"
+  },
+  {
+    "workId": "fe9b6cba-d524-42f8-f3af-08df2bc1c26d",
+    "authorName": "Origenes",
+    "title": "Kommentar zu Römer, Buch 9",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zu Römer, Buch 9",
+    "contentRevision": "sha256:ba1763d5b3b6b3f5cf20d26e8f71e3a4203824fc2ce9a4aebcddaa3348dbb26f"
+  },
+  {
     "workId": "867183b9-b4a5-4976-02f8-08df3837a918",
     "authorName": "Origenes",
     "title": "Kommentar zum Matthäusevangelium – Fragmente zu Mt 1–13 (die verlorenen Bücher 1–9)",
     "directory": "werke/Origenes/Kommentar zum Matthäusevangelium – Fragmente zu Mt 1–13 (die verlorenen Bücher 1–9)",
     "contentRevision": "sha256:79c28eb38d5d79446a13ff1a890cc7ea10429947c718d09f0650b8099bc82df0"
+  },
+  {
+    "workId": "cc6aaefa-b6b1-4582-9c22-08defab33004",
+    "authorName": "Origenes",
+    "title": "Kommentar zum Römerbrief, Buch 8",
+    "directory": "werke/Origenes/Kommentar zum Römerbrief/Kommentar zum Römerbrief, Buch 8",
+    "contentRevision": "sha256:a24826b0996c7d10da9d2aa72d9a9ea1892c186ac72bf2dac04036d0bedf943a"
+  },
+  {
+    "workId": "35aa637a-9d9e-426e-e6f9-08df5764d704",
+    "authorName": "Origenes",
+    "title": "Kommentar zum Römerbrief, Nachwort (Peroratio Rufins)",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zum Römerbrief, Nachwort (Peroratio Rufins)",
+    "contentRevision": "sha256:3ad9d5dcec7d70341419f627d15358942ec7a7ca15e3739eba38c835d03cedf4"
+  },
+  {
+    "workId": "7a4bf289-da82-4fe6-c3e6-08df20a57d1f",
+    "authorName": "Origenes",
+    "title": "Kommentar zum Römerbrief, Vorwort",
+    "directory": "werke/Origenes/Kommentar zu Römer/Kommentar zum Römerbrief, Vorwort",
+    "contentRevision": "sha256:213214c8cc5ea83ae0a46ab20d64b8c03004ce60951fc899a5069909400ba43c"
   },
   {
     "workId": "6fb01b34-08de-4c89-2b72-08dd75e33c20",
@@ -10661,13 +10787,6 @@
     "contentRevision": "sha256:fe4911f081c52b1a8e1d744dbe83d1363c7cec90aa7c6fb0b7e8edcb710e5e38"
   },
   {
-    "workId": "e0a6ca66-94d0-41e3-6744-08dd08ce8c1c",
-    "authorName": "Polykarp",
-    "title": "Das Martyrium des Polykarp",
-    "directory": "werke/Polykarp/Das Martyrium des Polykarp",
-    "contentRevision": "sha256:2d92a7dc085a3456d2b8f4f12c632ad531dd2f51aa1c0632e60b3c780964051d"
-  },
-  {
     "workId": "48b93dea-d5f6-4931-19a4-08df47d17bd6",
     "authorName": "Polykrates von Ephesus",
     "title": "Brief an Victor von Rom über den Ostertermin (Fragment)",
@@ -11025,11 +11144,32 @@
     "contentRevision": "sha256:cd7defa891e6262048f6c235d1ff9064af463d0672d50529b39b53950134dee4"
   },
   {
+    "workId": "85e4b245-8b31-46c7-939f-08df5700db99",
+    "authorName": "Sidonius Apollinaris",
+    "title": "Brief an Censorius für einen geflüchteten Diakon",
+    "directory": "werke/Sidonius Apollinaris/Brief an Censorius für einen geflüchteten Diakon",
+    "contentRevision": "sha256:16a7b03159bdf284ec1b7b2fee73555ab836958ab88a8bad13fdbaa2cc31f7d9"
+  },
+  {
     "workId": "385fabe1-c4d5-4df7-9b49-08df55c99fe8",
     "authorName": "Sidonius Apollinaris",
     "title": "Brief an Mamertus über die Bittage",
     "directory": "werke/Sidonius Apollinaris/Brief an Mamertus über die Bittage",
     "contentRevision": "sha256:54dcbd92d07b3e1df194f5663e43644797f529cf380492fc5068b51725e63228"
+  },
+  {
+    "workId": "abaed4b8-da3d-4df0-120d-08df56a16a11",
+    "authorName": "Sidonius Apollinaris",
+    "title": "Brief an Patiens über die Versorgung der Hungernden",
+    "directory": "werke/Sidonius Apollinaris/Brief an Patiens über die Versorgung der Hungernden",
+    "contentRevision": "sha256:c76e80a4e5931cc19772f38025b7f2d728b8d497caf43e18562fdb6c62a52506"
+  },
+  {
+    "workId": "3db51e26-58c2-452b-93a2-08df5700db99",
+    "authorName": "Sidonius Apollinaris",
+    "title": "Empfehlungsbrief an Eleutherius für einen jüdischen Bittsteller",
+    "directory": "werke/Sidonius Apollinaris/Empfehlungsbrief an Eleutherius für einen jüdischen Bittsteller",
+    "contentRevision": "sha256:8798b62b66afd68bc11a2427c75f3a1780d4a43f22e9281977889bad618ad546"
   },
   {
     "workId": "6c52c2b4-61cf-4429-0895-08df4e280a78",
@@ -11613,6 +11753,13 @@
     "contentRevision": "sha256:a0a7aa64762466252f42c8b0404a3ede2f1259b943456f02d6cf8dfa15800374"
   },
   {
+    "workId": "e0a6ca66-94d0-41e3-6744-08dd08ce8c1c",
+    "authorName": "Unbekannt",
+    "title": "Das Martyrium des Polykarp",
+    "directory": "werke/Unbekannt/Das Martyrium des Polykarp",
+    "contentRevision": "sha256:706334160fd9e277cf44791c2b4d3c9d00a2f63492ecb66f08a25b0b2d037881"
+  },
+  {
     "workId": "fe8f3fc6-fd6a-4fae-5d30-08ded9483bbc",
     "authorName": "Unbekannt",
     "title": "Das Protoevangelium von Jakobus",
@@ -11996,6 +12143,13 @@
     "title": "Lob der Egeria",
     "directory": "werke/Valerius von Bierzo/Lob der Egeria",
     "contentRevision": "sha256:04f61449baa4e3573687f1a2c2671b06647f9cbe7946d903f918ba35910e8105"
+  },
+  {
+    "workId": "efd1938f-1cde-445d-120f-08df56a16a11",
+    "authorName": "Venantius Fortunatus",
+    "title": "Crux benedicta nitet – Das gesegnete Kreuz",
+    "directory": "werke/Venantius Fortunatus/Crux benedicta nitet – Das gesegnete Kreuz",
+    "contentRevision": "sha256:d6eb1db3b022d0bfa06cac91d6655cb5061d349570fa94d025884416cf2da96c"
   },
   {
     "workId": "c366b97c-fc2e-4f3e-eb30-08df52bb1a7c",

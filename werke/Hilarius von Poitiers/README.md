@@ -11,5 +11,6 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Brief an Abra](Brief%20an%20Abra/) · 7 Kapitel
 - [Gegen Auxentius von Mailand](Gegen%20Auxentius%20von%20Mailand/) · 15 Kapitel
 - [Kommentar zu Matthäus](Kommentar%20zu%20Matth%C3%A4us/) · 33 Kapitel
