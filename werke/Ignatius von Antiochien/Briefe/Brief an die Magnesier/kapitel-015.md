@@ -7,4 +7,4 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-magnesier#kapitel-79ad75bb-b9d2-4711-caee-08dd21fc60c2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Epheser grüßen euch aus Smyrna, von wo ich euch schreibe\. Sie sind, wie ihr, hier zur Ehre Gottes und haben mich in jeder Hinsicht erfrischt, zusammen mit Polykarp, dem Bischof der Smyrner\. Auch alle anderen Kirchen grüßen euch in Ehre Jesu Christi\. Lebt wohl in frommer Eintracht, ihr, die ihr einen ungeteilten Geist besitzt, der Jesus Christus ist\.
+Es grüßen euch die Epheser aus Smyrna, von wo ich euch auch schreibe\. Sie sind zur Ehre Gottes hier, genau wie ihr, und haben mich in jeder Hinsicht erquickt, zusammen mit Polykarp, dem Bischof der Smyrnäer\. Auch die übrigen Gemeinden grüßen euch zur Ehre Jesu Christi\. Lebt wohl in gottgemäßer Eintracht und bewahrt einen ungeteilten Geist, der Jesus Christus ist\.

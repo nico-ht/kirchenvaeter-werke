@@ -7,4 +7,4 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-magnesier#kapitel-b5f95720-4282-4689-cae1-08dd21fc60c2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Insofern ich für würdig erachtet wurde, euch in den Personen von Damas, eurem frommen Bischof, und euren würdigen Presbytern Bassus und Apollonius sowie meinem Mitdiener, dem Diakon Zotion, zu sehen – möge ich seine Gesellschaft genießen, denn er ist dem Bischof untertan, wie der Gnade Gottes, und dem Rat der Presbyter, wie dem Gesetz Jesu Christi\.
+Nun bin ich gewürdigt worden, euch in den Personen eures gottwürdigen Bischofs Damas, der würdigen Presbyter Bassus und Apollonius und meines Mitdieners, des Diakons Sotion, zu sehen\. Möge ich Freude an ihm haben, denn er ordnet sich dem Bischof unter wie der Gnade Gottes und dem Presbyterium wie dem Gesetz Jesu Christi\.

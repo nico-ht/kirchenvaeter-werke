@@ -7,4 +7,8 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-magnesier#kapitel-a8236e09-ba98-4ffc-caeb-08dd21fc60c2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Möge ich in jeder Hinsicht Freude an euch haben – wenn ich denn würdig bin\. Denn obwohl ich in Ketten bin, kann ich mich nicht mit einem von euch vergleichen, der in Freiheit ist\. Ich weiß, dass ihr nicht eingebildet seid, denn ihr habt Jesus Christus in euch\. Darüber hinaus weiß ich, dass ihr euch schämt, wenn ich euch lobpreise, wie geschrieben steht: „Der Gerechte ist sein eigener Ankläger\.“
+Möge ich in allem Freude an euch haben, wenn ich dessen denn würdig bin\. Denn auch wenn ich in Ketten liege, reiche ich an keinen einzigen von euch heran, die ihr frei seid\. Ich weiß, dass ihr euch nicht aufbläht, denn ihr habt Jesus Christus in euch\. Und noch mehr: Wenn ich euch lobe, weiß ich, dass ihr beschämt seid, wie geschrieben steht: „Der Gerechte ist sein eigener Ankläger\.[^bible-8eda72e8-f8a9-5e4e-b38f-672c26dcf773]“
+
+## Bibelverweise
+
+[^bible-8eda72e8-f8a9-5e4e-b38f-672c26dcf773]: Spr 18,17

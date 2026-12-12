@@ -7,4 +7,4 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-magnesier#kapitel-de11efb2-9ad1-4a3c-cae3-08dd21fc60c2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Es ist daher recht, dass wir nicht nur Christen genannt werden, sondern dass wir tatsächlich Christen sind, im Gegensatz zu jenen, die einen Mann Bischof nennen, aber alles ohne Rücksicht auf ihn tun\. Solche Menschen scheinen mir nicht mit gutem Gewissen zu handeln, da sie sich nicht gültig gemäß dem Gebot versammeln\.
+Deshalb gehört es sich, nicht nur Christen genannt zu werden, sondern es auch wirklich zu sein – anders als manche, die zwar den Bischof im Mund führen, aber alles ohne ihn tun\. Solche Leute handeln in meinen Augen nicht mit gutem Gewissen, weil sie sich nicht fest und nach dem Gebot versammeln\.
