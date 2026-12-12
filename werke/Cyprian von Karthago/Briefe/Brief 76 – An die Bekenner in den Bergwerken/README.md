@@ -4,7 +4,7 @@ Cyprian von Karthago
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/brief-76-an-die-bekenner-in-den-bergwerken) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-76) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Wie die Bekenner durch ihr Ausharren in den Bergwerken den Brüdern im Martyrium vorangehen](kapitel-001.md)
 - [Kapitel 2: Christus tröstet die Bekenner im Bergwerk und verwandelt ihre leibliche Erniedrigung in ewige Herrlichkeit](kapitel-002.md)
