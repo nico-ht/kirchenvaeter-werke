@@ -7,4 +7,4 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-trallianer#kapitel-97125178-fb68-4c9b-10d4-08ddc4797e18).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wenn aber, wie einige Atheisten \(das heißt, Ungläubige\) sagen, er nur scheinbar gelitten hat \(während sie selbst nur in Erscheinung existieren\!\), warum bin ich dann in Ketten? Und warum möchte ich mit wilden Tieren kämpfen? Wenn das der Fall ist, sterbe ich ohne Grund; oder noch mehr, ich erzähle Lügen über den Herrn\.
+Wenn er aber, wie manche Gottlose – das heißt Ungläubige – sagen, nur zum Schein gelitten hat, wo sie doch selbst nur Schein sind: Warum liege ich dann in Ketten? Warum bete ich darum, mit den wilden Tieren zu kämpfen? Sterbe ich also umsonst? Lüge ich dann nicht über den Herrn?

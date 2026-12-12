@@ -7,4 +7,10 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-trallianer#kapitel-f0a23d28-cad1-4741-10d2-08ddc4797e18).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nicht, dass ich von einer solchen Sache unter euch wüsste; vielmehr bewahre ich euch im Voraus, weil ihr mir sehr teuer seid und ich die Fallen des Teufels voraussehe\. Ihr müsst euch daher mit Sanftmut wappnen und eure Kraft im Glauben \(der das Fleisch des Herrn ist\) und in der Liebe \(die das Blut Jesu Christi ist\) wiedergewinnen\. Lasst niemand von euch einen Groll gegen seinen Nächsten hegen\. Gebt den Heiden keine Gelegenheit, damit die fromme Mehrheit wegen einiger törichter Menschen nicht entehrt wird\. Denn „wehe dem, durch dessen Torheit mein Name unter irgendjemandem geschmäht wird\.“
+Ich sage das nicht, weil ich so etwas bei euch erfahren hätte, sondern ich warne euch im Voraus, weil ihr mir lieb seid und ich die Hinterhalte des Teufels voraussehe\. Legt also Sanftmut an und richtet euch neu auf im Glauben, der das Fleisch des Herrn ist, und in der Liebe, die das Blut Jesu Christi ist\.
+
+Niemand von euch soll etwas gegen seinen Nächsten haben\. Gebt den Heiden keinen Anlass, damit nicht wegen einiger weniger dummer Leute die Gemeinde in Gott gelästert wird\. Denn: „Wehe dem, durch den mein Name um nichts bei manchen gelästert wird\.[^bible-34049ea8-fdc6-5be5-8a6e-ccf436250517]“
+
+## Bibelverweise
+
+[^bible-34049ea8-fdc6-5be5-8a6e-ccf436250517]: Jes 52,5

@@ -7,6 +7,8 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-trallianer#kapitel-712d9356-867c-493f-10ce-08ddc4797e18).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ich habe viele tiefgehende Gedanken in Gemeinschaft mit Gott, aber ich messe mich selbst, damit ich nicht durch Prahlerei zugrunde gehe\. Denn jetzt muss ich vorsichtiger sein und diejenigen, die mich schmeicheln, keine Beachtung schenken, denn die, die so zu mir sprechen, quälen mich\.
+Ich erkenne vieles in Gott, aber ich halte mich selbst in Grenzen, damit ich nicht durch Prahlerei zugrunde gehe\. Denn gerade jetzt muss ich mich noch mehr fürchten und darf nicht auf die hören, die mich aufblasen\. Denn die mir so zusprechen, peitschen mich aus\. Ich sehne mich zwar danach zu leiden, aber ich weiß nicht, ob ich dessen würdig bin\. Denn der Neid ist vielen nicht sichtbar, mich aber bekämpft er umso mehr\. Ich brauche also Sanftmut, durch die der Herrscher dieser Welt[^bible-76387bd2-e3e7-545e-8ea4-2312b2e62719] entmachtet wird\.
 
-Denn während ich stark danach strebe, zu leiden, weiß ich nicht, ob ich würdig bin, denn die Neid, obwohl vielen nicht offensichtlich, führt umso mehr Krieg gegen mich\. Daher benötige ich Sanftmut, durch die der Herrscher dieser Welt zerstört wird\.
+## Bibelverweise
+
+[^bible-76387bd2-e3e7-545e-8ea4-2312b2e62719]: Joh 12,31
