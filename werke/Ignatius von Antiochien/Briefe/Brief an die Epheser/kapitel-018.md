@@ -7,4 +7,11 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-epheser#kapitel-3ced7fe3-f1b7-4e8c-062c-08dd1fa7b534).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Mein Geist ist ein demütiges Opfer für das Kreuz, das für Ungläubige ein Ärgernis, uns jedoch Heil und ewiges Leben bringt\. Wo ist der Weise? Wo ist der Streiter? Wo ist das Prahlen derjenigen, die für intelligent gehalten werden? Denn unser Gott, Jesus der Christus, wurde gemäß dem Plan Gottes von Maria empfangen, sowohl aus dem Samen Davids als auch vom Heiligen Geist\. Er wurde geboren und ließ sich taufen, damit er durch sein Leiden das Wasser reinigen könne\.
+Mein Geist ist ein geringes Opfer für das Kreuz, das den Ungläubigen ein Ärgernis ist, uns aber Rettung und ewiges Leben\. Wo ist der Weise? Wo ist der Streitredner?[^bible-17242ff0-fdad-5f3a-af3e-05ff764869dc] Wo ist das Prahlen der sogenannten Klugen?
+
+Denn unser Gott Jesus, der Christus, wurde nach dem Heilsplan Gottes von Maria im Leib getragen – aus dem Samen Davids[^bible-a92a5e21-b380-5201-a2d9-529a97902e25] und vom Heiligen Geist\. Er wurde geboren und getauft, damit er durch sein Leiden das Wasser reinige\.
+
+## Bibelverweise
+
+[^bible-17242ff0-fdad-5f3a-af3e-05ff764869dc]: 1Kor 1,20
+[^bible-a92a5e21-b380-5201-a2d9-529a97902e25]: Röm 1,3

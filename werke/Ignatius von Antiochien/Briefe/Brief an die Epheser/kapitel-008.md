@@ -7,6 +7,6 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-epheser#kapitel-ff5fb83a-7dcf-4367-0622-08dd1fa7b534).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lasst euch daher von niemandem täuschen, so wie ihr jetzt nicht getäuscht seid, da ihr ganz und gar Gott gehört\. Denn wenn unter euch keine Zwietracht besteht, die euch quälen könnte, dann lebt ihr tatsächlich nach Gottes Weg\.
+Niemand soll euch also täuschen, wie ihr euch ja auch nicht täuschen lasst, da ihr ganz Gott gehört\. Wenn sich nämlich kein Streit unter euch eingenistet hat, der euch quälen könnte, dann lebt ihr wirklich nach Gott\. Ich bin ein geringes Opfer für euch und weihe mich für euch, Gemeinde von Ephesus, die durch alle Zeiten berühmt ist\.
 
-Ich bin ein demütiges Opfer für euch und widme mich euch, Epheser, einer Kirche, die für immer berühmt ist\. Diejenigen, die dem Fleisch angehören, können keine geistlichen Dinge tun, noch können die, die geistlich sind, fleischliche Dinge tun, so wie der Glaube nicht die Dinge des Unglaubens tun kann, noch der Unglaube die Dinge des Glaubens\. Darüber hinaus sind selbst die Dinge, die ihr gemäß dem Fleisch tut, in der Tat geistlich, denn ihr tut alles in Jesus Christus\.
+Fleischliche Menschen können nichts Geistliches tun, und geistliche Menschen nichts Fleischliches – genauso wenig wie der Glaube das tun kann, was zum Unglauben gehört, oder der Unglaube das, was zum Glauben gehört\. Was ihr aber sogar im Fleisch tut, das ist geistlich\. Denn ihr tut alles in Jesus Christus\.

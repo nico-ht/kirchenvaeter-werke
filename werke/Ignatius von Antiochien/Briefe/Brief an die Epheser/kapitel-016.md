@@ -7,4 +7,9 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-epheser#kapitel-252c00f8-8901-464e-062a-08dd1fa7b534).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lasst euch nicht irreführen, meine Brüder und Schwestern: Diejenigen, die auf ehebrecherische Weise Haushalte verderben, werden das Reich Gottes nicht erben\. Wenn bereits diejenigen, die solche Dinge körperlich tun, mit dem Tod bestraft werden, wie viel mehr wird es dann denjenigen ergehen, die durch böse Lehre den Glauben an Gott verderben, für den Jesus Christus gekreuzigt wurde\! Eine solche Person, die sich selbst verunreinigt hat, wird in das unvergängliche Feuer gehen, ebenso wie derjenige, der ihm zuhört\.
+Täuscht euch nicht, meine Brüder\. Wer Häuser verdirbt, wird das Reich Gottes nicht erben[^bible-b3901f5f-076c-50c5-8734-558ab808b1b0]\. Wenn nun schon die, die solches dem Fleisch nach tun, den Tod fanden, wie viel mehr dann, wenn jemand den Glauben Gottes durch böse Lehre verdirbt, für den Jesus Christus gekreuzigt wurde? So jemand ist unrein geworden und wird in das unauslöschliche Feuer[^bible-df094f2c-74c9-5ea4-b424-af011325734c] gehen – und genauso der, der auf ihn hört\.
+
+## Bibelverweise
+
+[^bible-b3901f5f-076c-50c5-8734-558ab808b1b0]: 1Kor 6,9
+[^bible-df094f2c-74c9-5ea4-b424-af011325734c]: Mk 9,43

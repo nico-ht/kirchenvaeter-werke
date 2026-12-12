@@ -7,6 +7,6 @@ Autor: Ignatius von Antiochien
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ignatius-von-antiochien/brief-an-die-epheser#kapitel-0a20fb6f-0e7a-4154-0621-08dd1fa7b534).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Denn es gibt einige, die es gewohnt sind, den Namen böswillig und betrügerisch zu tragen, während sie andere Dinge tun, die Gottes unwürdig sind\. Ihr müsst sie meiden wie wilde Tiere\. Denn sie sind wie wütende Hunde, die heimlich beißen; ihr müsst euch vor ihnen in Acht nehmen, denn ihr Biss ist schwer zu heilen\.
+Denn manche haben die Gewohnheit, den Namen in böser Hinterlist herumzutragen, während sie ganz andere Dinge tun, die Gottes unwürdig sind\. Ihnen müsst ihr aus dem Weg gehen wie wilden Tieren\. Denn sie sind tollwütige Hunde, die heimtückisch beißen\. Vor ihnen müsst ihr euch hüten, denn sie sind schwer zu heilen\.
 
-Es gibt nur einen Arzt, der sowohl Fleisch als auch Geist ist, geboren und ungeboren, Gott im Menschen, wahres Leben im Tod, sowohl von Maria als auch von Gott, zuerst dem Leiden unterworfen und dann darüber hinaus, Jesus Christus, unser Herr\.
+Es gibt nur einen Arzt, fleischlich und geistlich, geworden und ungeworden, Gott, im Fleisch geworden, im Tod wahres Leben, sowohl aus Maria als auch aus Gott, zuerst leidensfähig und dann leidensfrei: Jesus Christus, unser Herr\.
