@@ -1,10 +1,10 @@
-# Brief 58
+# Brief 64 – An Fidus über die Kindertaufe
 
 Cyprian von Karthago
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/brief-58) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-64) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Die Synode rügt Therapius für die vorzeitige Versöhnung, entzieht Victor aber nicht die gewährte Gemeinschaft](kapitel-001.md)
 - [Kapitel 2: Die Synode lehnt den Taufaufschub ab: Gottes Gnade darf keinem Neugeborenen verweigert werden](kapitel-002.md)
