@@ -1,0 +1,10 @@
+# Brief 21 – Celerinus an Lucianus – Kapitel 4: Lucianus soll die Bitte um Hilfe, die auch die Bekenner vor Ort mittragen, an seine Mitbekenner weitergeben
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-21#kapitel-b4f4c05d-cad3-4aa5-cbbc-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich bitte dich also, liebster verehrter Lucianus: Denk an mich und erhöre meine Bitte\! So gewiss Christus dir jene heilige Krone nicht nur im Bekenntnis, sondern auch in einem heiligen Leben verliehen hat – in dem du immer gelaufen bist und stets ein Vorbild und Zeuge der Heiligen warst –, so gewiss berichte all meinen Herren, deinen Brüdern, den Bekennern, von dieser Sache, damit sie von euch Hilfe erhalten\. Denn das, verehrter Bruder, musst du wissen: Nicht nur ich bitte darum für sie, sondern auch Statius und Severianus und alle Bekenner, die von dort, von euch, hierher gekommen sind\. Zu ihnen gingen die beiden selbst in den Hafen hinab und holten sie in die Stadt herauf, denn sie haben 65 von ihnen gedient und sie bis zum heutigen Tag in allem versorgt\. Alle wohnen nämlich bei ihnen\. Mehr aber durfte ich dein heiliges Herz nicht belasten, da ich weiß, dass du gern und willig handelst\. Es grüßt dich Macarius mit seinen Schwestern Cornelia und Emerita, der sich über dein herrliches Bekenntnis und das aller Brüder freut, ebenso Saturninus, der selbst mit dem Teufel gerungen hat, der den Namen Christi tapfer bekannt hat, der auch dort unter der Folter der Eisenkrallen standhaft bekannt hat und der auch hier inständig bittet und fleht\. Es grüßen dich deine Geschwister Calpurnius und Maria und alle heiligen Brüder\. Denn auch das musst du wissen: Ich habe auch an meine Herren, deine Brüder, geschrieben, und ich bitte dich, ihnen diesen Brief vorzulesen\.

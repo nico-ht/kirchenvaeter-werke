@@ -1,0 +1,12 @@
+# Brief 21 – Celerinus an Lucianus – Kapitel 1: Trotz der ausgebliebenen Antwort hofft Celerinus auf ein Wiedersehen mit Lucianus vor Christus
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-21#kapitel-7ca24fdb-eaf6-4388-cbb9-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Celerinus an Lucianus\.
+
+Als ich dir das schrieb, verehrter Bruder, war ich zugleich froh und traurig – froh, weil ich gehört habe, dass du für den Namen unseres Herrn Jesus Christus, unseres Retters, festgehalten worden bist und seinen Namen vor den Behörden dieser Welt bekannt hast, traurig aber, weil ich seit dem Tag, an dem ich dir das Geleit gegeben habe, nie einen Brief von dir erhalten konnte\. Und gerade jetzt hat mich doppelte Traurigkeit überfallen, weil du wusstest, dass unser gemeinsamer Bruder Montanus von dir aus dem Gefängnis zu mir kommen würde, und mir dennoch nichts über dein Befinden und darüber, was bei dir geschieht, hast mitteilen lassen\. Doch so geht es den Knechten Gottes gewöhnlich, besonders denen, die im Bekenntnis zu Christus stehen\. Ich weiß ja, dass jeder von ihnen sich nicht mehr um die Dinge dieser Welt kümmert, weil er auf die himmlische Krone hofft\. Ich dachte mir nämlich, du hättest vielleicht vergessen, mir zu schreiben\. Denn mag ich aus meiner Niedrigkeit heraus für dich auch nur als dein geringer Bruder gelten – wenn ich überhaupt würdig bin, Celerinus zu heißen –, so habe ich doch, als auch ich in einem so herrlichen Bekenntnis stand, an meine ältesten Brüder gedacht und sie in meinen Briefen daran erinnert, dass ihre frühere Liebe bei mir und den Meinen noch heute besteht\. Dennoch bitte ich den Herrn, Liebster, dass du für den Namen unseres Herrn Jesus Christus in jenem heiligen Blut reingewaschen wirst – wenn du zuvor gelitten hast –, noch ehe mein Brief dich in dieser Welt erreicht\. Wenn er dich aber noch erreicht, dann antworte mir darauf\. So möge dich der krönen, dessen Namen du bekannt hast\. Denn ich glaube: Auch wenn wir uns in dieser Welt nicht mehr sehen, werden wir uns doch in der zukünftigen vor Christus umarmen\. Bitte darum, dass auch ich würdig bin, zusammen mit eurer Schar gekrönt zu werden\.
