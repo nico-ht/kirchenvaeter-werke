@@ -1,0 +1,10 @@
+# Das Leben Hilarions – Kapitel 38: Hesychius findet Hilarion nach drei Jahren durch dessen Ruf, dem sein Meister erneut entfliehen will
+
+Autor: Hieronymus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hieronymus/hieronymus-das-leben-hilarions#kapitel-67cc95b1-9ce5-4f0f-ccb7-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Während sich all das auf Sizilien zutrug, suchte sein Schüler Hesychius den alten Mann auf dem ganzen Erdkreis, durchstreifte Küsten und durchquerte Wüsten – einzig in der Zuversicht, dass er, wo immer er sei, nicht lange verborgen bleiben könne\. Als schon drei Jahre vergangen waren, hörte er in Methone von einem Juden, der dem Volk billigen Trödel verkaufte, in Sizilien sei ein Prophet der Christen aufgetreten, der so große Wunder und Zeichen vollbringe, dass man ihn für einen der alten Heiligen halte\. Er fragte ihn nach seiner Kleidung, seinem Gang, seiner Sprache und vor allem nach seinem Alter, konnte aber nichts Näheres erfahren, denn der Mann versicherte, ihm sei nur das Gerücht über diesen Mann zu Ohren gekommen\. Hesychius fuhr also auf die Adria hinaus, gelangte mit günstiger Fahrt nach Pachynum und erkundigte sich in einem kleinen Dorf an der geschwungenen Küste nach dem Ruf des alten Mannes\. Durch die einstimmige Aussage aller erfuhr er, wo er war und was er tat, wobei jeder nichts so sehr an ihm bewunderte, als dass er nach so großen Zeichen und Wundern in jener Gegend von niemandem auch nur ein Stück Brot angenommen hatte\. Kurz gesagt: Der heilige Mann Hesychius fiel seinem Meister zu Füßen und benetzte seine Sohlen mit Tränen\. Endlich richtete Hilarion ihn auf, und nach zwei oder drei Tagen Gespräch erfuhr Hesychius von Gazanus, dass der alte Mann in jenen Gegenden nicht mehr bleiben könne, sondern zu irgendwelchen fremden Völkern ziehen wolle, wo sowohl sein Name als auch sein Ruf unbekannt wären\.
