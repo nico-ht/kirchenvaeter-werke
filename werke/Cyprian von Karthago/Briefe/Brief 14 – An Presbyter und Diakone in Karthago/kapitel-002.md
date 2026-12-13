@@ -1,0 +1,19 @@
+# Brief 14 – An Presbyter und Diakone in Karthago – Kapitel 2: Der Klerus soll standhafte Arme und Bekenner versorgen und die Bekenner zu bleibender Demut anhalten
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-14#kapitel-cdf0f7a1-c1d2-408c-56f8-08df401a9822).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im Vertrauen also auf eure Liebe und Gottesfurcht, die ich gut genug kenne, ermahne und beauftrage ich euch mit diesem Brief, dass ihr, deren Anwesenheit dort am wenigsten Missgunst weckt und nicht so gefährlich ist, an meiner Stelle meinen Dienst wahrnehmt und besorgt, was die geistliche Verwaltung erfordert\. Inzwischen soll man sich so viel und so gut wie möglich um die Armen kümmern – allerdings nur um jene, die mit unerschütterlichem Glauben standgehalten und die Herde Christi nicht verlassen haben –, damit ihnen durch eure Sorgfalt Mittel gegeben werden, um ihre Not zu überstehen\. Denn es darf nicht geschehen, dass die Not bei den Bedrängten erreicht, was der Sturm bei den Glaubenden nicht vermochte\. Noch größere Sorgfalt aber soll den ruhmreichen Bekennern gelten\. Und obwohl ich weiß, dass sehr viele von ihnen durch die Bereitwilligkeit und Liebe der Brüder aufgenommen und versorgt wurden, soll dennoch jedem, dem es an Kleidung oder Unterhalt fehlt, alles Nötige bereitgestellt werden, wie ich euch schon früher geschrieben habe, als sie noch im Gefängnis lagen\. Voraussetzung ist nur, dass sie von euch erfahren, belehrt werden und lernen, was die kirchliche Zucht nach der Weisung der Schriften verlangt: Sie müssen demütig, bescheiden und ruhig sein, damit sie die Ehre ihres Namens bewahren, sodass jene, die durch ihr Bekenntnis Ruhm erlangt haben, auch durch ihr Verhalten ruhmreich bleiben und sich würdig erweisen, indem sie in allem das Wohlgefallen des Herrn erwerben und so durch die Vollendung ihres Lobes die himmlische Krone erreichen\. Denn es steht noch mehr aus, als schon geschafft zu sein scheint, da geschrieben steht: „Lobe niemanden vor seinem Tod\.[^bible-66989c90-8b83-5771-8cc2-cc2fa991eeec]“ Und wiederum: „Sei treu bis in den Tod, und ich werde dir die Krone des Lebens geben\.[^bible-d4b675cd-a007-5077-90ec-58281de2e8d1]“ Und auch der Herr sagt: „Wer bis zum Ende ausharrt, der wird gerettet werden\.[^bible-39936ab2-b1d5-5226-8c1d-68dceb013c1e]“ Sie sollen dem Herrn nachfolgen, der gerade zur Zeit seines Leidens nicht hochmütiger, sondern noch demütiger war\. Damals nämlich wusch er seinen Jüngern die Füße und sagte: „Wenn ich, der Lehrer und Herr, euch die Füße gewaschen habe, dann müsst auch ihr einander die Füße waschen\. Denn ich habe euch ein Beispiel gegeben, damit auch ihr an anderen tut, wie ich getan habe\.[^bible-94883755-3364-5f5e-afd3-3d9285350102]“ Ebenso sollen sie dem Vorbild des Apostels Paulus folgen, der nach wiederholter Haft, nach Geißelhieben und nach wilden Tieren in allem sanftmütig und demütig blieb und sich auch nach dem dritten Himmel und dem Paradies[^bible-f06eeeb1-e41a-5c88-b230-016bfddf26dc] nichts überheblich anmaßte, sondern sagte: „Wir haben von niemandem umsonst Brot gegessen, sondern mit Mühe und Anstrengung Tag und Nacht gearbeitet, um keinem von euch zur Last zu fallen\.[^bible-75d84e15-72f2-5035-be9b-724c86e4dc6a]“
+
+## Bibelverweise
+
+[^bible-39936ab2-b1d5-5226-8c1d-68dceb013c1e]: Mt 10,22
+[^bible-66989c90-8b83-5771-8cc2-cc2fa991eeec]: Sir 11,28
+[^bible-75d84e15-72f2-5035-be9b-724c86e4dc6a]: 2Thess 3,8
+[^bible-94883755-3364-5f5e-afd3-3d9285350102]: Joh 13,14–Joh 13,15
+[^bible-d4b675cd-a007-5077-90ec-58281de2e8d1]: Offb 2,10
+[^bible-f06eeeb1-e41a-5c88-b230-016bfddf26dc]: 2Kor 12,2–2Kor 12,4
