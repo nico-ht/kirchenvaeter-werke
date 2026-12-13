@@ -1,0 +1,10 @@
+# Brief 8 – Der römische Klerus an den Klerus in Karthago – Kapitel 2: Der römische Klerus stärkt die Brüder in der Verfolgung und ruft auch die Gefallenen zur Buße
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-8#kapitel-f0edfeb6-68e9-4b91-cba2-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir wollen also nicht als Mietlinge befunden werden, geliebte Brüder, sondern als gute Hirten\. Ihr wisst ja, dass dann keine geringe Gefahr droht, wenn ihr unsere Brüder nicht ermahnt, unerschütterlich im Glauben zu stehen, damit die Bruderschaft nicht kopfüber in den Götzendienst stürzt und von Grund auf entwurzelt wird\. Denn dazu ermahnen wir euch nicht bloß mit Worten, sondern ihr könnt von vielen, die von uns zu euch kommen, erfahren, dass wir selbst mit Gottes Hilfe all das getan haben und weiter tun – unter aller Sorge und irdischer Gefahr, weil wir die Furcht vor Gott und die ewigen Strafen mehr vor Augen haben als die Menschenfurcht und eine kurze Misshandlung\. Wir lassen die Bruderschaft nicht im Stich, sondern ermahnen sie, im Glauben festzustehen und bereit zu sein, mit dem Herrn zu gehen\. Ja, wir haben sogar solche zurückgerufen, die schon auf dem Weg hinauf waren zu dem, wozu man sie zwingen wollte\. Die Kirche steht stark im Glauben, auch wenn einige, vom bloßen Schrecken getrieben – sei es, weil sie angesehene Persönlichkeiten waren, oder weil sie von Menschenfurcht gepackt wurden –, zu Fall gekommen sind\. Doch auch sie haben wir, obwohl sie von uns getrennt sind, nicht sich selbst überlassen, sondern wir haben sie ermahnt und ermahnen sie weiter, Buße zu tun, ob sie vielleicht noch Vergebung empfangen können von dem, der sie zu gewähren vermag – damit sie nicht, wenn wir sie fallen lassen, noch schlimmer werden\.
