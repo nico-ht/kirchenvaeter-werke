@@ -1,0 +1,21 @@
+# Brief 6 – An Sergius, Rogatianus und die Bekenner im Gefängnis – Kapitel 2: Die Hoffnung auf künftige Herrlichkeit mit Christus gibt Kraft, gegenwärtige Leiden zu ertragen
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-6#kapitel-d30bd77f-c991-4593-cb9d-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nichts anderes soll jetzt eure Herzen und Gedanken erfüllen als die göttlichen Gebote und himmlischen Weisungen, mit denen uns der Heilige Geist immer zum Ertragen des Leidens ermutigt hat\. Niemand soll an den Tod denken, sondern an die Unsterblichkeit, nicht an die zeitliche Strafe, sondern an die ewige Herrlichkeit\. Denn es steht geschrieben: „Kostbar ist in den Augen Gottes der Tod seiner Gerechten\.[^bible-2eae0a58-a237-57d1-82a4-6587a99d27b9]“ Und an anderer Stelle: „Ein Opfer für Gott ist ein zerbrochener Geist, ein zerschlagenes und gedemütigtes Herz verachtet Gott nicht\.[^bible-751b3e6c-227e-529e-9ef9-11b09fe3be4f]“ Und noch einmal, wo die Heilige Schrift von den Qualen spricht, die Gottes Märtyrer weihen und durch die Bewährung im Leiden selbst heiligen: „Auch wenn sie vor den Augen der Menschen Qualen erlitten haben, ist ihre Hoffnung voll von Unsterblichkeit\. Nach geringer Züchtigung werden sie reich belohnt werden, denn Gott hat sie geprüft und seiner für würdig befunden\. Wie Gold im Schmelzofen hat er sie erprobt und wie ein Ganzopfer hat er sie angenommen\. Zu seiner Zeit wird er auf sie schauen\. Sie werden über Völker richten und über Nationen herrschen, und ihr Herr wird in Ewigkeit König sein\.[^bible-50a64130-09cf-52dd-a48d-442759f61aad]“ Wenn ihr also daran denkt, dass ihr mit Christus, dem Herrn, richten und herrschen werdet, dann müsst ihr jubeln und aus Freude über das Künftige die gegenwärtigen Qualen mit Füßen treten\. Ihr wisst ja, dass es seit Anbeginn der Welt so gefügt ist, dass die Gerechtigkeit hier im Kampf in dieser Welt zu leiden hat: Gleich am allerersten Anfang wird der gerechte Abel erschlagen, und seitdem alle Gerechten, die Propheten und die ausgesandten Apostel\. Ihnen allen hat auch der Herr an sich selbst ein Vorbild gegeben und gelehrt, dass nur diejenigen in sein Reich gelangen, die ihm auf seinem Weg gefolgt sind, indem er sagt: „Wer sein Leben in dieser Welt liebt, wird es verlieren, und wer sein Leben in dieser Welt hasst, wird es für das ewige Leben bewahren\.[^bible-5ce5117c-db69-5448-a36e-b9e2c73d64a2]“ Und an anderer Stelle: „Fürchtet euch nicht vor denen, die den Leib töten, die Seele aber nicht töten können\. Fürchtet vielmehr den, der Seele und Leib in der Gehenna vernichten kann\.[^bible-5561d196-8a47-54cd-a4a9-d494c1df2643]“ Auch Paulus ermahnt uns, dass wir, wenn wir zu den Verheißungen des Herrn gelangen wollen, dem Herrn in allem nacheifern müssen\. Er sagt: „Wir sind Kinder Gottes\. Wenn wir aber Kinder sind, dann auch Erben Gottes, Miterben aber Christi, sofern wir mitleiden, damit wir auch mitverherrlicht werden\.[^bible-f2e589bb-2a93-5098-8108-2825ddc0d6be]“ Außerdem fügte er einen Vergleich zwischen der gegenwärtigen Zeit und dem künftigen Glanz hinzu und sagte: „Die Leiden dieser Zeit sind nicht vergleichbar mit dem künftigen Glanz, der an uns offenbart werden wird\.[^bible-758462db-f665-56c2-86a9-fff5e0f65bda]“ Wenn wir die Herrlichkeit dieses Glanzes vor Augen haben, sollten wir alle Bedrängnisse und Verfolgungen ertragen, denn auch wenn die Bedrängnisse der Gerechten zahlreich sind, werden doch aus allen gerettet, die auf Gott vertrauen\.[^bible-d3c7fc0f-fb76-5686-96c5-50f3007ad6e7]
+
+## Bibelverweise
+
+[^bible-2eae0a58-a237-57d1-82a4-6587a99d27b9]: Ps 115,6
+[^bible-50a64130-09cf-52dd-a48d-442759f61aad]: Weish 3,4–Weish 3,8
+[^bible-5561d196-8a47-54cd-a4a9-d494c1df2643]: Mt 10,28
+[^bible-5ce5117c-db69-5448-a36e-b9e2c73d64a2]: Joh 12,25
+[^bible-751b3e6c-227e-529e-9ef9-11b09fe3be4f]: Ps 50,19
+[^bible-758462db-f665-56c2-86a9-fff5e0f65bda]: Röm 8,18
+[^bible-d3c7fc0f-fb76-5686-96c5-50f3007ad6e7]: Ps 33,20
+[^bible-f2e589bb-2a93-5098-8108-2825ddc0d6be]: Röm 8,16–Röm 8,17
