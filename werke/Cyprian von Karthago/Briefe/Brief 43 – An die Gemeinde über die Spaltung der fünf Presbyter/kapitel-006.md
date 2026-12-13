@@ -1,0 +1,17 @@
+# Brief 43 – An die Gemeinde über die Spaltung der fünf Presbyter – Kapitel 6: Die Gefallenen sollen sich von falschen Heilsversprechen abwenden und mit der Kirche um ihre Rückkehr beten
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-43#kapitel-ac34b7df-7077-4591-cc0f-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Herr mahnt uns in seinem Evangelium und spricht: „Ihr verwerft das Gebot Gottes, um eure eigene Überlieferung aufzurichten\.[^bible-3c1deae3-7e2a-5830-8458-998fc4f31c1b]“ Wer das Gebot Gottes verwirft und versucht, seine eigene Überlieferung aufzurichten, den sollt ihr mutig und entschieden zurückweisen\. Ein einziger Fall soll den Gefallenen genügen\. Niemand soll diejenigen, die wieder aufstehen wollen, durch seine Hinterlist hinabstürzen\. Niemand soll die am Boden Liegenden, für die wir bitten, dass Gottes Hand und Arm sie wieder aufrichten, noch schwerer niederwerfen und zu Boden drücken\. Niemand soll die Halbtoten, die darum flehen, ihr früheres Heil wiederzuerlangen, von aller Hoffnung auf Heil abbringen\. Niemand soll denen, die in der Finsternis ihres Falls wanken, das ganze Licht des rettenden Weges auslöschen\. Der Apostel unterweist uns und sagt: „Wenn jemand anders lehrt und sich nicht an die gesunden Worte unseres Herrn Jesus Christus und an seine Lehre hält, aufgeblasen in Verblendung, so wende dich von einem solchen ab\.[^bible-87517994-fd2b-57d5-8e04-d975cc32d539]“ Und noch einmal sagt er selbst: „Niemand täusche euch mit leeren Worten\. Denn deswegen kommt der Zorn Gottes über die Söhne des Ungehorsams\. Werdet also nicht ihre Teilhaber\.[^bible-f9297d57-cd9f-5a82-97a6-0d0ea97bd9da]“ Es gibt keinen Grund, dass ihr euch von leeren Worten täuschen lasst und an ihrer Verkehrtheit teilhabt\. Wendet euch von solchen ab, ich bitte euch, und folgt unserem Rat – dem Rat von uns, die wir täglich unablässige Gebete für euch vor dem Herrn ausschütten, die wir uns wünschen, dass ihr durch die Milde des Herrn in die Kirche zurückgerufen werdet, und die wir von Gott den vollsten Frieden zuerst für die Mutter und dann auch für ihre Kinder erflehen\. Vereint eure Gebete und Bitten mit unseren Bitten und Gebeten, verbindet eure Tränen mit unserem Weinen\. Meidet die Wölfe, die die Schafe vom Hirten trennen, meidet die giftige Zunge des Teufels, der von Anfang der Welt an immer trügerisch und verlogen ist[^bible-06fab768-489d-56be-8a1d-e643607452a7]: Er lügt, um zu täuschen, er schmeichelt, um zu schaden, er verspricht Gutes, um Böses zu geben, er verheißt Leben, um zu vernichten\. Auch jetzt liegen seine Worte klar zutage und sein Gift ist offenkundig: Er verheißt Frieden, damit man nicht zum Frieden gelangen kann\. Er verspricht Heil, damit der, der gefehlt hat, nicht zum Heil kommt\. Er garantiert die Kirche, während er darauf hinarbeitet, dass jeder, der ihm glaubt, völlig von der Kirche abgeschnitten zugrunde geht\.
+
+## Bibelverweise
+
+[^bible-06fab768-489d-56be-8a1d-e643607452a7]: Joh 8,44
+[^bible-3c1deae3-7e2a-5830-8458-998fc4f31c1b]: Mk 7,9
+[^bible-87517994-fd2b-57d5-8e04-d975cc32d539]: 1Tim 6,3–1Tim 6,5
+[^bible-f9297d57-cd9f-5a82-97a6-0d0ea97bd9da]: Eph 5,6–Eph 5,7
