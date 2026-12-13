@@ -1,0 +1,12 @@
+# Brief 37 – An Moyses, Maximus und die Bekenner nach einem Jahr Haft – Kapitel 1: Wer im Gefängnis am Bekenntnis festhält, erringt jeden Tag aufs Neue den Siegeskranz
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-37#kapitel-832a6d3f-ef17-47bd-cbed-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Cyprian grüßt die Presbyter Moyses und Maximus und die übrigen Bekenner, seine Brüder\.
+
+Euch alle zusammen und jeden einzelnen hat Celerinus bei seiner Ankunft unserem Herzen vor Augen gestellt, liebste Brüder – er, der Gefährte eures Glaubens und eurer Tapferkeit und ein Soldat Gottes in ruhmreichen Kämpfen\. Euch alle haben wir in ihm bei seinem Kommen vor uns gesehen, und als er so liebevoll und oft von eurer Zuneigung zu mir sprach, hörten wir in seinen Worten euch selbst\. Ich freue mich über alle Maßen, wenn solche Botschaften von euch durch solche Boten überbracht werden\. In gewisser Weise sind auch wir dort mit euch im Gefängnis\. Wir glauben, den Schmuck der göttlichen Gnade mit euch zusammen zu spüren, so eng hängen wir an euren Herzen\. Eure untrennbare Liebe verbindet uns mit eurer Ehre, und der Geist lässt nicht zu, dass diese Liebe getrennt wird\. Euch schließt dort das Bekenntnis ein, mich die Zuneigung\. Und wir denken ja Tag und Nacht an euch: Sowohl wenn wir bei den Opfern mit vielen zusammen beten als auch wenn wir in der Zurückgezogenheit im persönlichen Gebet beten, erflehen wir für eure Siegeskränze und Ehren die volle Gunst des Herrn\. Doch um es euch im Gegenzug zu vergelten, reicht unsere Geringheit nicht aus\. Ihr gebt mehr, wenn ihr im Gebet an uns denkt – ihr, die ihr schon allein auf das Himmlische hofft und nur Göttliches bedenkt, gerade durch die Verzögerung des Leidens zu noch höheren Gipfeln aufsteigt und durch die lange Dauer der Zeit euren Ruhm nicht verschleppt, sondern vergrößert\. Schon das erste, einmalige Bekenntnis macht selig\. Ihr aber bekennt so oft, wie ihr aufgefordert werdet, das Gefängnis zu verlassen, und doch aus Glaube und Tapferkeit das Gefängnis vorzieht\. So viele Tage, so viele Ehren für euch\. So viele vergangene Monate, so viele Zunahmen an Verdienst\. Einmal siegt, wer sofort leidet\. Wer aber beständig in Qualen bleibt, mit dem Schmerz ringt und nicht besiegt wird, der empfängt jeden Tag den Siegeskranz\.

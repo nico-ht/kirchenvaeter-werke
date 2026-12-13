@@ -1,0 +1,14 @@
+# Brief 37 – An Moyses, Maximus und die Bekenner nach einem Jahr Haft – Kapitel 2: Wie die Bekenner im Gefängnis den Wechsel der Jahreszeiten mit geistlichen Verdiensten und himmlischem Lohn feiern
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-37#kapitel-b11825e8-e02c-437f-cbee-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sollen doch jetzt Beamte, Konsuln oder Prokonsuln hingehen und sich mit den Abzeichen ihrer einjährigen Würde und den zwölf Rutenbündeln brüsten\! Seht: In euch ist eine himmlische Würde durch den Glanz einer ganzjährigen Ehre besiegelt worden und hat den rollenden Kreislauf des wiederkehrenden Jahres durch die Dauer eures siegreichen Ruhmes schon überschritten\. Die aufgehende Sonne und der wandernde Mond erleuchteten die Welt – für euch aber war derselbe, der Sonne und Mond gemacht hat, ein größeres Licht im Gefängnis, und der Glanz Christi, der in eurem Herzen und euren Gedanken aufstrahlte, durchleuchtete die für andere schreckliche und todbringende Finsternis des Strafortes mit jenem ewigen und strahlenden Licht\. Im Wechsel der Monate zog der Winter vorüber – ihr aber wiegt dort eingeschlossen die Winterzeit mit dem Winter der Verfolgung auf\. Auf den Winter folgte die milde Frühlingszeit, froh von Rosen und mit Blumen bekränzt – euch aber waren Rosen und Blumen aus den Wonnen des Paradieses gegenwärtig, und himmlische Kränze schmückten euer Haupt\. Seht, der Sommer ist fruchtbar durch den Reichtum der Ernten und die Tenne ist voll von Getreide – ihr aber, die ihr Ruhm gesät habt, erntet die Frucht des Ruhmes, und auf der Tenne des Herrn seht ihr, wie die Spreu im unauslöschlichen Feuer verbrannt wird[^bible-e5dad1b7-f2ef-52dd-84ea-700f42c0cc45], während ihr selbst als gereinigte Weizenkörner und kostbares Getreide, schon geprüft und geborgen, die Herberge des Gefängnisses als eure Scheune anseht\. Auch im Herbst fehlt die geistliche Gnade nicht, die Gaben dieser Jahreszeit zu vollbringen\. Draußen wird die Weinlese gepresst und in den Keltern wird die Traube für künftige Becher zertreten\. Ihr aber, volle Rispen aus dem Weinberg des Herrn und schon reife Trauben, die vom Druck der weltlichen Bedrängnis zertreten werden, spürt unsere Kelter im quälenden Gefängnis, vergießt statt Wein euer Blut und trinkt, stark im Ertragen des Leidens, bereitwillig den Becher des Martyriums\. So rollt bei den Dienern Gottes das Jahr dahin\. So wird mit geistlichen Verdiensten und himmlischen Belohnungen der Wechsel der Jahreszeiten gefeiert\.
+
+## Bibelverweise
+
+[^bible-e5dad1b7-f2ef-52dd-84ea-700f42c0cc45]: Mt 3,12
