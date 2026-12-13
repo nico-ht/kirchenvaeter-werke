@@ -12,6 +12,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Einzelwerke
 
 - [Buch über Hebräische Namen](Buch%20%C3%BCber%20Hebr%C3%A4ische%20Namen/) · 56 Kapitel
+- [Das Leben Hilarions](Das%20Leben%20Hilarions/) · 47 Kapitel
 - [Hebräische Fragen zur Genesis](Hebr%C3%A4ische%20Fragen%20zur%20Genesis/) · 46 Kapitel
 - [Kommentar zu Jona](Kommentar%20zu%20Jona/) · 41 Kapitel
 - [Kommentar zum Philemonbrief](Kommentar%20zum%20Philemonbrief/) · 2 Kapitel

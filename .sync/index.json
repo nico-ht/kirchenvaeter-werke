@@ -84,11 +84,11 @@
     "contentRevision": "sha256:afe1f8441b1e6ec7c9745dbf28ee1ca5f00a8261fae84172a3b335f3997ddc9f"
   },
   {
-    "workId": "756d3eae-51c7-4385-26b3-08df4a002bf7",
+    "workId": "13c86c2c-8f82-4da7-0881-08df584163df",
     "authorName": "Ambrosiaster",
     "title": "Kommentar zum Philemonbrief",
     "directory": "werke/Ambrosiaster/Kommentar zum Philemonbrief",
-    "contentRevision": "sha256:b5b57a19df8f2b48183985118b56573eee6cfe3ea6adfcb8f8a1a196e5b4f7c8"
+    "contentRevision": "sha256:7b6f651e742beb581fbefdb634d6d21edd6b520a4423c3a27e1366d0395f0200"
   },
   {
     "workId": "12223e68-c75d-41bc-bccc-08df20c6ce7a",
@@ -122,8 +122,8 @@
     "workId": "7a778b05-9ddf-4b23-120e-08df56a16a11",
     "authorName": "Ambrosius von Mailand",
     "title": "Aeterne rerum conditor – Morgenhymnus",
-    "directory": "werke/Ambrosius von Mailand/Aeterne rerum conditor – Morgenhymnus",
-    "contentRevision": "sha256:7b035977c0f72faec564a3dd8946e2af529b6bd168fbc7c1762f545b0c41f643"
+    "directory": "werke/Ambrosius von Mailand/Hymnen/Aeterne rerum conditor – Morgenhymnus",
+    "contentRevision": "sha256:2d2a4376d655fc9460fa7c1938556b4f00fdf85613c6247781d7348f6f53630f"
   },
   {
     "workId": "4dc440c9-c99b-4c88-ae29-08df55ed0845",
@@ -150,8 +150,8 @@
     "workId": "1ff08e25-ac1e-4c6a-8273-08df550ff090",
     "authorName": "Ambrosius von Mailand",
     "title": "Deus creator omnium",
-    "directory": "werke/Ambrosius von Mailand/Deus creator omnium",
-    "contentRevision": "sha256:770e731a29969b2687d48837b2e384ced530d0e2a7cc4e03c076f0b38740c01e"
+    "directory": "werke/Ambrosius von Mailand/Hymnen/Deus creator omnium",
+    "contentRevision": "sha256:92f8ccdc327d58339791524fa78410edac53130acc0e11152d19b29855696a13"
   },
   {
     "workId": "b3e48dbf-acb1-4377-680c-08df341a0b73",
@@ -227,8 +227,8 @@
     "workId": "f6c389b3-a344-4d94-9b48-08df55c99fe8",
     "authorName": "Ambrosius von Mailand",
     "title": "Iam surgit hora tertia – Zur dritten Stunde",
-    "directory": "werke/Ambrosius von Mailand/Iam surgit hora tertia – Zur dritten Stunde",
-    "contentRevision": "sha256:7d719c630ccbad032e6e612ae25a4c08e648eb8ba36069446c650e605303b34a"
+    "directory": "werke/Ambrosius von Mailand/Hymnen/Iam surgit hora tertia – Zur dritten Stunde",
+    "contentRevision": "sha256:3cd63791454b3c16712b2d1f097904ef42469cd6827436ed3e4a3b0e568dbc77"
   },
   {
     "workId": "5c31cad1-7e14-4b20-bcd7-08df20c6ce7a",
@@ -402,8 +402,8 @@
     "workId": "02df9d33-6994-4b2d-93a0-08df5700db99",
     "authorName": "Ambrosius von Mailand",
     "title": "Splendor paternae gloriae – Glanz der Herrlichkeit des Vaters",
-    "directory": "werke/Ambrosius von Mailand/Splendor paternae gloriae – Glanz der Herrlichkeit des Vaters",
-    "contentRevision": "sha256:35bad74026e24889350735496149b0883e1bd48652113a1d77c63180ea345ec9"
+    "directory": "werke/Ambrosius von Mailand/Hymnen/Splendor paternae gloriae – Glanz der Herrlichkeit des Vaters",
+    "contentRevision": "sha256:e9677e5f9bbe22199feaa0d2e4ff2cb61f5e4efc44dc5af633b20236fb47857a"
   },
   {
     "workId": "7bf2a7af-28fb-45d9-5a9d-08df1c172963",
@@ -453,6 +453,13 @@
     "title": "Über das Paradies",
     "directory": "werke/Ambrosius von Mailand/Über das Paradies",
     "contentRevision": "sha256:d34ebbe8e5431891b81670ddcd7b3071e0fdae31c1cdd32b93703db92e6cc3ae"
+  },
+  {
+    "workId": "a3eedf32-b5ec-4148-9d68-08df57c4ebf2",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Über die Jungfräulichkeit (De virginitate)",
+    "directory": "werke/Ambrosius von Mailand/Über die Jungfräulichkeit (De virginitate)",
+    "contentRevision": "sha256:033cd2f46e133c711a4594e5f8500488d228c511ff53188dea5e0c1307582428"
   },
   {
     "workId": "77d21daa-479c-45d0-01fb-08de04e590d4",
@@ -780,8 +787,8 @@
     "workId": "341386b2-c386-45ee-a01b-08ddb5cd62ea",
     "authorName": "Arnobius der Jüngere",
     "title": "Kommentar zu den Psalmen",
-    "directory": "werke/Arnobius der Jüngere/Psalme/Kommentar zu den Psalmen",
-    "contentRevision": "sha256:4c6ad692f3a6684f773cd43e39fcbc000f94b1eaef348e9dfd02274991f1edb0"
+    "directory": "werke/Arnobius der Jüngere/Kommentar zu den Psalmen",
+    "contentRevision": "sha256:3ca8d3db2ed36e127597e211ef753bd70f4882c50503048064beeb9dc98ac5b0"
   },
   {
     "workId": "6f0c8e2d-3965-468e-9166-08df200aaa32",
@@ -1727,6 +1734,13 @@
     "title": "Psalm 1",
     "directory": "werke/Basilius der Große/Kommentare zu den Psalmen/Psalm 1",
     "contentRevision": "sha256:486896f626831997709f06dc7fff3afb81acc0f0fdd39185b446365e6654d4d8"
+  },
+  {
+    "workId": "a9248606-6919-43d6-9d5c-08df57c4ebf2",
+    "authorName": "Basilius der Große",
+    "title": "Zwölfte Homilie zum Anfang der Sprüche",
+    "directory": "werke/Basilius der Große/Homilien/Zwölfte Homilie zum Anfang der Sprüche",
+    "contentRevision": "sha256:b015d5f63ece7081f1ab63cdff892a211b4d6b5dc0938d709fbfaeecaa1bf1c1"
   },
   {
     "workId": "e38b46ce-af74-4099-3c12-08deabac7077",
@@ -2702,11 +2716,368 @@
     "contentRevision": "sha256:3369c9be3de131466489a3448d84bd278214b9c2c73e024f826a999757beec3f"
   },
   {
+    "workId": "328d0ff2-957a-4252-9d4c-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 10 – An die Märtyrer und Bekenner Christi",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 10 – An die Märtyrer und Bekenner Christi",
+    "contentRevision": "sha256:b6d80c46b7dff0a892154bd3f3ded86df6df4e0e3486d0ac7f151537050a3378"
+  },
+  {
+    "workId": "4e170ca0-1757-4c9c-a27c-08dee664dc0b",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 11 – An den Klerus über Gebet und Fasten",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 11 – An den Klerus über Gebet und Fasten",
+    "contentRevision": "sha256:7f2d9ae1555e616a4203dd1d75c0f6c1cd1e3c2589c76ab1f4f07f848e255fd6"
+  },
+  {
+    "workId": "f0434449-cf1e-44b8-9d4d-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 12 – An den Klerus über die Fürsorge für die Bekenner",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 12 – An den Klerus über die Fürsorge für die Bekenner",
+    "contentRevision": "sha256:09cd892a2557de6d2358ecfaa29f1b019f45626bd6c94c6e955130d52daa76cd"
+  },
+  {
+    "workId": "c6af58c8-2491-462c-a27b-08dee664dc0b",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 13 – An Rogatianus und die Bekenner",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 13 – An Rogatianus und die Bekenner",
+    "contentRevision": "sha256:b085ca9cc91e15269015789034bfad0ba18ac18bd115aea2fc6c014a2a0c5186"
+  },
+  {
+    "workId": "57fa1c02-ab70-464f-9439-08df401a19fa",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 14 – An Presbyter und Diakone in Karthago",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 14 – An Presbyter und Diakone in Karthago",
+    "contentRevision": "sha256:950b7d4dedf202b65970b6314ea272c0868f604763ffccff4b372b1eff605ff7"
+  },
+  {
+    "workId": "a218764d-749e-498a-9d4e-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 15 – An die Märtyrer und Bekenner über Friedensbriefe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 15 – An die Märtyrer und Bekenner über Friedensbriefe",
+    "contentRevision": "sha256:1896804a1673d5f702ff74bc897dba6a8648a634a48b7624b9d10672691e47cc"
+  },
+  {
+    "workId": "adaf422d-292a-458e-b883-08df3e3756d6",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 16 – An Presbyter und Diakone über die Gefallenen",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 16 – An Presbyter und Diakone über die Gefallenen",
+    "contentRevision": "sha256:5e6ef2734e4acf0ddf62c54fd2e761d02008071a3dd19ad7736a453df7fbc581"
+  },
+  {
+    "workId": "e0b6b5b4-2645-442b-9d4f-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 17 – An die Gemeinde über die Gefallenen",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 17 – An die Gemeinde über die Gefallenen",
+    "contentRevision": "sha256:515bf9b4bd5ade0c2757cd6d04310e587e21d0d90a3bad655013906a1bcef164"
+  },
+  {
+    "workId": "479c382c-9d4b-44f9-9d50-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 18 – An den Klerus über Gefallene in Todesgefahr",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 18 – An den Klerus über Gefallene in Todesgefahr",
+    "contentRevision": "sha256:800697966021a7b7a8c76ff47bd4566e24afd084e1554add3589d818035fd0a2"
+  },
+  {
+    "workId": "a64dc4d2-4b7c-42a8-9d51-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 19 – An den Klerus über Buße und Ordnung bei den Gefallenen",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 19 – An den Klerus über Buße und Ordnung bei den Gefallenen",
+    "contentRevision": "sha256:93e08397990687ae0d19ab82b5002e616a727a3e7a310c12e986509ba2bc6594"
+  },
+  {
     "workId": "ecafd7ee-d7c2-4173-e276-08dd2f5b6104",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 2 – An Eucratius (Schauspieler abgelehnt)",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 2 – An Eucratius (Schauspieler abgelehnt)",
-    "contentRevision": "sha256:1af6a9f6fbc983b4dd7fc8504f6c66affb88e11cfb085aecdeeed3ffffd6b9c4"
+    "contentRevision": "sha256:6c5849af5a10a6c1847fee50afac52399cec2a4918bdb26b54a745cffe264f97"
+  },
+  {
+    "workId": "a088b9a6-8779-4d37-9d52-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 20 – An den römischen Klerus über seinen Rückzug und sein Handeln",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 20 – An den römischen Klerus über seinen Rückzug und sein Handeln",
+    "contentRevision": "sha256:7448b4059723ec82630fcacf56113406ddc692ff6b67165d77c76ac5e33ad575"
+  },
+  {
+    "workId": "a194bc01-98cf-4d11-9d53-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 21 – Celerinus an Lucianus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 21 – Celerinus an Lucianus",
+    "contentRevision": "sha256:1fb4321ae20438ddeabb92a3925c0287fdc39195deed4101c902118ada5cbdae"
+  },
+  {
+    "workId": "53205077-5bd0-4e58-9d54-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 22 – Lucianus an Celerinus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 22 – Lucianus an Celerinus",
+    "contentRevision": "sha256:58e07deda8d5efbd2bb4d0ef3d4a6a287a19f60a24f1b19fd4150a505fd293bf"
+  },
+  {
+    "workId": "953f458a-4cf3-4552-9d55-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 23 – Die Bekenner an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 23 – Die Bekenner an Cyprian",
+    "contentRevision": "sha256:46b59055ca31a1958709a801394b5563c230332779f30199f6ce687065426f57"
+  },
+  {
+    "workId": "8a7cd3cd-b088-44be-9d56-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 24 – Caldonius an Cyprian und die Presbyter",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 24 – Caldonius an Cyprian und die Presbyter",
+    "contentRevision": "sha256:8a3ae01b56c6dd233a4474f8e4223380712fa8193704ade4033f0a3d6460399a"
+  },
+  {
+    "workId": "4d825bc9-0c3d-4c8f-9d57-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 25 – An Caldonius über standhafte Gefallene",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 25 – An Caldonius über standhafte Gefallene",
+    "contentRevision": "sha256:759d4d01f85bcb592d6da1c156ecff206a498d7e8d87e6c9ead7cab88257ea7f"
+  },
+  {
+    "workId": "5dcc4f0f-e71c-4592-9d58-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 26 – An den Klerus über das Schreiben des Caldonius",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 26 – An den Klerus über das Schreiben des Caldonius",
+    "contentRevision": "sha256:ed73980a0f4b10541bc540097c9a7fefcff9c6611db308aff009f46313915240"
+  },
+  {
+    "workId": "279e717b-24fa-4284-a2a2-08dee664dc0b",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 27 – An den römischen Klerus über Lucianus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 27 – An den römischen Klerus über Lucianus",
+    "contentRevision": "sha256:5521ca736af4cca753d72e18c937a675c545e48c39bbfeee279480b8ac21c1ba"
+  },
+  {
+    "workId": "fe562576-38f5-4c7d-9d59-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 28 – An Moyses, Maximus und die römischen Bekenner",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 28 – An Moyses, Maximus und die römischen Bekenner",
+    "contentRevision": "sha256:d622219e8337e000b2760907508b3f3c5c696534980963c54d6f66f9c9072721"
+  },
+  {
+    "workId": "26852f00-59bd-4be3-9d5a-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 29 – An den Klerus über die Weihe des Optatus und Saturus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 29 – An den Klerus über die Weihe des Optatus und Saturus",
+    "contentRevision": "sha256:8670925663d13c23c8c3ccd25a7553e0369fbd7c989970a2242b824262e1033b"
+  },
+  {
+    "workId": "f710b9eb-8149-4506-9d47-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 3 – An Rogatianus über einen ungehorsamen Diakon",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 3 – An Rogatianus über einen ungehorsamen Diakon",
+    "contentRevision": "sha256:a8a260d7e8062c586a5a694cfb4f5ef80827ac3b15b447b80d5e14a02d1422e6"
+  },
+  {
+    "workId": "95f4c12f-8ba7-47a0-9d5b-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 30 – Der römische Klerus an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 30 – Der römische Klerus an Cyprian",
+    "contentRevision": "sha256:353ee087e82b7eb3134e17a63e671987d2fb3e0f16514b023e3a429062b21a13"
+  },
+  {
+    "workId": "565f5a19-5d5a-462f-9d5d-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 31 – Die römischen Bekenner an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 31 – Die römischen Bekenner an Cyprian",
+    "contentRevision": "sha256:a050e2b3a23917cc5d42428f4c0839e407ed3dd8057fac9d9f6140a905b80747"
+  },
+  {
+    "workId": "1c519989-41f5-41ca-9d5e-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 32 – An den Klerus über den Briefwechsel mit Rom",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 32 – An den Klerus über den Briefwechsel mit Rom",
+    "contentRevision": "sha256:bc9cecb612a6127cc7d3eb6a7d8ef1162a8f84f4bca4fe95988fe356f89ea0d2"
+  },
+  {
+    "workId": "70ff51b1-52f8-425a-9791-08df1efbfc61",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 33 – Über die Autorität der Bischöfe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 33 – Über die Autorität der Bischöfe",
+    "contentRevision": "sha256:356c41a9e28e87d2ad026c6db326db40707e3f771d60ba7619a59ddae3a55092"
+  },
+  {
+    "workId": "9910d6f1-26da-4aab-9d5f-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 34 – An den Klerus über ungehorsame Presbyter",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 34 – An den Klerus über ungehorsame Presbyter",
+    "contentRevision": "sha256:1835bf947fd3bcb6638e13e8f1352496aabf9928128492be793150a0536e4ff2"
+  },
+  {
+    "workId": "fe91f3e2-d58d-42cc-9d60-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 35 – An den römischen Klerus über weitere Briefe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 35 – An den römischen Klerus über weitere Briefe",
+    "contentRevision": "sha256:266136a0213f6e075a3754d035f910ec367fd4e1000ca6e062f6c9dea6c5b3da"
+  },
+  {
+    "workId": "d27af0f7-0922-4100-9792-08df1efbfc61",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 36 – Der römische Klerus an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 36 – Der römische Klerus an Cyprian",
+    "contentRevision": "sha256:a37733e7dc889c8c39317bb67be4d8c10b5218645d1d7bdfb288667696b3a3f6"
+  },
+  {
+    "workId": "8018a21d-8276-4936-9d61-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 37 – An Moyses, Maximus und die Bekenner nach einem Jahr Haft",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 37 – An Moyses, Maximus und die Bekenner nach einem Jahr Haft",
+    "contentRevision": "sha256:9bc200fc2a3017373c304a9ca32d854191378ec4ac2f8987b8efc69c62a207c7"
+  },
+  {
+    "workId": "496d533b-f0f8-4718-9d62-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 38 – An Klerus und Gemeinde über die Weihe des Aurelius zum Lektor",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 38 – An Klerus und Gemeinde über die Weihe des Aurelius zum Lektor",
+    "contentRevision": "sha256:f6c14980bef62270908ff2f2de937fa7b37be278e2fc03c1dc73980d63827246"
+  },
+  {
+    "workId": "7228f407-80bf-4a64-9d63-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 39 – An Klerus und Gemeinde über die Weihe des Celerinus zum Lektor",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 39 – An Klerus und Gemeinde über die Weihe des Celerinus zum Lektor",
+    "contentRevision": "sha256:85acd82681bde632c69cef0fc41f985188a25a51b71388767baa8e68daadcf65"
+  },
+  {
+    "workId": "da5c5c76-7124-419c-92b6-08df1b60c991",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 4 – An Pomponius über Jungfrauen",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 4 – An Pomponius über Jungfrauen",
+    "contentRevision": "sha256:fd9e053a6c57bee6839aa54332218c6fd45f3ccc42245088c14618d27c83df9a"
+  },
+  {
+    "workId": "4c675f91-121b-40b9-9d64-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 40 – An Klerus und Gemeinde über die Aufnahme des Numidicus ins Presbyterium",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 40 – An Klerus und Gemeinde über die Aufnahme des Numidicus ins Presbyterium",
+    "contentRevision": "sha256:aec3d234773f21cb7e9891da38ff6c54a6c9c90c773ff27136dd4e5bee66feb1"
+  },
+  {
+    "workId": "05eece4d-a4dc-4da5-9d66-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 41 – An Caldonius, Herculanus und Gefährten über Felicissimus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 41 – An Caldonius, Herculanus und Gefährten über Felicissimus",
+    "contentRevision": "sha256:5bf83ba345b0cbf32d4ceacd04693e8be8f96d4e3614f2b4a5024d0a7a080495"
+  },
+  {
+    "workId": "662efc2e-a3f0-4437-9d6a-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 42 – Caldonius und Gefährten an Cyprian über den Ausschluss des Felicissimus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 42 – Caldonius und Gefährten an Cyprian über den Ausschluss des Felicissimus",
+    "contentRevision": "sha256:eccb76dc0264f934146708da2da3eb4cb8f95357efcc589e1d3067f167113785"
+  },
+  {
+    "workId": "1a9c98f3-030b-4d5f-9d6c-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 43 – An die Gemeinde über die Spaltung der fünf Presbyter",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 43 – An die Gemeinde über die Spaltung der fünf Presbyter",
+    "contentRevision": "sha256:7183f9ee3e77646e8a8d0b06d27ef42a7f618fdd77e23756716d5a669588c269"
+  },
+  {
+    "workId": "99f7588c-c615-44b9-9d72-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 44 – An Cornelius über die Gesandten Novatians",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 44 – An Cornelius über die Gesandten Novatians",
+    "contentRevision": "sha256:6b47d5eea70643af4a303abc55c22bafd42c34b78b753595d7abfcb6b9a7c645"
+  },
+  {
+    "workId": "0ef4e179-a3e9-448e-92b5-08df1b60c991",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 45 – An Cornelius über dessen Anerkennung",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 45 – An Cornelius über dessen Anerkennung",
+    "contentRevision": "sha256:9bed6aa8f1bef35c0b1adb604b7ca38b4ff35792f246172a7124aa597549649c"
+  },
+  {
+    "workId": "c722253f-9fa7-489d-9d73-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 46 – An Maximus und die römischen Bekenner gegen das Schisma",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 46 – An Maximus und die römischen Bekenner gegen das Schisma",
+    "contentRevision": "sha256:9ef727887eb067a4b6a2b7f9f58bc6f29b2ce893f796e54b0b3f899c7febc974"
+  },
+  {
+    "workId": "b7d881d3-9fd9-4ca6-9d74-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 47 – An Cornelius über sein Schreiben an die Bekenner",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 47 – An Cornelius über sein Schreiben an die Bekenner",
+    "contentRevision": "sha256:64378f93a96f05f382e8728290df36843c71a2cf4aac943aff61ecb24e727c16"
+  },
+  {
+    "workId": "31d1f0e5-9020-4a43-9d75-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 48 – An Cornelius über das Verhalten in Hadrumetum",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 48 – An Cornelius über das Verhalten in Hadrumetum",
+    "contentRevision": "sha256:1e6acce1c3c418b556e9f11685d91aa8ea7159214d153360a463390287adc27b"
+  },
+  {
+    "workId": "87c40e11-bf5a-43ba-9d76-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 49 – Cornelius an Cyprian über die Rückkehr der Bekenner",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 49 – Cornelius an Cyprian über die Rückkehr der Bekenner",
+    "contentRevision": "sha256:7597f1cf1b9b5ba4062b912078fdbc63b666aec19ec1b9edc3318e7703526f34"
+  },
+  {
+    "workId": "e0e5b81a-6a56-40ff-bf62-08dd2e7f7439",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 5 – An Presbyter und Diakone in Karthago",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 5 – An Presbyter und Diakone in Karthago",
+    "contentRevision": "sha256:6946353c57e824d638b0e40fb41bd51aa4a89f0f52560540340d621fb83fb8cc"
+  },
+  {
+    "workId": "010586a7-9deb-46b9-9d77-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 50 – Cornelius an Cyprian über die Partei Novatians",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 50 – Cornelius an Cyprian über die Partei Novatians",
+    "contentRevision": "sha256:9741347d4b83fbd3be0efd77b9efee18f299a4fb7dc3b3f54c43253b188f8528"
+  },
+  {
+    "workId": "ab2c0ed3-dcf9-4556-9790-08df1efbfc61",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 51 – An Cornelius über die Rückkehr der Bekenner",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 51 – An Cornelius über die Rückkehr der Bekenner",
+    "contentRevision": "sha256:832232ca10d91f1e19161b6e6eea6c51e341f8eb8e42b2271e90e18836a2d220"
+  },
+  {
+    "workId": "76707e1a-d571-49ed-9793-08df1efbfc61",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 52 – An Cornelius über Novatus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 52 – An Cornelius über Novatus",
+    "contentRevision": "sha256:790941d3add99854540680341acba7e7f0429c161647929f695f88233bb5ee55"
+  },
+  {
+    "workId": "a5f3ee08-e21e-4ed2-9d78-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 53 – Maximus, Urbanus, Sidonius und Macarius an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 53 – Maximus, Urbanus, Sidonius und Macarius an Cyprian",
+    "contentRevision": "sha256:66b39024231d581c3f9f801fc4ab4532fdddcbb96a44fa73e271a185cb4ae297"
+  },
+  {
+    "workId": "3e012759-8bd1-43e4-9d79-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 54 – An Maximus, Urbanus, Sidonius und Macarius",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 54 – An Maximus, Urbanus, Sidonius und Macarius",
+    "contentRevision": "sha256:ec6571067245c93fa2463cc1bc09ed41bdb477c7b9b76ddf6dcc47a0012b5409"
+  },
+  {
+    "workId": "5245f1e2-b920-4266-2b71-08dd75e33c20",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 55 – An Antonianus über Cornelius und Novatian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 55 – An Antonianus über Cornelius und Novatian",
+    "contentRevision": "sha256:4beafc34328cf510650023aad2632dea79ad7276bc2ebd142ce4eb51d5b4bc67"
+  },
+  {
+    "workId": "49d3076d-6ac1-422c-9d7a-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 56 – An Fortunatus und die Bischöfe über die Gefallenen von Capsa",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 56 – An Fortunatus und die Bischöfe über die Gefallenen von Capsa",
+    "contentRevision": "sha256:aa9613a4d963f3feb8ebbf0925fd8ba7d2d35e12402baa616e1fefc2e45a970b"
+  },
+  {
+    "workId": "0b03a1b7-e26e-46ee-9d48-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 6 – An Sergius, Rogatianus und die Bekenner im Gefängnis",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 6 – An Sergius, Rogatianus und die Bekenner im Gefängnis",
+    "contentRevision": "sha256:5b01c0460373b798a272454df6dcaec2dfe9685e189243b3cf950f3d9f67b600"
   },
   {
     "workId": "a3d4b962-2a93-4c64-e02b-08df52555739",
@@ -2730,6 +3101,13 @@
     "contentRevision": "sha256:93e89c2b27e0e72cd0803354a7a8f3b01ba25be455a6daf18bba422882957615"
   },
   {
+    "workId": "ba61d667-f5cf-4972-9d7b-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 65 – An Epictetus und die Gemeinde in Assuras über den gefallenen Bischof Fortunatianus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 65 – An Epictetus und die Gemeinde in Assuras über den gefallenen Bischof Fortunatianus",
+    "contentRevision": "sha256:9e9c4abc1af79911b2f70b027f592d34f27954254019a1ff58cb32218e4ab099"
+  },
+  {
     "workId": "7fe87615-7cd3-48ec-b9d1-08dd081b599a",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 67 - falsche Bischöfe",
@@ -2737,11 +3115,74 @@
     "contentRevision": "sha256:d8e2d36187a098981676d161df9b764c6be33bef7f182471a5133b8dcb9cbc0e"
   },
   {
+    "workId": "f0d68a50-9293-4256-9d7c-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 68 – An Stephanus von Rom über Marcianus von Arles",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 68 – An Stephanus von Rom über Marcianus von Arles",
+    "contentRevision": "sha256:95d1cde83842301adb1b158774a498695ccf4a1682c985d7cb749a15e385a452"
+  },
+  {
+    "workId": "79834eed-545c-4039-9d49-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 7 – An Presbyter und Diakone über die Sorge für Arme und Fremde",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 7 – An Presbyter und Diakone über die Sorge für Arme und Fremde",
+    "contentRevision": "sha256:b697738a593e800ff8bf99aab87c6ce24a8bc707c456f9eecee628d522266b2a"
+  },
+  {
+    "workId": "ffaff49b-0466-43de-9d7d-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 70 – An Januarius und die numidischen Bischöfe über die Ketzertaufe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 70 – An Januarius und die numidischen Bischöfe über die Ketzertaufe",
+    "contentRevision": "sha256:d8f1f756324a0bd275a76bce6e732845bc641065ab9d817610041aac8c2ee36d"
+  },
+  {
+    "workId": "999114a0-72c6-4a08-9d7e-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 71 – An Quintus über die Ketzertaufe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 71 – An Quintus über die Ketzertaufe",
+    "contentRevision": "sha256:2403fb4a53e77220b27dca083434251ffa5593775916b291f392cd76e1a9c758"
+  },
+  {
+    "workId": "444d0ad5-289a-467d-9d80-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 72 – An Stephanus von Rom über den Synodalbeschluss zur Ketzertaufe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 72 – An Stephanus von Rom über den Synodalbeschluss zur Ketzertaufe",
+    "contentRevision": "sha256:201506c71e4b724e181741e29e2294a3f6d9e9b8e2882f270c31c788158bf63e"
+  },
+  {
     "workId": "34c57526-6ff0-4111-e02c-08df52555739",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 76 – An die Bekenner in den Bergwerken",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 76 – An die Bekenner in den Bergwerken",
     "contentRevision": "sha256:36541fc7625d402e03e3d62f37a1747f7155c554897637a39cf7eec596b85ef8"
+  },
+  {
+    "workId": "3ab9fcf2-62ed-4b5d-9d81-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 77 – Nemesianus, Dativus, Felix und Victor an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 77 – Nemesianus, Dativus, Felix und Victor an Cyprian",
+    "contentRevision": "sha256:5260bfbc43ab4506989c843300c7ddbc46359766775edeab6da04f7b11d73d69"
+  },
+  {
+    "workId": "e362c03c-8366-4874-9d82-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 78 – Lucius und die Bekenner an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 78 – Lucius und die Bekenner an Cyprian",
+    "contentRevision": "sha256:e6285a58f28c1aa549def926c530f48307017966c7bae87507087d8cf7fcca9b"
+  },
+  {
+    "workId": "b6e01c43-84d2-48b1-9d83-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 79 – Felix, Jader, Polianus und die Bekenner an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 79 – Felix, Jader, Polianus und die Bekenner an Cyprian",
+    "contentRevision": "sha256:dd1d3943357424d29bc3392f4d341872f41f2a1e65d60bcd52d50bd9838aba24"
+  },
+  {
+    "workId": "3d3e8bce-7585-423b-9d4a-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 8 – Der römische Klerus an den Klerus in Karthago",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 8 – Der römische Klerus an den Klerus in Karthago",
+    "contentRevision": "sha256:54d17496bf75345a3f6f14444877df2fcb723f8c501e3384ccc0d76ecbab6ff3"
   },
   {
     "workId": "9177d699-46f2-4452-e02d-08df52555739",
@@ -2756,6 +3197,13 @@
     "title": "Brief 81 – Letzter Brief an Klerus und Gemeinde",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 81 – Letzter Brief an Klerus und Gemeinde",
     "contentRevision": "sha256:32cb80310bd9dba993ccdb3867026420fc86aa341f7f81e431a2ecfbcd4a1aae"
+  },
+  {
+    "workId": "5d631928-dbdd-425f-9d4b-08df57c4ebf2",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 9 – An den römischen Klerus über den Tod Fabians",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 9 – An den römischen Klerus über den Tod Fabians",
+    "contentRevision": "sha256:0f6e5d6e4efe523a44faa671943f887cfa895634ee88907f92ee6ffc91a3cffb"
   },
   {
     "workId": "d365cfb6-04f1-4895-cccd-08dd2abb5377",
@@ -4534,6 +4982,13 @@
     "title": "Buch über Hebräische Namen",
     "directory": "werke/Hieronymus/Buch über Hebräische Namen",
     "contentRevision": "sha256:429c338132532bd737dd34093b150911eeb32fbba0948191c5d071d22f495c0d"
+  },
+  {
+    "workId": "7140b4d8-bb97-4448-9d7f-08df57c4ebf2",
+    "authorName": "Hieronymus",
+    "title": "Das Leben Hilarions",
+    "directory": "werke/Hieronymus/Das Leben Hilarions",
+    "contentRevision": "sha256:811bd046229fb711a02b646950a0d35eaab4c177e2ff8c02059e0e178e490909"
   },
   {
     "workId": "7c8ad731-a282-4c87-c3ac-08df346fe1ab",
@@ -7635,6 +8090,34 @@
     "title": "Über die Auferstehung",
     "directory": "werke/Justin der Märtyrer/Über die Auferstehung",
     "contentRevision": "sha256:d1e1d332c5bf64513881174a8232f44a114b55d7259a161b96cd1e305a1b49ac"
+  },
+  {
+    "workId": "6f78ee5b-934d-44cb-9d67-08df57c4ebf2",
+    "authorName": "Juvencus",
+    "title": "Die Evangelien in Versen, Buch 1",
+    "directory": "werke/Juvencus/Die Evangelien in Versen/Die Evangelien in Versen, Buch 1",
+    "contentRevision": "sha256:5b56a7df0fce449ef9eb92560febc5f452334aebdbf51aae83d6f177311ef324"
+  },
+  {
+    "workId": "ef9e2e04-bfe5-4f6b-9d6d-08df57c4ebf2",
+    "authorName": "Juvencus",
+    "title": "Die Evangelien in Versen, Buch 2",
+    "directory": "werke/Juvencus/Die Evangelien in Versen/Die Evangelien in Versen, Buch 2",
+    "contentRevision": "sha256:7e5030389e61044bba3d1457cf5ac7a57fcbbc83b7013454e9c1a1a55303c04e"
+  },
+  {
+    "workId": "67d6b762-12dc-49bb-9d70-08df57c4ebf2",
+    "authorName": "Juvencus",
+    "title": "Die Evangelien in Versen, Buch 3",
+    "directory": "werke/Juvencus/Die Evangelien in Versen/Die Evangelien in Versen, Buch 3",
+    "contentRevision": "sha256:20a52cfcfaf50feb7d872af2269ac4998912595b40837d5700c14aea34086273"
+  },
+  {
+    "workId": "8e4b6d53-0c5c-4aad-9d71-08df57c4ebf2",
+    "authorName": "Juvencus",
+    "title": "Die Evangelien in Versen, Buch 4",
+    "directory": "werke/Juvencus/Die Evangelien in Versen/Die Evangelien in Versen, Buch 4",
+    "contentRevision": "sha256:bda7e38cc7a3c2d6ff2e88ac0d2d3841c7ce09ce6603da11d016743c97a14dee"
   },
   {
     "workId": "66eb88cb-0e29-445a-e552-08df132a9e66",
@@ -11074,6 +11557,34 @@
     "contentRevision": "sha256:ef76acc7b15a46394925edacf87c8607786359d36062c8ceb918f220803b71d8"
   },
   {
+    "workId": "50f49b52-b862-4038-9d65-08df57c4ebf2",
+    "authorName": "Sedulius",
+    "title": "Das Ostergedicht, Buch 1",
+    "directory": "werke/Sedulius/Das Ostergedicht/Das Ostergedicht, Buch 1",
+    "contentRevision": "sha256:c4687c5d60a2c5ead29a3fa475bd262885063450dc6d522042673d9e8cf50351"
+  },
+  {
+    "workId": "3773de5b-81af-4854-9d69-08df57c4ebf2",
+    "authorName": "Sedulius",
+    "title": "Das Ostergedicht, Buch 2",
+    "directory": "werke/Sedulius/Das Ostergedicht/Das Ostergedicht, Buch 2",
+    "contentRevision": "sha256:7d18673359c609cf3ef141697a96365c6eaefab66d92f42efeadb9084127ba44"
+  },
+  {
+    "workId": "bb72495b-756b-4a83-9d6b-08df57c4ebf2",
+    "authorName": "Sedulius",
+    "title": "Das Ostergedicht, Buch 3",
+    "directory": "werke/Sedulius/Das Ostergedicht/Das Ostergedicht, Buch 3",
+    "contentRevision": "sha256:6638c8d208a9e47b3ef206c8ffceb124ed9151179d222580ee05dae518102626"
+  },
+  {
+    "workId": "ba39767a-6357-46bb-9d6e-08df57c4ebf2",
+    "authorName": "Sedulius",
+    "title": "Das Ostergedicht, Buch 4",
+    "directory": "werke/Sedulius/Das Ostergedicht/Das Ostergedicht, Buch 4",
+    "contentRevision": "sha256:fa854e2209cdedd7b6c740830e23f3bcf45e907f4eda7bf57faf950ab81a9085"
+  },
+  {
     "workId": "62f6137d-5226-4ec4-e830-08de248cd454",
     "authorName": "Serapion von Thmuis",
     "title": "Über den Vater und den Sohn",
@@ -11639,27 +12150,6 @@
     "title": "Kirchengeschichte, Buch 5",
     "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 5",
     "contentRevision": "sha256:934af7faec67261d53c8ac98b91025d36cf762be4281d609577ee02240625f76"
-  },
-  {
-    "workId": "1e32d4ff-1e16-4d26-9f1c-08dd829729ab",
-    "authorName": "Theodoret von Kyrrhos",
-    "title": "Psalm 2",
-    "directory": "werke/Theodoret von Kyrrhos/Kommentare zu den Psalmen/Psalm 2",
-    "contentRevision": "sha256:057726530958ffd3f5e91ec99f76e85d848d2a288a5d0f00ea8d22c305d0185b"
-  },
-  {
-    "workId": "6d27cb55-a8e9-4470-8286-08ddac64680d",
-    "authorName": "Theodoret von Kyrrhos",
-    "title": "Psalm 3",
-    "directory": "werke/Theodoret von Kyrrhos/Kommentare zu den Psalmen/Psalm 3",
-    "contentRevision": "sha256:a25b434c5da55ebc238e476e87e2e3d5e089a0fe4ab16232b363f9495b9265a0"
-  },
-  {
-    "workId": "d4c599ba-a359-44dc-8285-08ddac64680d",
-    "authorName": "Theodoret von Kyrrhos",
-    "title": "Psalm 4",
-    "directory": "werke/Theodoret von Kyrrhos/Kommentare zu den Psalmen/Psalm 4",
-    "contentRevision": "sha256:73fea3e25c980657bc40884816d936ef12e0754615b6595f748ffcbb2554434a"
   },
   {
     "workId": "280f2b11-bdd0-4ede-eb44-08df52bb1a7c",

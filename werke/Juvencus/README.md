@@ -1,11 +1,9 @@
-# Psalme
-
-Arnobius der Jüngere
+# Juvencus
 
 Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de).
 
 **Nicht kommerziell · Quelle nennen · CC BY-NC-SA 4.0**
 
-## Werke
+## Werksammlungen
 
-- [Kommentar zu den Psalmen](Kommentar%20zu%20den%20Psalmen/) · 151 Kapitel
+- [Die Evangelien in Versen](Die%20Evangelien%20in%20Versen/) · 4 Werke
