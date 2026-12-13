@@ -1,0 +1,16 @@
+# Brief 70 – An Januarius und die numidischen Bischöfe über die Ketzertaufe – Kapitel 2: Weil Irrlehrer weder Sünden vergeben noch geistlich salben können, müssen die bei ihnen Getauften zur kirchlichen Taufe
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-70#kapitel-e3cde155-db11-450b-cc56-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aber auch schon die Frage selbst, die bei der Taufe gestellt wird, ist ein Zeuge der Wahrheit\. Denn wenn wir fragen: „Glaubst du an das ewige Leben und die Vergebung der Sünden durch die heilige Kirche?“, dann erkennen wir, dass die Vergebung der Sünden ausschließlich in der Kirche gegeben wird, bei Irrlehrern dagegen, wo keine Kirche ist, keine Sünden vergeben werden\. Wer also für Irrlehrer eintritt, muss entweder die Tauffrage ändern oder die Wahrheit anerkennen – es sei denn, er spricht denen, von denen er behauptet, sie hätten die Taufe, auch gleich die Kirche zu\. Außerdem muss der Getaufte gesalbt werden, damit er durch den Empfang des Chrismas – das heißt der Salbung – ein Gesalbter Gottes sein und die Gnade Christi in sich tragen kann\. Eucharistie aber ist das auf dem Altar geheiligte Öl, mit dem die Getauften gesalbt werden\. Ein solches Geschöpf wie das Öl konnte aber derjenige gar nicht heiligen, der weder einen Altar noch eine Kirche hat\. Darum kann es bei Irrlehrern auch keine geistliche Salbung geben, weil doch feststeht, dass bei ihnen Öl überhaupt nicht geheiligt und Eucharistie überhaupt nicht gefeiert werden kann\. Wir müssen aber wissen und daran denken, dass geschrieben steht: „Das Öl des Sünders soll mein Haupt nicht salben\.[^bible-20628a10-8b3d-5f7b-8465-6e223f7d34e2]“ Davor hat der Heilige Geist schon vorher in den Psalmen gewarnt, damit niemand, der vom rechten Weg abkommt und vom Pfad der Wahrheit abirrt, sich bei Irrlehrern und Gegnern Christi salben lässt\. Und welches Gebet könnte ein gottloser und sündiger Priester überhaupt für einen Getauften sprechen? Steht doch geschrieben: „Gott erhört einen Sünder nicht, sondern wer Gott verehrt und seinen Willen tut, den erhört er\.[^bible-c2c0615f-dc34-5bed-88e0-a2957f2b2358]“ Wer kann geben, was er selbst nicht hat, oder wie kann jemand geistliche Handlungen vollziehen, der selbst den Heiligen Geist verloren hat? Deshalb muss jeder, der als Neuling zur Kirche kommt, getauft und erneuert werden, damit er drinnen durch die Heiligen geheiligt wird\. Denn es steht geschrieben: „Seid heilig, denn auch ich bin heilig, spricht der Herr\.[^bible-7bed3ad6-b73d-51d9-8e90-5fb781e878af]“ So soll jemand, der in den Irrtum verführt und draußen benetzt wurde, in der wahren, kirchlichen Taufe auch genau das ablegen: dass er auf dem Weg zu Gott, während er einen Priester suchte, durch die List des Irrtums an einen Gotteslästerer geriet\.
+
+## Bibelverweise
+
+[^bible-20628a10-8b3d-5f7b-8465-6e223f7d34e2]: Ps 140,5
+[^bible-7bed3ad6-b73d-51d9-8e90-5fb781e878af]: Lev 19,2
+[^bible-c2c0615f-dc34-5bed-88e0-a2957f2b2358]: Joh 9,31
