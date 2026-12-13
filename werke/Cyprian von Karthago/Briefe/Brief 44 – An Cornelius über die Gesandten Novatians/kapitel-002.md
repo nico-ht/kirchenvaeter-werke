@@ -1,0 +1,12 @@
+# Brief 44 – An Cornelius über die Gesandten Novatians – Kapitel 2: Neben dem bestätigten Bischof darf kein zweiter eingesetzt werden: Die Gesandten sollen zur Kirche zurückkehren
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-44#kapitel-b8128d57-646d-44ef-cc25-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als sie während der gottesdienstlichen Versammlung auch noch mit gehässigen Schmähungen und lärmendem Geschrei losbrachen und verlangten, die Vorwürfe, die sie angeblich vorbringen und beweisen könnten, müssten öffentlich von uns und dem Volk untersucht werden, erklärten wir, es passe nicht zu unserer Würde, noch länger zuzulassen, dass die Ehre unseres bereits gewählten, eingesetzten und durch das rühmliche Urteil vieler bestätigten Amtsbruders von den lästernden Stimmen seiner Neider in den Schmutz gezogen wird\. Und weil es zu lang gewesen wäre, in einem Brief alles zusammenzutragen, womit sie widerlegt, in die Schranken gewiesen und entlarvt wurden, dass sie durch unerlaubte Machenschaften eine Häresie angerichtet haben, werdet ihr alle Einzelheiten aufs Ausführlichste von unserem Mitpresbyter Primitivus erfahren, sobald er zu euch kommt\.
+
+Und damit ihre rasende Dreistigkeit ja nicht zur Ruhe kommt, versuchen sie auch hier, die Glieder Christi in die Bruchstücke einer Spaltung auseinanderzureißen und den eigenen Leib der katholischen Kirche zu zerschneiden und zu zerfleischen\. Sie laufen von Tür zu Tür durch die Häuser vieler und von Ort zu Ort durch einzelne Städte, um sich Gefährten für ihre Halsstarrigkeit und ihren abgespaltenen Irrtum zu suchen\. Wir haben ihnen ein für alle Mal geantwortet und hören nicht auf, ihnen einzuschärfen, dass sie den verderblichen Zwist und Streit ablegen, erkennen, dass es Gottlosigkeit ist, die Mutter zu verlassen, und einsehen und begreifen müssen: Wenn einmal ein Bischof eingesetzt und durch Zeugnis und Urteil der Amtsbrüder und des Volkes bestätigt ist, kann auf gar keinen Fall ein anderer eingesetzt werden\. Wenn sie also behaupten, friedlich und treu für sich gesorgt zu haben, wenn sie sich als Verteidiger des Evangeliums und Christi bekennen, sollen sie zuerst zur Kirche zurückkehren\. Ich wünsche dir, geliebtester Bruder, dass es dir stets gut geht\.
