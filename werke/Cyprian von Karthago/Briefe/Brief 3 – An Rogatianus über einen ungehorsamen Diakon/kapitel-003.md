@@ -1,0 +1,14 @@
+# Brief 3 – An Rogatianus über einen ungehorsamen Diakon – Kapitel 3: Der ungehorsame Diakon soll Buße tun; erst bei fortgesetzter Auflehnung drohen Absetzung oder Ausschluss
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-3#kapitel-44f339b9-ae38-4cc3-cb9b-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Diakone aber müssen daran denken, dass der Herr die Apostel, das heißt die Bischöfe und Vorsteher, erwählt hat, die Diakone hingegen erst nach der Himmelfahrt des Herrn von den Aposteln für sich als Diener ihres Bischofsamts und der Kirche eingesetzt wurden\. Wenn wir uns etwas gegen Gott herausnehmen dürfen, der die Bischöfe einsetzt, dann dürfen sich auch die Diakone etwas gegen uns herausnehmen, von denen sie eingesetzt werden\. Deshalb muss der Diakon, über den du schreibst, für seine Frechheit Buße tun, die Würde des Priesters anerkennen und seinem Bischof und Vorsteher in voller Demut Genugtuung leisten\. Denn genau das sind die Anfänge der Häretiker, genau hier liegen Ursprung und Umtriebe übel gesinnter Schismatiker: Sie wollen sich selbst gefallen und verachten den Vorsteher in aufgeblasenem Stolz\. So verlässt man die Kirche, so errichtet man draußen einen unheiligen Altar, so lehnt man sich gegen den Frieden Christi und gegen die Ordnung und Einheit Gottes auf\. Wenn er dich also weiterhin mit seinen Beleidigungen reizt und herausfordert, dann mach gegen ihn von der Vollmacht deiner Amtswürde Gebrauch, um ihn entweder abzusetzen oder von der Gemeinschaft auszuschließen\. Denn wenn der Apostel Paulus in seinem Brief an Timotheus sagte: „Niemand soll deine Jugend verachten[^bible-2e159678-5771-56dd-a8ba-e9e6b62cac0a]“, wie viel mehr müssen dir dann deine Amtsbrüder sagen: „Niemand soll dein Alter verachten“\! Und da du geschrieben hast, dass sich noch jemand mit diesem deinem Diakon verbündet hat und an seinem Hochmut und seiner Frechheit teilhat, kannst du auch ihn – und jeden anderen, der sich so verhält und gegen den Priester Gottes handelt – entweder in die Schranken weisen oder von der Gemeinschaft ausschließen\. Doch wir ermahnen und bitten sie dringend, lieber einzusehen, dass sie gesündigt haben, Genugtuung zu leisten und uns an unserem Vorsatz festhalten zu lassen\. Denn wir wünschen und verlangen weit mehr danach, die Beleidigungen und Kränkungen Einzelner durch milde Geduld zu überwinden, als sie kraft priesterlicher Vollmacht zu strafen\. Ich wünsche dir, liebster Bruder, dass es dir immer wohl ergeht\.
+
+## Bibelverweise
+
+[^bible-2e159678-5771-56dd-a8ba-e9e6b62cac0a]: 1Tim 4,12
