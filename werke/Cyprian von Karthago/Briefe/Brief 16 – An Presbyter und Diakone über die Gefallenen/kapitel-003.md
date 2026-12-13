@@ -1,0 +1,10 @@
+# Brief 16 – An Presbyter und Diakone über die Gefallenen – Kapitel 3: Die Schuld tragen die Vorsteher, die selbst die von den Märtyrern gewahrte Ordnung missachten
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-16#kapitel-0e91ad46-f95c-4ce6-cca1-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Doch jetzt tragen nicht jene die Schuld, die das Gesetz der Schrift zu wenig gekannt haben\. Schuldig werden vielmehr die sein, die vorstehen und die Brüder nicht darauf hinweisen, damit sie, von ihren Vorstehern unterwiesen, alles in der Furcht Gottes und nach der von ihm gegebenen und vorgeschriebenen Ordnung tun\. Außerdem setzen sie die seligen Märtyrer dem Unwillen aus und bringen die ruhmreichen Diener Gottes in Gegensatz zum Priester Gottes\. Denn jene haben meine Stellung geachtet, Briefe an mich gerichtet und gebeten, ihre Wünsche erst dann zu prüfen und den Frieden zu gewähren, wenn zuvor unsere Mutter selbst aus der Barmherzigkeit des Herrn den Frieden empfangen hat und Gottes Schutz mich in seine Kirche zurückgeführt hat\. Diese hier aber missachten die Ehre, die uns die seligen Märtyrer samt den Bekennern bewahren, verachten das Gesetz des Herrn und die Ordnung, deren Einhaltung ebenjene Märtyrer und Bekenner auftragen, und noch bevor die Furcht vor der Verfolgung erloschen ist, noch vor meiner Rückkehr, ja fast noch vor dem Hinscheiden der Märtyrer selbst halten sie Gemeinschaft mit den Gefallenen, bringen das Opfer dar und reichen ihnen die Eucharistie\. Dabei müssten selbst dann, wenn die Märtyrer im Eifer ihres Ruhmes die Schrift zu wenig im Blick hätten und gegen das Gesetz des Herrn etwas darüber hinaus begehrten, die Presbyter und Diakone sie darauf hinweisen und ermahnen – so wie es in der Vergangenheit immer geschehen ist\.
