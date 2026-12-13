@@ -1,0 +1,17 @@
+# Zwölfte Homilie zum Anfang der Sprüche – Kapitel 8: Die Sprüche entlarven falsche Gerechtigkeit und erschließen, was Menschen einander schulden und wie Gott richtet
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-zwoelfte-homilie-zum-anfang-der-sprueche#kapitel-38b38b20-8743-4e75-cbdd-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das Buch der Sprüche schenkt auch die Fähigkeit, „wahre Gerechtigkeit zu verstehen[^bible-7925a7a1-e7f0-5e47-834f-af8b17b2a3a4]“\. Da Gerechtigkeit nämlich die Grundhaltung ist, jedem nach Gebühr zuzuteilen – das aber schwer zu treffen ist, weil die einen aus Mangel an Klugheit nicht herausfinden, wie sie jedem das Gleiche zuteilen sollen, und die anderen, von menschlichen Leidenschaften beherrscht, das Recht auslöschen, wenn sie Arme verachten und ungerechte Mächtige nicht überführen –, verspricht das Buch der Sprüche seinen Schülern, ihnen die Erkenntnis der wahren Gerechtigkeit zu geben\. Und weil viele nach dem Lob der Menge jagen und in der Tat das Unrecht und die Habgier als vorteilhaft vorziehen, äußerlich und in Worten aber Gleichheit und Gerechtigkeit überschwänglich bewundern, wird auch diese der nicht verkennen, der in den Sprüchen erzogen ist, sondern er wird erkennen, welche Gerechtigkeit gefälscht und unecht und welche wahrhaftig und unverfälscht ist\. Da zudem auch die Weisen draußen viele Reden über die Gerechtigkeit verfasst haben und diejenigen geschickt in die Irre führen, die dem wahren Wort bei dieser Untersuchung nicht folgen können, verheißt das Buch, die wahre Gerechtigkeit bekannt zu machen, damit wir dem Schaden ihrer Spitzfindigkeiten entkommen\. Auch die Gesetze der Völker, die sich stark voneinander unterscheiden, stiften schon Verwirrung in den Köpfen derer, die das genaue Wesen der Gerechtigkeit nicht erfasst haben\. Denn manche Völker halten den Vatermord für gerecht, andere dagegen wenden sich von jedem Mord als gottlos ab\. Die einen schätzen die Besonnenheit über alles, die anderen stürzen sich rasend auf Mütter, Töchter und Schwestern\. Und überhaupt unterscheiden viele, beherrscht von alter Gewohnheit, das Abscheuliche solcher Taten nicht mehr\.
+
+Dieses Buch aber rettet die Menschen, indem es über die wahre Gerechtigkeit belehrt, aus den Leidenschaften der Unvernunft\. Es gibt nämlich zweierlei Gerechtigkeit: Die eine bewegt sich in uns selbst, die Zuteilung des Gleichen\. Denn selbst wenn wir es nicht bis ins Letzte treffen, verfehlen wir das Ziel doch nicht, wenn wir aus möglichst gerechter Gesinnung handeln\. Die andere aber wird vom Himmel her vom gerechten Richter herbeigeführt – sowohl die zurechtbringende als auch die vergeltende –, an der vieles wegen der Höhe der darin verborgenen Ratschlüsse schwer zu durchschauen ist\. Genau das, meine ich, sagt der Psalmist: „Deine Gerechtigkeit ist wie die Berge Gottes\.[^bible-779dce99-e1ad-5866-be39-a8c832192b36]“ Das Buch verheißt also, diese wahrhaft echte und göttliche Gerechtigkeit denen offenbar zu machen, die in der Lehre der Sprüche geübt sind\.
+
+## Bibelverweise
+
+[^bible-779dce99-e1ad-5866-be39-a8c832192b36]: Ps 35,7
+[^bible-7925a7a1-e7f0-5e47-834f-af8b17b2a3a4]: Spr 1,3

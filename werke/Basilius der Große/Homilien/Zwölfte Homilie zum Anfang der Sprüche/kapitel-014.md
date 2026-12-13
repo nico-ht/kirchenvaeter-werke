@@ -1,0 +1,34 @@
+# Zwölfte Homilie zum Anfang der Sprüche – Kapitel 14: Die Sprüche bilden die Sinne der Seele aus und machen selbst die Weisen durch Tugenderziehung noch weiser
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-zwoelfte-homilie-zum-anfang-der-sprueche#kapitel-a2daa085-e17b-4de8-cbe8-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da wir nun die Unterschiede der Lebensalter auf den inneren Menschen übertragen haben, liegt es nahe, auch die Namen der Sinne auf die Kräfte der Seele zu übertragen\. Wenn es also heißt: „Neige dein Ohr meinen Worten zu[^bible-f3e4a818-010f-52e4-86aa-e8af384b5344]“, müssen wir wissen, dass er das willige Gehör der Seele sucht, wie der Herr sagt: „Wer Ohren hat zu hören, der höre\![^bible-2545990d-45ee-5375-856a-ab4a524dfa53]“, und wie es heißt: „Ein weises Wort für ein hörendes Ohr\.[^bible-bf0eb097-0e54-5ba1-bd8a-1b951d9e5667]“ Durch diese und ähnliche Worte schenkt er dem jungen Kind einen gesunden Gehörsinn\. Wenn er aber sagt: „Achte nicht auf eine schlechte Frau[^bible-bdf83aa9-9c7b-5f2e-b1f0-c59d545396d6]“, und wieder: „Richte deinen Blick nicht auf sie[^bible-8b4ceeb3-f646-5f3f-bea0-c73aa8a0dcd4]“, und: „Deine Augen sollen geradeaus schauen[^bible-f3e6ddf8-8cef-56ab-8fa6-0f6c71cc1e1b]“, dann schenkt er dem Kind offensichtlich gleichsam das Sehvermögen der Seele\. Und wenn er mahnt: „Iss Honig, mein Sohn, damit deine Kehle süß wird[^bible-56a298f7-0d75-5893-b7a0-50de023de145]“ – wobei er die göttliche Lehre bildhaft Honig nennt, denn es heißt: „Wie süß sind meinem Gaumen deine Worte, süßer als Honig meinem Mund[^bible-c6573e71-d36e-587a-a0bb-ffd7d261f8c3]“ –, dann bildet er durch diese Ermahnung den geistlichen Geschmackssinn der Seele aus, von dem gesagt ist:
+
+„Schmeckt und seht, dass der Herr gütig ist\![^bible-34a52b31-5836-5009-b77e-6456cda2749a]“ Es gibt aber auch einen Tastsinn der Seele, mit dem die Weisheit sie berührt, indem sie gleichsam ihre eigene Tugend umschließt\. Denn es heißt: „Liebe sie, damit sie dich umarmt[^bible-4bb3ed07-26db-5d5b-a2af-b55fb1e97751]“, und wieder sagt der Prediger: „Eine Zeit zum Umarmen und eine Zeit, sich von Umarmungen fernzuhalten\.[^bible-f6483b29-5c24-513f-951f-1670ae73db01]“ Denn Körper werden durch unreine Umarmungen befleckt, die Seele aber wird, wenn sie sich in der Umarmung der Weisheit ganz und gar mit ihr vereint, mit Heiligung und Reinheit erfüllt\. So also schenkt das Buch dem jungen Kind Wahrnehmung\. Wie aber weckt es Einsicht? Wenn es sagt: „Besitz wird am bösen Tag nichts nützen\.[^bible-3bea4d58-b465-5426-806d-09e92597a401]“ Damit legt es deinem Herzen den Gedanken an jenen Tag hinein, an dem dir die Menge deines Geldes nicht helfen und dich nicht aus der ewigen Strafe herausreißen wird\. Oder wenn es sagt: „Die Arglosen aber werden das Land erben[^bible-fabd901c-7c82-5de9-ad7f-b668b2f1d8a7]“ – jenes Land, dessen Erben auch die Sanftmütigen sind, sowohl nach dem Psalmisten, der sagt: „Die Sanftmütigen aber werden das Land erben[^bible-40091af3-e2d4-5de3-9eef-12b05217b7cf]“, als auch nach der Seligpreisung des Herrn, denn er sagt: „Selig sind die Sanftmütigen, denn sie werden das Land erben[^bible-1964a269-ec81-5758-89ce-8c77391e893c]“, und wieder: „Ehre werden die Weisen erben\.[^bible-bb321e57-38ce-5d6a-b1c0-751b8579b5d4]“ So richtet es die Seele auf die Sehnsucht nach den verheißenen Gütern aus\. Diese Einsicht gibt es dem jungen Kind: Furcht vor dem, was den Sündern angedroht ist, und Sehnsucht nach dem, was für die Gerechten bereitet ist\. „Denn wer dies hört, wird als Weiser noch weiser werden\.[^bible-7125dcf8-7ad0-5ef5-897b-55a0e634fbc2]“ Damit bezeugt das Schriftwort den Sprüchen eine große Kraft: dass sie die Weisheit der Weisen übertreffen und das, was dieses Buch vermittelt, größer ist als die Kenntnisse, die sie schon in sich tragen\. So sind die Schüler anderer Lehrer die Unerfahrenen, die Hörer dieses Buches aber sind die Weisen\.
+
+Da aber der Name der Weisen mehrdeutig ist – denn sowohl die Weisen dieser Welt werden weise genannt als auch diejenigen, die durch den Glauben an unseren Herrn Jesus Christus ihn selbst, die wahre Weisheit, aufgenommen haben –, verheißt das Schriftwort, dass auch jene, die außerhalb unseres Wortes stehen, wenn sie zur gesunden Lehre der Sprüche hinzutreten, weiser werden, indem sie die Erkenntnis der Nichtigkeiten geringschätzen und ihre Bewunderung der Wahrheit zuwenden\. Oder weil jemand in mehrfachem Sinn weise genannt wird – denn sowohl wer nach Weisheit strebt, als auch wer schon Fortschritte in der Betrachtung der Weisheit macht, als auch wer in dieser Haltung vollendet ist, trägt denselben Namen –, deshalb gilt: Wenn der Weise dies hört, ob er nun erst ein Liebhaber der Weisheit ist oder schon weit in ihr vorangekommen ist, werden sie noch weiser werden\. Sie werden nämlich in vielem über die göttlichen Lehren unterwiesen und auch über die menschlichen Dinge gründlich belehrt, während das Buch auf vielfältige Weise das Laster mit der Wurzel ausreißt und auf mannigfache Art stattdessen die Tugend einpflanzt\. Es zügelt die ungerechte Zunge, erzieht das Auge, das auf Böses schaut, lässt nicht zu, dass man zuerst ungerecht Hand anlegt, verjagt die Trägheit, straft abwegige Begierden, lehrt Klugheit, lehrt Tapferkeit und erhebt die Besonnenheit zu Ehren\. Wer nun darin erzogen ist und in sich sowohl eine starke Abneigung gegen das Schlechtere trägt als auch das Streben nach dem Guten mit noch größerem Schwung – gleichsam durch einen anfeuernden Zuruf – hinzugewonnen hat, der war schon weise durch seinen eigenen Antrieb und ist noch weiser geworden durch die Vollendung aus der Lehre\.
+
+## Bibelverweise
+
+[^bible-1964a269-ec81-5758-89ce-8c77391e893c]: Mt 5,5
+[^bible-2545990d-45ee-5375-856a-ab4a524dfa53]: Mt 11,15
+[^bible-34a52b31-5836-5009-b77e-6456cda2749a]: Ps 33,9
+[^bible-3bea4d58-b465-5426-806d-09e92597a401]: Spr 11,4
+[^bible-40091af3-e2d4-5de3-9eef-12b05217b7cf]: Ps 36,11
+[^bible-4bb3ed07-26db-5d5b-a2af-b55fb1e97751]: Spr 4,6–Spr 4,8
+[^bible-56a298f7-0d75-5893-b7a0-50de023de145]: Spr 24,13
+[^bible-7125dcf8-7ad0-5ef5-897b-55a0e634fbc2]: Spr 1,5
+[^bible-8b4ceeb3-f646-5f3f-bea0-c73aa8a0dcd4]: Spr 9,18
+[^bible-bb321e57-38ce-5d6a-b1c0-751b8579b5d4]: Spr 3,35
+[^bible-bdf83aa9-9c7b-5f2e-b1f0-c59d545396d6]: Spr 5,3
+[^bible-bf0eb097-0e54-5ba1-bd8a-1b951d9e5667]: Spr 25,12
+[^bible-c6573e71-d36e-587a-a0bb-ffd7d261f8c3]: Ps 118,103
+[^bible-f3e4a818-010f-52e4-86aa-e8af384b5344]: Spr 4,20
+[^bible-f3e6ddf8-8cef-56ab-8fa6-0f6c71cc1e1b]: Spr 4,25
+[^bible-f6483b29-5c24-513f-951f-1670ae73db01]: Pred 3,5
+[^bible-fabd901c-7c82-5de9-ad7f-b668b2f1d8a7]: Spr 2,21
