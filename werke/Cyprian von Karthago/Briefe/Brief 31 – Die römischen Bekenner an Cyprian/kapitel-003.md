@@ -1,0 +1,10 @@
+# Brief 31 – Die römischen Bekenner an Cyprian – Kapitel 3: Wer durch Gottes Gnade Christus unter Foltern frei bekennt, überwindet im Sterben den Tod
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-31#kapitel-09ef3480-c48d-4b8c-cbd5-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Was nämlich könnte einem Menschen durch göttliche Gnade Ruhmvolleres oder Glücklicheres widerfahren, als mitten unter den Henkern unerschrocken Gott den Herrn zu bekennen? Als mitten in den vielfältigen und ausgesuchten Foltern einer wütenden weltlichen Macht, selbst mit verrenktem, gemartertem und zerfleischtem Körper, Christus, den Sohn Gottes, mit zwar weichendem, aber dennoch freiem Geist zu bekennen? Als die Welt hinter sich zu lassen und in den Himmel zu eilen, die Menschen zurückzulassen und unter den Engeln zu stehen, alle weltlichen Fesseln zu sprengen und schon frei vor Gott zu treten, das himmlische Reich ohne jedes Zögern in Besitz zu nehmen? Als im Namen Christi zum Leidensgefährten Christi geworden zu sein, durch göttliche Gnade zum Richter über den eigenen Richter geworden zu sein, aus dem Bekenntnis seines Namens ein unbeflecktes Gewissen davongetragen zu haben, menschlichen und gottlosen Gesetzen gegen den Glauben nicht gehorcht zu haben, die Wahrheit mit öffentlicher Stimme bezeugt zu haben? Als den Tod selbst, den alle fürchten, durch das Sterben bezwungen und gerade durch den Tod die Unsterblichkeit erlangt zu haben? Als durch alle Werkzeuge der Grausamkeit zerfleischt und verrenkt gerade durch die Qualen die Qualen überwunden zu haben, allen Schmerzen des zerrissenen Körpers mit der Stärke des Geistes standgehalten zu haben, vor dem eigenen fließenden Blut nicht zurückgeschreckt zu sein, gleich nach dem Glauben die eigenen Martern lieb gewonnen zu haben und es für einen Verlust am eigenen Leben zu halten, weitergelebt zu haben?
