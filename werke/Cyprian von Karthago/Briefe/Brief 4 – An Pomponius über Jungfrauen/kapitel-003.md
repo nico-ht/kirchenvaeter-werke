@@ -1,0 +1,10 @@
+# Brief 4 – An Pomponius über Jungfrauen – Kapitel 3: Körperliche Unversehrtheit beweist keine Enthaltsamkeit, über die besonders Vorsteher und Diakone wachen müssen
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-4#kapitel-cb66ce9c-2b29-4164-cc21-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und keine soll meinen, sie könne sich mit der Ausrede verteidigen, man könne ja untersuchen und prüfen, ob sie noch Jungfrau ist\. Denn sowohl die Hand als auch das Auge von Hebammen täuschen sich oft\. Selbst wenn eine Jungfrau an jenem Körperteil unversehrt befunden wird, an dem sie zur Frau werden kann, kann sie dennoch an einem anderen Körperteil gesündigt haben, der verdorben werden kann und sich doch nicht untersuchen lässt\. Und wie viel Schande und Schuld bezeugen nicht schon allein das gemeinsame Liegen, das Umarmen, das vertraute Gespräch, das Küssen und das schändliche, hässliche Beieinanderschlafen zweier Menschen\! Wenn ein Ehemann dazukommt und seine Braut mit einem anderen liegen sieht, gerät er da nicht außer sich, tobt vor Wut und greift im Schmerz der Eifersucht vielleicht sogar zum Schwert? Wie sehr erst empört sich und zürnt Christus, unser Herr und Richter, wenn er sieht, dass seine ihm geweihte und für seine Heiligkeit bestimmte Jungfrau bei einem anderen liegt, und welche Strafen droht er solchen befleckten Verbindungen an\! Damit jeder einzelne Bruder seinem geistlichen Schwert und dem kommenden Tag des Gerichts entkommen kann, müssen wir mit aller Umsicht vorsorgen und uns anstrengen\. Und wenn schon alle überhaupt Zucht halten müssen, dann ist es erst recht Pflicht der Vorsteher und Diakone, dafür zu sorgen, die den übrigen durch ihren Lebenswandel und ihr Verhalten Beispiel und Vorbild geben sollen\. Denn wie könnten sie über Unversehrtheit und Enthaltsamkeit wachen, wenn gerade von ihnen selbst Verderbnis und Unterweisung im Laster ausgehen?
