@@ -1,0 +1,10 @@
+# Brief 39 – An Klerus und Gemeinde über die Weihe des Celerinus zum Lektor – Kapitel 3: Die Märtyrer seiner Familie spornen Celerinus an, und sein Ruhm mehrt ihre Ehre
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-39#kapitel-dd1ece21-e740-4c10-cbf4-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dieser Ruhmestitel ist bei unserem liebsten Celerinus nichts Fremdes und nichts Neues\. Er tritt in die Fußstapfen seiner Familie und steht seinen Vorfahren und Verwandten durch eine gleichartige Ehre göttlicher Auszeichnung ebenbürtig zur Seite\. Seine Großmutter Celerina ist schon vor langer Zeit mit dem Martyrium gekrönt worden\. Ebenso dienten sein Onkel väterlicherseits und sein Onkel mütterlicherseits, Laurentinus und Egnatius, einst selbst als Soldaten in weltlichen Lagern, waren aber wahre geistliche Soldaten Gottes\. Indem sie den Teufel durch das Bekenntnis zu Christus niederwarfen, errangen sie durch ihr strahlendes Leiden die Palmen und Kronen des Herrn\. Für sie bringen wir, wie ihr wisst, immer Opfer dar, sooft wir die Leiden und Gedenktage der Märtyrer in jährlicher Erinnerung feiern\. Er konnte also weder aus der Art schlagen noch geringer sein, da ihn die Würde seiner Familie und ihr echter Adel durch solche Vorbilder an Tapferkeit und Glauben im eigenen Haus anspornten\. Wenn es schon in einer weltlichen Familie Ruhm und Lob bedeutet, ein Patrizier zu sein, wie viel größeres Lob und größere Ehre ist es dann, im himmlischen Rühmen von edler Herkunft zu werden\! Ich weiß nicht, wen ich glücklicher nennen soll: jene wegen eines so glänzenden Nachkommen oder ihn wegen einer so ruhmreichen Herkunft\. So gleichmäßig fließt und strömt bei ihnen die göttliche Auszeichnung hin und her, dass die Würde des Nachkommen ihre Krone verherrlicht und die Erhabenheit des Geschlechts seinen Ruhm erstrahlen lässt\.

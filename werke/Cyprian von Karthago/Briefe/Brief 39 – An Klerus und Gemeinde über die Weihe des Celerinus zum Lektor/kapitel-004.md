@@ -1,0 +1,10 @@
+# Brief 39 – An Klerus und Gemeinde über die Weihe des Celerinus zum Lektor – Kapitel 4: Als Lektoren lesen Celerinus und Aurelius das Evangelium vor und geben der Gemeinde ein Vorbild im Glauben
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-39#kapitel-34ec81ba-24ca-40db-cbf5-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als er nun mit so großer Auszeichnung des Herrn zu uns kam, liebste Brüder, berühmt sogar durch das staunende Zeugnis dessen, der ihn verfolgt hatte, wo sonst hätte man ihn hinstellen sollen als auf das Lesepult, also auf die Tribüne der Kirche, damit er, auf einem erhöhten Platz stehend und im Glanz seiner Ehre für die gesamte Gemeinde sichtbar, die Gebote und das Evangelium des Herrn vorliest, denen er selbst tapfer und treu folgt? Die Stimme, die den Herrn bekannt hat, soll täglich in den Worten gehört werden, die der Herr gesprochen hat\. Man mag fragen, ob es in der Kirche überhaupt eine höhere Stufe gibt, zu der man aufsteigen kann\. Durch nichts nützt ein Bekenner den Brüdern mehr, als wenn beim Anhören der Evangeliumslesung aus seinem Mund jeder Hörer den Glauben des Lektors nachahmt\. Er musste im Lesedienst mit Aurelius vereint werden, mit dem er schon in der Gemeinschaft göttlicher Ehre verbunden und durch alle Auszeichnungen von Standhaftigkeit und Ruhm eng verknüpft ist\. Beide sind einander ebenbürtig und ganz gleich: So erhaben sie im Ruhm sind, so demütig sind sie in ihrer Bescheidenheit\. So hoch sie durch göttliche Auszeichnung erhoben wurden, so zurückhaltend sind sie in ihrer Ruhe und Ausgeglichenheit\. Sie geben jedem Einzelnen Vorbilder sowohl an Tapferkeit als auch an Lebenswandel, bewährt im Kampf wie im Frieden – dort durch Stärke, hier durch Bescheidenheit preisenswert\.
