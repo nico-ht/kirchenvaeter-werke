@@ -1,0 +1,10 @@
+# Brief 58 – An die Gemeinde von Thibaris – Kapitel 4: Christus bleibt den Verfolgten auf der Flucht nahe und krönt auch das Martyrium im Verborgenen
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-an-die-gemeinde-von-thibaris#kapitel-3a356f8b-50b2-4098-cd2d-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Auch soll niemand, liebste Brüder, erschüttert sein, wenn er sieht, wie unser Volk aus Furcht vor Verfolgung vertrieben und zerstreut wird, nur weil er die Bruderschaft nicht versammelt sieht und keine predigenden Bischöfe hört\. Denn dann können diejenigen nicht alle zusammenbleiben, denen es nicht erlaubt ist zu töten, sondern die sich töten lassen müssen\. Wo immer in jenen Tagen ein einzelner Bruder wegen der Not der Zeit vorübergehend dem Leib nach, nicht aber im Geist von der Herde getrennt ist, soll er vor dem Schrecken dieser Flucht nicht verzagen und sich in seinem Versteck nicht vor der Einsamkeit eines abgelegenen Ortes fürchten\. Allein ist nicht, wem Christus auf der Flucht Gefährte ist\. Allein ist nicht, wer den Tempel Gottes bewahrt und, wo immer er ist, nicht ohne Gott ist\. Und wenn den Fliehenden in der Einöde und in den Bergen ein Räuber überfällt, ein wildes Tier anfällt, Hunger, Durst oder Kälte niederdrücken, oder wenn den, der in hastiger Fahrt über das Meer eilt, Sturm und Unwetter verschlingen: Christus sieht auf seinen Soldaten, wo immer er kämpft, und gibt dem, der wegen der Verfolgung für die Ehre seines Namens stirbt, den Lohn, den er bei der Auferstehung zu geben versprochen hat\. Auch ist die Herrlichkeit des Martyriums nicht geringer, wenn man nicht öffentlich und vor vielen Augen stirbt, denn der Grund des Sterbens ist, für Christus zu sterben\. Als Zeuge seines Martyriums genügt jener Zeuge, der die Märtyrer prüft und krönt\.

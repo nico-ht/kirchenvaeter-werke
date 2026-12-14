@@ -1,0 +1,17 @@
+# Brief 58 – An die Gemeinde von Thibaris – Kapitel 2: Christus kündigt die Verfolgung an, Petrus deutet sie als Bewährung, und Christus verheißt den Verfolgten ewigen Lohn
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-an-die-gemeinde-von-thibaris#kapitel-be6ebbbb-c5e7-4a84-cd2b-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das alles müssen wir jetzt bedenken, damit niemand mehr etwas von dieser schon sterbenden Welt begehrt, sondern Christus folgt, der ewig lebt und seine Diener lebendig macht, die fest im Glauben an seinen Namen stehen\. Es kommt nämlich die Zeit, liebste Brüder, die unser Herr schon längst angekündigt und als kommend gelehrt hat, als er sprach: „Es wird eine Stunde kommen, in der jeder, der euch tötet, meinen wird, er erweise Gott damit einen Dienst\. Aber das werden sie tun, weil sie weder den Vater noch mich erkannt haben\. Das aber habe ich euch gesagt, damit ihr euch, wenn ihre Stunde kommt, daran erinnert, dass ich es euch gesagt habe\.[^bible-8b5d913c-288d-5d4f-9ae9-a4e666c84855]“ Niemand soll sich also wundern, dass wir durch ständige Verfolgungen erschöpft und immer wieder von erdrückenden Nöten bedrängt werden\. Denn genau das hat der Herr für die letzten Zeiten vorausgesagt und unseren Kriegsdienst durch die Lehre und Ermutigung seines Wortes ausgerüstet\. Auch sein Apostel Petrus hat gelehrt, dass Verfolgungen genau deshalb geschehen, damit wir bewährt werden und nach dem gerechten Vorbild der vorangegangenen Gerechten auch durch Tod und Leiden mit der Liebe Gottes verbunden werden\. Er schreibt nämlich in seinem Brief: „Ihr Lieben, wundert euch nicht über die Feuerglut, die über euch kommt und zu eurer Prüfung dient, und werdet nicht irre, als widerfahre euch etwas Befremdliches\. Sondern sooft ihr Anteil an den Leiden Christi habt, freut euch über alles, damit ihr auch bei der Offenbarung seiner Herrlichkeit voll Freude jubelt\. Wenn ihr um des Namens Christi willen geschmäht werdet, seid ihr selig, weil der Name der Hoheit und Kraft des Herrn auf euch ruht – bei jenen wird er zwar gelästert, bei uns aber geehrt\.[^bible-ffcba1b8-efd8-583c-8411-b73560ee321f]“ Die Apostel haben uns aber genau das gelehrt, was sie selbst aus den Weisungen des Herrn und den himmlischen Geboten gelernt haben, während der Herr selbst uns stärkt und spricht: „Niemand verlässt Haus oder Acker oder Eltern oder Brüder oder Frau oder Kinder um des Reiches Gottes willen, ohne es schon in dieser Zeit siebenfach wiederzuempfangen und in der kommenden Welt das ewige Leben\.[^bible-078b9449-1de4-5b2e-8c08-6bc868f2e110]“ Und wieder sagt er: „Selig werdet ihr sein, wenn die Menschen euch hassen, euch ausstoßen und verjagen und euren Namen als böse beschimpfen um des Menschensohnes willen\. Freut euch an jenem Tag und jubelt\! Denn siehe, euer Lohn im Himmel ist groß\.[^bible-9151d021-02c3-568b-857e-c1eeeb01c526]“
+
+## Bibelverweise
+
+[^bible-078b9449-1de4-5b2e-8c08-6bc868f2e110]: Lk 18,29–Lk 18,30
+[^bible-8b5d913c-288d-5d4f-9ae9-a4e666c84855]: Joh 16,2–Joh 16,4
+[^bible-9151d021-02c3-568b-857e-c1eeeb01c526]: Lk 6,22–Lk 6,23
+[^bible-ffcba1b8-efd8-583c-8411-b73560ee321f]: 1Petr 4,12–1Petr 4,14
