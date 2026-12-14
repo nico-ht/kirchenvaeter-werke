@@ -1,0 +1,10 @@
+# Brief 59 – An Cornelius über die Schismatiker – Kapitel 10: Privatus und seine Gefährten wählen Fortunatus zum Pseudobischof, der ihre Schuld teilt
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-59#kapitel-10cfda84-622a-44ca-cd20-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Durch Felicianus habe ich dir aber mitgeteilt, Bruder, dass Privatus nach Karthago gekommen ist – ein alter Häretiker, der in der Kolonie Lambaesis schon vor vielen Jahren wegen zahlreicher und schwerer Vergehen durch den Spruch von 90 Bischöfen verurteilt und, was euch ebenfalls wohl bekannt ist, auch in Briefen unserer Vorgänger Fabian und Donatus aufs Schärfste gebrandmarkt worden ist\. Als er erklärte, er wolle seine Sache bei uns auf dem Konzil vorbringen, das wir am letzten 15\. Mai abgehalten haben, und nicht zugelassen wurde, machte er sich diesen Fortunatus zu einem Pseudobischof, der ganz zu seiner Clique passt\. Mit ihm war auch ein gewisser Felix gekommen, den er selbst einst außerhalb der Kirche in der Häresie zum Pseudobischof gemacht hatte\. Außerdem waren Jovinus und Maximus als Begleiter des Häretikers Privatus dabei – beide waren wegen schändlicher Götzenopfer und nachgewiesener Verbrechen durch den Spruch von neun unserer Amtsbrüder verurteilt und im Jahr zuvor noch einmal von einer größeren Zahl von uns auf dem Konzil ausgeschlossen worden\. Diesen vieren schloss sich noch Repostus aus Sutunurca an, der in der Verfolgung nicht nur selbst gefallen ist, sondern durch gottlose Überredung auch den größten Teil seiner Gemeinde zu Fall gebracht hat\. Diese fünf wählten zusammen mit ein paar Leuten, die geopfert hatten oder ein schlechtes Gewissen haben, Fortunatus zu ihrem Pseudobischof, damit bei gemeinsamer Schuld der Anführer genau so wäre wie die, die er anführt\.
