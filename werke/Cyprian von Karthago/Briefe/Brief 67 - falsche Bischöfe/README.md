@@ -4,7 +4,7 @@ Cyprian von Karthago
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/brief-67-falsche-bischoefe) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-67) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Gottes Gebot fordert reine Priester: Basilides und Martial dürfen ihr Amt nicht ausüben](kapitel-001.md)
 - [Kapitel 2: Nur untadelige Priester sind zu wählen, damit Gott ihre Gebete für das Volk erhört](kapitel-002.md)
