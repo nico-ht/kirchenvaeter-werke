@@ -1,0 +1,14 @@
+# Brief 57 – An Cornelius über den Frieden für die Gefallenen – Kapitel 3: Wer sich zum Martyrium bereit erklärt, soll den Frieden erhalten, auch wenn manche ihre Bereitschaft vortäuschen
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-57#kapitel-222dd340-36e8-4a8e-c6eb-08dee664dc0b).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Es muss einen Unterschied geben, liebster Bruder, zwischen denen, die entweder abgefallen sind, in die Welt zurückgekehrt sind, der sie entsagt hatten, und heidnisch leben, oder die als Überläufer zu den Häretikern täglich vatermörderische Waffen gegen die Kirche erheben, und denen, die von der Schwelle der Kirche nicht weichen, unablässig und voller Schmerz um göttlichen und väterlichen Trost flehen und nun bekennen, dass sie zum Kampf bereit sind und für den Namen ihres Herrn und für ihr Heil tapfer stehen und kämpfen wollen\. In dieser Zeit geben wir den Frieden nicht den Schlafenden, sondern den Wachenden\. Wir geben den Frieden nicht für ein bequemes Leben, sondern für die Waffen\. Wir geben den Frieden nicht für die Ruhe, sondern für die Schlachtreihe\. Wenn sie, wie wir es von ihnen hören, wünschen und glauben, tapfer standhalten und den Widersacher mit uns im Gefecht niederwerfen, werden wir es nicht bereuen, so tapferen Kämpfern den Frieden gewährt zu haben\. Vielmehr ist es eine große Ehre und ein Ruhm unseres Bischofsamts, Märtyrern den Frieden gegeben zu haben, sodass wir als Priester, die täglich die Opfer Gottes feiern, Gott Opfer und Schlachtopfer bereiten\. Wenn aber – was der Herr von unseren Brüdern abwenden möge – einer der Gefallenen täuscht, indem er den Frieden hinterlistig erbittet und angesichts des drohenden Kampfes die Gemeinschaft annimmt, ohne kämpfen zu wollen, dann betrügt und täuscht er sich selbst, weil er im Herzen etwas anderes verbirgt, als er mit dem Mund ausspricht\. Soweit uns zu sehen und zu urteilen gegeben ist, sehen wir das Gesicht jedes Einzelnen\. Das Herz durchforschen und den Sinn durchschauen können wir nicht\. Darüber urteilt der Erforscher und Kenner des Verborgenen, der bald kommt und über die Geheimnisse und Tiefen des Herzens richten wird[^bible-509b1c46-4e31-59a4-bb2b-ea24fbca9350]\. Doch die Schlechten dürfen den Guten nicht schaden\. Vielmehr sollen die Schlechten durch die Guten Hilfe erfahren\. Man darf also denen, die das Martyrium auf sich nehmen werden, den Frieden nicht deshalb verweigern, weil einige verleugnen werden\. Gerade darum muss man allen, die in den Kampf ziehen wollen, den Frieden geben, damit aus unserer Unwissenheit nicht der übergangen wird, der im Kampf den Siegeskranz erhalten soll\.
+
+## Bibelverweise
+
+[^bible-509b1c46-4e31-59a4-bb2b-ea24fbca9350]: 1Kor 4,5

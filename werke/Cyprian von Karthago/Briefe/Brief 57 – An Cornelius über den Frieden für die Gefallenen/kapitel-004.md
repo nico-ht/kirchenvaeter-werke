@@ -1,0 +1,18 @@
+# Brief 57 – An Cornelius über den Frieden für die Gefallenen – Kapitel 4: Die Hoffnung aufs Martyrium entbindet die Hirten nicht davon, die Verfolgten mit der Kirche zu versöhnen
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-57#kapitel-08c6a194-6981-4691-cce3-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Niemand soll sagen: „Wer das Martyrium auf sich nimmt, wird in seinem eigenen Blut getauft\. Er braucht den Frieden vom Bischof nicht, weil er den Frieden seines eigenen Ruhms haben und durch die Gnade des Herrn einen noch größeren Lohn empfangen wird\.“ Erstens kann niemand zum Martyrium tauglich sein, der von der Kirche nicht für den Kampf gewappnet wird, und der Geist versagt, wenn ihn der Empfang der Eucharistie nicht aufrichtet und entflammt\. Denn der Herr sagt in seinem Evangelium: „Wenn sie euch aber ausliefern, macht euch keine Sorgen, was ihr sagen sollt\. Denn es wird euch in jener Stunde gegeben werden, was ihr sagen sollt\. Denn nicht ihr seid es, die sprechen, sondern der Geist eures Vaters, der in euch spricht\.[^bible-63edb391-e028-5290-9a4f-b41dac9a0142]“ Wenn er aber sagt, dass in denen, die ausgeliefert sind und im Bekenntnis des Namens stehen, der Geist des Vaters spricht: Wie kann dann jemand für das Bekenntnis bereit oder tauglich sein, der nicht zuvor den Frieden empfangen und den Geist des Vaters erhalten hat, der seine Diener stärkt und selbst in uns spricht und bekennt? Und weiter: Wenn jemand all seinen Besitz zurücklässt, flieht und in Verstecken und in der Einsamkeit vielleicht Räubern in die Hände fällt oder an Fieber und Entkräftung stirbt – wird es uns dann nicht angerechnet, dass ein so guter Soldat, der alles aufgegeben hat, Haus, Eltern oder Kinder geringachtete und lieber seinem Herrn folgen wollte[^bible-14469412-1204-5d8e-815f-cff9c104705c], ohne Frieden und ohne Gemeinschaft stirbt? Wird uns am Tag des Gerichts nicht träge Nachlässigkeit oder grausame Härte zur Last gelegt, weil wir als Hirten die uns anvertrauten Schafe weder im Frieden heilen noch für die Schlacht wappnen wollten? Wird uns der Herr nicht das vorhalten, was er durch seinen Propheten ausruft und sagt: „Seht, die Milch verzehrt ihr, mit der Wolle kleidet ihr euch, und das Fette schlachtet ihr, aber meine Schafe weidet ihr nicht\. Das Schwache habt ihr nicht gestärkt, das Kranke nicht gekräftigt, das Zerschlagene nicht getröstet, das Verirrte nicht zurückgeholt, das Verlorene nicht gesucht und das Starke mit harter Mühe aufgerieben\. Und meine Schafe haben sich zerstreut, weil es keine Hirten gibt, und sie sind allen wilden Tieren des Feldes zum Fraß geworden, und da war niemand, der sie suchte oder zurückholte\.[^bible-55cd6c2b-74a1-5555-8bd2-0abfd2092383] Darum spricht der Herr: Siehe, ich komme über die Hirten und fordere meine Schafe aus ihren Händen zurück und wende sie von ihnen ab, sodass die Hirten meine Schafe nicht mehr weiden\. Ja, sie werden sie nicht mehr weiden, und ich werde meine Schafe aus ihrem Rachen reißen[^bible-74decef6-d5b8-5e53-9b2b-ab878e2a1ab2] und sie mit Gerechtigkeit weiden\.[^bible-d5abadc8-d8f0-5ea6-84f8-5ebbb59ff754]“
+
+## Bibelverweise
+
+[^bible-14469412-1204-5d8e-815f-cff9c104705c]: Mt 19,29
+[^bible-55cd6c2b-74a1-5555-8bd2-0abfd2092383]: Hes 34,3–Hes 34,6
+[^bible-63edb391-e028-5290-9a4f-b41dac9a0142]: Mt 10,19–Mt 10,20
+[^bible-74decef6-d5b8-5e53-9b2b-ab878e2a1ab2]: Hes 34,10
+[^bible-d5abadc8-d8f0-5ea6-84f8-5ebbb59ff754]: Hes 34,16

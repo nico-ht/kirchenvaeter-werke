@@ -1,0 +1,10 @@
+# Brief 57 – An Cornelius über den Frieden für die Gefallenen – Kapitel 2: Die Eucharistie darf nicht den Sterbenden vorbehalten bleiben, denn sie stärkt die Lebenden zum Martyrium
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-57#kapitel-d0a976a3-bbee-4950-cce2-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn wir müssen diesen berechtigten Gesichten und Ermahnungen gehorchen, damit die Hirten die Schafe in der Gefahr nicht im Stich lassen, sondern die ganze Herde zusammenführen und das Heer des Herrn für den Kampf des himmlischen Kriegsdienstes wappnen\. Zu Recht zog sich die Buße der Trauernden über längere Zeit hin, sodass man erst den Schwachen am Lebensende zu Hilfe kam, solange Ruhe und Frieden herrschten\. Diese Ruhe ließ es zu, die Klagenden mit ihren Tränen lange hinzuhalten und erst spät denen beizustehen, die in Schwachheit im Sterben lagen\. Jetzt aber brauchen nicht die Schwachen, sondern die Starken den Frieden, und wir müssen die Gemeinschaft nicht den Sterbenden, sondern den Lebenden gewähren\. Denn wen wir zum Kampf aufrütteln und anspornen, den dürfen wir nicht wehrlos und ungeschützt lassen, sondern müssen ihn mit dem Schutz des Blutes und Leibes Christi stärken\. Da die Eucharistie genau dazu da ist, denen, die sie empfangen, ein Schutz zu sein, müssen wir diejenigen, die wir gegen den Widersacher sicher wissen wollen, mit der Schutzwehr der Speise des Herrn wappnen\. Denn wie könnten wir sie lehren oder dazu anspornen, im Bekenntnis des Namens ihr Blut zu vergießen, wenn wir ihnen vor dem Kampf das Blut Christi verweigern? Oder wie machen wir sie bereit für den Kelch des Martyriums, wenn wir sie nicht vorher durch das Recht der Gemeinschaft in der Kirche zum Trinken aus dem Kelch des Herrn zulassen?
