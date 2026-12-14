@@ -1,0 +1,15 @@
+# Brief 74 – An Pompeius über den Brief Stephans – Kapitel 10: Bischöfe müssen belehrbar bleiben und wie bei einer versiegten Wasserleitung zur Quelle zurückkehren
+
+Autor: Cyprian von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/cyprian-brief-74#kapitel-7a2fbd62-e0b0-4f20-cd1d-08df57c4ec37).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Aus Eigendünkel und Starrsinn kommt es jedoch vor, dass jemand lieber seine eigenen verkehrten und falschen Ansichten verteidigt, statt den richtigen und wahren eines anderen zuzustimmen\. Genau dagegen sorgt der selige Apostel Paulus vor, wenn er an Timotheus schreibt und mahnt, ein Bischof dürfe nicht streitsüchtig und zänkisch sein, sondern müsse freundlich und belehrbar sein[^bible-0404bc44-73ff-5d03-8d04-0473fa07f567]\. Belehrbar ist aber der, der sanft und geduldig bereit ist zu lernen\. Denn Bischöfe müssen nicht nur lehren, sondern auch lernen, weil derjenige besser lehrt, der täglich wächst und vorankommt, indem er Besseres dazulernt\. Dasselbe lehrt und mahnt derselbe Apostel Paulus auch dort, wo er anweist, dass der erste schweigen soll, wenn einem anderen, der dort sitzt, etwas Besseres offenbart wird[^bible-02151d3f-d367-5d96-89dd-d94564103003]\. Bei gottesfürchtigen und aufrichtigen Menschen ist es aber ein kurzer Weg, den Irrtum abzulegen und die Wahrheit zu finden und ans Licht zu holen\. Denn wenn wir zum Haupt und Ursprung der göttlichen Überlieferung zurückkehren, hört der menschliche Irrtum auf, und sobald der Sinn der himmlischen Sakramente durchschaut ist, tritt alles, was unter Nebel und dunklen Wolken im Verborgenen lag, ins Licht der Wahrheit hervor\. Wenn eine Wasserleitung, die vorher reichlich und kräftig floss, plötzlich versiegt, geht man dann nicht zur Quelle, um dort die Ursache des Ausbleibens herauszufinden – ob das Wasser schon am Ursprung ausgeblieben ist, weil die Adern ausgetrocknet sind, oder ob es von dort ungeschmälert und voll hervorströmte und erst unterwegs stecken blieb? Wenn dann eine gebrochene oder undichte Leitung schuld daran ist, dass das Wasser nicht mehr stetig und ununterbrochen fließt, wird die Leitung ausgebessert und verstärkt, damit das gesammelte Wasser der Stadt zum Gebrauch und zum Trinken wieder in derselben Fülle und Unversehrtheit zugeführt wird, in der es aus der Quelle entspringt\. Genau das müssen auch jetzt die Priester Gottes tun, die die göttlichen Gebote halten: Wenn die Wahrheit in irgendeinem Punkt ins Wanken geraten ist, müssen wir zum Ursprung beim Herrn sowie zur evangelischen und apostolischen Überlieferung zurückkehren, damit die Richtschnur unseres Handelns von dort ausgeht, wo sowohl unsere Ordnung als auch unser Ursprung ihren Anfang genommen haben\.
+
+## Bibelverweise
+
+[^bible-02151d3f-d367-5d96-89dd-d94564103003]: 1Kor 14,30
+[^bible-0404bc44-73ff-5d03-8d04-0473fa07f567]: 2Tim 2,24
