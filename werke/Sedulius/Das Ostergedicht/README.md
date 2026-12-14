@@ -12,3 +12,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Das Ostergedicht, Buch 2](Das%20Ostergedicht%2C%20Buch%202/) · 1 Kapitel
 - [Das Ostergedicht, Buch 3](Das%20Ostergedicht%2C%20Buch%203/) · 1 Kapitel
 - [Das Ostergedicht, Buch 4](Das%20Ostergedicht%2C%20Buch%204/) · 1 Kapitel
+- [Das Ostergedicht, Buch 5](Das%20Ostergedicht%2C%20Buch%205/) · 1 Kapitel

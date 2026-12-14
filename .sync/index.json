@@ -3073,11 +3073,46 @@
     "contentRevision": "sha256:aa9613a4d963f3feb8ebbf0925fd8ba7d2d35e12402baa616e1fefc2e45a970b"
   },
   {
+    "workId": "c2259008-64ca-47c4-a27d-08dee664dc0b",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 57 – An Cornelius über den Frieden für die Gefallenen",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 57 – An Cornelius über den Frieden für die Gefallenen",
+    "contentRevision": "sha256:4113093b2f6626a719129650751ea450d0a19052bae7d498bff051aa9d63a42f"
+  },
+  {
+    "workId": "0867b6c1-c4ca-4147-9164-08df200aaa32",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 58 – An die Gemeinde von Thibaris",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 58 – An die Gemeinde von Thibaris",
+    "contentRevision": "sha256:0f3db80ae694d338882fbc624151a5bad197993909ff328747b5720127ed4ec2"
+  },
+  {
+    "workId": "ac93a906-d6d4-4e9d-e832-08de248cd454",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 59 – An Cornelius über die Schismatiker",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 59 – An Cornelius über die Schismatiker",
+    "contentRevision": "sha256:18e6fef2b0d385e2384be2476bdd4e17432eed36075cdb5dd66ba62fcc7a486f"
+  },
+  {
     "workId": "0b03a1b7-e26e-46ee-9d48-08df57c4ebf2",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 6 – An Sergius, Rogatianus und die Bekenner im Gefängnis",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 6 – An Sergius, Rogatianus und die Bekenner im Gefängnis",
     "contentRevision": "sha256:5b01c0460373b798a272454df6dcaec2dfe9685e189243b3cf950f3d9f67b600"
+  },
+  {
+    "workId": "ce0f7950-9cd1-498d-97a1-08df1efbfc61",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 60 – An Cornelius über das Bekenntnis",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 60 – An Cornelius über das Bekenntnis",
+    "contentRevision": "sha256:bb48bcc4f0abc5dcf60660288c20318d256dc5bbc4b7bfc586ae85cd79fb106e"
+  },
+  {
+    "workId": "5170ff75-e535-4ffc-9794-08df1efbfc61",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 61 – An Lucius über seine Rückkehr aus der Verbannung",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 61 – An Lucius über seine Rückkehr aus der Verbannung",
+    "contentRevision": "sha256:46ade21887ad0802ad82c79c22ec0608f0f33c7e88fd4904d6085c752d54c577"
   },
   {
     "workId": "a3d4b962-2a93-4c64-e02b-08df52555739",
@@ -3108,11 +3143,18 @@
     "contentRevision": "sha256:9e9c4abc1af79911b2f70b027f592d34f27954254019a1ff58cb32218e4ab099"
   },
   {
+    "workId": "16cec1c3-1447-4556-ccbf-08dd2abb5377",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 66 – An Florentius Pupianus",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 66 – An Florentius Pupianus",
+    "contentRevision": "sha256:afb3152030769c3c9fb208ff2d094905dd04707e526662a8fc8dd5ec68aa2722"
+  },
+  {
     "workId": "7fe87615-7cd3-48ec-b9d1-08dd081b599a",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 67 - falsche Bischöfe",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 67 - falsche Bischöfe",
-    "contentRevision": "sha256:d8e2d36187a098981676d161df9b764c6be33bef7f182471a5133b8dcb9cbc0e"
+    "contentRevision": "sha256:08f6d4bfcced9771c639f26229990f3a6a76f066dd97cdfb7b6418b542ffd4bd"
   },
   {
     "workId": "f0d68a50-9293-4256-9d7c-08df57c4ebf2",
@@ -3148,6 +3190,20 @@
     "title": "Brief 72 – An Stephanus von Rom über den Synodalbeschluss zur Ketzertaufe",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 72 – An Stephanus von Rom über den Synodalbeschluss zur Ketzertaufe",
     "contentRevision": "sha256:201506c71e4b724e181741e29e2294a3f6d9e9b8e2882f270c31c788158bf63e"
+  },
+  {
+    "workId": "d7198d42-52fb-43f0-9795-08df1efbfc61",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 73 – An Jubaianus über die Ketzertaufe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 73 – An Jubaianus über die Ketzertaufe",
+    "contentRevision": "sha256:f1151792f6e026a4d919633576fcaff57f618a6dfd3d813648051bee98837d82"
+  },
+  {
+    "workId": "e9406613-a409-47e1-a2a3-08dee664dc0b",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 74 – An Pompeius über den Brief Stephans",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 74 – An Pompeius über den Brief Stephans",
+    "contentRevision": "sha256:5310839a0f8470decdd07d98735d8e196e78837a50910688ebc32cb98ff3dac5"
   },
   {
     "workId": "34c57526-6ff0-4111-e02c-08df52555739",
@@ -11585,6 +11641,13 @@
     "contentRevision": "sha256:fa854e2209cdedd7b6c740830e23f3bcf45e907f4eda7bf57faf950ab81a9085"
   },
   {
+    "workId": "24317fbf-f1d9-42dd-9d6f-08df57c4ebf2",
+    "authorName": "Sedulius",
+    "title": "Das Ostergedicht, Buch 5",
+    "directory": "werke/Sedulius/Das Ostergedicht/Das Ostergedicht, Buch 5",
+    "contentRevision": "sha256:9e03356699a7384315c0833baf346d6f3b5622afa109307de89be155dec9b439"
+  },
+  {
     "workId": "62f6137d-5226-4ec4-e830-08de248cd454",
     "authorName": "Serapion von Thmuis",
     "title": "Über den Vater und den Sohn",
@@ -12213,6 +12276,13 @@
     "title": "Ausgewählte Religionsdekrete aus dem Codex Theodosianus",
     "directory": "werke/Unbekannt/Ausgewählte Religionsdekrete aus dem Codex Theodosianus",
     "contentRevision": "sha256:0ec1efbcd957cf4447afcad233ea49f4ddbe60fee4b87e15d891adf5e02705b3"
+  },
+  {
+    "workId": "bd1d797e-65b5-4ae9-9d84-08df57c4ebf2",
+    "authorName": "Unbekannt",
+    "title": "Brief an Demetrias über die wahre Demut",
+    "directory": "werke/Unbekannt/Brief an Demetrias über die wahre Demut",
+    "contentRevision": "sha256:ce3ec1715c5b307a0be3af23f5540bc2059d6d3c51cb1f506a87265f81ec74bb"
   },
   {
     "workId": "38f5d4f1-83ee-4250-0580-08df01ed0f99",

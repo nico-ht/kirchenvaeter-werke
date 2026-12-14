@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Das Ostergedicht](Das%20Ostergedicht/) · 4 Werke
+- [Das Ostergedicht](Das%20Ostergedicht/) · 5 Werke
 
 ## Einzelwerke
 

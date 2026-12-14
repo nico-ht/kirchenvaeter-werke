@@ -64,15 +64,23 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Brief 54 – An Maximus, Urbanus, Sidonius und Macarius](Brief%2054%20%E2%80%93%20An%20Maximus%2C%20Urbanus%2C%20Sidonius%20und%20Macarius/) · 4 Kapitel
 - [Brief 55 – An Antonianus über Cornelius und Novatian](Brief%2055%20%E2%80%93%20An%20Antonianus%20%C3%BCber%20Cornelius%20und%20Novatian/) · 30 Kapitel
 - [Brief 56 – An Fortunatus und die Bischöfe über die Gefallenen von Capsa](Brief%2056%20%E2%80%93%20An%20Fortunatus%20und%20die%20Bisch%C3%B6fe%20%C3%BCber%20die%20Gefallenen%20von%20Capsa/) · 3 Kapitel
+- [Brief 57 – An Cornelius über den Frieden für die Gefallenen](Brief%2057%20%E2%80%93%20An%20Cornelius%20%C3%BCber%20den%20Frieden%20f%C3%BCr%20die%20Gefallenen/) · 5 Kapitel
+- [Brief 58 – An die Gemeinde von Thibaris](Brief%2058%20%E2%80%93%20An%20die%20Gemeinde%20von%20Thibaris/) · 11 Kapitel
+- [Brief 59 – An Cornelius über die Schismatiker](Brief%2059%20%E2%80%93%20An%20Cornelius%20%C3%BCber%20die%20Schismatiker/) · 20 Kapitel
+- [Brief 60 – An Cornelius über das Bekenntnis](Brief%2060%20%E2%80%93%20An%20Cornelius%20%C3%BCber%20das%20Bekenntnis/) · 5 Kapitel
+- [Brief 61 – An Lucius über seine Rückkehr aus der Verbannung](Brief%2061%20%E2%80%93%20An%20Lucius%20%C3%BCber%20seine%20R%C3%BCckkehr%20aus%20der%20Verbannung/) · 4 Kapitel
 - [Brief 62 – Freikauf der Gefangenen](Brief%2062%20%E2%80%93%20Freikauf%20der%20Gefangenen/) · 4 Kapitel
 - [Brief 63 – Über das Sakrament des Kelches des Herrn](Brief%2063%20%E2%80%93%20%C3%9Cber%20das%20Sakrament%20des%20Kelches%20des%20Herrn/) · 19 Kapitel
 - [Brief 64 – An Fidus über die Kindertaufe](Brief%2064%20%E2%80%93%20An%20Fidus%20%C3%BCber%20die%20Kindertaufe/) · 6 Kapitel
 - [Brief 65 – An Epictetus und die Gemeinde in Assuras über den gefallenen Bischof Fortunatianus](Brief%2065%20%E2%80%93%20An%20Epictetus%20und%20die%20Gemeinde%20in%20Assuras%20%C3%BCber%20den%20gefallenen%20Bischof%20Fortunatianus/) · 5 Kapitel
+- [Brief 66 – An Florentius Pupianus](Brief%2066%20%E2%80%93%20An%20Florentius%20Pupianus/) · 10 Kapitel
 - [Brief 67 - falsche Bischöfe](Brief%2067%20-%20falsche%20Bisch%C3%B6fe/) · 9 Kapitel
 - [Brief 68 – An Stephanus von Rom über Marcianus von Arles](Brief%2068%20%E2%80%93%20An%20Stephanus%20von%20Rom%20%C3%BCber%20Marcianus%20von%20Arles/) · 5 Kapitel
 - [Brief 70 – An Januarius und die numidischen Bischöfe über die Ketzertaufe](Brief%2070%20%E2%80%93%20An%20Januarius%20und%20die%20numidischen%20Bisch%C3%B6fe%20%C3%BCber%20die%20Ketzertaufe/) · 3 Kapitel
 - [Brief 71 – An Quintus über die Ketzertaufe](Brief%2071%20%E2%80%93%20An%20Quintus%20%C3%BCber%20die%20Ketzertaufe/) · 4 Kapitel
 - [Brief 72 – An Stephanus von Rom über den Synodalbeschluss zur Ketzertaufe](Brief%2072%20%E2%80%93%20An%20Stephanus%20von%20Rom%20%C3%BCber%20den%20Synodalbeschluss%20zur%20Ketzertaufe/) · 3 Kapitel
+- [Brief 73 – An Jubaianus über die Ketzertaufe](Brief%2073%20%E2%80%93%20An%20Jubaianus%20%C3%BCber%20die%20Ketzertaufe/) · 26 Kapitel
+- [Brief 74 – An Pompeius über den Brief Stephans](Brief%2074%20%E2%80%93%20An%20Pompeius%20%C3%BCber%20den%20Brief%20Stephans/) · 12 Kapitel
 - [Brief 76 – An die Bekenner in den Bergwerken](Brief%2076%20%E2%80%93%20An%20die%20Bekenner%20in%20den%20Bergwerken/) · 7 Kapitel
 - [Brief 77 – Nemesianus, Dativus, Felix und Victor an Cyprian](Brief%2077%20%E2%80%93%20Nemesianus%2C%20Dativus%2C%20Felix%20und%20Victor%20an%20Cyprian/) · 3 Kapitel
 - [Brief 78 – Lucius und die Bekenner an Cyprian](Brief%2078%20%E2%80%93%20Lucius%20und%20die%20Bekenner%20an%20Cyprian/) · 3 Kapitel
