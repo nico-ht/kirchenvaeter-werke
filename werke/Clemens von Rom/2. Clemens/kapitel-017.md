@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 17
+# 2\. Clemens – Kapitel 17: Gegenseitige Ermahnung und Treue über die Versammlung hinaus sollen uns gemeinsam zur Rettung führen
 
 Autor: Clemens von Rom
 
@@ -7,8 +7,22 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-8546415b-fa7f-4af9-9664-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lasst uns also mit ganzem Herzen umkehren, damit keiner von uns verkehrt zugrunde geht\. Denn wenn wir Gebote haben und uns bemühen, uns von den Götzen abzuwenden und andere zu unterweisen, wie viel mehr sollte eine Seele, die Gott bereits kennt, nicht verloren gehen\. Lasst uns daher einander gegenseitige Hilfe leisten und die Schwachen auch in dem, was gut ist, erheben, damit wir alle gerettet werden und einander umkehren und ermahnen\. Und nicht nur jetzt sollten wir glauben und beachten, wenn wir von den Ältesten ermahnt werden; sondern auch wenn wir nach Hause gehen, lasst uns die Gebote des Herrn im Gedächtnis behalten und uns nicht von weltlichen Begierden zurücklocken lassen, sondern lasst uns oft und immer wieder nahen und versuchen, in den Geboten des Herrn Fortschritte zu machen, damit wir alle mit demselben Sinn versammelt werden zum Leben\. Denn der Herr sagte: „Ich komme, um alle Nationen und Zungen zu versammeln\.“ Dies bezieht sich auf den Tag seines Erscheinens, wenn er kommen und uns erlösen wird – jeden nach seinen Werken\. Und die Ungläubigen werden seine Herrlichkeit und Macht sehen, und wenn sie das Reich der Welt in Jesus erblicken, werden sie überrascht sagen: „Wehe uns, denn Du warst da, und wir wussten es nicht und glaubten nicht und gehorchten nicht den Ältesten, die uns klar von unserem Heil berichteten\.“ Und „ihr Wurm wird nicht sterben, und ihr Feuer wird nicht gelöscht werden; und sie werden ein Schauspiel für alles Fleisch sein\.“[^bible-50b33065-b328-46ed-ab6b-03edaf8745ad] Es ist von dem großen Tag des Gerichts die Rede, an dem sie diejenigen unter uns sehen werden, die der Gottlosigkeit schuldig waren und in ihrer Einschätzung der Gebote Jesu Christi fehlgeleitet waren\. Die Gerechten, die sowohl die Prüfungen bestanden als auch die Ausschweifungen der Seele gehasst haben, werden, wann immer sie sehen, wie die, die sich abgewandt und Jesus durch Worte oder Taten verleugnet haben, mit schweren Qualen im unlöschbaren Feuer bestraft werden, ihrem Gott Ehre geben und sagen: „Es wird Hoffnung für den geben, der Gott mit ganzem Herzen gedient hat\.“
+Kehren wir also von ganzem Herzen um, damit keiner von uns verloren geht\! Denn wenn wir den Auftrag haben, auch das zu tun — Menschen von den Götzen wegzureißen und zu unterweisen —, wie viel weniger darf dann eine Seele verloren gehen, die Gott bereits kennt\!
+
+Helfen wir also einander, auch die Schwachen wieder zum Guten hinaufzuführen, damit wir alle gerettet werden und einander zurückführen und ermahnen\.
+
+Und lasst uns nicht nur jetzt im Augenblick den Anschein erwecken, zu glauben und aufmerksam zu sein, während die Presbyter uns ermahnen, sondern auch, wenn wir nach Hause gehen, an die Weisungen des Herrn denken und uns nicht von weltlichen Begierden auf die Gegenseite ziehen lassen\! Kommen wir vielmehr häufiger zusammen und bemühen wir uns, in den Geboten des Herrn voranzukommen, damit wir alle eines Sinnes zum Leben versammelt sind\.
+
+Denn der Herr hat gesagt: „Ich komme, um alle Völker, Stämme und Sprachen zu sammeln\.[^bible-0b352f50-51a8-5e58-b9ea-4341a7461afd]“ Damit meint er den Tag seines Erscheinens, wenn er kommt und uns freikauft, jeden nach seinen Werken[^bible-c5682e5b-f9bc-53d2-9d72-cb219d0e51d7]\.
+
+Und die Ungläubigen werden seine Herrlichkeit und seine Macht sehen[^bible-0b352f50-51a8-5e58-b9ea-4341a7461afd] und bestürzt sein, wenn sie sehen, dass die Herrschaft über die Welt bei Jesus liegt\. Sie werden sagen: „Wehe uns, denn du warst es, und wir wussten es nicht, glaubten es nicht und gehorchten den Presbytern nicht, die uns von unserer Rettung verkündigten\!“ Und ihr Wurm wird nicht sterben und ihr Feuer nicht erlöschen, und sie werden allem Fleisch ein Schauspiel sein\.[^bible-50b33065-b328-46ed-ab6b-03edaf8745ad]
+
+Damit meint er jenen Tag des Gerichts, an dem man die sehen wird, die unter uns gottlos gelebt und die Gebote Jesu Christi verdreht haben\.
+
+Die Gerechten aber, die gut gehandelt, die Qualen ertragen und die Vergnügungen der Seele gehasst haben, werden ihrem Gott die Ehre geben, wenn sie sehen, wie jene, die vom Weg abgekommen sind und Jesus mit Worten oder Werken verleugnet haben, unter furchtbaren Qualen im unauslöschlichen Feuer bestraft werden, und werden sagen, dass es Hoffnung geben wird für den, der Gott von ganzem Herzen gedient hat\.
 
 ## Bibelverweise
 
+[^bible-0b352f50-51a8-5e58-b9ea-4341a7461afd]: Jes 66,18
 [^bible-50b33065-b328-46ed-ab6b-03edaf8745ad]: Jes 66,24
+[^bible-c5682e5b-f9bc-53d2-9d72-cb219d0e51d7]: Mt 16,27

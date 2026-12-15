@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 9
+# 2\. Clemens – Kapitel 9: Das Fleisch wird auferstehen und gerichtet werden – darum müssen wir es als Gottes Tempel bewahren
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,29 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-87e8c263-d06e-430a-965c-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und lasst niemand von euch sagen, dass dieses Fleisch nicht gerichtet werden soll und nicht auferstehen wird\. Überlegt, in welchem Zustand ihr gerettet wurdet, in welchem ihr das Licht empfangen habt, wenn nicht während ihr in diesem Fleisch wart\. Wir müssen daher das Fleisch als den Tempel Gottes bewahren\. Denn wie ihr im Fleisch berufen wurdet, so werdet ihr auch im Fleisch gerichtet werden\. So wie Christus, der Herr, der uns gerettet hat, obwohl Er zuerst ein Geist war, Fleisch wurde und uns so berief, werden auch wir den Lohn in diesem Fleisch empfangen\. Lasst uns daher einander lieben, damit wir alle das Reich Gottes erreichen\. Solange wir die Gelegenheit zur Heilung haben, lasst uns uns Gott hingeben, der uns heilt, und Ihm eine Vergeltung geben\. Vergeltung welcher Art? Buße aus einem aufrichtigen Herzen; denn Er kennt alle Dinge im Voraus und weiß, was in unseren Herzen ist\. Lasst uns Ihm daher Lobpreis darbringen, nicht nur mit dem Mund, sondern auch mit dem Herzen, damit Er uns als Söhne annimmt\. Denn der Herr hat gesagt: „Das sind meine Brüder, die den Willen meines Vaters tun“\.
+Und keiner von euch soll sagen, dieses Fleisch werde weder gerichtet noch auferweckt\.
+
+Bedenkt doch: Worin seid ihr gerettet worden, worin seid ihr wieder sehend geworden, wenn nicht in diesem Fleisch?
+
+Deshalb müssen wir das Fleisch wie einen Tempel Gottes behüten[^bible-29acee0a-cb39-5112-ad90-11490350b7fe]\.
+
+Denn genauso, wie ihr im Fleisch berufen wurdet, werdet ihr auch im Fleisch kommen\.
+
+Wenn Christus, der Herr, der uns gerettet hat, zuerst Geist war, dann Fleisch wurde und uns so berufen hat, dann werden auch wir genau in diesem Fleisch den Lohn empfangen\.
+
+Lieben wir also einander, damit wir alle in das Reich Gottes gelangen\.
+
+Solange wir Zeit haben, geheilt zu werden, wollen wir uns dem heilenden Gott anvertrauen und ihm eine Gegenleistung geben\.
+
+Welche? Aus aufrichtigem Herzen umzukehren\.
+
+Denn er kennt alles im Voraus und weiß, was in unserem Herzen ist\.
+
+Bringen wir ihm also Lob dar, nicht nur mit dem Mund, sondern auch aus dem Herzen, damit er uns als Söhne annimmt\.
+
+Denn auch der Herr hat gesagt: „Meine Brüder sind die, die den Willen meines Vaters tun\.[^bible-cdc83a2f-d21f-559d-a566-82751f8b6922]“
+
+## Bibelverweise
+
+[^bible-29acee0a-cb39-5112-ad90-11490350b7fe]: 1Kor 6,19
+[^bible-cdc83a2f-d21f-559d-a566-82751f8b6922]: Mt 12,50

@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 7
+# 2\. Clemens – Kapitel 7: Ernsthaft und redlich um die unvergängliche Krone kämpfen, denn Unrecht zieht ewige Strafe nach sich
 
 Autor: Clemens von Rom
 
@@ -7,7 +7,17 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-eafe0044-216f-4e96-965a-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-So lasst uns daher, meine Brüder, mit aller Ernsthaftigkeit kämpfen, in dem Wissen, dass der Wettkampf nahe bevorsteht und dass viele lange Reisen unternehmen, um für eine vergängliche Belohnung zu streiten; doch werden nicht alle gekrönt, sondern nur die, die hart gearbeitet und glorreich gekämpft haben\. Lasst uns daher so streben, dass wir alle gekrönt werden\. Lasst uns den geraden Weg laufen, das Rennen, das unvergänglich ist; und lasst uns in großer Zahl aufbrechen und uns anstrengen, damit wir gekrönt werden\. Und sollten wir nicht alle in der Lage sein, die Krone zu erlangen, lasst uns zumindest nahe daran kommen\. Wir müssen uns daran erinnern, dass derjenige, der im vergänglichen Wettkampf kämpft, wenn er unfair handelt \- entfernt, ausgepeitscht und aus dem Wettkampf ausgeschlossen wird\. Was denkt ihr dann? Wenn jemand im unvergänglichen Wettkampf etwas Unanständiges tut, was wird er dann zu tragen haben? Denn von denen, die das Siegel nicht ungebrochen bewahren, sagt die Schrift: „Ihr Wurm wird nicht sterben, und ihr Feuer wird nicht gelöscht werden, und sie werden ein Schauspiel für alles Fleisch sein\.“[^bible-2fc23af0-4824-41f5-bb8e-87be90ea25be]
+Darum, meine Brüder, lasst uns kämpfen in dem Wissen, dass der Wettkampf unmittelbar vor uns liegt und dass viele zu den vergänglichen Wettkämpfen hinsegeln, doch nicht alle den Siegeskranz erhalten, sondern nur die, die sich hart abgemüht und gut gekämpft haben\.
+
+Kämpfen wir also so, dass wir alle den Siegeskranz erhalten\!
+
+Laufen wir darum den geraden Weg, den unvergänglichen Wettkampf\! Lasst uns in großer Zahl zu ihm hinsegeln und kämpfen, damit wir auch den Kranz gewinnen\. Und wenn wir nicht alle gekrönt werden können, dann lasst uns wenigstens nahe an den Kranz herankommen\.
+
+Wir müssen wissen: Wer im vergänglichen Wettkampf antritt und beim Betrügen erwischt wird, der wird ausgepeitscht, gepackt und aus dem Stadion geworfen\.
+
+Was meint ihr? Was wird dem widerfahren, der den Wettkampf der Unvergänglichkeit verfälscht?
+
+Denn von denen, die das Siegel nicht bewahrt haben, heißt es: „Ihr Wurm wird nicht sterben und ihr Feuer nicht erlöschen, und sie werden allem Fleisch ein Schauspiel sein\.[^bible-2fc23af0-4824-41f5-bb8e-87be90ea25be]“
 
 ## Bibelverweise
 

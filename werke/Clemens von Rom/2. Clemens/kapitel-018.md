@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 18
+# 2\. Clemens – Kapitel 18: Der Mahner bekennt seine Sünde und strebt aus Furcht vor dem kommenden Gericht nach Gerechtigkeit
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,6 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-57d1a8bf-8259-455e-9665-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lasst uns also zu den Dankbaren gehören, die Gott gedient haben, und nicht zu den Gottlosen, die gerichtet werden\. Denn ich selbst, obwohl ich in jeder Hinsicht ein Sünder bin und noch nicht der Versuchung entfliehe, sondern weiterhin inmitten der Werkzeuge des Teufels verweilte, bemühe mich, der Gerechtigkeit nachzujagen, damit ich, wenn auch nur in geringem Maße, ihr näherkommen kann, in der Furcht vor dem kommenden Gericht\.
+Gehören also auch wir zu denen, die danken und Gott gedient haben, und nicht zu den Gottlosen, die verurteilt werden\.
+
+Denn auch ich selbst bin durch und durch ein Sünder und bin der Versuchung noch nicht entkommen, sondern stecke noch mitten zwischen den Werkzeugen des Teufels\. Trotzdem bemühe ich mich ernsthaft, der Gerechtigkeit nachzujagen, damit ich ihr wenigstens nahe kommen kann, weil ich das kommende Gericht fürchte\.

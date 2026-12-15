@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 3
+# 2\. Clemens – Kapitel 3: Christus bekennen heißt, seine Gebote zu halten und ihn von Herzen zu ehren, nicht nur mit den Lippen
 
 Autor: Clemens von Rom
 
@@ -7,10 +7,18 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-cee4ad0c-6d2a-4c1a-9656-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da Er uns so große Barmherzigkeit erwiesen hat, insbesondere in dem Sinne, dass wir, die wir leben, keine Opfer an tote Götter darbringen oder ihnen Verehrung zollen sollen, sondern durch Ihn zur Erkenntnis des wahren Vaters gelangen, wie können wir zeigen, dass wir Ihn tatsächlich kennen, anders als dadurch, dass wir Ihn, durch den diese Erkenntnis erlangt wurde, nicht verleugnen? Denn Er selbst erklärt: „Wer mich vor den Menschen bekennt, den werde ich auch vor meinem Vater bekennen\.“[^bible-ba6207e6-8948-43bf-aa04-9132641ca09e] Dies ist also unser Lohn, wenn wir Ihn bekennen, durch den wir gerettet wurden\. Aber auf welche Weise sollen wir Ihn bekennen? Indem wir tun, was Er sagt, und Seine Gebote nicht übertreten, und indem wir Ihn nicht nur mit unseren Lippen, sondern mit ganzem Herzen und ganzem Verstand ehren\. „Du sollst den Herrn, deinen Gott, lieben mit ganzem Herzen, mit ganzer Seele und mit ganzem Verstand\.“[^bible-69899954-c458-4c18-87a2-5049afc6d394] Denn Er sagt in Jesaja: „Dieses Volk ehrt mich mit seinen Lippen, aber ihr Herz ist weit von mir entfernt\.“[^bible-b8d935f6-2cfb-4dda-8ab2-947eeb91a6a3]
+Da er uns nun so großes Erbarmen erwiesen hat — vor allem darin, dass wir Lebenden keinen toten Göttern opfern und sie nicht anbeten, sondern durch ihn den Vater der Wahrheit erkannt haben —, worin besteht dann unsere Erkenntnis ihm gegenüber, wenn nicht darin, den nicht zu verleugnen, durch den wir ihn erkannt haben?
+
+Er selbst sagt ja auch: „Wer mich vor den Menschen bekennt, den werde ich vor meinem Vater bekennen\.[^bible-ba6207e6-8948-43bf-aa04-9132641ca09e]“
+
+Das ist also unser Lohn, wenn wir den bekennen, durch den wir gerettet wurden\.
+
+Wodurch aber bekennen wir ihn? Indem wir tun, was er sagt, seine Gebote nicht missachten und ihn nicht nur mit den Lippen ehren, sondern aus ganzem Herzen und mit ganzem Verstand[^bible-b86c2590-beff-564b-bc25-39678028a3f5]\.
+
+Und er sagt auch bei Jesaja: „Dieses Volk ehrt mich mit den Lippen, aber ihr Herz ist weit weg von mir\.[^bible-b8d935f6-2cfb-4dda-8ab2-947eeb91a6a3]“
 
 ## Bibelverweise
 
-[^bible-69899954-c458-4c18-87a2-5049afc6d394]: Dtn 6,5
+[^bible-b86c2590-beff-564b-bc25-39678028a3f5]: Mt 22,37
 [^bible-b8d935f6-2cfb-4dda-8ab2-947eeb91a6a3]: Jes 29,13
 [^bible-ba6207e6-8948-43bf-aa04-9132641ca09e]: Mt 10,32

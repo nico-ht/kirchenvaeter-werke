@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 4
+# 2\. Clemens – Kapitel 4: Ohne Werke der Gerechtigkeit retten weder das Anrufen Christi noch die Nähe zu ihm
 
 Autor: Clemens von Rom
 
@@ -7,8 +7,17 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-7a1f3f34-7657-4889-9657-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lasst uns also nicht nur Ihn als Herrn anrufen, denn das wird uns nicht retten\. Denn Er sagt: „Nicht jeder, der zu mir sagt: Herr, Herr, wird gerettet werden, sondern nur der, der Gerechtigkeit wirkt\.“[^bible-2b3ff934-51c3-41b0-be72-62cc8b07c7b7] Daher, Brüder, lasst uns Ihn durch unsere Werke bekennen, indem wir einander lieben, nicht Ehebruch begehen, nicht übereinander reden oder Neid hegen; sondern indem wir enthaltsam, mitfühlend und gut sind\. Wir sollten auch Mitleid miteinander haben und nicht habgierig sein\. Durch solche Werke lasst uns Ihn bekennen und nicht durch solche, die dem entgegengesetzt sind\. Es ist nicht angemessen, dass wir Menschen fürchten, sondern vielmehr Gott\. Aus diesem Grund hat der Herr gesagt: „Selbst wenn ihr euch in meinem Schoß versammelt, wenn ihr meine Gebote nicht haltet, würde ich euch verstoßen und zu euch sagen: Weicht von mir; ich kenne euch nicht, woher ihr seid, ihr Arbeiter der Ungerechtigkeit\.“
+Nennen wir ihn also nicht bloß Herr, denn das wird uns nicht retten\.
+
+Denn er sagt: „Nicht jeder, der zu mir sagt: ‚Herr, Herr‘, wird gerettet werden, sondern wer die Gerechtigkeit tut\.[^bible-2b3ff934-51c3-41b0-be72-62cc8b07c7b7]“
+
+Darum, Brüder, wollen wir ihn durch unsere Werke bekennen: indem wir einander lieben, keinen Ehebruch begehen, nicht schlecht übereinander reden und nicht neidisch sind, sondern selbstbeherrscht, barmherzig und gütig\. Auch sollen wir miteinander mitfühlen und nicht geldgierig sein\. Durch solche Werke wollen wir ihn bekennen, nicht durch das Gegenteil\.
+
+Und wir dürfen nicht eher Menschen fürchten, sondern Gott\.
+
+Deshalb hat der Herr gesagt, wenn ihr so etwas tut: „Selbst wenn ihr bei mir an meinem Schoß versammelt seid, aber meine Gebote nicht tut, werde ich euch wegstoßen und zu euch sagen: ‚Weg von mir, ich weiß nicht, woher ihr seid, ihr Täter der Gesetzlosigkeit\![^bible-1e9ad425-4462-5141-901f-a94c259e3cd3]‘“
 
 ## Bibelverweise
 
+[^bible-1e9ad425-4462-5141-901f-a94c259e3cd3]: Lk 13,27
 [^bible-2b3ff934-51c3-41b0-be72-62cc8b07c7b7]: Mt 7,21

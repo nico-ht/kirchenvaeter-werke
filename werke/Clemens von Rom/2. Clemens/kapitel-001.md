@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 1
+# 2\. Clemens – Kapitel 1: Christi barmherzige Rettung aus Blindheit und Verderben verlangt unseren Dank und eine würdige Antwort
 
 Autor: Clemens von Rom
 
@@ -7,9 +7,24 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-8d2b4423-b2ca-4f81-9654-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Brüder, es ist angemessen, dass ihr an Jesus Christus denkt, als an Gott – als den Richter der Lebenden und der Toten[^bible-57e6632c-4f33-588d-869f-fa0d82ae693f]\. Es steht uns nicht zu, unsere Erlösung leichtfertig zu betrachten; denn wenn wir wenig von Ihm denken, werden wir auch nur wenig von Ihm erhoffen\. Und diejenigen von uns, die diese Dinge nachlässig hören, als wären sie von geringer Bedeutung, begehen Sünde, ohne zu wissen, woher wir berufen wurden, von wem, zu welchem Ziel und wie viel Jesus Christus unseretwegen gelitten hat\. Welchen Dank sollen wir Ihm also darbringen, oder welche Frucht wird dem würdig sein, was Er uns gegeben hat? Denn in der Tat, wie groß sind die Wohltaten, die wir Ihm schulden\! Er hat uns gnädig Licht geschenkt; als Vater hat Er uns zu Söhnen berufen; Er hat uns gerettet, als wir im Begriff waren zu verderben\. Welches Lob sollen wir Ihm also zollen, oder was sollen wir Ihm für das erwidern, was wir empfangen haben?[^bible-34c9433c-c483-5169-8ebc-1fc8f994f062] Wir waren im Verständnis mangelhaft, indem wir Steine, Holz, Gold, Silber und Messing, die Werke der Hände der Menschen, anbeteten; und unser ganzes Leben war nichts anderes als der Tod\. In Blindheit verstrickt und mit solch einer Dunkelheit vor unseren Augen, sind wir sehend geworden und haben durch Seinen Willen den Schleier abgelegt, der uns umhüllte\. Denn Er hatte Mitleid mit uns und hat uns barmherzig gerettet, indem Er die vielen Irrtümer sah, in denen wir verstrickt waren, sowie die Zerstörung, der wir ausgesetzt waren, und dass wir keine Hoffnung auf Erlösung hatten, es sei denn, sie käme von Ihm\. Denn Er rief uns, als wir nicht waren, und wollte, dass wir aus dem Nichts eine wirkliche Existenz erlangen\.
+Brüder, so müssen wir über Jesus Christus denken: wie über Gott, wie über den Richter der Lebenden und der Toten[^bible-57e6632c-4f33-588d-869f-fa0d82ae693f]\. Und wir dürfen nicht gering über unsere Rettung denken\.
+
+Denn wenn wir gering über ihn denken, hoffen wir auch nur, Geringes zu empfangen\. Und wer so zuhört, als ginge es um Kleinigkeiten, versündigt sich\. Auch wir versündigen uns, ohne zu wissen, woher wir berufen wurden, von wem und an welchen Ort, und wie viel Jesus Christus auf sich nahm, um unsertwillen zu leiden\.
+
+Welche Gegenleistung wollen wir ihm also geben, oder welche Frucht wäre dem angemessen, was er selbst uns gegeben hat? Und wie viele heilige Gaben schulden wir ihm?
+
+Denn das Licht hat er uns geschenkt, wie ein Vater hat er uns Söhne genannt, und als wir verloren gingen, hat er uns gerettet\.
+
+Welches Lob wollen wir ihm also darbringen oder welchen Lohn als Gegengabe für das, was wir empfangen haben[^bible-34c9433c-c483-5169-8ebc-1fc8f994f062]?
+
+Im Verstand waren wir blind und beteten Steine, Holz, Gold, Silber und Bronze an, Werke von Menschen\. Unser ganzes Leben war nichts anderes als Tod\. Von Finsternis umhüllt und mit solch dichtem Nebel vor den Augen wurden wir wieder sehend, als wir nach seinem Willen jene Wolke ablegten, die uns umgab\.
+
+Denn er erbarmte sich über uns, hatte tiefes Mitleid und rettete uns, als er so viel Irrtum und Verderben in uns sah und dass wir keine Hoffnung auf Rettung hatten außer der von ihm\.
+
+Denn er rief uns, als wir noch nicht waren[^bible-6ff62620-a646-5533-9a73-c0f7300ba0e9], und wollte, dass wir aus dem Nichts ins Sein kommen\.
 
 ## Bibelverweise
 
 [^bible-34c9433c-c483-5169-8ebc-1fc8f994f062]: Ps 115,3
 [^bible-57e6632c-4f33-588d-869f-fa0d82ae693f]: Apg 10,42
+[^bible-6ff62620-a646-5533-9a73-c0f7300ba0e9]: Röm 4,17

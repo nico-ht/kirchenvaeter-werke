@@ -7,9 +7,26 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-fc93c8d8-c556-455b-9659-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Der Herr erklärt: „Kein Knecht kann zwei Herren dienen\.“[^bible-b939f267-91ae-4db2-a0f9-c8f404bdfe24] Wenn wir also sowohl Gott als auch dem Mammon dienen wollen, wird es uns nicht nützen\. „Denn was nützt es einem Menschen, die ganze Welt zu gewinnen, und seine eigene Seele zu verlieren?“[^bible-bb2af073-09e2-4ef6-a2dc-a5a0be6e809d] Diese Welt und die nächste sind zwei Feinde\. Die eine fordert zu Ehebruch und Verderbnis, Habgier und Betrug auf; die andere verabschiedet sich von diesen Dingen\. Wir können daher nicht beiden Freunden sein; es ist notwendig, dass wir das eine ablehnen, um das andere zu gewinnen\. Lasst uns erkennen, dass es besser ist, die gegenwärtigen Dinge zu hassen, da sie geringfügig, vergänglich und verderblich sind, und die zukünftigen Dinge zu lieben, weil sie gut und unvergänglich sind\. Denn wenn wir den Willen Christi tun, werden wir Ruhe finden; andernfalls wird uns nichts von der ewigen Strafe befreien, wenn wir seinen Geboten nicht gehorchen\. Denn so sagt auch die Schrift im Buch Hesekiel: „Wenn Noah, Hiob und Daniel aufstehen sollten, könnten sie ihre Kinder nicht aus der Gefangenschaft befreien\.“ Wenn also so herausragend gerechte Menschen durch ihre Gerechtigkeit nicht in der Lage sind, ihre Kinder zu befreien, wie können wir dann hoffen, in die königliche Wohnung Gottes einzugehen, es sei denn, wir halten unsere Taufe heilig und unbefleckt? Oder wer wird unser Fürsprecher sein, es sei denn, wir werden mit Werken der Heiligkeit und Gerechtigkeit gefunden?
+Der Herr sagt aber: „Kein Hausknecht kann zwei Herren dienen\.[^bible-b939f267-91ae-4db2-a0f9-c8f404bdfe24]“ Wenn wir sowohl Gott als auch dem Mammon dienen[^bible-b939f267-91ae-4db2-a0f9-c8f404bdfe24] wollen, bringt uns das keinen Nutzen\.
+
+Denn was nützt es, wenn jemand die ganze Welt gewinnt, dabei aber seine Seele verliert?[^bible-20a20035-957a-5713-bd29-be08fced44c7]
+
+Diese Weltzeit und die kommende sind zwei Feinde\.
+
+Die eine spricht von Ehebruch, Verderben, Geldgier und Betrug, die andere sagt sich von all dem los\.
+
+Wir können also nicht mit beiden befreundet sein\. Wir müssen uns von dieser lossagen und uns an jene halten\.
+
+Wir sind überzeugt, dass es besser ist, das Hiesige zu hassen, weil es gering, kurzlebig und vergänglich ist, und stattdessen jene guten, unvergänglichen Dinge zu lieben\.
+
+Denn wenn wir den Willen Christi tun, werden wir Ruhe finden\. Wenn nicht, wird uns nichts vor der ewigen Strafe bewahren, falls wir seine Gebote missachten\.
+
+Und so sagt auch die Schrift bei Hesekiel: „Selbst wenn Noah, Hiob und Daniel aufstünden, würden sie ihre Kinder in der Gefangenschaft nicht retten\.[^bible-53f4ea24-84af-5980-b21f-040403734b1a]“
+
+Wenn schon so gerechte Männer durch ihre eigene Gerechtigkeit ihre Kinder nicht retten können: Mit welcher Zuversicht wollen dann wir in den Königspalast Gottes eintreten, wenn wir die Taufe nicht rein und unbefleckt bewahren? Oder wer wird unser Fürsprecher sein, wenn wir nicht mit heiligen und gerechten Werken angetroffen werden?
 
 ## Bibelverweise
 
+[^bible-20a20035-957a-5713-bd29-be08fced44c7]: Mt 16,26
+[^bible-53f4ea24-84af-5980-b21f-040403734b1a]: Hes 14,14
 [^bible-b939f267-91ae-4db2-a0f9-c8f404bdfe24]: Lk 16,13
-[^bible-bb2af073-09e2-4ef6-a2dc-a5a0be6e809d]: Mk 8,36

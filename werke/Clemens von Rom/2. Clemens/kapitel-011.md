@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 11
+# 2\. Clemens – Kapitel 11: Gottes Verheißung bleibt trotz langen Wartens gewiss: Wer in Gerechtigkeit ausharrt, empfängt den Lohn
 
 Autor: Clemens von Rom
 
@@ -7,9 +7,21 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-b5d99872-e0e8-4423-965e-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lasst uns daher Gott mit reinem Herzen dienen, und wir werden gerecht sein; aber wenn wir Ihn nicht dienen, weil wir die Verheißung Gottes nicht glauben, werden wir elend sein\. Denn das prophetische Wort erklärt ebenfalls: „Elend sind die, die einen doppelten Sinn haben und in ihrem Herzen zweifeln, die sagen: All diese Dinge haben wir sogar in den Zeiten unserer Väter gehört; aber obwohl wir Tag für Tag gewartet haben, haben wir keines davon gesehen\. Ihr Narren\! Vergleicht euch mit einem Baum; nehmt zum Beispiel den Weinstock\. Zuerst wirft er seine Blätter ab, dann erscheint die Knospe; danach die unreife Traube, und schließlich die vollreifen Früchte\. So hat auch mein Volk Störungen und Bedrängnisse ertragen, aber danach werden sie ihre guten Dinge empfangen\.“[^bible-d1b717c5-7188-4d95-9680-c27b2107b593] Darum, meine Brüder, lasst uns nicht unsicher sein, sondern lasst uns hoffen und ausharren, damit wir auch die Belohnung erlangen\. Denn treu ist Er, der versprochen hat, dass Er jedem eine Belohnung gemäß seinen Werken geben wird\. Wenn wir also Gerechtigkeit vor Gott tun, werden wir in Sein Reich eintreten und die Verheißungen empfangen, die „das Ohr nicht gehört hat, noch das Auge gesehen hat, noch in das Herz des Menschen eingegangen ist\.“[^bible-812fadd1-9e9a-470b-ac29-1d36936fa33d]
+Dienen wir also Gott mit reinem Herzen, dann werden wir gerecht sein\. Dienen wir ihm aber nicht, weil wir der Verheißung Gottes nicht glauben, werden wir elend sein\.
+
+Denn auch das prophetische Wort sagt: „Elend sind die Unentschlossenen, die in ihrem Herzen zweifeln und sagen: ‚Das haben wir schon längst gehört, sogar zur Zeit unserer Väter, aber wir warten Tag für Tag und haben nichts davon gesehen\.‘
+
+Ihr Dummen, vergleicht euch mit einem Baum\! Nehmt einen Weinstock: Zuerst wirft er die Blätter ab, dann kommt ein Trieb, danach die unreife Beere und schließlich die reife Traube\.
+
+So hat auch mein Volk Unruhen und Bedrängnisse durchgemacht, danach aber wird es das Gute empfangen\.“
+
+Darum, meine Brüder, lasst uns nicht unentschlossen sein, sondern voller Hoffnung ausharren, damit wir auch den Lohn erhalten\.
+
+Denn treu ist der, der verheißen hat[^bible-1e5147ec-b8b6-5f28-9279-b04a346f2e2b], jedem die Gegenleistung für seine Werke zu erstatten\.
+
+Wenn wir also vor Gott Gerechtigkeit tun, werden wir in sein Reich eingehen und die Verheißungen empfangen, die kein Ohr gehört und kein Auge gesehen hat und die in keines Menschen Herz gekommen sind[^bible-812fadd1-9e9a-470b-ac29-1d36936fa33d]\.
 
 ## Bibelverweise
 
+[^bible-1e5147ec-b8b6-5f28-9279-b04a346f2e2b]: Hebr 10,23
 [^bible-812fadd1-9e9a-470b-ac29-1d36936fa33d]: 1Kor 2,9
-[^bible-d1b717c5-7188-4d95-9680-c27b2107b593]: Bar 1,15–Bar 1,22

@@ -1,4 +1,4 @@
-# 2\. Clemens – Kapitel 12
+# 2\. Clemens – Kapitel 12: Das Reich kommt, wenn Wahrheit uns eint, gute Werke die Seele zeigen und Mann und Frau als Geschwister leben
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,14 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/2-clemens#kapitel-c801935d-55e0-43ec-965f-08dd1950ba9a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lasst uns daher Stunde um Stunde das Reich Gottes in Liebe und Gerechtigkeit erwarten, da wir den Tag des Erscheinens Gottes nicht kennen\. Denn der Herr selbst, als Er gefragt wurde, wann Sein Reich kommen würde, antwortete: „Wenn zwei eins werden, das, was außen ist, wie das, was innen ist, und der Mann mit der Frau, weder Mann noch Frau\.“ Nun sind zwei eins, wenn wir einander die Wahrheit sagen und es gibt eine einzige Seele in zwei Körpern\. Und „das, was außen ist, wie das, was innen ist“ bedeutet Folgendes: Er nennt die Seele „das, was innen ist“ und den Körper „das, was außen ist\.“ So wie euer Körper für das Auge sichtbar ist, so soll auch eure Seele durch gute Werke offenbar werden\. Und „der Mann mit der Frau, weder Mann noch Frau“, sagt Er, damit der Bruder die Schwester nicht als Frau betrachtet und sie ihn nicht als Mann sieht\. „Wenn ihr diese Dinge tut,“ sagt Er, „wird das Reich meines Vaters kommen\.“
+Erwarten wir also zu jeder Stunde das Reich Gottes in Liebe und Gerechtigkeit, da wir den Tag des Erscheinens Gottes nicht kennen\.
+
+Denn als der Herr selbst von jemandem gefragt wurde, wann sein Reich kommen werde, sagte er: „Wenn die zwei eins sein werden und das Äußere wie das Innere und das Männliche mit dem Weiblichen weder männlich noch weiblich\.“
+
+Die zwei sind dann eins, wenn wir miteinander die Wahrheit reden und in zwei Körpern ohne Heuchelei eine einzige Seele ist\.
+
+Und „das Äußere wie das Innere“ meint Folgendes: Mit dem Inneren meint er die Seele, mit dem Äußeren den Körper\. Wie also dein Körper sichtbar ist, so soll auch deine Seele an den guten Werken klar erkennbar sein\.
+
+Und „das Männliche mit dem Weiblichen weder männlich noch weiblich“ meint Folgendes: dass ein Bruder, wenn er eine Schwester sieht, nichts Weibliches über sie denkt, und auch sie nichts Männliches über ihn denkt\.
+
+„Wenn ihr das tut“, sagt er, „wird das Reich meines Vaters kommen\.“
