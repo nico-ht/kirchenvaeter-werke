@@ -1,0 +1,15 @@
+# Gegen die Anthropomorphiten – Kapitel 27: Elisabeths späte Mutterschaft macht die Jungfrauengeburt glaubhaft, die Zacharias im Tempel bezeugt
+
+Autor: Kyrill von Alexandria
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-alexandria/kyrill-gegen-die-anthropomorphiten#kapitel-2b0a2b05-c569-4746-cd29-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+War es nicht angebracht, den zwischen dem Tempel und dem Altar ermordeten Zacharias[^bible-05bfc3b4-351d-5aa4-95ad-119169851898] als Zeugen für die unversehrte Mutter heranzuziehen? Dieser Zacharias war ein Priester und trug die Gabe der Prophetie\. Die Kraft dieser Prophetie steht im Buch des Evangeliums aufgezeichnet und wird verkündet, weil die göttliche Gnade den Menschen den Weg bahnt, damit sie die Geburt aus einer Jungfrau nicht für unglaubwürdig halten, und die Zustimmung der Ungläubigen durch kleinere Wunder vorbereitet\. Einer unfruchtbaren, hochbetagten Frau wird ein Kind geboren\. Das wird zum Vorspiel des Geheimnisses der Jungfrau\. Denn wie Elisabeth nicht durch die Kraft der Natur Mutter wird, nachdem sie ihr Leben lang kinderlos alt geworden ist, sondern die Geburt des Kindes auf den göttlichen Willen zurückgeführt wird, so gewinnt auch das Unglaubliche einer jungfräulichen Geburt durch die Rückführung auf Gott Glaubwürdigkeit\. So geht also der Sohn der Unfruchtbaren der Geburt aus der Jungfrau voraus – er, der auf die Stimme der Frau, die den Herrn im Leib trug, schon vor seiner Geburt im Mutterleib aufsprang\.[^bible-730e9b49-9fa1-537f-8c30-cacdf27abee4] Und sobald der Vorläufer des Wortes zur Welt kam, löste sich durch prophetische Eingebung das Schweigen des Zacharias, und alles, was Zacharias aussprach, war eine Weissagung über das Künftige\. Genau dieser Mann, den der prophetische Geist zur Erkenntnis verborgener Dinge an der Hand führte, erkannte das Geheimnis der Jungfräulichkeit bei der unversehrten Geburt und schloss die allreine Mutter im Tempel nicht von dem Platz aus, der nach dem Gesetz den Jungfrauen zugewiesen war\. Damit lehrte er die Judäer, dass der Schöpfer aller Dinge und König der ganzen Schöpfung samt allem auch die menschliche Natur in seiner Hand hat, sie nach seinem Willen führt, wie es ihm gefällt, und nicht selbst von ihr beherrscht wird, sodass es in seiner Macht steht, eine neue Geburt zu schaffen, die einer Frau, die Mutter geworden ist, das Jungfrausein nicht nimmt\. Deshalb schloss er sie im Tempel nicht vom Platz der Jungfrauen aus\. Dieser Platz aber war der Raum zwischen Tempel und Altar\. Weil sie nun hörten, dass der König der Schöpfung nach dem Heilsplan in eine menschliche Geburt eingetreten sei, brachten sie aus Angst, einem König unterworfen zu werden, den Mann um, der das über diese Geburt bezeugte, und opferten den Priester direkt am Altar\.
+
+## Bibelverweise
+
+[^bible-05bfc3b4-351d-5aa4-95ad-119169851898]: Mt 23,35
+[^bible-730e9b49-9fa1-537f-8c30-cacdf27abee4]: Lk 1,41

@@ -1,0 +1,17 @@
+# Gegen die Anthropomorphiten – Kapitel 6: Nach dem Bild des Sohnes geschaffen, trägt der Mensch das Ebenbild der ganzen wesensgleichen Dreieinigkeit
+
+Autor: Kyrill von Alexandria
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-alexandria/kyrill-gegen-die-anthropomorphiten#kapitel-9eeb3f37-c25c-43bc-cd14-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Gegen die, die behaupten, wir seien nicht das Bild Gottes, sondern das Bild des Bildes\. Denn der Sohn und das Wort Gottes des Vaters sei sein Bild, der Mensch dagegen nicht das Bild des Urbildes, sondern des Bildes, also des Sohnes, sodass wir ein Bild des Bildes seien\. Es heiße nämlich nicht, so sagen sie, Gott habe den Menschen als sein Bild gemacht, sondern nach dem Bild, sodass der Mensch nach dem Bild Gottes des Vaters gemacht sei, das heißt ein Bild des Sohnes, was ein Bild des Bildes bedeute\. Die göttliche und wesensgleiche Dreieinigkeit steht zwar jenseits jeder Gestalt und jeder körperlichen Vorstellung\. Man muss aber glauben, dass der Vater im Sohn ist und der Sohn im Vater[^bible-fa681d78-502b-5fe2-b78c-4c5c1e3bb317], und wer den Sohn gesehen hat, hat den Vater gesehen[^bible-041bb7c2-ec06-5cc6-acdd-c17ce003fc13]\. Und der Sohn wird auch im wesensgleichen Geist geschaut\. Denn es steht geschrieben: „Der Herr aber ist Geist\.[^bible-9b3ab7ac-7c3a-512d-844e-942166a3c608]“ Wo aber vollständige Wesensidentität herrscht, dort kann es ganz gewiss keinen Unterschied geben\. Sondern was immer du erkennst, dass der Vater es ist, das ist auch der Sohn, mit der einzigen Ausnahme, Vater zu sein\. Und was immer du annimmst, dass der Sohn es ist, das ist auch der Geist, mit der Ausnahme, Sohn zu sein\. Denn jede der genannten Personen besteht eigenständig und ist in Wahrheit das, was sie genannt wird\. Die Ähnlichkeit innerhalb der heiligen Dreieinigkeit ist aber in jeder Hinsicht völlig unverändert gleich\. Selbst wenn der Mensch also nach dem Bild des Sohnes erschaffen wurde, ist er auch so nach dem Bild Gottes erschaffen\. Denn in ihm strahlen die Züge der ganzen heiligen Dreieinigkeit auf, da ja die Gottheit dem Wesen nach eine einzige ist im Vater, im Sohn und im Heiligen Geist\. Deshalb schreibt der gottbegeisterte Mose: „Und Gott sprach: Lasst uns Menschen machen nach unserem Bild und nach unserer Ähnlichkeit\.[^bible-3df8ebe2-c4a1-5955-afcf-0fd260c7c6e5]“ Das ‚unserem‘ bezeichnet aber nicht eine einzige Person, weil die Fülle der göttlichen und unaussprechlichen Natur in drei Hypostasen besteht\. Es ist also überflüssig, vorwitzig herumzugrübeln und Wortklauberei zu treiben und zu sagen, wir seien nicht eigentlich Bilder Gottes oder des Urbildes, sondern des Bildes Gottes\. Es genügt, in Schlichtheit zu glauben, dass wir nach dem göttlichen Bild erschaffen sind und von Natur aus die Gestaltung auf Gott hin empfangen haben\. Will man aber noch etwas durchaus Treffendes hinzufügen: Da wir Söhne Gottes genannt werden sollten, war es notwendig, dass wir besonders nach dem Bild des Sohnes erschaffen wurden, damit auch das Gepräge der Sohnschaft an uns leuchtet\.
+
+## Bibelverweise
+
+[^bible-041bb7c2-ec06-5cc6-acdd-c17ce003fc13]: Joh 14,9
+[^bible-3df8ebe2-c4a1-5955-afcf-0fd260c7c6e5]: Gen 1,26
+[^bible-9b3ab7ac-7c3a-512d-844e-942166a3c608]: 2Kor 3,17
+[^bible-fa681d78-502b-5fe2-b78c-4c5c1e3bb317]: Joh 14,10–Joh 14,11

@@ -1,0 +1,15 @@
+# Gegen die Anthropomorphiten – Kapitel 20: Ein und derselbe Christus vollbringt göttliche Wunder und leidet als Mensch, denn er ist Gott und Mensch zugleich
+
+Autor: Kyrill von Alexandria
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-alexandria/kyrill-gegen-die-anthropomorphiten#kapitel-b09d330b-a4f3-4fd2-cd22-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Gegen die, die behaupten, das Wort wirke die göttlichen Wunderzeichen für sich allein, ohne dass sein heiliges Fleisch daran irgendeinen Anteil hätte\. Von denen aber, die behaupten, man dürfe das Fleisch nicht mit der Gottheit des Eingeborenen verbinden und die Gottheit bei den Wundertaten nicht mit dem Fleisch, oder dass nicht ein Mensch, sondern Gott das Wort den Lazarus mit seinem Ruf aus dem Grab auferweckt habe, und dass nicht Gott auf der Wanderung müde geworden sei, sondern der angenommene Mensch, und dieser allein habe gehungert, gedürstet, sei gekreuzigt worden und gestorben – von ihnen sagen wir, dass sie die Wahrheit vollkommen verfehlt haben und das Geheimnis des Heilswirkens im Fleisch nicht kennen\. Denn wir behaupten nicht, es gebe zwei Söhne oder zwei Christusse, sondern einen einzigen Christus und Sohn: den vor jeder Weltzeit und Zeit aus Gott dem Vater geborenen Gott, sein eingeborenes und eigenständig bestehendes Wort, und genau denselben in den letzten Zeiten der Welt dem Fleisch nach aus einer Frau geboren\. Sie sollen ihn also nicht wie ein gespaltenes Wesen auseinanderreißen und uns keine zwei Söhne einführen, sondern ein und denselben bekennen als das Mensch gewordene Wort Gottes, dem alles gehört, sowohl alle Worte als auch alle Taten\. Denn weil ein und derselbe zugleich Gott und Mensch war, spricht er sowohl auf göttliche als auch auf menschliche Weise\. Und ebenso wirkt er sowohl das Menschliche als auch das Göttliche\. Solange sie also nicht einen einzigen Sohn, Christus und Herrn bekennen, werden sie in ihrer Unwissenheit nicht aufhören, ihn zu zerteilen und in zwei zu spalten, sodass man als einen Sohn für sich und gesondert das Wort aus Gott dem Vater denkt und als einen anderen Sohn für sich und gesondert den, wie sie sagen, angenommenen Menschen\. Wir aber sagen es nicht so und glauben es auch nicht so\. Sondern wir glauben, dass das Wort, obwohl es Gott ist, Fleisch wurde[^bible-0c2ebb4f-163d-562c-b1cb-3741dc731ade], ohne das Gottsein abzulegen, vielmehr unwandelbar und unveränderlich blieb, was es war, und nach den Schriften an Fleisch und Blut teilhatte[^bible-a6ad2938-2751-5a75-83b1-d6d748e18fb4]\. Und wir bekennen, dass das Fleisch, das mit ihm vereint und sein eigenes geworden ist, von einer vernünftigen Seele belebt ist\.
+
+## Bibelverweise
+
+[^bible-0c2ebb4f-163d-562c-b1cb-3741dc731ade]: Joh 1,14
+[^bible-a6ad2938-2751-5a75-83b1-d6d748e18fb4]: Hebr 2,14

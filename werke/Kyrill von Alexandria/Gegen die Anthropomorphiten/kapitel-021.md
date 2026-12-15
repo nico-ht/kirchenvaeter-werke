@@ -1,0 +1,17 @@
+# Gegen die Anthropomorphiten – Kapitel 21: Christus ist leiblich aufgefahren und kehrt so wieder: Sein Leib bleibt von der Natur der Dreieinigkeit unterschieden
+
+Autor: Kyrill von Alexandria
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-alexandria/kyrill-gegen-die-anthropomorphiten#kapitel-0acf3bfa-f73c-48d6-cd23-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Gegen die, die behaupten, er sei nicht mit dem Fleisch, das mit ihm vereint war, in den Himmel aufgenommen worden\. Und gegen die, die behaupten, der aufgenommene Leib sei mit der heiligen Dreieinigkeit vermischt worden\. Wie könnte jemand daran zweifeln, dass er auch mit dem Fleisch, das mit ihm vereint war, aufgenommen wurde? Denn ihn, der von den Toten auferweckt wurde – ihn selbst also, sofern er als Mensch erschienen ist und gedacht wird –, hat der Vater gesetzt zur Rechten des Thrones der Majestät in der Höhe[^bible-39615fd9-389d-5bd1-a329-f6ac0feeb95c], hoch über jede Herrschaft, Gewalt, Macht und Hoheit und über jeden Namen, der genannt wird\.[^bible-93efce21-28ab-540c-8df0-ec5f9c5f731b] Und genauso wird er zu seiner Zeit wiederkommen\. Dafür genügt die Stimme der heiligen Engel, die denen, die ihn nach der Auferstehung von den Toten aufsteigen sahen, offen zuriefen: „Dieser Jesus, der von euch weg aufgenommen wurde, wird genauso wiederkommen, wie ihr ihn in den Himmel habt gehen sehen\.[^bible-c565c366-03f6-5dc2-8099-2a940308de61]“ Wenn also die Augenzeugen seiner Himmelfahrt das Wort ohne Fleisch gesehen haben, dann sollen manche annehmen, es werde auch so wiederkommen\. Wenn er aber die heiligen Apostel vergewissert hat, indem er ihnen seinen greifbaren Leib zeigte, und so aufgenommen wurde, dann wird er auch so wiederkommen, und das Wort der heiligen Apostel über ihn wird nicht lügen\. Doch sollen manche auch nicht auf den abwegigen Gedanken verfallen oder meinen, der mit dem Wort vereinte Leib sei mit der Natur der heiligen Dreieinigkeit vermischt worden\. Denn es ist unmöglich, dass jenes unaussprechliche, übernatürliche und über jeden Verstand und jedes Wort erhabene Wesen irgendeinen Zusatz aufnehmen könnte, erst recht keinen von außen und aus einer anderen Natur\. Es ist nämlich in sich selbst vollkommen, lässt weder irgendeine Minderung zu, weil es immer unwandelbar und unveränderlich bleibt, noch bedarf es, wie gesagt, irgendeines Zusatzes\. Es ist also leeres Gerede, wenn manche aus großer Unwissenheit behaupten, der Leib sei durch Vermischung oder Verschmelzung in die Natur der heiligen Dreieinigkeit eingegangen\. Wir denken nicht so, sondern haben den rechten Glauben über Christus, unser aller Retter\. Wir bekennen nämlich, dass das eingeborene Wort selbst, das Gott ist, Mensch wurde, ohne seine eigene Natur in Fleisch zu verwandeln, sondern indem es dieses Fleisch aus der heiligen Jungfrau annahm, und dass es mit ihm wiederkommen wird in der Herrlichkeit des Vaters mit den heiligen Engeln\.[^bible-cdcbdbd9-1660-51ca-b658-3537d5a2ffec]
+
+## Bibelverweise
+
+[^bible-39615fd9-389d-5bd1-a329-f6ac0feeb95c]: Hebr 8,1
+[^bible-93efce21-28ab-540c-8df0-ec5f9c5f731b]: Eph 1,21
+[^bible-c565c366-03f6-5dc2-8099-2a940308de61]: Apg 1,11
+[^bible-cdcbdbd9-1660-51ca-b658-3537d5a2ffec]: Mk 8,38
