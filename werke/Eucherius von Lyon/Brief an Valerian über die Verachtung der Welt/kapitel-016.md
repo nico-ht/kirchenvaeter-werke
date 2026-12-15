@@ -1,0 +1,10 @@
+# Brief an Valerian über die Verachtung der Welt – Kapitel 16: Die Sinne sollen dem zeitlichen Leben dienen und zugleich die Sehnsucht nach dem ewigen Gut wecken
+
+Autor: Eucherius von Lyon
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eucherius-von-lyon/eucherius-brief-an-valerian-ueber-die-verachtung-der-welt#kapitel-3475dd32-47d6-43aa-2776-08df59d8db00).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir leben doch auch durch die Ohren, damit wir voll Sehnsucht nach den Verheißungen verlangen können\! Starke Regungen ziehen uns auch durch diesen Teil des Körpers\. Was verheißen, was verkündet wird, lasst uns mit brennenden Wünschen und dringender Sehnsucht erwarten\! Jener treue Urheber selbst schärft die Verlässlichkeit der Verheißungen ein\. Streben wir nach den besten Gütern, die uns versprochen werden\! Allerdings: Wenn wir auch die Augen selbst gut und nützlich gebrauchen wollen, werden wir sogar durch sie zu einem großen Teil von Verlangen nach dem Künftigen ergriffen — wenn wir das Staunen, das wir bei der Betrachtung der Welt empfinden, auf den Schöpfer eines so gewaltigen Werkes selbst zurücklenken\. Oder wenn wir bedenken, welch großer Lichtglanz künftig unseren Augen begegnen kann, da schon jetzt ein solcher Glanz sich uns zeigt: Wie herrlich wird erst die Schönheit unvergänglicher Dinge strahlen, wenn sie schon jetzt bei vergänglichen so prächtig ist\! Wir dürfen also den Dienst unserer Glieder nicht zum Schlechteren missbrauchen, sondern sie sollen sinnvoll für beide Leben abgestimmt werden und den Gebrauch für das zeitliche Leben so wahren, dass sie den Dienst für das ewige nicht abwerfen\. Wenn uns aber diese Ablenkung und Liebe gefällt und das Vergnügen sogar unseren Sinn selbst reizt — hier gibt es wahrhaftig eine Liebe von höchster Freude\! Hier gibt es ein angenehmes, herrliches, einzigartiges, ewiges Gut, das nicht nur aus vollem Herzen geliebt werden kann, sondern vor allem geliebt werden muss\.

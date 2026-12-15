@@ -1,0 +1,14 @@
+# Brief an Valerian über die Verachtung der Welt – Kapitel 1: Verwandtschaft und Liebe bewegen den Autor, Valerian zu himmlischer statt zu irdischer Würde zu rufen
+
+Autor: Eucherius von Lyon
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eucherius-von-lyon/eucherius-brief-an-valerian-ueber-die-verachtung-der-welt#kapitel-1d22d2fe-4f3f-4ece-2767-08df59d8db00).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Gut sind jene durch das Band des Blutes verbunden, die auch das Band der Liebe eint\. So dürfen auch wir uns gerade dieses Geschenkes Gottes rühmen, da uns Zuneigung ebenso verknüpft wie Verwandtschaft und zwei enge Bindungen uns zu einer einzigen Herzensgemeinschaft zusammenschließen: Die eine haben wir von unseren leiblichen Eltern empfangen, die andere haben wir aus eigenem Entschluss geknüpft\. Dieses doppelte Band, das uns einerseits durch Herkunft und andererseits durch Liebe zusammenhält, hat mich gedrängt, dir etwas ausführlicher zu schreiben, um deinem Geist die Sache deiner Seele ans Herz zu legen und jene wahre, für das Ewige empfängliche Seligkeit als das Werk unseres Lebensstandes zu bezeugen\. Denn da ich dich ebenso liebe wie mich selbst, muss ich wünschen, dass du wie mein zweites Ich das höchste Gut erlangst\. Und tatsächlich stehst du einem heiligen Leben auch von deiner frommen Veranlagung her nicht fern, denn vieles, was die heilige Unterweisung lehrt, hast du schon durch eine frühreife Vortrefflichkeit deines Charakters vorweggenommen\. So scheint es mir, als hättest du manche Pflichten der Frömmigkeit gleichsam durch eine vorausschauende Natur vorweg ergriffen — schon darin zeigt sich die Güte unseres Herrn und Gottes dir gegenüber, dessen Gnade es ist, dass die göttliche Lehre ihre Güter in dir teils schon vorfinden, teils erst schenken kann\. Auch wenn du aber durch Vater und Schwiegervater auf die höchsten Gipfel dieser Welt erhoben bist und von beiden Seiten mit glänzenden Ehrentiteln umgeben wirst, wünsche ich dir doch die Höhen einer weit erhabeneren Ehre und rufe dich nicht zu irdischer, sondern zu himmlischer Würde, nicht zur Würde dieser Weltzeit, sondern der Ewigkeit\. Denn sicher und unauslöschlich ist nur dieser Ruhm: sich der Ewigkeit zu rühmen\. Ich will also vor dir nicht von der Weisheit dieser Welt sprechen, sondern von jener geheimen, verborgenen Weisheit, die Gott vor den Weltzeiten zu unserer Herrlichkeit vorherbestimmt hat\.[^bible-96ba1fc0-3130-5bd2-b095-e4968fac3d71] Ich will mit großem Eifer um dich zu dir sprechen und dabei auf mich selbst wenig Rücksicht nehmen, da ich mehr darauf gesehen habe, was ich für dich wünsche, als darauf, was ich selbst vermag\.
+
+## Bibelverweise
+
+[^bible-96ba1fc0-3130-5bd2-b095-e4968fac3d71]: 1Kor 2,6–1Kor 2,7
