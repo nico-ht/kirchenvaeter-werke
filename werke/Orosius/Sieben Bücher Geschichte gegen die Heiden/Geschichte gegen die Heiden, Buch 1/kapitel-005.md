@@ -1,0 +1,18 @@
+# Geschichte gegen die Heiden, Buch 1 – Kapitel 5: Gott vernichtet die Pentapolis mit Feuer und Schwefel, weil ihre Bewohner den Überfluss für ihre Begierden missbrauchen
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-1#kapitel-333a128e-5214-4ad5-cd30-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+1\.160 Jahre vor Gründung Roms ging das an Arabien grenzende Gebiet, das damals Pentapolis hieß, vollständig durch Feuer vom Himmel in Flammen auf\. Davon berichtet unter anderem auch Cornelius Tacitus, der schreibt: „Nicht weit von dort liegen Ebenen, von denen man erzählt, sie seien einst fruchtbar und von großen Städten besiedelt gewesen, dann aber durch Blitzeinschläge verbrannt\. Doch die Spuren seien geblieben, und die Erde selbst, dem Aussehen nach fest, habe ihre Fruchtbarkeit verloren\.“ Während er an dieser Stelle nichts davon sagt, dass die Städte wegen der Sünden der Menschen verbrannt wurden – so als wüsste er es nicht –, fügt er wenig später wie in Vergessenheit seines Vorsatzes hinzu: „Wie ich zugebe, dass einst berühmte Städte durch Feuer vom Himmel verbrannt sind, so meine ich doch, dass die Erde durch die Ausdünstung des Sees vergiftet und verdorben wird\.“ Mit diesem Satz gestand er, wenn auch widerwillig, dass er von den verbrannten Städten – die ohne Zweifel wegen der Schuld ihrer Sünden in Flammen aufgingen – sowohl wusste als es auch einräumte, und verriet damit offen, dass es ihm nicht an zuverlässiger Kenntnis fehlte, sondern am Willen, die Wahrheit auszusprechen\. Das will ich nun vollständiger darlegen\. Im Grenzgebiet zwischen Arabien und Palästina, wo sich die beiderseits abfallenden Berge zu den darunterliegenden Ebenen öffnen, lagen fünf Städte: Sodom, Gomorra, Adama, Seboim und Segor[^bible-ab665bcf-21da-507d-ae69-d6ea4d6f6787]\. Segor war zwar klein, jene anderen aber groß und weitläufig, denn ihnen kamen sowohl die Fruchtbarkeit des Bodens als auch der Fluss Jordan zugute, der sich über die Ebenen ausbreitete, äußerst günstig verzweigte und die Fülle noch steigerte\.
+
+Für dieses ganze Gebiet, das seine Güter schlecht gebrauchte, wurde der Überfluss zur Ursache des Unheils\. Aus dem Überfluss erwuchs nämlich Schwelgerei und aus der Schwelgerei scheußliche Begierden, bis schließlich Männer an Männern Schändliches verübten[^bible-2e3b96a4-1a44-57ba-91d1-54b34e760f9a] und ohne jede Rücksicht auf Ort, Stand oder Alter übereinander herfielen\. Deshalb ließ Gott im Zorn Feuer und Schwefel auf dieses Land herabregnen[^bible-671a5c4d-71bf-51d1-8bd4-8a567322eda0] und verurteilte das ganze Gebiet samt Völkern und Städten, ausgebrannt als künftiges Zeugnis seines Gerichts, zu ewigem Verderben\. Noch heute erkennt man zwar die Gestalt der Landschaft, findet aber nur ein Land aus Asche, und das mittlere Tal, das einst der Jordan bewässerte, bedeckt heute ein darüber ausgebreitetes Meer\. So heftig entbrannte der göttliche Zorn wegen Dingen, die man heute für Kleinigkeiten hält, dass – weil jene Menschen ihre Güter missbrauchten und die Früchte seiner Barmherzigkeit zur Nahrung ihrer Begierden machten – sogar die Erde selbst, die diese Städte getragen hatte, zuerst von Feuer verbrannt und dann von Wasser begraben wurde und zu ewiger Verurteilung den Augen der Menschen entschwand\.
+
+## Bibelverweise
+
+[^bible-2e3b96a4-1a44-57ba-91d1-54b34e760f9a]: Röm 1,27
+[^bible-671a5c4d-71bf-51d1-8bd4-8a567322eda0]: Gen 19,24
+[^bible-ab665bcf-21da-507d-ae69-d6ea4d6f6787]: Gen 14,2

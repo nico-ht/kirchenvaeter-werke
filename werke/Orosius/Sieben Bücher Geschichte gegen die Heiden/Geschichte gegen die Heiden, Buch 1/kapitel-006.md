@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 1 – Kapitel 6: Sodoms Untergang zeigt den Römern, dass die Heimsuchung durch die Goten nur eine milde Mahnung ist
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-1#kapitel-5cd8414d-bd2a-441e-cd31-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Deshalb mögen nun, wenn es ihnen beliebt, jene Leute, die nach Kräften auf Christus spucken – den wir als den Richter der Zeiten erweisen –, zwischen Sodom und Rom die Ursachen unterscheiden und die Strafen vergleichen\. Ich brauche das schon deshalb nicht weiter auszuführen, weil es allen bekannt ist\. Und doch: Wie gern würde ich ihr Urteil hören, wenn sie ehrlich bekennen würden, was sie wirklich denken\! Freilich, da nur wenige über die christlichen Zeiten murren, und das auch nur in Winkeln, sollte man es wohl nicht allzu schwer nehmen, weil Gesinnung und Stimme des gesamten römischen Volkes einmütig und im gleichen Urteil bekannt geworden sind\. Denn das Volk hat ganz unzweifelhaft bezeugt, dass seine gewohnten Vergnügungen nur durch eine kleine, leichte Erschütterung für kurze Zeit unterbrochen wurden, als es laut herausrief, wenn es den Zirkus zurückbekomme, sei ihm nichts geschehen\. Das heißt: Die Schwerter der Goten hätten in Rom nichts angerichtet, solange man den Römern nur erlaubt, Zirkusspiele anzuschauen\. Es sei denn, dass – wie es bei den meisten besonders heute der Fall ist, die nach langer Ruhe schon eine kleine aufkommende Sorge für eine unerträgliche Last halten – sie diese überaus milden Ermahnungen, von denen wir alle hin und wieder gestreift werden, schwerer gewichten als die Strafen anderer, von denen sie gehört und gelesen haben\. Zumindest durch genau dieses Ende von Sodom und Gomorra ermahne ich sie, damit sie lernen und begreifen können, wie Gott Sünder bestraft hat, wie er strafen kann und wie er strafen wird\.

@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 1 – Kapitel 14: Vesozes greift die Skythen an, doch sie schlagen ihn in die Flucht und machen Asien tributpflichtig
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-1#kapitel-838284d6-c841-4c2d-cd39-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+480 Jahre vor Gründung Roms versuchte Vesozes, der König von Ägypten, den Süden und den Norden – zwei Gegenden, die fast durch den ganzen Himmel und das ganze Meer voneinander getrennt sind – entweder im Krieg aufeinanderprallen zu lassen oder unter einer Herrschaft zu vereinen\. Er erklärte als Erster den Skythen den Krieg, nachdem er zuvor Gesandte geschickt hatte, die den Feinden die Bedingungen der Unterwerfung diktieren sollten\. Darauf antworteten die Skythen den Gesandten, es sei dumm, wenn ein überaus reicher König gegen Mittellose Krieg anfange, den er selbst wegen des ungewissen Ausgangs im Krieg, bei dem es nichts zu gewinnen und offensichtliche Verluste zu befürchten gebe, umgekehrt weit mehr fürchten müsse\. Übrigens bräuchten sie nicht zu warten, bis man zu ihnen komme, sondern würden ihrer Beute von sich aus entgegenziehen\. Und ohne Zögern folgten den Worten Taten\. Zuerst zwangen sie den verängstigten Vesozes selbst zur Flucht zurück in sein Königreich, fielen dann über das im Stich gelassene Heer her und erbeuteten die gesamte Kriegsausrüstung\. Sie hätten auch ganz Ägypten verwüstet, wenn sie nicht durch die Sümpfe aufgehalten und zurückgedrängt worden wären\. Von dort kehrten sie sofort um, unterwarfen Asien unter endlosen Gemetzeln und machten es tributpflichtig\. Nachdem sie dort 15 Jahre lang ohne Frieden geblieben waren, wurden sie schließlich durch das Drängen ihrer Frauen zurückgerufen, die ihnen ankündigten, falls sie nicht zurückkehrten, würden sie sich bei den Nachbarn Nachwuchs suchen\.
