@@ -1,0 +1,16 @@
+# Tomus an die Armenier über den Glauben – Kapitel 9: Die Wunder des einen Sohnes bezeugen seine unveränderte Gottheit, seine Leiden sein wahres Menschsein
+
+Autor: Proklus von Konstantinopel
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/proklus-von-konstantinopel/proklus-tomus-an-die-armenier-ueber-den-glauben#kapitel-40f2b864-9b85-46e2-fb92-08df5a3b27c0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn aber für manche die Windeln zum Anstoß werden, das Liegen in der Krippe[^bible-d33fde73-dd36-52c8-8286-7305d683b638], das körperliche Wachstum im Lauf der Zeit, das Schlafen im Boot[^bible-0f8016e7-a259-5500-bb6f-85e7dfd368db], die Müdigkeit von der Wanderung[^bible-19323731-c11b-5943-8029-840eda53eff3], das Hungern zu seiner Zeit und alles andere, was dem widerfährt, der wahrhaft Mensch geworden ist, dann sollen sie wissen: Indem sie über diese Leiden spotten, leugnen sie seine menschliche Natur\. Indem sie die Natur leugnen, glauben sie nicht an den Heilsplan\. Und indem sie nicht an den Heilsplan glauben, verspielen sie ihre Rettung\. Wenn seit Erschaffung der Welt je ein Mensch auf einem anderen Weg der Natur als diesem ins Leben getreten ist, dann sollen diese Streitsüchtigen ihn vorweisen und erst danach ihr eigenes leeres Geschwätz weiterspinnen\. Wenn aber dies der Anfang unserer gemeinsamen Natur ist und Gott das Wort wahrhaft Mensch geworden ist, warum spotten sie dann über die Leiden, während sie doch die Natur zugeben? Sie sollen sich also für eines von beiden entscheiden: Entweder schämen sie sich der Leiden, leugnen dann aber auch die Natur und stellen sich mit den Ansichten der Manichäer in die Reihe der Gottlosen\. Oder wenn sie den Gewinn aus der Menschwerdung annehmen und die Natur bekennen, dann sollen sie sich auch nicht der Leiden schämen, die zu dieser Natur gehören\. Ich staune auch über den Wahnsinn derer, die leere Wege der Täuschung bahnen\. Ich nämlich weiß und habe es in rechter Frömmigkeit gelernt, dass es nur einen einzigen Sohn gibt, und bekenne eine einzige Hypostase des Fleisch gewordenen Wortes Gottes\. Da nun derselbe die Leiden ertragen und die Wunder vollbracht hat, warum verschweigen sie das Göttliche und verspotten das Geringere? Denn um glaubwürdig zu zeigen, dass er, obwohl er Gott und das Wort ist und blieb, was er war, dennoch Fleisch, Säugling und Mensch geworden ist, ohne dass irgendeine Veränderung das Geheimnis entstellt hätte, wirkt ein und derselbe sowohl Wunder als auch leidet er: Durch die Zeichen deutet er an, dass er ist, was er war, und durch die Leiden beglaubigt er, dass er wurde, was er geformt hatte\. Wir bekennen also ein und denselben Sohn, der von Ewigkeit her ist und in den letzten Zeiten Fleisch geworden ist, und führen nichts Fremdes in die göttliche Natur ein\. Denn auf jenem Thron gibt es nichts Überzähliges\.
+
+## Bibelverweise
+
+[^bible-0f8016e7-a259-5500-bb6f-85e7dfd368db]: Mt 8,24
+[^bible-19323731-c11b-5943-8029-840eda53eff3]: Joh 4,6
+[^bible-d33fde73-dd36-52c8-8286-7305d683b638]: Lk 2,7

@@ -704,7 +704,7 @@
     "authorName": "Apostel Barnabas",
     "title": "Barnabasbrief",
     "directory": "werke/Apostel Barnabas/Barnabasbrief",
-    "contentRevision": "sha256:3b9a1e120ce2d48e6eb1e032b823193ac95d5a818dcab7e267f015daf5b26da0"
+    "contentRevision": "sha256:10c04154e138a64ac367144749dd7b917faa07e08d567c5df028832e64a91206"
   },
   {
     "workId": "d0b84c3a-620a-455f-6745-08dd08ce8c1c",
@@ -2191,11 +2191,25 @@
     "contentRevision": "sha256:2079fbc94110019d03580c48d886636e6c4de2dbcac7b4812773938e50c2fa78"
   },
   {
+    "workId": "77307401-bdb5-4294-9e98-08df40e2b485",
+    "authorName": "Bede Venerabilis",
+    "title": "Kommentar zu Tobit",
+    "directory": "werke/Bede Venerabilis/Kommentar zu Tobit",
+    "contentRevision": "sha256:2a8f98c739022e15c9b1b573bf07cddd8517c6fe0a292297eeaa598e201d5590"
+  },
+  {
     "workId": "85e56b87-072d-4255-6f4b-08df4870b4c2",
     "authorName": "Bede Venerabilis",
     "title": "Kommentar zur Apostelgeschichte",
     "directory": "werke/Bede Venerabilis/Kommentar zur Apostelgeschichte",
     "contentRevision": "sha256:05a2c1d51f413f18a67d2b8919bc502b30fadabca99ff380c556c7cd1159ce0d"
+  },
+  {
+    "workId": "4cdd0faa-7532-4bc1-087c-08df584163df",
+    "authorName": "Bede Venerabilis",
+    "title": "Nachträge zur Apostelgeschichte",
+    "directory": "werke/Bede Venerabilis/Nachträge zur Apostelgeschichte",
+    "contentRevision": "sha256:d4f43c884f45e6c23a0858971d49a55193275215b4b4ae8a43a9f6d754218bd4"
   },
   {
     "workId": "6ff5a02b-dae5-4ca8-70d0-08df3a508666",
@@ -2538,7 +2552,7 @@
     "authorName": "Clemens von Rom",
     "title": "2. Clemens",
     "directory": "werke/Clemens von Rom/2. Clemens",
-    "contentRevision": "sha256:6cb1648dad9dce46a05b7eec22e5ba83508c119060e4b1b3daf99dd0118a88f3"
+    "contentRevision": "sha256:3511d20450b7f4084886d569e510e100df6c228e358509671c5a8f35f5d51880"
   },
   {
     "workId": "849e30b7-8506-477f-fdfc-08df549df7f4",
@@ -3164,6 +3178,13 @@
     "contentRevision": "sha256:95d1cde83842301adb1b158774a498695ccf4a1682c985d7cb749a15e385a452"
   },
   {
+    "workId": "99f06885-f64f-46e6-ccce-08dd2abb5377",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 69 – An Magnus über die Novatianertaufe",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 69 – An Magnus über die Novatianertaufe",
+    "contentRevision": "sha256:6c8fc61f98b633922f14c5eaba0c462f5f04c62b4b4d07be08cdc9d21caf5660"
+  },
+  {
     "workId": "79834eed-545c-4039-9d49-08df57c4ebf2",
     "authorName": "Cyprian von Karthago",
     "title": "Brief 7 – An Presbyter und Diakone über die Sorge für Arme und Fremde",
@@ -3204,6 +3225,13 @@
     "title": "Brief 74 – An Pompeius über den Brief Stephans",
     "directory": "werke/Cyprian von Karthago/Briefe/Brief 74 – An Pompeius über den Brief Stephans",
     "contentRevision": "sha256:5310839a0f8470decdd07d98735d8e196e78837a50910688ebc32cb98ff3dac5"
+  },
+  {
+    "workId": "062e9276-873d-4297-4fe1-08dd3d7c5813",
+    "authorName": "Cyprian von Karthago",
+    "title": "Brief 75 – Firmilian von Cäsarea an Cyprian",
+    "directory": "werke/Cyprian von Karthago/Briefe/Brief 75 – Firmilian von Cäsarea an Cyprian",
+    "contentRevision": "sha256:9c944c247e2a2dcb68d59faee9fe3463199371f96237879ea8e299a4d26f4752"
   },
   {
     "workId": "34c57526-6ff0-4111-e02c-08df52555739",
@@ -3526,6 +3554,13 @@
     "title": "Über die verschiedenen bösen Gedanken",
     "directory": "werke/Euagrios Ponticos/Über die verschiedenen bösen Gedanken",
     "contentRevision": "sha256:65f2df35a6e2dd661643dbb7659fb608b8632fd4923af6fe3c159b8707a8351c"
+  },
+  {
+    "workId": "c5395d76-b63c-4c27-a772-08df59d8cd45",
+    "authorName": "Eucherius von Lyon",
+    "title": "Brief an Valerian über die Verachtung der Welt",
+    "directory": "werke/Eucherius von Lyon/Brief an Valerian über die Verachtung der Welt",
+    "contentRevision": "sha256:6e8cedfccd3ec7e33aa7b652cbdf586bd322d94cb599a8eaa83f8ce33dabb1b6"
   },
   {
     "workId": "c6b5474c-30ef-4377-1cf2-08df4b99e294",
@@ -8120,6 +8155,20 @@
     "contentRevision": "sha256:16a9cf47c42ee18c1b743521cdd945eddcb64a86d9ffb31b10c794586e0059ae"
   },
   {
+    "workId": "c9efeb6a-276d-40b2-087d-08df584163df",
+    "authorName": "Junillus Africanus",
+    "title": "Grundregeln für das Verständnis der Heiligen Schrift, Buch 1",
+    "directory": "werke/Junillus Africanus/Grundregeln für das Verständnis der Heiligen Schrift/Grundregeln für das Verständnis der Heiligen Schrift, Buch 1",
+    "contentRevision": "sha256:fdf1a36d34a750f5ac52219d7ef345c897926dbb98e6c91b0f966fa6635d1bed"
+  },
+  {
+    "workId": "420bd3b0-bcd0-4883-087e-08df584163df",
+    "authorName": "Junillus Africanus",
+    "title": "Grundregeln für das Verständnis der Heiligen Schrift, Buch 2",
+    "directory": "werke/Junillus Africanus/Grundregeln für das Verständnis der Heiligen Schrift/Grundregeln für das Verständnis der Heiligen Schrift, Buch 2",
+    "contentRevision": "sha256:ad5ce565b38cef685c4c743ef5f5bac920cd137076fc21898589ecdf47d6f6c7"
+  },
+  {
     "workId": "214ce22e-7a14-4411-e4c7-08dd0635942f",
     "authorName": "Justin der Märtyrer",
     "title": "1. Apologie",
@@ -8181,6 +8230,13 @@
     "title": "Fragmente zum ersten Korintherbrief",
     "directory": "werke/Kyrill von Alexandria/Fragmente zum ersten Korintherbrief",
     "contentRevision": "sha256:5b55e9e10bc1d4a864d5782c97d26321acdd1a6061e8a9f7b37ea2298a5ccab1"
+  },
+  {
+    "workId": "9c4cc2f1-69f7-4a45-0882-08df584163df",
+    "authorName": "Kyrill von Alexandria",
+    "title": "Gegen die Anthropomorphiten",
+    "directory": "werke/Kyrill von Alexandria/Gegen die Anthropomorphiten",
+    "contentRevision": "sha256:7106580d2320c4589204f7fea3058558e852ea64b9efcf1fbf20f677d2166fb8"
   },
   {
     "workId": "65a75382-60b2-4fd1-d49c-08df3cb1a9f1",
@@ -10668,6 +10724,13 @@
     "contentRevision": "sha256:1cac4ab63e95fe01338b5120c272a43a0d2503e7481e993b9aac91206b369da2"
   },
   {
+    "workId": "b5ddd792-0e1c-4102-0883-08df584163df",
+    "authorName": "Orosius",
+    "title": "Geschichte gegen die Heiden, Buch 1",
+    "directory": "werke/Orosius/Sieben Bücher Geschichte gegen die Heiden/Geschichte gegen die Heiden, Buch 1",
+    "contentRevision": "sha256:657a904ca866b494e5dc1d50dfa42128136f3c6998ac63b4ec310bc194a1b78b"
+  },
+  {
     "workId": "08a9d405-81c7-4852-c356-08df4acadc83",
     "authorName": "Pachomius",
     "title": "Regel des Pachomius (lateinische Übersetzung des Hieronymus)",
@@ -11345,6 +11408,13 @@
     "title": "Über Lazarus",
     "directory": "werke/Potamius von Lissabon/Über Lazarus",
     "contentRevision": "sha256:d3cd2b40a3da3352c6022e42ac684907c06066c5bcdd230302976d60e7e5ba32"
+  },
+  {
+    "workId": "13a78792-62bf-4913-2853-08df5a3b257d",
+    "authorName": "Proklus von Konstantinopel",
+    "title": "Tomus an die Armenier über den Glauben",
+    "directory": "werke/Proklus von Konstantinopel/Tomus an die Armenier über den Glauben",
+    "contentRevision": "sha256:6fc2b7c7b7f2fdd731f8688b7986362ad807b1441a54255c606096d748d5b11a"
   },
   {
     "workId": "2af1631e-bf91-4e25-c9ab-08df3763c831",

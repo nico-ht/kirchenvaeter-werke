@@ -10,4 +10,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Brief an Valerian über die Verachtung der Welt](Brief%20an%20Valerian%20%C3%BCber%20die%20Verachtung%20der%20Welt/) · 27 Kapitel
 - [Formen des geistlichen Verständnisses](Formen%20des%20geistlichen%20Verst%C3%A4ndnisses/) · 12 Kapitel
