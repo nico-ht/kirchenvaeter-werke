@@ -7,10 +7,8 @@ Autor: Irenäus von Lyon
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/irenaeus/nachweis-der-apostolischen-verkuendigung#kapitel-7f71a8ca-c5d8-4d71-324f-08debf1e7015).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und wie er in Jerusalem einzog, das die Hauptstadt Judäas war und wo sich auch sein Königssitz und der Tempel Gottes befanden, verkündet der Prophet Jesaja: „Sagt der Tochter Zion[^bible-4c0cd490-d3f1-479c-8afb-e485c50bdefc]: ‚[^bible-4c0cd490-d3f1-479c-8afb-e485c50bdefc]Sieh, ein König kommt zu dir, sanftmütig und auf einem Esel sitzend, einem Fohlen, dem Jungen einer Eselin[^bible-4c0cd490-d3f1-479c-8afb-e485c50bdefc]\.‘“ Denn auf einem Eselsfohlen sitzend zog er in Jerusalem ein, während die vielen Menschen für ihn ihre Kleider ausbreiteten und auf den Boden legten[^bible-dd01cf0a-222d-43dc-94b6-db0a201dc201]\. Mit der „Tochter Zion[^bible-3f8e7396-3bcc-4551-9ca8-498c17296b09] “ meint er Jerusalem\.
+Über die Art seines Einzugs in Jerusalem – der Hauptstadt Judäas, in der auch sein Königspalast und der Tempel Gottes standen – sagt der Prophet Jesaja: „Sagt der Tochter Zion: Siehe, ein König kommt zu dir, sanftmütig und reitend auf einem Esel, auf einem Füllen, dem Jungen einer Eselin\.[^bible-4006b242-c00b-5c28-8d12-1be46ae1d63d]“ Denn genau so zog er auf einem Eselsfüllen reitend in Jerusalem ein, während die Menschen ihre Kleider ausbreiteten, damit er darüber hinwegritt\. Mit ‚Tochter Zion‘ aber meint er Jerusalem\.
 
 ## Bibelverweise
 
-[^bible-3f8e7396-3bcc-4551-9ca8-498c17296b09]: Mt 21,5
-[^bible-4c0cd490-d3f1-479c-8afb-e485c50bdefc]: Mt 21,5
-[^bible-dd01cf0a-222d-43dc-94b6-db0a201dc201]: Mt 21,7–Mt 21,10
+[^bible-4006b242-c00b-5c28-8d12-1be46ae1d63d]: Sach 9,9

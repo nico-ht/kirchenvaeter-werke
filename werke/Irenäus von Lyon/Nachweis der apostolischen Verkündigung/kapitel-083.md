@@ -7,11 +7,8 @@ Autor: Irenäus von Lyon
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/irenaeus/nachweis-der-apostolischen-verkuendigung#kapitel-8d1ce0aa-2073-4044-3260-08debf1e7015).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und dass er, von den Toten auferweckt, in den Himmel aufsteigen sollte, sagt David mit diesen Worten: „Der Wagen Gottes ist zehntausendfach, Tausende sind die Lenker; der Herr ist unter ihnen auf dem Sinai in seinem Heiligtum\.[^bible-f3d3d5e4-846c-490a-a509-7ac54395e846] Er stieg zur Höhe hinauf, er führte die Gefangenschaft gefangen; er empfing, er gab den Menschen Gaben\.[^bible-0118d39f-7a30-4fb5-90b7-71f00388f87b] “ Mit der Gefangenschaft meint er die Vernichtung der Herrschaft der abgefallenen Engel\. Er nennt auch den Ort, an dem er von der Erde in den Himmel aufsteigen sollte\. Denn, so sagt er, „der Herr stieg von Zion zur Höhe hinauf\.[^bible-5c532087-b58c-4a40-88a7-1875b841bbdd] “ Denn „nach seiner Auferstehung von den Toten versammelte er seine Jünger auf dem Berg gegenüber von Jerusalem, der Ölberg genannt wird, und legte ihnen dar, was das Himmelreich betrifft\. Und sie sahen, dass er hinaufstieg, und sie sahen, wie sich die Himmel öffneten und ihn aufnahmen\.[^bible-c3b28aea-5c7b-44a6-a4d4-12fb3f87b6e5] “
+Und dass er nach seiner Auferstehung von den Toten in den Himmel auffahren würde, sagt David so: „Die Wagen Gottes sind zehntausendfach, Tausende von Lenkern\. Der Herr ist unter ihnen am Sinai im Heiligtum\. Er stieg in die Höhe, führte die Gefangenschaft gefangen, nahm und gab Gaben den Menschen\.[^bible-5c532087-b58c-4a40-88a7-1875b841bbdd]“ Mit ‚Gefangenschaft‘ meint er die Vernichtung der Herrschaft der abtrünnigen Engel\. Er verkündete auch den Ort, von dem aus er von der Erde in den Himmel auffahren sollte, denn der Herr, sagt er, stieg von Zion in die Höhe\. Gegenüber von Jerusalem nämlich, auf dem Berg, der Ölberg heißt, versammelte er nach seiner Auferstehung von den Toten seine Jünger und belehrte sie über das Himmelreich\. Vor ihren Augen fuhr er empor, und sie sahen, wie die Himmel sich öffneten und ihn aufnahmen\.
 
 ## Bibelverweise
 
-[^bible-0118d39f-7a30-4fb5-90b7-71f00388f87b]: Ps 67,19
 [^bible-5c532087-b58c-4a40-88a7-1875b841bbdd]: Ps 67,18–Ps 67,19
-[^bible-c3b28aea-5c7b-44a6-a4d4-12fb3f87b6e5]: Apg 1,3–Apg 1,12
-[^bible-f3d3d5e4-846c-490a-a509-7ac54395e846]: Ps 67,18

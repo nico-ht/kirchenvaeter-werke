@@ -7,8 +7,4 @@ Autor: Irenäus von Lyon
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/irenaeus/nachweis-der-apostolischen-verkuendigung#kapitel-902d6bd9-3f89-4f7a-3219-08debf1e7015).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Dieser Gott nun wird durch sein Wort verherrlicht, das stets sein Sohn ist, und durch den Heiligen Geist, der die Weisheit des Vaters aller ist\. Die Kräfte dieser beiden, des Wortes und der Weisheit, die Cherubim und Seraphim genannt werden, verherrlichen Gott mit nie verstummenden Stimmen; und jedes Geschöpf in den Himmeln erweist Gott, dem Vater aller, Ehre[^bible-bf05416f-6c01-4d63-b004-83917720b85d]\. Durch sein Wort hat er die ganze Welt geschaffen, und in der Welt sind die Engel\. Der ganzen Welt hat er Gesetze gegeben: Jedes einzelne Geschöpf soll sich an sie halten und nach Gottes Bestimmung seine Grenzen nicht überschreiten, wobei jedes die ihm zugewiesene Aufgabe erfüllt\.
-
-## Bibelverweise
-
-[^bible-bf05416f-6c01-4d63-b004-83917720b85d]: Offb 5,13
+Dieser Gott nun wird verherrlicht von seinem Wort, das sein ewiger Sohn ist, und vom Heiligen Geist, der die Weisheit des Vaters aller Dinge ist\. Und ihre Kräfte – die Kräfte des Wortes und der Weisheit, die Cherubim und Seraphim heißen – verherrlichen Gott mit unaufhörlicher Stimme, und alles, was im Himmel besteht, bringt Gott, dem Vater aller Dinge, Ehre dar\. Er hat durch sein Wort die ganze Welt zusammengefügt, und in dieser Welt sind auch die Engel\. Der ganzen Welt hat er Gesetze gegeben, damit ein jeder an seinem Platz bleibt und die von Gott festgelegte Grenze nicht überschreitet, sondern jeder das ihm aufgetragene Werk erfüllt\.

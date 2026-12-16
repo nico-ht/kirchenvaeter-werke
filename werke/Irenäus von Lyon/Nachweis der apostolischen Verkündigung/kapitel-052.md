@@ -7,8 +7,4 @@ Autor: Irenäus von Lyon
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/irenaeus/nachweis-der-apostolischen-verkuendigung#kapitel-34e06d1b-3d41-46a8-3242-08debf1e7015).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Christus, der schon vor aller Welt Sohn Gottes ist, ist also beim Vater; er ist beim Vater und zugleich der Menschheit nahe und eng mit ihr verbunden\. Er ist König über alles, weil der Vater ihm alles unterworfen hat[^bible-be8cd634-0e8d-4ca8-8cf7-bdbd71a49521], und Retter derer, die an ihn glauben\. Das verkünden die Schriften\. Denn es ist nicht möglich, jede Schriftstelle der Reihe nach aufzuzählen\. Anhand dieser Stellen kannst du auch die anderen verstehen, die in gleicher Weise gesprochen worden sind, wenn du an Christus glaubst und bei Gott Einsicht und Verständnis suchst, um zu verstehen, was die Propheten gesagt haben\.
-
-## Bibelverweise
-
-[^bible-be8cd634-0e8d-4ca8-8cf7-bdbd71a49521]: 1Kor 15,27
+Solche Schriftstellen verkünden also, dass Christus, der vor der ganzen Welt Sohn Gottes war, beim Vater ist und, während er beim Vater ist, zugleich den Menschen nahe, zugewandt und eng verbunden ist\. Sie verkünden auch, dass er der König aller ist – weil der Vater ihm alles unterworfen hat – und der Retter derer, die an ihn glauben\. Denn es ist gar nicht möglich, alle Schriftstellen der Reihe nach aufzuzählen\. Aus diesen aber kannst du auch die übrigen verstehen, die in ähnlicher Weise gesprochen wurden, wenn du an Christus glaubst und von Gott Weisheit und Einsicht erbittest, um die Worte der Propheten zu begreifen\.
