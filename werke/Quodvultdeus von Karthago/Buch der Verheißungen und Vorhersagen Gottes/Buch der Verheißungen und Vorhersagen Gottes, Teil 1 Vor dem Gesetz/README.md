@@ -1,0 +1,48 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 1: Vor dem Gesetz
+
+Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-1) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Wie Eva aus Adams Seite die Entstehung der Kirche aus der Seite des gekreuzigten Christus vorbildet](kapitel-001.md)
+- [Kapitel 2: Adams Ungehorsam brachte allen den Tod, doch wer Christi Gebote hält, bleibt vom ewigen Tod verschont](kapitel-002.md)
+- [Kapitel 3: Die Schlange frisst die der Erde verhafteten Seelen, darum sollen wir das Herz zum Herrn erheben](kapitel-003.md)
+- [Kapitel 4: Die Opfer für die Unreinheit von Mutter und Kind galten, bis Christus Kleine und Große durch sein Leibopfer rettete](kapitel-004.md)
+- [Kapitel 5: Seit Adams Sünde müssen seine Nachkommen dem verfluchten Boden bis zum Tod ihr Brot abringen](kapitel-005.md)
+- [Kapitel 6: Kains Brudermord eröffnet die Reihe der Martyrien, und Abels Blut weist auf Christus voraus](kapitel-006.md)
+- [Kapitel 7: Noahs Arche trägt die Maße des Kreuzes und steht für die Kirche, die Gute und Böse bis zum Gericht trägt](kapitel-007.md)
+- [Kapitel 8: Gott zerstreut die Völker beim Turmbau aus Hochmut, Christi Gnade eint sie in einer Lehre](kapitel-008.md)
+- [Kapitel 9: Die Kreuzesinschrift bezeugt den Vorrang des Hebräischen, die Schrift Israels Rang als Gottes Erstgeborener](kapitel-009.md)
+- [Kapitel 10: Abrahams Vertrauen auf Gottes Verheißung lehrt uns, in der Fremde auf das ewige Erbe durch Christus zu hoffen](kapitel-010.md)
+- [Kapitel 11: Abrahams Glaube wird ihm als Gerechtigkeit angerechnet und ist das Fundament, dessen Gipfel Christus ist](kapitel-011.md)
+- [Kapitel 12: Abrahams Opfer versinnbildlicht die drei Zeitalter, der Auszug aus Ägypten die Freiheit in der Auferstehung](kapitel-012.md)
+- [Kapitel 13: Abraham ist in Christus durch den Glauben Vater vieler Völker, der Abstammung nach aber nur eines Volkes](kapitel-013.md)
+- [Kapitel 14: Die Beschneidung im Bund mit Abraham zügelt die Begierde und weist auf die Beschneidung des Herzens voraus](kapitel-014.md)
+- [Kapitel 15: Mit Isaaks Geburt wird der Völkersegen verheißen, den die Völker im Leiden des verspotteten Christus empfangen](kapitel-015.md)
+- [Kapitel 16: Lots Frau warnt die von Christus Befreiten, nicht zur Welt zurückzublicken, sondern das Gericht wachsam zu erwarten](kapitel-016.md)
+- [Kapitel 17: Abraham vertraut Gottes Verheißung und sieht in Isaaks Opfergang das Leiden Christi voraus](kapitel-017.md)
+- [Kapitel 18: Die Verheißung unzähliger Nachkommen erfüllt sich, indem die Völker durch den Glauben an Christus Abrahams Kinder werden](kapitel-018.md)
+- [Kapitel 19: Christi Abstammung von Abraham zeigt, warum der Gott des Himmels in Abrahams Hüfte war](kapitel-019.md)
+- [Kapitel 20: Esau verspielt aus Begierde das Erstgeburtsrecht, das die Christen nach Jakobs Vorbild aus Gnade empfangen](kapitel-020.md)
+- [Kapitel 21: Wie Jakobs Segen sich in Christus erfüllt und von Esau auf das christliche Volk übergeht](kapitel-021.md)
+- [Kapitel 22: Hiob besiegt den Teufel durch gottgestützte Geduld und steht so den Kämpfern Christi als Vorbild vor Augen](kapitel-022.md)
+- [Kapitel 23: Jakobs Salbstein bezeichnet Christus als Eckstein, die Himmelsleiter den schmalen Weg zum Leben](kapitel-023.md)
+- [Kapitel 24: Jakobs Hinken steht für die Abkehr von Christus, sein Name Israel für das Volk, das aus Gnade Gott schaut](kapitel-024.md)
+- [Kapitel 25: Josefs Träume zeigen, wie sich alles vor Christus niederwirft und die Kirche nach seiner Erhöhung im Glauben feststeht](kapitel-025.md)
+- [Kapitel 26: Josefs Verwerfung und Verkauf bilden Christi Leiden und seinen Übergang zu den Völkern vor](kapitel-026.md)
+- [Kapitel 27: Josefs Flucht lässt Christus erkennen, der im Martyrium das Gewand preisgibt, doch die Seele dem Götzendienst entreißt](kapitel-027.md)
+- [Kapitel 28: Josefs Gefängnis zeigt Christi Macht über die Unterwelt und seine Freiheit, zu strafen oder Gnade zu gewähren](kapitel-028.md)
+- [Kapitel 29: Wie Josef die Hungernden speist, so nährt der auferstandene Christus die Gläubigen mit seinem Leib](kapitel-029.md)
+- [Kapitel 30: Josefs Brüder bereuen ihre Schuld, wie Christi Verfolger auf den Ruf des Petrus zur Umkehr hören](kapitel-030.md)
+- [Kapitel 31: Josefs Gaben an seine Brüder zeigen, dass Christus seine Gnade nicht nach Werken austeilt, auch nicht bei Paulus](kapitel-031.md)
+- [Kapitel 32: Wie Israel in Ägypten trotz der Verfolgung wächst, so wächst die Kirche durch das Sterben ihrer Märtyrer](kapitel-032.md)
+- [Kapitel 33: Moses Rettung im Fluss steht für die durch das Kreuz geheiligte Taufe, sein Eingreifen für Christi Sieg über Dämonen](kapitel-033.md)
+- [Kapitel 34: Mose und Aaron bilden voraus, wie Christus vor Gott vermittelt und Paulus den Völkern das Heil verkündet](kapitel-034.md)
+- [Kapitel 35: Moses Zeichen zeigen, wie Christi Lehre fremde Lehren besiegt und seine Fürbitte von Sünden reinigt](kapitel-035.md)
+- [Kapitel 36: Die zehn Plagen Ägyptens entsprechen den zehn Geboten und zeigen, was ihre Übertretung in der Seele anrichtet](kapitel-036.md)
+- [Kapitel 37: Das Passahlamm steht für Christi Leiden, die Flucht zum Roten Meer für die Zuflucht vor dem Teufel in der Taufe](kapitel-037.md)
+- [Kapitel 38: Die Taufe versenkt Sünde und Teufel, das Kreuz nimmt dem Leiden seine Bitterkeit](kapitel-038.md)
+- [Kapitel 39: Die Wüstenspeise weist auf Christi Fleisch voraus, aus dem am Kreuz geschlagenen Felsen fließen Blut und Wasser](kapitel-039.md)
+- [Kapitel 40: Moses erhobene Hände verheißen den Sieg durch das Kreuz, ehe am Sinai die Zeit des Gesetzes beginnt](kapitel-040.md)
