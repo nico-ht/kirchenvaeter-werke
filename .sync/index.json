@@ -1487,8 +1487,8 @@
     "workId": "fbd60f17-9eed-44b9-ef79-08df374b6d26",
     "authorName": "Augustinus",
     "title": "Redewendungen im Heptateuch, Buch 2: Redewendungen in Exodus",
-    "directory": "werke/Augustinus/Redewendungen im Heptateuch, Buch 2 Redewendungen in Exodus",
-    "contentRevision": "sha256:1e5a47ae6d649951df49dc85b3e93d8f74bf94e0448fe7ca24e5f106aa757460"
+    "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 2 Redewendungen in Exodus",
+    "contentRevision": "sha256:8ed45f0ca5976942899077865ed6f739e512a9682fcc16ecc76aa51a5df3eab9"
   },
   {
     "workId": "2a7acb64-175d-48d7-c39f-08df346fe1ab",
@@ -3528,6 +3528,13 @@
     "contentRevision": "sha256:e22976ed54f624738dc6885922c63a97fda702b6a9ed9c8e8e4d32a6ff85627b"
   },
   {
+    "workId": "d10128a2-4417-4ea4-60d0-08deaec1b344",
+    "authorName": "Ephräm der Syrer",
+    "title": "Kommentar zum Diatessaron von Tatian",
+    "directory": "werke/Ephräm der Syrer/Kommentar zum Diatessaron von Tatian",
+    "contentRevision": "sha256:f655fa8aa71c71eddc662d178aee31af0d754f677123878d8f5adf64980c5c95"
+  },
+  {
     "workId": "edd8954e-c9ce-4401-8d53-08de0b5e2e48",
     "authorName": "Ephräm der Syrer",
     "title": "Über das zweite Kommen des Herrn und über die Buße",
@@ -5338,7 +5345,7 @@
     "authorName": "Irenäus von Lyon",
     "title": "Nachweis der apostolischen Verkündigung",
     "directory": "werke/Irenäus von Lyon/Nachweis der apostolischen Verkündigung",
-    "contentRevision": "sha256:c1b257bc611cb84db007413a572639d970cf9c613d1923278f3474cbb2aba9e1"
+    "contentRevision": "sha256:8a300dc2069fab77baea234df2840e5e70c5b587fedeef89a8929454e186af47"
   },
   {
     "workId": "ef3bd947-dafe-4f81-6949-08ded50c4988",
@@ -8932,6 +8939,13 @@
     "contentRevision": "sha256:148caca3b595e4d12185b4ad03c7418a408fb220c640c20a4f0a815a0f56d1c6"
   },
   {
+    "workId": "21f31c57-7d0f-4c0c-dcbf-08df5a9b3c05",
+    "authorName": "Nicetas von Remesiana",
+    "title": "Über den Nutzen des Psalmengesangs",
+    "directory": "werke/Nicetas von Remesiana/Über den Nutzen des Psalmengesangs",
+    "contentRevision": "sha256:a157b692ec06ad574ca08db9ea34897b7360edd53de5baa055aeb69e0a569841"
+  },
+  {
     "workId": "ee847a2b-56e3-422e-70cf-08df3a508666",
     "authorName": "Nicetas von Remesiana",
     "title": "Über die Glaubenslehre",
@@ -10731,6 +10745,41 @@
     "contentRevision": "sha256:657a904ca866b494e5dc1d50dfa42128136f3c6998ac63b4ec310bc194a1b78b"
   },
   {
+    "workId": "ba4b6e41-f20d-4d6c-0884-08df584163df",
+    "authorName": "Orosius",
+    "title": "Geschichte gegen die Heiden, Buch 2",
+    "directory": "werke/Orosius/Sieben Bücher Geschichte gegen die Heiden/Geschichte gegen die Heiden, Buch 2",
+    "contentRevision": "sha256:615bb5ff59a4b2f338e2109e2c5ceabeba6ea76c1b4a2825bc664f5fb5d6dbc7"
+  },
+  {
+    "workId": "c1f0931b-d058-475b-0885-08df584163df",
+    "authorName": "Orosius",
+    "title": "Geschichte gegen die Heiden, Buch 3",
+    "directory": "werke/Orosius/Sieben Bücher Geschichte gegen die Heiden/Geschichte gegen die Heiden, Buch 3",
+    "contentRevision": "sha256:3130ede9507911d22c76623c094d5559197b6be2b29a8de47d08b8e39ca21f68"
+  },
+  {
+    "workId": "477be59d-d88e-4029-0886-08df584163df",
+    "authorName": "Orosius",
+    "title": "Geschichte gegen die Heiden, Buch 4",
+    "directory": "werke/Orosius/Sieben Bücher Geschichte gegen die Heiden/Geschichte gegen die Heiden, Buch 4",
+    "contentRevision": "sha256:ab9ffa493b18ccb9a3b5ab97ccf3fef899365707b58e283d70fc343c5c003341"
+  },
+  {
+    "workId": "8bb787e5-0ba1-41b1-0887-08df584163df",
+    "authorName": "Orosius",
+    "title": "Geschichte gegen die Heiden, Buch 5",
+    "directory": "werke/Orosius/Sieben Bücher Geschichte gegen die Heiden/Geschichte gegen die Heiden, Buch 5",
+    "contentRevision": "sha256:7f1ca285028c1641819ad2af43d0abb4927893604e5eeadbff7dbb227e217763"
+  },
+  {
+    "workId": "53ee5077-ae07-4958-0889-08df584163df",
+    "authorName": "Orosius",
+    "title": "Geschichte gegen die Heiden, Buch 6",
+    "directory": "werke/Orosius/Sieben Bücher Geschichte gegen die Heiden/Geschichte gegen die Heiden, Buch 6",
+    "contentRevision": "sha256:7e70c99d41de7a298197ea219e9e946fc5646e92e2c4637d1d1756bdd2523cce"
+  },
+  {
     "workId": "08a9d405-81c7-4852-c356-08df4acadc83",
     "authorName": "Pachomius",
     "title": "Regel des Pachomius (lateinische Übersetzung des Hieronymus)",
@@ -11471,6 +11520,20 @@
     "title": "Apologie (Fragment)",
     "directory": "werke/Quadratus von Athen/Apologie (Fragment)",
     "contentRevision": "sha256:74764241504747d6d78b0fd22fbcdab6363eebaf9e970b923e395f54ed1c8bf0"
+  },
+  {
+    "workId": "fa7055a9-3f61-4d60-0888-08df584163df",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 1: Vor dem Gesetz",
+    "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 1 Vor dem Gesetz",
+    "contentRevision": "sha256:d50aef1692d348ce2471c68cafc0416d481ab2a501e02b41be7edf49e4cfa1a4"
+  },
+  {
+    "workId": "1227d120-9500-44c4-088a-08df584163df",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 2: Unter dem Gesetz",
+    "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 2 Unter dem Gesetz",
+    "contentRevision": "sha256:a3996569f4b934fdf6b27ca107e639da936109693bcef42eabb3729563906565"
   },
   {
     "workId": "67872fe8-cc2c-4ea2-2094-08dead0f2325",

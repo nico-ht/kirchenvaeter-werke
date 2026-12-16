@@ -1,0 +1,48 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 2: Unter dem Gesetz
+
+Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-2) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Christus hebt das Gesetz des Mose nicht auf, sondern erfüllt es im Neuen Bund](kapitel-001.md)
+- [Kapitel 2: Wie das Zelt des Mose die Kirche und das Opfer Christi als Hohepriester vorausbildet](kapitel-002.md)
+- [Kapitel 3: Aarons Salbung und Gewand weisen auf Christus als Hohepriester und Mittler vor Gott hin](kapitel-003.md)
+- [Kapitel 4: Nach dem Abfall zum goldenen Kalb steht Mose für Christi Fürsprache, doch die Schuld bleibt nicht ungestraft](kapitel-004.md)
+- [Kapitel 5: Die Tieropfer bilden Christus und die Kirche voraus, die Gott Buße, Lob und Wohltun darbringt](kapitel-005.md)
+- [Kapitel 6: Aussatz steht für Irrlehre, von der Christus die Umkehrenden reinigt, während Unbußfertige ausgeschlossen bleiben](kapitel-006.md)
+- [Kapitel 7: Christus lehrt, dass Almosen den ganzen Menschen reinigen, nicht das bloße Befolgen der Reinheitsgebote](kapitel-007.md)
+- [Kapitel 8: Wer Christus, das wahre Manna, verschmäht, begehrt von Gott, was der Seele schadet](kapitel-008.md)
+- [Kapitel 9: Israels Rückkehrwunsch warnt die Getauften: Wer aus Furcht vor Dämonen von Gott abfällt, verliert das verheißene Erbe](kapitel-009.md)
+- [Kapitel 10: Aarons blühender Stab kündigt Christus als Priester an und zeigt in seiner Frucht die Kirche in der Welt](kapitel-010.md)
+- [Kapitel 11: Josua führt ins verheißene Land, doch der Blick auf Christus am Kreuz heilt und führt zum ewigen Erbe](kapitel-011.md)
+- [Kapitel 12: Bileam muss Israel segnen und Christus ankündigen, verleitet Israel aber zum Götzendienst](kapitel-012.md)
+- [Kapitel 13: Wie Mose Israels Abfall nach seinem Tod ankündigt, warnt Christus durch Paulus vor Irrlehrern nach seinem Weggang](kapitel-013.md)
+- [Kapitel 14: Rahabs rote Schnur steht für Christi rettendes Blut, der Jordandurchzug für die Taufe](kapitel-014.md)
+- [Kapitel 15: Jerichos Hochmut fällt, und Christus macht aus bußfertigen Sündern seine reine Braut und eine Mutter im Geist](kapitel-015.md)
+- [Kapitel 16: Josua verteilt das Land, Christus besiegt die Laster, gibt sich selbst als Erbe und setzt Leiter für seine Kirche ein](kapitel-016.md)
+- [Kapitel 17: Gott erhört die Umkehrenden wie einst Israel, und am Holz des Kreuzes scheitern die Feinde der Kirche](kapitel-017.md)
+- [Kapitel 18: Gideons Vlies und Sieg zeigen, wie die Kirche aus den Völkern Gnade empfängt und die Märtyrer durch Gottes Kraft siegen](kapitel-018.md)
+- [Kapitel 19: Abimelechs Sturz kündigt an, wie die Kirche dem Herrschaftsanspruch der Häretiker ein Ende setzt](kapitel-019.md)
+- [Kapitel 20: Jeftas Opfer seiner einzigen Tochter bildet voraus, wie Christus sein eigenes Fleisch zu unserer Erlösung hingibt](kapitel-020.md)
+- [Kapitel 21: Simsons Taten zeigen, wie Christus den Völkern das Gesetz erschließt und die Untreue der Irrlehrer richtet](kapitel-021.md)
+- [Kapitel 22: Simsons letzter Sieg bildet vor, wie Christus am Kreuz die Feindschaft zwischen Juden und Heiden überwindet](kapitel-022.md)
+- [Kapitel 23: Ruths Ehe mit Boas führt vor Augen, wie das Evangelium nach Israels Ablehnung zu den Völkern gelangt](kapitel-023.md)
+- [Kapitel 24: Samuel steht für Christus, dessen Führung Israel verwirft und dafür unter Sauls Willkür gerät](kapitel-024.md)
+- [Kapitel 25: In David erscheint Christus als Hirte, der durch seinen Tod den Teufel besiegt und seine Verfolger schont](kapitel-025.md)
+- [Kapitel 26: Davids Sturz warnt vor dem Hochmut im Glück und zeigt, wie Gott Schuld aufdeckt und barmherzig zurechtweist](kapitel-026.md)
+- [Kapitel 27: Was Salomo in Weisheit und Frieden vorbildet, erfüllt Christus, indem er die Kirche eint und als Tempel baut](kapitel-027.md)
+- [Kapitel 28: Elias’ Dürre und der Regen zeigen: Gnade empfängt, wer Christi Fleisch isst und sein Blut trinkt](kapitel-028.md)
+- [Kapitel 29: Die Witwe von Sarepta erfährt: Wer in der Not barmherzig gibt, empfängt von Gott Überfluss](kapitel-029.md)
+- [Kapitel 30: Elisäus empfängt den Geist doppelt: Christus gibt seinen Jüngern denselben Geist zweimal und wirkt durch sie Größeres](kapitel-030.md)
+- [Kapitel 31: Elisäus’ Wunder zeigen, wie Christus lebendig macht, was das Gesetz nicht beleben kann, und Gnade umsonst schenkt](kapitel-031.md)
+- [Kapitel 32: Ezekias’ Prahlerei mahnt, Gott für gute Werke zu rühmen, damit seine Gaben nicht durch Hochmut verloren gehen](kapitel-032.md)
+- [Kapitel 33: Das babylonische Exil mahnt zur Umkehr, Daniels Visionen kündigen Christi rettende Herrschaft an](kapitel-033.md)
+- [Kapitel 34: Daniels Visionen zeigen, wie Gott die Hochmütigen richtet, während Christus die Gefallenen wieder aufrichtet](kapitel-034.md)
+- [Kapitel 35: Daniel sagt Christi Kommen voraus und zeigt, wie dessen Gnade die Welt von der Macht der Dämonen befreit](kapitel-035.md)
+- [Kapitel 36: Hesekiel kündigt die Auferstehung und Christi Jungfrauengeburt an, Esra zeigt den Verzicht um Christi willen](kapitel-036.md)
+- [Kapitel 37: Esras Tempelbau weist auf Christi Auferstehung voraus, die Heimkehr aus Babylon auf das himmlische Jerusalem](kapitel-037.md)
+- [Kapitel 38: Esther und Judith stehen für die Kirche, die am Kreuz siegt und in ihren Märtyrern das Leben für die Ihren hingibt](kapitel-038.md)
+- [Kapitel 39: Tobits Fisch weist auf Christus voraus, der durch sein Leiden die Umkehrenden von bösen Geistern befreit und heilt](kapitel-039.md)
+- [Kapitel 40: Die Makkabäer lehren Auferstehungshoffnung, mit Christus endet die Zeit der gesalbten Könige und Priester](kapitel-040.md)

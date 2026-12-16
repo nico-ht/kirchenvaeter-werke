@@ -1,0 +1,27 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 2: Unter dem Gesetz – Kapitel 28: Elias’ Dürre und der Regen zeigen: Gnade empfängt, wer Christi Fleisch isst und sein Blut trinkt
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-2#kapitel-f9a9fb46-c6e1-4964-cdf5-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Roboam, der Sohn Salomos, regierte und sowohl durch seine eigene als auch durch seines Vaters Sünde gebunden war, weil er fast ganz Israel zum Götzendienst verführte, wurde das Reich aus seinen Händen gerissen\.[^bible-479180ec-4772-5dfb-ace0-aefb36f4365a] Denn Jeroboam, ein Diener Salomos, erhielt nach göttlichem Urteil in elf Stämmen den größeren Teil des Reiches\. Durch diese Teilung hielten Samaria und Jerusalem die Reihenfolge ihrer Fürsten, der Könige von Judas und Israel, in ununterbrochener Folge aufrecht\. Doch das zeigt, wie schon oft gesagt wurde, das Vorbild der Häretiker und Schismatiker — bis jener, der die Einheit schafft und liebt, die anderen Schafe, die er außerhalb seines Schafstalls hat[^bible-28921ba2-6c56-5e9d-bebd-464365da45ae], durch das Licht seiner Gnade herbeiführt, damit, wie er zu verheißen geruhte, eine Herde und ein Hirte sei\.[^bible-28921ba2-6c56-5e9d-bebd-464365da45ae] Wir gehen jetzt nicht alle Könige der Reihe nach durch, sondern — um der Kürze willen und um den Leser nicht zu ermüden — nur jene, zu deren Zeiten etwas getan oder gesagt wurde, das die Ankunft unseres Erlösers ankündigte\. Als nun der äußerst böse König Achab[^bible-80b4fe19-0f45-5489-a565-4ee4d0eb935b] in Judäa herrschte, wird der Prophet Elias gesandt, um König und Volk zurechtzuweisen, weil sie Gott verlassen hatten und Baal gefolgt waren\. Und als Isebel, die Frau König Achabs[^bible-5e01b5d5-16b6-5aae-a59c-389a3aa2dbc3], nach jenem unbegreiflichen Urteil Gottes, durch das den Bösen Macht gegeben wird, die Propheten des Herrn getötet hatte, betete Elias um Dürre[^bible-2f31cbd5-77cb-5d77-b210-940badaf3ba5] und verbarg sich vor dem Angesicht des Königs\. Nachdem drei Jahre und sechs Monate vergangen waren und eine grausame Hungersnot ganz Judäa heimsuchte, erhält Elias den Befehl, sich selbst dem König zu zeigen\. Und als er dem Herrn klagte, dass alle Propheten getötet seien und nur er allein übrig geblieben sei, gab ihm die göttliche Antwort Bescheid: „Ich habe mir 7\.000 Männer übrig gelassen, die ihre Knie vor Baal nicht gebeugt haben\.[^bible-5609c176-0db4-5745-93b0-3b969944bdc0]“
+
+Dadurch wird auch der Hochmut der Heiligen niedergedrückt, damit sich niemand bei irgendeinem guten Werk für Gott unentbehrlich hält\. Denn Gott vollbringt jedes seiner Werke durch wen er will, da ihm alles dient\.[^bible-fafc8777-32bc-5fdf-ac70-177c1230cfc3] So zeigt sich, dass der Mensch Gott braucht, nicht Gott den Menschen\. Darum spricht jener heilige Prophet: „Ich habe zum Herrn gesagt: Du bist mein Gott, denn meine Güter brauchst du nicht\.[^bible-8428c409-0387-5268-9c6a-5e88d4edec24]“ Elias aber führte aus, was ihm von Gott befohlen war: Vor dem König und dem Volk erflehte er durch jenes geheimnisvolle Abendopfer Feuer vom Himmel[^bible-f1292e57-b247-5fe3-863e-39f23a62a7a6] und füllte die Erde mit dem Regen der Gnade, der den Hunger der gläubigen Seele vertreibt\. Dass aber eben diesem Elias, als er sich in der Wüste befand, auf Gottes Befehl Raben am Morgen Brot und am Abend Fleisch brachten[^bible-c21fc901-089a-5d40-9c44-db23d7be87a0], damit wurde das Vorbild des ganzen Leibes des Herrn dargereicht: Zuerst reichten die Judäer den Völkern das Brot in den Geboten und danach das Fleisch des Leidens des Herrn — wie Raben, dunkel an Farbe, mit krächzender Stimme, übel riechend und schaurig anzusehen\. Diesen Vögeln gleich bereiteten die Judäer den Völkern das am Holz gegarte Fleisch des Kreuzes und schrien wie Raben mit einer einzigen krächzenden Stimme zu Pilatus: „Kreuzige ihn, kreuzige ihn\![^bible-46beccd7-8b4d-5661-84c0-261529558369]“ Dieses Fleisch essen jene, die ihn sagen hören: „Wenn ihr nicht das Fleisch des Menschensohnes esst und sein Blut trinkt, habt ihr kein Leben in euch\.[^bible-b5a84a88-3e80-5178-aea7-e4218586b6f3]“ Doch auch hier wird — wie wir schon weiter oben erwähnt haben — für drei Zeiten und eine halbe Zeit, in den drei Jahren und sechs Monaten, nach Gottes tiefem Urteil der himmlische Regen denen versagt, die sein Fleisch nicht essen, nicht durch das Trinken seines Blutes erlöst sind und sich so als seinem Leib fremd erweisen\.
+
+## Bibelverweise
+
+[^bible-28921ba2-6c56-5e9d-bebd-464365da45ae]: Joh 10,16
+[^bible-2f31cbd5-77cb-5d77-b210-940badaf3ba5]: Jak 5,17
+[^bible-46beccd7-8b4d-5661-84c0-261529558369]: Joh 19,6
+[^bible-479180ec-4772-5dfb-ace0-aefb36f4365a]: 1Kön 12,19–1Kön 12,20
+[^bible-5609c176-0db4-5745-93b0-3b969944bdc0]: 1Kön 19,18
+[^bible-5e01b5d5-16b6-5aae-a59c-389a3aa2dbc3]: 1Kön 18,4
+[^bible-80b4fe19-0f45-5489-a565-4ee4d0eb935b]: 1Kön 16,30
+[^bible-8428c409-0387-5268-9c6a-5e88d4edec24]: Ps 15,2
+[^bible-b5a84a88-3e80-5178-aea7-e4218586b6f3]: Joh 6,53
+[^bible-c21fc901-089a-5d40-9c44-db23d7be87a0]: 1Kön 17,6
+[^bible-f1292e57-b247-5fe3-863e-39f23a62a7a6]: 1Kön 18,36–1Kön 18,38
+[^bible-fafc8777-32bc-5fdf-ac70-177c1230cfc3]: Ps 118,91

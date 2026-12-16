@@ -1,0 +1,24 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 2: Unter dem Gesetz – Kapitel 14: Rahabs rote Schnur steht für Christi rettendes Blut, der Jordandurchzug für die Taufe
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-2#kapitel-25a06904-d795-4c36-cde7-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Jesus, der Sohn Nuns, wurde auf Befehl Gottes durch die Hand des Mose geweiht und zum Führer des Volkes eingesetzt\.[^bible-940fa62a-d12a-546a-b287-cacd08fdcad8] Denn wie oft gesagt werden muss, geziemte es sich nicht, dass ein anderer das Volk Gottes in das verheißene Land hineinführte als derjenige, der sowohl die Geheimnisse des Namens und der Sache als auch das Heil in sich trug\. Dieser sendet zwei Kundschafter nach Jericho, das als erste unter den Städten des verheißenen Landes galt\. Die Kundschafter jenes Landes nahm die Hure Rahab auf, die sie versteckte und vor ihren Verfolgern rettete\.[^bible-c70974ed-5234-5887-93cd-ed226d5e9362] Und die, die der Herr Jesus gesandt hat, nahm die hurerische Seele auf, die das Heil vom Namen Jesu erwartete und von der Hurerei des Götzendienstes durch die scharlachrote Schnur, das Zeichen seines heiligen Blutes, befreit wurde\. Diese Seelen, die aus solcher Hurerei kommen, bezeichnet auch jene Tamar, die Schwiegertochter Judas, in ihren Zwillingen, als ihr jüngerer Sohn zuerst seine Hand aus dem Mutterleib streckte, das scharlachrote Zeichen empfing und doch als Zweiter geboren wurde[^bible-13a0fb30-6ea3-5fe1-8cc0-d57ec5532b0d]\. Er zeigt an sich selbst das Volk der Heiden, das umherirrend zuerst seine Hand in die Götzenkulte gesteckt hatte und erst später durch das Zeichen seines Blutes, in der Taufe wiedergeboren, zu Christus kam\. Unter Flachs versteckte jene Rahab die Kundschafter\. Dass auch die Kundschafter unseres Herrn Jesus unter Flachs verborgen waren, bezeugt der Prophet Jesaja, wenn er sagt: „Das geknickte Rohr wird er nicht zerbrechen, und den glimmenden Docht aus Flachs wird er nicht auslöschen\.[^bible-5cf2af52-57cd-57b6-b684-5af8e7d85c18]“ Er bezeichnet damit das Volk der Judäer selbst, das wie ein bei den Opfern rauchender Flachsdocht alle Weissagung bis auf Christus zugedeckt verbarg, und ebenso die Vorläufer unseres Christus Jesus, von dem es bis heute unausgelöscht bewahrt wird, damit das, was noch verborgen in ihm ruht, in künftiger Zeit offenbart werde\.
+
+Denn jene Frau verriet den Kundschaftern, dass ihre Mitbürger aus Furcht vor dem Führer Jesus von Schrecken erfasst waren, damit sich auch jenes Wort erfülle, das über unseren Herrn Jesus gesagt wurde: „Vor deinem Angesicht werden die Völker erbeben, wenn du Wunder tust\.[^bible-7bae2258-11b4-5315-aa0b-c0ec6257244f]“ Als die Kundschafter zu Jesus zurückgekehrt waren und alles berichtet hatten, was sie getan hatten, befiehlt er auf göttliches Geheiß, das Lager der zwölf Stämme Israels abzubrechen und dass alle gemeinsam den Jordan durchqueren, während die Lade vorauszog, die schon im Vorbild, wie gesagt, die Geheimnisse unseres Führers Jesus trug\. Während sie mitten im Fluss stehen blieb, floss das untere Wasser geteilt ab und das obere blieb unbeweglich stehen, sodass das Flussbett selbst den Durchziehenden trockenen Boden bot\.[^bible-92df4116-19e0-52e7-9631-b27a8501fbaa] Sogleich befahl Jesus auf Weisung des Herrn, dass zwölf Steine von den einzelnen Stämmen aus der Mitte des Flusses genommen würden[^bible-caa1cb12-79fa-5ee6-a998-0bce5ae370f6], durch die in dieser heiligen Zahl die zwölf Apostel unseres Jesus bezeichnet werden sollten\. Auch hier ist ein Bild der Taufe ausgeprägt, damit die, die in der Wüste geboren waren und das Geheimnis des Roten Meeres nicht gekannt hatten, beim Durchzug durch den Jordan abgewaschen wurden und die Beschneidung mit steinernen Messern empfingen[^bible-34320449-42db-5743-8ec5-799f8be181f7]\. Denn jeder, der unter unserem Jesus in der Taufe geweiht wird, wird aus dem Felsen am Herzen beschnitten, weil seine ganze Kraft im Felsen gefestigt ist\. Dass dieser Fels aber Christus ist[^bible-817775a1-5f8e-5a1c-97dc-73231e707f74], wurde schon weiter oben gezeigt\.
+
+## Bibelverweise
+
+[^bible-13a0fb30-6ea3-5fe1-8cc0-d57ec5532b0d]: Gen 38,27–Gen 38,30
+[^bible-34320449-42db-5743-8ec5-799f8be181f7]: Jos 5,2–Jos 5,5
+[^bible-5cf2af52-57cd-57b6-b684-5af8e7d85c18]: Jes 42,3
+[^bible-7bae2258-11b4-5315-aa0b-c0ec6257244f]: Jes 64,1–Jes 64,2
+[^bible-817775a1-5f8e-5a1c-97dc-73231e707f74]: 1Kor 10,4
+[^bible-92df4116-19e0-52e7-9631-b27a8501fbaa]: Jos 3,14–Jos 3,17
+[^bible-940fa62a-d12a-546a-b287-cacd08fdcad8]: Dtn 31,7
+[^bible-c70974ed-5234-5887-93cd-ed226d5e9362]: Jos 2,1–Jos 2,6
+[^bible-caa1cb12-79fa-5ee6-a998-0bce5ae370f6]: Jos 4,1–Jos 4,5

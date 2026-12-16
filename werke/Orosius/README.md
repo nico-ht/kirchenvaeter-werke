@@ -6,4 +6,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Sieben Bücher Geschichte gegen die Heiden](Sieben%20B%C3%BCcher%20Geschichte%20gegen%20die%20Heiden/) · 1 Werk
+- [Sieben Bücher Geschichte gegen die Heiden](Sieben%20B%C3%BCcher%20Geschichte%20gegen%20die%20Heiden/) · 6 Werke

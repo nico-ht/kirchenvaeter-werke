@@ -1,0 +1,25 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 2: Unter dem Gesetz – Kapitel 34: Daniels Visionen zeigen, wie Gott die Hochmütigen richtet, während Christus die Gefallenen wieder aufrichtet
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-2#kapitel-8fa23a86-f7ed-48b7-cdfb-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die fünfte Vision enthält einen Traum desselben Königs, den Daniel so deutete: Seine Haare würden wachsen wie die einer Frau und seine Nägel wie die eines Adlers, und er werde Heu fressen wie ein Rind, bis sieben von Gott bestimmte Zeiten erfüllt seien\.[^bible-538bd12f-a649-57ce-a665-2fab65a44349] Dabei gab er dem König den Rat, seine Sünden durch Almosen loszukaufen\.[^bible-84943438-86ba-51a1-b028-227605e88fa9] So werden Vermessene geschlagen, so werden Hochmütige von dem gezüchtigt, der mit Tränen im rechten Maß tränkt[^bible-5e675751-b81a-5065-961d-b8ea55a73f13], weil seine Gerichte mild sind\.[^bible-39c479c6-d358-56c8-b13a-8d8fc6392e51] So setzte er den Apostel Petrus, der ihn verleugnet hatte, als er ihn anblickte und weinen sah[^bible-9b8d5457-21e0-5cc2-a2d5-3a3939ff08f3], wieder in jene Stellung ein, die der Vermessene verloren hatte\. So reichte er auch seinen eigenen Mördern, die sein heiliges Blut vergossen und für die er betete, genau dieses Blut zu trinken, damit sie königliche Würde empfingen\. So richtet unser König jeden Tag die Gefallenen wieder auf und bewahrt ihnen die Gabe der verliehenen Gnade des Himmelreichs für die Zukunft\. In der sechsten Vision bestätigt er anhand von vier Tieren, die ihm erschienen, jene bereits genannten Reiche der vier Weltgegenden\. Dabei bezeugt derselbe Prophet, dass das vierte Tier größer und schrecklicher war: Es hatte zehn Hörner, und aus ihrer Mitte wuchs ein anderes kleines Horn empor, vor dessen Angesicht drei von jenen Hörnern ausgerissen wurden, bis der Hochbetagte sich zum Gericht setzte\.[^bible-eaf59c47-4f57-52e2-b7f4-b36eba3b7358] Doch das wird genauso ausgelegt wie jene vier aufeinanderfolgenden Reiche\. Nach dem vierten werden zur selben Zeit zehn Könige aufstehen, und nach ihnen jener, der den Namen seines Verderbens, nämlich den des Antichristen, tragen wird — über ihn werden an passender Stelle, wie bereits versprochen, die göttlichen Zeugnisse angeführt werden\. In der siebten Vision beschreibt er die ihm offenbarten Kämpfe der Perser und Griechen anhand eines Widders und eines Ziegenbocks — zugleich unter der Gestalt des Antichristen, der, während er sich in seinem Herzen überhebt, durch List viele verderben wird,[^bible-3b284164-6fce-57e8-a5d1-85611c07851a]
+
+bis der kommt, der kommen soll — Jesus, der Herr — und er wird nicht säumen\.[^bible-73b89e4a-6b1f-5dd8-839c-0556128d276a] In der achten Vision zeigt derselbe Mann der Sehnsucht, Daniel, die vorausschauende Gerechtigkeit Gottes, die hochmütige Könige richtet, auf folgende Weise: Als König Baltasar seinen Fürsten ein Gastmahl gab, ließ er die Gefäße des Tempels Gottes herbeibringen, die sein Vater Nebukadnezar geraubt hatte, trank aus ihnen zusammen mit seinen Nebenfrauen und Fürsten und pries seine goldenen und silbernen Götter\.[^bible-c87d94dd-62cd-50bf-9fd6-37677453b9a6] Erschreckt durch die Erscheinung, und weil keiner seiner ganzen Geheimkundigen die Schrift lesen konnte, ließ er Daniel rufen\. Der wies den König unerschrocken zurecht, dass dies wegen der Gefäße des Hauses Gottes geschehen sei, las ihm auch die Schrift vor — „Mene, Tekel, Peres“ — und deutete sie ihm: „Mene: Gott hat dein Reich gezählt und vollendet\. Tekel: Du bist gewogen und als zu leicht befunden worden\.[^bible-50b8b658-e53d-509b-b6e1-6caec705c60d]“ Nachdem der König dem Propheten trotz dessen Ablehnung die versprochenen Geschenke überreicht hatte, erfüllte sich sein Lebenslauf, und wie vorhergesagt hinterließ er sein Reich den Medern und Persern\. Mögen es sehen, ja sehen mögen es die hochmütigen Könige, die es allzu kühn gewagt haben, die Gefäße des Hauses Gottes zu plündern — die Gott wegen der Sünden seiner Diener zu Recht preisgegeben hatte —, und die sie ohne jede Ehrfurcht betasten und so offensichtlich Gott selbst schmähen, auf dessen Namen sie geweiht sind\! Ihr Ende ist gewiss der Tod, der kein Ende hat\.
+
+## Bibelverweise
+
+[^bible-39c479c6-d358-56c8-b13a-8d8fc6392e51]: Ps 118,39
+[^bible-3b284164-6fce-57e8-a5d1-85611c07851a]: Dan 8,25
+[^bible-50b8b658-e53d-509b-b6e1-6caec705c60d]: Dan 5,25–Dan 5,27
+[^bible-538bd12f-a649-57ce-a665-2fab65a44349]: Dan 4,30
+[^bible-5e675751-b81a-5065-961d-b8ea55a73f13]: Ps 79,6
+[^bible-73b89e4a-6b1f-5dd8-839c-0556128d276a]: Hab 2,3
+[^bible-84943438-86ba-51a1-b028-227605e88fa9]: Dan 4,24
+[^bible-9b8d5457-21e0-5cc2-a2d5-3a3939ff08f3]: Lk 22,61
+[^bible-c87d94dd-62cd-50bf-9fd6-37677453b9a6]: Dan 5,2–Dan 5,4
+[^bible-eaf59c47-4f57-52e2-b7f4-b36eba3b7358]: Dan 7,7–Dan 7,9

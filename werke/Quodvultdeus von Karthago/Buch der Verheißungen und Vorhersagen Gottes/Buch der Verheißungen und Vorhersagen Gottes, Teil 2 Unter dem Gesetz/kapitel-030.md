@@ -1,0 +1,26 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 2: Unter dem Gesetz – Kapitel 30: Elisäus empfängt den Geist doppelt: Christus gibt seinen Jüngern denselben Geist zweimal und wirkt durch sie Größeres
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-2#kapitel-b37c683e-a341-4501-cdf7-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Elias ließ seinen Jünger Elisäus zurück\. Denn als er durch Offenbarung des Herrn erkannte, dass die Zeit seiner Aufnahme gekommen war, sagte er zu seinem Jünger: „Erbitte dir eine Bitte, bevor ich von dir genommen werde\!“ Jener antwortete: „Ich möchte, dass der Geist, der in dir ist, doppelt in mir sei\.“ Da sprach Elias zu ihm: „Du hast um etwas Schweres gebeten\. Dennoch: Wenn du mich siehst, während ich weggehe, wird es dir geschehen\.[^bible-7ef6fe19-38da-5415-ab44-e17cdb9215a9]“ Durch diese Verheißung ermutigt, hing Elisäus, um das Erbetene in jeder Hinsicht zu erlangen, so fest an seinem Lehrer, dass keinerlei Umstand ihn von ihm trennen konnte\. Und als der Prophet den Eifer seines Jüngers auf die Probe stellen wollte, befahl er ihm, zurückzubleiben, da er selbst notwendigerweise einen abseitigen Weg gehen müsse\. Das dauerte so lange, bis sie an jenen Ort kamen, wo Elias auf einem feurigen Wagen aufgenommen und gleichsam bis in den Himmel emporgetragen wurde\.[^bible-9d2471cf-5c82-5100-b84a-ad94608e12c4] Von diesen Rufen getroffen, ließ Elias ihm als geistliches Weggeleit und Unterpfand seinen Mantel zurück\. Auch in dieser geheimnisvollen Handlung liegt ein Gleichnis unseres Herrn und Lehrers Jesus Christus\. Denn als er zu seinen Jüngern sagte: „Wer an mich glaubt, wird auch selbst die Werke tun, die ich tue[^bible-a7663527-9615-5330-91e0-276a3f03f313]“, fügte er, um zu zeigen, dass Christus doppelte Gaben schenkt, hinzu: „und er wird noch größere als diese tun\.[^bible-a7663527-9615-5330-91e0-276a3f03f313]“ Doch das gilt denen, die fest an ihm hängen und nach keiner Seite von ihm weichen — sie lehrte er: „Wenn jemand mir dient, soll er mir nachfolgen, und wo ich bin, dort wird auch mein Diener sein\.[^bible-668e4987-9535-558d-8098-8a5b96ba227d]“ Diesen goss er auch auf folgende Weise den doppelten Geist ein: das erste Mal nach der Auferstehung, als er ihnen ins Angesicht hauchte und sprach: „Empfangt den Heiligen Geist\! Wem ihr die Sünden vergebt, dem sind sie vergeben, und wem ihr sie behaltet, dem sind sie im Himmel behalten\.[^bible-0bcad23f-45d9-54f5-bf8c-e0cfe41d355f]“
+
+Zum zweiten Mal aber, als er von einer Wolke aufgenommen und von Engeln getragen wurde, während die Jünger selbst ihm mit den Augen folgten, sprach er: „Bleibt ihr in der Stadt, bis ihr mit Kraft aus der Höhe bekleidet werdet\.[^bible-a6e7d24c-84bf-590c-a83d-df8b99529632]“ Und am Pfingsttag sandte er selbst die Gabe, den Heiligen Geist, in feurigen Zungen\.[^bible-97286ba0-9fa7-57c5-ab3a-486dd5de4b51] Dabei dürfen wir hier nicht an zwei Geister denken, da es nur einen Heiligen Geist gibt, sondern derselbe eine Geist teilt die Gnadengaben aus — so vielfältig verliehen von eben jener unteilbaren Dreieinigkeit, dass in ihr nicht zwei, sondern nur ein Geist ist\. Denn wie der Apostel Paulus sagt: „Ein Gott, ein Glaube, eine Taufe, ein Geist\.[^bible-53a24b0a-ed09-5d03-b3bc-0570d3dff8ec]“ Darum sagte auch Elisäus selbst nicht zu seinem Lehrer: „Der Geist, der in dir ist, möge zwei sein“, sondern: „er möge doppelt in mir sein\.“ Dieses Doppelte hat der Herr erklärt, als er sagte: „Bis ihr mit Kraft aus der Höhe bekleidet werdet[^bible-a6e7d24c-84bf-590c-a83d-df8b99529632]“, damit er durch sie Größeres vollbringe, als er durch sich selbst getan hatte\. Durch die Berührung seines Gewandsaums heilte er eine Frau vom Blutfluss[^bible-4e3477c2-0c15-5d71-9a68-769274fa481f], der Schatten der Jünger aber heilte alle Krankheiten\.[^bible-fb75afa6-a377-57da-92ef-75271be23c10] Als er selbst auferstand, glaubten ihm sogar die eigenen Jünger beim Anfassen und Sehen kaum — als er aber in den Himmel aufgefahren war und sie predigten, glaubte die ganze Welt an den, den sie nicht gesehen hatte\. Und schließlich ist es größer, einen Gottlosen zu rechtfertigen, als einen Toten aufzuerwecken\. Das alles aber hat genau derselbe durch seine Jünger vollbracht, der ihnen diese Vollmacht verlieh, indem er sprach: „Ohne mich könnt ihr nichts tun\.[^bible-0a533041-6a23-5910-a75e-df699b568eff]“
+
+## Bibelverweise
+
+[^bible-0a533041-6a23-5910-a75e-df699b568eff]: Joh 15,5
+[^bible-0bcad23f-45d9-54f5-bf8c-e0cfe41d355f]: Joh 20,22–Joh 20,23
+[^bible-4e3477c2-0c15-5d71-9a68-769274fa481f]: Mt 9,20
+[^bible-53a24b0a-ed09-5d03-b3bc-0570d3dff8ec]: Eph 4,4–Eph 4,6
+[^bible-668e4987-9535-558d-8098-8a5b96ba227d]: Joh 12,26
+[^bible-7ef6fe19-38da-5415-ab44-e17cdb9215a9]: 2Kön 2,9–2Kön 2,10
+[^bible-97286ba0-9fa7-57c5-ab3a-486dd5de4b51]: Apg 2,3–Apg 2,4
+[^bible-9d2471cf-5c82-5100-b84a-ad94608e12c4]: 2Kön 2,11–2Kön 2,13
+[^bible-a6e7d24c-84bf-590c-a83d-df8b99529632]: Lk 24,49
+[^bible-a7663527-9615-5330-91e0-276a3f03f313]: Joh 14,12
+[^bible-fb75afa6-a377-57da-92ef-75271be23c10]: Apg 5,15
