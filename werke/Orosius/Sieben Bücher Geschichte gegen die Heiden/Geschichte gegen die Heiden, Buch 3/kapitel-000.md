@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 3 – Einleitung: Wie das Elend der Kriege trotz der Fülle der Ereignisse knapp und verständlich geschildert werden kann
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-3#kapitel-05514cdc-2210-4055-cd54-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Schon im vorigen Buch habe ich es ausdrücklich festgehalten und muss es nun auf deine Weisung hin über die früheren Kämpfe der Weltgeschichte erneut betonen: Es ist weder möglich, alles noch es in jeder Einzelheit so darzulegen, wie es sich zugetragen hat\. Denn gewaltige und zahllose Ereignisse sind bereits von sehr vielen Autoren äußerst ausführlich beschrieben worden\. Diese Geschichtsschreiber hatten zwar nicht dieselben Gründe wie wir, wohl aber denselben Stoff vor Augen, nur dass jene Kriege schildern, wir dagegen das Elend der Kriege aufrollen\. Außerdem erwächst mir gerade aus dieser Fülle, über die ich klage, eine Not, und eine noch verzwicktere Sorge schnürt mich ein\. Lasse ich nämlich aus Streben nach Kürze einiges weg, wird man meinen, entweder hätte mir jetzt das Wissen gefehlt oder es habe damals gar nicht stattgefunden\. Versuche ich hingegen, alles anzudeuten, ohne es wirklich auszuführen, und presse es in eine gedrängte Kurzfassung zusammen, mache ich es dunkel und unverständlich, sodass es für die meisten wie ungesagt wirkt\. Das wiegt umso schwerer, als wir im Gegenteil die ganze Wucht der Ereignisse und nicht bloß ein blasses Schattenbild vermitteln wollen\. Kürze und Dunkelheit aber – oder besser gesagt: eine Kürze, die immer ins Dunkle führt – spiegeln zwar den Anschein von Erkenntnis vor, nehmen aber die Kraft des Verstehens\. Da ich weiß, dass beides zu meiden ist, werde ich beides so verbinden, dass eines das andere irgendwie ausgleicht, damit weder zu viel ausgelassen noch zu viel zusammengepresst erscheint\.

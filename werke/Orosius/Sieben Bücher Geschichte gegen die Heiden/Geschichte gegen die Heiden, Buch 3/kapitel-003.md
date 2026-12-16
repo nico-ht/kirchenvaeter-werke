@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 3 – Kapitel 3: Zwei Städte Achaias versanken, doch auf christliche Gebete hin bewahrte Gott Konstantinopel vor dem Untergang
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-3#kapitel-72ff78a2-2a97-4de9-cd57-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im Jahr 376 nach Gründung Roms wurde ganz Achaia von einem äußerst schweren Erdbeben erschüttert, und zwei Städte, Ebora und Helike, wurden von plötzlich aufklaffenden Erdspalten verschlungen\. Dem könnte ich aus unseren eigenen Tagen etwas Ähnliches bei Konstantinopel, das heute ebenso an der Spitze der Völker steht, entgegenhalten – etwas, das vorausgesagt wurde und geschah, aber nicht bis zum Äußersten vollzogen wurde\. Nach einer furchtbaren Ankündigung und im bangen Bewusstsein der eigenen Schuld bebte damals die Erde bis in die Tiefe aufgewühlt unter der Stadt, und über ihr hing eine vom Himmel herabströmende Feuerflamme, bis Gott sich durch die Gebete des Kaisers Arkadius und des christlichen Volkes erbitten ließ und das unmittelbar drohende Verderben abwandte\. Damit bewies er, dass er allein sowohl der Bewahrer der Demütigen als auch der Bestrafer der Bösen ist\. Doch möchte ich dies aus Zurückhaltung lieber nur kurz erwähnen als breit ausführen, damit der Wissende sich erinnert und der Unwissende selbst nachforscht\. Inzwischen eroberten die Römer, die siebzig Jahre lang durch unaufhörliche Kriege von der Stadt der Volsker sowie von den Faliskern, Äquern und Sutrinern bedrängt, aufgerieben und erschöpft worden waren, in eben jenen Tagen endlich unter der Führung des Camillus diese Städte und machten dem immer wieder aufflammenden Kampf ein Ende\. Zur selben Zeit besiegten sie unter dem Oberbefehl des Titus Quinctius am Fluss Allia auch die Pränestiner, die kämpfend und mordend bis an das Tor Roms vorgedrungen waren\.

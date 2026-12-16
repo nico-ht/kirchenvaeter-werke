@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 3 – Kapitel 7: Mit Roms erstem Bündnis mit Karthago schien eine lange Reihe von Katastrophen zu beginnen
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-3#kapitel-77d4c612-a395-43c4-cd5b-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu den Übeln meine ich auch jenes erste Bündnis zählen zu müssen, das damals mit den Karthagern geschlossen wurde – vor allem, weil daraus so schweres Unheil hervorging, dass es geradezu damit begonnen zu haben scheint\. Im Jahr 402 nach Gründung Roms wurden nämlich Gesandte aus Karthago nach Rom geschickt und schlossen ein Bündnis\. Dass auf diesen ersten Schritt der Karthager nach Italien ein Hagel von Katastrophen und die endlose Finsternis fortlaufenden Elends folgten, bezeugen die Glaubwürdigkeit der Geschichtswerke, der üble Ruf der Orte und die Verfluchung der Tage, an denen sich all das abspielte\. Damals schien sich auch die Nacht bis weit in den Tag hinein zu erstrecken, und ein Steinhagel fiel aus den Wolken und peitschte die Erde mit echten Steinen\. In genau jenen Tagen wurde auch Alexander der Große geboren – wahrhaftig jener Abgrund des Elends und der grausamste Wirbelsturm des ganzen Ostens\. Damals führte auch Ochos, der auch Artaxerxes hieß, nach einem gewaltigen und langwierigen Krieg in Ägypten sehr viele Judäer in die Verbannung und befahl ihnen, in Hyrkanien am Kaspischen Meer zu wohnen\. Es heißt, dass sie dort bis zum heutigen Tag in stark gewachsener Zahl ihres Volkes leben und irgendwann einmal von dort hervorbrechen werden\. Im Sturm desselben Krieges zog er weiter, zerstörte Sidon, die reichste Stadt der Provinz Phönizien, und unterwarf Ägypten, das ihn zuvor noch besiegt hatte, nun mit dem Schwert zerschlagen der Herrschaft der Perser\.

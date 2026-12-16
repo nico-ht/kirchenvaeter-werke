@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 3 – Kapitel 6: Rom wehrte wiederholte Gallierangriffe ab und focht dazwischen eine verlustreiche Schlacht gegen die Etrusker
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-3#kapitel-05e0cb03-5981-48b4-cd5a-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im Jahr 388 nach Gründung Roms ließ sich erneut eine furchtbare Flut von Galliern am Fluss Anio am vierten Meilenstein vor Rom nieder\. Mit dem Gewicht ihrer Masse und ihrem stürmischen Kampfgeist hätten sie die verängstigte Stadt zweifellos leicht eingenommen, wenn sie nicht in Untätigkeit und Trägheit erstarrt wären\. Dort eröffnete Manlius Torquatus im Zweikampf eine überaus grimmige Schlacht, die der Diktator Titus Quinctius in einem äußerst blutigen Zusammenstoß zu Ende führte\. Sehr viele Gallier wurden aus dieser Schlacht in die Flucht geschlagen, sammelten erneut ihre Truppen, stürzten sich wieder in den Krieg und wurden vom Diktator Gaius Sulpicius besiegt\. Kurz darauf folgte unter dem Befehl des Gaius Marcius noch ein Kampf gegen die Etrusker\. Wie viele Menschen dort gefallen sind, lässt sich daran ermessen, dass 8\.000 Etrusker in Gefangenschaft gerieten\. Ein drittes Mal in jenen Tagen strömten die Gallier von den Albaner Bergen plündernd über die Küstengebiete und die darunterliegenden Ebenen aus\. Gegen sie führten die Römer nach einer neuen Aushebung, bei der zehn Legionen aufgestellt wurden, 60\.000 Mann ins Feld, nachdem die Latiner ihnen ihre Hilfstruppen verweigert hatten\. Diesen Kampf entschied Marcus Valerius mit Hilfe eines Raben, weshalb er später Corvinus genannt wurde\. Denn nachdem er den gallischen Herausforderer erschlagen hatte, flohen die Feinde voller Schrecken in alle Richtungen und wurden grausam niedergemetzelt\.
