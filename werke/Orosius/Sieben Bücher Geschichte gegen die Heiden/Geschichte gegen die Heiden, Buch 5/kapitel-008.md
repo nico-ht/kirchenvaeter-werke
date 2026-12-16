@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 5 – Kapitel 8: Nach dem Fall Karthagos und Numantias weicht Roms Wetteifer in der Vorsorge dem Streit aus Ehrgeiz
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-5#kapitel-a425f1b9-e0f5-415f-cd8b-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zur selben Zeit, als dies vor Numantia geschah, erschütterten in Rom die Unruhen der Gracchen die Stadt\. Scipio aber, der nach der Zerstörung Numantias die übrigen Völker Spaniens durch Frieden ordnete, fragte einen gewissen Thyresus, einen keltischen Fürsten, durch welche Kraft die Stadt Numantia zuvor unbesiegt geblieben und später doch gestürzt worden sei\. Thyresus antwortete: „Eintracht machte sie unbesiegbar, Zwietracht brachte ihr den Untergang\.“ Die Römer nahmen das wie ein für sie und über sie gesprochenes Mahnwort auf, denn man berichtete ihnen bereits von den Unruhen der ganzen zerstrittenen Stadt\. Nach der Zerstörung Karthagos und Numantias starb bei den Römern der nützliche Wetteifer in der Vorsorge, und es entstand der schändliche Streit aus Ehrgeiz\. Der Volkstribun Gracchus, wütend auf den Adel, weil er unter den Urhebern des Vertrags von Numantia gebrandmarkt worden war, ließ beschließen, dass das bisher von Privatleuten besessene Land an das Volk verteilt werde\. Dem Volkstribunen Octavius, der sich ihm widersetzte, entzog er das Amt und setzte Minucius als Nachfolger ein\. Aus diesen Gründen ergriff Zorn den Senat und Hochmut das Volk\. Und gerade damals hatte Attalus, der Sohn des Eumenes, sterbend in seinem Testament das römische Volk als Erben für die Herrschaft über Asien eingesetzt\. Gracchus, der die Gunst des Volkes mit Geld erkaufen wollte, brachte ein Gesetz ein, wonach das Vermögen des Attalus unter das Volk verteilt werden sollte\. Während Nasica widersprach, schwor auch Pompeius, er werde Gracchus anklagen, sobald dieser sein Amt niedergelegt habe\.

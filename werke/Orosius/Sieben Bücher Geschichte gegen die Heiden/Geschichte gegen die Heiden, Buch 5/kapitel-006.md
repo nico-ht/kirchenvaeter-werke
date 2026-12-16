@@ -1,0 +1,12 @@
+# Geschichte gegen die Heiden, Buch 5 – Kapitel 6: Siziliens Gier nährt den Sklavenaufstand, während Messana durch Großzügigkeit den Frieden wahrt
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-5#kapitel-b82d0997-2c85-4318-cd89-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Unter den Konsuln Servius Fulvius Flaccus und Quintus Calpurnius Piso brachte in Rom eine Sklavin einen Jungen mit vier Füßen, vier Händen, vier Augen, ebenso vielen Ohren und doppeltem männlichen Geschlechtsteil zur Welt\. Auf Sizilien spie und ergoss der Berg Ätna gewaltige Feuerströme, die wie reißende Bäche die Hänge hinabstürzten und mit verschlingenden Flammen alles Naheliegende verbrannten, das Entferntere aber mit glühender Asche und schwerem Dampf weithin versengten\. Diese auf Sizilien seit jeher heimische Art von Schrecknis pflegt kein Unheil anzukündigen, sondern es unmittelbar anzurichten\. Im Gebiet von Bononia wuchs Getreide auf den Bäumen\. So brach auf Sizilien der Sklavenkrieg aus, der durch die Masse der Sklaven, die Ausrüstung der Truppen und das Ausmaß der Kräfte so schwer und grausam war, dass er nicht nur die römischen Prätoren, die er vollständig aufrieb, sondern sogar Konsuln in Schrecken versetzte\. 70\.000 Sklaven sollen sich damals unter Waffen verschworen haben – ausgenommen die Stadt Messana, die ihre Sklaven durch großzügige Behandlung im Frieden hielt\. Im Übrigen war Sizilien auch darin noch elender, dass es eine Insel ist und über seinen eigenen Zustand nie wirklich selbst bestimmen konnte: Bald war es Tyrannen unterworfen, bald Sklaven, indem entweder jene mit ruchloser Herrschsucht die Knechtschaft erzwangen oder diese in verkehrter Anmaßung die Freiheit umkehrten – zumal es, ringsum vom Meer eingeschlossen, ein inneres Übel nicht leicht nach außen abstoßen kann\.
+
+Wie eine Viper nährte es nämlich zu seinem eigenen Verderben eine Brut, die durch seine eigene Gier heranwuchs und nur durch seinen eigenen Tod leben würde\. Der Ausbruch eines Sklavenaufstands ist aber umso blutrünstiger, je seltener er im Vergleich zu anderen vorkommt: Eine freie Menge erhebt sich in der Absicht, das Vaterland groß zu machen, eine Sklavenmenge aber, um es zugrunde zu richten\.
