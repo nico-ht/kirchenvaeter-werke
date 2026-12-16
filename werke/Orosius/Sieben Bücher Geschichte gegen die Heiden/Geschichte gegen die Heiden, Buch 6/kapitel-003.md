@@ -1,0 +1,12 @@
+# Geschichte gegen die Heiden, Buch 6 – Kapitel 3: Lucullus rettet die belagerte Stadt Sinope und schlägt mit kleiner Schar Mithridates und Tigranes
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-6#kapitel-68133fae-5693-4b47-cdb2-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im selben Jahr wurde in Rom Catilina wegen Entweihung angeklagt, weil ihm vorgeworfen wurde, er habe sich mit der Vestalin Fabia vergangen, doch durch die Gunst des Catulus entkam er\. Lucullus hatte Sinope belagert, um es zu erobern\. Der Piratenführer Seleukos und der Eunuch Kleochares, die dort die Besatzung befehligten, plünderten die Stadt, steckten sie in Brand und gaben sie auf\. Vom inneren Unglück der bedauernswerten Feinde bewegt, rückte Lucullus rasch heran und löschte das gelegte Feuer\. So erlebte die unglückliche Stadt eine Umkehrung von Feinden und Verbündeten: Von denen, die sie verteidigen sollten, wurde sie zugrunde gerichtet, und von denen, die sie vernichten sollten, wurde sie gerettet\. Marcus Lucullus hingegen, der Nachfolger Curios in Makedonien, griff das gesamte Volk der Besser an und zwang es zur Unterwerfung\. Zur selben Zeit fand Metellus, der Prätor von Sizilien, die Insel von jener abscheulichen Statthalterschaft des Gaius Verres schwer mitgenommen vor, vor allem weil der Piratenführer Pyrganion sie mit schändlichen Raubzügen und Morden verheerte\. Er hatte die römische Flotte vertrieben und den Hafen von Syrakus besetzt\. Bald darauf schlug Metellus ihn zu Wasser und zu Land vernichtend und zwang ihn, Sizilien zu räumen\. Außerdem überschritt Lucullus den Euphrat und den Tigris, traf bei der Stadt Tigranokerta auf Mithridates und Tigranes und tötete mit einer winzigen Schar eigener Soldaten eine riesige Menge Feinde: 30\.000 Mann sollen in dieser Schlacht gefallen sein\.
+
+Tigranes floh in Begleitung von kaum 150 Reitern und warf Diadem und Tiara weg, um nicht erkannt zu werden\. Darauf kamen Gesandte fast des gesamten Ostens als Bittsteller zu Lucullus\. Als der Winter hereinbrach, kehrte er durch Armenien nach Mesopotamien zurück, erstürmte die in jener Gegend damals berühmte Stadt Nisibis und nahm sie ein\.
