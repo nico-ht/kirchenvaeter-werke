@@ -9,4 +9,4 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Lehre der zwölf Apostel\. Lehre des Herrn durch die zwölf Apostel an die Völker\.[^fn-05c1ca39-5dc9-4e3a-d953-08deca192674]
 
-[^fn-05c1ca39-5dc9-4e3a-d953-08deca192674]: „Lehre“ gibt den griechischen Titel Didachē wieder. Die Langform stellt die Schrift als Unterweisung des Herrn an die Völker dar, vermittelt durch die apostolische Lehre; „Völker“ meint hier die Heidenvölker und erinnert an den Missionsauftrag in Matthäus 28,19-20.
+[^fn-05c1ca39-5dc9-4e3a-d953-08deca192674]: „Lehre“ gibt den griechischen Titel Didachē (wörtlich „Lehre“ oder „Unterweisung“) wieder. Die Langform stellt die Schrift als Unterweisung des Herrn an die Völker dar, vermittelt durch die apostolische Lehre. „Völker“ meint hier die Heidenvölker und erinnert an den Missionsauftrag in Matthäus 28,19-20.
