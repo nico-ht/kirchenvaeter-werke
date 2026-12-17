@@ -11,8 +11,8 @@ Darum, meine Brüder, lasst uns den Willen des Vaters tun, der uns berufen hat, 
 
 Denn wenn wir uns ernsthaft bemühen, Gutes zu tun, wird uns der Friede nachjagen\.
 
-Denn genau aus diesem Grund kann ein Mensch ihn nicht finden — jene nämlich, die menschliche Ängste hineintragen und lieber den Genuss hier als die kommende Verheißung gewählt haben\.
+Denn genau aus diesem Grund kann ein Mensch ihn nicht finden: jene nämlich, die menschliche Ängste hineintragen und lieber den Genuss hier als die kommende Verheißung gewählt haben\.
 
 Sie wissen nämlich nicht, welche Qual der hiesige Genuss mit sich bringt und welche Freude die kommende Verheißung bereithält\.
 
-Und wenn sie das nur für sich allein täten, wäre es noch erträglich\. Jetzt aber bleiben sie dabei, unschuldige Seelen falsch zu lehren, und wissen nicht, dass sie ein doppeltes Gericht trifft — sie selbst und die, die auf sie hören\.
+Und wenn sie das nur für sich allein täten, wäre es noch erträglich\. Jetzt aber bleiben sie dabei, unschuldige Seelen falsch zu lehren, und wissen nicht, dass sie ein doppeltes Gericht trifft: sie selbst und die, die auf sie hören\.

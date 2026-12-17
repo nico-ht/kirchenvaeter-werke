@@ -17,7 +17,9 @@ Wir müssen wissen: Wer im vergänglichen Wettkampf antritt und beim Betrügen e
 
 Was meint ihr? Was wird dem widerfahren, der den Wettkampf der Unvergänglichkeit verfälscht?
 
-Denn von denen, die das Siegel nicht bewahrt haben, heißt es: „Ihr Wurm wird nicht sterben und ihr Feuer nicht erlöschen, und sie werden allem Fleisch ein Schauspiel sein\.[^bible-2fc23af0-4824-41f5-bb8e-87be90ea25be]“
+Denn von denen, die das Siegel nicht bewahrt haben[^fn-ab162942-e063-4ed4-9c9f-08df5bb6e5e5], heißt es: „Ihr Wurm wird nicht sterben und ihr Feuer nicht erlöschen, und sie werden allem Fleisch ein Schauspiel sein\.[^bible-2fc23af0-4824-41f5-bb8e-87be90ea25be]“
+
+[^fn-ab162942-e063-4ed4-9c9f-08df5bb6e5e5]: Mit „Siegel“ (griechisch σφραγίς, sphragis, wörtlich „Siegel“ oder „Eigentumsstempel“) bezeichnen die frühen Christen die Taufe. Sie ist nicht bloß ein einmaliges Abwaschen vergangener Sünden, sondern ein Eigentumszeichen Christi, das im ganzen Leben unversehrt bewahrt werden muss. Wer dieses Siegel bricht, verfällt dem Gerichtswort aus Jesaja 66,24 („ihr Wurm wird nicht sterben und ihr Feuer nicht erlöschen“). Siehe auch die Lexikonartikel [Taufe](https://www.erste-christen.de/lexikon/taufe) und [Hölle](https://www.erste-christen.de/lexikon/hoelle).
 
 ## Bibelverweise
 

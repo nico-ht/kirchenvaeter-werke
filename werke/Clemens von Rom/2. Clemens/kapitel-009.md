@@ -15,7 +15,7 @@ Deshalb müssen wir das Fleisch wie einen Tempel Gottes behüten[^bible-29acee0a
 
 Denn genauso, wie ihr im Fleisch berufen wurdet, werdet ihr auch im Fleisch kommen\.
 
-Wenn Christus, der Herr, der uns gerettet hat, zuerst Geist war, dann Fleisch wurde und uns so berufen hat, dann werden auch wir genau in diesem Fleisch den Lohn empfangen\.
+Wenn Christus, der Herr, der uns gerettet hat, zuerst Geist war, dann Fleisch wurde[^fn-505f547c-e3e6-4e59-9ca1-08df5bb6e5e5] und uns so berufen hat, dann werden auch wir genau in diesem Fleisch den Lohn empfangen\.
 
 Lieben wir also einander, damit wir alle in das Reich Gottes gelangen\.
 
@@ -28,6 +28,8 @@ Denn er kennt alles im Voraus und weiß, was in unserem Herzen ist\.
 Bringen wir ihm also Lob dar, nicht nur mit dem Mund, sondern auch aus dem Herzen, damit er uns als Söhne annimmt\.
 
 Denn auch der Herr hat gesagt: „Meine Brüder sind die, die den Willen meines Vaters tun\.[^bible-cdc83a2f-d21f-559d-a566-82751f8b6922]“
+
+[^fn-505f547c-e3e6-4e59-9ca1-08df5bb6e5e5]: Mit „Geist“ meint der Prediger hier nicht den Heiligen Geist als eigene Person, sondern die göttliche Natur Christi vor seiner Menschwerdung (eine im 1. und 2. Jahrhundert übliche biblische Redeweise, vgl. 1. Timotheus 3,16 und Hebräer 9,14). Die Aussage richtet sich gegen gnostische Leibfeindlichkeit: Weil Christus selbst echtes Fleisch annahm, wird auch unser Körper auferweckt und gerichtet. Siehe auch die Lexikonartikel [Auferstehung](https://www.erste-christen.de/lexikon/auferstehung) und [Dreieinigkeit](https://www.erste-christen.de/lexikon/dreieinigkeit).
 
 ## Bibelverweise
 

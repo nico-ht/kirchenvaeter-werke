@@ -9,7 +9,7 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Dienen wir also Gott mit reinem Herzen, dann werden wir gerecht sein\. Dienen wir ihm aber nicht, weil wir der Verheißung Gottes nicht glauben, werden wir elend sein\.
 
-Denn auch das prophetische Wort sagt: „Elend sind die Unentschlossenen, die in ihrem Herzen zweifeln und sagen: ‚Das haben wir schon längst gehört, sogar zur Zeit unserer Väter, aber wir warten Tag für Tag und haben nichts davon gesehen\.‘
+Denn auch das prophetische Wort sagt[^fn-f528e9c2-87d9-45fb-9ca2-08df5bb6e5e5]: „Elend sind die Unentschlossenen, die in ihrem Herzen zweifeln und sagen: ‚Das haben wir schon längst gehört, sogar zur Zeit unserer Väter, aber wir warten Tag für Tag und haben nichts davon gesehen\.‘
 
 Ihr Dummen, vergleicht euch mit einem Baum\! Nehmt einen Weinstock: Zuerst wirft er die Blätter ab, dann kommt ein Trieb, danach die unreife Beere und schließlich die reife Traube\.
 
@@ -20,6 +20,8 @@ Darum, meine Brüder, lasst uns nicht unentschlossen sein, sondern voller Hoffnu
 Denn treu ist der, der verheißen hat[^bible-1e5147ec-b8b6-5f28-9279-b04a346f2e2b], jedem die Gegenleistung für seine Werke zu erstatten\.
 
 Wenn wir also vor Gott Gerechtigkeit tun, werden wir in sein Reich eingehen und die Verheißungen empfangen, die kein Ohr gehört und kein Auge gesehen hat und die in keines Menschen Herz gekommen sind[^bible-812fadd1-9e9a-470b-ac29-1d36936fa33d]\.
+
+[^fn-f528e9c2-87d9-45fb-9ca2-08df5bb6e5e5]: Dieses Gleichnis über die Zweifler und den reifenden Weinstock stammt aus einer uns heute nicht mehr erhaltenen frühjüdischen oder frühchristlichen Schrift. Bemerkenswert: Fast genau derselbe Wortlaut wird auch im 1. Clemensbrief (Kapitel 23,3-4) zitiert, was die enge Verwandtschaft und frühe Entstehungszeit beider Texte unterstreicht.
 
 ## Bibelverweise
 

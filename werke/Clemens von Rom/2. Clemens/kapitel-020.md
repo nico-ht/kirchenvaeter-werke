@@ -15,7 +15,7 @@ Keiner der Gerechten hat die Frucht sofort erhalten, sondern er wartet auf sie\.
 
 Denn wenn Gott den Lohn der Gerechten sofort auszahlen würde, würden wir auf der Stelle Handel treiben und keine Gottesfurcht leben\. Wir würden dann nur gerecht erscheinen, weil wir nicht nach Frömmigkeit streben, sondern nach Gewinn\. Und genau deshalb hat das göttliche Gericht einen Geist, der nicht gerecht ist, geschädigt und mit Fesseln beschwert\.
 
-Dem alleinigen, unsichtbaren Gott[^bible-77f664e4-8b8d-5e81-827f-3a263a6d7269], dem Vater der Wahrheit, der uns den Retter und Urheber der Unvergänglichkeit gesandt hat, durch den er uns auch die Wahrheit und das himmlische Leben offenbart hat — ihm sei die Herrlichkeit von Ewigkeit zu Ewigkeit\! Amen\. Zweiter Brief des Clemens an die Korinther\.
+Dem alleinigen, unsichtbaren Gott[^bible-77f664e4-8b8d-5e81-827f-3a263a6d7269], dem Vater der Wahrheit, der uns den Retter und Urheber der Unvergänglichkeit gesandt hat, durch den er uns auch die Wahrheit und das himmlische Leben offenbart hat: Ihm sei die Herrlichkeit von Ewigkeit zu Ewigkeit\! Amen\. Zweiter Brief des Clemens an die Korinther\.
 
 ## Bibelverweise
 

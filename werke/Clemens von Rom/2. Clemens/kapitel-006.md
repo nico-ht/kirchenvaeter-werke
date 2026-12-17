@@ -23,7 +23,9 @@ Denn wenn wir den Willen Christi tun, werden wir Ruhe finden\. Wenn nicht, wird 
 
 Und so sagt auch die Schrift bei Hesekiel: „Selbst wenn Noah, Hiob und Daniel aufstünden, würden sie ihre Kinder in der Gefangenschaft nicht retten\.[^bible-53f4ea24-84af-5980-b21f-040403734b1a]“
 
-Wenn schon so gerechte Männer durch ihre eigene Gerechtigkeit ihre Kinder nicht retten können: Mit welcher Zuversicht wollen dann wir in den Königspalast Gottes eintreten, wenn wir die Taufe nicht rein und unbefleckt bewahren? Oder wer wird unser Fürsprecher sein, wenn wir nicht mit heiligen und gerechten Werken angetroffen werden?
+Wenn schon so gerechte Männer durch ihre eigene Gerechtigkeit ihre Kinder nicht retten können: Mit welcher Zuversicht wollen dann wir in den Königspalast Gottes eintreten, wenn wir die Taufe nicht rein und unbefleckt bewahren?[^fn-18b26d05-c092-4772-9c9e-08df5bb6e5e5] Oder wer wird unser Fürsprecher sein, wenn wir nicht mit heiligen und gerechten Werken angetroffen werden?
+
+[^fn-18b26d05-c092-4772-9c9e-08df5bb6e5e5]: Mit Hesekiel 14,14 (Noah, Hiob, Daniel) räumt der Prediger jede falsche Sicherheit ab: Selbst die größten Gerechten könnten durch ihre eigene Frömmigkeit nicht einmal ihre Kinder retten, und eine einmal empfangene Taufe ist kein Freibrief. Wer sie nicht durch Gehorsam rein bewahrt, verliert die Rettung. Siehe auch die Lexikonartikel [Taufe](https://www.erste-christen.de/lexikon/taufe) und [Unverlierbares Heil](https://www.erste-christen.de/lexikon/unverlierbares-heil).
 
 ## Bibelverweise
 
