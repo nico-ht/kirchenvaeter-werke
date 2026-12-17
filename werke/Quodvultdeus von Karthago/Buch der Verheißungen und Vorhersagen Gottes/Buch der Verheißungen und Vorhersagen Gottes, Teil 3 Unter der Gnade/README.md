@@ -1,0 +1,48 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 3: Unter der Gnade
+
+Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-3) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Johannes bereitet dem Herrn den Weg, und durch Christus erfüllt sich die Weissagung vom Heil](kapitel-001.md)
+- [Kapitel 2: Der neugeborene König der Judäer ist der verheißene König, der vom Himmel kommt und ewig über alle Völker herrscht](kapitel-002.md)
+- [Kapitel 3: Die Propheten kündigen an, was die Apostel bezeugen: Gottes Wort wurde Fleisch und wohnte unter den Menschen](kapitel-003.md)
+- [Kapitel 4: Maria gebiert als Jungfrau den verheißenen Gottessohn: Wo die Jungfrau Eva den Tod brachte, bringt Maria den Retter](kapitel-004.md)
+- [Kapitel 5: Die Krippe ist das geweissagte Zeichen des Herrn, der um unseretwillen arm wurde](kapitel-005.md)
+- [Kapitel 6: Der verheißene Stern führt die Weisen zu Christus, den ihre Gaben als König, Priester und Retter ehren](kapitel-006.md)
+- [Kapitel 7: Der von Jesaja verheißene Friede währt ohne Ende: Christus schenkt ihn und macht aus beiden eins](kapitel-007.md)
+- [Kapitel 8: Christus flieht nach Ägypten, damit die Gnade dort noch reicher werde, wo das Vergehen übermächtig war](kapitel-008.md)
+- [Kapitel 9: In den getöteten Kindern von Bethlehem erfüllt sich Rachels Klage, und Christus nimmt sie unter die Versiegelten auf](kapitel-009.md)
+- [Kapitel 10: Jesus erklärt Jesajas Weissagung vom Geistgesalbten für erfüllt, und die Apostel bezeugen den Geist der Propheten](kapitel-010.md)
+- [Kapitel 11: Bei Jesu Taufe im Jordan zeigt die Taube seine verheißene Salbung an, und die Himmelsstimme bezeugt ihn als Gottes Sohn](kapitel-011.md)
+- [Kapitel 12: Mit den verheißenen Menschenfischern und Jägern sammelt Christus die Völker beim Gott Abrahams](kapitel-012.md)
+- [Kapitel 13: Jesu Heilungen zeigen, dass Gott gekommen ist, um zu retten, wie Jesaja angekündigt hat](kapitel-013.md)
+- [Kapitel 14: Jesus geht auf dem Meer und rettet aus Seenot: So erfüllt sich das verheißene Wort von Gottes Weg durch die Fluten](kapitel-014.md)
+- [Kapitel 15: Indem Jesus die Fünftausend in der Wüste speist, erfüllt er die Verheißung, dass Gott die Hungrigen sättigt](kapitel-015.md)
+- [Kapitel 16: Das Füllen, auf dem Jesus gemäß Sacharjas Weissagung reitet, steht für Kornelius, den Gottes Gnade zum Glauben ruft](kapitel-016.md)
+- [Kapitel 17: Jesu Eifer für Gottes Haus erfüllt Davids Wort und mahnt vor Geldgier und Verrat](kapitel-017.md)
+- [Kapitel 18: Judas isst mit Jesus und liefert ihn für dreißig Silberstücke aus, wie David und Sacharja vorausgesagt haben](kapitel-018.md)
+- [Kapitel 19: Christus erduldet Schläge und Schmähungen, wie vorausgesagt, und gibt ein Beispiel, indem er sie nicht erwidert](kapitel-019.md)
+- [Kapitel 20: Der Widder im Dornengestrüpp weist auf Christus voraus, der mit der Dornenkrone sein Kreuz trägt](kapitel-020.md)
+- [Kapitel 21: Auf Golgotha erfüllt sich das Prophetenwort: Christus trägt unsere Sünden ans Kreuz und lebt in Gottes Kraft](kapitel-021.md)
+- [Kapitel 22: Der sündlose Christus stirbt unter Verbrechern: Wer als Christ leidet, soll sich dafür nicht schämen](kapitel-022.md)
+- [Kapitel 23: Die Soldaten losen, wie David weissagte, um Jesu Untergewand: Ungeteilt steht es für die ganze Kirche](kapitel-023.md)
+- [Kapitel 24: Jesus nimmt im Sterben Galle und Essig, wie David vorausgesagt hat, und der Teufel wird besiegt](kapitel-024.md)
+- [Kapitel 25: Jesus wird durchbohrt, ohne dass man ihm die Beine bricht: Sein Blut kauft uns als Blut des makellosen Lammes los](kapitel-025.md)
+- [Kapitel 26: Finsternis und zerrissener Tempelvorhang sind vorausgesagte Zeichen bei Jesu Kreuzigung](kapitel-026.md)
+- [Kapitel 27: Christus wird begraben, doch wie David ankündigt, bleibt er nicht im Totenreich: Er steht am dritten Tag auf](kapitel-027.md)
+- [Kapitel 28: Nach Christi Auferstehung treten die Heiligen aus den Gräbern, wie Jesaja angekündigt hat](kapitel-028.md)
+- [Kapitel 29: Christus ist der Erstling der Entschlafenen, weil er nach seiner Auferstehung nicht mehr stirbt](kapitel-029.md)
+- [Kapitel 30: Zeugen haben den Auferstandenen gesehen und berührt: Wie lässt sich da die Auferstehung der Toten bestreiten?](kapitel-030.md)
+- [Kapitel 31: Davids Weissagungen erfüllen sich, als Christus zum Himmel auffährt und zu Pfingsten den Heiligen Geist sendet](kapitel-031.md)
+- [Kapitel 32: Die verheißene Mutter vieler Kinder: Durch das Evangelium und die Taufe werden Menschen aus allen Völkern neu geboren](kapitel-032.md)
+- [Kapitel 33: Die Verheißung des neuen Bundes erfüllt sich: Wer in Christus ist, ist eine neue Schöpfung](kapitel-033.md)
+- [Kapitel 34: In den Verfolgungen erfüllt sich das angekündigte Martyrium, und die Kirche wächst trotz des Todes ihrer Zeugen](kapitel-034.md)
+- [Kapitel 35: Die Völker werden wie vorausgesagt zu Gottes Volk, und mit ihrer Vollzahl wird ganz Israel gerettet](kapitel-035.md)
+- [Kapitel 36: Zu Salomo kam nur eine Königin, zu Christus kommen alle Reiche: So erfüllt sich die Weissagung vom Dienst der Könige](kapitel-036.md)
+- [Kapitel 37: Könige dienen dem Herrn, indem sie von Christus lernen, gerecht und barmherzig zu richten](kapitel-037.md)
+- [Kapitel 38: Im Sturz der Götzen unter christlichen Kaisern erfüllt sich Gottes Weissagung vom Ende ihres Kultes](kapitel-038.md)
+- [Kapitel 39: Die Geladenen sagen ab, und Christus führt an seinem Gastmahl Menschen aller Stände zur Einheit](kapitel-039.md)
+- [Kapitel 40: Das Evangelium wird allen Völkern verkündet, bevor das angekündigte Ende der Welt kommt](kapitel-040.md)
