@@ -1,0 +1,22 @@
+# Kommentar zu den Psalmen – Kapitel 128: Psalm 128: Gott lässt Israels Verfolger scheitern, das neue Gottesvolk gewinnt seine Feinde sogar als Anbeter
+
+Autor: Theodoret von Kyrrhos
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theodoret-von-kyrrhos/theodoret-kommentar-zu-den-psalmen#kapitel-be4e7f62-e927-4876-d515-08df58618c7d).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Ein Stufenlied\.[^bible-50a12ca2-e8c3-510d-9f5d-f1cd645c8602]“ Auch dieser Psalm enthält eine Voraussage über die Völker, die sich nach der Rückkehr gegen die Juden erhoben, und sie werden gelehrt zu sagen: „Oft haben sie mich bekämpft von meiner Jugend an – so sage doch Israel –, oft haben sie mich bekämpft von meiner Jugend an, und doch konnten sie mich nicht bezwingen\.[^bible-290bde77-2e7e-5bd1-935d-9463936332dc]“ Als „Jugend“ bezeichnet er den Aufenthalt in Ägypten und den Auszug von dort\. Und während er den Wohltäter preist, zählt er die göttlichen Gnadenerweise auf: „Von jeher und von Anfang an erhoben sich viele Feinde gegen mich und versuchten, mich mit allerlei Übeln zu umgeben, doch durch den göttlichen Beistand bin ich ihren Anschlägen entkommen\.“ Noch zutreffender passt dies freilich auf das neue Volk, das viele Angriffe von Feinden erlitt, über alle siegte und die Feinde zu Anbetern machte\. „Auf meinem Rücken schmiedeten die Sünder\.[^bible-5818a6bf-46ed-5b8c-a860-9a2dd76aeecf]“ Aquila und Theodotion übersetzten es mit „sie pflügten“\. Das Wort bezeichnet die Geißelhiebe und Misshandlungen, die den siegreichen Märtyrern von den Gottlosen zugefügt wurden\. Das haben aber auch der selige Daniel und die Seinen ertragen, ebenso die wunderbaren Männer Hananja, Asarja und Mischael sowie unter Antiochus die Makkabäer\. „Sie zogen ihre Gesetzlosigkeit in die Länge\.[^bible-5818a6bf-46ed-5b8c-a860-9a2dd76aeecf]“ Aquila übersetzte „sie dehnten aus“, Symmachus „sie zogen ihr Misshandeln in die Länge“\. Das bedeutet: Sie verharrten lange Zeit darin, mich zu bekämpfen und ihre eigene Gesetzlosigkeit zu vergrößern\.
+
+„Der gerechte Herr zerhieb die Nacken der Sünder\.[^bible-6c9c4c98-cbe9-54ad-acc5-6cc5e866150d]“ Das Wort „Nacken“ übersetzten Aquila und Symmachus mit „Stricke“, Theodotion aber mit „Halsfesseln“, und alles davon ist wahr\. Denn sowohl die Stricke, die sie für die Heiligen bereitet hatten, zerhieb deren Gott, als auch zerbrach er die ihnen umgelegten Halsfesseln und zerhieb sogar die Nacken der Sünder selbst\. „Beschämt werden und zurückweichen sollen alle, die Zion hassen\.[^bible-24c7c011-18d0-5ef8-aab0-512b96603e69]“ Mögen sie mit ihren bösen Unternehmungen scheitern, sagt er, und in die Flucht geschlagen werden, alle, die gegen Zion kämpfen\. „Sie sollen werden wie Gras auf den Dächern, das verdorrt, noch bevor es ausgerissen wird, wovon der Schnitter seine Hand nicht füllt und der Garbensammler nicht seinen Arm\.[^bible-4324a98d-714f-59fd-a731-ff0e2b471262]“ Einige Handschriften haben nicht „auszutrocknen“, sondern „ausgerissen zu werden“, was wir ja auch bei den Getreidefeldern immer beobachten\. Denn niemand erntet die Ähre, solange sie noch grün und feucht ist, sondern er wartet, bis sie reif und völlig trocken ist, und legt erst dann die Sichel an\. Das Gras aber, das auf den Dächern wächst, verdorrt durch die Strahlen der Sonne, noch bevor es Frucht ansetzt\. Er bittet darum, dass die Unternehmungen der Feinde diesem Gras gleichen und ebenso ein vorzeitiges Ende finden\. „Und die Vorübergehenden sagen nicht: ‚Der Segen des Herrn sei über euch, wir haben gesegnet im Namen des Herrn\.‘[^bible-04030e00-b7ca-56f5-9f85-ba2ef5d129b8]“ Wer üppig wogende Getreidefelder sieht, pflegt die Sorgfalt der Bauern zu bewundern und segnet im Vorbeigehen jene, die solche Felder ernten\. Doch zu Leuten, die Gras von Dächern sammeln, hat noch niemand jemals etwas Derartiges gesagt\.
+
+## Bibelverweise
+
+[^bible-04030e00-b7ca-56f5-9f85-ba2ef5d129b8]: Ps 128,8
+[^bible-24c7c011-18d0-5ef8-aab0-512b96603e69]: Ps 128,5
+[^bible-290bde77-2e7e-5bd1-935d-9463936332dc]: Ps 128,1–Ps 128,2
+[^bible-4324a98d-714f-59fd-a731-ff0e2b471262]: Ps 128,6–Ps 128,7
+[^bible-50a12ca2-e8c3-510d-9f5d-f1cd645c8602]: Ps 128,1
+[^bible-5818a6bf-46ed-5b8c-a860-9a2dd76aeecf]: Ps 128,3
+[^bible-6c9c4c98-cbe9-54ad-acc5-6cc5e866150d]: Ps 128,4

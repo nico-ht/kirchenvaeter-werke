@@ -6,4 +6,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Buch der Verheißungen und Vorhersagen Gottes](Buch%20der%20Verhei%C3%9Fungen%20und%20Vorhersagen%20Gottes/) · 2 Werke
+- [Buch der Verheißungen und Vorhersagen Gottes](Buch%20der%20Verhei%C3%9Fungen%20und%20Vorhersagen%20Gottes/) · 5 Werke

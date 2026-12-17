@@ -767,7 +767,7 @@
     "authorName": "Apostolische Werke",
     "title": "Didache",
     "directory": "werke/Apostolische Werke/Didache",
-    "contentRevision": "sha256:fe9e1a098fc2003170011c049edcc5bb0f3d5914c1459b8eaa8dffb675a7b5bc"
+    "contentRevision": "sha256:2587779594d1c4f832b0d0f241ab4e77dd018e2c75f9e19e38c6de6283cd3c0d"
   },
   {
     "workId": "ef3ef0f4-cdf8-43f7-6f2c-08deb5b3884d",
@@ -2461,7 +2461,7 @@
     "authorName": "Clemens von Rom",
     "title": "1. Clemensbrief",
     "directory": "werke/Clemens von Rom/1. Clemensbrief",
-    "contentRevision": "sha256:e286650e6dce1546c4fc80ce83af71c15f4b2cb992d3cbc64b78d8d326987e84"
+    "contentRevision": "sha256:bd97b73808fb85d7c347f0656a10536af044d4b72944931ec8fbfca6e9c28c7d"
   },
   {
     "workId": "46aa14d1-4733-4b8d-fdf9-08df549df7f4",
@@ -2552,7 +2552,7 @@
     "authorName": "Clemens von Rom",
     "title": "2. Clemens",
     "directory": "werke/Clemens von Rom/2. Clemens",
-    "contentRevision": "sha256:3511d20450b7f4084886d569e510e100df6c228e358509671c5a8f35f5d51880"
+    "contentRevision": "sha256:30321e68703fc73633619a16c53c5cf3a8a35089ba044c054a30bba29638d92d"
   },
   {
     "workId": "849e30b7-8506-477f-fdfc-08df549df7f4",
@@ -10780,6 +10780,13 @@
     "contentRevision": "sha256:7e70c99d41de7a298197ea219e9e946fc5646e92e2c4637d1d1756bdd2523cce"
   },
   {
+    "workId": "576734eb-31e4-46ba-088c-08df584163df",
+    "authorName": "Orosius",
+    "title": "Geschichte gegen die Heiden, Buch 7",
+    "directory": "werke/Orosius/Sieben Bücher Geschichte gegen die Heiden/Geschichte gegen die Heiden, Buch 7",
+    "contentRevision": "sha256:b209710c77bf2ae917aa4ed3b98e01c08b4af5cb97c5ff224d360d65595196cb"
+  },
+  {
     "workId": "08a9d405-81c7-4852-c356-08df4acadc83",
     "authorName": "Pachomius",
     "title": "Regel des Pachomius (lateinische Übersetzung des Hieronymus)",
@@ -11534,6 +11541,27 @@
     "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 2: Unter dem Gesetz",
     "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 2 Unter dem Gesetz",
     "contentRevision": "sha256:a3996569f4b934fdf6b27ca107e639da936109693bcef42eabb3729563906565"
+  },
+  {
+    "workId": "b87fd234-7333-41e1-088b-08df584163df",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 3: Unter der Gnade",
+    "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 3 Unter der Gnade",
+    "contentRevision": "sha256:c95ad958776e8f1002af08482f09c013a038b55d44ad62928017ee03c83faf40"
+  },
+  {
+    "workId": "4774f8d3-1e2a-4e30-088d-08df584163df",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 4: Die halbe Zeit",
+    "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 4 Die halbe Zeit",
+    "contentRevision": "sha256:14ee8e6fcde9a74a5cd26ff07ffe39e7f2c13680b756c16d346cf147181bd0f3"
+  },
+  {
+    "workId": "956a46f5-8d7b-450d-088e-08df584163df",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 5: Die Herrlichkeit des Reiches",
+    "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 5 Die Herrlichkeit des Reiches",
+    "contentRevision": "sha256:805e1675062ec55010d55c2ff0e87550690a497bd5d5cd12234329873c8f711a"
   },
   {
     "workId": "67872fe8-cc2c-4ea2-2094-08dead0f2325",
@@ -12313,6 +12341,34 @@
     "contentRevision": "sha256:4b7c5dd64331dfc9e7a3fdbbece378e72526196c386c7237974b660b172539e6"
   },
   {
+    "workId": "13c92001-4c55-4702-62d0-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 1: Über den Glauben",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 1 Über den Glauben",
+    "contentRevision": "sha256:baa319fc568f7aaf6db02800ae09b87861abcc320d0d125b849de35b230b574c"
+  },
+  {
+    "workId": "555e9df5-fb55-4b1e-62d1-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 2: Über den Ursprung",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 2 Über den Ursprung",
+    "contentRevision": "sha256:2385480c2fe5a52571f60410b3a30d860544660e76393fe0ccfda023a5161acf"
+  },
+  {
+    "workId": "f0310070-32bf-4ef8-62d2-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 3: Über die Engel, die sogenannten Götter und die bösen Dämonen",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 3 Über die Engel, die sogenannten Götter und die bösen Dämonen",
+    "contentRevision": "sha256:9893adfc0c138be4406f4648c988369d30bf75a0030394fc016458f4ecee69ee"
+  },
+  {
+    "workId": "92b1e487-b39f-4e45-62d3-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 4: Über die Materie und die Welt",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 4 Über die Materie und die Welt",
+    "contentRevision": "sha256:f2294d9b65d76444e1fa131d78d64dfcec634bcef4218f2ddb66d58e7f75ecfc"
+  },
+  {
     "workId": "3b568275-29b8-499d-90d4-08df4e310087",
     "authorName": "Theodoret von Kyrrhos",
     "title": "Kirchengeschichte, Buch 1",
@@ -12346,6 +12402,13 @@
     "title": "Kirchengeschichte, Buch 5",
     "directory": "werke/Theodoret von Kyrrhos/Kirchengeschichte/Kirchengeschichte, Buch 5",
     "contentRevision": "sha256:934af7faec67261d53c8ac98b91025d36cf762be4281d609577ee02240625f76"
+  },
+  {
+    "workId": "dcc93291-d93a-4af6-62cf-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Kommentar zu den Psalmen",
+    "directory": "werke/Theodoret von Kyrrhos/Kommentar zu den Psalmen",
+    "contentRevision": "sha256:993f273c519b366c1af545b4cad5b1313fd4e03fd67670604948ec2eed9589c8"
   },
   {
     "workId": "280f2b11-bdd0-4ede-eb44-08df52bb1a7c",
