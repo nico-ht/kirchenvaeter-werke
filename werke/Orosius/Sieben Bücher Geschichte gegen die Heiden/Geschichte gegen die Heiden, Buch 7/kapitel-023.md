@@ -1,0 +1,12 @@
+# Geschichte gegen die Heiden, Buch 7 – Kapitel 23: Claudius schlägt die Goten, und Aurelian eint das Reich, bevor ihn bei der neunten Verfolgung der Blitz warnt
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-7#kapitel-040e6fd2-9fc4-4bb5-ce27-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im Jahr 1\.025 nach Gründung Roms übernahm Claudius als achtundzwanzigster nach dem Willen des Senats die Herrschaft, griff sofort die Goten an, die bereits seit 15 Jahren Illyricum und Makedonien verwüsteten, und vernichtete sie in einem unglaublichen Blutbad\. Der Senat beschloss für ihn einen goldenen Schild in der Kurie und eine ebenso goldene Statue auf dem Kapitol\. Doch bald darauf wurde er bei Sirmium, noch bevor er zwei Jahre in der Herrschaft vollendet hatte, von einer Krankheit erfasst und starb\. Nach dem Tod des Claudius wurde sein Bruder Quintillus vom Heer zum Kaiser gewählt – ein Mann von einzigartiger Mäßigung, der als einziger seinem Bruder noch vorzuziehen war –, aber schon am 17\. Tag seiner Herrschaft erschlagen\. Im Jahr 1\.027 nach Gründung Roms übernahm Aurelian als neunundzwanzigster die Herrschaft und behielt sie fünf Jahre und sechs Monate lang, ein Mann von herausragender militärischer Tatkraft\. Auf einem Feldzug an die Donau schlug er die Goten in großen Schlachten in die Flucht und stellte die römische Herrschaft in ihren alten Grenzen wieder her\. Von dort wandte er sich nach Osten und zwang Zenobia, die nach der Ermordung ihres Mannes Odenatus das zurückgewonnene Syrien für sich beanspruchte, mehr durch den Schrecken des Kampfes als durch den Kampf selbst in seine Gewalt\. Den Tetricus, der in Gallien den Aufständen seiner eigenen Soldaten keineswegs gewachsen war und ihm sogar schrieb: „Rette mich, Unbesiegter, aus diesem Elend“, und damit zum Verräter an seinem eigenen Heer wurde, überwand er ohne Mühe\. So feierte er als Rückgewinner des Ostens und des Nordens mit großem Ruhm seinen Triumphzug\.
+
+Die Stadt Rom umgab er mit stärkeren Mauern\. Zuletzt aber, als er als neunter von Nero an eine Verfolgung gegen die Christen beschloss, schlug unter großem Schrecken der Umstehenden ein Blitz direkt vor ihm ein, und nicht lange danach wurde er auf dem Marsch erschlagen\.

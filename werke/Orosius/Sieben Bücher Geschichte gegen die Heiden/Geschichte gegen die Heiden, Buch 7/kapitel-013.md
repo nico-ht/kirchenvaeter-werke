@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 7 – Kapitel 13: Hadrian schützt Christen vor willkürlichen Urteilen, schlägt den Aufstand des Cocheba nieder und gründet Aelia
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-7#kapitel-f6138743-3bf4-4ada-ce1d-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im Jahr 867 nach Gründung Roms übernahm Hadrian, der Sohn einer Cousine Trajans, als zwölfter von Augustus an die Herrschaft und regierte 21 Jahre lang\. Er wurde durch Quadratus, einen Jünger der Apostel, durch den Athener Aristides, einen Mann voll Glauben und Weisheit, sowie durch den Legaten Serenus Granius anhand von Schriften über die christliche Religion belehrt und unterrichtet\. Daraufhin verfügte er in einem Brief an Minucius Fundanus, den Prokonsul von Asien, dass niemandem erlaubt sein solle, Christen ohne Anklage wegen eines Verbrechens oder ohne Beweis zu verurteilen\. Sofort wurde er im Senat über den Brauch der Vorfahren hinaus Vater des Vaterlandes genannt und seine Frau Augusta\. Hadrian ordnete das Gemeinwesen durch überaus gerechte Gesetze und führte siegreich Krieg gegen die Sauromaten\. Die Judäer allerdings, die von der Unruhe ihrer eigenen Verbrechen getrieben wurden und die Provinz Palästina, die einst ihre eigene gewesen war, verwüsteten, warf er in einem letzten vernichtenden Gemetzel nieder\. Zugleich rächte er die Christen, welche jene unter der Führung des Cocheba folterten, weil sie sich ihnen gegen die Römer nicht anschließen wollten\. Er befahl, dass kein Judäer mehr die Erlaubnis habe, Jerusalem zu betreten, und überließ die Stadt allein den Christen\. Durch den Bau neuer Mauern setzte er sie selbst wieder in den besten Zustand und ordnete an, sie nach seinem Vornamen Aelia zu nennen\.

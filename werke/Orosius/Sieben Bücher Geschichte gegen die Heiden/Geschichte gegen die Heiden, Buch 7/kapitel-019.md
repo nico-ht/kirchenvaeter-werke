@@ -1,0 +1,10 @@
+# Geschichte gegen die Heiden, Buch 7 – Kapitel 19: Maximinus verfolgt die Kleriker und fällt vor Aquileia, während Gordian gegen die Parther siegt und verraten wird
+
+Autor: Orosius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/orosius/orosius-geschichte-gegen-die-heiden-buch-7#kapitel-e2f5d365-cf4c-4780-ce23-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Im Jahr 987 nach Gründung Roms wurde Maximinus als zweiundzwanzigster von Augustus an ohne den Willen des Senats vom Heer zum Kaiser ausgerufen, nachdem er in Germanien erfolgreich Krieg geführt hatte, und verübte als sechster von Nero an eine Verfolgung gegen die Christen\. Doch sofort – nämlich schon im dritten Jahr seiner Regierung – wurde er bei Aquileia von Pupienus erschlagen und fand damit das Ende sowohl seiner Verfolgung als auch seines Lebens\. Er hatte die Verfolgung vor allem wegen des christlichen Haushalts seines Vorgängers Alexander und dessen Mutter Mamäa – und ganz besonders wegen des Presbyters Origenes – gegen die Priester und Kleriker, das heißt die Lehrer, entfacht\. Im Jahr 991 nach Gründung Roms wurde Gordian als dreiundzwanzigster von Augustus an zum Kaiser erhoben und blieb sechs Jahre an der Macht, denn Pupienus, der Mörder des Maximinus, und sein Bruder Balbinus, welche die Herrschaft an sich gerissen hatten, wurden bald darauf im Palast erschlagen\. Als der noch ganz junge Gordian in den Osten zum Partherkrieg aufbrechen wollte, öffnete er, wie Eutropius schreibt, die Tore des Janus – ob sie allerdings nach Vespasian und Titus überhaupt noch jemand geschlossen hat, darüber hat meines Wissens kein Geschichtsschreiber berichtet, während Cornelius Tacitus doch überliefert, dass sie schon ein Jahr später von Vespasian selbst wieder geöffnet worden seien\. Nachdem Gordian jedenfalls gewaltige Schlachten gegen die Parther siegreich geschlagen hatte, wurde er durch den Verrat seiner eigenen Leute unweit von Kirkesion am Euphrat erschlagen\.
