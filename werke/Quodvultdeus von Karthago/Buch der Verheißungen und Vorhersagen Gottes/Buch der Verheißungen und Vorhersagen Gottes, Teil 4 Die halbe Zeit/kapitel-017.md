@@ -1,0 +1,21 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 4: Die halbe Zeit – Kapitel 17: Das Kommen des Gottessohnes bringt den Guten Freude und den Bösen Verderben – noch ist Zeit zur Umkehr
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-4#kapitel-bb6d68f8-875f-4573-ce65-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Prophet David sagt: „Gott wird sichtbar kommen, unser Gott, und er wird nicht schweigen\. Feuer wird vor ihm brennen und rings um ihn ein gewaltiger Sturm\.[^bible-ed588026-d83b-53c0-bd53-2becb65c8462]“ Auch der Prophet Maleachi sagt: „Wehe denen, die den Tag des Herrn herbeisehnen – wozu wollt ihr ihn?[^bible-e7b712f9-e40f-5d25-becd-b06a305581ad]“ Und ebenso: „Plötzlich wird der Herr selbst in seinen Tempel kommen, den ihr nicht kennt, und der Engel des Bundes, den ihr herbeiwünscht\. Siehe, er wird kommen, spricht der Herr\. Und wer wird sein Kommen ertragen oder wer wird vor seinem Anblick bestehen? Denn er selbst wird eintreten wie das Feuer einer Schmelzhütte\.[^bible-66efc5f1-ca41-5b85-a34e-3b07741da08b]“ Und Jesaja sagt: „Siehe, der Tag des Herrn wird wie Feuer kommen und sein Wagen wie ein Wirbelsturm, um im Zorn Vergeltung zu üben und Rache in flammendem Feuer\.[^bible-79258231-4de0-58f2-9396-ce87be1d4918]“ Und der Herr sagt im Evangelium: „Denn wie der Blitz im Osten aufleuchtet und bis zum Westen strahlt, so wird auch das Kommen des Menschensohnes sein\.[^bible-6adbc1a2-fda4-5b74-802e-5c9a2cf07235]“ Und noch einmal: „Die Sonne wird sich verfinstern und der Mond wird sein Licht nicht geben, und die Sterne werden vom Himmel fallen, und die Kräfte der Himmel werden erschüttert werden\. Und dann werden sie den Menschensohn in den Wolken kommen sehen mit großer Kraft und Herrlichkeit\.[^bible-4199b01e-efb2-53c4-a159-3dc97f3d3d2c]“ Das bezeugt auch die Offenbarung des Johannes mit den Worten: „Die Sonne wurde schwarz wie ein härenes Tuch, der Mond wurde wie Blut, und die Sterne fielen herab, wie ein Feigenbaum, wenn ein starker Wind ihn schüttelt, seine unreifen Früchte abwirft\. Der Himmel wich zurück wie eine Buchrolle, die zusammengerollt wird, und jeder Berg und alle Inseln wurden von ihren Plätzen gerückt\. Die Könige der Erde, die höchsten Befehlshaber, die Reichen, die Vornehmen und die Sklaven verbargen sich in den Höhlen und Felsen der Berge und riefen den Bergen und Felsen zu: ‚Fallt auf uns und verbergt uns vor dem Angesicht des Vaters, der auf dem Thron sitzt, und vor dem Zorn des Lammes\! Denn der große Tag ihres Zorns ist gekommen, und wer kann bestehen?‘[^bible-35133792-e2f5-5886-8942-f175499ceb3b]“ Auch der Apostel Paulus sagt: „Der Herr selbst wird auf einen Befehl hin, beim Ruf des Erzengels und beim Schall der Posaune Gottes, vom Himmel herabsteigen\.[^bible-865f5563-4d2e-5e7f-bbb1-d443957e0f7d]“ Selbst die Sibylle bekennt unter anderem: „Der Glanz der Sonne wird geraubt, der Reigen der Sterne vergeht, der Himmel rollt sich zusammen, der Schimmer des Mondes erlischt\. Dann aber sendet die Posaune aus hoher Himmelswölbung einen düsteren Klang herab und beklagt elende Freveltat und mancherlei Mühsal, und die aufklaffende Erde legt das Chaos des Tartarus offen\.“ Bei den einzelnen Kapiteln habe ich wegen des Umfangs dieses Werkes noch viele an sich wichtige Zeugnisse weggelassen\. Darum bringt das Kommen des Sohnes Gottes den Guten ebenso Freude wie den Bösen Verderben\. Jetzt also, solange wir leben und noch Zeit zur Besserung ist, lasst uns unser Handeln und unseren Lebenswandel ändern\! Darauf folgt die Auferstehung der Toten\.
+
+## Bibelverweise
+
+[^bible-35133792-e2f5-5886-8942-f175499ceb3b]: Offb 6,12–Offb 6,17
+[^bible-4199b01e-efb2-53c4-a159-3dc97f3d3d2c]: Mt 24,29–Mt 24,30
+[^bible-66efc5f1-ca41-5b85-a34e-3b07741da08b]: Mal 3,1–Mal 3,2
+[^bible-6adbc1a2-fda4-5b74-802e-5c9a2cf07235]: Mt 24,27
+[^bible-79258231-4de0-58f2-9396-ce87be1d4918]: Jes 66,15
+[^bible-865f5563-4d2e-5e7f-bbb1-d443957e0f7d]: 1Thess 4,16
+[^bible-e7b712f9-e40f-5d25-becd-b06a305581ad]: Am 5,18
+[^bible-ed588026-d83b-53c0-bd53-2becb65c8462]: Ps 49,3

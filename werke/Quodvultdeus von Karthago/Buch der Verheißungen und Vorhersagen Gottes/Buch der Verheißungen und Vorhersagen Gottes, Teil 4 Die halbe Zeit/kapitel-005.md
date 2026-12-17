@@ -1,0 +1,20 @@
+# Buch der Verheißungen und Vorhersagen Gottes, Teil 4: Die halbe Zeit – Kapitel 5: Wer sich von der geeinten Kirche der Apostel trennt, ist trotz trügerischer Zeichen ein Häretiker und Antichrist
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-verheissungen-teil-4#kapitel-cd8c3b2c-1ab6-4993-ce59-08df58419078).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Offenbarung des Johannes sagt: „Ergriffen wurde das Tier zusammen mit jenem falschen Propheten, der die Zeichen getan hatte, durch die er jene verführte, die das Malzeichen des Tieres an ihrer Stirn und an ihrer Hand annahmen\.[^bible-40d2789a-db24-5a80-a8ee-a59c2818cbff]“ Das Zeichen an der Stirn und an der Hand bedeutet, die Taten des Teufels nicht nur nachzuahmen, sondern sich auch seiner bösen Werke zu rühmen, sodass sie unter der Gestalt Christi die Taten des Antichrist vollbringen\. Auch über sie hat Jesus, der Herr, im Evangelium Zeugnis abgelegt und gesagt: „Viele werden in meinem Namen kommen und sagen: ‚Ich bin Christus‘, und sie werden viele verführen\.[^bible-668218b6-1bc6-57a9-9a7b-233e6312bb08] Lauft ihnen nicht nach\![^bible-8edd339f-7789-58d7-bcca-44a60ca68475]“ Und der Apostel Johannes sagt: „Ihr habt gehört, dass der Antichrist kommt\. Jetzt sind viele Antichristen aufgetreten\.[^bible-dd95878d-24c4-5895-99ed-3588675b6c8e]“ Und er zeigt, wer diese sind: „Sie sind von uns ausgegangen, aber sie gehörten nicht zu uns\. Denn wenn sie zu uns gehört hätten, wären sie bei uns geblieben\.[^bible-242b9d92-9165-58c8-be0f-17fd8c7f92c1]“ Damit meint er alle Häretiker und besonders die Arianer, von denen wir heute sehen, wie sie viele verführen – sei es durch weltliche Macht, durch den Eifer eines leeren Verstandes, durch strenge Enthaltsamkeit oder durch die Täuschung irgendwelcher Zeichen\. Denn der Apostel sagt: „Der Satan selbst verwandelt sich in einen Engel des Lichts\. Es ist also nichts Großes, wenn sich auch seine Diener als Diener der Gerechtigkeit verstellen\. Ihr Ende wird ihren Werken entsprechen\.[^bible-ba532281-5871-5adb-b1a5-0044b39a74ee]“ Wenn sie sich dann ihrer Wunder rühmen, wird der Herr zu ihnen sagen: „Ich kenne euch nicht\. Weg von mir, ihr alle, die ihr Unrecht tut\![^bible-e7296465-80f7-519f-91ac-678a74cd2fb1]“ Ihr Unrecht besteht darin, die Einheit zu spalten, als zerrissen sie das Gewand Christi und die Netze der fischenden Apostel\. Aus deren Gemeinschaft sind alle Häretiker ausgeschlossen, die den Frieden der Gemeinschaft des Brotes Gottes und der Apostel verlassen haben, nicht in Kirchen, sondern in ihren Höhlen predigen und keine Gemeinschaft mit den Gedenkstätten der Apostel halten\. Abgetrennt vom Ganzen beanspruchen sie für sich den Namen ‚katholisch‘, während doch gerade in Jerusalem Jakobus und der Erzmärtyrer Stephanus, in Ephesus Johannes, in ganz Asien Andreas und die übrigen sowie in der Stadt Rom die Apostel Petrus und Paulus die Kirche aus den Völkern – in der sie die Lehre Christi, des Herrn, unterwiesen – befriedet und geeint den Nachkommen übergaben und sie durch ihr Blut und ihre Gedenkstätten aus dem Leiden des Herrn heiligten\. Ein Christ, der mit dieser allgemeinen Kirche in Gemeinschaft steht, ist katholisch\. Wer sich von ihr trennt, ist ein Häretiker und ein Antichrist\. Und dass er, sobald er offen auftritt, noch größere Zeichen tun wird, soll das Folgende zeigen\.
+
+## Bibelverweise
+
+[^bible-242b9d92-9165-58c8-be0f-17fd8c7f92c1]: 1Joh 2,19
+[^bible-40d2789a-db24-5a80-a8ee-a59c2818cbff]: Offb 19,20
+[^bible-668218b6-1bc6-57a9-9a7b-233e6312bb08]: Mk 13,6
+[^bible-8edd339f-7789-58d7-bcca-44a60ca68475]: Lk 21,8
+[^bible-ba532281-5871-5adb-b1a5-0044b39a74ee]: 2Kor 11,14–2Kor 11,15
+[^bible-dd95878d-24c4-5895-99ed-3588675b6c8e]: 1Joh 2,18
+[^bible-e7296465-80f7-519f-91ac-678a74cd2fb1]: Mt 7,23
