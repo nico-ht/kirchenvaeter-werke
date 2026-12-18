@@ -1,0 +1,28 @@
+# Über die Seele – Kapitel 7: Gott erschafft die Seelen auf verborgene Weise, doch allein Christi Seele bleibt frei von Adams Erbsünde
+
+Autor: Cassiodor
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cassiodor/cassiodor-ueber-die-seele#kapitel-2679f3d9-2e02-47ae-d576-08df58618c7d).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wir lesen bei der Erschaffung der Welt, dass der Herr, kaum war der Körper aus dem Staub der Erde geformt, ihm sogleich Atem einhauchte und Adam zu einer lebendigen Seele wurde[^bible-198867e9-d660-55b0-bf12-8f032b5135db]\. Dass er ihm „einhauchte“, steht dort, um die Würde des Werkes auszudrücken, damit man etwas Besonderes darin erkennt, dass es aus seinem Mund hervorging\. Im Übrigen bedeutet dieses Einhauchen dasselbe wie Befehl und Gebot\. Denn wie könnte derjenige buchstäblich blasen, der weder Atem ausstößt noch Backen hat, die doch offensichtlich körperlich sind? Einige sind dieser Stelle gefolgt und haben gesagt, dass, sobald der menschliche Same zu einer lebendigen Substanz geronnen ist, sofort geschaffene Seelen den Körpern als eigene und vollkommene Wesen gegeben werden\. Die Meister der Heilkunst aber sagen, das menschliche und sterbliche Lebewesen empfange die Seele am vierzigsten Tag, wenn es beginnt, sich im Mutterleib zu regen\.
+
+Nach der Ansicht einiger anderer kann jener allmächtige Schöpfer, so wie er aus unserem Körper den Samen des Fleisches hervorgehen lässt, ebenso auch aus der Beschaffenheit der Seele eine neue Seele zeugen lassen, damit sich zeigen lässt, wie sie durch die Weitergabe der Verfehlung jener Ursünde schuldig ist, welche die katholische Kirche bekennt, sofern sie nicht durch das Geschenk der Taufe davon befreit wird\. Denn wie sollte ein kleines Kind, das gar keinen Willen zum Sündigen hat, überhaupt schuldig befunden werden, wenn nicht auf irgendeine Weise schon im Ursprung der Seele selbst die Schuld übertragen schiene? Deshalb ist Vater Augustinus für seinen überaus frommen Zweifel zu loben, wenn er sagt, man dürfe hier nichts voreilig festlegen, sondern die Sache bleibe in Gottes Geheimnis verborgen, wie so vieles andere, das unsere Begrenztheit nicht zu erkennen vermag\. Dies aber muss man wahrhaftig und unerschütterlich glauben: dass Gott die Seelen erschafft und ihnen auf eine verborgene Weise völlig gerecht anrechnet, dass sie der Sünde des ersten Menschen unterworfen sind\.
+
+In so verborgenen Dingen ist es nämlich besser, die eigene Unwissenheit einzugestehen, als vielleicht eine gefährliche Kühnheit an den Tag zu legen, da der Apostel sagt: „Denn wer hat den Sinn des Herrn erkannt? Oder wer ist sein Ratgeber gewesen?[^bible-340f1de5-6ef8-58ca-a529-954eb2291e4d]“ Und wiederum: „Denn stückweise erkennen wir und stückweise weissagen wir\.[^bible-24798d1f-df53-55ee-ae11-8ba3d63555eb]“
+
+Da uns aber der Gang unserer Erörterung an diesen Punkt geführt hat, zu sagen, dass die Seelen allgemein durch die Weitergabe der Sünde schuldig sind, gebührt es sich, die Seele Christi, des Herrn, in die Mitte zu stellen, damit niemand in boshafter Verdrehung meint, auch sie sei demselben Zustand unterworfen\. Hören wir also, wie sein Ursprung der heiligen Maria, der immerwährenden Jungfrau, durch einen würdigen Boten verkündet wurde\. Der Engel sagt: „Der Heilige Geist wird über dich kommen, und die Kraft des Höchsten wird dich überschatten\. Darum wird auch das Heilige, das aus dir geboren wird, Sohn Gottes genannt werden\.[^bible-a504daa2-5d8a-537a-b149-228bf9bc11df]“ Wer, frage ich, wollte bei dieser Hoheit seiner Geburt eine Schuld der Ursünde annehmen oder irgendeinen unheiligen Makel des Fleisches vermuten? Ohne Sünde kam ohne Zweifel der, der die Sünden aller lösen sollte – empfangen durch geheimnisvolle Einhauchung, geboren aus einer Jungfrau\.
+
+Nichts hat er von Adam mitgenommen, der kam, damit Adams Übel besiegt würde\. Jenes überlange Seil, mit dem wir gefesselt waren, ist zerrissen, der reißende Strom, der uns mitriss, dort ausgetrocknet\. Der Tod verlor seine Rechte, als unsere Natur das Leben des Erlösers empfing\. Denn der erste Mensch vererbte den Nachkommen das Verderben, der kommende Christus, der Herr, aber schenkte den Gläubigen das Himmelreich\. Durch diesen stellt der Mensch den verlorenen Stand wieder her, der durch jenen seine Würdigkeit eingebüßt hatte\. In Herrlichkeit geboren, wandelte er ohne Makel\. Was hätte er von dem übernehmen können, den er durch entgegengesetztes Handeln zu zerstören kam? Dem heiligen Ursprung entsprach ein heiliges Leben\. Wer ohne Sünde gezeugt wurde, ließ sich von keinem Schmutz der Welt besiegen\. Er nahm den wahren Menschen seiner Natur nach an, nicht in seinen Lastern\. Er wies zurück, was der Erstgeschaffene verbrochen hatte, und nahm den reinsten Menschen an, den er erschaffen hatte – nicht die Sünde annehmend, sondern das Fleisch der Sünde[^bible-c6a8c491-9478-5a59-b104-c53e4245a8b8], ohne jeden Schaden einer Befleckung\.
+
+Dieser Abschweifung bin ich überaus gern gefolgt, weil ich anstößige Verdächtigungen ausräumen wollte\. Doch da wir zu anderem weiterstreben, können wir hier nicht vieles sagen\. Nun bleibt übrig, dass wir unserer Ordnung und unserem Plan folgend über den Sitz der Seele sprechen\.
+
+## Bibelverweise
+
+[^bible-198867e9-d660-55b0-bf12-8f032b5135db]: Gen 2,7
+[^bible-24798d1f-df53-55ee-ae11-8ba3d63555eb]: 1Kor 13,9
+[^bible-340f1de5-6ef8-58ca-a529-954eb2291e4d]: Röm 11,34
+[^bible-a504daa2-5d8a-537a-b149-228bf9bc11df]: Lk 1,35
+[^bible-c6a8c491-9478-5a59-b104-c53e4245a8b8]: Röm 8,3
