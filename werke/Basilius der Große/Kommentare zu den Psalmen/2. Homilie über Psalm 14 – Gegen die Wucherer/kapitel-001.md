@@ -1,0 +1,29 @@
+# 2\. Homilie über Psalm 14 – Gegen die Wucherer – Kapitel 1: Wer von Armen Zinsen fordert, schlägt Gewinn aus ihrer Not, statt sie zu lindern
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-2-homilie-ueber-psalm-14#kapitel-cfd2c50f-dc21-4df5-d543-08df58618c7d).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als wir gestern mit euch über den vierzehnten Psalm sprachen, ließ uns die vorgerückte Stunde nicht bis zum Ende der Auslegung kommen\. Heute nun treten wir als anständige Schuldner vor euch und begleichen die Schuld dessen, was noch offen geblieben ist\. Was übrig ist, klingt beim ersten Hinhören zwar kurz, und den meisten von euch ist es vielleicht gar nicht aufgefallen, sodass ihr nicht einmal dachtet, vom Psalm sei etwas ausgelassen worden\. Da wir aber erkannt haben, welch große Bedeutung dieses kurze Wort für das wirkliche Leben hat, hielten wir es nicht für richtig, den Nutzen seiner Auslegung auszulassen\. Als der Prophet den vollkommenen Menschen zeichnete, der in das unerschütterliche Leben eingehen wird, zählte er unter seine großen Taten auch auf, dass er sein Geld nicht auf Zins verleiht[^bible-71ae0802-e567-5369-9a48-fcb8accb26e2]\. An vielen Stellen der Schrift wird diese Sünde gebrandmarkt\.
+
+Denn Hesekiel rechnet das Nehmen von Zins und Aufschlag zu den schwersten Übeln[^bible-b80e4db7-3ad0-5a40-a3b2-4314ff65b83d], und das Gesetz verbietet ausdrücklich: „Du sollst deinem Bruder und deinem Nächsten kein Geld auf Zins verleihen\.[^bible-7940f3d3-ee71-58ae-8456-22462da11089]“ Und an anderer Stelle heißt es: „Betrug auf Betrug und Zins auf Zins\.[^bible-ec7bf726-6174-55c0-939a-4bb87e32ae9e]“ Und was sagt der Psalm über eine Stadt, die in einer Fülle von Bosheit schwelgt? „Von ihren Plätzen sind Zins und Betrug nicht gewichen\.[^bible-a1b0623e-722b-538e-a35e-28c6851add9b]“ Und auch hier greift der Prophet genau dasselbe Merkmal menschlicher Vollkommenheit auf, wenn er sagt: „Sein Geld hat er nicht auf Zins verliehen\.[^bible-71ae0802-e567-5369-9a48-fcb8accb26e2]“ Es ist ja wirklich der Gipfel der Unmenschlichkeit, wenn einer, dem es am Nötigsten fehlt, um ein Darlehen bittet, um überhaupt über die Runden zu kommen, der andere aber sich nicht mit der Rückzahlung des Kapitals zufriedengibt, sondern darauf sinnt, aus dem Unglück des Armen Einnahmen und Reichtum für sich herauszuschlagen\.
+
+Der Herr hat uns doch klar befohlen: „Und weise den nicht ab, der von dir borgen will\.[^bible-46cb6385-b4d1-5c7a-b19b-89de6851cc85]“ Der Geldgierige aber sieht vor sich einen Menschen, der von der Not gebeugt ist, vor seinen Knien fleht – was tut der nicht alles an Demütigem, was sagt er nicht alles\! –, und dennoch hat er kein Erbarmen mit ihm in seinem unverdienten Elend, bedenkt nicht die gemeinsame Menschennatur und gibt dem Flehen nicht nach, sondern bleibt hart und unerbittlich stehen\. Weder Bitten erweichen ihn noch Tränen rühren ihn\. Er bleibt bei seiner Ablehnung, schwört hoch und heilig und verflucht sich selbst, dass er angeblich überhaupt kein Geld habe und selbst schon herumschaue, ob er jemanden finde, der etwas verleiht – und bekräftigt seine Lüge noch mit Eiden, sodass er sich als böses Nebengeschäft seiner Unmenschlichkeit auch noch den Meineid auflädt\.
+
+Sobald der Kreditsuchende jedoch Zinsen erwähnt und Sicherheiten nennt, da glättet der andere seine Stirn, lächelt ihn an, erinnert sich plötzlich an eine alte Freundschaft aus Vaterszeiten, nennt ihn Vertrauten und Freund und sagt: „Wir werden sehen, ob bei uns nicht doch noch irgendwo etwas Geld liegt\. Da ist allerdings das anvertraute Geld eines Freundes, das er bei uns hinterlegt hat, damit es arbeitet\. Er hat zwar hohe Zinsen darauf festgesetzt, aber wir lassen dir ganz sicher etwas nach und geben es dir zu niedrigeren Zinsen\.“ Mit solchen Verstellungen schmeichelt er dem Armen und ködert ihn, bindet ihn mit Schuldscheinen fest, raubt ihm zu seiner drückenden Armut auch noch seine Freiheit und macht sich davon\. Wer sich nämlich Zinsen auflädt, deren Rückzahlung er nicht tragen kann, hat sich freiwillig in eine lebenslange Sklaverei begeben\.
+
+Sag mir doch: Geld und Gewinn suchst du bei einem Mittellosen? Wenn er dich reicher machen könnte, was hätte er dann überhaupt an deiner Tür zu suchen? Er kam auf der Suche nach einem Verbündeten und traf auf einen Feind\. Er suchte ein Heilmittel und geriet an Gift\. Statt die Armut dieses Mannes zu lindern, vervielfachst du seinen Mangel und versuchst, die Wüste abzuernten\. Genau wie ein Arzt, der zu Kranken geht und ihnen, statt ihre Gesundheit wiederherzustellen, auch noch den kleinen Rest ihrer Kraft wegnimmt, genauso machst du das Unglück der Elenden zu deiner Einnahmequelle\. Und wie die Bauern um Regen beten, damit ihre Saat sich vervielfacht, so sehnst du Not und Mittellosigkeit unter den Menschen herbei, damit dein Geld für dich arbeitet\. Merkst du denn nicht, dass du deine Sünden viel stärker vermehrst, als du dir durch die Zinsen Wachstum für deinen Reichtum ausrechnest?
+
+Der Kreditsuchende aber steckt mitten in der Ausweglosigkeit: Schaut er auf seine Armut, verzweifelt er an der Rückzahlung, schaut er aber auf seine gegenwärtige Not, wagt er das Darlehen doch\. Dann unterliegt der eine und beugt sich dem Mangel, der andere aber geht davon, nachdem er ihn mit Schuldscheinen und Bürgschaften festgenagelt hat\.
+
+## Bibelverweise
+
+[^bible-46cb6385-b4d1-5c7a-b19b-89de6851cc85]: Mt 5,42
+[^bible-71ae0802-e567-5369-9a48-fcb8accb26e2]: Ps 14,5
+[^bible-7940f3d3-ee71-58ae-8456-22462da11089]: Dtn 23,20
+[^bible-a1b0623e-722b-538e-a35e-28c6851add9b]: Ps 54,12
+[^bible-b80e4db7-3ad0-5a40-a3b2-4314ff65b83d]: Hes 18,13
+[^bible-ec7bf726-6174-55c0-939a-4bb87e32ae9e]: Jer 9,5
