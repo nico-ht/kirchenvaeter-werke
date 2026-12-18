@@ -7,7 +7,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Werksammlungen
 
 - [Fragen zum Oktateuch](Fragen%20zum%20Oktateuch/) · 5 Werke
-- [Heilung der griechischen Krankheiten](Heilung%20der%20griechischen%20Krankheiten/) · 4 Werke
+- [Heilung der griechischen Krankheiten](Heilung%20der%20griechischen%20Krankheiten/) · 12 Werke
 - [Kirchengeschichte](Kirchengeschichte/) · 5 Werke
 
 ## Einzelwerke

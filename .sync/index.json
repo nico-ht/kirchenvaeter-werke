@@ -406,6 +406,13 @@
     "contentRevision": "sha256:e9677e5f9bbe22199feaa0d2e4ff2cb61f5e4efc44dc5af633b20236fb47857a"
   },
   {
+    "workId": "f8edab04-35dc-4aae-62e1-08df58618a09",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Unterweisung einer Jungfrau",
+    "directory": "werke/Ambrosius von Mailand/Unterweisung einer Jungfrau",
+    "contentRevision": "sha256:08f993e91b712d96e373940b22c130586ca7f8d88ca5595cc6f5e5c05130dea6"
+  },
+  {
     "workId": "7bf2a7af-28fb-45d9-5a9d-08df1c172963",
     "authorName": "Ambrosius von Mailand",
     "title": "Über Elija und das Fasten",
@@ -1631,6 +1638,20 @@
     "contentRevision": "sha256:a259807fb8e5a0efd2e14ce0018c88889662edd27bf0ed18198c4999c1279264"
   },
   {
+    "workId": "0103b643-d138-4f4c-62dc-08df58618a09",
+    "authorName": "Basilius der Große",
+    "title": "1. Homilie über Psalm 14",
+    "directory": "werke/Basilius der Große/Kommentare zu den Psalmen/1. Homilie über Psalm 14",
+    "contentRevision": "sha256:a4bdc051ac28b57d010104294800ed6300e6403efed1c1a3f09ef51fe788f5fc"
+  },
+  {
+    "workId": "39013f63-abf2-439d-62dd-08df58618a09",
+    "authorName": "Basilius der Große",
+    "title": "2. Homilie über Psalm 14 – Gegen die Wucherer",
+    "directory": "werke/Basilius der Große/Kommentare zu den Psalmen/2. Homilie über Psalm 14 – Gegen die Wucherer",
+    "contentRevision": "sha256:8052c2d800d57d8a27ad2042c31e9df0383b3c8b7d812666d9ae82561d12af72"
+  },
+  {
     "workId": "75f5684f-0b96-4876-8858-08df34555aa5",
     "authorName": "Basilius der Große",
     "title": "2. Homilie über das Hexaemeron",
@@ -2231,6 +2252,13 @@
     "title": "Wie die Dinge durch ihr Sein gut sind",
     "directory": "werke/Boethius/Wie die Dinge durch ihr Sein gut sind",
     "contentRevision": "sha256:f4e55c5b8e1f5068ef552ba2e76fc1806d566a87aaec9c619a7169c425c4ee9f"
+  },
+  {
+    "workId": "63437add-3fe1-4844-62e0-08df58618a09",
+    "authorName": "Cassiodor",
+    "title": "Über die Seele",
+    "directory": "werke/Cassiodor/Über die Seele",
+    "contentRevision": "sha256:fc08c807f71053be7e9f01a09213de3c8febbf76b95cc7d0999be468c4cf0646"
   },
   {
     "workId": "b214413c-5d02-4720-4b40-08df38325ec5",
@@ -3577,6 +3605,13 @@
     "contentRevision": "sha256:22e322b53960c6324528789374cb6bc8e7db63b3e5fd1aebb512ceeb567b954f"
   },
   {
+    "workId": "929585e8-73c7-4d57-62de-08df58618a09",
+    "authorName": "Eucherius von Lyon",
+    "title": "Lob der Wüste",
+    "directory": "werke/Eucherius von Lyon/Lob der Wüste",
+    "contentRevision": "sha256:0cef8f4ec3dfd1aa86de6a387aee399886411c101c1016832bed7c7bbf74ac9f"
+  },
+  {
     "workId": "af05db84-d4a2-477b-70be-08df3a508666",
     "authorName": "Eucherius von Lyon",
     "title": "Unterweisungen, Buch 1",
@@ -4800,6 +4835,13 @@
     "title": "45. Rede",
     "directory": "werke/Gregor von Nazianz/Reden/45. Rede",
     "contentRevision": "sha256:acdc564fdd69d5abef12ffc2477db9f8abe3889b32de6407191b6ecee4a5a323"
+  },
+  {
+    "workId": "832b95d6-b77c-424c-62df-08df58618a09",
+    "authorName": "Gregor von Nazianz",
+    "title": "7. Rede – Zum Tod seines Bruders Kaisarios",
+    "directory": "werke/Gregor von Nazianz/Reden/7. Rede – Zum Tod seines Bruders Kaisarios",
+    "contentRevision": "sha256:113d3f62344778584818407c8874399e291549bdd217de59b2333e581073fc04"
   },
   {
     "workId": "834c85f9-3876-4433-b0da-08defd4c3bc2",
@@ -12341,6 +12383,27 @@
     "contentRevision": "sha256:4b7c5dd64331dfc9e7a3fdbbece378e72526196c386c7237974b660b172539e6"
   },
   {
+    "workId": "bac44059-1ab1-4f09-62d9-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 10: Über wahre und falsche Orakel",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 10 Über wahre und falsche Orakel",
+    "contentRevision": "sha256:abeb58b34a773db05a5b774dff7a187284a67a15cada7092e5308a5ef4aef25f"
+  },
+  {
+    "workId": "ba330639-fc9d-464c-62da-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 11: Über das Ende und das Gericht",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 11 Über das Ende und das Gericht",
+    "contentRevision": "sha256:aa90237dc82feabb3275eefcaaf0874573ad3cdcb26e02e195d99d660ab8a4b1"
+  },
+  {
+    "workId": "cc810822-bc97-4152-62db-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 12: Über die praktische Tugend",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 12 Über die praktische Tugend",
+    "contentRevision": "sha256:8303838074c6ea780d51c57d3f09aa8a49fc238e70dc8f13be4162f729445919"
+  },
+  {
     "workId": "13c92001-4c55-4702-62d0-08df58618a09",
     "authorName": "Theodoret von Kyrrhos",
     "title": "Heilung der griechischen Krankheiten, Buch 1: Über den Glauben",
@@ -12367,6 +12430,41 @@
     "title": "Heilung der griechischen Krankheiten, Buch 4: Über die Materie und die Welt",
     "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 4 Über die Materie und die Welt",
     "contentRevision": "sha256:f2294d9b65d76444e1fa131d78d64dfcec634bcef4218f2ddb66d58e7f75ecfc"
+  },
+  {
+    "workId": "e897b190-b0ea-4285-62d4-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 5: Über die Natur des Menschen",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 5 Über die Natur des Menschen",
+    "contentRevision": "sha256:70db2adb54d40400912dcb9591544ccdca58727b0e9b8b45c881c823c083b96c"
+  },
+  {
+    "workId": "36cac707-3723-4f1e-62d5-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 6: Über die göttliche Vorsehung",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 6 Über die göttliche Vorsehung",
+    "contentRevision": "sha256:0afb4c6f49dcd70fb87794d3800fb927af7abf954c19d12dea9a5f0aa8bb2c99"
+  },
+  {
+    "workId": "9b15dd2c-f17e-4d02-62d6-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 7: Über die Opfer",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 7 Über die Opfer",
+    "contentRevision": "sha256:7c73a3afb8541bfdcbe1efcaf18ff53e99d2e26229e8c5f12ccd81441253062b"
+  },
+  {
+    "workId": "adc54b03-2c90-4701-62d7-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 8: Über die Verehrung der Märtyrer",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 8 Über die Verehrung der Märtyrer",
+    "contentRevision": "sha256:533fa5743104ce63ef6bff54134728e736c64ce584bf9e8cf113ef570d1b0eed"
+  },
+  {
+    "workId": "0be32cb6-46ca-4c9f-62d8-08df58618a09",
+    "authorName": "Theodoret von Kyrrhos",
+    "title": "Heilung der griechischen Krankheiten, Buch 9: Über die Gesetze",
+    "directory": "werke/Theodoret von Kyrrhos/Heilung der griechischen Krankheiten/Heilung der griechischen Krankheiten, Buch 9 Über die Gesetze",
+    "contentRevision": "sha256:0ecb9936a3e7c90303d9c84095778be74e66aee9d8532ba38e85ffc4b6138934"
   },
   {
     "workId": "3b568275-29b8-499d-90d4-08df4e310087",
