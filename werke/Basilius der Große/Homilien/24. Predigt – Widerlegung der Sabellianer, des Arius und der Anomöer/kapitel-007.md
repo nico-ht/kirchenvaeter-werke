@@ -1,0 +1,37 @@
+# 24\. Predigt – Widerlegung der Sabellianer, des Arius und der Anomöer – Kapitel 7: Der Geist geht auf unaussprechliche Weise aus dem Vater hervor: Wer ihn nicht ehrt, ehrt auch Sohn und Vater nicht
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-24-predigt-widerlegung-der-sabellianer-des-arius-und-der-anomoeer#kapitel-21470416-1b81-4984-6c4b-08df5a1e1cc6).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Lassen wir aber die Dummheit derer nicht unwiderlegt, die meinen, mit ihrem eigenen Verstand alles erfasst zu haben\. Sie sollen uns also antworten: Was ist denn nun das Wesen der sichtbaren Sonne? Ist sie eines der vier Elemente oder ist sie aus den vieren zusammengesetzt? Nun ist sie aber weder Erde noch Luft noch Wasser noch Feuer\. Denn diese bewegen sich geradlinig – die einen nach oben, die anderen nach unten\. Erde und Wasser ziehen nämlich wegen ihrer Schwere nach unten, Luft und Feuer steigen wegen ihrer Leichtigkeit nach oben\. Die Bewegung der Sonne dagegen ist kreisförmig\. Also ist sie keines der vier Elemente\. Aber sie ist auch nicht aus ihnen zusammengesetzt, weil Zusammengesetztes der Ermüdung unterliegt: Es besteht aus Gegensätzen, und bei der Bewegung ziehen diese Gegensätze einander entgegen\. Die Bewegung der Sonne aber ist unermüdlich und deshalb auch unaufhörlich\.
+
+Also ist sie nicht zusammengesetzt\. Nun ist aber unter den Körpern alles entweder einfach oder zusammengesetzt\. Die Sonne ist aber weder ein einfacher Körper – denn sie bewegt sich nicht geradlinig – noch ein zusammengesetzter – denn sie ermüdet nicht in ihrer Bewegung\. Also gibt es die Sonne gar nicht\! So sehen eure klugen Einteilungen aus, über die jeder lacht, der Augen im Kopf hat\! Und noch einmal: Wie sehen wir Menschen? Indem wir die Abdrücke der sichtbaren Dinge in uns aufnehmen oder indem wir eine Kraft aus uns aussenden? Nun nehmen wir aber weder die Bilder der sichtbaren Dinge auf – wie sollte sich denn die ganze Himmelshalbkugel in der winzigen Öffnung der Pupille abbilden? – noch senden wir etwas aus uns aus – wie sollte denn das Ausgesandte ausreichen, sich über den ganzen Himmel auszubreiten? Wenn wir aber weder die Bilder der sichtbaren Dinge aufnehmen noch irgendeine Kraft aus uns aussenden, dann sehen wir also gar nicht\! Was nun? Soll ich eure Trugschlüsse widerlegen oder euch lieber wünschen, dass eure Schlussfolgerungen für euch wahr werden?
+
+Worin unterscheidet sich von solchen Reden eure Klügelei über den Geist, mit der ihr vor erbärmlichen Weiblein oder den bei den Frauen lebenden Eunuchen prahlt? Hör also nicht gehässig zu\! Wenn der Geist aus Gott ist, wie willst du ihn dann der Schöpfung zuordnen? Du wirst doch wohl nicht behaupten, dass ja auch „alles aus Gott[^bible-8004bff3-f12e-5104-8af2-80ef9f9d6de0]“ ist\! Denn so wie Christus „Gottes“ genannt wird und doch kein Geschöpf ist wie wir – denn „wir gehören Christus, Christus aber gehört Gott[^bible-a0e680c7-c3c2-58fd-8b82-85697a0d7eaf]“, doch in einem anderen Sinn gehören wir Christus, nämlich wie Sklaven einem Herrn, und in einem ganz anderen Sinn gehört Christus Gott, nämlich wie ein Sohn dem Vater –, genau so steht es auch mit dem Geist: Nur weil alles aus Gott ist, ist er nicht auf dieselbe Weise aus Gott wie alles andere\. Denn nur weil es auch „dienende Geister[^bible-723b9473-a02d-5a67-b434-d3e271ad0054]“ gibt, ist der Heilige Geist ihnen noch lange nicht wegen desselben Namens gleich\. Es gibt nämlich nur einen, der wahrhaft Geist ist\.
+
+Wie es nämlich viele Söhne gibt, aber nur einen wahren Sohn, so sind, auch wenn alles „aus Gott“ heißt, im eigentlichen Sinn der Sohn aus Gott und der Geist aus Gott\. Denn der Sohn ist vom Vater ausgegangen[^bible-c6a4569f-b0db-506e-aa55-afd8333df471], und der Geist geht vom Vater aus[^bible-b6edec17-d6b7-57df-849a-84dceb9cc37c] – der Sohn allerdings durch Zeugung aus dem Vater, der Geist aber auf unaussprechliche Weise aus Gott\. Sieh also, wie groß die Gefahr ist, die Herrlichkeit des Beistands kleinzureden\! Der Sohn nimmt die ihm erwiesene Ehre nicht an, wenn der Geist verworfen wird\. „Denn jener[^bible-4cc8f9a0-4444-5314-98d0-52c778cef4d2]“, sagt er, „wird mich verherrlichen[^bible-4cc8f9a0-4444-5314-98d0-52c778cef4d2]“ – nicht wie ein Sklave zusammen mit der Schöpfung\. Denn wenn er ihn einfach zusammen mit allem anderen verherrlichte, hätte es nicht geheißen „jener“\. Hier aber zeigt der Hinweis auf diesen einen die Herrlichkeit, die ihm in einzigartiger Erhabenheit über alles andere dargebracht wird: nicht wie jene, die sagen: „Ehre sei Gott in der Höhe[^bible-85ede09f-3346-5042-974a-f23b7e26b901]“, sondern wie der, der sprach: „Vater, ich habe dich verherrlicht und das Werk vollendet, das du mir gegeben hast\.[^bible-49f6afe8-0745-512b-ab44-cf62a240fe99]“
+
+Und wie der Vater den Sohn verherrlicht, wenn er sagt: „Ich habe dich verherrlicht und werde dich wieder verherrlichen[^bible-40ccb748-13c0-5dfb-a65b-a8b8e7b9c0bb]“, so nimmt auch der Sohn den Geist in seine und des Vaters Gemeinschaft auf\. Oder man zeige mir eine größere Herrlichkeit als diese, und ich gebe zu, dass unsere Gegner in allem recht haben\! „Wer euch verwirft, verwirft mich\.[^bible-126b39a7-d8ec-5756-af27-73b007e48081]“ Warum? Offenkundig wegen des Geistes, der in ihnen wohnt\. Wer also den Geist nicht ehrt, ehrt den Sohn nicht, und „wer den Sohn nicht ehrt, ehrt den Vater nicht\.[^bible-fad6541c-9547-5fd3-a9a6-773c59220d90]“ So ist also der Unverstand gegenüber einem einzigen Stück unseres Glaubens die Leugnung der gesamten Gottheit\. Wenn der Geist geschaffen ist, dann ist er nicht göttlich\. Nun heißt es aber: „Der göttliche Geist ist es, der mich gemacht hat\.[^bible-9bb51ffa-4672-52b0-829f-be0a69c120c6]“ Und: „Gott erfüllte Beseleel mit dem göttlichen Geist der Weisheit und des Verstandes\.[^bible-c416238a-18e8-512c-93d1-495ef56546c6]“ Wo also siehst du „das Göttliche“ näher stehen – bei der Schöpfung oder bei der Gottheit?
+
+Wenn bei der Schöpfung, dann musst du auch den Vater unseres Herrn Jesus Christus ein Geschöpf nennen, denn über ihn steht geschrieben: „seine ewige Kraft und Göttlichkeit[^bible-db1543d4-937c-5d4b-8a8c-29eec15e616c]“\. Wenn aber bei der Gottheit, dann hör auf mit der Lästerung und erkenne die Würde des Geistes an\! Bist du denn so unverständig, dass dich nicht einmal dieses Wort selbst zu würdigen Gedanken über den Geist führt?
+
+## Bibelverweise
+
+[^bible-126b39a7-d8ec-5756-af27-73b007e48081]: Lk 10,16
+[^bible-40ccb748-13c0-5dfb-a65b-a8b8e7b9c0bb]: Joh 12,28
+[^bible-49f6afe8-0745-512b-ab44-cf62a240fe99]: Joh 17,4
+[^bible-4cc8f9a0-4444-5314-98d0-52c778cef4d2]: Joh 16,14
+[^bible-723b9473-a02d-5a67-b434-d3e271ad0054]: Hebr 1,14
+[^bible-8004bff3-f12e-5104-8af2-80ef9f9d6de0]: 1Kor 11,12
+[^bible-85ede09f-3346-5042-974a-f23b7e26b901]: Lk 2,14
+[^bible-9bb51ffa-4672-52b0-829f-be0a69c120c6]: Hi 33,4
+[^bible-a0e680c7-c3c2-58fd-8b82-85697a0d7eaf]: 1Kor 3,23
+[^bible-b6edec17-d6b7-57df-849a-84dceb9cc37c]: Joh 15,26
+[^bible-c416238a-18e8-512c-93d1-495ef56546c6]: Ex 31,3
+[^bible-c6a4569f-b0db-506e-aa55-afd8333df471]: Joh 16,27
+[^bible-db1543d4-937c-5d4b-8a8c-29eec15e616c]: Röm 1,20
+[^bible-fad6541c-9547-5fd3-a9a6-773c59220d90]: Joh 5,23
