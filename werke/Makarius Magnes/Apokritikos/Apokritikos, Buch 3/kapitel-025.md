@@ -1,0 +1,26 @@
+# Apokritikos, Buch 3 – Kapitel 25: Mit dem Versetzen von Bergen meint Christus die Vertreibung der Dämonen durch die Kraft des Glaubens
+
+Autor: Makarius Magnes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/makarius-magnes/apokritikos-buch-3#kapitel-21c9237b-5305-4730-0b75-08df5d3d3e08).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nun will ich den nächsten Satz erklären, in dem es heißt: „Wenn ihr Glauben habt wie ein Senfkorn, werdet ihr zu diesem Berg sagen: ‚Heb dich empor und wirf dich ins Meer\!‘, und euer ausgesprochenes Wort wird nicht machtlos bleiben\.[^bible-f77c5691-45c1-51c7-9c42-0402b151dbe1]“
+
+Es ist die Gewohnheit von Lehrern, ihre Schüler genau das ausführen zu lehren, was sie selbst verstehen und zu tun pflegen\. Wenn ein Lehrer aber seine Schüler auffordert, etwas zu betreiben, wovon nirgends berichtet wird, dass er es selbst getan hätte, dann handelt er nicht wie ein Lehrer, sondern wie ein hinterlistiger Verführer, der andere zu Dingen zwingt, die er nachweislich selbst nie vollbracht hat\. Doch auch der Lernende wird nicht annehmen, was der Lehrer selbst nicht tut\. Denn es gehört sich nicht für einen Schüler, etwas anderes zu tun als das, was er seinen Lehrer sagen und tun sieht\. Welchen körperlichen Berg hat Christus also von der Stelle bewegt? Welchen sichtbaren Hügel hat er erschüttert? Welche Anhöhe Palästinas hat er jemals ins Wanken gebracht, sodass die Jünger es bei ihm gesehen und nachgeahmt hätten? Wenn er aber offensichtlich selbst nie etwas Derartiges getan hat, wie konnte er dann zu seinen Vertrauten sagen: „Ihr werdet zu diesem Berg sagen: ‚Heb dich empor und wirf dich ins Meer\!‘[^bible-a034cf61-231e-5ecd-8b48-20cb20c50a44]“? Und welchen Sinn und Zusammenhang hätte überhaupt eine solche Aussage, einen Berg, der seit Ewigkeit durch die Schöpferkraft verwurzelt ist, ins Meer zu versetzen? Selbst wenn der Gläubige dazu imstande wäre, erlaubt doch das Gesetz der Weltordnung nicht, die Kunst der allweisen Kraft umzustoßen, wie die Schrift sagt: „Er hat den Erdkreis befestigt, sodass er nicht wanken wird\.[^bible-1d1102d3-fdfd-5891-ba52-e8afe9339f52]“
+
+Es wird ja berichtet, dass die Apostel durch das Übermaß ihres Glaubens die vier Himmelsrichtungen der Welt ihrer Vollmacht unterworfen haben\. Und ihr Glaube glich nicht bloß einem Senfkorn, sondern der Größe eines gewaltigen, über die Wolken ragenden Berggipfels\. Und sie vermochten so viel, dass sie Städte von einem Ende der Erde bis zum anderen allein durch den Glauben unterwarfen\. Nirgendwo aber haben sie einen sichtbaren Berg von seinem Platz gerückt – nicht den Parnass, nicht den Olymp, nicht den Ida, nicht den Gargaron, nicht den Taurus, nicht den Bosporus, nicht den Berg Sinai\. Viele geistige Berge hingegen haben sie von vielen Menschen weggewälzt, indem sie die sich wie Berge auftürmenden Dämonen vertrieben, die auf den Menschen lasteten\. Tatsächlich sagte auch einer der Propheten, als er im Namen Gottes gegen den geistigen Berg kämpfte: „Siehe, ich komme über dich, du verderbter Berg, spricht der Herr, der du die ganze Erde verdirbst\.[^bible-0bf7bef7-725e-5e18-8700-fc9a6199be80]“
+
+Damit dir das Gesagte aber noch klarer wird, will ich dir den eigentlichen Zusammenhang von Anfang an erzählen\. Damals hatte Jesus gerade einen schweren Dämon aus dem sogenannten mondsüchtigen Knaben ausgetrieben, gleich nachdem er vom sichtbaren Berg herabgestiegen war\. Als seine Jünger ihn fragten: „Wie kommt es, dass wir den Knaben nicht von dem Dämon befreien konnten?[^bible-ff34440c-4f78-598d-a7d7-907922e8bc82]“, antwortete er ihnen: „Wegen eures Kleinglaubens\. Amen, ich sage euch: Wenn ihr Glauben habt wie ein Senfkorn, werdet ihr zu diesem Berg sagen[^bible-f77c5691-45c1-51c7-9c42-0402b151dbe1]“ – nicht einfach zu irgendeinem Berg, sondern hinweisend zu „diesem, den ich eben von dem Geplagten wegbewegt habe“\! Hätte er nämlich ohne Artikel gesagt: „Ihr werdet zu einem Berg sagen: ‚Heb dich empor und wirf dich ins Meer\!‘“, dann hätte man meinen können, er spreche von einem körperlichen Berg\. Da er es aber mit dem bestimmten Artikel sagte, zeigte er, dass er von dem Dämon sprach und von jeder Höhe, die sich gegen die Erkenntnis Gottes erhebt[^bible-ef1a7ad1-d99b-5b31-b88d-f232c73747a2]\. Viele solcher Hochmütigen hat Jesus ja bereits wie gewaltige Berge aus der menschlichen Lebensweise und Gemeinschaft herausgerissen und ins Meer geworfen, als er die sogenannten Legionen mitsamt den Schweinen den Abhang hinunter ins Meer schleuderte[^bible-536d920d-0049-5568-a8a5-1fe2ec2a2caf]\. Bildlich meinte er also hier die Anhöhe des Dämons, die sich gegen die Menschen aufgetürmt hatte\. Und genau so aufrichtig musst du dieses Wort annehmen\.
+
+## Bibelverweise
+
+[^bible-0bf7bef7-725e-5e18-8700-fc9a6199be80]: Jer 28,25
+[^bible-1d1102d3-fdfd-5891-ba52-e8afe9339f52]: Ps 92,1
+[^bible-536d920d-0049-5568-a8a5-1fe2ec2a2caf]: Mk 5,9–Mk 5,13
+[^bible-a034cf61-231e-5ecd-8b48-20cb20c50a44]: Mt 21,21
+[^bible-ef1a7ad1-d99b-5b31-b88d-f232c73747a2]: 2Kor 10,5
+[^bible-f77c5691-45c1-51c7-9c42-0402b151dbe1]: Mt 17,20
+[^bible-ff34440c-4f78-598d-a7d7-907922e8bc82]: Mt 17,19

@@ -1,0 +1,17 @@
+# Apokritikos, Buch 3 – Kapitel 19: Der Gegner sieht einen Widerspruch darin, dass Jesus Petrus als Satan verwirft und ihm die Kirche anvertraut
+
+Autor: Makarius Magnes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/makarius-magnes/apokritikos-buch-3#kapitel-95e20d6a-2505-461d-0b6f-08df5d3d3e08).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn dergleichen so wahllos und weitschweifig dahergeredet wird, erregt es begreiflicherweise großen Widerwillen und entfacht gleichsam selbst den Streit des Widerspruchs gegen sich selbst\. Will nämlich jemand, als griffe er es an einer Straßenkreuzung auf, auch jenes Wort aus jenen Evangelien wiedergeben, das Jesus Petrus entgegenschleudert: „Geh weg hinter mich, Satan\! Du bist mir ein Anstoß, denn du sinnst nicht auf das, was Gottes ist, sondern auf das, was der Menschen ist[^bible-46ed47b8-1f19-5800-944f-9dd4ec1ff7ee]“, und dann an einer anderen Stelle: „Du bist Petrus, und auf diesen Felsen werde ich meine Kirche bauen, und dir werde ich die Schlüssel des Himmelreichs geben[^bible-ab438499-1ef8-5ebb-928a-4f0272da4fc7]“ – nun, wenn er Petrus derart verurteilt hat, dass er ihn sogar Satan nannte, der nach hinten geworfen wird, und einen Anstoß, der nicht das geringste göttliche Denken in sich trägt, und ihn als einen, der tödlich gefehlt hat, so verächtlich fortjagte, dass er ihn fortan nicht einmal mehr vor Augen haben wollte, sondern ihn nach hinten in den Haufen der Verworfenen und Namenlosen stieß: Welches härtere Urteil als diesen Spruch soll man noch gegen den obersten und ersten der Jünger erwarten? Wenn also jemand das bei nüchternem Verstand gründlich durchkaut und dann, als hätte Christus die gegen Petrus geschleuderten Worte vergessen, das „Du bist Petrus, und auf diesen Felsen werde ich meine Kirche bauen[^bible-da6ceb30-54b4-5b4b-9078-02eac4757c5e]“ und das „Dir werde ich die Schlüssel des Himmelreichs geben[^bible-996009c3-ae69-5937-b0fb-d89b3dbfb123]“ zu hören bekommt – wird er da nicht laut auflachen, dass es ihm den Mund aufreißt? Wird er nicht schallend wie auf einer Theaterbühne losprusten? Wird er nicht spöttisch reden, nicht noch heftiger zischen? Wird er den Umstehenden nicht lauthals zurufen: „Entweder war er betrunken, vom Wein benebelt, und lallte verwerfliches Zeug, als er Petrus Satan nannte, oder er malte sich Träume aus in den Einbildungen des Schlafes, als er ihn zum Schlüsselbewahrer des Reiches machte“? Was für ein Petrus soll denn imstande sein, das Fundament der Kirche zu tragen, wo er doch zehntausendmal aus Leichtfertigkeit seiner Gesinnung ins Wanken geriet? Welcher feste Gedanke wurde je bei ihm entdeckt, oder wo hat er eine unerschütterliche Klugheit bewiesen – er, der wegen Jesus das Wörtchen einer armseligen Magd hörte und jämmerlich zitterte, er, der dreimal falsch schwor, ohne dass eine große Not auf ihm lastete? Wenn er also den Mann, der am eigentlichen Hauptpunkt der Frömmigkeit so zu Fall kam, vorausschauend zu Recht Satan nannte, dann überträgt er ihm doch wieder widersinnig, als wüsste er nicht mehr, was er getan hat, die Vollmacht über die Spitze des Ganzen\.
+
+## Bibelverweise
+
+[^bible-46ed47b8-1f19-5800-944f-9dd4ec1ff7ee]: Mt 16,23
+[^bible-996009c3-ae69-5937-b0fb-d89b3dbfb123]: Mt 16,19
+[^bible-ab438499-1ef8-5ebb-928a-4f0272da4fc7]: Mt 16,18–Mt 16,19
+[^bible-da6ceb30-54b4-5b4b-9078-02eac4757c5e]: Mt 16,18
