@@ -910,6 +910,13 @@
     "contentRevision": "sha256:68508ae036eb298e3cbcc531c45ad95d7803befb798b2a5b2fd33c69eece3f8f"
   },
   {
+    "workId": "e0c9e1b1-789e-4b0f-6a3b-08df595a1194",
+    "authorName": "Athanasius",
+    "title": "Tomus an die Antiochener",
+    "directory": "werke/Athanasius/Tomus an die Antiochener",
+    "contentRevision": "sha256:e9cf5e13a2740f15db68d0645a87dab19ac3df4eb7944b798531330ca418c727"
+  },
+  {
     "workId": "5de582ea-b312-4957-e6f7-08df5764d704",
     "authorName": "Athanasius",
     "title": "Trostbrief an Abt Orsisius zum Tod Theodors",
@@ -1491,6 +1498,13 @@
     "contentRevision": "sha256:d3323965afb923844311de594c96171d88ddc579e405ef4be2d445a12b27aafd"
   },
   {
+    "workId": "2beca271-542d-4ede-6a3a-08df595a1194",
+    "authorName": "Augustinus",
+    "title": "Predigt über das Glaubensbekenntnis (De symbolo ad catechumenos)",
+    "directory": "werke/Augustinus/Predigten/Predigt über das Glaubensbekenntnis (De symbolo ad catechumenos)",
+    "contentRevision": "sha256:b19da0dd32294aacb01e730519edd4bb5872058695e9f976ef9f68a6b4c797ba"
+  },
+  {
     "workId": "fbd60f17-9eed-44b9-ef79-08df374b6d26",
     "authorName": "Augustinus",
     "title": "Redewendungen im Heptateuch, Buch 2: Redewendungen in Exodus",
@@ -1645,6 +1659,13 @@
     "contentRevision": "sha256:a4bdc051ac28b57d010104294800ed6300e6403efed1c1a3f09ef51fe788f5fc"
   },
   {
+    "workId": "74bea096-2580-4533-737a-08df59085f94",
+    "authorName": "Basilius der Große",
+    "title": "1. Homilie über das Fasten",
+    "directory": "werke/Basilius der Große/Homilien/1. Homilie über das Fasten",
+    "contentRevision": "sha256:3d7ff0810b09c852127274e28c729a7d857ccf962392adb198dbe72206f998ca"
+  },
+  {
     "workId": "39013f63-abf2-439d-62dd-08df58618a09",
     "authorName": "Basilius der Große",
     "title": "2. Homilie über Psalm 14 – Gegen die Wucherer",
@@ -1652,11 +1673,25 @@
     "contentRevision": "sha256:8052c2d800d57d8a27ad2042c31e9df0383b3c8b7d812666d9ae82561d12af72"
   },
   {
+    "workId": "3721ea98-8064-46f0-737b-08df59085f94",
+    "authorName": "Basilius der Große",
+    "title": "2. Homilie über das Fasten",
+    "directory": "werke/Basilius der Große/Homilien/2. Homilie über das Fasten",
+    "contentRevision": "sha256:93a8c8199d9904bb32dc6ff5d4626534cee9abbc56162cf2808ca7f808661409"
+  },
+  {
     "workId": "75f5684f-0b96-4876-8858-08df34555aa5",
     "authorName": "Basilius der Große",
     "title": "2. Homilie über das Hexaemeron",
     "directory": "werke/Basilius der Große/Homilien über das Hexaemeron/2. Homilie über das Hexaemeron",
     "contentRevision": "sha256:9f39da5bf4c5a0f472319d154306b6f31435938c649121d064102b516117f3a8"
+  },
+  {
+    "workId": "b29453ee-1b0c-4b07-1b86-08df5a1e0158",
+    "authorName": "Basilius der Große",
+    "title": "24. Predigt – Widerlegung der Sabellianer, des Arius und der Anomöer",
+    "directory": "werke/Basilius der Große/Homilien/24. Predigt – Widerlegung der Sabellianer, des Arius und der Anomöer",
+    "contentRevision": "sha256:466ec6255c8bcee16d28685a2841cfa1963bed5b09aef7af79511bff6b5bc572"
   },
   {
     "workId": "e1cbb0d8-be58-43b1-8859-08df34555aa5",
@@ -1722,11 +1757,25 @@
     "contentRevision": "sha256:1c7b51cbe084f0953ecd5433bb08308615cce42997225ec55337eec71cbda1f7"
   },
   {
+    "workId": "453f4d21-9033-4faf-7379-08df59085f94",
+    "authorName": "Basilius der Große",
+    "title": "Gib acht auf dich selbst (Homilie 3)",
+    "directory": "werke/Basilius der Große/Homilien/Gib acht auf dich selbst (Homilie 3)",
+    "contentRevision": "sha256:424c3bc98d399e1490d3dae5787b758b2bef114e831195ad3608fb9980fcc464"
+  },
+  {
     "workId": "d58df1c2-e7cb-4f19-78f7-08dea90fa10a",
     "authorName": "Basilius der Große",
     "title": "Homilie 1, Hexaemeron",
     "directory": "werke/Basilius der Große/Hexaemeron/Homilie 1, Hexaemeron",
     "contentRevision": "sha256:e8ff6d70c754ac23de4d2ca3b05a689a3d76ae83820dc3ec85bab3e34793fc8e"
+  },
+  {
+    "workId": "7dc057cf-df62-4be7-3260-08dee5b603e4",
+    "authorName": "Basilius der Große",
+    "title": "Homilie 14",
+    "directory": "werke/Basilius der Große/Homilien/Homilie 14",
+    "contentRevision": "sha256:ca4f42659c8de87768901cad1425a9eb49cdc66bd58f09b462901cdf1e8c43ad"
   },
   {
     "workId": "a2b90da7-cfc5-4d73-6191-08df382da9a2",
@@ -1741,6 +1790,13 @@
     "title": "Homilie gegen die Zornigen",
     "directory": "werke/Basilius der Große/Homilien/Homilie gegen die Zornigen",
     "contentRevision": "sha256:2bbf6048e80a4ad5c3ff32bd247cdc1119c09a04648f7306e863681cd1cecb24"
+  },
+  {
+    "workId": "82e1341b-fd89-4707-6a3e-08df595a1194",
+    "authorName": "Basilius der Große",
+    "title": "Homilie in Hungersnot und Dürre (Homilie 8)",
+    "directory": "werke/Basilius der Große/Homilien/Homilie in Hungersnot und Dürre (Homilie 8)",
+    "contentRevision": "sha256:443e2b9a668fcd701de597fbe890961f2448e8a9dd4757555a4636ec882478c6"
   },
   {
     "workId": "629282b5-fecc-40b4-49f9-08df14d31b95",
@@ -1769,6 +1825,20 @@
     "title": "Über den Heiligen Geist",
     "directory": "werke/Basilius der Große/Über den Heiligen Geist",
     "contentRevision": "sha256:58f25a28ab4f3dfc32eeb289af2316676f330f29309bfbb3b9a3402c63e29148"
+  },
+  {
+    "workId": "9b9600d0-a8c6-431d-6a3c-08df595a1194",
+    "authorName": "Basilius der Große",
+    "title": "Über die Dankbarkeit (Homilie 4)",
+    "directory": "werke/Basilius der Große/Homilien/Über die Dankbarkeit (Homilie 4)",
+    "contentRevision": "sha256:e7cf10a549cc76f3a9faf83e8e8bbef86a33fb5475c6387d6b8a258f0a2a963e"
+  },
+  {
+    "workId": "55552f09-05f5-4adf-6a3d-08df595a1194",
+    "authorName": "Basilius der Große",
+    "title": "Über die Märtyrerin Julitta und die Dankbarkeit (Homilie 5)",
+    "directory": "werke/Basilius der Große/Homilien/Über die Märtyrerin Julitta und die Dankbarkeit (Homilie 5)",
+    "contentRevision": "sha256:f99e486abe307a6b5cc7eb2bd9bd448a40d1a01b13d5b618f07269a7b2844ea7"
   },
   {
     "workId": "894a5bcf-2a50-4977-90c8-08de390c5250",
@@ -2147,6 +2217,13 @@
     "title": "Auslegung zu Esra und Nehemia, Buch 3",
     "directory": "werke/Bede Venerabilis/Auslegung zu Esra und Nehemia/Auslegung zu Esra und Nehemia, Buch 3",
     "contentRevision": "sha256:6125ef1cf5b3cb74609bee51333da4b0c4198bd1d0c055a11f92c59b2870fefb"
+  },
+  {
+    "workId": "4d60fa9a-fe95-4f26-1b85-08df5a1e0158",
+    "authorName": "Bede Venerabilis",
+    "title": "Fünf Fragen zu Apg 1–19",
+    "directory": "werke/Bede Venerabilis/Fünf Fragen zu Apg 1–19",
+    "contentRevision": "sha256:2fb5d4257303cc2604fc57d6ca6cd46e2c64963fce979691fe71225eb3852946"
   },
   {
     "workId": "59d53fb7-3f3b-4586-4964-08df4faa0a0a",
@@ -3343,7 +3420,7 @@
     "authorName": "Cyprian von Karthago",
     "title": "Über die Einheit der Kirche",
     "directory": "werke/Cyprian von Karthago/Über die Einheit der Kirche",
-    "contentRevision": "sha256:2fe9442dcae8ba52757c072a0daeae87c0d3acfdeeae898519becc0a985d8ca1"
+    "contentRevision": "sha256:8e90cf5068884cff35cbf9823b593805b52db9d89921d11bbb7a2eede7bdd51b"
   },
   {
     "workId": "c0852d75-d223-450e-ccc5-08dd2abb5377",
@@ -4828,6 +4905,34 @@
     "title": "14. Rede: Über die Armenliebe",
     "directory": "werke/Gregor von Nazianz/Reden/14. Rede Über die Armenliebe",
     "contentRevision": "sha256:bcdd5ab088deda7cecd83a2b303ce7be7123783877f2dec0ed503627aab61f84"
+  },
+  {
+    "workId": "2e126c9b-8e78-4507-325e-08dee5b603e4",
+    "authorName": "Gregor von Nazianz",
+    "title": "32. Rede",
+    "directory": "werke/Gregor von Nazianz/Reden/32. Rede",
+    "contentRevision": "sha256:dad732651419071fcc6b3cb10dcb7aa35c12e7fda8e0f0334d84e5a4883b0316"
+  },
+  {
+    "workId": "82e85a5f-8f05-4e40-737c-08df59085f94",
+    "authorName": "Gregor von Nazianz",
+    "title": "37. Rede – Über Ehe, Scheidung und Enthaltsamkeit",
+    "directory": "werke/Gregor von Nazianz/Reden/37. Rede – Über Ehe, Scheidung und Enthaltsamkeit",
+    "contentRevision": "sha256:b233f538a48acb66d28216a7e3b9840d3a0681e91efb38b8e540cb97b3cb2e9a"
+  },
+  {
+    "workId": "b4a12767-6fcf-4e16-6a3f-08df595a1194",
+    "authorName": "Gregor von Nazianz",
+    "title": "38. Rede – Über die Geburt des Erlösers",
+    "directory": "werke/Gregor von Nazianz/Reden/38. Rede – Über die Geburt des Erlösers",
+    "contentRevision": "sha256:32d83a3952e5337f0e3402ddbc3c1ff6284d1e364bac175a005393d6c295c143"
+  },
+  {
+    "workId": "0ee8be11-baa4-4c8f-7378-08df59085f94",
+    "authorName": "Gregor von Nazianz",
+    "title": "41. Rede – Zum Pfingstfest",
+    "directory": "werke/Gregor von Nazianz/Reden/41. Rede – Zum Pfingstfest",
+    "contentRevision": "sha256:e9838e8f7fc86a17ba31139743856be2080ec3cbbc73795237433aaad673707d"
   },
   {
     "workId": "ea24d8fc-2cfc-4cdd-0d17-08deaac01ae8",
@@ -8243,7 +8348,7 @@
     "authorName": "Justin der Märtyrer",
     "title": "Über die Auferstehung",
     "directory": "werke/Justin der Märtyrer/Über die Auferstehung",
-    "contentRevision": "sha256:d1e1d332c5bf64513881174a8232f44a114b55d7259a161b96cd1e305a1b49ac"
+    "contentRevision": "sha256:8d4b63080bc3c406b35b80b0b04de3e69f4e07a23ff5652707a33d1b26dfdc5b"
   },
   {
     "workId": "6f78ee5b-934d-44cb-9d67-08df57c4ebf2",
@@ -8727,6 +8832,27 @@
     "title": "Apokritikos, Buch 1",
     "directory": "werke/Makarius Magnes/Apokritikos/Apokritikos, Buch 1",
     "contentRevision": "sha256:52e2425f7c68b1d8486fb2d900fba3a6d853044cae48f2d12bec3d9fa3ce4f88"
+  },
+  {
+    "workId": "60131b4c-3227-4b46-e1e3-08df5d3c684e",
+    "authorName": "Makarius Magnes",
+    "title": "Apokritikos, Buch 2",
+    "directory": "werke/Makarius Magnes/Apokritikos/Apokritikos, Buch 2",
+    "contentRevision": "sha256:7a093672d1e9c47baa370482c2cc3cfc7e036b8eed5e2934f123946bc5b98ed9"
+  },
+  {
+    "workId": "7e8e806c-0447-4d9f-35ad-08df28a55220",
+    "authorName": "Makarius Magnes",
+    "title": "Apokritikos, Buch 3",
+    "directory": "werke/Makarius Magnes/Apokritikos/Apokritikos, Buch 3",
+    "contentRevision": "sha256:b4412aad8067b0e9c0f8cffa018a08310bf85497ff883c4aa14494797e5ba8ed"
+  },
+  {
+    "workId": "7e3d9662-27a8-4b7c-9591-08deb3464589",
+    "authorName": "Makarius Magnes",
+    "title": "Apokritikos, Buch 4",
+    "directory": "werke/Makarius Magnes/Apokritikos/Apokritikos, Buch 4",
+    "contentRevision": "sha256:a1fa7cafb2549880c298ae403841cd4bfcf676ccf9a7503cdd53ad41350ce883"
   },
   {
     "workId": "acf39bc7-ab45-4fe4-8ca3-08dd754e948a",
@@ -10420,7 +10546,7 @@
     "authorName": "Origenes",
     "title": "Gegen Celsus, Buch 1",
     "directory": "werke/Origenes/Gegen Celsus/Gegen Celsus, Buch 1",
-    "contentRevision": "sha256:04991b36a6617e1a60cee43f03f3e44223f0f657f7c7f00be7a090e30bb599c8"
+    "contentRevision": "sha256:ab89e64ec0accf6be2ecaf92604a81aa13d62b0a036fada627aeb64a358228e8"
   },
   {
     "workId": "276dda71-5b9f-409e-a2b0-08ddecb317c5",

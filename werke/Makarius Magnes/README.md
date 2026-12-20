@@ -6,4 +6,4 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Apokritikos](Apokritikos/) · 1 Werk
+- [Apokritikos](Apokritikos/) · 4 Werke

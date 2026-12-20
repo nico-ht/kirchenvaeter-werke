@@ -14,6 +14,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Fünf Fragen zu Apg 1–19](F%C3%BCnf%20Fragen%20zu%20Apg%201%E2%80%9319/) · 5 Kapitel
 - [Kommentar zu Tobit](Kommentar%20zu%20Tobit/) · 1 Kapitel
 - [Kommentar zur Apostelgeschichte](Kommentar%20zur%20Apostelgeschichte/) · 29 Kapitel
 - [Nachträge zur Apostelgeschichte](Nachtr%C3%A4ge%20zur%20Apostelgeschichte/) · 29 Kapitel

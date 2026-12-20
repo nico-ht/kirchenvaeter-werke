@@ -10,7 +10,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Die wörtliche Auslegung von Genesis](Die%20w%C3%B6rtliche%20Auslegung%20von%20Genesis/) · 12 Werke
 - [Fragen zum Heptateuch](Fragen%20zum%20Heptateuch/) · 7 Werke
 - [Gegen die Akademiker](Gegen%20die%20Akademiker/) · 3 Werke
-- [Predigten](Predigten/) · 51 Werke
+- [Predigten](Predigten/) · 52 Werke
 - [Redewendungen im Heptateuch](Redewendungen%20im%20Heptateuch/) · 1 Werk
 - [Über Genesis gegen die Manichäer](%C3%9Cber%20Genesis%20gegen%20die%20Manich%C3%A4er/) · 2 Werke
 - [Über die Bergpredigt des Herrn](%C3%9Cber%20die%20Bergpredigt%20des%20Herrn/) · 2 Werke
