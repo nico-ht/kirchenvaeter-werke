@@ -1,0 +1,25 @@
+# Predigt über das Glaubensbekenntnis \(De symbolo ad catechumenos\) – Kapitel 1: Das Glaubensbekenntnis erschließt den Glauben an den allmächtigen Schöpfer und die Erlösung vom Sündenfall
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-predigt-ueber-das-glaubensbekenntnis#kapitel-6bb306d9-927c-403a-a861-08df595a1964).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Empfangt, meine Kinder, die Glaubensregel, die Glaubensbekenntnis heißt\. Und wenn ihr es empfangen habt, schreibt es in euer Herz und sagt es euch täglich selbst auf: Bevor ihr schlafen geht, bevor ihr hinausgeht, wappnet euch mit eurem Glaubensbekenntnis\. Niemand schreibt das Glaubensbekenntnis auf, um es abzulesen\. Vielmehr soll zum Wiederholen, damit das Vergessen nicht etwa auslöscht, was der Eifer weitergegeben hat, euer Gedächtnis euer Buch sein\. Was ihr hören werdet, das werdet ihr glauben, und was ihr geglaubt habt, das werdet ihr auch mit der Zunge wiedergeben\. Denn der Apostel sagt: „Mit dem Herzen glaubt man zur Gerechtigkeit, mit dem Mund aber geschieht das Bekenntnis zur Rettung\.[^bible-739c17a1-6a53-5620-be42-3106b001319e]“ Genau das ist das Glaubensbekenntnis, das ihr durchgehen und aufsagen werdet\. Diese Worte, die ihr gehört habt, sind über die göttlichen Schriften verstreut, aber von dort wurden sie gesammelt und in eins zusammengefasst, damit das Gedächtnis langsamer Menschen nicht überfordert wird und jeder Mensch sagen und behalten kann, was er glaubt\. Habt ihr denn erst jetzt gehört, dass Gott allmächtig ist?
+
+Doch ihr fangt erst an, ihn als Vater zu haben, wenn ihr durch die Mutter Kirche geboren seid\. Deshalb habt ihr es schon empfangen, bedacht und im Bedenken behalten, sodass ihr sagt: „Ich glaube an Gott, den allmächtigen Vater\.“ Gott ist allmächtig, und obwohl er allmächtig ist, kann er nicht sterben, nicht getäuscht werden, nicht lügen und, wie der Apostel sagt, „sich selbst nicht verleugnen[^bible-e251b04b-0caf-5721-be9d-0410c47a66a8]“\. Wie vieles kann er nicht, und dennoch ist er allmächtig – ja, gerade deshalb ist er allmächtig, weil er das alles nicht kann\. Denn wenn er sterben könnte, wäre er nicht allmächtig\. Wenn er lügen, getäuscht werden, täuschen oder Unrecht tun könnte, wäre er nicht allmächtig, denn wenn so etwas in ihm wäre, wäre er nicht würdig gewesen, allmächtig zu sein\. Kurz gesagt: Unser allmächtiger Vater kann nicht sündigen\. Er tut, was immer er will – genau das ist Allmacht\. Er tut, was immer er Gutes will, was immer er Gerechtes will\. Was aber Böses geschieht, das will er nicht\.
+
+Niemand leistet dem Allmächtigen Widerstand, sodass er nicht täte, was er will\. Er selbst hat Himmel und Erde gemacht, das Meer und alles, was darin ist[^bible-3e7c5780-5317-5d32-89a0-58a32070c4cc], das Unsichtbare und das Sichtbare: das Unsichtbare, wie im Himmel die Throne, Herrschaften, Mächte, Gewalten[^bible-5bc939c6-646f-517b-b2e1-55e54df8d2f7], Erzengel und Engel – wenn wir recht leben, unsere Mitbürger\. Am Himmel machte er das Sichtbare: Sonne, Mond und Sterne\. Mit ihren Landtieren schmückte er die Erde, erfüllte die Luft mit den Vögeln, die Erde mit den gehenden und kriechenden Tieren, das Meer mit den schwimmenden – alles erfüllte er mit den ihm eigenen Geschöpfen\. Er schuf auch den Menschen nach seinem Bild und seiner Ähnlichkeit[^bible-2d09d5e6-6e9e-56b0-af13-3f883a654428] im Geist\. Denn dort liegt das Bild Gottes, und darum kann der Geist selbst nicht einmal von sich selbst ganz erfasst werden, wo das Bild Gottes ist\. Dazu wurden wir geschaffen, dass wir über die übrigen Geschöpfe herrschen, aber durch die Sünde sind wir im ersten Menschen gefallen und alle in das Erbe des Todes geraten\.
+
+Wir sind erniedrigte Sterbliche geworden, erfüllt von Ängsten und Irrtümern – als verdiente Folge der Sünde, und mit diesem Verschulden und dieser Schuld wird jeder Mensch geboren\. Deshalb werden, wie ihr heute gesehen habt und wie ihr wisst, auch die kleinen Kinder angeblasen und exorziert, damit die feindliche Macht des Teufels von ihnen vertrieben wird, die den Menschen getäuscht hat, um die Menschen in Besitz zu nehmen\. In den kleinen Kindern wird also nicht Gottes Geschöpf exorziert oder angeblasen, sondern jener, unter dem alle stehen, die mit Sünde geboren werden, denn er ist der Fürst der Sünder\. Und darum wurde wegen des einen, der gefallen ist und alle in den Tod gestürzt hat[^bible-c2b7b302-d1db-5d53-80ca-1a1e67e19c81], ein einziger ohne Sünde gesandt, der alle, die an ihn glauben, zum Leben führt und sie von der Sünde befreit\.
+
+## Bibelverweise
+
+[^bible-2d09d5e6-6e9e-56b0-af13-3f883a654428]: Gen 1,26
+[^bible-3e7c5780-5317-5d32-89a0-58a32070c4cc]: Ps 145,6
+[^bible-5bc939c6-646f-517b-b2e1-55e54df8d2f7]: Kol 1,16
+[^bible-739c17a1-6a53-5620-be42-3106b001319e]: Röm 10,10
+[^bible-c2b7b302-d1db-5d53-80ca-1a1e67e19c81]: Röm 5,12
+[^bible-e251b04b-0caf-5721-be9d-0410c47a66a8]: 2Tim 2,13
