@@ -1,0 +1,26 @@
+# Gib acht auf dich selbst \(Homilie 3\) – Kapitel 1: Warum Gott besondere Wachsamkeit über das Herz gebietet: Sünde kann sich im Gedanken augenblicklich vollziehen
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-gib-acht-auf-dich-selbst#kapitel-1b282d26-9c70-40ba-d27e-08df5907a91c).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Gott, unser Schöpfer, hat uns den Gebrauch der Sprache gegeben, damit wir einander die Absichten unserer Herzen öffnen und unserer gemeinschaftlichen Natur gemäß jeder dem Nächsten mitteilen, was wir wie aus verborgenen Vorratskammern unseres Herzens an Gedanken hervorholen\. Lebten wir nämlich mit unverhüllter Seele, würden wir einander sofort durch unsere Gedanken begegnen\. Weil unsere Seele aber unter dem Vorhang des Fleisches verborgen ihre Vorstellungen bildet, braucht sie Worte und Namen, um ans Licht zu bringen, was in der Tiefe liegt\.
+
+Sobald unser Gedanke also eine artikulierte Stimme annimmt, besteigt er das Wort wie eine Fähre, durchquert die Luft und geht vom Sprecher zum Hörer über\. Findet das Wort dort tiefe Stille und Ruhe vor, legt es in den Ohren der Lernenden wie in stillen, sturmfreien Häfen an\. Bläst ihm aber der Lärm der Zuhörer wie ein rauer Sturmwind entgegen, zerfällt es mitten in der Luft und erleidet Schiffbruch\. Schafft also dem Wort Stille durch euer Schweigen\! Vielleicht zeigt sich ja, dass es unter seiner Fracht etwas Nützliches mitbringt\. Das Wort der Wahrheit lässt sich schwer fassen und entgleitet leicht denen, die nicht aufpassen\. Denn der Geist hat es bewusst knapp und gedrängt gefügt, sodass es mit wenigen Worten viel aussagt und sich wegen seiner Kürze leicht im Gedächtnis festhalten lässt\.
+
+Es gehört nämlich von Natur aus zur Güte einer Rede, dass sie ihren Sinn weder durch Dunkelheit verbirgt noch überflüssig und leer planlos um die Sache herumfließt\. Genau von dieser Art ist auch das Wort, das uns eben aus den Büchern des Mose vorgelesen wurde\. Die Eifrigen unter euch haben es sicher behalten, falls es euren Ohren nicht wegen seiner Kürze entgangen ist\. Der Wortlaut ist folgender: „Gib acht auf dich selbst, dass nicht ein verborgenes Wort der Gesetzlosigkeit in deinem Herzen entsteht\.[^bible-4ce9ce06-63c7-533b-a616-a85bcd9c58c2]“ Wir Menschen sind anfällig für Sünden in den Gedanken\. Darum hat der, der unsere Herzen jedes für sich geformt hat[^bible-1164c204-ec40-5f00-9201-5cbeac9a3a84], weil er weiß, dass der größte Teil der Sünde sich schon im bewussten inneren Antrieb vollzieht, uns als Erstes die Reinheit im leitenden Kern der Seele geboten\. Denn worin wir am leichtesten fallen, genau das hat er einer strengeren Bewachung und Fürsorge für würdig befunden\.
+
+Wie die umsichtigeren Ärzte die schwächeren Körper schon von weitem durch vorbeugende Vorschriften absichern, so hat auch der gemeinsame Fürsorger und wahre Arzt der Seelen genau das, von dem er weiß, dass es an uns am ehesten zur Sünde abgleitet, im Voraus mit stärkeren Wachen umstellt\. Denn Taten durch den Körper brauchen Zeit, günstige Gelegenheit, Mühe, Helfer und alles übrige Zubehör\. Die Regungen der Gedanken dagegen wirken ohne Zeitverlust, vollziehen sich ohne Mühe, kommen ohne Aufwand zustande und finden jeden Augenblick passend\. Und so sitzt manch einer der ernst blickenden, stolz auf seine Würde bedachten Leute, nach außen hin mit der Maske der Besonnenheit angetan, oft mitten unter denen, die ihn wegen seiner Tugend glücklich preisen, und rennt dabei in Gedanken mit einer unsichtbaren Regung seines Herzens zum Ort der Sünde\.
+
+In seiner Vorstellung hat er gesehen, wonach er verlangt, hat sich eine unanständige Begegnung ausgemalt und überhaupt in der geheimen Werkstatt seines Herzens die Lust lebendig vor sich hingemalt\. So hat er innerlich ohne Zeugen die Sünde begangen, allen unbekannt, bis der kommt, der das Verborgene der Finsternis ans Licht bringt und die Absichten der Herzen offenbart[^bible-e11cab08-563f-55f0-9c9d-0767b892840e]\. Hüte dich also, dass nicht ein verborgenes Wort der Gesetzlosigkeit in deinem Herzen entsteht\.[^bible-64cb3141-59af-52e5-bd5b-1ec3bb8b7205] Denn wer eine Frau ansieht, um sie zu begehren, hat in seinem Herzen schon die Ehe mit ihr gebrochen\.[^bible-97491d31-6d5f-52d8-ba8d-6f192b829b90] Denn die Taten des Körpers werden von vielem aufgehalten, wer aber vorsätzlich sündigt, bringt die Sünde mit der Schnelligkeit seiner Gedanken sofort zu Ende\. Wo der Fall also blitzschnell geschieht, ist uns auch eine schnelle Wache gegeben\. Denn es warnt uns eindringlich: „Dass nicht ein verborgenes Wort der Gesetzlosigkeit in deinem Herzen entsteht\.[^bible-64cb3141-59af-52e5-bd5b-1ec3bb8b7205]“ Doch kehren wir lieber noch einmal ganz zum Anfang des Wortes zurück\.
+
+## Bibelverweise
+
+[^bible-1164c204-ec40-5f00-9201-5cbeac9a3a84]: Ps 32,15
+[^bible-4ce9ce06-63c7-533b-a616-a85bcd9c58c2]: Dtn 15,9
+[^bible-64cb3141-59af-52e5-bd5b-1ec3bb8b7205]: Dtn 15,9
+[^bible-97491d31-6d5f-52d8-ba8d-6f192b829b90]: Mt 5,28
+[^bible-e11cab08-563f-55f0-9c9d-0767b892840e]: 1Kor 4,5
