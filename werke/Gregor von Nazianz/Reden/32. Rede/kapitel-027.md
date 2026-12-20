@@ -1,0 +1,17 @@
+# 32\. Rede – Kapitel 27: Schon die eigene Natur gibt dem Menschen Rätsel auf und mahnt ihn, sich nicht an Höheres zu wagen
+
+Autor: Gregor von Nazianz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/gregor-von-nazianz-32-rede#kapitel-9b51789a-474e-48cf-a888-08df595a1964).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Warum fliegst du zum Himmel hinauf, wo du doch zu Fuß unterwegs bist? Warum „baust du einen Turm, ohne die Mittel zur Vollendung zu haben[^bible-e188969f-c02a-5161-9d22-abdf7274afdb]“? Warum „misst auch du das Wasser mit der hohlen Hand, den Himmel mit der Spanne und die ganze Erde mit einer Handvoll[^bible-bee3d1b3-6452-5946-9e44-fe00e9a64aa5]“ – gewaltige Elemente, die allein ihr Schöpfer messen kann? Erkenne zuerst dich selbst\! Betrachte, was du in Händen hältst: wer du bist, wie du geformt wurdest und wie du zusammengefügt bist, sodass du ein Bild Gottes bist und doch an das Geringere gebunden, was dich in Bewegung setzt, welche Weisheit in dir waltet und was das Geheimnis deiner Natur ist\! Ergründe, wie du vom Raum begrenzt wirst, während der Geist nicht eingegrenzt wird, sondern am selben Ort bleibt und doch alles durchwandert, wie das Sehvermögen klein ist und doch weit in die Ferne reicht – und ob es ein Aufnehmen des Gesehenen ist oder ein Hinübergehen zu ihm\! Ergründe, wie dasselbe Wesen zugleich bewegt und bewegt wird, gelenkt vom Willen, und worin das Ende der Bewegung besteht, wie die Sinne aufgeteilt sind und wie der Geist durch sie mit dem Äußeren verkehrt und das Äußere aufnimmt, wie er die Eindrücke festhält, was das Bewahren des Aufgenommenen – das Gedächtnis – ist und was das Wiederholen des Entschwundenen – die Erinnerung\! Ergründe, wie das Wort ein Kind des Geistes ist und im Geist eines anderen wieder ein Wort zeugt und wie ein Gedanke durch das Wort weitergegeben wird, wie der Körper durch die Seele ernährt wird und wie die Seele durch den Körper am Leiden teilhat, wie Furcht erstarren lässt und Mut löst, Trauer zusammenzieht und Lust ausweitet, Neid verzehrt, Hochmut aufbläht und Hoffnung aufrichtet, wie Zorn rasend macht und Scham durch das Blut erröten lässt – beim einen, weil es aufkocht, bei der anderen, weil es zurückweicht –, und wie sich die Spuren der Leidenschaften am Körper abzeichnen\! Ergründe, worin der Vorsitz der Vernunft besteht und wie sie über das alles wacht und die Regungen der Leidenschaften zähmt, wie das Unkörperliche durch Blut und Atem gehalten wird und wie deren Ausbleiben der Abschied der Seele ist\!
+
+Begreife das, Mensch, oder wenigstens etwas davon\! Denn noch spreche ich gar nicht von der Natur oder Bewegung des Himmels, von der Ordnung der Sterne, von der Mischung der Elemente, von den Unterschieden der Tiere, von den unteren und oberen Rängen der himmlischen Mächte und all dem, worin sich das schöpferische Wort entfaltet, noch von den Gründen der Vorsehung und Weltlenkung\. Und selbst dann sage ich dir noch nicht: „Trau dich\!“ Sondern: „Fürchte dich weiterhin, dich an das Höhere zu wagen und an das, was noch weiter über deine Kraft hinausgeht\!“
+
+## Bibelverweise
+
+[^bible-bee3d1b3-6452-5946-9e44-fe00e9a64aa5]: Jes 40,12
+[^bible-e188969f-c02a-5161-9d22-abdf7274afdb]: Lk 14,28
