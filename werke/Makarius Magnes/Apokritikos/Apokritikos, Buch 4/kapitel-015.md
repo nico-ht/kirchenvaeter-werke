@@ -1,0 +1,14 @@
+# Apokritikos, Buch 4 – Kapitel 15: Die Ausbreitung von Irrlehren unter Christi Namen bestätigt seine Vorhersage vom Auftreten vieler Antichristen
+
+Autor: Makarius Magnes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/makarius-magnes/apokritikos-buch-4#kapitel-d7a51152-364e-4eb7-0b96-08df5d3d3e08).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als Nächstes wollen wir dir jenes Wort Christi über den Antichristen erklären\. Er sagt nämlich: „Gebt Acht, dass euch niemand in die Irre führt, denn viele werden in meinem Namen kommen\.[^bible-f3295e80-14b3-54bb-bbca-595611d94ccb]“ Wenn ich dir nun die in den Geschichtsbüchern festgehaltenen Orte und Lehren vorlege, wirst du ohne jeden Zweifel das Vorherwissen Christi erkennen: Wie viele haben den Namen des Erlösers missbraucht, durch einen äußeren Schein zahlreiche Menschen geködert und sie schließlich in ihr eigenes Verderben gerissen\! Da ist zum Beispiel Mani in Persien: Er gab sich den Namen Christi, verdarb mit seinem Irrtum eine große Statthalterschaft und weite Gebiete des Ostens und verdirbt sie bis auf den heutigen Tag, indem er die bewohnte Welt heimlich mit verderblichen Samen durchzieht\. Ein anderer in Phrygien, ein gewisser Montanus, schlüpfte im Namen des Herrn in eine künstlich zur Schau gestellte asketische Maske, erwies sich als Behausung eines verderblichen Dämons und überzog mit seinem Irrtum das ganze Land von Mysien bis nach Asien\. Und der Dämon, der in ihm lauerte und sich verborgen hielt, gewann solche Macht, dass er beinahe die ganze Welt mit dem Gift des Irrtums durchtränkt hätte\. Was soll ich dir noch von Kerinth und Simon oder von Markion sagen, von Bardesanes, Droserius oder Dositheus dem Kilikier und von unzähligen anderen, deren Menge ich gar nicht erst aufzählen will? Alle diese und ihre Eiferer haben sich den Namen des Christentums angeeignet und eine unsägliche Verirrung in der Welt angerichtet\. Unzählige Menschen haben sie als Beute in ihre Gefangenschaft geschleppt\. So wollen denn ihre Anhänger, als folgten sie Antichristen oder Gegnern Gottes, gar nicht mehr Christen heißen, sondern nennen sich lieber nach den Namen ihrer Anführer Manichäer, Montanisten, Markioniten, Droserianer und Dositheaner\. Du siehst die verheerenden Heerlager vieler Antichristen, die furchtbar gegen Christus und die Christen geschärft sind, und behauptest dennoch, niemand von denen sei erschienen, die der Erlöser angekündigt hat? Du siehst die gerüstete Schlachtreihe von Gegnern Gottes und verwirfst das Vorherwissen des Erlösers? Man darf es aber nicht verwerfen, sondern muss seinen Worten zustimmen\. So viel dazu\.
+
+## Bibelverweise
+
+[^bible-f3295e80-14b3-54bb-bbca-595611d94ccb]: Mt 24,4–Mt 24,5
