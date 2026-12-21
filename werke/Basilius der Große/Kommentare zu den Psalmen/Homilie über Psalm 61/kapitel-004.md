@@ -1,0 +1,34 @@
+# Homilie über Psalm 61 – Kapitel 4: Wer das Vergängliche höher schätzt als Gott und die ewige Freude, urteilt mit falscher Waage
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-homilie-ueber-psalm-61#kapitel-608d0d56-8291-436e-3c88-08df5a8921d6).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Bei Gott ist mein Heil und meine Herrlichkeit, der Gott meiner Hilfe, und meine Hoffnung ist bei Gott\.[^bible-8b028f1d-d952-5e55-a4f6-31587e56deb5]“ Glückselig, wer sich mit nichts brüstet, was in diesem Leben hoch angesehen ist, sondern Gott selbst zu seiner Herrlichkeit hat – wer Christus zu seinem Ruhm hat und mit dem Apostel sagen kann: „Mir aber sei es fern, mich zu rühmen, außer im Kreuz Christi\.[^bible-1a4aaaa0-6121-54f1-8964-c6093e7f839b]“ Heute aber suchen viele ihren Ruhm im Körper, die sich mit sportlichen Wettkämpfen beschäftigen oder überhaupt in der Blüte ihrer Jugend strotzen\. Viele rühmen sich ihrer Tapferkeit im Krieg und machen sogar das Abschlachten von Mitmenschen zur Tugend\. Denn Heldentum im Krieg und Siegeszeichen, die Feldherren und Städte aufrichten, richten sich nach dem Ausmaß des Mordens\.
+
+Andere suchen Ruhm darin, Städte mit Mauern zu umgeben, wieder andere im Bau von Wasserleitungen und gewaltigen Sportstätten\. Ein anderer verschwendet seinen Reichtum für Tierkämpfer, berauscht sich am leeren Geschrei der Menge, bläst sich vor lauter Beifall auf und hält große Stücke auf sich – und hat doch seinen Ruhm in seiner Schande[^bible-5821ccfa-a488-5f33-becd-6e039d9a4356], sodass er seine Sünde sogar schriftlich auf Tafeln an den sichtbarsten Plätzen der Stadt zur Schau stellt\. Ein anderer rühmt sich seines Reichtums, wieder ein anderer, dass er ein gewaltiger, unbesiegbarer Redner ist oder sich in der Weisheit dieser Welt auskennt\. Deren Ruhm sollte man durchweg bemitleiden, aber diejenigen seligpreisen, die Gott zu ihrer Herrlichkeit machen\.
+
+Denn wenn jemand stolz darauf ist, Diener eines irdischen Königs zu sein und von ihm große Ehren zu empfangen, wie viel mehr Grund hättest du, stolz darauf zu sein, dass du ein Diener des großen Königs bist, von ihm in engste Gemeinschaft gerufen, begabt mit dem Geist der Verheißung, um in ihm versiegelt[^bible-8741333a-48b4-5f15-812e-22f73df0ea7c] und als Sohn Gottes erwiesen zu werden? Weil der Psalmist an sich selbst den Nutzen echter Hoffnung auf Gott erfahren hat, ruft er das Volk zu demselben Eifer auf und sagt: „Hofft auf ihn, jede Versammlung von Völkern, schüttet eure Herzen vor ihm aus\.[^bible-7af9eae2-4bca-5edc-9a5e-c5418d7995f4]“ Wir können die göttliche Gnade unmöglich aufnehmen, solange wir nicht die Leidenschaften aus Bosheit vertrieben haben, die unsere Seelen vorher besetzt halten\. Ich habe selbst gesehen, wie Ärzte heilende Arzneien erst dann geben, wenn sie zuvor durch Erbrechen den krankmachenden Stoff entleert haben, den die Maßlosen sich durch eine schlechte Lebensweise angehäuft hatten\.
+
+Ebenso nimmt ein Gefäß, das vorher mit einer stinkenden Flüssigkeit gefüllt war, kein kostbares Salböl auf, bevor es ausgespült wurde\. Das Frühere muss also ausgeschüttet werden, damit das Neue darin Platz finden kann\. „Doch nichtig sind die Söhne der Menschen\.[^bible-8d3142cd-a5f3-5f50-803b-3d519b2a1d23]“ Er sah, dass nicht alle seiner Aufforderung folgen und es nicht über sich bringen, auf Gott zu hoffen, sondern ihre Hoffnung auf die Nichtigkeiten dieses Lebens setzen\. Darum sagt er: „Doch nichtig sind die Söhne der Menschen, verlogen die Söhne der Menschen\.[^bible-8d3142cd-a5f3-5f50-803b-3d519b2a1d23]“ Warum nichtig? Weil sie verlogen sind\. Worin zeigt sich ihre Lüge am deutlichsten? „Auf Waagen“, sagt er, „um Unrecht zu tun\.[^bible-8d3142cd-a5f3-5f50-803b-3d519b2a1d23]“ Welche Waagen meint er? Stehen etwa alle Menschen an einer Waage? Sind etwa alle Wollhändler oder Fleischer, handeln alle mit Gold oder Silber oder beschäftigen sich überhaupt mit solchen Waren, die Kaufleute mit Waage und Gewichten umzusetzen pflegen?
+
+Es gibt doch eine ganze Menge Handwerker, die für ihre Arbeit gar keine Waage brauchen, viele Seeleute, viele, die sich vor Gericht und in Staatsämtern bewegen\. Bei ihnen gibt es zwar Lüge, aber Betrug mit Waagen betreiben sie nicht\. Was also meint er? Dass in jedem von uns im Verborgenen eine Waage von dem, der uns geschaffen hat, eingebaut ist, auf der man das Wesen der Dinge abwägen und unterscheiden kann\. „Ich habe dir Leben und Tod vorgelegt, Gutes und Böses[^bible-814a85f7-d245-5019-97fb-b2b399a172be]“ – zwei einander entgegengesetzte Wirklichkeiten\. Wieg sie auf deinem eigenen Urteilsvermögen gegeneinander ab\! Wieg genau ab, was dir mehr nützt: die flüchtige Lust zu wählen und durch sie den ewigen Tod zu ernten, oder die Mühe im Einüben der Tugend auf dich zu nehmen und sie als Vermittlerin ewiger Freude zu nutzen\.
+
+Verlogen sind die Menschen also, weil das Urteilsvermögen ihrer Seele verdorben ist\. Über sie klagt auch der Prophet: „Wehe denen, die Finsternis Licht nennen und Licht Finsternis, die Bitteres süß nennen und Süßes bitter\![^bible-48bcd878-e4e9-5496-8b8d-c8c8a46509f6]“ „Mir“, sagt so einer, „gehört das Gegenwärtige – wer weiß schon, was künftig ist?“ Du wiegst falsch, wenn du das Böse dem Guten vorziehst, das Nichtige höher schätzt als das Wahre, das Vergängliche vor das Ewige stellst und die vergehende Lust statt der unaufhörlichen, bleibenden Freude wählst\. Also: „Verlogen sind die Söhne der Menschen auf Waagen, um Unrecht zu tun\.[^bible-a7e9f1e8-8c55-5586-bffd-1833e6c25286]“ Unrecht tun sie aber zuerst sich selbst und dann auch denen, die ihnen nahestehen, indem sie sich selbst beim Handeln schlechte Ratgeber sind und für andere ein verderbliches Vorbild abgeben\.
+
+Am Tag des Gerichts kannst du nicht sagen: „Ich habe das Gute nicht gekannt\.“ Dir wird deine eigene Waage vorgehalten, die eine hinreichende Unterscheidung zwischen Gut und Böse ermöglicht\. Denn körperliche Gewichte prüfen wir am Ausschlag der Waagschale, was aber im Leben zu wählen ist, unterscheiden wir mit dem freien Willen der Seele – und genau den nennt er eine Waage, weil er sich gleichermaßen nach beiden Seiten neigen kann\.
+
+## Bibelverweise
+
+[^bible-1a4aaaa0-6121-54f1-8964-c6093e7f839b]: Gal 6,14
+[^bible-48bcd878-e4e9-5496-8b8d-c8c8a46509f6]: Jes 5,20
+[^bible-5821ccfa-a488-5f33-becd-6e039d9a4356]: Phil 3,19
+[^bible-7af9eae2-4bca-5edc-9a5e-c5418d7995f4]: Ps 61,9
+[^bible-814a85f7-d245-5019-97fb-b2b399a172be]: Dtn 30,15
+[^bible-8741333a-48b4-5f15-812e-22f73df0ea7c]: Eph 1,13
+[^bible-8b028f1d-d952-5e55-a4f6-31587e56deb5]: Ps 61,8
+[^bible-8d3142cd-a5f3-5f50-803b-3d519b2a1d23]: Ps 61,10
+[^bible-a7e9f1e8-8c55-5586-bffd-1833e6c25286]: Ps 61,10
