@@ -1,0 +1,24 @@
+# Die zwölf Missstände der Welt – Kapitel 6: Herrschaft hat nur Bestand, wenn der Herrscher die innere Stärke für sein Amt bei Gott sucht
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/die-zwoelf-missstaende-der-welt#kapitel-8390481f-9030-4718-6c6b-08df5a1e1cc6).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die sechste Stufe des Missstands ist ein Herr ohne innere Stärke, denn es nützt nichts, Macht zum Herrschen zu haben, wenn der Herr selbst nicht die Festigkeit der Tugend besitzt\. Diese Festigkeit der Tugend muss aber nicht so sehr in äußerer Kraft geübt werden — obwohl auch diese für weltliche Herren nötig ist — als vielmehr in der inneren Stärke der Seele\. Oft geht nämlich die Kraft zum Herrschen durch Nachlässigkeit der Seele verloren, wie sich am Priester Eli erwiesen hat: Weil er seine sündigenden Söhne nicht mit der Strenge eines Richters in die Schranken wies, verschonte der Herr in seiner Strafe gegen sie auch ihn unnachsichtig nicht, als hätte er ihnen zugestimmt\. Drei Dinge also müssen diejenigen besitzen, die herrschen: Schrecken, Ordnung und Liebe\. Denn wenn ein Herr nicht zugleich geliebt und gefürchtet wird, kann seine Ordnung unmöglich Bestand haben\.
+
+Durch Wohltaten und Freundlichkeit soll er also dafür sorgen, dass man ihn liebt, und durch gerechte Strafen — nicht zur Vergeltung von Unrecht, das ihm selbst angetan wurde, sondern um des Gesetzes Gottes willen — soll er danach streben, dass man ihn fürchtet\. Außerdem muss er, da viele an ihm hängen, selbst an Gott festhalten, der ihn in das Führungsamt eingesetzt und ihn wie einen Stärkeren gefestigt hat, um die Lasten vieler zu tragen\. Denn wenn ein Pflock nicht sehr fest verankert ist und an etwas Stärkerem Halt findet, gleitet alles, was an ihm hängt, rasch ab, und er selbst löst sich aus der Festigkeit seines Halts und stürzt samt den Lasten zu Boden\. Ebenso gehen auch ein Herrscher und alles, was er zusammenhält, schnell zugrunde, wenn er nicht beharrlich an seinem Schöpfer festhält\. Manche kommen nämlich durch das Amt des Herrschens Gott näher, andere dagegen werden durch die Ehre der ihnen auferlegten Würde schlechter\.
+
+Mose etwa pflegte, nachdem er die Führung des Volkes übernommen hatte, noch vertrautere Gespräche mit Gott\. Saul hingegen, der Sohn des Kis, beleidigte Gott nach der Übernahme des Königszepters durch den Hochmut seines Ungehorsams\. Als König Salomo den Thron seines Vaters David bestieg, beschenkte Gott ihn über alle Sterblichen hinaus mit der Gabe der Weisheit, wie es für die Regierung eines unzählbaren Volkes nötig war\. Umgekehrt aber verführte Jerobeam, der Diener Salomos, nachdem er einen Teil des Reiches des Hauses David an sich gerissen hatte, die zehn Stämme Israels, die im Gebiet von Samaria lagen, zum Götzendienst\. An diesen Beispielen zeigt sich klar, dass die einen in einer höheren Stellung zu größerer Vollkommenheit heranwachsen, während andere durch den Hochmut der Herrschaft ins Schlechtere abgleiten\.
+
+Aus beidem wird deutlich, dass jene, die zum Besseren aufsteigen, dies durch seelische Stärke und Gottes Hilfe vermögen, während jene, die ins Schlechtere abgleiten, gleichermaßen durch geistige Schwäche und Nachlässigkeit in die Irre gehen\. Deshalb gehört es sich nicht, dass jemand Herr wird ohne innere Stärke — eine Stärke, die er ohne Gottes Hilfe überhaupt nicht hat\. Denn wer über vieles wacht, kann das ohne Stärke der Seele nicht leisten, weil große Aufgaben gewöhnlich mit großen Anfechtungen und Widerständen verbunden sind\. Jeder, der vorsteht, soll daher zuallererst mit ganzer Anspannung seines Geistes dafür sorgen, dass er in allem überhaupt nicht an Gottes Beistand zweifelt\. Denn sobald er beginnt, in seinen Taten den Herrn der Herren als Helfer zu haben, wird kein Mensch seine Herrschaft verachten können: „Denn es gibt keine Macht außer von Gott\.[^bible-f082e51d-c0ae-5e80-8380-a8eae295aa4d]“ Er selbst nämlich erhebt den Bedürftigen aus dem Mist und lässt ihn bei den Fürsten seines Volkes sitzen[^bible-1d8a086a-61e2-5aa9-a7db-b06d5882e1ad], und er stürzt Mächtige vom Thron und erhöht Niedrige[^bible-bd83c645-4f6f-52da-832c-ecac7ab82f03], damit die ganze Welt Gott unterworfen sei[^bible-c86dddce-55db-5573-b724-b776af996a68] und der Herrlichkeit Gottes bedürfe[^bible-ab687c0e-f6c7-5799-b147-a54cc20454c9]\.
+
+## Bibelverweise
+
+[^bible-1d8a086a-61e2-5aa9-a7db-b06d5882e1ad]: Ps 112,7–Ps 112,8
+[^bible-ab687c0e-f6c7-5799-b147-a54cc20454c9]: Röm 3,23
+[^bible-bd83c645-4f6f-52da-832c-ecac7ab82f03]: Lk 1,52
+[^bible-c86dddce-55db-5573-b724-b776af996a68]: Röm 3,19
+[^bible-f082e51d-c0ae-5e80-8380-a8eae295aa4d]: Röm 13,1

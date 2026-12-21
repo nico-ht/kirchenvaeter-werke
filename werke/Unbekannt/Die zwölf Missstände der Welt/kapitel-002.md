@@ -1,0 +1,14 @@
+# Die zwölf Missstände der Welt – Kapitel 2: Je näher der Tod rückt, desto mehr soll das Alter in Gottesfurcht und guten Werken reifen
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/die-zwoelf-missstaende-der-welt#kapitel-77a42f9d-ea8c-4af1-6c67-08df5a1e1cc6).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die zweite Stufe des Missstands ist ein alter Mensch ohne Gottesfurcht, bei dem die Glieder des äußeren Menschen altern, während die Kräfte der Seele — also die Glieder des inneren Menschen — nicht an Stärke zunehmen\. Denn mehr als allen anderen steht es alten Menschen zu, sich um die Gottesfurcht zu bemühen, da die blühende Zeit dieses Lebens längst hinter ihnen liegt\. Wie nämlich unter den Bäumen derjenige als unbrauchbar gilt, der seinem Pfleger nach der Blüte keine besten Früchte bringt, so ist auch unter den Menschen derjenige unbrauchbar, den die Blüte der Jugend verlassen hat und der es im Alter seines Körpers dennoch geringschätzt, reife Früchte guter Werke hervorzubringen\. Denn was kann dümmer sein, als wenn der Geist nicht danach strebt, zur Vollkommenheit zu eilen, während der ganze Zustand des Körpers, vom Alter verbraucht, dem Untergang entgegengeht?
+
+Während die Augen trüb werden, die Ohren schwer hören, die Haare ausfallen, das Gesicht blass wird, die Zähne ausfallen und immer weniger werden, die Haut austrocknet, der Atem unangenehm riecht, die Brust nach Luft ringt, der Husten rasselt, die Knie zittern und Schwellungen Knöchel und Füße aufblähen, wird selbst der innere Mensch, der nicht altert, von all dem beschwert\. All das kündigt rasch den baldigen Einsturz des Hauses unseres Körpers an\. Was bleibt also anderes übrig, als dass jeder alte Mensch, während das Ende dieses Lebens näher rückt, an nichts anderes denkt und nach nichts anderem strebt, als wie er die künftige Wohnung glücklich erreicht? Denn den Jungen steht ein ungewisses Ende dieses Lebens bevor, für alle Alten aber steht in Kürze übereinstimmend ein reiferer Abschied aus diesem Licht bevor\.
+
+Der Mensch muss sich also vor zwei kleinen Gliedern hüten, die in seinem Fleisch nicht altern und den ganzen Menschen mit sich in die Sünde ziehen: nämlich Herz und Zunge\. Denn das Herz hört nicht auf, immer neue Gedanken auszuhecken, und die Zunge spricht munter aus, was immer sie das Herz aushecken spürt\. Das hohe Alter soll sich also davor hüten, dass diese jung bleibenden Glieder seinen ganzen Einklang zerstören und durch alberne Dinge die Würde des übrigen Körpers lächerlich machen\. Denn jeder muss bedenken, was seinem hohen Alter angemessen ist, damit er so handelt, dass er weder sein Leben noch sein Alter noch seinen Dienst wertlos macht\.
