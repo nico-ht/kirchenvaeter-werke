@@ -12,6 +12,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [7. Rede – Zum Tod seines Bruders Kaisarios](7.%20Rede%20%E2%80%93%20Zum%20Tod%20seines%20Bruders%20Kaisarios/) · 24 Kapitel
 - [14. Rede: Über die Armenliebe](14.%20Rede%20%C3%9Cber%20die%20Armenliebe/) · 40 Kapitel
 - [32. Rede](32.%20Rede/) · 33 Kapitel
+- [36. Rede – Gegen den Vorwurf, nach dem Bischofsstuhl von Konstantinopel zu streben](36.%20Rede%20%E2%80%93%20Gegen%20den%20Vorwurf%2C%20nach%20dem%20Bischofsstuhl%20von%20Konstantinopel%20zu%20streben/) · 12 Kapitel
 - [37. Rede – Über Ehe, Scheidung und Enthaltsamkeit](37.%20Rede%20%E2%80%93%20%C3%9Cber%20Ehe%2C%20Scheidung%20und%20Enthaltsamkeit/) · 24 Kapitel
 - [38. Rede – Über die Geburt des Erlösers](38.%20Rede%20%E2%80%93%20%C3%9Cber%20die%20Geburt%20des%20Erl%C3%B6sers/) · 18 Kapitel
 - [41. Rede – Zum Pfingstfest](41.%20Rede%20%E2%80%93%20Zum%20Pfingstfest/) · 18 Kapitel

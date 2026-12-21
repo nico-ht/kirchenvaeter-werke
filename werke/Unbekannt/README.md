@@ -21,12 +21,14 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Das Martyrium des Polykarp](Das%20Martyrium%20des%20Polykarp/) · 22 Kapitel
 - [Das Protoevangelium von Jakobus](Das%20Protoevangelium%20von%20Jakobus/) · 25 Kapitel
 - [De spectaculis – Über die Schauspiele](De%20spectaculis%20%E2%80%93%20%C3%9Cber%20die%20Schauspiele/) · 10 Kapitel
+- [Die zwölf Missstände der Welt](Die%20zw%C3%B6lf%20Missst%C3%A4nde%20der%20Welt/) · 12 Kapitel
 - [Gegen Novatian](Gegen%20Novatian/) · 18 Kapitel
 - [Gegen die Häresie des Artemon (erhaltene Fragmente)](Gegen%20die%20H%C3%A4resie%20des%20Artemon%20%28erhaltene%20Fragmente%29/) · 3 Kapitel
 - [Gegen die Montanisten, an Avircius Marcellus (Fragmente)](Gegen%20die%20Montanisten%2C%20an%20Avircius%20Marcellus%20%28Fragmente%29/) · 4 Kapitel
 - [Gespräch des Archelaus](Gespr%C3%A4ch%20des%20Archelaus/) · 54 Kapitel
 - [Homilie zum Gelähmten, den man durch das Dach hinablässt](Homilie%20zum%20Gel%C3%A4hmten%2C%20den%20man%20durch%20das%20Dach%20hinabl%C3%A4sst/) · 1 Kapitel
 - [Homilie über den Gelähmten am Teich](Homilie%20%C3%BCber%20den%20Gel%C3%A4hmten%20am%20Teich/) · 1 Kapitel
+- [Lehrgedicht über die Auferstehung und das Gericht](Lehrgedicht%20%C3%BCber%20die%20Auferstehung%20und%20das%20Gericht/) · 11 Kapitel
 - [Oden Salomos](Oden%20Salomos/) · 40 Kapitel
 - [Phaidon Koukoules: Das Leben einer Byzantinerin](Phaidon%20Koukoules%20Das%20Leben%20einer%20Byzantinerin/) · 21 Kapitel
 - [Physiologus](Physiologus/) · 51 Kapitel

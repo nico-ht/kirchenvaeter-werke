@@ -1512,6 +1512,13 @@
     "contentRevision": "sha256:8ed45f0ca5976942899077865ed6f739e512a9682fcc16ecc76aa51a5df3eab9"
   },
   {
+    "workId": "bb800283-30c1-40fc-1b88-08df5a1e0158",
+    "authorName": "Augustinus",
+    "title": "Siebzehn Einzelfragen zu Mt 2–13",
+    "directory": "werke/Augustinus/Siebzehn Einzelfragen zu Mt 2–13",
+    "contentRevision": "sha256:2e6fbb605d2d7f96d2be0c5fa95de03eba3ce8a09f0fce7a228166871af87462"
+  },
+  {
     "workId": "2a7acb64-175d-48d7-c39f-08df346fe1ab",
     "authorName": "Augustinus",
     "title": "Unvollendetes Buch über die wörtliche Auslegung der Genesis",
@@ -1666,6 +1673,20 @@
     "contentRevision": "sha256:3d7ff0810b09c852127274e28c729a7d857ccf962392adb198dbe72206f998ca"
   },
   {
+    "workId": "f6e52b68-ea38-4ee6-3e69-08df5a88e06d",
+    "authorName": "Basilius der Große",
+    "title": "18. Predigt – Über den Märtyrer Gordius",
+    "directory": "werke/Basilius der Große/Homilien/18. Predigt – Über den Märtyrer Gordius",
+    "contentRevision": "sha256:df4279069ad40f33eec279032813fa4ade7fdec4bf827a0c869668daad203fbd"
+  },
+  {
+    "workId": "4af9fd49-8247-4cc1-3e6a-08df5a88e06d",
+    "authorName": "Basilius der Große",
+    "title": "19. Predigt – Über die vierzig Märtyrer von Sebaste",
+    "directory": "werke/Basilius der Große/Homilien/19. Predigt – Über die vierzig Märtyrer von Sebaste",
+    "contentRevision": "sha256:97e93cd0df978870ba968d5c4c7f6ff3a48ecd7ccd4c1b3b32a35b0b41598452"
+  },
+  {
     "workId": "39013f63-abf2-439d-62dd-08df58618a09",
     "authorName": "Basilius der Große",
     "title": "2. Homilie über Psalm 14 – Gegen die Wucherer",
@@ -1797,6 +1818,20 @@
     "title": "Homilie in Hungersnot und Dürre (Homilie 8)",
     "directory": "werke/Basilius der Große/Homilien/Homilie in Hungersnot und Dürre (Homilie 8)",
     "contentRevision": "sha256:443e2b9a668fcd701de597fbe890961f2448e8a9dd4757555a4636ec882478c6"
+  },
+  {
+    "workId": "62e30f93-8e28-4fd8-3e66-08df5a88e06d",
+    "authorName": "Basilius der Große",
+    "title": "Homilie über Psalm 114",
+    "directory": "werke/Basilius der Große/Kommentare zu den Psalmen/Homilie über Psalm 114",
+    "contentRevision": "sha256:b527e828c27e28fc287d24638f217d4d7ab95f2104c5af8b523f89dd18798fc9"
+  },
+  {
+    "workId": "355b8048-78fd-4cea-3e65-08df5a88e06d",
+    "authorName": "Basilius der Große",
+    "title": "Homilie über Psalm 61",
+    "directory": "werke/Basilius der Große/Kommentare zu den Psalmen/Homilie über Psalm 61",
+    "contentRevision": "sha256:26a8573dab3e7b39cf83fdf8d936920445670426a0c0c59bc921d0fc9f97c860"
   },
   {
     "workId": "629282b5-fecc-40b4-49f9-08df14d31b95",
@@ -4914,6 +4949,13 @@
     "contentRevision": "sha256:dad732651419071fcc6b3cb10dcb7aa35c12e7fda8e0f0334d84e5a4883b0316"
   },
   {
+    "workId": "52c45f99-2634-468c-3e67-08df5a88e06d",
+    "authorName": "Gregor von Nazianz",
+    "title": "36. Rede – Gegen den Vorwurf, nach dem Bischofsstuhl von Konstantinopel zu streben",
+    "directory": "werke/Gregor von Nazianz/Reden/36. Rede – Gegen den Vorwurf, nach dem Bischofsstuhl von Konstantinopel zu streben",
+    "contentRevision": "sha256:ae4a13561b4644c72a7a83fa38748aeeef83dce8e9f245f1b6c827cca740a539"
+  },
+  {
     "workId": "82e85a5f-8f05-4e40-737c-08df59085f94",
     "authorName": "Gregor von Nazianz",
     "title": "37. Rede – Über Ehe, Scheidung und Enthaltsamkeit",
@@ -5353,6 +5395,13 @@
     "title": "Gegen Auxentius von Mailand",
     "directory": "werke/Hilarius von Poitiers/Gegen Auxentius von Mailand",
     "contentRevision": "sha256:c7c9881f1e6b76b229482ce90b9cda51fe22833bcd32ee60ccfd4c665155aa7a"
+  },
+  {
+    "workId": "781ed96d-5360-458e-81f4-08dd45c5beb2",
+    "authorName": "Hilarius von Poitiers",
+    "title": "Gegen Constantius",
+    "directory": "werke/Hilarius von Poitiers/Gegen Constantius",
+    "contentRevision": "sha256:97a1c897ed79686cedeebcf2623d37f51b4187cce696aae545886aee2a5dbd7f"
   },
   {
     "workId": "f95225cc-366a-4a9a-0805-08deaac7c131",
@@ -8862,6 +8911,13 @@
     "contentRevision": "sha256:3d8715a27a92f154a1d9d339bd9cb27ea3ba35cec6496a1d379cfd1deee6ef44"
   },
   {
+    "workId": "13dd15cd-2e22-48c0-3e68-08df5a88e06d",
+    "authorName": "Makarius der Ägypter",
+    "title": "Über die Vollkommenheit im Geist",
+    "directory": "werke/Makarius der Ägypter/Über die Vollkommenheit im Geist",
+    "contentRevision": "sha256:a7f8c1df03d0c12dd6a1caf495340781290512ba757ff9e9cd0d476e2fe701df"
+  },
+  {
     "workId": "5302bd96-a0dc-4db6-d004-08df29550049",
     "authorName": "Marius Victorinus",
     "title": "Drei Trinitätshymnen",
@@ -9301,6 +9357,13 @@
     "title": "1. Homilie über Jeremia",
     "directory": "werke/Origenes/Homilien über Jeremia/1. Homilie über Jeremia",
     "contentRevision": "sha256:bf3d72b03cf0a7dadcf14dd907643f274827b3799dba24cef35580334536450e"
+  },
+  {
+    "workId": "b2aba629-9290-4221-59b8-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "1. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/1. Homilie über Jesaja",
+    "contentRevision": "sha256:bdbc12b588094321aea2954b416d952dfd3d64f4903e4a8778635dc8d4dc3c07"
   },
   {
     "workId": "17034cf8-2b48-4c6e-5476-08ddc777b053",
@@ -9765,6 +9828,13 @@
     "contentRevision": "sha256:e9c424a8e6c6854e84f696858a4852886424ee91025ceebce3062ec815b8de03"
   },
   {
+    "workId": "accb2c72-4165-42ba-59b9-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "2. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/2. Homilie über Jesaja",
+    "contentRevision": "sha256:3daca07db5f2b08903d19a9ef416832ce5c5bd0d244cf5b6f4e343e99e8e0986"
+  },
+  {
     "workId": "03af71c2-f002-460d-5ba1-08df27871084",
     "authorName": "Origenes",
     "title": "2. Homilie über Josua (Jesus)",
@@ -10024,6 +10094,13 @@
     "contentRevision": "sha256:4af076a91100679450e2574d3b36d939ae144136056b5ae28a2f368a446b6951"
   },
   {
+    "workId": "68a45682-2f9f-474b-59ba-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "3. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/3. Homilie über Jesaja",
+    "contentRevision": "sha256:132efaf478a8bb05e30c760f4d277552d4e991ee37113f85de28060e6ccd89ce"
+  },
+  {
     "workId": "a7db0097-caff-4422-97a6-08df1efbfc61",
     "authorName": "Origenes",
     "title": "3. Homilie über Josua (Jesus)",
@@ -10150,6 +10227,13 @@
     "contentRevision": "sha256:a64a808da2681b1b0ebd46e2fee0e0ff05057afb3d71167d0a91ed7ad4450e22"
   },
   {
+    "workId": "81363314-adda-49bb-59bb-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "4. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/4. Homilie über Jesaja",
+    "contentRevision": "sha256:eab29c05dbd671e20deed9655116df1200e0f291fb933e8bf023c916bbe584e9"
+  },
+  {
     "workId": "33266379-86d9-4fe2-3d59-08df23bd2351",
     "authorName": "Origenes",
     "title": "4. Homilie über Josua (Jesus)",
@@ -10204,6 +10288,13 @@
     "title": "5. Homilie über Jeremia",
     "directory": "werke/Origenes/Homilien über Jeremia/5. Homilie über Jeremia",
     "contentRevision": "sha256:9a0a294c992091070c78b160cf37232832c030ce0c9a32a8f8a1b8541093d73d"
+  },
+  {
+    "workId": "357bd946-c35b-4de1-59bc-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "5. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/5. Homilie über Jesaja",
+    "contentRevision": "sha256:99ff7369ea2cacd2d39aedcb0c1642d0a92b827e4efc3b3733d3c050eb714b25"
   },
   {
     "workId": "53ab7d79-123c-4e49-3d5a-08df23bd2351",
@@ -10262,6 +10353,13 @@
     "contentRevision": "sha256:ca8e85775bd77d54fa01ca3b6df7c1130ee3495ee4f2367be53f83a545950fae"
   },
   {
+    "workId": "228666b6-c8bb-4466-59bd-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "6. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/6. Homilie über Jesaja",
+    "contentRevision": "sha256:5430b00a5c85bf52fd647f203807715c97b4d99ee5b8d9e8a7d409175f8e3c74"
+  },
+  {
     "workId": "4e65c407-0138-4e79-5ba2-08df27871084",
     "authorName": "Origenes",
     "title": "6. Homilie über Josua (Jesus)",
@@ -10316,6 +10414,13 @@
     "title": "7. Homilie über Jeremia",
     "directory": "werke/Origenes/Homilien über Jeremia/7. Homilie über Jeremia",
     "contentRevision": "sha256:1ad67739162e60753a2e5a43df3ef3b48cdcd08659d3212c0c9ccad111cd750c"
+  },
+  {
+    "workId": "b2801041-ab0b-4e35-59be-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "7. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/7. Homilie über Jesaja",
+    "contentRevision": "sha256:5ad16e7903993cc73bf8358ee6af585dc6ce11632ab1ed21ce18496c9827b744"
   },
   {
     "workId": "a1a7e63f-a16a-41a5-97cf-08df1efbfc61",
@@ -10374,6 +10479,13 @@
     "contentRevision": "sha256:b9598e111bca7d06ecc4d573d3994c881bf8ddb4f54ae5b435faed522de523db"
   },
   {
+    "workId": "9e530be7-d239-4832-59bf-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "8. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/8. Homilie über Jesaja",
+    "contentRevision": "sha256:8d6c633a400ec6ca32d110bd3031da57ee13425fafa0ceeffd757d74049ce66b"
+  },
+  {
     "workId": "ca876922-3b91-42a2-60aa-08ddf7c3acd9",
     "authorName": "Origenes",
     "title": "8. Homilie über Josua (Jesus)",
@@ -10428,6 +10540,13 @@
     "title": "9. Homilie über Jeremia",
     "directory": "werke/Origenes/Homilien über Jeremia/9. Homilie über Jeremia",
     "contentRevision": "sha256:0cf2cb4864f94d5848ac097bd3778604f57fb5b7767cce88be6aa588f4edab6d"
+  },
+  {
+    "workId": "6a25b06b-ee9f-4a5c-59c0-08df5dbddcd4",
+    "authorName": "Origenes",
+    "title": "9. Homilie über Jesaja",
+    "directory": "werke/Origenes/Homilien über Jesaja/9. Homilie über Jesaja",
+    "contentRevision": "sha256:96051d8e38613197c6a88f0c2bec7ea94c8cb081fa86962dc2353a2ea26ab781"
   },
   {
     "workId": "14ee341a-9e96-4555-5ba3-08df27871084",
@@ -10553,14 +10672,14 @@
     "authorName": "Origenes",
     "title": "Gegen Celsus, Buch 2",
     "directory": "werke/Origenes/Gegen Celsus/Gegen Celsus, Buch 2",
-    "contentRevision": "sha256:194b4da4485c2fe6c8bb5aae4653b75f62895e58c5dc946de66b878de53040ef"
+    "contentRevision": "sha256:dd602a276104b45556dae8a8f3d18d929ca883fa2907382b2124192bf998b0b4"
   },
   {
     "workId": "b385594e-1726-4e12-330c-08deae0a27b1",
     "authorName": "Origenes",
     "title": "Gegen Celsus, Buch 3",
     "directory": "werke/Origenes/Gegen Celsus/Gegen Celsus, Buch 3",
-    "contentRevision": "sha256:23b6e32c7a18c9c6acbb33e57a5fe9dd384b8afd39cfe5a3d8529a33f291f7c4"
+    "contentRevision": "sha256:947682882a403126e7776758128ffd97517866c6b348a2249b01a6f6170b078a"
   },
   {
     "workId": "0fc5fcd9-00ed-48b1-9153-08df200aaa32",
@@ -12754,6 +12873,13 @@
     "contentRevision": "sha256:bdefe65c87fd5089fa4cc7a1a9bbb9ede7d15bbd6fd5054e4ddb698d629e90a0"
   },
   {
+    "workId": "046dc978-6906-40c5-1b87-08df5a1e0158",
+    "authorName": "Unbekannt",
+    "title": "Die zwölf Missstände der Welt",
+    "directory": "werke/Unbekannt/Die zwölf Missstände der Welt",
+    "contentRevision": "sha256:1084655ab4b7e5134bc5415087e0a795256693269525d1696cb19d2c14c38add"
+  },
+  {
     "workId": "bd12d583-26ab-40e6-602d-08df322325b0",
     "authorName": "Unbekannt",
     "title": "Gegen Novatian",
@@ -12794,6 +12920,13 @@
     "title": "Homilie über den Gelähmten am Teich",
     "directory": "werke/Unbekannt/Homilie über den Gelähmten am Teich",
     "contentRevision": "sha256:3b8ce75c109e514386facef7910fd9a7d46c649f9a916c99c82ec3a5637276ba"
+  },
+  {
+    "workId": "52bb6c75-e872-40d1-1b89-08df5a1e0158",
+    "authorName": "Unbekannt",
+    "title": "Lehrgedicht über die Auferstehung und das Gericht",
+    "directory": "werke/Unbekannt/Lehrgedicht über die Auferstehung und das Gericht",
+    "contentRevision": "sha256:d37e4cb0672a868835dbec26d0a8365cf25c349152197643968b69bc6ce325d9"
   },
   {
     "workId": "eca4bde8-6ffb-4581-19a7-08df47d17bd6",
