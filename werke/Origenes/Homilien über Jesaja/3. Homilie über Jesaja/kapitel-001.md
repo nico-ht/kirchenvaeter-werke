@@ -1,0 +1,31 @@
+# 3\. Homilie über Jesaja – Kapitel 1: Allein Christus nimmt dem siebenfachen Geist die Schmach, und auf ihm ruht der Geist in seiner Fülle
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-3-homilie-ueber-jesaja#kapitel-ba3c0d49-af02-465e-1387-08df5dbdf417).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sieben Frauen erleiden Schmach[^bible-34445f9f-f09c-5d30-83f3-49c03bd978a1] und ziehen umher auf der Suche nach einem, den sie annehmen können und der ihre Schmach wegnehmen kann\. Dieselben sieben Frauen versprechen, ihr eigenes Brot zu essen und sich in ihre eigenen Gewänder zu kleiden\. Sie brauchen nicht sein Brot, sondern den Namen dessen, der ihre Schmach wegnehmen kann\. Sie brauchen nicht die Gewänder des Mannes, den sie annehmen\. Sie haben bessere Gewänder, als ein Mensch sie ihnen geben kann\. Sie haben köstlichere Speisen, als menschliches Vermögen sie bieten kann\. Wer also diese sieben Frauen sind und worin ihre Schmach besteht, lohnt sich zu bedenken\. Die sieben Frauen sind eine einzige, denn sie sind der Geist Gottes\. Und diese eine ist sieben\. Denn der Geist Gottes ist der Geist der Weisheit und des Verstandes, der Geist des Rates und der Stärke, der Geist der Erkenntnis und der Gottesfurcht, der Geist der Furcht des Herrn\.[^bible-1b648b94-cb0e-53e4-b6dd-cce6ed032352] Diese Weisheit erleidet Schmach durch viele Weisheiten, die sich gegen sie erheben\.
+
+Dieser wahre Verstand erträgt Schmach von falschen Verstandeskräften\. Dieser große Rat wird von vielen schlechten Ratschlägen geschmäht\. Diese Stärke wird von einer geschmäht, die keine Stärke ist und sich doch als Stärke ausgibt\. Diese Erkenntnis erleidet Schmach von jener fälschlich so genannten Erkenntnis[^bible-2499f8e3-b144-5be5-96b3-712d9ec20096], die ihr den Namen stiehlt\. Diese Gottesfurcht wird von jener geschmäht, die sich zwar Gottesfurcht nennt, aber Gottlosigkeit ist und Gottlose unterrichtet\. Diese Furcht erleidet Schmach von dem, was man für Furcht hält – denn viele versprechen Gottesfurcht, fürchten aber ohne Erkenntnis\. Betrachten wir also, wie diese sieben Schmach erleiden\! Sieh dir die Weisheit dieser Weltzeit an, sieh dir die Weisheit der Herrscher dieser Welt[^bible-e8c03b05-490f-5e0a-8bcb-f605ded0c61b] an, wie sie die Weisheit meines Christus schmähen und wie sie die Weisheit des wahren Judentums schmähen, nach dem wir geistlich beschnitten werden, während jene bloß zerschnitten werden\.[^bible-2d870477-988b-55a7-ab05-5f51e9acdd51] Verstehe also, wie die Weisheit dieser Weltzeit und der Herrscher dieser Welt die Weisheit schmähen –
+
+und darum wird ein Mensch gesucht, der bei diesen sieben geistlichen Wesen wie bei Frauen sei, um ihre Schmach wegzunehmen\. Im eigentlichen Sinn gibt es nur einen einzigen Menschen, der ihre Schmach wegnehmen kann\. Wer ist dieser Mensch? Jesus, der dem Fleisch nach aus der Wurzel Isais hervorging, geworden aus dem Samen Davids dem Fleisch nach, vorherbestimmt zum Sohn Gottes in Macht nach dem Geist der Rechtfertigung\.[^bible-513c18d5-df66-54ac-8f29-edc455bcb82a] Denn ein Zweig ist aus der Wurzel Isais hervorgegangen\.[^bible-938e2d86-09b4-5812-8771-6c48c5c6f248] Der Zweig ist nicht der Erstgeborene der ganzen Schöpfung[^bible-d2c748e9-9223-5e80-b443-6d72c3380256], der Zweig ist nicht der, der im Anfang bei Gott war, Gott das Wort[^bible-8e2a3fc8-b278-5a17-9850-8ae7b94b3bcf], sondern der Zweig aus der Wurzel Isais ist der, der dem Fleisch nach geboren wurde\. Es ist also ein Zweig aus der Wurzel Isais hervorgegangen, und eine Blüte ist aus seiner Wurzel aufgestiegen\.[^bible-938e2d86-09b4-5812-8771-6c48c5c6f248] Wer ist die Blüte und was ist die Wurzel? Beide liegen nämlich in ein und demselben zugrunde, doch es gibt einen Unterschied in der Sache\. Denn wenn du ein Sünder bist, ist die Blüte nicht für dich da, und du wirst die Blüte aus der Wurzel Isais nicht sehen\. Auch zu dir nämlich wird die Rute kommen, wie der Jünger der Rute und der Blüte spricht\.
+
+Von der Rute sagt er nämlich: „Was wollt ihr? Soll ich mit der Rute zu euch kommen?[^bible-855aa795-cb3c-53aa-88d6-973fc1a0f0b7]“ Von der Blüte aber: „Oder in der Liebe Gottes und im Geist der Sanftmut?[^bible-855aa795-cb3c-53aa-88d6-973fc1a0f0b7]“ Aus der Wurzel Isais ist also die Rute der Weisheit für den hervorgegangen, der mit Strafen gezüchtigt wird, die Rute für den, der eine Zurechtweisung braucht, die Rute für den, der überführt werden muss\. Die Blüte aber ist für den da, der schon unterwiesen ist und keine harte Zurechtweisung oder wenigstens keine Strafen mehr braucht, sondern schon zu blühen beginnen und zur vollkommenen Frucht heranreifen kann\. Denn zuerst zeigt sich die Blüte, danach bildet sich nach der Blüte der Trieb und bringt Frucht hervor\. „Es ist ein Zweig aus der Wurzel Isais hervorgegangen, und eine Blüte wird aus seiner Wurzel aufsteigen[^bible-c0bce3c8-650c-5f3f-8d79-183d04156338]“, und auf ihm werden die sieben Frauen ruhen: „Der Geist des Herrn, der Geist der Weisheit und des Verstandes wird auf ihm ruhen\.[^bible-b48a128d-3b07-5ae9-9f19-98168036f6ce]“ Denn der Geist der Weisheit ruhte nicht auf Mose, der Geist der Weisheit ruhte nicht auf Jesus, dem Sohn des Nave, der Geist der Weisheit ruhte nicht auf den einzelnen Propheten, nicht auf Jesaja und nicht auf Jeremias\.
+
+## Bibelverweise
+
+[^bible-1b648b94-cb0e-53e4-b6dd-cce6ed032352]: Jes 11,2
+[^bible-2499f8e3-b144-5be5-96b3-712d9ec20096]: 1Tim 6,20
+[^bible-2d870477-988b-55a7-ab05-5f51e9acdd51]: Phil 3,2–Phil 3,3
+[^bible-34445f9f-f09c-5d30-83f3-49c03bd978a1]: Jes 4,1
+[^bible-513c18d5-df66-54ac-8f29-edc455bcb82a]: Röm 1,3–Röm 1,4
+[^bible-855aa795-cb3c-53aa-88d6-973fc1a0f0b7]: 1Kor 4,21
+[^bible-8e2a3fc8-b278-5a17-9850-8ae7b94b3bcf]: Joh 1,1
+[^bible-938e2d86-09b4-5812-8771-6c48c5c6f248]: Jes 11,1
+[^bible-b48a128d-3b07-5ae9-9f19-98168036f6ce]: Jes 11,2
+[^bible-c0bce3c8-650c-5f3f-8d79-183d04156338]: Jes 11,1
+[^bible-d2c748e9-9223-5e80-b443-6d72c3380256]: Kol 1,15
+[^bible-e8c03b05-490f-5e0a-8bcb-f605ded0c61b]: 1Kor 2,6

@@ -1,0 +1,22 @@
+# 3\. Homilie über Jesaja – Kapitel 3: Die sieben Frauen halten sich an Jesus als Menschen und wollen mit seinem Namen genannt werden
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-3-homilie-ueber-jesaja#kapitel-f6a15edd-dd24-4e71-1389-08df5dbdf417).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Frauen suchen also, wen sie annehmen können, und so werden sieben einen einzigen Mann ergreifen\. Auch das hängt mit dem Vorherigen zusammen, und man muss zuerst wissen, wann die sieben Frauen einen einzigen Mann annehmen\. Wenn die Starken Jerusalems gedemütigt sind, wenn ihre Schmuckkästchen, der Schmuck der Töchter Zions, trauern, wenn jene allein zurückgelassen und zu Boden geschmettert ist[^bible-51f05ec7-b0f8-528c-8d2b-549202e9d7e6], dann werden sieben Frauen einen einzigen Mann ergreifen und sagen: „Unser eigenes Brot werden wir essen und mit unseren eigenen Gewändern werden wir uns kleiden, nur lass deinen Namen über uns ausrufen\!“[^bible-f34d9b19-17ae-59fc-898b-5c135388a62f] Dann werden die sieben Frauen den einen Menschen Jesus Christus, unseren Herrn, ergreifen und wahrhaft festhalten – sofern er als Mensch verstanden wird, sofern er geboren wurde, sofern er einen Leib annahm\. Sieben Frauen werden einen einzigen Mann ergreifen und sagen: „Unser eigenes Brot werden wir essen\.“ Viele Menschen gehen umher, und die Frauen ergreifen keinen von ihnen, kein einziger Mensch gefällt ihnen\.
+
+Denn nicht aus Mangel an Menschen ergreifen sie einen einzigen Mann, nicht weil Menschen selten wären – nach einem solchen, wie sie ihn wollten, haben sie gesucht, und nur einen einzigen Menschen fanden sie, den sie ergriffen, um ihm zu sagen: „Unser eigenes Brot werden wir essen und mit unseren eigenen Gewändern werden wir uns kleiden\.“ Es gibt eine bestimmte Speise der Weisheit, und ebenso gibt es eine bestimmte Speise des Verstandes und der übrigen Geister\. Was ist diese Speise? Ich scheue mich nicht zu sagen: Es gibt noch eine andere Speise außerhalb von ihnen\. Wie vielleicht meine Speise das Wort Gottes ist, das sagt: „Ich bin das lebendige Brot, das vom Himmel herabgekommen ist und der Welt das Leben gibt[^bible-36548666-a119-5a5f-8e6a-8a3290996e12]“, so ist die Speise der Weisheit der Vater selbst\. Darum heißt es: „Meine Speise ist es, den Willen dessen zu tun, der mich gesandt hat, und sein Werk zu vollenden\.[^bible-18dfafe6-c6f5-5526-a35c-b9242e9bf66a]“ Man darf aber nicht meinen, der Weisheit, dem Verstand und den übrigen Geistern fehle etwas, weil sie eine andere Speise haben, da doch für die ganze Heilsordnung die Natur Gottes die eine einzige Speise ist\. „Unser eigenes Brot werden wir essen und mit unseren eigenen Gewändern werden wir uns kleiden\.“
+
+Es gibt einen bestimmten Schmuck der Weisheit, mit dem sie geschmückt ist\. Mit dem Wort ist die Weisheit geschmückt\. Jede einzelne dieser Frauen hat ihren eigenen Schmuck\. „Nur lass deinen Namen über uns ausrufen, nimm unsere Schmach weg\![^bible-f34d9b19-17ae-59fc-898b-5c135388a62f]“ Was ist der Name der Weisheit? Jesus\. Was bedeutet: „Lass deinen Namen über uns ausrufen“? „Ich bin die Weisheit und will mit deinem Namen genannt werden, damit ich, die Weisheit, Jesus heiße, damit Verstand und großer Rat und Stärke und Erkenntnis und Gottesfurcht und Furcht Gottes alle Jesus genannt werden, damit dein Name alles in allem[^bible-cd8db6f6-74b2-54f4-937e-8c6a69f6971f] werde\!“ „Lass deinen Namen über uns ausrufen, nimm unsere Schmach weg\!“ Wahrhaftig hat Jesus die Schmach weggenommen\! Darum lasst uns aufstehen und zu Gott beten, der diesen Menschen gesandt hat, damit der Geist der sieben Frauen auf ihm ruhe, auf dass dieser Mensch auch uns die Gemeinschaft mit diesen Frauen schenke – damit wir sie annehmen, weise und verständig vor Gott und den Menschen werden und unsere Seele mit Tugenden schmücken in Christus Jesus, dem die Herrlichkeit und die Macht gehört von Ewigkeit zu Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-18dfafe6-c6f5-5526-a35c-b9242e9bf66a]: Joh 4,34
+[^bible-36548666-a119-5a5f-8e6a-8a3290996e12]: Joh 6,51
+[^bible-51f05ec7-b0f8-528c-8d2b-549202e9d7e6]: Jes 3,25–Jes 3,26
+[^bible-cd8db6f6-74b2-54f4-937e-8c6a69f6971f]: 1Kor 15,28
+[^bible-f34d9b19-17ae-59fc-898b-5c135388a62f]: Jes 4,1
