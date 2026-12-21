@@ -1,0 +1,22 @@
+# 19\. Predigt – Über die vierzig Märtyrer von Sebaste – Kapitel 4: Die Hoffnung auf den bleibenden Lohn lässt die Märtyrer weltliche Ehren ausschlagen und Folter in Kauf nehmen
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-19-predigt-ueber-die-vierzig-maertyrer-von-sebaste#kapitel-39dd2457-4c11-4ffa-3cb7-08df5a8921d6).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Jeder Einzelne trat also in die Mitte vor und sagte: „Ich bin Christ\!“ Und wie im Stadion die Wettkämpfer beim Einzug zugleich ihre Namen nennen und sich auf den Kampfplatz begeben, so warfen auch sie damals die Namen ab, die ihnen seit ihrer Geburt gegeben waren, und nannten sich jeder Einzelne nach dem gemeinsamen Retter\. Das taten alle, und der Nächste schloss sich dem Vorhergehenden an, sodass alle nur noch einen einzigen Namen trugen\. Man rief nicht mehr diesen oder jenen aus, sondern alle wurden als Christen ausgerufen\. Was tat nun der damalige Machthaber? Er war verschlagen und gerissen darin, teils durch Schmeicheleien zu umgarnen, teils durch Drohungen umzustimmen\. Zuerst versuchte er sie mit Schmeicheleien zu betören und die Spannkraft ihrer Gottesfurcht zu lähmen\.
+
+„Gebt eure Jugend nicht preis“, sagte er, „und tauscht dieses süße Leben nicht gegen einen vorzeitigen Tod ein\! Es passt doch nicht, dass Männer, die gewohnt sind, im Krieg die Ersten zu sein, den Tod von Verbrechern sterben\.“ Dazu versprach er Geld, manches gab er sogar sofort, dazu Ehrungen vom Kaiser und die Vergabe hoher Ämter, und suchte sie mit tausend Einfällen zu überlisten\. Als sie aber diesem Versuch nicht nachgaben, ging er zur anderen Art seiner Taktik über\. Er drohte ihnen mit Schlägen, mit verschiedenen Todesarten und mit unheilbaren Qualen\. So weit seine Worte – und wie lautete die Antwort der Märtyrer? „Warum lockst du uns, du Feind Gottes“, hieß es, „vom lebendigen Gott abzufallen[^bible-0e4b0e0d-2e72-5ba4-9211-21788cd0cd3d] und verderblichen Dämonen zu dienen, indem du uns deine Güter anbietest? Was kannst du uns denn geben, das dem gleichkäme, was du uns zu rauben suchst?
+
+Ich hasse ein Geschenk, das nur Schaden bringt, ich nehme keine Ehre an, die Mutter der Schande ist\. Du bietest Geld, das hier zurückbleibt, und Ruhm, der verwelkt\. Du machst uns beim Kaiser bekannt, entfremdest uns aber dem wahren König\. Warum bietest du so kleinlich ein paar Dinge aus dieser Welt an? Die ganze Welt ist uns nichts wert\! Alles Sichtbare kommt der Hoffnung, nach der wir uns sehnen, nicht gleich\. Siehst du diesen Himmel, wie schön er anzusehen ist und wie groß? Und die Erde, wie gewaltig sie ist, und all die Wunder auf ihr? Nichts davon reicht an die Seligkeit der Gerechten heran\. Denn all das vergeht, das Unsere aber bleibt\. Nach einem einzigen Geschenk sehne ich mich: nach dem Kranz der Gerechtigkeit[^bible-b49ddc31-84c3-5c4e-ae68-46810afc4065]\. Für eine einzige Herrlichkeit schlägt mein Herz: für die im Reich der Himmel\. Mein Ehrgeiz gilt der Ehre droben, und die Strafe, die ich fürchte, ist die in der Gehenna\.
+
+Jenes Feuer flößt mir Furcht ein – das Feuer aber, mit dem ihr droht, ist nur ein Mitknecht\. Es weiß diejenigen zu achten, die Götzenbilder verachten\. Eure Schläge halte ich für Pfeile von Kindern\.[^bible-45d816d4-c7e2-572d-b369-a9d4faee1107] Denn du schlägst nur einen Körper: Wenn er länger durchhält, wird er umso herrlicher gekränzt, und wenn er schneller versagt, entkommt er so gewalttätigen Richtern wie euch, die ihr den Dienst unserer Körper empfangen habt und nun auch noch über die Seelen herrschen wollt\! Wenn man euch nicht sogar unserem Gott vorzieht, tut ihr so, als hätten wir euch aufs Schwerste beleidigt, geratet in Wut, droht uns diese furchtbaren Strafen an und macht uns unsere Gottesfurcht zum Verbrechen\. Aber wenn es um die Liebe zu Gott geht, werdet ihr bei uns auf keine Feiglinge treffen, auf keine Leute, die am Leben kleben oder sich leicht einschüchtern lassen\. Hier stehen wir, bereit, uns aufs Rad spannen, verrenken und verbrennen zu lassen und jede Art von Folter auf uns zu nehmen\!“
+
+## Bibelverweise
+
+[^bible-0e4b0e0d-2e72-5ba4-9211-21788cd0cd3d]: Hebr 3,12
+[^bible-45d816d4-c7e2-572d-b369-a9d4faee1107]: Ps 63,8
+[^bible-b49ddc31-84c3-5c4e-ae68-46810afc4065]: 2Tim 4,8
