@@ -1,0 +1,31 @@
+# 7\. Homilie über Jesaja – Kapitel 1: Christus spricht zu allen Menschen wie zu Kindern, weil selbst die Apostel nur stückweise erkennen
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-7-homilie-ueber-jesaja#kapitel-cfa5c9ea-dba1-4000-139a-08df5dbdf417).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Gib dem Weisen einen Anstoß, und er wird noch weiser werden[^bible-0c3f4318-a891-5489-bc97-05c6a6c5b1b7]“, sagt das göttliche Wort\. Einen solchen Anstoß aber empfingen die heiligsten Apostel zum Verständnis der prophetischen Worte\. Lasst uns zu Gott beten, dass wir Weisheit empfangen und durch den Anstoß der Apostel noch weiser werden können, um die Propheten auszulegen\! Der Apostel erinnert sich an dieses Wort: „Siehe, ich und die Kinder, die Gott mir gegeben hat[^bible-84d6804d-86a5-58c9-bdde-5820c73680a0]“, und schließt dann an und legt aus: „Da nun die Kinder an Blut und Fleisch Anteil haben, wurde auch er ihnen ganz ähnlich und nahm daran teil, damit er durch den Tod den vernichte, der die Macht des Todes hat – das heißt den Teufel –, und alle befreie, die durch Todesfurcht für ihr ganzes Leben der Knechtschaft verfallen waren\.[^bible-fc37ced7-2b8a-58f2-8f91-aced9715aac2]“ Weil also die Kinder an Blut und Fleisch teilhaben, hat auch unser Retter an Fleisch und Blut teilgenommen\. Denn es war seiner Natur und Gottheit fremd, Blut und Fleisch anzunehmen\. Um unsertwillen aber nahm er an, was ihm fremd war, um uns, die wir durch die Sünde entfremdet waren, zu seinen Hausgenossen zu machen\.
+
+So legte es der Apostel aus, als er sagte: „Da nun die Kinder an Blut und Fleisch Anteil haben, wurde auch er ihnen ganz ähnlich und nahm daran teil\.[^bible-4d640065-516c-536e-967e-62eb6fc0740b]“ Ich aber will sagen: Wie die Kinder an Blut und Fleisch Anteil haben und auch er ihnen ganz ähnlich wurde und daran teilnahm, so spricht er – weil Kinder keine kräftigeren Worte hören können, sondern die Worte Gottes wie Kinder hören müssen –, da er um der Kinder willen, die an Fleisch und Blut teilhaben, in das Blut eingegangen ist, gleichsam wie zu kleinen Kindern: Er sagt nicht das Göttliche und Unaussprechliche, sondern das, was kleine Kinder fassen können\. Kleine Kinder aber sind alle Menschen, wenn du sie an der Vollkommenheit des Wortes misst – magst du Mose nennen, magst du einen der Propheten anführen, magst du Johannes nennen – größer als er war niemand unter den von Frauen Geborenen[^bible-28d5eff8-2ea7-58ca-88b5-92efe73ef660], magst du zu den Aposteln kommen:
+
+Petrus, gegen den die Tore des Hades nichts vermögen werden[^bible-2345f619-1c4c-5d13-bad9-1cbd0a144107], oder Paulus, der bis in den dritten Himmel entrückt wurde und unaussprechliche Worte hörte[^bible-7d1dfe58-45d9-5c30-a703-8248561dd7cb] – du schmälerst ihre Herrlichkeit nicht, wenn du sagst, dass auch sie in dem, was sie verstanden haben, verglichen mit dem, was sie nicht verstanden haben, in den Lehren für kleine Kinder unterwiesen wurden, die den Menschen überliefert werden\. Der Retter spricht also nicht über die, die Paulus „kleine Kinder in Christus“ nennt und von denen er sagt, man müsse sie mit Milch tränken und nicht mit fester Speise[^bible-0e896f78-c107-594d-abd2-036f25f84c97], sondern über alle Menschen insgesamt: „Siehe, ich und meine kleinen Kinder, die Gott mir gegeben hat\.[^bible-84d6804d-86a5-58c9-bdde-5820c73680a0]“ Wie aber unter Kindern manche aufgeweckter sind als andere und schneller begreifen, was ihnen beigebracht wird, so wurden, sage ich, Mose und die Propheten – und auch die Apostel unseres Herrn Jesus Christus – begabten Kindern gleich\. Weil sie sich deshalb selbst erkannten und wussten, dass sie, auch wenn sie Fortschritte machten, doch nur den Fortschritt von Kindern machten, sagten sie: „Stückweise erkennen wir und stückweise weissagen wir\.[^bible-3db20876-b164-587f-88b5-b8f53e803fde]“ Denn sie sahen noch nicht die Wirklichkeit der Wahrheit selbst, sondern nur Schatten der Wirklichkeit, noch nicht das volle Licht, sondern nur ein dunkles Bild\.
+
+Und darum wiederholten sie und sagten: „Wir sehen jetzt durch einen Spiegel und im Rätselbild, dann aber von Angesicht zu Angesicht\.[^bible-dac527e4-6d13-5bd4-9398-24a29dffa2e9]“ Wer also, der das liest und versteht, wird sich wegen seiner Erkenntnis oder irgendeiner Gabe aufblähen und überheben? Denn alles, was Kindern geschenkt worden ist, steht weit unter dem, was für Männer bereitliegt\. Deshalb dürfen sich jene, die unter den Kindern als besonders scharfsinnig und schnell von Begriff gelten, nicht überheben und stolz werden\. Mit diesen Kindern aber meint er alle Menschen, auf die auch der Retter zeigte, als er sprach: „Siehe, ich und meine Kinder, die Gott mir gegeben hat\.[^bible-e0c3fff9-0279-51ae-8cfa-ba13702d1792]“ Auch der Retter empfing eine Gabe von Gott\. Denn niemand kommt zu ihm, wenn nicht der, der ihn gesandt hat, den Kommenden zum Retter zieht[^bible-9e001099-1515-5517-ae97-653c1f7d75ed], wie wir im Evangelium nach Johannes gelernt haben\. Und weil er diejenigen, die glauben, als Gabe vom Vater empfing, sagt der Prophet über sie: „Siehe, ich und die Kinder, die Gott mir gegeben hat\.[^bible-e0c3fff9-0279-51ae-8cfa-ba13702d1792]“ Dabei darf man nicht meinen, wer empfangen hat, habe es zuvor nicht besessen, da ja auch der, der gegeben hat, es noch immer besitzt\.
+
+## Bibelverweise
+
+[^bible-0c3f4318-a891-5489-bc97-05c6a6c5b1b7]: Spr 9,9
+[^bible-0e896f78-c107-594d-abd2-036f25f84c97]: 1Kor 3,1–1Kor 3,2
+[^bible-2345f619-1c4c-5d13-bad9-1cbd0a144107]: Mt 16,18
+[^bible-28d5eff8-2ea7-58ca-88b5-92efe73ef660]: Mt 11,11
+[^bible-3db20876-b164-587f-88b5-b8f53e803fde]: 1Kor 13,9
+[^bible-4d640065-516c-536e-967e-62eb6fc0740b]: Hebr 2,14
+[^bible-7d1dfe58-45d9-5c30-a703-8248561dd7cb]: 2Kor 12,2–2Kor 12,4
+[^bible-84d6804d-86a5-58c9-bdde-5820c73680a0]: Jes 8,18
+[^bible-9e001099-1515-5517-ae97-653c1f7d75ed]: Joh 6,44
+[^bible-dac527e4-6d13-5bd4-9398-24a29dffa2e9]: 1Kor 13,12
+[^bible-e0c3fff9-0279-51ae-8cfa-ba13702d1792]: Jes 8,18
+[^bible-fc37ced7-2b8a-58f2-8f91-aced9715aac2]: Hebr 2,14–Hebr 2,15

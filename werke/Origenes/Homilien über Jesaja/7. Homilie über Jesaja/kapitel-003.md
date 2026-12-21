@@ -1,0 +1,31 @@
+# 7\. Homilie über Jesaja – Kapitel 3: Wer seinem Bauch dient, redet leer; aus dem geistlichen Bauch der Gläubigen strömt lebendiges Wasser
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-7-homilie-ueber-jesaja#kapitel-c3006e0c-02b8-4d05-139c-08df5dbdf417).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und wenn sie zu euch sagen: ‚Befragt die Bauchredner und die aus der Erde rufen\.‘[^bible-15130357-76ec-5188-936b-599d1ca8fa9a]“ Weil sie Nichtiges reden, nannte er sie leere Schwätzer\. Jedes Wort, das gesprochen wird, ist entweder leer oder voll von Wahrheit\. Leer ist jedes Wort, das lügnerisch ist\. Voll von Wahrheit aber ist das Wort, das die Erkenntnis des Gottes aller Dinge enthält und uns lehrt, Gott zu glauben, der seinen Heiligen das Reich der Himmel verheißt\. Sieh also, was diejenigen sagen, die keine leeren Schwätzer waren und niemals leer vor dem Angesicht des Herrn erschienen sind: „Wir alle haben aus seiner Fülle empfangen\.[^bible-60815b63-85e1-598c-9da6-6029dc343889]“ Die leeren Schwätzer aber haben ihr Reden nicht aus der Fülle, sondern sie alle sind leer von Wahrheit, leer von Tugend und leer von Christus\. „Wenn sie zu euch sagen: ‚Befragt die aus der Erde rufen, die Nichtiges reden, die aus dem Bauch rufen\.‘“ Ich will auch den Grund nennen, warum die Schrift hier ausgerechnet den Dämon der Bauchredner herausgegriffen hat, um zu sagen: „Wenn sie zu euch sagen: ‚Befragt die Bauchredner\.‘“
+
+Du wirst feststellen, dass alle, die etwas versprechen und doch keine Wahrheit haben, ihrem eigenen Bauch dienen[^bible-09142434-0aa6-5468-8d14-8693414b4c3d] und gewissermaßen alles für seine Lust und Fülle tun\. Und nicht nur die Heiden, sondern auch jene, die sich zur Religion in Christus bekennen und doch Häretiker sind – ja, nicht einmal nur jene, sondern sogar unter uns, die wir zur Kirche gehören, wirst du manchen finden, der alles tut, um sich den Bauch zu füllen, um geehrt zu werden und die Gaben zu empfangen, die in der Kirche dargebracht werden\. Ein solcher Mensch redet aus dem Bauch, und die Quelle seiner Worte sitzt im Bauch\. Denn die Quelle seiner Worte fließt nicht aus einem guten Herzen, nicht aus guten Gedanken und nicht aus dem Heiligen Geist\. Wenn also irgendwann jemand verspricht zu lehren, dann achtet darauf, ob seine Worte ihren Ursprung im Bauch haben oder nicht\! Einen Einwand aber, den man mir entgegenhalten könnte, will ich selbst gleich vorbringen, damit nicht etwa jemand von euch, wenn er ihn von anderer Seite hört, meint, die Schrift widerspreche sich selbst oder wir hätten übersehen, wie man das anklagende Wort gegen jene begründen muss, die aus dem Bauch rufen\.
+
+Wie lautet also dieser Einwand? „Wer an mich glaubt“, heißt es, „aus dessen Bauch werden Ströme fließen[^bible-cab6e90a-bb98-5a54-8e0a-97e1a52d1362], eine Quelle von Wasser, das ins ewige Leben springt\.[^bible-bc82bd34-1f7f-5033-9ec4-efd09e82fbee]“ Da könnte jemand von denen, die Einwände erheben, sagen: Wenn der Retter verheißt, dass diese Quelle von Wasser, das ins ewige Leben springt, aus dem Bauch kommt, dann geht sie vom Gerechten aus, und also ruft auch der Gerechte aus dem Bauch – denn die Wasserquelle, die Gott verheißt, ist ja in seinem Bauch\! Darauf muss man fragen, ob wir nicht etwa zwei Bäuche haben, einen leiblichen und einen geistlichen, ganz so wie bei den übrigen Teilen, die dem Leib nach genannt werden – wie zum Beispiel den Augen, von denen die einen zum Leib und die anderen zur Seele gehören\. Wenn nämlich über die Augen gesagt wird: „Das Gebot des Herrn ist leuchtend, es erleuchtet die Augen[^bible-3e71c196-0d4f-5231-8fa8-8ab6332e15d5]“, dann meine ich nicht, dass das auf die leiblichen Augen zu beziehen ist\. Und wenn gesagt wird: „Wer Ohren hat zu hören, der höre[^bible-55d77577-20ba-54b3-a692-f9382555b7a5]“, dann darf man nicht meinen, das sei über die Ohren des Leibes gesagt, sondern über die der Seele, die jene besitzen, die im Gehör der Seele rein sind\.
+
+Und wenn als Verheißung gesagt wird: „Dein Fuß wird nicht anstoßen[^bible-21f0ca3a-f035-5794-bae6-d4e6f11dbac2]“, dann darf man dabei nicht an den Fuß des Körpers denken\. Es gibt nämlich einen Fuß des Herzens, der zu dem hingeht, der sprach: „Ich bin der Weg\.[^bible-53c0ce7d-df2e-56c8-b5d1-782884427f04]“ Ganz ähnlich zum leiblichen Bauch gibt es also auch einen Bauch der Seele, von dem der Gerechte sagt: „Aus Furcht vor dir, Herr, haben wir im Bauch empfangen, haben Wehen gelitten und den Geist deines Heils geboren, das du auf der Erde gewirkt hast\.[^bible-df0469bb-5431-530f-a605-1dbbb6189d96]“ Alle aber, die ihren Bauch voll von leeren Worten haben, die von der Erde sind, haben einen Bauch, der aus der Erde besteht – jenen Bauch, über den geschrieben steht: „Gott aber wird sowohl diesen als auch jene vernichten\.[^bible-e2d594a7-01c6-5a6f-9262-37957e96bc77]“ Die Heiligen also haben einen Bauch, in dem sie aus Furcht vor dem Herrn empfangen haben, und ihr Bauch ist voll von Quellen des Wassers, das ins ewige Leben springt\. Über diesen Bauch sagt jener: „Meine Ohren und mein Bauch sind wie ein Schlauch voller Most, der zugebunden ist\.[^bible-6e0d47b7-5536-582e-8d70-438fee6fb331]“ Das sagte er nämlich nicht über seinen leiblichen Bauch, denn sein leiblicher Bauch war nicht voll vom Wein göttlicher und ihnen verwandter Dinge, der in einen Schlauch gebunden war\. So viel zur Lösung dieses Einwands\.
+
+## Bibelverweise
+
+[^bible-09142434-0aa6-5468-8d14-8693414b4c3d]: Phil 3,19
+[^bible-15130357-76ec-5188-936b-599d1ca8fa9a]: Jes 8,19
+[^bible-21f0ca3a-f035-5794-bae6-d4e6f11dbac2]: Spr 3,23
+[^bible-3e71c196-0d4f-5231-8fa8-8ab6332e15d5]: Ps 18,9
+[^bible-53c0ce7d-df2e-56c8-b5d1-782884427f04]: Joh 14,6
+[^bible-55d77577-20ba-54b3-a692-f9382555b7a5]: Mt 11,15
+[^bible-60815b63-85e1-598c-9da6-6029dc343889]: Joh 1,16
+[^bible-6e0d47b7-5536-582e-8d70-438fee6fb331]: Hi 32,19
+[^bible-bc82bd34-1f7f-5033-9ec4-efd09e82fbee]: Joh 4,14
+[^bible-cab6e90a-bb98-5a54-8e0a-97e1a52d1362]: Joh 7,38
+[^bible-df0469bb-5431-530f-a605-1dbbb6189d96]: Jes 26,18
+[^bible-e2d594a7-01c6-5a6f-9262-37957e96bc77]: 1Kor 6,13
