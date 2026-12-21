@@ -1,0 +1,10 @@
+# Gegen Constantius – Kapitel 7: Konstantius steht den früheren Verfolgern an Grausamkeit nicht nach, doch er verfolgt ohne Martyrium
+
+Autor: Hilarius von Poitiers
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hilarius-von-poitiers/hilarius-gegen-constantius#kapitel-c5a339c9-e0d7-4ba4-6580-08dd45c66f7e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich verkünde dir, Konstantius, was ich Nero gesagt hätte, was Decius und Maximian von mir gehört hätten: Du kämpfst gegen Gott, du wütest gegen die Kirche, du verfolgst die Heiligen, du verabscheust die, die Christus verkünden, du schaffst die Religion ab, du bist jetzt ein Tyrann nicht nur in menschlichen, sondern auch in göttlichen Dingen\. Die Merkmale, die ich beschreibe, sind dir und jenen Verfolgern gemeinsam\. Nimm sie jetzt als deine eigenen an: Du gibst vor, Christ zu sein, obwohl du in Wirklichkeit ein neuer Feind Christi bist; du bist ein Vorläufer des Antichristen und vollziehst die Riten seiner Mysterien; du stellst Glaubensbekenntnisse auf, während du gegen den Glauben lebst; du bist ein Lehrer der Gottlosigkeiten, während du von aller Frömmigkeit nichts weißt\. Du machst Bischofssitze zu deinen Geschenken; du ersetzt gute Männer durch böse\. Du wirfst Priester ins Gefängnis; du schickst deine Heere aus, um die Kirche in Schrecken zu versetzen; du berufst Synoden ein und zwingst den Glauben der Abendländer in die Gottlosigkeit; nachdem du sie in einer Stadt zusammen eingeschlossen hast, schreckst du sie mit Drohungen, schwächst sie durch Hunger, zermürbst sie durch Kälte und verdirbst sie durch List\. Unter den Morgenländern schürst du kunstvoll Zwietracht; du lockst Schmeichler an; du stachelst Parteigänger auf; du stürzt das Alte um und verdirbst das Neue\. Du begehst die grausamsten Gräueltaten ohne das Gehässige ruhmreicher Tode\. In einem neuen und unerhörten Triumph der Erfindungsgabe siegst du mit dem Teufel und verfolgst ohne Martyrium\.

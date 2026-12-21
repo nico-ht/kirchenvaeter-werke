@@ -1,0 +1,10 @@
+# Gegen Constantius – Kapitel 14: Die Palastbischöfe verwerfen die „Unähnlichkeit“, lassen Christus dem Vater aber nur im Willen gleichen
+
+Autor: Hilarius von Poitiers
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hilarius-von-poitiers/hilarius-gegen-constantius#kapitel-7b268eaa-0f39-47a0-6587-08dd45c66f7e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Als selbst diese Männer, die Gott ‚unähnlich‘ nennen, erkannten, dass menschliche Ohren Worte solcher Gottlosigkeit nicht annehmen konnten, schrieben sie – die in Wahrheit Bischöfe des Palastes, nicht der Kirche sind – noch einmal ein Glaubensbekenntnis, das homoousios, homoiousios und ‚Unähnlichkeit‘ verurteilte\. Da dies nach dem Urteil der Zuhörer ein Selbstwiderspruch war, stellte ich mich unwissend über die Vorgänge und fragte einen von ihnen, der zufällig herübergekommen war, um mich zu prüfen, was dies bedeuten könne – eine Verurteilung der ‚Unähnlichkeit‘ durch die, die das ‚eine Wesen‘ von Vater und Sohn verurteilt und auch ‚wesensähnlich‘ geleugnet hatten\. Da sagte er mir, Christus sei nicht Gott ähnlich, aber dem Vater ähnlich\. Das erschien mir noch dunkler\. Als ich ihn danach noch einmal fragte, antwortete er mit diesen Worten: ‚Ich sage, er ist Gott unähnlich, kann aber als dem Vater ähnlich verstanden werden, weil der Vater ein Geschöpf dieser Art erschaffen wollte, das einen ihm ähnlichen Willen hätte und daher dem Vater ähnlich wäre, weil es der Sohn seines Willens wäre statt seiner Gottheit; er ist aber Gott unähnlich, weil er weder Gott ist noch aus Gott, das heißt aus dem Wesen Gottes, geboren wurde\.‘ Als ich dies hörte, war ich sprachlos und konnte nicht glauben, was geschah, bis diese höchst gotteslästerliche Lehre von der ‚Ähnlichkeit‘ unter allgemeiner Zustimmung aller öffentlich verkündet wurde\.

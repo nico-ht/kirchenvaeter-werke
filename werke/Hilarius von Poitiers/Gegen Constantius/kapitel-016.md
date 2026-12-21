@@ -1,0 +1,10 @@
+# Gegen Constantius – Kapitel 16: Unter Berufung auf die Schrift verbietet der Kaiser „homoousios“, lässt aber andere unbiblische Ausdrücke zu
+
+Autor: Hilarius von Poitiers
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hilarius-von-poitiers/hilarius-gegen-constantius#kapitel-47d4d527-dc79-4c02-6589-08dd45c66f7e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Selbst jetzt gebraucht er seine gewohnte List, wie er es früher in anderen Dingen getan hat, um die Bosheit unter einem Anstrich von Rechtschaffenheit zu stärken und den Wahnsinn unter dem Namen der Vernunft zu festigen\. ‚Ich will nicht‘, sagt er, ‚dass Ausdrücke gebraucht werden, die nicht schriftgemäß sind\.‘ Nun aber frage ich ihn, wer es ist, der Bischöfen Befehle gibt und die Form der apostolischen Verkündigung untersagt\. Sag lieber dies, wenn du es für richtig hältst, es zu sagen: ‚Ich will keine neuen Arzneimischungen gegen neue Gifte; ich will keine neuen Kriege gegen neue Feinde; ich will keine neuen Ratschläge gegen neue Anschläge\.‘ Denn wenn die arianischen Häretiker heute homoousios meiden, weil sie es früher geleugnet haben, verwirfst du es dann nicht heute, damit sie es auch jetzt noch leugnen können? Der Apostel befahl uns, Neuerungen im Ausdruck zu meiden, aber er bezeichnete die gotteslästerlichen; warum schließt du dann die rechtgläubigen aus, wo er doch vor allem sagte: Alle Schrift ist von Gott eingegeben und nützlich\. Nirgends in der Schrift liest du ‚ungezeugt‘: Muss es deshalb verworfen werden, weil es neu ist? Du erklärst: ‚Der Sohn ist dem Vater ähnlich\.‘ Die Evangelien verkünden dies nicht\. Warum verwirfst du diese Aussage nicht? In der einen Sache wird Neuheit gewünscht, in der anderen verbannt\. Wo sich eine Gelegenheit zur Gottlosigkeit öffnet, wird Neuheit zugelassen; wo sie aber der größte und einzige Schutz der Religion ist, wird sie ausgeschlossen\.
