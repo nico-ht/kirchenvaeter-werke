@@ -1505,11 +1505,32 @@
     "contentRevision": "sha256:b19da0dd32294aacb01e730519edd4bb5872058695e9f976ef9f68a6b4c797ba"
   },
   {
+    "workId": "cf0601f9-767b-4018-ee52-08df5aae6213",
+    "authorName": "Augustinus",
+    "title": "Redewendungen im Heptateuch, Buch 1: Redewendungen in Genesis",
+    "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 1 Redewendungen in Genesis",
+    "contentRevision": "sha256:2ab3ada3090e524b9b02b652fccf08744fbd3e9d2bcb1b31954bc9bd8487242c"
+  },
+  {
     "workId": "fbd60f17-9eed-44b9-ef79-08df374b6d26",
     "authorName": "Augustinus",
     "title": "Redewendungen im Heptateuch, Buch 2: Redewendungen in Exodus",
     "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 2 Redewendungen in Exodus",
     "contentRevision": "sha256:8ed45f0ca5976942899077865ed6f739e512a9682fcc16ecc76aa51a5df3eab9"
+  },
+  {
+    "workId": "7067772b-6f7c-4903-ee53-08df5aae6213",
+    "authorName": "Augustinus",
+    "title": "Redewendungen im Heptateuch, Buch 3: Redewendungen in Levitikus",
+    "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 3 Redewendungen in Levitikus",
+    "contentRevision": "sha256:77323a787893c994ba240b16424ce960b10fd9e388c3fb7b782397cf9b2e5386"
+  },
+  {
+    "workId": "20f116e5-c2b8-4af5-ee54-08df5aae6213",
+    "authorName": "Augustinus",
+    "title": "Redewendungen im Heptateuch, Buch 4: Redewendungen in Numeri",
+    "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 4 Redewendungen in Numeri",
+    "contentRevision": "sha256:2684f90813980e4072a3df112b96ff311b6313051eb0f8bd976defb74bcda221"
   },
   {
     "workId": "bb800283-30c1-40fc-1b88-08df5a1e0158",
@@ -8218,6 +8239,13 @@
     "contentRevision": "sha256:6537efc28e002f322e97ea6f3e455e224b9450874bfbcd789efcaec646d681c0"
   },
   {
+    "workId": "5b4a3468-c12e-4c7c-dfb4-08df218848c7",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Kommentar zu Jesaja",
+    "directory": "werke/Johannes Chrysostomus/Kommentar zu Jesaja",
+    "contentRevision": "sha256:85de7d76b0ff543f57531a3db091e902d8bf232a06cdf1706929747feabed945"
+  },
+  {
     "workId": "c9d051c5-3cc0-4a92-5bb7-08df27871084",
     "authorName": "Johannes Chrysostomus",
     "title": "Lobrede auf Ignatius",
@@ -10679,7 +10707,7 @@
     "authorName": "Origenes",
     "title": "Gegen Celsus, Buch 3",
     "directory": "werke/Origenes/Gegen Celsus/Gegen Celsus, Buch 3",
-    "contentRevision": "sha256:947682882a403126e7776758128ffd97517866c6b348a2249b01a6f6170b078a"
+    "contentRevision": "sha256:3368298a0cc00bfdd28fd3ccd2940af2a9ab03986811794105e2ee76b0cee6f3"
   },
   {
     "workId": "0fc5fcd9-00ed-48b1-9153-08df200aaa32",
@@ -11849,6 +11877,13 @@
     "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 5: Die Herrlichkeit des Reiches",
     "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 5 Die Herrlichkeit des Reiches",
     "contentRevision": "sha256:805e1675062ec55010d55c2ff0e87550690a497bd5d5cd12234329873c8f711a"
+  },
+  {
+    "workId": "51ed8b54-75c0-4c66-ee51-08df5aae6213",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Über die Bebauung des Ackers des Herrn",
+    "directory": "werke/Quodvultdeus von Karthago/Über die Bebauung des Ackers des Herrn",
+    "contentRevision": "sha256:665c21df9ab55c79c16cb638966e643f095b490baaed15066b8aa2ff6856f812"
   },
   {
     "workId": "67872fe8-cc2c-4ea2-2094-08dead0f2325",
