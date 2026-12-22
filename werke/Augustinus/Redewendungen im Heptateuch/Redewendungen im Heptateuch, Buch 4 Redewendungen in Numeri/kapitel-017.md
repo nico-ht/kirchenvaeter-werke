@@ -1,0 +1,22 @@
+# Redewendungen im Heptateuch, Buch 4: Redewendungen in Numeri – Kapitel 17: Die Leviten werden als Ersatz gegeben, nicht geschenkt, und bei den Erstlingsgaben darf der Singular stehen
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-redewendungen-im-heptateuch-buch-4#kapitel-14f765c3-8684-4a99-1b85-08df5aae6494).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und ich habe eure Brüder, die Leviten, aus der Mitte der Söhne Israels genommen als gegebene Gabe \(dationem datam\) für den Herrn\.[^bible-ccb4a445-674e-55d3-957e-529baab67ed1]“ Diese Redewendung wurde aus Notwendigkeit so ins Lateinische übersetzt, denn der griechische Text hat δόμα δεδομένον\. Wollte das jemand wörtlich lateinisch ausdrücken, müsste er „datum datum“ sagen, denn sowohl δόμα bedeutet „datum“ \(Gabe\) — entsprechend dem, was der Apostel sagt: „Nicht dass ich die Gabe suche, sondern ich suche die Frucht[^bible-65190a46-69e0-5f61-aff7-00faf947cb80]“, wo im Griechischen δεδομένον geschrieben steht, und in Genesis: „Abraham gab Gaben seinen Söhnen[^bible-2bac93d4-48c4-5aee-b7fa-b59e44ede16d]“, wo der griechische Text δόματα hat, und im Evangelium: „Ihr wisst euren Söhnen gute Gaben zu geben[^bible-0012ea5f-37dd-52f0-b2dd-6d3e80d81eec]“, wo im Griechischen δόματα steht — als auch ist δεδομένον „datum“, nicht als Substantiv, sondern als Partizip\. Demnach hätte man „datum datum“ sagen können, wie eine Gabe, die gegeben wird, wenn nicht die Zweideutigkeit zu vermeiden gewesen wäre\. Manche unserer Übersetzer wollten diese Zweideutigkeit umgehen und sagten „donum datum“ \(ein gegebenes Geschenk\)\. Aber „donum“ \(Geschenk\) heißt im Griechischen δῶρον, nicht δόμα\. Daher wäre es an dieser Stelle nicht richtig gesagt, weil Gott nicht sagt, dies sei ihm von den Söhnen Israels geschenkt worden, sondern als Ersatz für die ihm geschuldeten Erstgeborenen zurückgegeben worden\. Deshalb kann sowohl das, was zurückgegeben wird, als auch das, was geschenkt wird, „datum“ \(Gegebenes\) heißen\. Und darum ist jedes Geschenk \(donum\) auch ein Gegebenes \(datum\), aber nicht jedes Gegebene ist auch ein Geschenk, weil nicht alles, was gegeben wird, ohne Weiteres auch geschenkt wird\.
+
+„Jede Erstlingsgabe an Öl und jede Erstlingsgabe an Wein und an Weizen, ihre Erstlingsgabe, was immer sie dem Herrn geben, dir habe ich diese Dinge gegeben\.[^bible-bafa0ff8-20c3-5e84-b5a4-23b36537d710]“ Es heißt nicht „jeden Erstling, dir habe ich ihn gegeben“, sondern nachdem es geheißen hatte „jede Erstlingsgabe“ und aufgezählt worden war, wovon sie stammt, fuhr der Text fort: „dir habe ich diese Dinge gegeben“ \(tibi dedi ea\)\. Nicht einmal im Singular „dir habe ich sie gegeben“ \(tibi dedi eam\) oder im Plural „dir habe ich sie gegeben“ \(tibi dedi eas\), das heißt die Erstlingsgaben, steht da, sondern das Neutrum, was allerdings in freier Redeweise auch in der lateinischen Sprache üblich ist\. Auch das Wort „primitia“ im Singular scheint nicht gut lateinisch zu sein, denn man pflegt „primitiae“ \(Erstlingsgaben\) nur im Plural zu gebrauchen\. Wenn aber unsere Übersetzer das übertragen konnten, was sie im Griechischen vorfanden: „Ich werde ihre Versammlungen aus Bluten nicht zusammenführen[^bible-e57d6d12-3a88-59ed-b5f1-7f31aae8eda7]“ und an anderer Stelle: „Einen Mann der Blute und einen Betrüger verabscheut der Herr[^bible-5e515f29-16f7-5e8e-a5d6-b1f467679e11]“, obwohl „Blut“ \(sanguis\) in der lateinischen Sprache nur im Singular vorkommt, warum sollte man sich dann hier scheuen, den Singular „primitia“ wiederzugeben, wie ihn der griechische Text hat? Einige Übersetzer haben jedoch „primitias“ im Plural und im Akkusativ gesetzt, sodass sie sagten: „Alle Erstlingsgaben werde ich dir geben\.“ So wollten sie keine der beiden uns ungewohnten Redewendungen so übersetzen, wie sie im Griechischen vorgefunden wurde\.
+
+## Bibelverweise
+
+[^bible-0012ea5f-37dd-52f0-b2dd-6d3e80d81eec]: Mt 7,11
+[^bible-2bac93d4-48c4-5aee-b7fa-b59e44ede16d]: Gen 25,6
+[^bible-5e515f29-16f7-5e8e-a5d6-b1f467679e11]: Ps 5,7
+[^bible-65190a46-69e0-5f61-aff7-00faf947cb80]: Phil 4,17
+[^bible-bafa0ff8-20c3-5e84-b5a4-23b36537d710]: Num 18,12
+[^bible-ccb4a445-674e-55d3-957e-529baab67ed1]: Num 18,6
+[^bible-e57d6d12-3a88-59ed-b5f1-7f31aae8eda7]: Ps 15,4
