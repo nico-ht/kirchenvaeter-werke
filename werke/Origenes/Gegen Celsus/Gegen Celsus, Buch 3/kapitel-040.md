@@ -1,4 +1,4 @@
-# Gegen Celsus, Buch 3 – Kapitel 40
+# Gegen Celsus, Buch 3 – Kapitel 40: Die christliche Lehre führt die vernünftige Seele vom Bilderkult zur natürlichen Liebe zum Schöpfer zurück
 
 Autor: Origenes
 
@@ -7,4 +7,10 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/gegen-celsus-buch-3#kapitel-ed55f966-8784-4558-ca74-08df20dba24b).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Prüfe aber, ob die Grundsätze unseres Glaubens, die mit den allgemeinen Vorstellungen übereinstimmen, die uns von Geburt an eingepflanzt sind, nicht diejenigen verändern, die ihnen unvoreingenommen zuhören\. Zwar hat eine verkehrte Sicht der Dinge, gestützt durch vielfache entsprechende Belehrung, in den Köpfen der Menge die Überzeugung festsetzen können, Bilder seien Götter und Dinge aus Gold, Silber, Elfenbein und Stein verdienten Verehrung\. Doch der gesunde Menschenverstand verbietet die Annahme, Gott sei überhaupt ein Stück vergänglichen Stoffes oder werde dadurch geehrt, dass Menschen ihn eine Gestalt aus toter Materie annehmen lassen, die nach einem Abbild oder Sinnbild seiner Erscheinung geformt ist\. Deshalb sagen wir ohne Weiteres von den Bildern, dass sie keine Götter sind, und von solchen Kunstwerken, dass sie nicht mit dem Schöpfer verglichen werden können, sondern gering sind gegenüber dem Gott, der über allem steht, der das All geschaffen hat, es erhält und regiert\. Die vernünftige Seele erkennt gleichsam ihre Verwandtschaft mit dem Göttlichen, verwirft sogleich, was sie eine Zeit lang für Götter hielt, und kehrt zu ihrer natürlichen Liebe zu ihrem Schöpfer zurück\. Aus Liebe zu ihm nimmt sie auch den an, der diese Wahrheiten zuerst allen Völkern durch die von ihm berufenen Jünger vorgelegt hat\. Er sandte sie, mit göttlicher Macht und Vollmacht ausgerüstet, aus, um die Lehre von Gott und seinem Reich zu verkünden\.
+Schau aber, ob nicht die Lehren unseres Glaubens, die von Anfang an mit den allgemeinen Grundbegriffen übereinstimmen, jene umstimmen, die dem Gesagten aufrichtig zuhören\. Denn selbst wenn die Verirrung, unterstützt von vielerlei Unterweisung, der Menge die Lehre von den Götterbildern als Göttern einpflanzen konnte und den Glauben, dass Dinge aus Gold, Silber, Elfenbein und Stein der Anbetung würdig seien, verlangt doch der allgemeine Grundbegriff die Einsicht, dass Gott keinesfalls vergängliche Materie ist und auch nicht dadurch geehrt wird, dass Menschen ihn in leblosen Stoffen formen, die gleichsam nach seinem Bild oder als irgendwelche Sinnbilder für ihn gefertigt werden\. Deshalb wird sogleich über die Götterbilder gesagt, dass sie keine Götter sind, und über solche Machwerke, dass sie mit dem Schöpfer nicht zu vergleichen sind, und weniges über den Gott über allem, der das All geschaffen hat, zusammenhält und lenkt\.
+
+Und sogleich erkennt die vernünftige Seele gleichsam das ihr Verwandte, wirft weg, was sie bis dahin für Götter hielt, nimmt die natürliche Liebe zu ihrem Schöpfer wieder auf und nimmt aus Liebe zu ihm auch den mit ganzer Hingabe an, der dies zuerst allen Völkern nahegebracht hat durch die Jünger, die er herangebildet und mit göttlicher Kraft und Vollmacht ausgesandt hat, um das Wort von Gott und seinem Reich zu verkünden[^bible-f170c35f-87fa-540e-bfc7-a6859d2b727a]\.
+
+## Bibelverweise
+
+[^bible-f170c35f-87fa-540e-bfc7-a6859d2b727a]: Lk 9,1–Lk 9,2

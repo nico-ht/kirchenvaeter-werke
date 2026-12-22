@@ -1,4 +1,4 @@
-# Gegen Celsus, Buch 3 – Kapitel 77
+# Gegen Celsus, Buch 3 – Kapitel 77: Wer aus der Schönheit der Schöpfung nicht zur alleinigen Verehrung des Schöpfers findet, ist geistig blind
 
 Autor: Origenes
 
@@ -7,7 +7,9 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/gegen-celsus-buch-3#kapitel-ba663541-d38b-4708-b64d-08df200a66bf).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als Nächstes vergleicht er unseren Lehrer mit einem Menschen, der an einer Augenkrankheit leidet, und dessen Schüler mit Menschen, die dieselbe Krankheit haben\. „Ein solcher Mensch“, sagt er, „beschuldigt mitten unter Augenkranken die Scharfsichtigen, blind zu sein\.“ Wer sind denn, so fragen wir euch Griechen, nach unserem Urteil diejenigen, die nicht sehen? Doch diejenigen, die von der überragenden Größe der Welt und allem, was sie enthält, und von der Schönheit der geschaffenen Dinge nicht emporblicken und erkennen können[^bible-3c79b575-2ceb-5e52-9f53-3dfb714b62f3], dass sie allein den anbeten, bewundern und verehren sollen, der all dies geschaffen hat, und dass es sich nicht gehört, irgendein von Menschen erdachtes und zur Ehre von Göttern verwendetes Gebilde zu verehren, sei es getrennt vom Schöpfergott oder auch zusammen mit ihm\. Denn Dinge, die mit jener grenzenlosen Vortrefflichkeit, die alles Geschaffene überragt, nicht verglichen werden dürfen, dennoch mit ihr zu vergleichen, ist das Tun von Menschen, deren Verstand verdunkelt ist\. Wir sagen also nicht, dass die Scharfsichtigen augenkrank oder blind sind\. Wir behaupten vielmehr, dass diejenigen in ihrem Denken verblendet sind, die sich in Unkenntnis Gottes Tempeln, Bildern und sogenannten heiligen Festzeiten hingeben, besonders wenn sie neben ihrer Gottlosigkeit auch ausschweifend leben, nach keiner ehrenhaften Tat auch nur fragen, sondern alles tun, was schändlich ist\.
+Danach vergleicht er den Lehrer mit einem Augenkranken und die Lernenden mit Augenkranken und sagt, „dieser beschuldige unter den Augenkranken die Scharfsichtigen, blind zu sein“\. Wer also, ihr Griechen, sind nach unserem Urteil die Nichtsehenden, wenn nicht jene, die aus der so gewaltigen Größe der Dinge in der Welt und der Schönheit der Geschöpfe[^bible-3c79b575-2ceb-5e52-9f53-3dfb714b62f3] nicht aufblicken und erkennen können, dass man allein den anbeten, bewundern und verehren muss, der das alles gemacht hat, und dass niemand zu Recht irgendetwas von dem verehren darf, was von Menschen angefertigt und zur Ehre von Göttern verwendet wird – weder ohne den Schöpfergott noch zusammen mit ihm? Denn Dinge, die überhaupt nicht vergleichbar sind, mit dem zu vergleichen, der in unendlicher Überlegenheit jede geschaffene Natur überragt, ist Sache von Menschen, die in ihrem Verstand blind sind\.
+
+Wir nennen also nicht die Scharfsichtigen augenkrank oder blind, sondern behaupten, dass jene im Geist verblendet sind, die sich in Unkenntnis Gottes bei den Tempeln, den Götterbildern und den sogenannten heiligen Festtagen herumtreiben – besonders wenn sie zu ihrer Gottlosigkeit auch noch in Ausschweifung leben, nicht einmal danach fragen, was überhaupt eine ehrenhafte Tat ist, sondern lauter schändliche Dinge tun\.
 
 ## Bibelverweise
 
