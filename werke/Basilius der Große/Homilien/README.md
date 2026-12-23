@@ -12,6 +12,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [2. Homilie über das Fasten](2.%20Homilie%20%C3%BCber%20das%20Fasten/) · 8 Kapitel
 - [18. Predigt – Über den Märtyrer Gordius](18.%20Predigt%20%E2%80%93%20%C3%9Cber%20den%20M%C3%A4rtyrer%20Gordius/) · 8 Kapitel
 - [19. Predigt – Über die vierzig Märtyrer von Sebaste](19.%20Predigt%20%E2%80%93%20%C3%9Cber%20die%20vierzig%20M%C3%A4rtyrer%20von%20Sebaste/) · 8 Kapitel
+- [20. Homilie über die Demut](20.%20Homilie%20%C3%BCber%20die%20Demut/) · 7 Kapitel
 - [24. Predigt – Widerlegung der Sabellianer, des Arius und der Anomöer](24.%20Predigt%20%E2%80%93%20Widerlegung%20der%20Sabellianer%2C%20des%20Arius%20und%20der%20Anom%C3%B6er/) · 7 Kapitel
 - [Gib acht auf dich selbst (Homilie 3)](Gib%20acht%20auf%20dich%20selbst%20%28Homilie%203%29/) · 8 Kapitel
 - [Homilie 14](Homilie%2014/) · 8 Kapitel

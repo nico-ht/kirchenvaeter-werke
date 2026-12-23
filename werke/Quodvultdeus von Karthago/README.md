@@ -10,4 +10,6 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [Dritte Predigt über das Credo für die Taufbewerber](Dritte%20Predigt%20%C3%BCber%20das%20Credo%20f%C3%BCr%20die%20Taufbewerber/) · 13 Kapitel
+- [Erste Predigt über das Credo für die Taufbewerber](Erste%20Predigt%20%C3%BCber%20das%20Credo%20f%C3%BCr%20die%20Taufbewerber/) · 13 Kapitel
 - [Über die Bebauung des Ackers des Herrn](%C3%9Cber%20die%20Bebauung%20des%20Ackers%20des%20Herrn/) · 7 Kapitel

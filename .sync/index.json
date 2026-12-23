@@ -833,6 +833,13 @@
     "contentRevision": "sha256:17cef119af3af3752a225cc5f4f55d84df7a477a2dbeaf23f496d6e9b4a7e416"
   },
   {
+    "workId": "84c9abdd-7391-4632-326c-08dee5b603e4",
+    "authorName": "Asterius von Amaseia",
+    "title": "13. Homilie",
+    "directory": "werke/Asterius von Amaseia/Homilien/13. Homilie",
+    "contentRevision": "sha256:9ba976dc2a87e05b8b6bf3fdb02b69e068660c98497bd28236f776fe8117e62c"
+  },
+  {
     "workId": "19462cb5-30f6-4c19-326d-08dee5b603e4",
     "authorName": "Asterius von Amaseia",
     "title": "6. Homilie",
@@ -859,6 +866,13 @@
     "title": "1. Brief an Serapion, über den Heiligen Geist",
     "directory": "werke/Athanasius/Briefe an Serapion/1. Brief an Serapion, über den Heiligen Geist",
     "contentRevision": "sha256:bd1782750074e508efff94f1af0f7e5d73edc639733167d1b5997c08d0ce0030"
+  },
+  {
+    "workId": "e8a66fd0-9a34-47a5-c617-08df5aff01d3",
+    "authorName": "Athanasius",
+    "title": "Alles ist mir von meinem Vater übergeben worden",
+    "directory": "werke/Athanasius/Alles ist mir von meinem Vater übergeben worden",
+    "contentRevision": "sha256:6d0a7094426e381c74f2be957981d04cc6babd6663667d8f4cee17ad1f5fd7d5"
   },
   {
     "workId": "5f6a4451-9026-44b0-97bc-08df1efbfc61",
@@ -901,6 +915,13 @@
     "title": "Diskurs über das Heil einer Jungfrau",
     "directory": "werke/Athanasius/Diskurs über das Heil einer Jungfrau",
     "contentRevision": "sha256:2b292358b67d0cff29238ce339c69720a3e6d9056f6ee1da7bd34e6fc3dd9fdf"
+  },
+  {
+    "workId": "8e90e867-b317-4584-2081-08dead0f2325",
+    "authorName": "Athanasius",
+    "title": "Gegen die Heiden",
+    "directory": "werke/Athanasius/Gegen die Heiden",
+    "contentRevision": "sha256:fc7bd27413ed2038d4ce0e2ed4ffc60f8aca6499359f42ff5c9661d916a04189"
   },
   {
     "workId": "337d8690-9428-498b-5d2f-08ded9483bbc",
@@ -1533,6 +1554,27 @@
     "contentRevision": "sha256:2684f90813980e4072a3df112b96ff311b6313051eb0f8bd976defb74bcda221"
   },
   {
+    "workId": "43f01afe-5c3c-4147-ee55-08df5aae6213",
+    "authorName": "Augustinus",
+    "title": "Redewendungen im Heptateuch, Buch 5: Redewendungen in Deuteronomium",
+    "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 5 Redewendungen in Deuteronomium",
+    "contentRevision": "sha256:66e2f5c8261d84cc88e41c7a0748fcf00a71873e9f880233f83445d1cad1ab04"
+  },
+  {
+    "workId": "0a5a3d77-b328-4347-ee56-08df5aae6213",
+    "authorName": "Augustinus",
+    "title": "Redewendungen im Heptateuch, Buch 6: Redewendungen in Josua",
+    "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 6 Redewendungen in Josua",
+    "contentRevision": "sha256:7f1ebe88d8b9faf8d481dba20f4509535464f1b56d305f0075ff1aa51ce76202"
+  },
+  {
+    "workId": "08feace1-e5dd-4abc-ee57-08df5aae6213",
+    "authorName": "Augustinus",
+    "title": "Redewendungen im Heptateuch, Buch 7: Redewendungen in Richter",
+    "directory": "werke/Augustinus/Redewendungen im Heptateuch/Redewendungen im Heptateuch, Buch 7 Redewendungen in Richter",
+    "contentRevision": "sha256:e7c6e52fbab002eb75261a5dc049c08381d08875ce00b594cf4957971a2603b6"
+  },
+  {
     "workId": "bb800283-30c1-40fc-1b88-08df5a1e0158",
     "authorName": "Augustinus",
     "title": "Siebzehn Einzelfragen zu Mt 2–13",
@@ -1729,6 +1771,13 @@
     "contentRevision": "sha256:9f39da5bf4c5a0f472319d154306b6f31435938c649121d064102b516117f3a8"
   },
   {
+    "workId": "4b8ded3e-44d2-4635-c613-08df5aff01d3",
+    "authorName": "Basilius der Große",
+    "title": "20. Homilie über die Demut",
+    "directory": "werke/Basilius der Große/Homilien/20. Homilie über die Demut",
+    "contentRevision": "sha256:b56f95ee91f31862d6e1f10aa27750551f784696166487c8b6cc4cac8bffb20c"
+  },
+  {
     "workId": "b29453ee-1b0c-4b07-1b86-08df5a1e0158",
     "authorName": "Basilius der Große",
     "title": "24. Predigt – Widerlegung der Sabellianer, des Arius und der Anomöer",
@@ -1895,6 +1944,13 @@
     "title": "Über die Märtyrerin Julitta und die Dankbarkeit (Homilie 5)",
     "directory": "werke/Basilius der Große/Homilien/Über die Märtyrerin Julitta und die Dankbarkeit (Homilie 5)",
     "contentRevision": "sha256:f99e486abe307a6b5cc7eb2bd9bd448a40d1a01b13d5b618f07269a7b2844ea7"
+  },
+  {
+    "workId": "abce84dd-d9f2-4213-7604-08df5bb41ae5",
+    "authorName": "Basilius der Große",
+    "title": "Über die Taufe, Buch 1",
+    "directory": "werke/Basilius der Große/Über die Taufe/Über die Taufe, Buch 1",
+    "contentRevision": "sha256:b51ec697f525140c1b1b7b9a61838787c59aaa0ebdc0fdeb529f66d8c76e88b1"
   },
   {
     "workId": "894a5bcf-2a50-4977-90c8-08de390c5250",
@@ -2517,7 +2573,7 @@
     "authorName": "Clemens von Alexandria",
     "title": "Der Erzieher: Buch 1",
     "directory": "werke/Clemens von Alexandria/Der Erzieher/Der Erzieher Buch 1",
-    "contentRevision": "sha256:f9b9e5334b9d83619d8d412ca9ad8caf556374c30d3c9a66c68a9791d42e442a"
+    "contentRevision": "sha256:5a0fb46f25f24532d00f4d26b91d4762dd48c555f4db13e0be49d981571b1119"
   },
   {
     "workId": "9d9cdcc1-b1ed-4453-acad-08de8d7ab65a",
@@ -2531,7 +2587,7 @@
     "authorName": "Clemens von Alexandria",
     "title": "Der Erzieher: Buch 3",
     "directory": "werke/Clemens von Alexandria/Der Erzieher/Der Erzieher Buch 3",
-    "contentRevision": "sha256:ce485a99cb763d6a7134f38ea4d2b9481e047c6df96d06dba7111363dd080cb7"
+    "contentRevision": "sha256:e4f337a843fe1748a77b08348d0d2fcdb581f7f2d0fed04aecc9e59ba6371fe6"
   },
   {
     "workId": "307235dc-c480-48a4-ccc1-08dd2abb5377",
@@ -4221,6 +4277,13 @@
     "contentRevision": "sha256:25dc0588d7f5ab64e0c8b70b5537cc48342fabd508a121275b9833cc0e3eae28"
   },
   {
+    "workId": "526421c0-5b75-4371-64c0-08de4960f796",
+    "authorName": "Fulgentius von Ruspe",
+    "title": "Brief 7",
+    "directory": "werke/Fulgentius von Ruspe/Briefe/Brief 7",
+    "contentRevision": "sha256:12247a9ff4bfb175df786b46144e7a9dddeedf9fb4e536b06b146edbc3e73b04"
+  },
+  {
     "workId": "179ca801-5097-4591-914a-08df200aaa32",
     "authorName": "Gaudentius von Brescia",
     "title": "1. Predigt",
@@ -4963,11 +5026,25 @@
     "contentRevision": "sha256:bcdd5ab088deda7cecd83a2b303ce7be7123783877f2dec0ed503627aab61f84"
   },
   {
+    "workId": "cdfa6f69-c030-481c-615c-08df5b539839",
+    "authorName": "Gregor von Nazianz",
+    "title": "31. Rede über den Heiligen Geist",
+    "directory": "werke/Gregor von Nazianz/Reden/31. Rede über den Heiligen Geist",
+    "contentRevision": "sha256:5f117a2a548df0c78519417217e4f98c9109e174fdb826194f97718471eac4cc"
+  },
+  {
     "workId": "2e126c9b-8e78-4507-325e-08dee5b603e4",
     "authorName": "Gregor von Nazianz",
     "title": "32. Rede",
     "directory": "werke/Gregor von Nazianz/Reden/32. Rede",
     "contentRevision": "sha256:dad732651419071fcc6b3cb10dcb7aa35c12e7fda8e0f0334d84e5a4883b0316"
+  },
+  {
+    "workId": "efca5b41-ddd0-471d-c614-08df5aff01d3",
+    "authorName": "Gregor von Nazianz",
+    "title": "34. Rede zur Ankunft der Ägypter",
+    "directory": "werke/Gregor von Nazianz/Reden/34. Rede zur Ankunft der Ägypter",
+    "contentRevision": "sha256:ee31215dc685ffb5d320b017b6dd7b1e4cab7a65a362d4335c0966343c4df606"
   },
   {
     "workId": "52c45f99-2634-468c-3e67-08df5a88e06d",
@@ -5233,7 +5310,7 @@
     "authorName": "Hermas",
     "title": "Der Hirte des Hermas, Buch 1",
     "directory": "werke/Hermas/Der Hirte des Hermas, Buch 1",
-    "contentRevision": "sha256:e3e6721527510d7133944a27b9aab09aa66adc6d9616ea57701fa5621721cfb5"
+    "contentRevision": "sha256:33ee97720ba17f82f270f0009e064f5dec4c4f5be6c730ec882e91cb8be64a6f"
   },
   {
     "workId": "c7ca71c3-d792-4592-e4c9-08dd0635942f",
@@ -8176,6 +8253,20 @@
     "contentRevision": "sha256:5bf73650ea1f2da4bd50a69f3260af4764cf0100e688e8714f2dc387c51f18b0"
   },
   {
+    "workId": "de48bc54-a165-473d-615d-08df5b539839",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Auslegung zu Psalm 138 der Septuaginta",
+    "directory": "werke/Johannes Chrysostomus/Kommentar zu den Psalmen/Auslegung zu Psalm 138 der Septuaginta",
+    "contentRevision": "sha256:d4fb2ce7f2d5454b9bb7322539f929b7a47f6bb63599973d90f501fbe1e0af5e"
+  },
+  {
+    "workId": "7db1008e-5053-4788-c615-08df5aff01d3",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Auslegung zu Psalm 47 der Septuaginta",
+    "directory": "werke/Johannes Chrysostomus/Kommentar zu den Psalmen/Auslegung zu Psalm 47 der Septuaginta",
+    "contentRevision": "sha256:9f0b722b266849e1a3b9e2f2457f4ca0147b9dbf4c1d82a58be9adce95338d3f"
+  },
+  {
     "workId": "a7a3e3b9-31e6-43ed-325c-08dee5b603e4",
     "authorName": "Johannes Chrysostomus",
     "title": "Dass Frauen nicht mit Männern zusammenwohnen sollen",
@@ -8404,7 +8495,7 @@
     "authorName": "Justin der Märtyrer",
     "title": "1. Apologie",
     "directory": "werke/Justin der Märtyrer/1. Apologie",
-    "contentRevision": "sha256:622fdda618c2d59cdda75b39810d2466fb6b415d78215622c6364950853adebd"
+    "contentRevision": "sha256:fa846c17acc576788737096ab039075e4feab4cd95137261389e9a1a57c0908e"
   },
   {
     "workId": "c885ee6e-4032-459a-e31c-08dd179e6f06",
@@ -9041,7 +9132,7 @@
     "authorName": "Mathetes",
     "title": "Der Brief des Mathetes an Diognet",
     "directory": "werke/Mathetes/Der Brief des Mathetes an Diognet",
-    "contentRevision": "sha256:4705e17890d592e2fb93e312cd6d10a9bc0d90117accd2fa2f53002ff3e0c5eb"
+    "contentRevision": "sha256:a9ec7ec99421c54aeb06de41deb3e3f4b411a14dd340aeb12e2b155144d33029"
   },
   {
     "workId": "c44e8d53-5ac8-4ff7-5f7d-08dd666d69ba",
@@ -11662,6 +11753,13 @@
     "contentRevision": "sha256:408faf70d1ba8a8b608a8ecc30620a853120dd366d424b956a1af3bb31def1af"
   },
   {
+    "workId": "c1b6f437-4ca8-4356-615e-08df5b539839",
+    "authorName": "Philo von Karpasia",
+    "title": "Auslegung zum Hohelied",
+    "directory": "werke/Philo von Karpasia/Auslegung zum Hohelied",
+    "contentRevision": "sha256:e73ed8233c22c00d67e52726a565541e28e6ff11828ab71b7c84f0308263caa5"
+  },
+  {
     "workId": "4f28c96f-9cbd-4bf7-eb5a-08df52bb1a7c",
     "authorName": "Philostorgios",
     "title": "Kirchengeschichte im Auszug des Photios, Buch 1",
@@ -11744,6 +11842,97 @@
     "title": "Kirchengeschichte im Auszug des Photios, Buch 9",
     "directory": "werke/Philostorgios/Kirchengeschichte im Auszug des Photios/Kirchengeschichte im Auszug des Photios, Buch 9",
     "contentRevision": "sha256:da6c80f71e6a18e297eb3a36bd74c2f93ffa9080ef2813eb46d00117b4cb12d7"
+  },
+  {
+    "workId": "98aacf04-350f-4d79-ee58-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "1. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/1. Asketische Rede",
+    "contentRevision": "sha256:f6c431da8ef52aa37ee601519122858a3ee19479b048a329a33cd834aa4996c1"
+  },
+  {
+    "workId": "3ed358b2-f1ee-4849-ee5f-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "10. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/10. Asketische Rede",
+    "contentRevision": "sha256:a579cc4f401a37bf46280078c2d66f8ee7b4643be01761fc2868f93356f53c90"
+  },
+  {
+    "workId": "a023ee89-58fc-416b-ee60-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "11. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/11. Asketische Rede",
+    "contentRevision": "sha256:5ed1b7cae9dba67fdbf9ba1389287a26806b6113911f9f9ec5845cd2f865c95a"
+  },
+  {
+    "workId": "8f812536-2e04-4b6a-ee61-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "12. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/12. Asketische Rede",
+    "contentRevision": "sha256:f06bd140b7d9bfd03c4caaef7fdb42664e401653d25113e8abc1f68e7a77f21e"
+  },
+  {
+    "workId": "15ccdaca-354f-420c-ee62-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "13. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/13. Asketische Rede",
+    "contentRevision": "sha256:0df416f8bd78b189f194df06809ca9744ce87ef3899b54b1ac8c00e87daa5f9d"
+  },
+  {
+    "workId": "e11d229f-b98b-4fc5-ee59-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "2. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/2. Asketische Rede",
+    "contentRevision": "sha256:c898e21292d897272f470bf5c86e4f1cfe0c631608de643d7f84e4a251c0d0f1"
+  },
+  {
+    "workId": "245ce614-2b1b-4e48-ee5a-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "3. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/3. Asketische Rede",
+    "contentRevision": "sha256:d111296a82fc38ba5bc8bbdb384bff78b5acd38a540764a75b2dbc9ae3691c43"
+  },
+  {
+    "workId": "9f7a852e-4dbc-4c4b-ee5b-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "4. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/4. Asketische Rede",
+    "contentRevision": "sha256:58ba85d8facd98fc794e70cb3ba12200af7e16852a265d56ad1e52fe901dec90"
+  },
+  {
+    "workId": "d51dd824-2f0a-4e6b-ee5c-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "5. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/5. Asketische Rede",
+    "contentRevision": "sha256:27b72ca718c6c7e3ef6e94ec718ba232d4650775994662492477bc96a0f0b87a"
+  },
+  {
+    "workId": "f676b6dd-321a-443f-ee5d-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "6. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/6. Asketische Rede",
+    "contentRevision": "sha256:1dfdd5bfcd68eeb3bfd3a6e060e5a82633d060a50fc8c2d2644d9129e11f6c0f"
+  },
+  {
+    "workId": "4a7b542b-ffe0-4ded-ee5e-08df5aae6213",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "7. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/7. Asketische Rede",
+    "contentRevision": "sha256:87cbcafc229c3e0c1afdfe623ba8b234c159c9089756764d2a0c1523a7b6b367"
+  },
+  {
+    "workId": "89cd8aef-48cf-4947-9189-08df200aaa32",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "8. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/8. Asketische Rede",
+    "contentRevision": "sha256:44b70be150603b4ff28689002cf438ad9b78d199417fee1be4e0fd314c454bf9"
+  },
+  {
+    "workId": "6ace96e0-14aa-4893-9e9f-08df40e2b485",
+    "authorName": "Philoxenos von Mabbug",
+    "title": "9. Asketische Rede",
+    "directory": "werke/Philoxenos von Mabbug/Asketische Reden/9. Asketische Rede",
+    "contentRevision": "sha256:05443c7bcf7ada76e47132295d9a1e333e75228454605717d9f095cde84e49e3"
   },
   {
     "workId": "de3c6551-de7d-4507-6125-08df2a82baf6",
@@ -11877,6 +12066,20 @@
     "title": "Buch der Verheißungen und Vorhersagen Gottes, Teil 5: Die Herrlichkeit des Reiches",
     "directory": "werke/Quodvultdeus von Karthago/Buch der Verheißungen und Vorhersagen Gottes/Buch der Verheißungen und Vorhersagen Gottes, Teil 5 Die Herrlichkeit des Reiches",
     "contentRevision": "sha256:805e1675062ec55010d55c2ff0e87550690a497bd5d5cd12234329873c8f711a"
+  },
+  {
+    "workId": "d489c8cb-d747-42a1-c616-08df5aff01d3",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Dritte Predigt über das Credo für die Taufbewerber",
+    "directory": "werke/Quodvultdeus von Karthago/Dritte Predigt über das Credo für die Taufbewerber",
+    "contentRevision": "sha256:9b7efa4f0785231c5918cd4e1558e2c1921e50b2a0315bdae9923cb335abf197"
+  },
+  {
+    "workId": "637432ea-774f-4f03-615f-08df5b539839",
+    "authorName": "Quodvultdeus von Karthago",
+    "title": "Erste Predigt über das Credo für die Taufbewerber",
+    "directory": "werke/Quodvultdeus von Karthago/Erste Predigt über das Credo für die Taufbewerber",
+    "contentRevision": "sha256:ce46f34a9b87ec98905d1112a31209c7ce2c7e20310f67001f3381a7713feddd"
   },
   {
     "workId": "51ed8b54-75c0-4c66-ee51-08df5aae6213",
@@ -12450,7 +12653,7 @@
     "authorName": "Tertullian",
     "title": "Apologie",
     "directory": "werke/Tertullian/Apologie",
-    "contentRevision": "sha256:1d903916cbee5a5a1c7215ae7764e589cbcddaab855ac5f950f86352d1042ed2"
+    "contentRevision": "sha256:357b84a5e478524c3bbff1ab659235799b8ae3c48803a329389e695a5efb7aee"
   },
   {
     "workId": "c5da6ec7-c5d4-4379-49fa-08df14d31b95",
@@ -12471,7 +12674,7 @@
     "authorName": "Tertullian",
     "title": "Gegen Marcion, Buch 1",
     "directory": "werke/Tertullian/Gegen Marcion/Gegen Marcion, Buch 1",
-    "contentRevision": "sha256:d87b986c21094e28b9873397874210c7dc578462c1b5b4fbbdab8b44d092e99e"
+    "contentRevision": "sha256:67a15f99cdee1ccff3fcccde8a14a36739fb3b0dee41aff2cac782170f62f71c"
   },
   {
     "workId": "416b5986-5d3c-4ea2-fa33-08deaba45151",
@@ -13144,6 +13347,27 @@
     "title": "Über die Wiedertaufe (De rebaptismate)",
     "directory": "werke/Unbekannt/Über die Wiedertaufe (De rebaptismate)",
     "contentRevision": "sha256:d7ed6e9e742ab44be46095b14da074b2a302caf7bee352fa1089f3a24976f381"
+  },
+  {
+    "workId": "0a572beb-7fa3-4deb-6160-08df5b539839",
+    "authorName": "Unbekannt",
+    "title": "Über die Wunder der Heiligen Schrift, Buch 1",
+    "directory": "werke/Unbekannt/Über die Wunder der Heiligen Schrift/Über die Wunder der Heiligen Schrift, Buch 1",
+    "contentRevision": "sha256:16899cfddd5a5f7effa3d0d2eb854a0ecf37004a68325f708c9a04f686f39442"
+  },
+  {
+    "workId": "41e9d7fb-c6a2-4920-6161-08df5b539839",
+    "authorName": "Unbekannt",
+    "title": "Über die Wunder der Heiligen Schrift, Buch 2",
+    "directory": "werke/Unbekannt/Über die Wunder der Heiligen Schrift/Über die Wunder der Heiligen Schrift, Buch 2",
+    "contentRevision": "sha256:49d7270336dca232e7a125a4402a60591cf0de44c65549837bfea3c620c0c422"
+  },
+  {
+    "workId": "081c2186-42e9-4e2a-6162-08df5b539839",
+    "authorName": "Unbekannt",
+    "title": "Über die Wunder der Heiligen Schrift, Buch 3",
+    "directory": "werke/Unbekannt/Über die Wunder der Heiligen Schrift/Über die Wunder der Heiligen Schrift, Buch 3",
+    "contentRevision": "sha256:dc359963f20734d53e04a2be93510e0ce8dec5c7e32849e2e6fc46356cdff2eb"
   },
   {
     "workId": "54b3a6cd-5f02-49a9-eb45-08df52bb1a7c",

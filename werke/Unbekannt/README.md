@@ -8,6 +8,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 - [10 Predigten zu Exodus](10%20Predigten%20zu%20Exodus/) · 10 Werke
 - [Vom Untergang Jerusalems](Vom%20Untergang%20Jerusalems/) · 5 Werke
+- [Über die Wunder der Heiligen Schrift](%C3%9Cber%20die%20Wunder%20der%20Heiligen%20Schrift/) · 3 Werke
 
 ## Einzelwerke
 
