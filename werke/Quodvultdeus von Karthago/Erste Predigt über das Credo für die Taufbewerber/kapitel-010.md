@@ -1,0 +1,30 @@
+# Erste Predigt über das Credo für die Taufbewerber – Kapitel 10: Am Gelähmten zeigt sich: Sündenvergebung heilt zuerst die Seele, doch das weitere Leben bleibt Prüfung
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-erste-predigt-ueber-das-credo-fuer-die-taufbewerber#kapitel-1a316cb3-681a-41c5-8d05-08df5b54fab3).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Vergebung aller Sünden\. Verkünde nicht den als geringer, der dich in der Vergebung der Sünden ins Himmelreich führt\! Wenn jemand ohne diesen Glauben zur Taufe hinzutritt, verschließt er selbst vor sich die Tür der Nachsicht\. Denn aus keinem anderen Grund, meine Geliebten, geschah es, dass der Vater den Sohn sandte, der Sohn selbst den Menschen zur Heilung annahm und der Heilige Geist diese Gabe ausgoss, als damit unsere Seelen aus den Lasten der Sünden befreit würden\. Zwar nahm er den ganzen Menschen zur Heilung an, doch zeigte er, dass man der Seele noch größere Sorge widmen muss als dem Leib\. Als nämlich der Retter selbst unter den übrigen Wundern, die er in seiner Gegenwart wirkte, einen Gelähmten sah, der von einem alten Leiden niedergedrückt war, hielt er es für richtig, zuerst seine Seele zu heilen, und erst danach schenkte er auch seinem Leib Gesundheit\.
+
+„Mein Sohn[^bible-6b9a68fc-66f2-523c-b260-9a6bfb943e4f]“, sagte er, „sei zuversichtlich, denn deine Sünden sind dir vergeben\.[^bible-6b9a68fc-66f2-523c-b260-9a6bfb943e4f]“ Ein so großes Heil darf man nicht verachten\! Danach muss jeder verlangen, der innerlich und äußerlich gerettet sein will\. „Reinigt[^bible-37274af4-e14f-567c-9fa1-dc58b9bc10ae]“, sagt der Herr selbst, „was innen ist, dann wird auch rein sein, was außen ist\.[^bible-37274af4-e14f-567c-9fa1-dc58b9bc10ae]“ Doch jene verdrehte Gesinnung der Judäer, die Christus nicht im Glauben folgte – vielmehr hielten sie sich deshalb bei ihm auf, weil sie ihm hinterlistig Fallen stellten –, ließ, als sie den Herrn zu dem Gelähmten sagen hörten: „Deine Sünden sind dir vergeben[^bible-6b9a68fc-66f2-523c-b260-9a6bfb943e4f]“, sogleich jenes Gemurmel bösester Gedanken aufkommen, wo der sie hörte, der in die Herzen schaut: „Wer ist dieser[^bible-e272ea4f-074c-541f-8809-2a445e8799e0]“, sagen sie, „der Sünden vergibt? Er lästert, denn niemand kann Sünden vergeben außer Gott allein\.[^bible-e272ea4f-074c-541f-8809-2a445e8799e0]“
+
+Um ihnen aber zu beweisen, dass er Gott ist, ihre Bosheit aufzudecken und seine Macht zu zeigen, sprach er zu ihnen: „Was denkt ihr Böses in euren Herzen? Was ist mehr: zu sagen ‚Dir sind deine Sünden vergeben‘ oder zu sagen ‚Steh auf und geh‘? Damit ihr aber wisst, dass der Menschensohn Vollmacht hat, auf der Erde Sünden zu vergeben[^bible-5e746091-62da-508b-939f-bba0ac090ad8]“ – sprach er zu dem Gelähmten –: „Steh auf, nimm deine Tragbahre und geh in dein Haus\!“ Und sogleich stand er auf, nahm seine Tragbahre und ging fort\.[^bible-92468b49-45f0-52bd-993e-bd118f8da82d] O wie viel besser wäre es für ihn gewesen, wenn er nach dem Empfang der Sündenvergebung nicht vom Bett aufgestanden wäre, um erneut zu sündigen, sondern frei und sicher aus dem Grab zum wahren Leben auferstanden wäre\! Denn es ist nicht bedeutungslos, meine Geliebten, dass zu ihm gesagt wurde: „Nimm deine Tragbahre und geh in dein Haus\![^bible-e4bb4f6e-dcc6-59b1-b6fc-e1cff82f4da9]“
+
+Der Herr wollte nämlich, dass er innerlich so geheilt sei, dass er sich künftig nicht mehr abmühen müsste\. „Nimm deine Tragbahre[^bible-e4bb4f6e-dcc6-59b1-b6fc-e1cff82f4da9]“ – was heißt das anderes als: „Trag wieder die Last deiner Verfehlungen“? Deine Schultern werden nicht frei sein, du wirst tragen, was dich niederdrückt, du wirst gekrümmt sein unter der Bürde, und dein schon freies Haupt wird wieder von der Knechtschaft niedergedrückt werden\. „Denn jeder[^bible-d0f23741-0bcc-5aa0-96dc-fd598abb8c25]“, sagt der Herr, „der die Sünde tut, ist ein Sklave der Sünde\.[^bible-d0f23741-0bcc-5aa0-96dc-fd598abb8c25]“ Wenn jener Gelähmte nach der Vergebung der Sünden aus diesem Leben geschieden wäre, hätte er die volle Freiheit empfangen\. Dass ihm aber danach noch gestattet wurde, hier zu leben, brachte ihn – selbst wenn er nicht gesündigt hat, was schwer zu glauben ist – in große Gefahr, denn dieses ganze Leben ist eine Prüfung\.[^bible-700984f4-e796-56ea-8f80-f10cd9c483a3]
+
+Wer also, meine Geliebten, treu glaubt und dieses Bekenntnis seines Glaubens, in dem alle Sünden vergeben werden, ohne Zweifel festhält und annimmt, der richte seinen Willen auf den Willen Gottes aus: Wenn Gott ihn nach der Taufe noch ein wenig in diesem Leben behalten will, soll er nicht aufhören zu beten und zu sprechen: „Sei mein Helfer, verlass mich nicht\![^bible-fd769d8b-b839-57a4-9740-309aea33f59c]“ Wenn Gott ihn aber frei und von allem Bodensatz der Sünde gereinigt zu sich rufen will, dann gehe er unverzüglich und ohne Traurigkeit zu dem, mit dem und durch den auch er selbst zu herrschen beginnt\. Und er fürchte nicht den Wagen des Todes, den als Erster der bestiegen hat, der ruft\. Denn wie dieser Wagen ihn selbst im Auferstehen zum Vater geführt hat, so hat er auch dich durch die Auferstehung vor den Vater gestellt\. Um dich in den Himmel einzuladen, stieg er auf die Erde herab – und verließ doch den Himmel nicht\.
+
+## Bibelverweise
+
+[^bible-37274af4-e14f-567c-9fa1-dc58b9bc10ae]: Mt 23,26
+[^bible-5e746091-62da-508b-939f-bba0ac090ad8]: Mt 9,4–Mt 9,7
+[^bible-6b9a68fc-66f2-523c-b260-9a6bfb943e4f]: Mt 9,2
+[^bible-700984f4-e796-56ea-8f80-f10cd9c483a3]: Hi 7,1
+[^bible-92468b49-45f0-52bd-993e-bd118f8da82d]: Mt 9,6–Mt 9,7
+[^bible-d0f23741-0bcc-5aa0-96dc-fd598abb8c25]: Joh 8,34
+[^bible-e272ea4f-074c-541f-8809-2a445e8799e0]: Lk 5,21
+[^bible-e4bb4f6e-dcc6-59b1-b6fc-e1cff82f4da9]: Mt 9,6
+[^bible-fd769d8b-b839-57a4-9740-309aea33f59c]: Ps 26,9

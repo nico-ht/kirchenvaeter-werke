@@ -1,0 +1,25 @@
+# Erste Predigt über das Credo für die Taufbewerber – Kapitel 7: Warum Christus in den Himmel auffuhr: Erst dem Abwesenden gilt der Glaube, der die Völker sammelt und zur Schau führt
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-erste-predigt-ueber-das-credo-fuer-die-taufbewerber#kapitel-1b3bceaa-a865-4e65-8d02-08df5b54fab3).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da wir also gesagt haben, wie tief jener Allerhöchste um unsertwillen herabgestiegen ist, wollen wir nun sagen, wie er das, was er von uns angenommen hat, in den Himmel erhoben, zur Rechten des Vaters gesetzt und unserem Glauben ein sicheres Unterpfand gegeben hat, damit die Glieder wegen eines so großen Hauptes gewiss sein können und im Glauben hoffen, dass sie zu dem gelangen können, von dem sie schon jetzt glauben, dass er zur Rechten des Vaters sitzt\. Aufgenommen in die Himmel\. Dieses Sitzen, meine Geliebten, dürft ihr nicht als eine Haltung menschlicher Glieder auffassen, als säße der Vater links, damit der Sohn rechts sitzen kann\. Versteht vielmehr die Rechte selbst als die Macht, die jener von Gott angenommene Mensch empfangen hat, damit der als Richter kommt, der zuvor gekommen war, um gerichtet zu werden\. Denn dazu ist er in den Himmel aufgestiegen, dass der Glaube seinen Platz ausfüllt\.
+
+Das findet sich nämlich durch den Propheten David vorhergesagt, denn er spricht: „Die Versammlung der Völker wird dich umgeben, und um ihretwillen kehre in die Höhe zurück\. Der Herr richtet die Völker\.[^bible-d035c844-ea1c-5a42-a098-d60c8af95e69]“ Damit sagt er nämlich: „Da du dich in Knechtsgestalt bis zur Schmach des Kreuzes erniedrigt hast[^bible-31bb528a-73c4-52c1-8b80-23ddfa92f05b] und von denen, die dich gekreuzigt sahen, einige glaubten, viele aber zweifelten, kehre nach deiner Auferstehung von den Toten in die Höhe zurück und lass dich herab, über die Himmel aufzusteigen, damit die Versammlung des gläubigen Volkes durch den Glauben zu einer Einheit gesammelt wird und der Glaube sie zur Schau führt\. Gerade darin liegt die Kraft deiner Allmacht, dass du in den Gläubigen selbst noch mehr bewirken kannst, wenn du in jenem angenommenen Menschen für sie als abwesend empfunden wirst\. Im Übrigen weichst du mit der Gegenwart deiner Majestät niemals aus den Herzen deiner Gläubigen\.“
+
+Seht aber, meine Geliebten, was der geschenkt hat, der in die Höhe aufgestiegen ist, die Gefangenschaft gefangen geführt und den Menschen Gaben gegeben hat[^bible-fffb07dc-03de-587f-a076-a39e6fa1b7f1] – seht, was er geschenkt hat\! Er kam auf wunderbare Weise, er wuchs auf wunderbare Weise heran, er tat viele Wunder, die wir oben erwähnt haben, und schenkte als ewiges Heil vielen das Heil\. Er, der unsere Schwachheiten auf sich nahm[^bible-44bfe8b6-c09a-50c5-a866-48831273425a], heilte viele und verschiedenste Krankheiten\. Auch damals war er von einer Menge von Völkern umgeben, die nicht der Glaube, sondern die Neugier der Augen herbeigeführt hatte\. Und schließlich lobten viele die gesehenen Wunder, andere aber lästerten\. Denn daher stammt jenes lästerliche Wort derer, die sagten, dass er durch Beelzebub, den Fürsten der Dämonen, die Dämonen austreibe[^bible-1fcfc8c3-a1f0-5031-acfa-a959763c69bb]\. Obwohl er so große Wunder tat, wurde er dennoch verachtet: Nicht nur wurde er nicht würdig behandelt, sondern obendrein wurde er getötet\.
+
+Warum geschah es damals bei seiner Gegenwart nicht, dass jene Zahl gesammelt wurde, wenn nicht deshalb, weil alles erfüllt werden musste, was über ihn geschrieben stand? Denn während das geschah, wurden jene schon von ihm vorbereitet, schon war ihre Gefangenschaft gefangen genommen\. Man wartete darauf, dass der Retter aufstieg und die Gaben schenkte\. Welche Gaben? Die Gaben, welche die Jünger empfingen, die Petrus empfing, sodass er für den Abwesenden starb, den er als Gegenwärtigen aus Verzweiflung verleugnet hatte\. Seht, was derselbe Petrus in seinem Brief sagt, was er aus jener Gabe des Heiligen Geistes verströmt: „Indem ihr an den glaubt[^bible-96c6b541-388b-576f-a10f-3a6134bd39a8]“, sagt er, „den ihr nicht seht, freut euch mit unaussprechlicher Freude\.[^bible-96c6b541-388b-576f-a10f-3a6134bd39a8]“ Freuen wir uns also auch im Glauben an den, den wir nicht sehen, damit wir ihn voll Zuversicht sehen, wenn wir zu ihm gelangen\! Er selbst aber wird kommen, doch nicht so, wie er zuvor gekommen ist\.
+
+## Bibelverweise
+
+[^bible-1fcfc8c3-a1f0-5031-acfa-a959763c69bb]: Lk 11,15
+[^bible-31bb528a-73c4-52c1-8b80-23ddfa92f05b]: Phil 2,7–Phil 2,8
+[^bible-44bfe8b6-c09a-50c5-a866-48831273425a]: Mt 8,17
+[^bible-96c6b541-388b-576f-a10f-3a6134bd39a8]: 1Petr 1,8
+[^bible-d035c844-ea1c-5a42-a098-d60c8af95e69]: Ps 7,7–Ps 7,8
+[^bible-fffb07dc-03de-587f-a076-a39e6fa1b7f1]: Eph 4,8
