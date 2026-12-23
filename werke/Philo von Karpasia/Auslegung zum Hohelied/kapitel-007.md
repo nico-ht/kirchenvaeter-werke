@@ -1,0 +1,123 @@
+# Auslegung zum Hohelied – Kapitel 7: Die Glieder der Braut spiegeln Ämter, Volk und Paulus wider, die im Wein Christi Altes und Neues wahren
+
+Autor: Philo von Karpasia
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/philo-von-karpasia/auslegung-zum-hohelied#kapitel-0b4b96b0-31b2-4e40-8d83-08df5b54fab3).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Wie schön sind deine Schritte in den Sandalen, Tochter Aminadabs\![^bible-14f144d1-342b-5121-ab90-8b8ac007bf03]“ Er bewundert die Sandalen der Tochter des Wohlgefallens des Vaters\. Von diesen Sandalen scheint mir auch Paulus, der überaus göttliche Apostel, zu sprechen, wenn er sagt: „Die Füße beschuht mit der Bereitschaft für das Evangelium des Friedens\.[^bible-30d54125-4baa-54b3-aa28-e0490fa87b66]“ Er bewundert aber auch die Schritte der Apostel\. „Wie schön[^bible-d513f3c0-b60f-57f7-bbe5-65424c7dfd08]“, heißt es nämlich, „sind die Füße derer, die Frieden verkünden, die Gutes verkünden\![^bible-d513f3c0-b60f-57f7-bbe5-65424c7dfd08]“
+
+„Die Rundungen deiner Hüften sind wie Halsketten, das Werk der Hände eines Künstlers\.[^bible-14f144d1-342b-5121-ab90-8b8ac007bf03]“ Die wohlgeordnete Festigkeit deiner Hüften für ein Leben in Besonnenheit scheint mir die Heilige Schrift hier vor Augen zu stellen, wenn sie sagt: „Die Rundungen deiner Hüften sind wie Halsketten, das Werk der Hände eines Künstlers\.[^bible-14f144d1-342b-5121-ab90-8b8ac007bf03]“ Denn durch den Einklang der Besonnenheit fest zusammengehalten, gleicht die Kirche der Heiligen dem Werk des Künstlers, der Himmel und Erde erbaut hat und im Mutterleib die Gestalt des Menschen formt\. Mit seinem Werk vergleicht sie die überaus ehrwürdige Tugend der Besonnenheit\.
+
+„Dein Nabel ist ein gedrechselter Mischkrug, dem es nicht an gemischtem Wein fehlt\.[^bible-c7fdf43a-c689-5387-832f-1eeedd0851c6]“ Mit dem Nabel vergleicht er, meine ich, ihre überaus reine Priesterschaft, die frei von jeder Sünde ist\. Denn das Wort „dem es nicht an gemischtem Wein fehlt[^bible-c7fdf43a-c689-5387-832f-1eeedd0851c6]“ bedeutet offenkundig: dem es nicht am Blut Christi fehlt\. Gedrechselt aber nannte er ihn mit Recht, weil es sich geziemt, dass die Priester geglättet und von jeder Sünde gereinigt sind\.
+
+„Dein Bauch ist ein Weizenhaufen, umzäunt von Lilien\.[^bible-c7fdf43a-c689-5387-832f-1eeedd0851c6]“ Mit ihrem Bauch meint er die Menge des Volkes\. Denn mit Weizen vergleicht er die Vielen ganz passend, weil auch der Herr über deren Frucht gesagt hat: „Wenn das Weizenkorn nicht in die Erde fällt und stirbt, bleibt es allein\. Wenn es aber stirbt, bringt es reiche Frucht\.[^bible-8c2749e5-d777-5730-9a4d-2c23e5f938e5]“ Ein Weizenhaufen heißt die heilige Kirche also dann, wenn das Volk in Scharen versammelt ist, einer dicht beim anderen zusammenkommt und dicht gedrängt das Volk in schöner Eintracht zeigt – wie Bienen, die sich durch Eintracht schön zu Trauben zusammenschließen\. Und auch die heilige Kirche selbst, die gleichsam wie Garben die Leiber des Volkes zusammenführt, wird mit einem Weizenhaufen verglichen\. „Umzäunt von Lilien[^bible-c7fdf43a-c689-5387-832f-1eeedd0851c6]“, das heißt: von den wohlriechenden Worten Gottes\.
+
+„Dein Hals ist wie ein elfenbeinerner Turm\.[^bible-c510efc7-53e0-59b2-bcb8-841eaec7d73b]“ Mit ihrem Hals meint er, glaube ich, den überaus reinen Stand der Diakone, denn „das Haupt der Kirche ist Christus[^bible-7c054226-e72e-5829-b0e6-ba8373736c3f]“\. Diese aber tragen den Leib Christi und das Blut, das Haupt der Kirche\. So ist ihr Hals also aus Elfenbein, vor allem wenn sie in reinem Gewissen unbefleckt das Geheimnis bewahren, wie auch der heilige Apostel sagte: „Ebenso sollen die Diakone ehrbar sein, nicht doppelzüngig, nicht vielem Wein ergeben, sondern das Geheimnis des Glaubens in reinem Gewissen bewahren\.[^bible-84a97009-9284-57a0-ac98-1e9f0cda7fa2]“ Denn ein elfenbeinerner Hals werden sie genannt, wie auch die elfenbeinerne Schreibtafel keinen Schmutz annimmt, weil sie in Reinheit des Lebens und der Lebensweise den heiligen Geheimnissen dienen\.
+
+„Deine Augen sind Teiche in Esebon, an den Toren der Tochter vieler\.[^bible-1b1e5764-dc21-5c7f-9a0c-09b2a3b96f8c]“ Wo nämlich Reinheit des Gewissens herrscht, dort gibt es auch Geradheit der Gedanken\. „Esebon“ wird als „Reinheit der Gedanken“ gedeutet\. Denn die Sehkraft des Herzens sind die inneren Augen der Seele, die nicht nur das mit den Augen Sichtbare betrachten, sondern auch das geistig Erkennbare aus der Ferne\. Diese Gedanken füllen sich wie Teiche an und quellen aus dem Verständnis der Heiligen Schriften hervor – Teiche genannt, weil sie sich in den Gedanken der Heiligen Schriften mehren und weiten\. „Denn die Erkenntnis eines Weisen[^bible-2c7fa174-8b12-5c06-85be-15973ea4cccd]“, heißt es, „wird sich mehren wie eine Flut\.[^bible-2c7fa174-8b12-5c06-85be-15973ea4cccd]“ „An den Toren der Tochter vieler[^bible-1b1e5764-dc21-5c7f-9a0c-09b2a3b96f8c]“ aber heißt es, weil die Kirche die Tochter vieler Völker ist, gesammelt aus vielen Völkern – nicht nur aus den zwölf Stämmen der Beschneidung, sondern gesammelt aus jedem Volk, wie auch Jesaja sagt: „Fremde werden kommen und deine Schafe weiden, und Fremdstämmige werden deine Pflüger und Winzer sein\.[^bible-ab63d10c-7970-5f52-ad2a-33c32058cd01]“
+
+„Deine Nase ist wie der Turm des Libanon, der nach dem Angesicht von Damaskus ausschaut\.[^bible-1b1e5764-dc21-5c7f-9a0c-09b2a3b96f8c]“ Mit ihrer Nase ist bildlich, meine ich, der heilige Paulus gemeint, weil er selbst den Atem der beiden Testamente an die heilige Kirche weitergegeben hat\. Die Nase leitet dem Menschen durch zwei Atemzüge das Leben zu, so wie auch die beiden Testamente ihr durch den einen göttlichen Geist das ewige Leben vermittelt haben\. Deutlich aber sagte er: „der nach dem Angesicht von Damaskus ausschaut[^bible-1b1e5764-dc21-5c7f-9a0c-09b2a3b96f8c]“\. Denn in Damaskus wurde der überaus göttliche Apostel berufen, als er unterwegs war und Briefe mit sich führte, um die Jünger Christi zu verfolgen, als ihn unterwegs die himmlische Stimme rief und sagte: „Saulus, Saulus, warum verfolgst du mich?[^bible-3a37b403-0ba7-53db-9c45-e4c5c969ad4d]“ Denn als er nach Damaskus hineinkam, erntete er die Gewissheit des Glaubens, als „ihm wie Schuppen von den Augen fiel[^bible-6feb3b40-23ff-50de-a386-24d7816f736c]“ – denn er empfing die ewige Erleuchtung\.
+
+„Dein Haupt auf dir ist wie der Karmel\.[^bible-5e7dc13f-ebd0-5626-94dc-ee32ce90a4d7]“ „Karmel“ wird als „Erkenntnis der Beschneidung“ gedeutet\. Denn von ihrem Haupt her, das heißt von Christus – denn „das Haupt der Kirche ist Christus[^bible-88a07d1a-1225-5f29-b59f-507c74cb2abc]“ –, entstand die Erkenntnis der geistlichen Beschneidung, über die der heilige Apostel gesagt hat: „Und die Beschneidung des Herzens im Geist, nicht im Buchstaben, dessen Lob nicht von Menschen kommt, sondern von Gott\.[^bible-1f6af029-c717-5914-b1ab-6b32613b5fbf]“
+
+„Das Flechtwerk deines Hauptes ist wie Purpur\.[^bible-f4040269-8f70-5183-a34f-3480145cacdb]“ Mit dem Flechtwerk des Hauptes meint er, glaube ich, die große Schar des Volkes\. Denn wie die Haare in unzählbarer Menge geordnet sind, so sind auch die Mengen der Völker unzählbar wie Haare\. Sie aber werden zum Schmuck der Kirche geflochten, wie der heilige Apostel sagt: „Wenn eine Frau langes Haar trägt, ist es ihr eine Ehre, denn das Haar ist ihr als Umhang gegeben\.[^bible-57b1132a-9a19-5350-8aba-477f6c4dde9e]“ Denn wie ein Haar legt sie die Mengen der Völker um sich, nach dem Wort dessen, der sagt: „Alle diese wirst du anlegen und sie dir umlegen wie den Schmuck einer Braut\.[^bible-86556049-1b80-56be-8776-314a2826e808]“ Dieses Wort „Das Flechtwerk ist wie Purpur[^bible-f4040269-8f70-5183-a34f-3480145cacdb]“ ist auf göttliche Weise, prophetisch und vorausschauend gesprochen\. Denn wie der Purpur in Blut gefärbt wird, so ist auch die Menge der Gläubigen, in das Blut Christi getaucht, für ihn zu einem königlichen Gewand geworden, über das Jakob zu Judas, aus dem Christus hervorging, Folgendes sagt: „Er wird sein Gewand in Wein waschen und seinen Umhang im Blut der Traube\.[^bible-104dddf4-d3f0-534d-9231-405b260eaaa5]“ Denn als Gewand und Umhang Christi ist eindeutig die heilige Kirche erwiesen\.
+
+„Ein König, gebunden in den Gängen\.[^bible-f4040269-8f70-5183-a34f-3480145cacdb]“ Das ist der himmlische König, über den auch David sagt: „Der Herr hat seine Königsherrschaft angetreten, die Erde juble\![^bible-8415c9f2-e263-5f0b-8ea7-4915e8366ffb]“ Wirklich ist er gebunden in seinen Gängen\. Denn indem er vom Himmel auf die Erde herabeilt und bis in die Tiefen des Hades hinabsteigt, um von dort den Toten heraufzuziehen, ist er selbst in seinen Gängen gebunden – nicht mit Fesseln des Zwangs, sondern durch die Güte freiwilliger Menschenfreundlichkeit, da er zu den Aposteln sagte: „Und sieh, ich bin bei euch alle Tage bis zum Ende der Weltzeit\.[^bible-17d6331c-90cb-5669-964f-4a86c87da7c7]“
+
+„Wie schön bist du geworden und wie lieblich\![^bible-9a97e53a-996c-530e-9bfb-5cd13f280b1e]“ Wirklich schön und lieblich wurde nicht die Macht der Gottheit – denn sie lässt weder Mehrung noch Minderung zu –, sondern das Fleisch, das er angenommen hat\. Und der vollkommene Mensch, den er trug, genau dieser wurde schön, indem er der Schönheit der Gottheit gleichgestaltet wurde, und wurde lieblich, als er sich im Himmelreich zur Rechten des Vaters setzte\.
+
+„Die Liebe in deinen Freuden – das ist deine Größe\. Du bist der Palme gleich geworden, und deine Brüste den Trauben\.[^bible-b40f74eb-dd11-5c00-9460-ee20e2622c90]“ Denn wirklich ist Liebe in seinen Freuden – Freuden aber nicht in diesen fleischlichen Ausschweifungen, sondern in der Zuversicht der Hoffnung, wie auch David sagt: „Hab deine Freude am Herrn, und er wird dir die Bitten deines Herzens gewähren\.[^bible-02785a47-2274-5de8-a4f3-cfae10eaa11e]“ Diese Größe wurde auf vielfältige Weise der Palme gleich: Die Größe der Kirche, das heißt die Versammlung der Gerechten, wurde der Palme gleich, nach dem Wort des Propheten: „Der Gerechte wird wie eine Palme aufblühen\.[^bible-ffd50e15-4e66-5039-9902-6a62952c953f]“ Die Palme aber besitzt ein schneeweißes Herz, so wie auch die Gesinnung der Gerechten weiß erstrahlt, weil sie sich nicht am Irdischen weidet, sondern ihr Herz nach oben zu den himmlischen Höhen emporstreckt\. Und wenn die Palme auch Stacheln hat, wird der Gerechte auch darin mit ihr verglichen\.
+
+Stacheln hat die Palme, wie auch der Gerechte die Zurechtweisungen gegenüber den Sündern hat\. „Denn Worte der Weisen sind wie Ochsenstachel und wie glühende Nägel, die aus den Sammlungen von einem einzigen Hirten gegeben wurden\.[^bible-cb368eb1-e827-5658-b013-db8ca0e520fd]“ Denn aus den Sammlungen der beiden Testamente von dem einen Hirten Christus werden diese Zurechtweisungen der Gerechten gegeben, damit jeder, der getroffen wird, im Herzen angerührt wird und sich von jeder Sünde fernhält\.
+
+„Und deine Brüste den Trauben\.[^bible-d6df6240-c9d9-5293-9ef4-676f6fac5d3b]“ Wie die Trauben der Palmen reich an Frucht und Süße sind, so prangen ihre beiden Brüste – das heißt die beiden Testamente – mit den süßen Tugenden für alle, die an ihnen Süße finden wollen\.
+
+„Ich sprach: Ich will auf die Palme steigen, ich will ihre Höhen ergreifen\.[^bible-7829f56d-ce76-56c5-b142-da89c8179bcc]“ Das himmlische Wort freut sich an einer solchen Reinheit der Seele der Gerechten, und nachdem er „die Mächte und Gewalten entwaffnet[^bible-8cd58d7e-9462-5f57-a3bc-b075cebeb0e2] und Knechtsgestalt angenommen hat[^bible-6fdcf98b-d776-5fee-bdce-dee1e7adf3c8]“, sagt er: „Ich will auf die Palme steigen und ihre Höhen ergreifen\.[^bible-7829f56d-ce76-56c5-b142-da89c8179bcc]“ Wenn er nämlich die Höhen der Gerechten ergreift, bleiben sie unerschütterlich, halten die Stöße der Winde – das heißt die Versuchungen – aus und bleiben, von ihm gehalten, ungebrochen\. Daher fährt er deutlich fort:
+
+„Und deine Brüste werden sein wie Trauben des Weinstocks\.[^bible-7829f56d-ce76-56c5-b142-da89c8179bcc]“ Wie nämlich die Trauben der Weinstöcke, wenn sie gedrückt und ausgepresst werden, den erfreuenden Strom des Weines hervorquellen lassen, so werden auch die Gerechten in den Bedrängnissen und Nöten der Versuchungen wie Trauben ausgepresst und bereiten der Kirche gerade durch ihren Sieg ein Freudenmahl\.
+
+„Und auch der Duft deiner Nase ist wie Äpfel\.[^bible-7829f56d-ce76-56c5-b142-da89c8179bcc]“ Damit meint er, glaube ich, den Duft des Glaubens, nach dem Wort des Apostels: „Wir sind ein Wohlgeruch Christi unter denen, die gerettet werden, und unter denen, die verloren gehen: für die einen ein Geruch vom Tod zum Tod, für die anderen ein Geruch vom Leben zum Leben\.[^bible-a28ad567-c79b-5d7c-a013-0837d9de6d57]“ Darum: „Und auch der Duft deiner Nase ist wie Äpfel\.[^bible-7829f56d-ce76-56c5-b142-da89c8179bcc]“ Denn ob er nun den Apostel Nase nennt oder die Nase der Kirche – beides ist unter zwei Bezeichnungen ein und dieselbe Gestalt, die durch die beiden Öffnungen das lebenspendende Leben des Heiligen Geistes einhaucht\. „Wie Äpfel“ aber wurde sie genannt, denn Äpfel vereinen in sich zweierlei, Speise und Trank, wie auch der Wohlgeruch des Glaubens die geheimnisvolle Speise und den Trank des Leibes und Blutes Christi besitzt\.
+
+„Und deine Kehle ist wie guter Wein, der meinem Geliebten geradewegs eingeht, ausreichend für meine Lippen und Zähne\.[^bible-251ef755-7e0f-55bd-b178-85e9b0216284]“ Wirklich ist die Kehle des Herrn wie guter Wein, denn die Kehle des Herrn gehört der Kirche\. „Denn der Verstand[^bible-099561a8-c275-5f2d-9652-4f0b89e2e5ab]“, heißt es, „prüft Worte[^bible-099561a8-c275-5f2d-9652-4f0b89e2e5ab]“, die Kehle aber kostet Speisen\. Nachdem die Kirche also diese geistlichen Speisen des Leibes und Blutes Christi gekostet hat, hat sie eine Kehle „wie guten Wein[^bible-251ef755-7e0f-55bd-b178-85e9b0216284]“\. Denn getrunkener Wein stillt Kummer und verwandelt das Herz in Freude\. So stillt auch diese leidstillende Wohltat des Lebens, die zur Vergebung der Sünden gegeben wird, unseren Schmerz darüber, wenn Christus sagt: „Nehmt, trinkt, das ist mein Blut, das für euch vergossen wird zur Vergebung der Sünden\.[^bible-b8633ede-34ad-54b6-9c51-22d4809976e1]“ Wunderbar aber sagt er: „der meinem Geliebten in Aufrichtigkeit eingeht\.[^bible-251ef755-7e0f-55bd-b178-85e9b0216284]“
+
+Denn den Aufrichtigen ist dieser Trank gegeben, nach dem Wort des Apostels: „Ein Mensch prüfe sich selbst, und so esse er von dem Brot und trinke aus dem Kelch[^bible-15998ebf-5d65-541e-97a6-131bd6ab0fef]“, indem er offensichtlich eine den Geheimnissen entsprechende Aufrichtigkeit besitzt\. Klar ist auch das Wort „ausreichend für Lippen und Zähne[^bible-2494a598-fa05-5e84-95eb-09ce772a143d]“, womit er die geringe Menge zeigen will und dass man bloß Lippen und Zähne damit benetzt – weil die Gabe schon in geringer Menge zur vollkommenen Rettung ausreicht\.
+
+„Ich bin in meinem Geliebten, und auf mich richtet sich sein Verlangen\.[^bible-8c4d81f8-ccd9-55b1-94c8-a09ce2f7fdb8]“ „Für mich[^bible-4b6af8c7-1e40-5c50-9100-e34a3f81fbb3]“, sagt er, „ist es gut, Gott anzuhangen und meine Hoffnung auf den Herrn zu setzen[^bible-4b6af8c7-1e40-5c50-9100-e34a3f81fbb3]“, und wiederum: „Meine Seele hängt fest hinter dir, mich aber hält deine Rechte\.[^bible-9802a4ed-1791-5f5c-b0dc-799b539fd8c4]“ „Ich gehöre meinem Geliebten, und auf mich richtet sich seine Zuwendung\.[^bible-8c4d81f8-ccd9-55b1-94c8-a09ce2f7fdb8]“ Das heißt: Ich werde nun dem Sohn Gottes dienen, und auf mich richtet sich seine Rückkehr – nämlich bei seiner zweiten Wiederkunft, wenn er sich wieder mir zuwendet und kommen wird, um mich aus den vier Ecken der Erde durch die Engel des Lichts zu sammeln\.
+
+„Komm, mein Geliebter, lass uns hinausgehen aufs Feld, lass uns in den Dörfern übernachten, lass uns früh in die Weinberge gehen\![^bible-b23c882e-0797-5e02-b39d-4306b081b62a]“ Die Braut lädt den Bräutigam schon von hier an ein, mit ihm hinauszugehen aufs Feld, das heißt in die Welt, wie der Herr sagt: „Das Feld ist die Welt\.[^bible-5a67de81-b1c6-58e9-ab2e-390c184cccfe]“ Und: „Lass uns in den Dörfern übernachten\.[^bible-3d1dfb65-46c7-5ec3-98bc-15780202fd6e]“ Überall sind nämlich Gemeinden entstanden, während die heilige Kirche sich immer weiter ausdehnt, nach dem Wort des Propheten an sie: „Mach deine Seile lang und spann deine Zeltbahnen weit, fürchte dich nicht, und mach deine Pflöcke fest, breite dich auch noch nach links aus\![^bible-05912acd-3981-5bd8-879d-a00d03d737fe]“ Dass dies zur Kirche gesagt ist, liegt auf der Hand\. Darum sagt sie: „Lass uns in den Dörfern übernachten, lass uns früh in die Weinberge gehen[^bible-b23c882e-0797-5e02-b39d-4306b081b62a]“, das heißt: in die einzelnen Kirchen an jedem Ort\. Denn das Wort „Lass uns früh aufbrechen“ hat diesen Sinn: Führe mich aus der nächtlichen Finsternis der Unwissenheit ins Licht des Glaubens hinüber\!
+
+„Lass uns sehen, ob der Weinstock geblüht hat\.[^bible-0b92f581-dde5-590c-affe-1c51e45fcf7e]“ Das heißt: ob die Verkündigung des Glaubens ihren Wohlgeruch von den Gläubigen her ausgebreitet hat\.
+
+„Die Blüte hat geblüht\.[^bible-0b92f581-dde5-590c-affe-1c51e45fcf7e]“ Damit meint sie, glaube ich, die Neugetauften, die durch das Bad der Wiedergeburt[^bible-c2d1cd84-2d36-5dad-9188-94f288e9c5db] weiß geworden sind\.
+
+„Die Granatäpfel haben geblüht\.[^bible-0b92f581-dde5-590c-affe-1c51e45fcf7e]“ Das sind deren Seelen, die wie Granatäpfel mit dem roten Blut Christi bestrichen wurden\. Denn wie der Granatapfel viele Kerne und viele Kammern hat, außen aber eine rötliche Schale besitzt, so trägt die Kirche die große Schar des Volkes in ihrem Inneren, ist mit den Gewändern der Gebote gegürtet und wird durch das Blut Christi behütet\. Darum fährt sie auch fort:
+
+„Dort werde ich dir meine Brüste geben\.[^bible-0b92f581-dde5-590c-affe-1c51e45fcf7e]“ Denn solchen Menschen werden auch die Tiefen der Geheimnisse aus den geistlichen Brüsten, das heißt aus den beiden Testamenten, offenbart\.
+
+„Die Alraunen haben ihren Duft gegeben\.[^bible-fa7db801-7e48-5d48-9c94-da30ac8a72ab]“ „Zum Lohn für die Alraunen wurde Issachar geboren\.“ „Issachar aber[^bible-2c28491e-1fd9-5185-ba21-ad4ad0097a88]“, heißt es, „hat das Gute begehrt[^bible-2c28491e-1fd9-5185-ba21-ad4ad0097a88]“, steht in den Segnungen Jakobs geschrieben\. Die Söhne der Kirche also, die das Gute begehrt haben, genau diese haben ihren Duft gegeben, das heißt den Wohlgeruch des Glaubens\. Und noch auf eine andere Weise: „Die Alraunen haben ihren Duft gegeben\.[^bible-fa7db801-7e48-5d48-9c94-da30ac8a72ab]“ Denn die Wurzeln der Alraunen haben unter der Erde eine menschenähnliche Gestalt und tragen das Bild der Toten an sich\. Denn als die Toten die Gegenwart Christi im Hades wahrnahmen, gaben sie den Duft der Auferstehung von sich\.
+
+„Und an unseren Türen sind alle edlen Früchte\.[^bible-fa7db801-7e48-5d48-9c94-da30ac8a72ab]“ Türen der Seele und des menschlichen Leibeszeltes sind, meine ich, die Ohren, der Mund und die Augen\. Durch diese Türen zogen sowohl die Dinge des Lebens als auch die des Todes ein, jeweils nach der Gesinnung dessen, der sie aufnahm\. „An unseren Türen aber sind alle edlen Früchte[^bible-fa7db801-7e48-5d48-9c94-da30ac8a72ab]“: an den Augen die Gebote der Ehrbarkeit, an den Ohren die Ordnungen der göttlichen Gebote, am Mund die Lobgesänge und Psalmen sowie die Betrachtung des Neuen und des Alten Testaments\. Mit gutem Grund hat die Heilige Schrift das Genannte Türen genannt\. Denn jedes unserer Glieder muss wie Türen der Sünde verschlossen bleiben: das Auge mit den Lidern, indem es sich von der Begierde abwendet, und der Mund, indem er nichts Ungehöriges ausspricht, nach dem Wort des Apostels: „Kein faules Wort soll aus eurem Mund hervorgehen\.[^bible-a5e73987-f982-5a1b-9ea3-67fd0c81ab37]“ Darum sagt auch der selige David im Gebet: „Setze, Herr, eine Wache an meinen Mund und eine schützende Tür vor meine Lippen\.[^bible-f2a3d8c7-4545-587c-af61-5a53d9194127]“
+
+„Neue wie alte habe ich, mein Geliebter, für dich aufbewahrt\.[^bible-fa7db801-7e48-5d48-9c94-da30ac8a72ab]“ Damit meint sie, glaube ich, das Neue Testament und das Alte, aus dem die Kirche die Rechtsordnungen und Gebote empfangen hat, um sie für ihren eigenen Bräutigam zu bewahren\. Vom Gesetz hört sie das Wort: „Du sollst nicht ehebrechen[^bible-e67e5afd-2e9d-5f33-b2ab-5a16ecff0334]“, und vom Neuen, vom Testament der Evangelien, hört sie, auch schon die Begierde abzuschneiden\. Und indem sie das tut, hört sie vom Gesetz das Wort: „Du sollst keinen Meineid schwören[^bible-7a4a08c1-02cd-5ce1-9fcb-6d4d83ca1413]“, und von den Evangelien hört sie: „Schwört überhaupt nicht\.[^bible-51c7147b-7be0-5b72-9ca7-3cd8c85ba426]“ Und indem sie all das für ihren Geliebten hütet, bewahrt sie es – nämlich für ihren eigenen Bräutigam –, damit sie durch das Tun der Gebote in diesem Leben das Öl in ihren eigenen Gefäßen erwirbt, die Lampe des Glaubens anzündet und dem Bräutigam entgegenleuchtet\.
+
+Darum sagt auch der Herr in den Evangelien über die, die die gesetzlichen und evangelischen Gebote des Herrn, das Alte wie das Neue Testament, betrachten und auslegen: „Darum gleicht jeder Schriftgelehrte, der ein Jünger für das Himmelreich geworden ist, einem Menschen, der aus seinem Schatz Neues und Altes hervorholt[^bible-918ba0eb-7608-5562-acef-6284a2ab3879]“ – Neues sind die Gebote im Evangelium, Altes aber die Ordnungen im Gesetz\.
+
+## Bibelverweise
+
+[^bible-02785a47-2274-5de8-a4f3-cfae10eaa11e]: Ps 36,4
+[^bible-05912acd-3981-5bd8-879d-a00d03d737fe]: Jes 54,2–Jes 54,3
+[^bible-099561a8-c275-5f2d-9652-4f0b89e2e5ab]: Hi 12,11
+[^bible-0b92f581-dde5-590c-affe-1c51e45fcf7e]: Hld 7,13
+[^bible-104dddf4-d3f0-534d-9231-405b260eaaa5]: Gen 49,11
+[^bible-14f144d1-342b-5121-ab90-8b8ac007bf03]: Hld 7,2
+[^bible-15998ebf-5d65-541e-97a6-131bd6ab0fef]: 1Kor 11,28
+[^bible-17d6331c-90cb-5669-964f-4a86c87da7c7]: Mt 28,20
+[^bible-1b1e5764-dc21-5c7f-9a0c-09b2a3b96f8c]: Hld 7,5
+[^bible-1f6af029-c717-5914-b1ab-6b32613b5fbf]: Röm 2,29
+[^bible-2494a598-fa05-5e84-95eb-09ce772a143d]: Hld 7,10
+[^bible-251ef755-7e0f-55bd-b178-85e9b0216284]: Hld 7,10
+[^bible-2c28491e-1fd9-5185-ba21-ad4ad0097a88]: Gen 49,14
+[^bible-2c7fa174-8b12-5c06-85be-15973ea4cccd]: Sir 21,13
+[^bible-30d54125-4baa-54b3-aa28-e0490fa87b66]: Eph 6,15
+[^bible-3a37b403-0ba7-53db-9c45-e4c5c969ad4d]: Apg 9,4
+[^bible-3d1dfb65-46c7-5ec3-98bc-15780202fd6e]: Hld 7,12
+[^bible-4b6af8c7-1e40-5c50-9100-e34a3f81fbb3]: Ps 72,28
+[^bible-51c7147b-7be0-5b72-9ca7-3cd8c85ba426]: Mt 5,34
+[^bible-57b1132a-9a19-5350-8aba-477f6c4dde9e]: 1Kor 11,15
+[^bible-5a67de81-b1c6-58e9-ab2e-390c184cccfe]: Mt 13,38
+[^bible-5e7dc13f-ebd0-5626-94dc-ee32ce90a4d7]: Hld 7,6
+[^bible-6fdcf98b-d776-5fee-bdce-dee1e7adf3c8]: Phil 2,7
+[^bible-6feb3b40-23ff-50de-a386-24d7816f736c]: Apg 9,18
+[^bible-7829f56d-ce76-56c5-b142-da89c8179bcc]: Hld 7,9
+[^bible-7a4a08c1-02cd-5ce1-9fcb-6d4d83ca1413]: Mt 5,33
+[^bible-7c054226-e72e-5829-b0e6-ba8373736c3f]: Eph 5,23
+[^bible-8415c9f2-e263-5f0b-8ea7-4915e8366ffb]: Ps 96,1
+[^bible-84a97009-9284-57a0-ac98-1e9f0cda7fa2]: 1Tim 3,8–1Tim 3,9
+[^bible-86556049-1b80-56be-8776-314a2826e808]: Jes 49,18
+[^bible-88a07d1a-1225-5f29-b59f-507c74cb2abc]: Eph 5,23
+[^bible-8c2749e5-d777-5730-9a4d-2c23e5f938e5]: Joh 12,24
+[^bible-8c4d81f8-ccd9-55b1-94c8-a09ce2f7fdb8]: Hld 7,11
+[^bible-8cd58d7e-9462-5f57-a3bc-b075cebeb0e2]: Kol 2,15
+[^bible-918ba0eb-7608-5562-acef-6284a2ab3879]: Mt 13,52
+[^bible-9802a4ed-1791-5f5c-b0dc-799b539fd8c4]: Ps 62,9
+[^bible-9a97e53a-996c-530e-9bfb-5cd13f280b1e]: Hld 7,7
+[^bible-a28ad567-c79b-5d7c-a013-0837d9de6d57]: 2Kor 2,15–2Kor 2,16
+[^bible-a5e73987-f982-5a1b-9ea3-67fd0c81ab37]: Eph 4,29
+[^bible-ab63d10c-7970-5f52-ad2a-33c32058cd01]: Jes 61,5
+[^bible-b23c882e-0797-5e02-b39d-4306b081b62a]: Hld 7,12–Hld 7,13
+[^bible-b40f74eb-dd11-5c00-9460-ee20e2622c90]: Hld 7,7–Hld 7,8
+[^bible-b8633ede-34ad-54b6-9c51-22d4809976e1]: Mt 26,27–Mt 26,28
+[^bible-c2d1cd84-2d36-5dad-9188-94f288e9c5db]: Tit 3,5
+[^bible-c510efc7-53e0-59b2-bcb8-841eaec7d73b]: Hld 7,5
+[^bible-c7fdf43a-c689-5387-832f-1eeedd0851c6]: Hld 7,3
+[^bible-cb368eb1-e827-5658-b013-db8ca0e520fd]: Pred 12,11
+[^bible-d513f3c0-b60f-57f7-bbe5-65424c7dfd08]: Röm 10,15
+[^bible-d6df6240-c9d9-5293-9ef4-676f6fac5d3b]: Hld 7,8
+[^bible-e67e5afd-2e9d-5f33-b2ab-5a16ecff0334]: Ex 20,14
+[^bible-f2a3d8c7-4545-587c-af61-5a53d9194127]: Ps 140,3
+[^bible-f4040269-8f70-5183-a34f-3480145cacdb]: Hld 7,6
+[^bible-fa7db801-7e48-5d48-9c94-da30ac8a72ab]: Hld 7,14
+[^bible-ffd50e15-4e66-5039-9902-6a62952c953f]: Ps 91,13
