@@ -1,0 +1,18 @@
+# Über die Wunder der Heiligen Schrift, Buch 2 – Kapitel 32: Ein Engel lenkt die Löwen in der Grube zur Milde gegen Daniel, während Bel und der Drache entfallen
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/ueber-die-wunder-der-heiligen-schrift-buch-2#kapitel-0517dbe5-cdb9-4fa1-8d68-08df5b54fab3).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Auch Daniel, der Verehrer des wahren Gottes, von dem wir zu Beginn der Gefangenschaft gesprochen haben, war, als er als einer der drei Fürsten des Reiches der Perser und Meder eingesetzt worden war, durch Gottes Fügung dem König Darius, dem Sohn des Astyages, vor allen anderen teuer geworden\. Weil aber der Liebe die Ehre folgt und höchste Ehre Neid weckt, beneideten ihn jene übrigen Fürsten der Meder und Perser schwer\. Da sie deshalb außer im Gesetz seines Gottes keinen Anlass gegen ihn finden konnten, durch den sie ihn dem Tod ausliefern könnten, erwirkten sie durch ein Edikt des Königs, der von einer solchen List nichts wusste, ein mit der Vollmacht der Perser und Meder bekräftigtes Gesetz: Niemand dürfe dreißig Tage lang irgendeine Bitte an irgendeinen Gott oder Menschen richten außer an den König\.
+
+Wer aber gegen diesen Erlass verstoße, den solle ohne jedes Erbarmen und ohne Milde die Löwengrube zum Gefressenwerden aufnehmen\. Nachdem dieser Erlass bestätigt war, beobachteten sie Daniel mit höchster Sorgfalt unablässig und ertappten ihn dabei, wie er in seinem Haus nach gewohnter Weise dreimal an jedem Tag vor seinem wahren Gott die Knie beugte\. Als er daraufhin von ihnen schwer angeklagt wurde, wollte der König ihn aus ihren Händen retten\. Doch das festgesetzte Gesetz der Meder und Perser ließ dies nicht zu\. Deshalb wurde Daniel, während der König betrübten Herzens trauerte, den Löwen in der Grube zum Fraß übergeben\. Doch durch den Engel Gottes wurden den Löwen die Mäuler verschlossen, damit der Unschuldige nicht umkam[^bible-abae4e22-de94-53bc-b67b-57a0706d3362]\. Als der König daher nach einer schlaflosen Nacht am Morgen unter Tränen zur Grube kam, fand er Daniel unversehrt und ruhigen Sinnes mitten unter den Löwen ruhend\.
+
+Auf Befehl des Königs wurde Daniel daher sogleich aus der Löwengrube heraufgezogen, in die statt seiner unverzüglich seine Verräter zum Gefressenwerden geworfen wurden\. Und die Löwen, die das Fasten an Daniel hungrig gemacht hatte, nahmen die schuldbeladenen Leiber derer entgegen, die an seinem Blut schuldig geworden waren\. Auch bei dieser so bemerkenswerten Tat wird die Natur in den Löwen nicht verändert, sondern die ihnen seit Beginn der Schöpfung eingepflanzte Natur wird von Gott durch den Engel gelenkt\. Denn die Sanftmut und Milde, die Löwen ihren eigenen Jungen zeigen, übten sie an Daniel, und die Wildheit und Grausamkeit, die sie gegen ihre Beute richten, wandten sie gegen die verschlungenen Sünder\. Daraus steht fest, dass der Herr kein Geschöpf etwas gegen die Grenzen seiner Natur tun lässt, sondern die Seiten der Naturen, wie es jeweils nötig ist, entweder zum Schutz und Trost derer, die er behütet, oder zum Schaden derer, die er bedrängt, zu lenken bestimmt\. Die Geschichte aber von der abermaligen Grube und der Entrückung Habakuks in den Erzählungen von Bel und dem Drachen wird deshalb nicht in diese Reihe aufgenommen, weil sie nicht zum verbindlichen Bestand der göttlichen Schrift gehören\.
+
+## Bibelverweise
+
+[^bible-abae4e22-de94-53bc-b67b-57a0706d3362]: Dan 6,23

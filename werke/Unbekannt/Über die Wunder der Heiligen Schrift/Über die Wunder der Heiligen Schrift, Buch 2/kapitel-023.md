@@ -1,0 +1,28 @@
+# Über die Wunder der Heiligen Schrift, Buch 2 – Kapitel 23: Elisäus heilt Wasser, straft die Spötter von Bethel, mehrt Öl und Brot und erweckt einen Knaben
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/ueber-die-wunder-der-heiligen-schrift-buch-2#kapitel-b04b16d4-9c26-4310-8d5f-08df5b54fab3).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Unterdessen hob der betrübte Erbe Elisäus das zu Boden fallende Gewand des Elias auf und durchquerte, indem er ebenfalls den Gott des Elias anrief, trockenen Fußes den Jordan\. Als er nach Jericho kam, heilte er das bittere und unfruchtbare Wasser, indem er Salz in die Quelle warf, so wie Mose es in der Wüste durch Holz getan hatte\. Doch über diese Sache genügt es, an jener Stelle gesprochen zu haben\. Als er von dort nach Bethel kam, wurde der kahlköpfige Elisäus von kleinen Knaben verspottet\. Als er sie im Namen des Herrn verfluchte, kamen zwei Bären aus dem Wald und zerfleischten 42 Knaben\.[^bible-6fcac9e0-430d-5c6f-8b2b-c4dcc4394610] An dieser Stelle verfluchte der Prophet die Knaben nicht etwa aus Zorn über die eigene Beleidigung, sondern er strafte mit gerechter Vergeltung die Söhne derer, die sich vom Herrn und dem Gesetz der Väter abgewandt hatten und in Bethel den Götzen opferten, zumal vielleicht auch diese kleinen Knaben selbst, wie es damals Brauch war, den Götzen geweiht waren\.
+
+In Bethel war nämlich eines der beiden Kälber aufgestellt worden, die Jerobeam, der Sohn Nebats, angefertigt hatte, der Israel zur Sünde verführte\.[^bible-72979395-74ac-5c5c-a8dc-70a25f10827c] Mit diesen sündigte das Volk der zehn Stämme Israels, indem es sich vom Herrn abwandte und Götzen verehrte\. Außerdem sah der Prophet voraus, was das freche Volk der Judäer lange Zeit später erleiden würde, wenn es den auf Kalvaria gekreuzigten Christus verspottete, und vollbrachte einstweilen das, was ihnen in bildhafter Weise entsprach\. Später, auf jenem Feldzug, auf dem Joram, der König von Israel, Josaphat, der König von Judas, und der König von Edom gegen die Söhne Moabs ausgezogen waren und das ganze Heer in der Wüste von der Qual des Durstes erschöpft wurde, erlangte Elisäus von Gott, dass ohne Regen Wasser durch das ausgetrocknete Bachbett herbeiströmte\. Dabei befahl er dem Volk, Gräben und Gruben anzulegen wegen der Israeliten und der Heiden, die in demselben Heer waren\.
+
+Als er von jenem Feldzug zurückgekehrt und in das Land Israel gekommen war, schrie die Witwe eines Propheten unter Tränen zu ihm: „Siehe“, rief sie, „mein Gläubiger will mir die beiden Söhne, die ich deinem Diener, meinem Mann, geboren habe, als Knechte wegnehmen, weil ich sonst nichts mehr zurückzugeben habe\.[^bible-4b4b8f86-c178-5e08-82bb-3169b0fab9fa]“ Da sagte Elisäus zu ihr: „Sag mir, was kannst du in deinem Haus haben?[^bible-eb3731d0-dc87-53fa-948e-465ca95e6191]“ Sie antwortete ihm: „Ein wenig Öl, mit dem ich mich salbe, habe ich in einem Gefäß bei mir aufbewahrt\.[^bible-eb3731d0-dc87-53fa-948e-465ca95e6191]“ „Leih dir also“, sagte Elisäus, „von deinen Nachbarn nicht wenige leere Gefäße aus\.[^bible-c5a41376-fd06-578f-bb64-ffb4c650e8cd]“ Als sie das getan hatte, füllte sie alle aus jenem kleinen Rest Öl, der sich vermehrte\. Diese winzige Menge Öl konnte durch die Kraft des Propheten größer werden, ohne dass dies gegen die Natur geschah\.
+
+Denn es entspricht der Ordnung, dass jede Größe der Geschöpfe stets aus Kleinheit wächst, zumal dies besonders in der Natur von Flüssigkeiten durch die Kunst der Mundschenken geschieht, sodass manche Arten von Getränken nachweislich aus wenig Stoff zu einer Fülle von Flüssigkeit überschäumen und aufbrausen\. Derselbe Mann zog auch oft durch die Stadt Sunem, wo er von einer reichen, aber unfruchtbaren Frau häufig gastfreundlich aufgenommen worden war, und sagte ihr voraus, dass sie von ihrem eigenen Mann empfangen werde\. Doch als das Kind geboren und herangewachsen war, wurde es noch als Knabe von einer schweren und gewöhnlichen schmerzhaften Krankheit getroffen und starb\. Dennoch erweckte Elisäus ihn auf bildhafte Weise wieder zum Leben und gab ihn der Mutter lebendig zurück\. Zu einer anderen Zeit kochten die Prophetensöhne, vom Hunger getrieben, unter anderen wilden Kräutern aus Unkenntnis tödliche und sehr bittere Koloquinten in einem Gericht\. Als einer von ihnen davon kostete, rief er, der Tod sei im Topf\.[^bible-30d39fee-6c2b-5f80-af48-59db96a1ee39]
+
+Doch als Elisäus mit eigener Hand ein wenig Mehl in denselben Topf warf, besiegte seine Kraft durch den schmackhaften, milden und gesunden Geschmack dieses wenigen Mehls den widrigen und tödlichen der wilden Koloquinten\. Als er auch befahl, zwanzig Brote unter hundert Männer zu verteilen, sättigten sie die Menge, und die Diener sammelten noch eine überreiche Menge an Resten ein\.[^bible-606372bd-f66c-5dd5-83c7-4b14c1753657] Doch das Verständnis dieser Wundertat werden wir noch sorgfältiger darlegen, wenn wir, so der Herr es erlaubt, über die fünf Brote und zwei Fische und wiederum über die sieben Brote und die wenigen Fischlein im Evangelium sprechen\.
+
+## Bibelverweise
+
+[^bible-30d39fee-6c2b-5f80-af48-59db96a1ee39]: 2Kön 4,40
+[^bible-4b4b8f86-c178-5e08-82bb-3169b0fab9fa]: 2Kön 4,1
+[^bible-606372bd-f66c-5dd5-83c7-4b14c1753657]: 2Kön 4,42–2Kön 4,44
+[^bible-6fcac9e0-430d-5c6f-8b2b-c4dcc4394610]: 2Kön 2,23–2Kön 2,24
+[^bible-72979395-74ac-5c5c-a8dc-70a25f10827c]: 1Kön 12,28–1Kön 12,29
+[^bible-c5a41376-fd06-578f-bb64-ffb4c650e8cd]: 2Kön 4,3
+[^bible-eb3731d0-dc87-53fa-948e-465ca95e6191]: 2Kön 4,2
