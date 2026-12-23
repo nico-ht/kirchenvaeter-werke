@@ -1,4 +1,4 @@
-# Der Brief des Mathetes an Diognet – Kapitel 1
+# Der Brief des Mathetes an Diognet – Kapitel 1: Der Verfasser begrüßt Diognets Fragen zum Christentum und erbittet Gottes Hilfe für Reden und Hören
 
 Autor: Mathetes
 
@@ -7,4 +7,4 @@ Autor: Mathetes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/mathetes/der-brief-des-mathetes-an-diognet#kapitel-3ace94ed-8067-4c26-cded-08dd2dcad1fa).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da ich sehe, hochgeehrter Diognet, wie sehr du danach verlangst, die Gottesverehrung der Christen kennenzulernen, und wie klar und sorgfältig du dich über sie erkundigst: auf welchen Gott sie vertrauen, wie sie ihm dienen, dass sie alle die Welt selbst gering achten und den Tod verachten, dass sie weder die von den Griechen sogenannten Götter für Götter halten noch den Aberglauben der Juden befolgen, welche liebevolle Zuneigung sie zueinander haben, und was es denn mit diesem neuen Geschlecht oder dieser Lebensweise auf sich hat, die erst jetzt und nicht früher in die Welt gekommen ist, nehme ich deinen Eifer gern an und bitte Gott, der uns sowohl das Sprechen als auch das Hören gewährt, mir zu geben, so zu sprechen, dass dir das Gehörte möglichst zum Guten dient, und dir, so zu hören, dass der Sprechende nicht betrübt wird\.
+Ich sehe, hochgeschätzter Diognet, wie brennend dir daran liegt, die Gottesverehrung der Christen kennenzulernen, und wie überaus klar und sorgfältig du dich über sie erkundigst: auf welchen Gott sie vertrauen und wie sie ihn verehren, sodass sie alle die Welt gering achten und den Tod verachten, weder die als Götter anerkennen, die bei den Griechen dafür gelten, noch den Aberglauben der Judäer befolgen, welche herzliche Liebe sie zueinander haben und warum eigentlich dieses neue Geschlecht oder diese Lebensweise erst jetzt und nicht schon früher ins Leben getreten ist\. Deshalb schätze ich dich für diesen Eifer sehr und bitte Gott, der uns das Sprechen wie das Hören schenkt, mir zu geben, so zu sprechen, dass du durch das Hören möglichst besser wirst, und dir, so zu hören, dass der Sprechende nicht betrübt wird\.
