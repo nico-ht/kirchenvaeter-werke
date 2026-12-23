@@ -1,0 +1,10 @@
+# Gegen die Heiden – Kapitel 24: Die Kulte entkräften einander, weil die einen als Opfer darbringen, was die anderen als Götter verehren
+
+Autor: Athanasius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/athanasius-gegen-die-heiden#kapitel-1666c200-71f1-4e44-e721-08df5bb487b5).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das ist kein geringer Beweis für ihre tatsächliche Gottesleugnung\. Denn weil es je nach Stadt und Land viele verschiedene Götter gibt und der eine den Gott des anderen beseitigt, werden sie am Ende alle von allen beseitigt\. Was bei den einen nämlich als Gott gilt, wird für die sogenannten Götter der anderen als Opfertier und Trankopfer dargebracht, und was bei den einen Opfer ist, sind umgekehrt bei den anderen Götter\. Die Ägypter verehren das Rind und das Stierkalb Apis – und genau diese Tiere opfern andere dem Zeus\. Selbst wenn sie nicht exakt dieselben Tiere opfern, die jene geweiht haben, opfern sie doch gleichartige und gelten damit als solche, die genau dieselben darbringen\. Die Libyer haben ein Schaf, das sie Ammon nennen, als Gott – und genau das wird von anderen vielen Göttern als Opfer geschlachtet\. Die Inder verehren Dionysos und nennen ihn sinnbildlich Wein – und genau diesen gießen andere ihren anderen Göttern als Trankopfer aus\. Wieder andere halten Flüsse und Quellen, und vor allen anderen die Ägypter das Wasser, hoch in Ehren und rufen sie als Götter aus – und trotzdem waschen andere, ja sogar genau die Ägypter, die das Wasser verehren, fremden wie eigenen Schmutz damit ab und gießen das schmutzige Restwasser ohne jede Ehrfurcht weg\. Fast die gesamte Götzenwelt der Ägypter dient den Göttern anderer Völker als Opfergabe, sodass die Ägypter sogar von jenen anderen selbst verspottet werden, weil sie keine Götter vergöttern, sondern genau das, was bei anderen – und sogar bei ihnen selbst – nur Sühnemittel und Opfergaben sind\.
