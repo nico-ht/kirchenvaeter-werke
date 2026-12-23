@@ -1,0 +1,12 @@
+# Dritte Predigt über das Credo für die Taufbewerber – Kapitel 11: Der Leib zerfällt im Tod, doch in der Auferstehung erhält die Seele ihn schöner und unvergänglich zurück
+
+Autor: Quodvultdeus von Karthago
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/quodvultdeus-von-karthago/quodvultdeus-dritte-predigt-ueber-das-credo-fuer-die-taufbewerber#kapitel-c2e2fa1b-52e0-4611-0ecd-08df5affdcca).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die Auferstehung des Fleisches\. Großer Glaube ist nötig, weil ein großer Lohn verheißen wird\. Achtet nicht darauf, was jetzt geschieht, sondern was dann geschieht, denn was jetzt geschieht, beunruhigt viele\. Denn wen bewegt es nicht, wenn er sieht, wie eine solche Gestalt, eine solche Schönheit und eine solche Zierde – der geformte Mensch – zu Staub zerfällt, die Knochen verstreut werden und Erde der Erde übergeben wird? Das soll dich, Christ, nicht abschrecken\! Der Mensch ist ausgesät, nicht verloren\. Wenn die Seele auszieht, zerfällt zwar ihre Behausung, denn die Hausherrin ist nicht mehr da, die für das Haus aus Lehm sorgt und seine Schäden ausbessert\. Sie geht nämlich fort, um für einen großen Preis das ewige Reich zu erwerben\. Was fürchtest du also, o Seele? Du bist Christus, dem Herrn, geweiht\. Durch seine Gabe lebst du recht und strebst danach, ins Reich Gottes zu gelangen\.
+
+Warum fürchtest du das Gefährt des Todes? Du brichst zwar auf, und dein Fleisch wird eine Zeit lang Schaden leiden – doch du wirst zurückkehren und mit dem höchsten König herrschen, und es wird dir so zurückgegeben werden, dass es nicht mehr vergehen kann und ewig bei dir bleibt\. Wenn du dazu fortgehst, um besser zu werden, glaubst du dann nicht, dass dir, wenn du besser geworden bist und im Himmelreich gewissermaßen ein Amt verwaltest, auch eine bessere Herberge bereitet wird? Wenn schon dieses irdische, zerbrechliche Fleisch aus Lehm dir solche Schönheit bot – welche Zierde wird es dir erst bieten, wenn es wiederhergestellt und himmlisch geworden ist? Wenn du schon dieses so sehr liebst, das nur kurze Zeit bleibt und mit der Zeit vergeht – wie sehr wirst du erst jenes lieben, das seine Zierde niemals verliert, weil das Leben in Ewigkeit bleiben wird?
