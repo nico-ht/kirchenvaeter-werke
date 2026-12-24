@@ -1,0 +1,50 @@
+# Über die Taufe, Buch 2 – Kapitel 4: Scheinbare Widersprüche lösen sich, wenn Gläubige den Geboten folgen und die ganze Schrift vergleichen
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-ueber-die-taufe-buch-2#kapitel-a7d05de0-0c8c-4a21-e700-08df5bb487b5).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Frage 4
+
+Muss man jedem Wort Gottes glauben und ihm in voller Gewissheit über die Wahrheit des Gesagten gehorchen, selbst wenn sich beim Herrn selbst oder bei den Heiligen ein Wort oder eine Tat findet, die im Widerspruch dazu zu stehen scheint?
+
+Antwort
+
+Auch wenn diese Frage jedes Menschen völlig unwürdig ist, der es angenommen hat, unseren Herrn Jesus Christus als den eingeborenen Sohn des lebendigen Gottes zu bekennen – ihn, durch den alles geworden ist, das Sichtbare und das Unsichtbare[^bible-63d3fc16-37cd-53e8-a700-0dda7b3c3748], und der die Worte spricht, die er vom Vater gehört hat –, ist es dennoch nötig zu antworten\. Darin folgen wir dem Apostel, der geschrieben hat: „Seid bereit zur Verantwortung gegenüber jedem, der Rechenschaft von euch fordert über den Glauben, der in euch ist\.[^bible-c1ad8031-ab7b-5628-a80b-8af7d80496ea]“ Und damit wir nicht etwas aus uns selbst sagen und bei den Zuhörern Zweifel wecken, erinnern wir an den Herrn selbst, der sagt: „Amen, amen, ich sage euch: Kein einziges Jota und kein einziger Strich wird vom Gesetz vergehen, bis alles geschehen ist\.[^bible-35e81923-94c0-51fa-a90c-7b15793b43b7]“ Und wiederum: „Es ist leichter, dass Himmel und Erde vergehen, als dass ein einziger Strich des Gesetzes fällt\.[^bible-fd94deee-4220-5fdb-8061-e5d370490f3d]“ Wenn aber hier mehr ist als Salomo[^bible-a87e533e-52cd-5d78-93bb-a7bc01b77e92] und hier mehr ist als Jonas[^bible-b8a4ab7d-8181-55b9-bcba-e1966a1351a8], dann folgt daraus, dass hier auch mehr ist als Mose\. Denn der Apostel fügt, nachdem er die für die Israeliten unzugängliche Herrlichkeit des Mose im Vergleich zur Herrlichkeit unseres Herrn Jesus Christus geschildert hat, hinzu: „Was verherrlicht war, ist in dieser Hinsicht nicht verherrlicht wegen der überragenden Herrlichkeit\. Denn wenn das Vergängliche mit Herrlichkeit verbunden war, wie viel mehr das Bleibende in Herrlichkeit\.[^bible-6412a7e1-bd0a-5da2-9005-c401fa3944b1]“ Auch wenn wir also schon durch das Gesagte belehrt worden sind, die Worte im Evangelium in ungeteiltem Glauben als noch fester zu erkennen und zu bekennen, erinnern wir dennoch noch einmal an den Herrn selbst, der sagt: „Himmel und Erde werden vergehen, meine Worte aber werden nicht vergehen\.[^bible-78385726-a5d6-5a7e-af34-026f4d87f9fa]“ Eigentlich würden die Worte des Herrn mehr als alles andere ausreichen, um unsere Herzen im Heiligen und führenden Geist so zu festigen, dass wir ohne Zweifel und unerschütterlich zu jedem Wort stehen, das aus dem Mund Gottes hervorgeht[^bible-2bb2480b-ffb4-5ae2-bfbe-d70228ef4205]\. Um aber auch der Schwäche mancher Menschen aufzuhelfen, ist es angebracht, aus den vielen Zeugnissen noch ein oder zwei anzuführen\. David sagt: „Treu sind alle seine Gebote, gegründet in alle Ewigkeit, gemacht in Wahrheit und Aufrichtigkeit\.[^bible-1bd61934-68a9-548c-a8d2-8b644a3cd0fb]“ Und wiederum: „Treu ist der Herr in allen seinen Worten und heilig in allen seinen Werken[^bible-a1505246-1543-59ef-8361-1d9cb5662e1a]“, und vieles Ähnliche\. Jehu aber sagte in den Büchern der Könige: „Seht, kein Wort des Herrn wird auf die Erde fallen\.[^bible-51267687-d977-595f-9241-b915ac73e866]“
+
+Was aber die Stellen betrifft, die einen gewissen Widerspruch zu enthalten scheinen, ist es besser, über sich selbst das Urteil zu sprechen – dass man noch nicht zum Verständnis des Reichtums der Weisheit gelangt ist und dass es schwer fällt, die unerforschlichen Gerichte Gottes zu erfassen –, als dem Urteil über Dreistigkeit und Anmaßung zu verfallen und zu hören: „Gottlos ist, wer zu einem König sagt: ‚Du brichst das Gesetz‘[^bible-af76f464-9514-57d3-8ed5-4fecae242ccb]“, und: „Wer will gegen die Auserwählten Gottes Anklage erheben?[^bible-ef4fb261-9d13-5e50-959e-665cf4cabdb4]“ Auch wenn für die meisten bei den meisten dieser Stellen die Lösung offensichtlich zu sein scheint, müssen wir bei Stellen, die einen Widerspruch zu enthalten scheinen, doch Folgendes beachten: Wenn ein Wort oder eine Tat einer Weisung zu widersprechen scheint, dann muss jeder einzelne der Weisung gehorchen und darf weder gegen die Tiefe des Reichtums und der Weisheit Einspruch erheben noch Ausflüchte für Sünden suchen[^bible-8d413e49-455a-5840-9556-e85f714e2a32]\. Denn wir haben aus den von Gott eingegebenen Schriften gelernt, dass dies Gott wohlgefällig und gefahrlos ist\. Wenn aber eine Weisung einer anderen Weisung zu widersprechen scheint, sollen wir die jeweiligen Umstände genau untersuchen und den ganzen Abschnitt im Zusammenhang lesen, damit wir so die Widerspruchslosigkeit erkennen und das bewahren, was jeweils dem Ziel der Berufung nach oben[^bible-058ea78e-dec4-557c-92fc-e61268e3f84e] entspricht, auf das beide Weisungen ausgerichtet sind\. Die einen heilen eine Krankheit, die anderen bewirken Fortschritt auf die Vollkommenheit eines Gott wohlgefälligen Lebens hin\. So sagt der Herr einmal: „Niemand zündet eine Lampe an und versteckt sie unter dem Scheffel, sondern stellt sie auf den Leuchter, und sie leuchtet allen im Haus\. So soll euer Licht vor den Menschen leuchten, damit sie eure guten Werke sehen und euren Vater im Himmel preisen\.[^bible-6c0d4cb9-ee58-5636-aaa4-aa667f4ec26b]“ Ein anderes Mal sagt er: „Wenn du aber Almosen gibst, soll deine linke Hand nicht wissen, was deine rechte tut\.[^bible-7fb5379a-26f6-5338-a993-eab4d3640eed]“
+
+Und vieles dieser Art wirst du sowohl bei den Evangelisten als auch beim Apostel finden\. Wenn aber das Gebot gegeben wird, ohne dass hinzugefügt wird, wie es auszuführen ist, dann lasst uns auf den Herrn hören, der sagt: „Erforscht die Schriften[^bible-14434776-c1b2-5751-a2be-56e80343bc3f]“, und die Apostel nachahmen, die den Herrn selbst nach der Auslegung seiner Worte fragten, und lasst uns aus seinen Worten an einer anderen Stelle das Wahre und Heilsame lernen\. So werden wir bei dem Wort „Sammelt euch aber Schätze im Himmel[^bible-1147fed3-ee30-5664-905c-f8b666bb4f45]“ sowohl durch das belehrt, was dem jungen Mann aufgetragen wurde – als der Herr selbst sagte: „Verkaufe deinen Besitz und gib ihn den Armen, und du wirst einen Schatz im Himmel haben[^bible-1f5b9f88-4f8f-54f4-847a-547625d8f100]“ –, als auch durch das, was denen gesagt wurde, die das Himmelreich erben wollen: „Fürchte dich nicht, du kleine Herde, denn es hat eurem himmlischen Vater gefallen, euch das Reich zu geben\. Verkauft euren Besitz und gebt Almosen\. Macht euch Beutel, die nicht veralten, einen unerschöpflichen Schatz im Himmel\.[^bible-ba3dde03-d47a-5760-ab82-2ae41ebba3f3]“ Wenn aber auch Gefahr mit dem Halten des Gebots verbunden ist, das unser Ruhm ist, dann erinnern wir uns an das Wort des Apostels: „Für mich ist es besser zu sterben, als dass jemand meinen Ruhm zunichtemacht\.[^bible-56db5e01-842f-5e33-bbbd-cb9febc4ee7f]“ Und anderswo noch ausführlicher: „Wer wird uns trennen von der Liebe Christi? Bedrängnis oder Angst oder Verfolgung oder Hunger oder Blöße oder Gefahr oder Schwert?[^bible-edf9dbb4-27a2-5fa1-bef8-642a63af9ed1]“, und so weiter\. Dadurch werden wir noch nachdrücklicher erzogen, die Gebote zu halten und einen noch stärkeren Beweis unserer Liebe zum Herrn zu geben, der sagt: „Wer mich liebt, wird meine Gebote halten[^bible-44ef675e-d186-5dd1-9219-90bb7daad97e]“, und oft ebenso\. Bei allem Übrigen aber sollen wir den Apostel nachahmen und sagen: „O Tiefe des Reichtums, der Weisheit und der Erkenntnis Gottes\! Wie unerforschlich sind seine Gerichte und wie unaufspürbar seine Wege\! Denn wer hat den Sinn des Herrn erkannt[^bible-68b880d9-202a-5079-9d84-e62787c092d2]“ – dessen, der vom Himmel herabgekommen ist und uns die Worte des Vaters verkündet hat? Ihm zu glauben ist notwendig und heilsam, wie Kinder ihren Eltern und kleine Kinder ihren Lehrern glauben, nach dem eigenen Wort unseres Herrn Jesus Christus: „Wer das Reich Gottes nicht wie ein kleines Kind annimmt, wird gewiss nicht hineinkommen\.[^bible-1feaa566-48f3-5674-a964-301e4c4170c4]“
+
+## Bibelverweise
+
+[^bible-058ea78e-dec4-557c-92fc-e61268e3f84e]: Phil 3,14
+[^bible-1147fed3-ee30-5664-905c-f8b666bb4f45]: Mt 6,20
+[^bible-14434776-c1b2-5751-a2be-56e80343bc3f]: Joh 5,39
+[^bible-1bd61934-68a9-548c-a8d2-8b644a3cd0fb]: Ps 111,7–Ps 111,8
+[^bible-1f5b9f88-4f8f-54f4-847a-547625d8f100]: Mt 19,21
+[^bible-1feaa566-48f3-5674-a964-301e4c4170c4]: Mk 10,15
+[^bible-2bb2480b-ffb4-5ae2-bfbe-d70228ef4205]: Mt 4,4
+[^bible-35e81923-94c0-51fa-a90c-7b15793b43b7]: Mt 5,18
+[^bible-44ef675e-d186-5dd1-9219-90bb7daad97e]: Joh 14,15
+[^bible-51267687-d977-595f-9241-b915ac73e866]: 2Kön 10,10
+[^bible-56db5e01-842f-5e33-bbbd-cb9febc4ee7f]: 1Kor 9,15
+[^bible-63d3fc16-37cd-53e8-a700-0dda7b3c3748]: Kol 1,16
+[^bible-6412a7e1-bd0a-5da2-9005-c401fa3944b1]: 2Kor 3,10–2Kor 3,11
+[^bible-68b880d9-202a-5079-9d84-e62787c092d2]: Röm 11,33–Röm 11,34
+[^bible-6c0d4cb9-ee58-5636-aaa4-aa667f4ec26b]: Mt 5,15–Mt 5,16
+[^bible-78385726-a5d6-5a7e-af34-026f4d87f9fa]: Mt 24,35
+[^bible-7fb5379a-26f6-5338-a993-eab4d3640eed]: Mt 6,3
+[^bible-8d413e49-455a-5840-9556-e85f714e2a32]: Ps 141,4
+[^bible-a1505246-1543-59ef-8361-1d9cb5662e1a]: Ps 145,13
+[^bible-a87e533e-52cd-5d78-93bb-a7bc01b77e92]: Mt 12,42
+[^bible-af76f464-9514-57d3-8ed5-4fecae242ccb]: Hi 34,18
+[^bible-b8a4ab7d-8181-55b9-bcba-e1966a1351a8]: Mt 12,41
+[^bible-ba3dde03-d47a-5760-ab82-2ae41ebba3f3]: Lk 12,32–Lk 12,33
+[^bible-c1ad8031-ab7b-5628-a80b-8af7d80496ea]: 1Petr 3,15
+[^bible-edf9dbb4-27a2-5fa1-bef8-642a63af9ed1]: Röm 8,35
+[^bible-ef4fb261-9d13-5e50-959e-665cf4cabdb4]: Röm 8,33
+[^bible-fd94deee-4220-5fdb-8061-e5d370490f3d]: Lk 16,17
