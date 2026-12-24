@@ -1,0 +1,29 @@
+# Die Moral – Kapitel 19: Niemand soll Gottes Willen durchkreuzen: Auch bei fragwürdigen Motiven soll man das rechte Tun nicht hindern
+
+Autor: Basilius der Große
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/basilius-der-grosse/basilius-die-moral#kapitel-1cd6c774-d6ed-494e-e746-08df5bb487b5).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dass man niemanden hindern darf, der den Willen Gottes tut – sei es nach einem Gebot Gottes oder aus einer dem Gebot entsprechenden Überlegung –, und dass der Handelnde selbst auch die nicht gewähren lassen darf, die ihn hindern wollen, selbst wenn es nahestehende Menschen sind, sondern bei seinem Entschluss bleiben soll\.
+
+Erster Abschnitt\. Matthäus: „Da kommt Jesus aus Galiläa an den Jordan zu Johannes, um sich von ihm taufen zu lassen\. Johannes aber wollte ihn davon abhalten und sagte: ‚Ich habe es nötig, von dir getauft zu werden, und du kommst zu mir?‘ Jesus aber antwortete und sagte zu ihm: ‚Lass es jetzt zu\! Denn so ziemt es sich für uns, alle Gerechtigkeit zu erfüllen‘[^bible-ece1b56e-a93a-596a-92e6-dd2767ee169d]“, und was weiter folgt\. … „Von da an begann Jesus seinen Jüngern zu zeigen, dass er nach Jerusalem gehen müsse und vieles leiden von den Ältesten und Hohenpriestern und Schriftgelehrten und getötet werden und am dritten Tag auferweckt werden müsse\. Und Petrus nahm ihn beiseite und begann ihn zurechtzuweisen: ‚Gott behüte dich, Herr\! Das darf dir niemals widerfahren\!‘ Er aber wandte sich um und sagte zu Petrus: ‚Geh weg hinter mich, Satan\! Du bist mir ein Anstoß, denn du denkst nicht an das, was Gottes ist, sondern an das, was der Menschen ist\.‘[^bible-9a0f1f53-e485-5b74-a939-5978c3b2847f]“ Markus: „Und sie brachten kleine Kinder zu ihm, damit er sie anrühre\. Die Jünger aber wiesen die zurecht, die sie brachten\. Als Jesus das sah, wurde er unwillig und sagte zu ihnen: ‚Lasst die kleinen Kinder zu mir kommen und hindert sie nicht, denn solchen gehört das Reich der Himmel\.‘[^bible-7c8b8b97-39e1-5979-9d61-fe65057cdd07]“ Apostelgeschichte: „Als wir aber mehrere Tage dort blieben, kam ein Prophet mit Namen Agabus aus Judäa herab\. Er kam zu uns, nahm den Gürtel des Paulus, band sich seine eigenen Füße und Hände und sagte: ‚Dies sagt der Heilige Geist: Den Mann, dem dieser Gürtel gehört, werden die Judäer in Jerusalem so fesseln und in die Hände der Völker ausliefern\.‘ Als wir das hörten, baten sowohl wir als auch die Einheimischen ihn, nicht nach Jerusalem hinaufzugehen\. Paulus aber antwortete: ‚Was tut ihr, dass ihr weint und mir das Herz brecht? Denn ich bin bereit, mich nicht nur fesseln zu lassen, sondern auch für den Namen des Herrn Jesus zu sterben\.‘ Als er sich aber nicht umstimmen ließ, gaben wir Ruhe und sagten: ‚Der Wille des Herrn geschehe\!‘[^bible-2c03e5c5-4445-5c67-9635-b504ba632b3c]“ 1\. Thessalonicherbrief: „Die auch den Herrn Jesus und die eigenen Propheten getötet und uns vertrieben haben, die Gott nicht gefallen und allen Menschen feind sind, indem sie uns hindern, zu den Völkern zu sprechen, damit sie gerettet werden – sodass sie das Maß ihrer Sünden jederzeit vollmachen\. Es ist aber der Zorn endgültig über sie gekommen\.[^bible-9a815a90-fb2c-563d-9609-3308e80eb13d]“
+
+Dass man jemanden, der ein Gebot Gottes zwar nicht aus einer gesunden Gesinnung heraus tut, aber dem äußeren Anschein nach die Genauigkeit der Lehre des Herrn wahrt, nicht hindern soll, weil der Sache nach niemand geschädigt wird und manche manchmal sogar Nutzen daraus ziehen\. Man soll ihn jedoch ermahnen, eine Gesinnung zu haben, die des rechten Werkes würdig ist\.
+
+Zweiter Abschnitt\.
+
+Matthäus: „Wenn du also Almosen gibst, lass nicht vor dir her die Posaune blasen, wie es die Heuchler in den Synagogen und auf den Gassen tun, um von den Menschen geehrt zu werden\. Amen, ich sage euch: Sie haben ihren Lohn dahin\. Wenn du aber Almosen gibst, soll deine linke Hand nicht wissen, was deine rechte tut, damit dein Almosen im Verborgenen bleibt\. Und dein Vater, der ins Verborgene sieht, wird es dir selbst öffentlich vergelten\.[^bible-2d1e1fc0-aa96-51dd-b9c8-eee3af488fc3]“ Und über das Gebet ebenso\. Markus: „Johannes aber antwortete ihm und sagte: ‚Lehrer, wir sahen jemanden in deinem Namen Dämonen austreiben, der uns nicht nachfolgt, und wir hinderten ihn, weil er uns nicht nachfolgt\.‘ Jesus aber sagte: ‚Hindert ihn nicht\! Denn es gibt niemanden, der eine Machttat in meinem Namen vollbringt und mich gleich danach schmähen könnte\. Denn wer nicht gegen uns ist, der ist für uns\.‘[^bible-8bb4b5e0-ce31-56ec-95a9-2b23d7a1102d]“ Philipperbrief: „Einige verkünden Christus zwar auch aus Neid und Streit, andere aber aus gutem Willen\. Die einen tun es aus Liebe, weil sie wissen, dass ich zur Verteidigung des Evangeliums bestimmt bin\. Die anderen aber verkünden Christus aus Selbstsucht, nicht lauter, weil sie meinen, meinen Fesseln noch Bedrängnis hinzuzufügen\. Was macht das schon? Jedenfalls wird Christus auf jede Weise verkündet, sei es aus Vorwand oder in Wahrheit, und darüber freue ich mich – ja, ich werde mich auch weiter freuen\.[^bible-9e426b0b-28aa-5c22-ade8-730d28548ec6]“
+
+## Bibelverweise
+
+[^bible-2c03e5c5-4445-5c67-9635-b504ba632b3c]: Apg 21,10–Apg 21,14
+[^bible-2d1e1fc0-aa96-51dd-b9c8-eee3af488fc3]: Mt 6,2–Mt 6,4
+[^bible-7c8b8b97-39e1-5979-9d61-fe65057cdd07]: Mk 10,13–Mk 10,14
+[^bible-8bb4b5e0-ce31-56ec-95a9-2b23d7a1102d]: Mk 9,38–Mk 9,40
+[^bible-9a0f1f53-e485-5b74-a939-5978c3b2847f]: Mt 16,21–Mt 16,23
+[^bible-9a815a90-fb2c-563d-9609-3308e80eb13d]: 1Thess 2,15–1Thess 2,16
+[^bible-9e426b0b-28aa-5c22-ade8-730d28548ec6]: Phil 1,15–Phil 1,18
+[^bible-ece1b56e-a93a-596a-92e6-dd2767ee169d]: Mt 3,13–Mt 3,15
