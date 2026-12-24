@@ -1,0 +1,23 @@
+# Psalm 56 – Kapitel 17: Gottes Wahrheit kommt durch ihre Verkündiger zu uns, sein Erbarmen erhebt uns in der Auferstehung zu den Engeln
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-psalm-56#kapitel-7096913c-4f7c-4029-1338-08df5dbdf417).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Also sind Psalter und Leier bei Tagesanbruch aufgestanden und preisen den Herrn – und was sagen sie? „Ich will dich preisen unter den Völkern, Herr, und dir Psalmen spielen unter den Nationen, denn groß geworden ist bis an die Himmel deine Barmherzigkeit und bis an die Wolken deine Wahrheit\.[^bible-eb82d59f-9185-5bd5-a227-ecc9d1eb1365]“ Die Himmel sind über den Wolken, und die Wolken sind unterhalb der Himmel, und dennoch gehören die Wolken zu diesem nahen Himmel\. Manchmal aber lagern die Wolken auf den Bergen, so tief ballen sie sich in der nahen Luft zusammen\. Der Himmel aber ist droben – die Wohnstätten der Engel, der Throne, Herrschaften, Mächte und Gewalten[^bible-b50ad752-9a3d-5c7e-a16d-16f8a0ccc990]\. Da könnte es wohl scheinen, es hätte heißen müssen: „Groß geworden ist bis an die Himmel deine Wahrheit und bis an die Wolken deine Barmherzigkeit\.“ Denn im Himmel loben die Engel Gott und schauen die Gestalt der Wahrheit selbst ohne jeden Nebel des Sehens, ohne jede Beimischung von Falschheit: Sie sehen, sie lieben, sie loben, sie werden nicht müde\. Dort ist die Wahrheit, hier aber in unserem Elend gewiss die Barmherzigkeit\. Denn dem Elenden muss Barmherzigkeit erwiesen werden\.
+
+Denn droben braucht es keine Barmherzigkeit, wo niemand elend ist\. Das habe ich deshalb gesagt, weil es scheint, dass man passender hätte sagen können: „Groß geworden ist bis an die Himmel deine Wahrheit und bis an die Wolken deine Barmherzigkeit\.“ Unter den Wolken verstehen wir nämlich die Verkündiger der Wahrheit – Menschen, die gewissermaßen dieses dunkle Fleisch tragen, aus dem Gott sowohl mit Wundern aufblitzt als auch mit Geboten donnert\. Und genau sie sind jene Wolken, von denen Jesaja in der Person des Herrn spricht, als er einen schlechten, unfruchtbaren, dornigen Weinberg tadelt: „Ich werde meinen Wolken gebieten, keinen Regen auf ihn fallen zu lassen[^bible-34784220-9a09-5f69-a54a-18f967533196]“ – das heißt: Ich werde meinen Aposteln gebieten, die Judäer zu verlassen und ihnen das Evangelium nicht zu verkünden, sondern es im guten Boden der Völker zu verkünden, aus dem nicht Dornen, sondern Trauben hervorgehen\. Wir wissen also, dass die Wolken Gottes die Verkündiger der Wahrheit sind: Propheten, Apostel, alle, die das Wort der Wahrheit recht verkünden und ein verborgenes Licht in sich tragen, so wie die Wolken das Licht in sich tragen, aus dem sie blitzen – Menschen sind also Wolken\.
+
+Was also bedeutet es, Herr: „Denn groß geworden ist bis an die Himmel deine Barmherzigkeit und bis an die Wolken deine Wahrheit[^bible-c5a0898c-9424-5102-a184-637397ee7bf3]“? Die Wahrheit herrscht in voller Kraft bei den Engeln, aber du hast sie auch den Menschen gegeben und hast sie herabgeführt bis zu den Wolken\. Umgekehrt scheinen die Engel keine Barmherzigkeit zu brauchen\. Doch weil du dich der elenden Menschen erbarmst und sie, indem du ihnen Barmherzigkeit erweist, durch die Gemeinschaft der Auferstehung zu Engeln machst, reicht bis an die Himmel deine Barmherzigkeit\. Ehre sei unserem Herrn, seiner Barmherzigkeit und seiner Wahrheit\! Denn weder hat er es an Barmherzigkeit fehlen lassen, uns durch seine Gnade selig zu machen, noch hat er uns die Wahrheit vorenthalten, da die Wahrheit zuerst, von Fleisch umhüllt, zu uns kam und durch ihr Fleisch das innere Auge unseres Herzens geheilt hat, damit wir sie danach von Angesicht zu Angesicht[^bible-a0c3dd1f-79e0-5e8c-a215-28d855c2b134] sehen können\. Danken wir ihm also und sprechen wir mit dem Psalm selbst die letzten Verse, die er schon zuvor gesagt hat: „Erhebe dich über die Himmel, Gott, und über die ganze Erde deine Herrlichkeit\![^bible-b75c52a1-42bd-59ca-bdf2-f55f37544a9a]“ Denn das hat der Prophet ihm vor so vielen Jahren gesagt, das sehen wir jetzt – das wollen also auch wir sagen\!
+
+## Bibelverweise
+
+[^bible-34784220-9a09-5f69-a54a-18f967533196]: Jes 5,6
+[^bible-a0c3dd1f-79e0-5e8c-a215-28d855c2b134]: 1Kor 13,12
+[^bible-b50ad752-9a3d-5c7e-a16d-16f8a0ccc990]: Kol 1,16
+[^bible-b75c52a1-42bd-59ca-bdf2-f55f37544a9a]: Ps 56,12
+[^bible-c5a0898c-9424-5102-a184-637397ee7bf3]: Ps 56,11
+[^bible-eb82d59f-9185-5bd5-a227-ecc9d1eb1365]: Ps 56,10–Ps 56,11

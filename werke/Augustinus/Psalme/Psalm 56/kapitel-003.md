@@ -1,0 +1,23 @@
+# Psalm 56 – Kapitel 3: Das Psalmwort „Verdirb nicht“ erfüllt sich, als Pilatus an der Kreuzesinschrift „König der Judäer“ festhält
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-psalm-56#kapitel-5c69ff88-b4b8-492b-132a-08df5dbdf417).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Auf das Ende hin\. Verdirb nicht\. Für David selbst, zur Inschrift der Tafel, als er vor Saul in die Höhle floh\.[^bible-f38d7084-5866-567e-9055-79c992736ee3]“ Wenn wir in der Heiligen Schrift nachschlagen, finden wir zwar, dass jener heilige David, der König Israels, nach dem auch der Davidische Psalter benannt ist, von Saul, dem König desselben Volkes, verfolgt wurde – wie viele von euch wissen, die die Schriften gelesen oder gehört haben\. König David hatte also Saul zum Verfolger\. Und während David überaus sanftmütig war, war Saul überaus grausam, jener mild, dieser neidisch, jener geduldig, dieser unbarmherzig, jener wohltätig, dieser undankbar\. Und David ertrug ihn mit solcher Sanftmut, dass er ihn, als er ihn in seine Hände bekam, nicht anrührte und nicht verletzte\. Denn David empfing von Gott dem Herrn die Macht, Saul zu töten, wenn er gewollt hätte, und zog es vor, ihn zu schonen, statt ihn zu töten\. Jener aber ließ sich nicht einmal durch eine solche Wohltat überwinden, sodass er aufgehört hätte, ihn zu verfolgen\.
+
+Wir finden also zu jener Zeit, als Saul David verfolgte – der schon verworfene König den künftigen und vorherbestimmten König –, dass David selbst vor Saul in eine Höhle floh\. Was hat das nun mit Christus zu tun? Wenn alle Dinge, die damals geschahen, Vorausbilder künftiger Dinge waren, dann finden wir darin Christus, und zwar ganz besonders\. Denn bei dem Wort „Verdirb nicht, zur Inschrift der Tafel[^bible-f38d7084-5866-567e-9055-79c992736ee3]“ sehe ich nicht, wie es auf jenen David zutreffen soll\. Für David selbst war nämlich keine Tafel beschrieben worden, die Saul hätte verderben wollen\. Beim Leiden des Herrn hingegen sehen wir, dass eine Tafel beschrieben wurde: „König der Judäer[^bible-7ad1fa19-2fec-5af7-8dec-96606390e1b1]“ – damit diese Aufschrift ihnen ins Gesicht vorhalte, dass sie ihre Hände nicht von ihrem König ferngehalten hatten\. Denn in ihnen war Saul, in Christus war David\. Christus stammt nämlich, wie das apostolische Evangelium sagt, wie wir wissen und bekennen, „aus dem Samen Davids dem Fleisch nach[^bible-8b31fb82-8d56-5214-8fbd-3036bcf968af]“\. Seiner Gottheit nach steht er über David, über allen Menschen, über Himmel und Erde, über den Engeln, über allem Sichtbaren und Unsichtbaren\.
+
+Denn „alles ist durch ihn geworden, und ohne ihn ist nichts geworden\.[^bible-dd5e6b8a-3b31-5add-9c20-96e8c95883c6]“ Dennoch ließ er sich herab, Mensch zu werden, und kam aus dem Samen Davids zu uns, weil er aus dem Stamm Davids geboren ist, aus dem die Jungfrau Maria stammt, die Christus geboren hat\. So wurde also jene Tafel beschrieben: „König der Judäer[^bible-7ad1fa19-2fec-5af7-8dec-96606390e1b1]\.“ Saul, wie wir gesagt haben, war das Volk der Judäer, David war Christus, und die Aufschrift dort lautete: „König der Judäer[^bible-7ad1fa19-2fec-5af7-8dec-96606390e1b1]\.“ Die Judäer empörten sich darüber, dass die Aufschrift „König der Judäer[^bible-7ad1fa19-2fec-5af7-8dec-96606390e1b1]“ lautete\. Sie schämten sich, einen König zu haben, den sie kreuzigen konnten\. Denn sie sahen nicht, dass gerade dieses Kreuz, an das sie ihn schlugen, einmal auf den Stirnen der Könige stehen würde\. Als sie sich also über jene Aufschrift empörten, gingen sie zum Richter Pilatus, dem sie Christus zur Hinrichtung übergeben hatten, und sagten zu ihm: „Schreib nicht so: ‚König der Judäer‘, sondern schreib, dass er selbst gesagt hat, er sei der König der Judäer\.[^bible-adfb7b29-49dd-534d-b6b3-8d2a71bda1da]“ Und weil schon durch den Heiligen Geist gesungen worden war: „Auf das Ende hin\. Verdirb nicht, zur Inschrift der Tafel[^bible-f38d7084-5866-567e-9055-79c992736ee3]“, antwortete ihnen Pilatus: „Was ich geschrieben habe, das habe ich geschrieben\.[^bible-85ad9c61-aebb-513e-bbf5-0d4683b50adf]“ – „Was redet ihr mir eine Fälschung ein? Ich verderbe die Wahrheit nicht\!“
+
+## Bibelverweise
+
+[^bible-7ad1fa19-2fec-5af7-8dec-96606390e1b1]: Joh 19,19
+[^bible-85ad9c61-aebb-513e-bbf5-0d4683b50adf]: Joh 19,22
+[^bible-8b31fb82-8d56-5214-8fbd-3036bcf968af]: Röm 1,3
+[^bible-adfb7b29-49dd-534d-b6b3-8d2a71bda1da]: Joh 19,21
+[^bible-dd5e6b8a-3b31-5add-9c20-96e8c95883c6]: Joh 1,3
+[^bible-f38d7084-5866-567e-9055-79c992736ee3]: Ps 56,1
