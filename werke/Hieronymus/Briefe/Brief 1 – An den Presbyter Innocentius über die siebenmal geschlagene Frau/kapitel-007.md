@@ -1,0 +1,10 @@
+# Brief 1 – An den Presbyter Innocentius über die siebenmal geschlagene Frau – Kapitel 7: Das Schwert des Henkers versagt zweimal, und die Frau warnt ihn vor dem Verlust seiner goldenen Spange
+
+Autor: Hieronymus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hieronymus/brief-1-an-den-presbyter-innocentius-ueber-die-siebenmal-geschlagene-frau#kapitel-0d418c30-7c94-40a9-9d6f-08df5d005e15).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Gegen beide wird also das gleiche Urteil gesprochen, und der Henker schleppt die Verurteilten fort\. Das ganze Volk strömt zu dem Schauspiel hinaus, und ganz so, als könnte man meinen, die Stadt wandere aus, drängt sich die Menge dicht durch die überfüllten Tore\. Dem zutiefst unglücklichen jungen Mann wird zwar gleich beim ersten Hieb der Kopf mit dem Schwert abgeschlagen, und der kopflose Leichnam wälzt sich in seinem Blut\. Dann aber ist die Frau an der Reihe\. Sie kniet auf dem Boden, über ihrem zitternden Nacken hebt sich das blitzende Schwert, und der Henker lässt seine geübte Rechte mit aller Kraft niedersausen\. Doch bei der ersten Berührung mit dem Körper bleibt die tödliche Klinge stehen\. Sie streift nur leicht die Haut und lässt aus einer kleinen Schramme etwas Blut spritzen\. Der Scharfrichter erschrickt über seine machtlose Hand\. Staunend über seine besiegte Rechte, in der das Schwert kraftlos wird, holt er zu einem zweiten Schlag aus\. Wieder gleitet die Klinge matt auf die Frau herab, und als scheue das Eisen davor zurück, die Angeklagte zu berühren, erstarrt es harmlos an ihrem Nacken\. Wütend und keuchend wirft der Liktor seinen Mantel in den Nacken zurück\. Während er alle Kräfte zusammennimmt, schleudert er die Spange, die die Säume des Mantels zusammenhielt, zu Boden\. Ohne es zu merken, schwingt er das Schwert zum Schlag\. Da sagt die Frau: „Schau, das Gold fällt dir von der Schulter\! Heb auf, was du mit viel Mühe erworben hast, damit es nicht verloren geht\.“
