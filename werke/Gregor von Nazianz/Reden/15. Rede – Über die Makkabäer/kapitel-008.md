@@ -1,0 +1,12 @@
+# 15\. Rede – Über die Makkabäer – Kapitel 8: Die Mutter bangt um ihre Söhne, bestärkt sie aber unter der Folter und verspricht, ihnen ins Martyrium zu folgen
+
+Autor: Gregor von Nazianz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/gregor-von-nazianz-15-rede-ueber-die-makkabaeer#kapitel-484d91ae-8e80-4ad0-5a64-08df5c8a1f59).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Nachdem sie das gesagt und getan hatten und sich wie Eberzähne aneinander gewetzt hatten, hielten sie der Reihe nach ihrem Alter gemäß und mit gleicher Entschlossenheit stand\. Sie waren eine Freude und ein Wunder für ihre Landsleute, Schrecken und Bestürzung aber für die Verfolger\. Diese waren gegen das ganze Volk zu Felde gezogen und erlitten durch die Einmütigkeit von sieben Brüdern, die für die Frömmigkeit kämpften, eine solche Niederlage, dass sie auch gegenüber den übrigen keine gute Hoffnung mehr hatten\. Die edle Mutter aber, die wahrhaftig die Mutter solcher Söhne von dieser Größe und Tugend war, das große und hochherzige Ziehkind des Gesetzes, war zunächst zwischen Freude und Furcht hin\- und hergerissen, im Spannungsfeld zweier Empfindungen: Freude über die Tapferkeit und das, was sie sah, Furcht vor dem Kommenden und dem Übermaß der Qualen\. Wie eine Vogelmutter ihre Jungen umkreist, wenn eine Schlange oder ein anderes lauerndes Tier heranschleicht, so flatterte sie um sie herum, zwitscherte besorgt, flehte und kämpfte mit ihnen\. Was sagte sie nicht alles,
+
+und was tat sie nicht alles, um sie für den Sieg zu salben? Sie fing die Tropfen ihres Blutes auf, nahm die abgerissenen Stücke ihrer Glieder in Empfang und verehrte ihre Überreste\. Den einen sammelte sie ein, den anderen übergab sie, den nächsten machte sie bereit\. Allen rief sie zu: „Gut so, meine Kinder\! Gut so, meine Helden\! Gut so, ihr fast schon Körperlosen in Körpern\! Gut so, ihr Beschützer des Gesetzes, meines grauen Haares und der Stadt, die euch aufgezogen und zu solcher Tugend herangebildet hat\! Noch eine kleine Weile, und wir haben gesiegt\! Die Folterknechte sind schon müde – nur das fürchte ich noch\! Noch eine kleine Weile, dann bin ich selig unter den Müttern und ihr seid selig unter den jungen Männern\. Aber ihr sehnt euch nach eurer Mutter? Ich werde nicht hinter euch zurückbleiben, das verspreche ich euch – so sehr hasse ich meine Kinder nicht\.“
