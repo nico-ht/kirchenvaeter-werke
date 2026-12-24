@@ -1,0 +1,18 @@
+# Über die Freiheit des Verstandes – Kapitel 18: Wer sich gegen das Widerstreben des Herzens zu allen Tugenden zwingt, dem macht der Herr die Gebote leicht
+
+Autor: Makarius der Ägypter
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/makarius-der-aegypter/makarius-ueber-die-freiheit-des-verstandes#kapitel-997c205d-19b5-45af-a779-08dd76c0d655).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wer zu Christus gekommen ist, muss sich zunächst sogar mit Gewalt zum Guten ziehen, auch wenn unser Herz nicht will\. „Das Reich der Himmel[^bible-398db6fa-9e1c-55e6-865e-ba35e5fbf41d]“, sagt der wahrhaftige Herr, „leidet Gewalt, und die Gewalt anwenden, reißen es an sich\.[^bible-398db6fa-9e1c-55e6-865e-ba35e5fbf41d]“ Und wiederum muss er ringen, durch die enge Tür einzutreten[^bible-b35be88c-0f1e-5dd3-bf0e-c166072495c1]\. Wir müssen uns also, wie gesagt, auch gegen unseren Willen zur Tugend antreiben: zur Liebe, obwohl wir keine Liebe haben, zur Sanftmut, obwohl sie uns fehlt, zu einem mitfühlenden und menschenfreundlichen Herzen, dazu, Schmach und Missachtung zu ertragen und in Demütigungen standzuhalten, obwohl wir diese Haltung noch nicht besitzen, und zum Gebet, obwohl wir das Gebet im Geist noch nicht erlangt haben\. Sieht Gott, dass wir so kämpfen und uns trotz des Widerstrebens unseres Herzens entschlossen zum Guten zwingen, dann schenkt er echtes Gebet, schenkt herzliches Erbarmen[^bible-8642547e-9517-5b8b-9eff-20327841a792], Geduld, Langmut und erfüllt uns schlechthin mit allen Früchten des Geistes[^bible-8ae63a1d-2d14-5c52-8793-d66d5eb9a37a]\. Wenn aber jemand, dem auch die übrigen Tugenden fehlen, sich etwa allein zum Gebet zwingt, um die Gnadengabe des Gebets zu erlangen, sich hingegen um Sanftmut, Demut, Liebe und die ganze edle Schar der Tugenden sowie um festen Glauben und Zuversicht auf Christus nicht kümmert und gleichgültig bleibt: Einem solchen wird zwar manchmal auf seine Bitte hin vom guten Geist teilweise ein Gebet der Gnade in Freude und Ruhe gegeben, doch bleibt er leer an allen anderen Gütern, weil er sich, wie gesagt, nicht zu deren Erwerb gezwungen und Christus nicht darum gebeten hat\. Denn man muss sich nicht nur zu dem Genannten auch gegen den eigenen Willen antreiben und Gott bitten, es zu empfangen, sondern auch dazu, unnütze und völlig leere Worte nicht einmal der Zunge wert zu achten, stattdessen mit Mund und Herz beständig über die Worte Gottes nachzusinnen, ferner dazu, nicht in Zorn zu geraten und nicht zu schreien\. Denn es heißt: „Alle Bitterkeit, aller Zorn und alles Geschrei werde von euch weggenommen\.[^bible-5bcaeb78-8e92-5c6d-9077-2a1820369975]“ Auch dazu, über niemanden schlecht zu reden, nicht zu richten und sich nicht aufzublasen, damit der Herr, wenn er sieht, dass einer sich so, wie gesagt, selbst bezwingt und mit Gewalt antreibt, ihm gewiss gewährt, mühelos und leicht zu tun, was er früher wegen der in ihm wohnenden Bosheit nicht einmal mit Gewalt vermochte\. Dann werden ihm all diese Übungen der Tugend gleichsam zur Natur, weil nun der Herr gemäß der Verheißung kommt und in ihm ist, und er ebenso im Herrn, sodass der Herr in ihm mit großer Leichtigkeit die Gebote erfüllt\.
+
+## Bibelverweise
+
+[^bible-398db6fa-9e1c-55e6-865e-ba35e5fbf41d]: Mt 11,12
+[^bible-5bcaeb78-8e92-5c6d-9077-2a1820369975]: Eph 4,31
+[^bible-8642547e-9517-5b8b-9eff-20327841a792]: Kol 3,12
+[^bible-8ae63a1d-2d14-5c52-8793-d66d5eb9a37a]: Gal 5,22
+[^bible-b35be88c-0f1e-5dd3-bf0e-c166072495c1]: Lk 13,24

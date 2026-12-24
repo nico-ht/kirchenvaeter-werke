@@ -1,0 +1,10 @@
+# Über die Freiheit des Verstandes – Kapitel 9: Wie Israel bei Untreue den Feinden verfiel, verliert auch der Begnadete das Leben ohne Treue bis zum Ende
+
+Autor: Makarius der Ägypter
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/makarius-der-aegypter/makarius-ueber-die-freiheit-des-verstandes#kapitel-0707946b-5e6a-4351-a770-08dd76c0d655).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So wie die Israeliten, insofern sie sich dem Segen des Herrn anpassten \(obwohl sie dies nie mit der nötigen Eifrigkeit taten\), während sie durch ihre Werke Glauben an Ihn zeigten, von der Feuersäule und der Wolke geleitet wurden und das Meer den Weg für die Überquerenden öffnete, und sie durch unzählige andere wunderbare Werke unterstützt wurden; wenn sie jedoch in der Treue, die Gott geschuldet war, versagten, wurden sie ihren Feinden übergeben und durch verschiedene Formen der Knechtschaft niedergedrückt\. So auch du, nachdem du Gott durch Gnade erkannt hast und von vielen Unreinheiten durch Ihn gereinigt wurdest und mit Dank geschmückt bist, wenn du den Glauben und die Liebe bis zum Ende gegenüber deinem himmlischen Bräutigam nicht aufrechterhältst, wird das Leben, an dem du Anteil hattest, versagen\. Denn die zerstörerische Kraft Satans kann selbst diejenigen erreichen, die zu solch einer erhabenen Würde aufgestiegen sind\. Daher musst du mit aller Kraft bestreben, dein geistliches Leben mit Furcht und Zittern zu bewahren, besonders wenn du Teil des Geistes Christi geworden bist\. In dieser Angelegenheit muss sorgfältig vermieden werden, dass irgendetwas, sei es klein oder groß, nachlässig getan wird, damit der Geist des Herrn nicht betrübt wird\. So wie im Himmel Freude herrscht und die Wahrheit bezeugt über einen Sünder, der umkehrt, so gibt es auch den Tod über eine Seele, die von dem ewigen Leben abfällt\.
