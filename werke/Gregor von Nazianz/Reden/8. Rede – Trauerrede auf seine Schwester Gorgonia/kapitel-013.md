@@ -1,0 +1,14 @@
+# 8\. Rede – Trauerrede auf seine Schwester Gorgonia – Kapitel 13: Gorgonia übertrifft alle, weil sie sämtliche Tugendübungen in sich vereint und jede zur Vollendung bringt
+
+Autor: Gregor von Nazianz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/gregor-von-nazianz-8-rede-trauerrede-auf-seine-schwester-gorgonia#kapitel-c2926f9c-d958-4b0f-1345-08df5dbdf417).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und es war keineswegs so, dass ihre Großzügigkeit so groß und so unglaublich war, sie aber zugleich ihren Leib der Schwelgerei und den unbändigen Lüsten des Bauches überließ – diesem tollwütigen, reißenden Hund –, als hätte sie sich auf ihre Wohltaten verlassen, wie es die vielen tun, die sich durch Erbarmen mit den Armen das Recht zum Schwelgen erkaufen und das Schlechte nicht durch Gutes heilen, sondern für Gutes das Schlechte eintauschen\. Oder dass sie zwar durch Fasten den Staub ihres Leibes niederrang, einem anderen aber das Heilmittel überließ, auf dem bloßen Boden zu schlafen\. Oder dass sie zwar diese Hilfe für die Seele fand, dem Schlaf aber weniger Maß auferlegte als ein anderer\. Oder dass sie zwar dies wie ein körperloses Wesen für sich zum Gesetz machte, sich aber zu Boden legte, während andere die ganze Nacht stehend durchwachten, was doch vor allem die Kampfübung philosophischer Männer ist\. Oder dass sie sich zwar darin nicht nur männlicher als Frauen, sondern selbst als die tapfersten Männer erwies, aber in verständiger Ausdauer beim Psalmengesang, im Lesen oder Erschließen der göttlichen Aussprüche, im rechten Erinnern daran, im Beugen von Knien, die verhärtet oder wie mit dem Boden verwachsen waren, in Tränen, die jeden Schmutz abwaschen in zerknirschtem Herzen und demütigem Geist[^bible-1924c668-9c44-5388-98fa-72dd6ad7515f], im Gebet, das nach oben führt, und in einem unbeirrbaren, emporgerichteten Sinn – wer unter Männern oder Frauen könnte sich rühmen, sie in all dem oder auch nur in einem davon übertroffen zu haben? Vielmehr gilt ein großes, aber wahres Wort: Einiges Gute strebte sie eifrig an, in anderem war sie selbst das Vorbild des Eifers\. Das eine fand sie selbst, im anderen siegte sie\. Und selbst wenn sie in einem einzelnen Punkt jemanden fand, der mit ihr wetteiferte, so übertraf sie doch alle darin, dass sie allein alles in sich vereinte\. Sie vollbrachte das Ganze so vollkommen wie kein anderer auch nur einen einzigen Teil mittelmäßig, und jedes Einzelne bis zum höchsten Grad, sodass schon eines allein statt allem anderen genügt hätte\.
+
+## Bibelverweise
+
+[^bible-1924c668-9c44-5388-98fa-72dd6ad7515f]: Dan 3,39
