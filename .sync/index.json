@@ -840,6 +840,13 @@
     "contentRevision": "sha256:9ba976dc2a87e05b8b6bf3fdb02b69e068660c98497bd28236f776fe8117e62c"
   },
   {
+    "workId": "54ae121e-fac0-40da-c660-08df5f63432a",
+    "authorName": "Asterius von Amaseia",
+    "title": "3. Homilie – Gegen die Habsucht",
+    "directory": "werke/Asterius von Amaseia/Homilien/3. Homilie – Gegen die Habsucht",
+    "contentRevision": "sha256:f9dabaa181872a4147728bcfa8350d030bd10f8b26691e99880c5973e537c854"
+  },
+  {
     "workId": "19462cb5-30f6-4c19-326d-08dee5b603e4",
     "authorName": "Asterius von Amaseia",
     "title": "6. Homilie",
@@ -1526,6 +1533,27 @@
     "contentRevision": "sha256:b19da0dd32294aacb01e730519edd4bb5872058695e9f976ef9f68a6b4c797ba"
   },
   {
+    "workId": "d2d1a1b8-7e45-47aa-603c-08df5ed800f0",
+    "authorName": "Augustinus",
+    "title": "Psalm 13",
+    "directory": "werke/Augustinus/Psalme/Psalm 13",
+    "contentRevision": "sha256:fb25c04b1c9eedd849510bd93f7c9f6112d18c527cf95f45384051dccb15d5af"
+  },
+  {
+    "workId": "ab1ed167-93f1-4115-5a9d-08df5d4a3211",
+    "authorName": "Augustinus",
+    "title": "Psalm 14",
+    "directory": "werke/Augustinus/Psalme/Psalm 14",
+    "contentRevision": "sha256:98ca0dc81334110f3f452fb224b348e7c5c0befa055e28463df4528be97c2629"
+  },
+  {
+    "workId": "81c14319-1b0e-4d44-59b5-08df5dbddcd4",
+    "authorName": "Augustinus",
+    "title": "Psalm 56",
+    "directory": "werke/Augustinus/Psalme/Psalm 56",
+    "contentRevision": "sha256:0435eb0d3571e5bc03531b7890e4bccdce17b5483d6689c002b0aeb2dc0507fd"
+  },
+  {
     "workId": "cf0601f9-767b-4018-ee52-08df5aae6213",
     "authorName": "Augustinus",
     "title": "Redewendungen im Heptateuch, Buch 1: Redewendungen in Genesis",
@@ -1736,6 +1764,13 @@
     "contentRevision": "sha256:3d7ff0810b09c852127274e28c729a7d857ccf962392adb198dbe72206f998ca"
   },
   {
+    "workId": "40e42a0d-f867-456f-603e-08df5ed800f0",
+    "authorName": "Basilius der Große",
+    "title": "16. Homilie – Im Anfang war das Wort",
+    "directory": "werke/Basilius der Große/Homilien/16. Homilie – Im Anfang war das Wort",
+    "contentRevision": "sha256:10cc19c11de037e3fe460dc2b45f53060bedefa1b5eee2d31f349d9fb59815ec"
+  },
+  {
     "workId": "f6e52b68-ea38-4ee6-3e69-08df5a88e06d",
     "authorName": "Basilius der Große",
     "title": "18. Predigt – Über den Märtyrer Gordius",
@@ -1813,6 +1848,13 @@
     "contentRevision": "sha256:aa77d6edc4709187e27ea6fc9a3e4ad2d528b3d7c18b493b7b1a3ce640f25efc"
   },
   {
+    "workId": "952ddfe1-0c19-480d-fffe-08df5c2ef1b1",
+    "authorName": "Basilius der Große",
+    "title": "6. Homilie – Ich werde meine Scheunen abreißen",
+    "directory": "werke/Basilius der Große/Homilien/6. Homilie – Ich werde meine Scheunen abreißen",
+    "contentRevision": "sha256:fc682ba517d28ffb3792aca93f504fe124f72541020c5216ea1da45bc6648912"
+  },
+  {
     "workId": "be5c0b0f-b81f-4c87-885c-08df34555aa5",
     "authorName": "Basilius der Große",
     "title": "7. Homilie über das Hexaemeron",
@@ -1834,6 +1876,13 @@
     "contentRevision": "sha256:f082521a74079128365fe19a84ba98bc4c5c3c91edd1bf0de4b45831060b9685"
   },
   {
+    "workId": "a08ad3ec-df08-433b-6637-08dea9eff3bb",
+    "authorName": "Basilius der Große",
+    "title": "Aufforderung zur Taufe",
+    "directory": "werke/Basilius der Große/Homilien/Aufforderung zur Taufe",
+    "contentRevision": "sha256:c11c904d1b6d868fa002cd0082648da31049e47b754415f89c12b0b50d4d6896"
+  },
+  {
     "workId": "d9aee309-df13-49c4-6e0b-08de7d5c481a",
     "authorName": "Basilius der Große",
     "title": "Brief 22 - Wie ein Christ leben muss",
@@ -1846,6 +1895,13 @@
     "title": "Brief 93 - über die Kommunion",
     "directory": "werke/Basilius der Große/Briefe/Brief 93 - über die Kommunion",
     "contentRevision": "sha256:1c7b51cbe084f0953ecd5433bb08308615cce42997225ec55337eec71cbda1f7"
+  },
+  {
+    "workId": "3a6a6a2c-c13a-42d8-ac03-08de4e09b8b8",
+    "authorName": "Basilius der Große",
+    "title": "Die Moral",
+    "directory": "werke/Basilius der Große/Die Moral",
+    "contentRevision": "sha256:cffe57fffcf25bc98c3f52174293a3ff24714d89b5a42f90cdef19b83e3999d2"
   },
   {
     "workId": "453f4d21-9033-4faf-7379-08df59085f94",
@@ -1939,6 +1995,13 @@
     "contentRevision": "sha256:e7cf10a549cc76f3a9faf83e8e8bbef86a33fb5475c6387d6b8a258f0a2a963e"
   },
   {
+    "workId": "79c0f497-0118-419e-3b10-08df5c89e4e3",
+    "authorName": "Basilius der Große",
+    "title": "Über die Entsagung und die geistliche Vollkommenheit",
+    "directory": "werke/Basilius der Große/Über die Entsagung und die geistliche Vollkommenheit",
+    "contentRevision": "sha256:c2d639c7ad8baaab5a2c2265c43b9e283f3405c67f23455a8e821cfdc651ff8f"
+  },
+  {
     "workId": "55552f09-05f5-4adf-6a3d-08df595a1194",
     "authorName": "Basilius der Große",
     "title": "Über die Märtyrerin Julitta und die Dankbarkeit (Homilie 5)",
@@ -1951,6 +2014,13 @@
     "title": "Über die Taufe, Buch 1",
     "directory": "werke/Basilius der Große/Über die Taufe/Über die Taufe, Buch 1",
     "contentRevision": "sha256:b51ec697f525140c1b1b7b9a61838787c59aaa0ebdc0fdeb529f66d8c76e88b1"
+  },
+  {
+    "workId": "64fa9342-e000-437a-c480-08df3528e8c5",
+    "authorName": "Basilius der Große",
+    "title": "Über die Taufe, Buch 2",
+    "directory": "werke/Basilius der Große/Über die Taufe/Über die Taufe, Buch 2",
+    "contentRevision": "sha256:1401696cafbff4bba2a43afd0f4969d99c6f72cb350a502216481311c92a3247"
   },
   {
     "workId": "894a5bcf-2a50-4977-90c8-08de390c5250",
@@ -2441,6 +2511,13 @@
     "title": "Wie die Dinge durch ihr Sein gut sind",
     "directory": "werke/Boethius/Wie die Dinge durch ihr Sein gut sind",
     "contentRevision": "sha256:f4e55c5b8e1f5068ef552ba2e76fc1806d566a87aaec9c619a7169c425c4ee9f"
+  },
+  {
+    "workId": "0b863461-c689-47d8-05d3-08df5d001f3d",
+    "authorName": "Boethius",
+    "title": "Wie die Dreieinigkeit ein Gott ist und nicht drei Götter",
+    "directory": "werke/Boethius/Wie die Dreieinigkeit ein Gott ist und nicht drei Götter",
+    "contentRevision": "sha256:2f459f9334454b30582241706939fca6a7a895b5d51d04f1b27ec62daafde4a2"
   },
   {
     "workId": "63437add-3fe1-4844-62e0-08df58618a09",
@@ -3766,6 +3843,13 @@
     "contentRevision": "sha256:eced0784ff71c2c17880a97464271ac18826d16d762c77f1e4bc3c8908b38c48"
   },
   {
+    "workId": "efd4c0b3-5e9a-48a4-c65a-08df5f63432a",
+    "authorName": "Euagrios Ponticos",
+    "title": "Praktikos – Über das tätige Leben",
+    "directory": "werke/Euagrios Ponticos/Praktikos – Über das tätige Leben",
+    "contentRevision": "sha256:9be873eb6c69b19366e307b9686b06a7977992ca4bafa3d23185c7453f422615"
+  },
+  {
     "workId": "a30ba580-9c8c-42ca-30d6-08df44243c92",
     "authorName": "Euagrios Ponticos",
     "title": "Über das Gebet",
@@ -5026,6 +5110,34 @@
     "contentRevision": "sha256:bcdd5ab088deda7cecd83a2b303ce7be7123783877f2dec0ed503627aab61f84"
   },
   {
+    "workId": "742fcf39-2572-4a2c-3b0f-08df5c89e4e3",
+    "authorName": "Gregor von Nazianz",
+    "title": "15. Rede – Über die Makkabäer",
+    "directory": "werke/Gregor von Nazianz/Reden/15. Rede – Über die Makkabäer",
+    "contentRevision": "sha256:be9f6129d1393f47bc292cb048bac0504848a7cbaf88eb17f726206a9faec082"
+  },
+  {
+    "workId": "5b2cccde-8d46-423b-fffc-08df5c2ef1b1",
+    "authorName": "Gregor von Nazianz",
+    "title": "16. Rede – Als sein Vater nach dem Hagelschlag schwieg",
+    "directory": "werke/Gregor von Nazianz/Reden/16. Rede – Als sein Vater nach dem Hagelschlag schwieg",
+    "contentRevision": "sha256:6aa40cee38a63a64e70792c792f0458cfb45d8f5ac995036f3d7c1fefbfdf25e"
+  },
+  {
+    "workId": "2bb43485-101c-49f5-3b0e-08df5c89e4e3",
+    "authorName": "Gregor von Nazianz",
+    "title": "17. Rede – An die Ratsherren von Nazianz und den erzürnten Statthalter",
+    "directory": "werke/Gregor von Nazianz/Reden/17. Rede – An die Ratsherren von Nazianz und den erzürnten Statthalter",
+    "contentRevision": "sha256:19dccae4060e9db3e61f9048372d8489572cece64a7d5939b01a5da4b938c401"
+  },
+  {
+    "workId": "0afe8018-9d88-4129-fffd-08df5c2ef1b1",
+    "authorName": "Gregor von Nazianz",
+    "title": "20. Rede – Über die Lehre und die Einsetzung von Bischöfen",
+    "directory": "werke/Gregor von Nazianz/Reden/20. Rede – Über die Lehre und die Einsetzung von Bischöfen",
+    "contentRevision": "sha256:6b9c697cfd4926b9e5b33b566471e40172c3f8b35a10cbf0121151c42fd59b7d"
+  },
+  {
     "workId": "cdfa6f69-c030-481c-615c-08df5b539839",
     "authorName": "Gregor von Nazianz",
     "title": "31. Rede über den Heiligen Geist",
@@ -5038,6 +5150,13 @@
     "title": "32. Rede",
     "directory": "werke/Gregor von Nazianz/Reden/32. Rede",
     "contentRevision": "sha256:dad732651419071fcc6b3cb10dcb7aa35c12e7fda8e0f0334d84e5a4883b0316"
+  },
+  {
+    "workId": "9ce423e4-994b-4b31-c484-08df3528e8c5",
+    "authorName": "Gregor von Nazianz",
+    "title": "33. Rede",
+    "directory": "werke/Gregor von Nazianz/Reden/33. Rede",
+    "contentRevision": "sha256:32b2c6446e5bcafe8a47b99289145bacc7c3bd40ea0914763c233d1e122d0994"
   },
   {
     "workId": "efca5b41-ddd0-471d-c614-08df5aff01d3",
@@ -5087,6 +5206,13 @@
     "title": "7. Rede – Zum Tod seines Bruders Kaisarios",
     "directory": "werke/Gregor von Nazianz/Reden/7. Rede – Zum Tod seines Bruders Kaisarios",
     "contentRevision": "sha256:113d3f62344778584818407c8874399e291549bdd217de59b2333e581073fc04"
+  },
+  {
+    "workId": "eba84a49-9f25-4a74-59b6-08df5dbddcd4",
+    "authorName": "Gregor von Nazianz",
+    "title": "8. Rede – Trauerrede auf seine Schwester Gorgonia",
+    "directory": "werke/Gregor von Nazianz/Reden/8. Rede – Trauerrede auf seine Schwester Gorgonia",
+    "contentRevision": "sha256:d03b88c63d1c0770d254a58aaef685dd04555f84f50486c7dc17d8c2d26fab8c"
   },
   {
     "workId": "834c85f9-3876-4433-b0da-08defd4c3bc2",
@@ -5317,14 +5443,14 @@
     "authorName": "Hermas",
     "title": "Der Hirte des Hermas, Buch 2",
     "directory": "werke/Hermas/Der Hirte des Hermas, Buch 2",
-    "contentRevision": "sha256:322bd2fe0d93ba21514eea7d5efa11f538c8359d39e84375287efa65fe3033a9"
+    "contentRevision": "sha256:d3aa1a3479609ebd845d6cb45dfe731eafb1b9b8a7cb338db88b7e48345c1a59"
   },
   {
     "workId": "b2cd7efe-72c8-4db5-e4ca-08dd0635942f",
     "authorName": "Hermas",
     "title": "Der Hirte des Hermas, Buch 3",
     "directory": "werke/Hermas/Der Hirte des Hermas, Buch 3",
-    "contentRevision": "sha256:23abcac828f6117b93a1b4ffd018826f1987eb7358e983226474e31a6407a8b8"
+    "contentRevision": "sha256:e50f54185085587ee79fa3c0976767a369c06bd5169199040a5fdf56a0f7e35a"
   },
   {
     "workId": "31ddbc25-9dd5-40fd-dd5e-08df2b9ee8d8",
@@ -5339,6 +5465,13 @@
     "title": "Brief an Meletius über eigenmächtige Ordinationen",
     "directory": "werke/Hesychius, Pachomius, Theodor und Phileas/Brief an Meletius über eigenmächtige Ordinationen",
     "contentRevision": "sha256:948594aeb22f5241345e13f448998ed5c9b0c466b30faf529e6df0589cf6385d"
+  },
+  {
+    "workId": "6b9939d4-a824-4047-05d6-08df5d001f3d",
+    "authorName": "Hieronymus",
+    "title": "Brief 1 – An den Presbyter Innocentius über die siebenmal geschlagene Frau",
+    "directory": "werke/Hieronymus/Briefe/Brief 1 – An den Presbyter Innocentius über die siebenmal geschlagene Frau",
+    "contentRevision": "sha256:69c7670a0cdd2c009273373c2c8bda7a8b981ee2932c47390b345154c4586ffc"
   },
   {
     "workId": "29a4690e-168b-4b17-dece-08deb44c216c",
@@ -9030,6 +9163,13 @@
     "contentRevision": "sha256:3d8715a27a92f154a1d9d339bd9cb27ea3ba35cec6496a1d379cfd1deee6ef44"
   },
   {
+    "workId": "19224395-1fa3-429c-92f8-08dd77272a53",
+    "authorName": "Makarius der Ägypter",
+    "title": "Über die Freiheit des Verstandes",
+    "directory": "werke/Makarius der Ägypter/Über die Freiheit des Verstandes",
+    "contentRevision": "sha256:064989dd1d6f54801b28c4013ab49f9f1491530ab032d601713b3c74ade4697a"
+  },
+  {
     "workId": "13dd15cd-2e22-48c0-3e68-08df5a88e06d",
     "authorName": "Makarius der Ägypter",
     "title": "Über die Vollkommenheit im Geist",
@@ -9133,6 +9273,13 @@
     "title": "Der Brief des Mathetes an Diognet",
     "directory": "werke/Mathetes/Der Brief des Mathetes an Diognet",
     "contentRevision": "sha256:a9ec7ec99421c54aeb06de41deb3e3f4b411a14dd340aeb12e2b155144d33029"
+  },
+  {
+    "workId": "7cf6851f-9f56-49be-603d-08df5ed800f0",
+    "authorName": "Maximus der Bekenner",
+    "title": "Asketisches Gespräch",
+    "directory": "werke/Maximus der Bekenner/Asketisches Gespräch",
+    "contentRevision": "sha256:c1a1a59b4a04e30ac637fc20eaef32764063c13702a3d6f92ceaac563858fce5"
   },
   {
     "workId": "c44e8d53-5ac8-4ff7-5f7d-08dd666d69ba",
@@ -10833,7 +10980,7 @@
     "authorName": "Origenes",
     "title": "Gegen Celsus, Buch 8",
     "directory": "werke/Origenes/Gegen Celsus/Gegen Celsus, Buch 8",
-    "contentRevision": "sha256:9e4735ea7657d701cb3851195ea9ba55efb775812efbbbb39c43b3f348761689"
+    "contentRevision": "sha256:6b76c57bec1efd820e0db5a8202509981e3d9349f96ae99c8a0dbb7bd2aec402"
   },
   {
     "workId": "afc0309b-8c65-4623-a682-08df44cc0105",
@@ -11317,6 +11464,13 @@
     "title": "Gedicht 31 – Trost zum Tod des Celsus",
     "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 31 – Trost zum Tod des Celsus",
     "contentRevision": "sha256:c05eaf36d3c89d2ecb30b01af5973881158d021c7fbf3489eb859eb5947aeae4"
+  },
+  {
+    "workId": "0519c807-6a77-4a2b-05d4-08df5d001f3d",
+    "authorName": "Paulinus von Nola",
+    "title": "Gedicht 6 – Johannes der Täufer, der Vorläufer Christi",
+    "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 6 – Johannes der Täufer, der Vorläufer Christi",
+    "contentRevision": "sha256:a1551415e1c596f7afe09e925f00b5275dd9cb05edf21d663ce9c17b8d6a3195"
   },
   {
     "workId": "49aa58ee-ab42-4e41-02ce-08df3837a918",
@@ -12758,7 +12912,7 @@
     "authorName": "Tertullian",
     "title": "Über die Auferstehung des Fleisches",
     "directory": "werke/Tertullian/Über die Auferstehung des Fleisches",
-    "contentRevision": "sha256:aa9d5bc4bfd8287147cbadf930747a11d228b03caeb57c052b388dc669e31051"
+    "contentRevision": "sha256:a82b623962939e48e1b237e2773c0a997a99531694a52993a5231de298f9decb"
   },
   {
     "workId": "9d88f5a2-b305-4a91-1751-08ddab223eaf",
@@ -13048,6 +13202,13 @@
     "contentRevision": "sha256:b38e03f5e0190d142ab7afc00ddea3eb0f3fbb08cab671d406f8797be95d560f"
   },
   {
+    "workId": "2003d492-5d87-4bbe-5a9e-08df5d4a3211",
+    "authorName": "Unbekannt",
+    "title": "An einen abgefallenen Senator",
+    "directory": "werke/Unbekannt/An einen abgefallenen Senator",
+    "contentRevision": "sha256:1f3418d2e6afaf87fe8115d15b3af793d86d00be884f7f53af724f1cd050aedc"
+  },
+  {
     "workId": "a53c45bf-ff4e-477b-eb7c-08df52bb1a7c",
     "authorName": "Unbekannt",
     "title": "Ausgewählte Religionsdekrete aus dem Codex Theodosianus",
@@ -13074,6 +13235,13 @@
     "title": "Buch der Stufen (Liber Graduum)",
     "directory": "werke/Unbekannt/Buch der Stufen (Liber Graduum)",
     "contentRevision": "sha256:a577f548333adaf6f1f97a92bd084c4f79cfd0d9234bf3d1d45e27f9862cdb9d"
+  },
+  {
+    "workId": "f0fbdf8b-f3e5-40ea-05d5-08df5d001f3d",
+    "authorName": "Unbekannt",
+    "title": "Das Martyrium der Makkabäer",
+    "directory": "werke/Unbekannt/Das Martyrium der Makkabäer",
+    "contentRevision": "sha256:cde4ef1d3a0bdb1abc5f94d8e447b033965f1134e2634a8669bcf571d78015a0"
   },
   {
     "workId": "fce31669-a8ce-4b9c-f445-08ded5a6f59d",
@@ -13109,6 +13277,13 @@
     "title": "De spectaculis – Über die Schauspiele",
     "directory": "werke/Unbekannt/De spectaculis – Über die Schauspiele",
     "contentRevision": "sha256:bdefe65c87fd5089fa4cc7a1a9bbb9ede7d15bbd6fd5054e4ddb698d629e90a0"
+  },
+  {
+    "workId": "c6aeab39-0be4-40c6-59b7-08df5dbddcd4",
+    "authorName": "Unbekannt",
+    "title": "Die vierzig Hauptstücke der Apostelgeschichte",
+    "directory": "werke/Unbekannt/Die vierzig Hauptstücke der Apostelgeschichte",
+    "contentRevision": "sha256:4c50f852f75b08e350955ab4906fdd30a60486bdb23cdbb9497b219c84831960"
   },
   {
     "workId": "046dc978-6906-40c5-1b87-08df5a1e0158",
@@ -13321,11 +13496,25 @@
     "contentRevision": "sha256:c18e3494f1274745c1f7c9a26a2dc672cd2e6d9c634083dbf11caa5a6a92c6bb"
   },
   {
+    "workId": "40e515b7-b4de-4d98-ffff-08df5c2ef1b1",
+    "authorName": "Unbekannt",
+    "title": "Über das Gebet",
+    "directory": "werke/Unbekannt/Über das Gebet",
+    "contentRevision": "sha256:96702d66a100813a9a4a62922ee722961ab3cc24a5a4d9e8e28acf63679cdc10"
+  },
+  {
     "workId": "1b10a810-b053-4977-9bac-08df505d1c19",
     "authorName": "Unbekannt",
     "title": "Über den Tag des Herrn, Fassung A",
     "directory": "werke/Unbekannt/Über den Tag des Herrn, Fassung A",
     "contentRevision": "sha256:704d3f58d05ee6de7922273601baaa3c0ae98c0d68fdb544c9a44aafcac94cbd"
+  },
+  {
+    "workId": "46fced4c-e016-4e24-3b0d-08df5c89e4e3",
+    "authorName": "Unbekannt",
+    "title": "Über die Geduld",
+    "directory": "werke/Unbekannt/Über die Geduld",
+    "contentRevision": "sha256:86391309fe0282b7a3470c8d47ee7b23007214bafdcd9bf8b475b315f43c02cb"
   },
   {
     "workId": "9f75808c-a3fe-4010-bcc8-08df20c6ce7a",

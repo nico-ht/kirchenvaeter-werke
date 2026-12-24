@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Gedichte](Gedichte/) · 1 Werk
+- [Gedichte](Gedichte/) · 2 Werke
 
 ## Einzelwerke
 

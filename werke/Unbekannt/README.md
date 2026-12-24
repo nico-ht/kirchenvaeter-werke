@@ -13,15 +13,18 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Einzelwerke
 
 - [Akten des Maximilian von Theveste](Akten%20des%20Maximilian%20von%20Theveste/) · 3 Kapitel
+- [An einen abgefallenen Senator](An%20einen%20abgefallenen%20Senator/) · 2 Kapitel
 - [Ausgewählte Religionsdekrete aus dem Codex Theodosianus](Ausgew%C3%A4hlte%20Religionsdekrete%20aus%20dem%20Codex%20Theodosianus/) · 74 Kapitel
 - [Brief an Demetrias über die wahre Demut](Brief%20an%20Demetrias%20%C3%BCber%20die%20wahre%20Demut/) · 24 Kapitel
 - [Brief von Aristeas](Brief%20von%20Aristeas/) · 11 Kapitel
 - [Buch der Stufen (Liber Graduum)](Buch%20der%20Stufen%20%28Liber%20Graduum%29/) · 31 Kapitel
+- [Das Martyrium der Makkabäer](Das%20Martyrium%20der%20Makkab%C3%A4er/) · 1 Kapitel
 - [Das Martyrium der heiligen Märtyrerinnen Perpetua und Felicitas](Das%20Martyrium%20der%20heiligen%20M%C3%A4rtyrerinnen%20Perpetua%20und%20Felicitas/) · 7 Kapitel
 - [Das Martyrium des Pionius und seiner Gefährten](Das%20Martyrium%20des%20Pionius%20und%20seiner%20Gef%C3%A4hrten/) · 23 Kapitel
 - [Das Martyrium des Polykarp](Das%20Martyrium%20des%20Polykarp/) · 22 Kapitel
 - [Das Protoevangelium von Jakobus](Das%20Protoevangelium%20von%20Jakobus/) · 25 Kapitel
 - [De spectaculis – Über die Schauspiele](De%20spectaculis%20%E2%80%93%20%C3%9Cber%20die%20Schauspiele/) · 10 Kapitel
+- [Die vierzig Hauptstücke der Apostelgeschichte](Die%20vierzig%20Hauptst%C3%BCcke%20der%20Apostelgeschichte/) · 41 Kapitel
 - [Die zwölf Missstände der Welt](Die%20zw%C3%B6lf%20Missst%C3%A4nde%20der%20Welt/) · 12 Kapitel
 - [Gegen Novatian](Gegen%20Novatian/) · 18 Kapitel
 - [Gegen die Häresie des Artemon (erhaltene Fragmente)](Gegen%20die%20H%C3%A4resie%20des%20Artemon%20%28erhaltene%20Fragmente%29/) · 3 Kapitel
@@ -39,7 +42,9 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Streitgespräch gegen die Juden](Streitgespr%C3%A4ch%20gegen%20die%20Juden/) · 1 Kapitel
 - [Vom Baum des Lebens](Vom%20Baum%20des%20Lebens/) · 1 Kapitel
 - [Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)](Zeugnisse%20%C3%BCber%20einen%20Brief%20des%20Paulinus%20von%20Tyrus%20%28Urkunde%209%29/) · 4 Kapitel
+- [Über das Gebet](%C3%9Cber%20das%20Gebet/) · 14 Kapitel
 - [Über den Tag des Herrn, Fassung A](%C3%9Cber%20den%20Tag%20des%20Herrn%2C%20Fassung%20A/) · 6 Kapitel
+- [Über die Geduld](%C3%9Cber%20die%20Geduld/) · 9 Kapitel
 - [Über die Herrlichkeit des Martyriums](%C3%9Cber%20die%20Herrlichkeit%20des%20Martyriums/) · 30 Kapitel
 - [Über die Osterberechnung](%C3%9Cber%20die%20Osterberechnung/) · 23 Kapitel
 - [Über die Wiedertaufe (De rebaptismate)](%C3%9Cber%20die%20Wiedertaufe%20%28De%20rebaptismate%29/) · 19 Kapitel

@@ -6,7 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Briefe](Briefe/) · 3 Werke
+- [Briefe](Briefe/) · 4 Werke
 - [Kommentar zu Matthäus](Kommentar%20zu%20Matth%C3%A4us/) · 4 Werke
 
 ## Einzelwerke

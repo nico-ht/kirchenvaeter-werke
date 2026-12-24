@@ -8,6 +8,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werke
 
+- [3. Homilie – Gegen die Habsucht](3.%20Homilie%20%E2%80%93%20Gegen%20die%20Habsucht/) · 1 Kapitel
 - [6. Homilie](6.%20Homilie/) · 1 Kapitel
 - [13. Homilie](13.%20Homilie/) · 1 Kapitel
 - [Predigt zu dem reichen Mann und Lazarus](Predigt%20zu%20dem%20reichen%20Mann%20und%20Lazarus/) · 15 Kapitel
