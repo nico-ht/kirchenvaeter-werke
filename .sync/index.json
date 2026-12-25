@@ -854,6 +854,13 @@
     "contentRevision": "sha256:8bedd527675082d8ff098775dfb869219fac7eb1bc3d59d9a3230533eaf1c976"
   },
   {
+    "workId": "2a4d8e7d-6bfb-45f6-c661-08df5f63432a",
+    "authorName": "Asterius von Amaseia",
+    "title": "7. Homilie – Über den Blindgeborenen",
+    "directory": "werke/Asterius von Amaseia/Homilien/7. Homilie – Über den Blindgeborenen",
+    "contentRevision": "sha256:dd2561ff17a2803ca4a787f4e5337fd9fc0d7cbc44a6cb3621e5dc717ce5d7b1"
+  },
+  {
     "workId": "299e3d4d-ad80-45b2-9f39-08dd1fa70005",
     "authorName": "Asterius von Amaseia",
     "title": "Predigt zu dem reichen Mann und Lazarus",
@@ -5737,7 +5744,7 @@
     "authorName": "Irenäus von Lyon",
     "title": "Gegen die Häresien – Buch I",
     "directory": "werke/Irenäus von Lyon/Gegen die Häresien/Gegen die Häresien – Buch I",
-    "contentRevision": "sha256:3798bc7fde0ab34ea933f509c6f41a7c400b96971dd3f4cfd81c948fb448080e"
+    "contentRevision": "sha256:88b25ff043e238d5e8dadff8735546b4c3d06ecf68cb607b6d4cbe98c964628e"
   },
   {
     "workId": "dcd2890b-6c8d-4699-58eb-08def5890780",
@@ -11459,6 +11466,20 @@
     "contentRevision": "sha256:eda05cdae8974ad4de8591f3f8526c0ff4a7e129b5d326fd5cf1b454154b5666"
   },
   {
+    "workId": "863c263a-d9dd-4829-c65e-08df5f63432a",
+    "authorName": "Paulinus von Nola",
+    "title": "Gedicht 10 – An Ausonius",
+    "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 10 – An Ausonius",
+    "contentRevision": "sha256:49211884f494d834b55f36a0b098d2fd29318147445a2afac484f65b49e7da68"
+  },
+  {
+    "workId": "6f733c55-9e1b-419f-c65f-08df5f63432a",
+    "authorName": "Paulinus von Nola",
+    "title": "Gedicht 11 – An Ausonius",
+    "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 11 – An Ausonius",
+    "contentRevision": "sha256:3049e3af084da507addd026e48860c51f947897bd3b48740a25b85fcde52236d"
+  },
+  {
     "workId": "a8a5fb9c-e694-4810-70ce-08df3a508666",
     "authorName": "Paulinus von Nola",
     "title": "Gedicht 31 – Trost zum Tod des Celsus",
@@ -11471,6 +11492,27 @@
     "title": "Gedicht 6 – Johannes der Täufer, der Vorläufer Christi",
     "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 6 – Johannes der Täufer, der Vorläufer Christi",
     "contentRevision": "sha256:a1551415e1c596f7afe09e925f00b5275dd9cb05edf21d663ce9c17b8d6a3195"
+  },
+  {
+    "workId": "dbd956f4-828b-4a81-c65b-08df5f63432a",
+    "authorName": "Paulinus von Nola",
+    "title": "Gedicht 7 – Psalm 1",
+    "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 7 – Psalm 1",
+    "contentRevision": "sha256:e95391541ba306bedc9876455e3e87c616acaaf30b5196e36e51c3878a97e3a1"
+  },
+  {
+    "workId": "15364252-18bb-4103-c65c-08df5f63432a",
+    "authorName": "Paulinus von Nola",
+    "title": "Gedicht 8 – Psalm 2",
+    "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 8 – Psalm 2",
+    "contentRevision": "sha256:c6d3b396bc8c81e37c9743ec55348cfe8be233a1722403ec247336fc1d0bb086"
+  },
+  {
+    "workId": "4680cc4e-4f76-4809-c65d-08df5f63432a",
+    "authorName": "Paulinus von Nola",
+    "title": "Gedicht 9 – Psalm 136",
+    "directory": "werke/Paulinus von Nola/Gedichte/Gedicht 9 – Psalm 136",
+    "contentRevision": "sha256:d4e760b3ea460bbb1e1a479d98fcb5cb9fc17a1a505e513d5d6c226459865b07"
   },
   {
     "workId": "49aa58ee-ab42-4e41-02ce-08df3837a918",
@@ -12136,6 +12178,13 @@
     "title": "Kommentar zu Exodus",
     "directory": "werke/Prokopios von Gaza/Kommentar zu Exodus",
     "contentRevision": "sha256:b72adc7a162353ee5176252960c5a4c7711fc4e54790d107d1a62f26fd8fe7f2"
+  },
+  {
+    "workId": "96cb907e-b7dd-413a-59b4-08df5dbddcd4",
+    "authorName": "Prosper von Aquitanien",
+    "title": "Buch der Sentenzen",
+    "directory": "werke/Prosper von Aquitanien/Buch der Sentenzen",
+    "contentRevision": "sha256:aa56dd966751d965c4e0573faf79c6850fdc8fc35e1666d9cf6ef848a3ca94ac"
   },
   {
     "workId": "81f98494-23da-4835-1cd4-08df40afae0d",
@@ -12912,7 +12961,7 @@
     "authorName": "Tertullian",
     "title": "Über die Auferstehung des Fleisches",
     "directory": "werke/Tertullian/Über die Auferstehung des Fleisches",
-    "contentRevision": "sha256:a82b623962939e48e1b237e2773c0a997a99531694a52993a5231de298f9decb"
+    "contentRevision": "sha256:92210e83723e4777aae70f507c629d98751a47ad553afa889d8c6aa3c44a8e3d"
   },
   {
     "workId": "9d88f5a2-b305-4a91-1751-08ddab223eaf",
@@ -13494,13 +13543,6 @@
     "title": "Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)",
     "directory": "werke/Unbekannt/Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)",
     "contentRevision": "sha256:c18e3494f1274745c1f7c9a26a2dc672cd2e6d9c634083dbf11caa5a6a92c6bb"
-  },
-  {
-    "workId": "40e515b7-b4de-4d98-ffff-08df5c2ef1b1",
-    "authorName": "Unbekannt",
-    "title": "Über das Gebet",
-    "directory": "werke/Unbekannt/Über das Gebet",
-    "contentRevision": "sha256:96702d66a100813a9a4a62922ee722961ab3cc24a5a4d9e8e28acf63679cdc10"
   },
   {
     "workId": "1b10a810-b053-4977-9bac-08df505d1c19",
