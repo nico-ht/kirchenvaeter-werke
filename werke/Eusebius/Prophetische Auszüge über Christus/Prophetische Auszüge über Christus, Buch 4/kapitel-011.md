@@ -1,0 +1,18 @@
+# Prophetische Auszüge über Christus, Buch 4 – Kapitel 11: Christus rettet die Ägypter und lässt Jesajas Altar in ihren Gebetsversammlungen und Märtyreropfern Wirklichkeit werden
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/prophetische-auszuege-ueber-christus-buch-4#kapitel-b40d263e-d977-4143-2d7b-08df602506a0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„An jenem Tag wird es im Land der Ägypter einen Altar für den Herrn geben und an seiner Grenze ein Denkmal für den Herrn\. Und der Herr wird im Land Ägypten für immer ein Zeichen sein\. Denn sie werden wegen ihrer Bedränger zum Herrn schreien, und er wird ihnen einen Menschen senden, der sie rettet — richtend wird er sie retten\. Und der Herr wird den Ägyptern bekannt sein, und die Ägypter werden an jenem Tag den Herrn erkennen\. Sie werden Opfer und Gaben darbringen und Gott Gelübde ablegen\.[^bible-5d5ba15b-87f5-5a64-9cc9-de77cbde0a0d]“ Und wer sonst könnte der vom Herrn gesandte Mensch sein, der die Ägypter durch sein Richten gerettet hat, als der Christus Gottes, der Knechtsgestalt annahm und in seiner Erscheinung als Mensch erfunden wurde[^bible-ccd8cc0b-bbcd-59fa-9a4b-8bd6ca267ff1]? Wenn man aber Ägypten bildlich als das menschliche Leben versteht, dann dürften die abergläubischen und dem Stofflichen verfallenen Menschen die Ägypter sein\. Mit ihnen hatte der Gott des Alls Erbarmen, als sie von den Dämonen bedrängt wurden, die sie unterdrückten, und sandte den genannten Menschen, der sie mit einer Gottes würdigen Rettung errettete\. So konnten diejenigen, die einst nach dem Gesetz von der Versammlung des Herrn ausgeschlossen waren, durch die ihnen widerfahrene Erscheinung den Herrn erkennen, indem der Herr selbst sich ihnen bekannt machte\. Und es ist offenkundig, wie in dem genannten Land der Ägypter dem Herrn ein Altar entstanden ist durch die Versammlungen, die an jedem Ort zum Gebet und zur Verehrung Gottes abgehalten werden\.
+
+Wenn jemand aber am Wortlaut ansetzt — „Und es wird einen Altar für den Herrn im Land der Ägypter geben[^bible-ad83b1a2-35b9-5688-a0f9-ce4aec7aa1d9]“ —, könnte er sagen: Wenn ein Altar ein Ort von Opfern ist, an dem im Namen Gottes vernunftlose Tiere geschlachtet werden, dann ist durch Christus mit allerhöchstem Recht ein größerer und wahrerer Altar für Gott entstanden\. Und zwar sowohl auf dem ganzen irdischen Gebiet, das bildlich Ägypten heißt — durch die Märtyrer überall, die Gott wie Opfer und Schlachtgaben für das Menschengeschlecht dargebracht werden —, als auch im leiblichen Land der Ägypter selbst, wo so viele und so große Märtyrer Gott mit ihrem eigenen Blut verherrlicht haben\. Wenn die aus der Beschneidung sich aber von diesen Erklärungen nicht überzeugen lassen wollen, sollen sie selbst sagen, wann, wo und von wem dem Herrn ein Altar in Ägypten errichtet wurde, wer der Mensch ist, der die Ägypter gerettet hat, und auf welche Weise und wann der Herr den Ägyptern bekannt wurde, sodass sie von ihrem früheren Irrtum abließen und die Erkenntnis von ihm annahmen — denn genau das bedeutet es, den Herrn zu erkennen\. Und auch der ganze weitere Verlauf der Weissagung hängt an einem tieferen Sinn, den zu entfalten jetzt nicht der rechte Zeitpunkt ist\.
+
+## Bibelverweise
+
+[^bible-5d5ba15b-87f5-5a64-9cc9-de77cbde0a0d]: Jes 19,19–Jes 19,21
+[^bible-ad83b1a2-35b9-5688-a0f9-ce4aec7aa1d9]: Jes 19,19
+[^bible-ccd8cc0b-bbcd-59fa-9a4b-8bd6ca267ff1]: Phil 2,7
