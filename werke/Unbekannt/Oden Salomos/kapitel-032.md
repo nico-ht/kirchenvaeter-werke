@@ -7,17 +7,17 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-7ec74c8b-f55c-409d-4691-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wo das Herz aufrichtig ist, gibt es keinen beschwerlichen Weg, und in redlichen Gedanken findet sich keine Wunde\.
+Es gibt keinen harten Weg, wo das Herz aufrichtig ist, und auch keine Wunde in geraden Gedanken\.
 
-Auch in der Tiefe eines lichten Gedankens kommt kein Sturm auf\.
+Und keinen Sturm in der Tiefe eines lichten Gedankens\.
 
-Wer ringsum von Schönheit umgeben ist, in dem ist nichts gespalten\.
+Wo jemand ringsum von Schönem umgeben ist, da ist nichts Gespaltenes in ihm\.
 
-Was oben ist, ist das Abbild dessen, was unten ist\.
+Das Abbild dessen, was unten ist, ist das, was oben ist\.
 
-Denn alles ist oben, und unten ist nichts\. Nur wer keine Erkenntnis hat, meint, dort sei etwas\.
+Denn alles ist oben, und unten ist nichts\. Es erscheint nur denen so, die keine Erkenntnis in sich haben\.
 
-Zu eurer Rettung ist die Gnade offenbar geworden[^bible-26943da1-b1a3-448c-91a5-51282f1feb6e]\. Glaubt und lebt und lasst euch retten\. Halleluja\!
+Die Gnade ist zu eurer Rettung erschienen[^bible-26943da1-b1a3-448c-91a5-51282f1feb6e]\. Glaubt, lebt und lasst euch retten\! Halleluja\!
 
 ## Bibelverweise
 

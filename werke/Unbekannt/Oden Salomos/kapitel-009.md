@@ -7,58 +7,59 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-1977d0b6-7327-48d5-467a-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Mein Herz wurde beschnitten[^bible-59e9abba-2bf6-40ac-906d-ff638a813beb], und seine Blüte kam zum Vorschein\. Gnade spross darin, und es trug Frucht für den Herrn[^bible-47eb107c-9c2e-4cae-bfc7-98adea35c1df]\.
+Mein Herz wurde beschnitten[^bible-0a0c6b87-72ff-545a-a65a-2aa530c32317], und seine Blüte kam zum Vorschein\. Gnade spross darin auf, und es brachte Frucht für den Herrn[^bible-47eb107c-9c2e-4cae-bfc7-98adea35c1df]\.
 
-Denn der Höchste hat mich durch seinen Heiligen Geist beschnitten[^bible-59e9abba-2bf6-40ac-906d-ff638a813beb]\. Er legte meine Nieren vor sich bloß und erfüllte mich mit seiner Liebe\.
+Denn der Höchste hat mich durch seinen Heiligen Geist beschnitten[^bible-59e9abba-2bf6-40ac-906d-ff638a813beb], legte meine Nieren vor sich frei und füllte mich mit seiner Liebe\.
 
-Dass er mich beschnitt, wurde mir zur Rettung\. In seinem Frieden lief ich auf dem Weg, dem Weg der Wahrheit\.
+Seine Beschneidung wurde mir zur Rettung\. In seinem Frieden lief ich auf dem Weg, dem Weg der Wahrheit\.
 
 Vom Anfang bis zum Ende empfing ich seine Erkenntnis\.
 
-Auf dem Fels der Wahrheit gewann ich festen Stand, dort, wo er selbst mich hingestellt hatte\.
+Auf dem Felsen der Wahrheit bekam ich festen Halt, dort, wo er selbst mich hingestellt hat\.
 
-Sprechendes Wasser berührte meine Lippen\. Es strömte in Fülle aus der Quelle des Herrn\.
+Sprechendes Wasser kam an meine Lippen aus der Quelle des Herrn, ohne Missgunst\.
 
-Ich trank und wurde trunken von dem lebendigen Wasser[^bible-171ca182-19a4-4d7b-8ea9-e9ed95458af8], das nicht stirbt\.
+Ich trank und wurde trunken vom lebendigen Wasser[^bible-69bead66-ef11-5b87-acee-a1ca4a462591], das nicht stirbt\.
 
-Meine Trunkenheit war nicht ohne Erkenntnis\. Vielmehr ließ ich das Nichtige hinter mir\.
+Meine Trunkenheit war nicht ohne Erkenntnis, sondern ich ließ alles Nichtige hinter mir\.
 
 Ich wandte mich dem Höchsten zu, meinem Gott, und wurde reich durch seine Gabe\.
 
-Ich ließ die Torheit zurück, die auf die Erde geworfen war\. Ich zog sie aus und warf sie von mir\.
+Ich ließ die Dummheit auf der Erde liegen, zog sie aus und warf sie von mir\.
 
-Der Herr erneuerte mich mit seinem Gewand und nahm mich durch sein Licht in Besitz\.
+Der Herr erneuerte mich mit seinem Gewand und erwarb mich durch sein Licht\.
 
-Von oben schenkte er mir unvergängliche Ruhe, und ich wurde wie ein Land, das aufblüht und sich an seinen Früchten freut\.
+Von oben gab er mir unvergängliche Ruhe, und ich wurde wie ein Land, das aufsprießt und sich an seinen Früchten freut\.
 
-Der Herr war wie die Sonne über dem Land\.
+Der Herr war wie die Sonne über der ganzen Erde\.
 
-Er machte meine Augen hell[^bible-d1751d6a-fac3-47fc-afb8-686cee5808af], und mein Gesicht empfing den Tau\.
+Er erhellte meine Augen[^bible-a7a29673-28f2-58e6-bde7-066b94ce33e0], und mein Gesicht empfing den Tau\.
 
-Mein Atem labte sich am lieblichen Duft des Herrn\.
+Mein Atem genoss den guten Duft des Herrn\.
 
-Er führte mich in sein Paradies, wo die Wonne des Herrn in reicher Fülle zu finden ist\.
+Er führte mich in sein Paradies, wo der Reichtum der Freude des Herrn ist\.
 
-Wegen seiner Herrlichkeit warf ich mich vor dem Herrn nieder\.
+Und ich warf mich vor dem Herrn nieder wegen seiner Herrlichkeit\.
 
-Und ich sagte: „Glücklich sind, Herr, die in deinem Land gepflanzt sind und die einen Platz in deinem Paradies haben\.
+Ich sagte: „Selig sind, Herr, die in deinem Land gepflanzt sind und die einen Platz in deinem Paradies haben\.
 
-Sie wachsen mit deinen Bäumen heran und sind aus der Finsternis gezogen[^bible-00a71528-93a5-4474-aa87-7343b5d19b29]\. Schön sind sie,
+Sie wachsen im Wuchs deiner Bäume heran und zogen aus der Finsternis weg[^bible-8528e30e-bffb-5757-9b51-de24241a5705]\. Schön sind sie,
 
-… die gute Werke tun und sich vom Bösen ab\- und deiner Güte zuwenden\.
+… die gute Werke tun und vom Bösen zu deiner Güte umkehren\.
 
-Sie wandten die Bitterkeit der Bäume von sich ab, als sie in dein Land gepflanzt wurden,
+Sie wendeten die Bitterkeit der Bäume von sich ab, als sie in dein Land gepflanzt wurden,
 
 … und das ewige Andenken an deine treuen Diener\.
 
-Denn in deinem Paradies ist viel Platz\. Nichts darin ist unfruchtbar, alles ist voller Früchte\.
+Denn in deinem Paradies ist viel Raum\. Nichts darin ist nutzlos, sondern alles ist voll von Früchten\.
 
-Ehre sei dir, Gott, du Wonne im ewigen Paradies\.“ Halleluja\!
+Ehre sei dir, Gott, du Freude im ewigen Paradies\.“ Halleluja\!
 
 ## Bibelverweise
 
-[^bible-00a71528-93a5-4474-aa87-7343b5d19b29]: Kol 1,13
-[^bible-171ca182-19a4-4d7b-8ea9-e9ed95458af8]: Joh 4,10–Joh 4,14
+[^bible-0a0c6b87-72ff-545a-a65a-2aa530c32317]: Dtn 30,6
 [^bible-47eb107c-9c2e-4cae-bfc7-98adea35c1df]: Röm 7,4
 [^bible-59e9abba-2bf6-40ac-906d-ff638a813beb]: Röm 2,29
-[^bible-d1751d6a-fac3-47fc-afb8-686cee5808af]: Ps 13,4
+[^bible-69bead66-ef11-5b87-acee-a1ca4a462591]: Joh 4,10
+[^bible-8528e30e-bffb-5757-9b51-de24241a5705]: 1Petr 2,9
+[^bible-a7a29673-28f2-58e6-bde7-066b94ce33e0]: Ps 12,4

@@ -9,21 +9,21 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Ich ruhte auf dem Geist des Herrn, und er hob mich in die Höhe\.
 
-Er stellte mich auf meine Füße, auf der Höhe des Herrn, vor seine Vollendung und seine Herrlichkeit\. Ich pries ihn, indem ich seine Lieder dichtete\.
+Er stellte mich auf meine Füße auf der Höhe des Herrn, vor seine Vollkommenheit und seine Herrlichkeit, während ich ihn pries, indem ich seine Lieder dichtete\.
 
-Der Geist gebar mich vor dem Angesicht des Herrn\. Obwohl ich ein Mensch bin, nannte man mich den Strahlenden, den Sohn Gottes\.
+Der Geist gebar mich vor dem Angesicht des Herrn\. Und obwohl ich ein Mensch bin, wurde ich der Strahlende genannt, der Sohn Gottes\.
 
-Dabei bin ich herrlich unter den Herrlichen und groß unter den Großen\.
+Dabei bin ich gepriesen unter den Gepriesenen und groß unter den Großen\.
 
-Denn der Geist formte mich nach der Größe des Höchsten, und seiner Neuheit gemäß erneuerte mich der Höchste\.
+Denn nach der Größe des Höchsten hat mich der Geist gemacht, und nach seiner Erneuerung hat mich der Höchste erneuert\.
 
-Aus seiner Vollkommenheit salbte er mich, und ich wurde einer von denen, die ihm nahe sind\.
+Er salbte mich aus seiner Vollkommenheit, und ich wurde einer von denen, die ihm nahe sind\.
 
-Mein Mund öffnete sich wie eine Wolke voll Tau, und aus meinem Herzen quoll ein Schwall von Gerechtigkeit[^bible-7586a169-3360-4093-a597-10f64bc93c78]\.
+Mein Mund öffnete sich wie eine Tauwolke, und aus meinem Herzen sprudelte ein Schwall von Gerechtigkeit[^bible-55eb1d14-6d3e-565e-89aa-0cb7c420cc5a]\.
 
-Ich trat in Frieden heran und wurde im Geist der Führung gefestigt[^bible-dbff2764-4392-4ed8-af1b-5e8b31ee1ab7]\. Halleluja\!
+Mein Herantreten geschah in Frieden, und ich wurde im Geist der Führung gefestigt[^bible-f4204545-1bf3-5d52-93e2-17779847dd41]\. Halleluja\!
 
 ## Bibelverweise
 
-[^bible-7586a169-3360-4093-a597-10f64bc93c78]: Ps 45,2
-[^bible-dbff2764-4392-4ed8-af1b-5e8b31ee1ab7]: Ps 51,14
+[^bible-55eb1d14-6d3e-565e-89aa-0cb7c420cc5a]: Ps 44,2
+[^bible-f4204545-1bf3-5d52-93e2-17779847dd41]: Ps 50,14

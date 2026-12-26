@@ -9,35 +9,35 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Er hat mich mit Worten der Wahrheit erfüllt, damit ich ihn verkünde\.
 
-Wie ein Wasserstrom fließt die Wahrheit aus meinem Mund, und meine Lippen zeigen ihre Früchte\.
+Und wie ein Wasserstrom fließt die Wahrheit aus meinem Mund, und meine Lippen zeigen ihre Früchte\.
 
-Er ließ seine Erkenntnis in mir wachsen, denn der Mund des Herrn ist das wahre Wort und das Tor zu seinem Licht\.
+Er hat seine Erkenntnis in mir gemehrt, denn der Mund des Herrn ist das wahre Wort und das Tor seines Lichts\.
 
-Der Höchste gab es seinen Welten, die seine Schönheit deuten und von seiner Herrlichkeit erzählen,
+Der Höchste gab es seinen Welten, die seine Schönheit deuten und seine Herrlichkeit erzählen,
 
-die seinen Gedanken bekennen, verkünden, was er im Sinn hat, und in seinen Werken unterweisen\.
+die seinen Gedanken bekennen, seinen Plan verkünden und seine Werke zur Reinheit anleiten\.
 
-Denn die Schnelligkeit des Wortes lässt sich nicht in Worte fassen\.
+Denn die Schnelligkeit des Wortes ist unaussprechlich\.
 
-Seiner Verkündigung entsprechen seine Schnelligkeit und seine Schärfe, und sein Lauf kennt keine Grenze[^bible-5fd06db6-43b3-4d4a-8771-db0395633aa3]\.
+Und wie seine Verkündigung, so sind auch seine Schnelligkeit und seine Schärfe, und sein Lauf kennt keine Grenze[^bible-f4a72ecd-b234-59ce-96e8-3e5b7c8b43e7]\.
 
-Es fällt nie, sondern steht fest\. Niemand kennt seine Herabkunft, niemand seinen Weg\.
+Nie fällt es, sondern steht unerschütterlich fest\. Niemand kennt seine Herabkunft und auch nicht seinen Weg\.
 
-Denn seinem Werk entspricht, was von ihm zu erwarten ist\. Es ist ja das Licht und das Aufleuchten des Gedankens\.
+Denn wie sein Werk, so ist auch seine Erwartung, denn es ist das Licht und das Aufleuchten des Gedankens\.
 
-Durch das Wort sprachen die Welten miteinander, und die zuvor geschwiegen hatten, fanden zur Sprache\.
+Durch es sprachen die Welten miteinander, und die zuvor schwiegen, kamen zur Sprache\.
 
-Aus ihm erwuchsen Freundschaft und Eintracht, und sie sagten einander, was sie hatten\.
+Aus ihm entstanden Liebe und Eintracht, und sie sagten einander, was sie hatten\.
 
-Das Wort durchdrang sie, und sie erkannten den, der sie geschaffen hatte, weil Eintracht unter ihnen herrschte\.
+Sie wurden vom Wort durchdrungen und erkannten den, der sie gemacht hat, weil sie in Eintracht waren\.
 
-Denn der Mund des Höchsten sprach zu ihnen, und durch seine Hand eilte seine Auslegung dahin\.
+Denn der Mund des Höchsten sprach zu ihnen, und seine Auslegung lief durch ihn dahin\.
 
-Denn das Zelt des Wortes ist der Mensch[^bible-35dd9ddc-bf5c-4ae0-8e35-329f485b804f], und seine Wahrheit ist Liebe\.
+Denn das Zelt des Wortes ist der Mensch[^bible-35dd9ddc-bf5c-4ae0-8e35-329f485b804f], und seine Wahrheit ist die Liebe\.
 
-Glücklich sind, die dadurch alles begriffen und den Herrn in seiner Wahrheit erkannt haben\. Halleluja\!
+Selig sind die, die durch es alles erkannt und den Herrn in seiner Wahrheit kennengelernt haben\. Halleluja\!
 
 ## Bibelverweise
 
 [^bible-35dd9ddc-bf5c-4ae0-8e35-329f485b804f]: Joh 1,14
-[^bible-5fd06db6-43b3-4d4a-8771-db0395633aa3]: Ps 147,15
+[^bible-f4a72ecd-b234-59ce-96e8-3e5b7c8b43e7]: Hebr 4,12

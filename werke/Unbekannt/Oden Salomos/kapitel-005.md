@@ -7,59 +7,59 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-9b569abc-c47d-46be-4676-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wie der Zorn gegen das Unrecht anstürmt, so eilt die Freude dem Geliebten entgegen\. Ungehindert bringt ihr Lauf etwas von ihren Früchten ein\.
+Wie der Lauf des Zorns gegen das Unrecht stürmt, so eilt der Lauf der Freude zum Geliebten und bringt ungehindert von ihren Früchten ein\.
 
-Der Herr ist meine Freude, und zu ihm führt mein Lauf\. Schön ist dieser Weg, den ich gehe\.
+Meine Freude ist der Herr, und mein Lauf geht zu ihm – das ist mein schöner Weg\.
 
-Denn der Herr ist mir ein Helfer\. In seiner Schlichtheit hat er sich mir ohne Vorbehalt zu erkennen gegeben, denn seine Güte hat seine Größe gemindert\.
+Denn ich habe den Herrn als Helfer\. Ohne Missgunst hat er sich mir in seiner Schlichtheit zu erkennen gegeben, denn seine Güte hat seine Größe klein gemacht\.
 
-Er wurde wie ich, damit ich ihn aufnehmen konnte\. Seiner Gestalt nach schien er mir zu gleichen[^bible-7500c442-ef1f-40bd-b910-e57b8fa93c15], damit ich ihn anziehen konnte\.
+Er wurde wie ich, damit ich ihn aufnehmen kann\. Der Gestalt nach erschien er wie ich[^bible-7500c442-ef1f-40bd-b910-e57b8fa93c15], damit ich ihn anlegen kann\.
 
-Als ich ihn sah, zitterte ich nicht, denn er selbst hatte sich meiner erbarmt\.
+Und ich zitterte nicht, als ich ihn sah, denn er selbst hat sich über mich erbarmt\.
 
-Er wurde mir im Wesen gleich, damit ich ihn kennenlernen konnte, und glich mir im Aussehen, damit ich mich nicht von ihm abwandte\.
+Er wurde wie meine Natur, damit ich ihn kennenlerne, und wie meine Gestalt, damit ich mich nicht von ihm abwende\.
 
 Der Vater der Erkenntnis ist das Wort der Erkenntnis\.
 
 Der die Weisheit geschaffen hat, ist weiser als seine Werke\.
 
-Der mich schuf, als es mich noch nicht gab, wusste, was ich tun würde, wenn ich erst da wäre\.
+Und der mich erschuf, als es mich noch nicht gab, weiß, was ich tun würde, sobald ich da bin\.
 
-Darum hat er sich in der Fülle seines Erbarmens meiner erbarmt und mir gewährt, ihn zu bitten und von seinem Opfer zu empfangen\.
+Darum erbarmte er sich meiner in seinem großen Erbarmen und gab mir, dass ich ihn bitten und von seinem Opfer empfangen darf\.
 
 Denn er selbst ist unvergänglich, die Vollendung der Welten und ihr Vater\.
 
-Er ließ ihn vor denen erscheinen, die ihm gehören, damit sie den erkennen, der sie gemacht hat, und nicht meinen, sie seien aus sich selbst entstanden\.
+Er gewährte ihm, vor denen zu erscheinen, die zu ihm gehören, damit sie den erkennen, der sie gemacht hat, und nicht meinen, sie seien aus sich selbst entstanden\.
 
-Denn zur Erkenntnis hin hat er seinen Weg angelegt, ihn breit und lang gemacht und ganz und gar vollendet\.
+Denn zur Erkenntnis hin hat er seinen Weg gelegt, machte ihn breit und lang und führte ihn bis zur vollen Vollendung\.
 
-Auf diesen Weg legte er die Spuren seines Lichts, und der Weg führte vom Anfang bis ans Ende\.
+Er setzte die Spuren seines Lichts auf ihn, und der Weg führte vom Anfang bis zum Ende\.
 
 Denn von ihm wurde er verehrt, und im Sohn ruhte er\.
 
-Um seines Heils willen wird er alles in Besitz nehmen, und der Höchste wird in seinen Heiligen erkannt werden[^bible-5d46c06f-0375-40c9-95e8-ed733a716071],
+Und um seiner Rettung willen wird er alles ergreifen, und der Höchste wird in seinen Heiligen erkannt werden[^bible-5d46c06f-0375-40c9-95e8-ed733a716071],
 
-um denen die frohe Botschaft zu bringen, die Psalmen vom Kommen des Herrn haben,
+um denen die gute Botschaft zu verkünden, die Psalmen über das Kommen des Herrn haben,
 
-damit sie hinausgehen, ihm entgegen, und ihm freudig zur Leier mit ihren vielen Tönen singen\.
+damit sie hinausgehen, ihm entgegen, und ihm in Freude singen zur Leier mit ihren vielen Klängen\.
 
-Die Seher sollen vor ihm hergehen und vor ihm zu sehen sein\.
+Die Seher sollen vor ihm hergehen und vor ihm gesehen werden\.
 
 Sie sollen den Herrn in seiner Liebe preisen, denn er ist nahe und sieht\.
 
-Weg von der Erde, Hass\! Zusammen mit der Eifersucht sollst du versinken\.
+Heb dich fort von der Erde, Hass, und versinke zusammen mit der Eifersucht\!
 
-Denn auf der Erde ist die Unwissenheit zugrunde gegangen, weil die Erkenntnis des Herrn auf die Erde gekommen ist[^bible-81ac8ec8-7203-4838-9da7-6d94b1332614]\.
+Denn die Unwissenheit ist zugrunde gegangen, weil die Erkenntnis des Herrn gekommen ist[^bible-81ac8ec8-7203-4838-9da7-6d94b1332614]\.
 
 Die Sänger sollen die Gnade des Herrn, des Höchsten, besingen und ihre Psalmen darbringen\.
 
-Ihr Herz soll sein wie der Tag, ihre Melodien wie die erhabene Schönheit des Herrn\.
+Ihr Herz sei wie der Tag, und ihre Melodien wie die große Schönheit des Herrn\.
 
-Nichts, was atmet, soll ohne Erkenntnis sein oder stumm bleiben\.
+Und nichts, was eine Seele hat, soll ohne Erkenntnis sein oder stumm bleiben\.
 
-Denn er hat seiner Schöpfung einen Mund gegeben, damit sie ihre Stimme zu ihm erhebt und ihn preist\.
+Denn er hat seiner Schöpfung einen Mund gegeben, um die Stimme des Mundes zu ihm hin zu öffnen und ihn zu preisen\.
 
-Bekennt seine Macht und macht seine Gnade bekannt\. Halleluja\!
+Bekennt seine Macht und verkündet seine Gnade\. Halleluja\!
 
 ## Bibelverweise
 

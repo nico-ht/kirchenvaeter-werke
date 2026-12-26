@@ -7,36 +7,36 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-d42857f6-42ce-4461-4685-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Er ist es, der mich aus der Höhe hinabführt und aus den Tiefen heraufholt[^bible-7d26fa80-51ae-4ce9-92f5-9a9b49419beb]\.
+Der mich aus der Höhe hinabführt und mich aus den Tiefen heraufholt[^bible-3ddcefc9-6a6d-5319-a435-b6eef7425c27],
 
-Er ist es, der sammelt, was dazwischenliegt, und es mir zuwirft\.
+der sammelt, was dazwischenliegt, und es mir zuwirft,
 
-Er ist es, der meine Feinde und meine Widersacher zerstreut hat\.
+der meine Feinde und meine Widersacher zerstreut hat,
 
-Er ist es, der mir Macht über die Fesseln gegeben hat, damit ich sie lösen kann\.
+der mir Macht über die Fesseln gegeben hat, damit ich sie löse,
 
-Er ist es, der durch meine Hände den Drachen mit den sieben Köpfen[^bible-3b1bc04e-a7dd-4e96-a4dd-aa19a6955603] zu Fall gebracht hat\. Du hast mich auf seine Wurzeln gestellt, damit ich seinen Samen vernichte\.
+der durch meine Hände den Drachen mit den sieben Köpfen[^bible-3b1bc04e-a7dd-4e96-a4dd-aa19a6955603] niederwarf: Du hast mich auf seine Wurzeln gestellt, damit ich seinen Samen vernichte\.
 
-Du warst da und hast mir geholfen, und überall umgab mich dein Name\.
+Du warst dort und hast mir geholfen, und an jedem Ort umgab mich dein Name\.
 
-Deine Rechte vernichtete das Gift des Bösen, und deine Hand ebnete den Weg für alle, die an dich glauben\.
+Deine Rechte vernichtete das Gift des Bösen, und deine Hand ebnete den Weg für die, die an dich glauben\.
 
-Deine Hand erwählte sie aus den Gräbern und sonderte sie von den Toten ab[^bible-042d09a0-0c14-42f0-ae98-00ca90f2fb2c]\.
+Sie erwählte sie aus den Gräbern und sonderte sie von den Toten ab[^bible-00fd6125-525d-5a27-86f1-cc3a5e3f3aad]\.
 
-Sie nahm tote Knochen und umhüllte sie mit Leibern[^bible-065c05e3-5922-429f-837a-8806d9f7558d]\.
+Sie nahm tote Knochen und überzog sie mit Leibern[^bible-c3b0a83f-1b8b-58af-8fdb-0ada0ac851cd]\.
 
-Doch sie regten sich nicht\. Da gab ihnen deine Hand die Kraft zum Leben[^bible-a889d28e-b67b-4a8a-8ad4-d47d7bc79fd8]\.
+Doch sie bewegten sich nicht, da gab sie ihnen die Kraft zum Leben[^bible-0eabdd63-8797-5d4b-b808-9a427a4ed205]\.
 
-Unvergänglich waren dein Weg und dein Angesicht; deine Welt aber hast du dem Verfall preisgegeben, damit sich alles auflöst und erneuert wird[^bible-2a257742-f139-418c-84ba-40f4f845f293]\.
+Unvergänglich waren dein Weg und dein Angesicht\. Deine Welt aber führtest du in die Vergänglichkeit, damit alles aufgelöst und erneuert wird[^bible-2a257742-f139-418c-84ba-40f4f845f293],
 
-Dein Fels wird das Fundament für alles sein\. Auf ihm hast du dein Reich gebaut[^bible-f1031d29-d309-4045-9ca0-f087df3cc54b], und es wurde zur Wohnstätte der Heiligen\. Halleluja\!
+und dein Fels das Fundament für alles sei\. Auf ihm hast du dein Reich gebaut[^bible-f1031d29-d309-4045-9ca0-f087df3cc54b], und es wurde zur Wohnstätte der Heiligen\. Halleluja\!
 
 ## Bibelverweise
 
-[^bible-042d09a0-0c14-42f0-ae98-00ca90f2fb2c]: Hes 37,12–Hes 37,13
-[^bible-065c05e3-5922-429f-837a-8806d9f7558d]: Hes 37,7–Hes 37,8
+[^bible-00fd6125-525d-5a27-86f1-cc3a5e3f3aad]: Hes 37,12
+[^bible-0eabdd63-8797-5d4b-b808-9a427a4ed205]: Hes 37,10
 [^bible-2a257742-f139-418c-84ba-40f4f845f293]: 2Petr 3,11–2Petr 3,13
 [^bible-3b1bc04e-a7dd-4e96-a4dd-aa19a6955603]: Offb 12,3
-[^bible-7d26fa80-51ae-4ce9-92f5-9a9b49419beb]: Ps 71,20
-[^bible-a889d28e-b67b-4a8a-8ad4-d47d7bc79fd8]: Hes 37,8–Hes 37,10
+[^bible-3ddcefc9-6a6d-5319-a435-b6eef7425c27]: Ps 70,20
+[^bible-c3b0a83f-1b8b-58af-8fdb-0ada0ac851cd]: Hes 37,6–Hes 37,8
 [^bible-f1031d29-d309-4045-9ca0-f087df3cc54b]: Mt 16,18

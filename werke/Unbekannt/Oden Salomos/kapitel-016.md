@@ -7,39 +7,39 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-a00f75d7-88c5-4fe4-4681-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-In der Liebe des Höchsten erhob sich mein Herz und wurde reich, damit ich ihn mit meinem Namen preise\.
+Mein Herz erhob sich in der Liebe des Höchsten und wurde reich, damit ich ihn durch meinen Namen preise\.
 
 Meine Glieder wurden stark, damit sie nicht aus seiner Kraft fallen\.
 
-Die Krankheiten wichen aus meinem Leib, und er stand fest für den Herrn, wie es dessen Wille war\. Denn sein Reich steht fest\.
+Die Krankheiten wichen von meinem Leib, und er stand fest für den Herrn nach seinem Willen, denn sein Königreich ist fest gegründet\.
 
-Herr, entzieh mir dein Wort nicht wegen derer, die Mangel leiden\.
+Herr, wirf dein Wort nicht von mir weg wegen derer, die Mangel leiden\.
 
-Enthalte mir auch nicht wegen ihrer Taten deine Vollkommenheit vor\.
+Und halte mir wegen ihrer Taten deine Vollkommenheit nicht zurück\.
 
-Das Licht soll der Finsternis nicht unterliegen[^bible-cff6dc15-cab2-4611-ac3b-1b089c5c58aa], und die Wahrheit soll nicht vor der Lüge fliehen\.
+Das Licht soll von der Finsternis nicht besiegt werden[^bible-cff6dc15-cab2-4611-ac3b-1b089c5c58aa], und die Wahrheit soll nicht vor der Lüge fliehen\.
 
-Deine Rechte führe unsere Rettung zum Sieg, nehme sie von überall her auf und bewahre sie vor allen, die im Bösen gefangen sind\.
+Deine Rechte setze unsere Rettung zum Sieg ein, nehme sie von jedem Ort auf und bewahre sie vor jedem, der im Bösen gefangen ist\.
 
-Du bist mein Gott\. In deinem Mund sind weder Lüge noch Tod, sondern dein Wille ist Vollkommenheit\.
+Du bist mein Gott: Lüge und Tod sind nicht in deinem Mund, sondern dein Wille ist Vollkommenheit\.
 
 Die Nichtigkeit kennst du nicht, denn auch sie kennt dich nicht\.
 
 Und den Irrtum kennst du nicht, denn auch er kennt dich nicht\.
 
-Die Unwissenheit zeigte sich wie ein Blinder und wie die Fäulnis des Meeres\.
+Die Unwissenheit erschien wie Spreu und wie der Gestank des Meeres\.
 
-Die Nichtigen hielten sie für etwas Großes\. Auch sie wurden ihr ähnlich und wurden nichtig\.
+Die Nichtigen hielten sie für groß\. Auch sie wurden ihr ähnlich und wurden nichtig\.
 
-Die aber, die erkennen, erkannten es und dachten darüber nach; in ihren Gedanken blieben sie unbefleckt\.
+Die aber, die erkennen, erkannten und dachten nach, und sie wurden in ihren Gedanken nicht unrein\.
 
-Denn sie waren in den Gedanken des Höchsten und lachten über die, die im Irrtum ihren Weg gingen\.
+Denn sie waren im Sinn des Höchsten und lachten über die, die im Irrtum gehen\.
 
-Sie aber sprachen die Wahrheit aus dem Atem, den der Höchste ihnen eingehaucht hatte[^bible-2d5d34fb-7abf-42ed-a569-bd06bede6538]\.
+Sie aber sprachen die Wahrheit aus dem Atem, den der Höchste in sie eingehaucht hatte[^bible-d2c6bfdb-8ec8-5346-b624-a030968f2213]\.
 
-Lob und große Herrlichkeit seien seinem Namen\. Halleluja\!
+Herrlichkeit und große Schönheit seinem Namen\! Halleluja\!
 
 ## Bibelverweise
 
-[^bible-2d5d34fb-7abf-42ed-a569-bd06bede6538]: Joh 20,22
 [^bible-cff6dc15-cab2-4611-ac3b-1b089c5c58aa]: Joh 1,5
+[^bible-d2c6bfdb-8ec8-5346-b624-a030968f2213]: Gen 2,7

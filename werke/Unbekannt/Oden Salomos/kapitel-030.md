@@ -7,8 +7,8 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-a263b441-e696-4d82-468f-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Freude der Seligen kommt aus ihrem Herzen, ihr Licht von dem, der in ihnen wohnt\.
+Den Seligen gehört Freude aus ihrem Herzen und Licht von dem, der in ihnen wohnt,
 
-Und aus der Wahrheit kommt das Wort, das aus sich selbst hervorgegangen ist\.
+und das Wort aus der Wahrheit, die aus sich selbst hervorgegangen ist\.
 
-Denn es ist durch die heilige Kraft des Höchsten stark geworden und bleibt unerschütterlich in alle Ewigkeit\. Halleluja\!
+Denn sie wurde stark durch die heilige Kraft des Höchsten, und sie steht unerschütterlich von Ewigkeit zu Ewigkeit\. Halleluja\!

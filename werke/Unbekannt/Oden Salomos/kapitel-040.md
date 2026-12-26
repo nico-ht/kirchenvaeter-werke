@@ -7,51 +7,50 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-337a0bda-c558-4579-4699-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ich streckte die Hände aus und näherte mich meinem Herrn, denn meine ausgestreckten Hände sind sein Zeichen\.
+Ich streckte meine Hände aus und trat nahe zu meinem Herrn, denn das Ausstrecken meiner Hände ist sein Zeichen\.
 
-Meine ausgestreckte Gestalt ist das ausgespannte Holz, das am Weg des Aufrechten aufgehängt wurde\.
+Und mein Ausgestrecktsein ist das ausgestreckte Holz, das am Weg des Aufrichtigen aufgehängt wurde\.
 
-Für die, die mich kennen, wurde ich nutzlos, denn ich werde mich vor denen verbergen, die mich nicht festhielten\.
+Ich wurde nutzlos für die, die mich kennen, denn ich werde mich vor denen verbergen, die mich nicht festhielten\.
 
-Bei denen aber, die mich lieben, werde ich sein\.
+Aber ich werde bei denen sein, die mich lieben\.
 
-Alle meine Verfolger sind gestorben[^bible-2627cb63-bb62-4ae7-9e7f-9ed5d6dddbd6]\. Die aber auf mich hofften, suchten mich, weil ich lebe\.
+Alle meine Verfolger sind gestorben, und jene suchten mich, die auf mich hofften, weil ich lebe\.
 
-Ich bin auferstanden und bin bei ihnen\. Durch ihren Mund werde ich sprechen\.
+Ich bin auferstanden und bin bei ihnen, und ich werde durch ihren Mund sprechen\.
 
-Denn sie haben ihre Verfolger verworfen, und ich legte ihnen das Joch meiner Liebe auf[^bible-979ebe97-04ae-4165-beec-e85b0ab9410c]\.
+Denn sie haben jene verworfen, die sie verfolgen, und ich habe das Joch meiner Liebe auf sie gelegt[^bible-979ebe97-04ae-4165-beec-e85b0ab9410c]\.
 
-Wie der Arm des Bräutigams auf der Braut ruht, so ruht mein Joch auf denen, die mich kennen[^bible-979ebe97-04ae-4165-beec-e85b0ab9410c]\.
+Wie der Arm des Bräutigams auf der Braut liegt, so liegt mein Joch auf denen, die mich kennen[^bible-979ebe97-04ae-4165-beec-e85b0ab9410c]\.
 
-Wie das Brautzelt unter den Hochzeitsgästen ausgespannt ist, so spannt sich meine Liebe über denen, die an mich glauben\.
+Wie das Brautgemach, das bei den Brautleuten aufgespannt ist, so breitet sich meine Liebe über denen aus, die an mich glauben\.
 
-Ich wurde nicht verworfen, auch wenn man mich für verworfen hielt\. Ich ging nicht zugrunde, auch wenn sie das von mir dachten\.
+Ich wurde nicht verworfen, auch wenn man es meinte, und ich ging nicht zugrunde, auch wenn sie das über mich dachten\.
 
-Das Totenreich sah mich und geriet in Not, und der Tod gab mich zurück und mit mir viele andere[^bible-9c960977-304e-4c43-8a32-5d600aad6e22]\.
+Die Scheol sah mich und geriet in Not, und der Tod spuckte mich wieder aus und viele mit mir[^bible-9c960977-304e-4c43-8a32-5d600aad6e22]\.
 
-Ich war für ihn Essig und Bitteres und stieg mit ihm hinab, so weit seine Tiefe reichte\.
+Essig und Galle wurde ich für ihn, und ich stieg mit ihm hinab, so weit seine Tiefe reichte\.
 
-Er ließ die Füße und den Kopf los, denn er konnte den Anblick meines Gesichts nicht ertragen\.
+Füße und Kopf ließ er los, denn er konnte mein Gesicht nicht ertragen\.
 
-Mitten unter seinen Toten schuf ich eine Gemeinschaft von Lebenden\. Ich sprach zu ihnen mit lebendigen Lippen[^bible-3a48d8ad-af46-49be-a9a1-a2feb5ff1ce7], damit mein Wort nicht ohne Wirkung bliebe[^bible-4ffc02fd-d6ea-42b4-b78a-0c785a52f6e4]\.
+Mitten unter seinen Toten bildete ich eine Versammlung von Lebenden und sprach zu ihnen mit lebendigen Lippen[^bible-e8524904-c1dc-5cca-b157-659ce90609e0], damit mein Wort nicht leer bleibe[^bible-4ffc02fd-d6ea-42b4-b78a-0c785a52f6e4]\.
 
-Da liefen die Toten zu mir und riefen: „Hab Erbarmen mit uns, Sohn Gottes\!
+Da liefen die Toten zu mir, riefen und sagten: „Hab Erbarmen mit uns, Sohn Gottes\!
 
-Handle an uns nach deiner Güte und führe uns aus den Fesseln der Finsternis heraus[^bible-8aa905a1-34fd-449b-b90d-32a1169bd854]\.
+Handle an uns nach deiner Güte und führ uns heraus aus den Fesseln der Finsternis[^bible-8aa905a1-34fd-449b-b90d-32a1169bd854]\!
 
-Öffne uns die Tür, durch die wir zu dir hinausgehen können\. Denn wir sehen, dass unser Tod dir nicht nahekommt\.
+Öffne uns die Tür, durch die wir zu dir hinausgehen können\! Denn wir sehen, dass unser Tod dir nicht nahekommt\.
 
-Mögen auch wir mit dir gerettet werden, denn du bist unser Retter\.“
+Lass auch uns mit dir gerettet werden, denn du bist unser Retter\!“
 
-Ich aber hörte ihre Stimme und nahm ihren Glauben in mein Herz auf\.
+Ich aber hörte ihre Stimme und legte ihren Glauben in mein Herz\.
 
-Ich legte meinen Namen auf ihr Haupt, denn sie sind als Freie geboren und gehören mir\. Halleluja\!
+Und ich legte meinen Namen auf ihren Kopf, denn sie sind Freie und gehören mir\. Halleluja\!
 
 ## Bibelverweise
 
-[^bible-2627cb63-bb62-4ae7-9e7f-9ed5d6dddbd6]: Ex 4,19
-[^bible-3a48d8ad-af46-49be-a9a1-a2feb5ff1ce7]: 1Petr 4,6
 [^bible-4ffc02fd-d6ea-42b4-b78a-0c785a52f6e4]: Jes 55,11
 [^bible-8aa905a1-34fd-449b-b90d-32a1169bd854]: Jes 42,7
 [^bible-979ebe97-04ae-4165-beec-e85b0ab9410c]: Mt 11,29–Mt 11,30
 [^bible-9c960977-304e-4c43-8a32-5d600aad6e22]: Mt 27,52–Mt 27,53
+[^bible-e8524904-c1dc-5cca-b157-659ce90609e0]: 1Petr 3,19

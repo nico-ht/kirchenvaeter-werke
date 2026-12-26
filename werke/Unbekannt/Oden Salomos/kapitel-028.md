@@ -9,20 +9,20 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Schöpft euch Wasser aus der lebendigen Quelle des Herrn[^bible-f9dfd216-436e-40a2-9482-c879d5c76db0], denn sie wurde für euch geöffnet\.
 
-Kommt alle, die ihr Durst habt, und trinkt[^bible-6c138059-e2bd-4ab9-b7f6-40bcef1e35d1]; findet Ruhe an der Quelle des Herrn\.
+Kommt alle, ihr Durstigen, nehmt einen Trank[^bible-6c138059-e2bd-4ab9-b7f6-40bcef1e35d1] und ruht aus an der Quelle des Herrn\.
 
-Denn sie ist schön und rein und schenkt der Seele Ruhe\.
+Denn sie ist schön und rein und gibt der Seele Ruhe\.
 
-Ihr Wasser ist ja viel süßer als Honig, und die Wabe der Bienen kommt ihm nicht gleich[^bible-cf8f92b9-e18c-4165-a81b-583d66b50280]\.
+Denn ihr Wasser ist viel süßer als Honig, und die Wabe der Bienen lässt sich nicht mit ihr vergleichen[^bible-a5ad212d-2407-53d4-acf8-f652033204f9]\.
 
-Denn sie floss von den Lippen des Herrn, und ihr Name stammt aus dem Herzen des Herrn\.
+Denn sie kam aus den Lippen des Herrn hervor, und aus dem Herzen des Herrn erhielt sie ihren Namen\.
 
-Sie kam, grenzenlos und unsichtbar, und man kannte sie nicht, bis sie in die Mitte gegeben wurde\.
+Und sie kam grenzenlos und unsichtbar, und bis sie in die Mitte gegeben wurde, kannte man sie nicht\.
 
-Selig sind alle, die daraus getrunken und darin Ruhe gefunden haben\. Halleluja\!
+Selig sind die, die daraus getrunken und in ihr Ruhe gefunden haben\. Halleluja\!
 
 ## Bibelverweise
 
 [^bible-6c138059-e2bd-4ab9-b7f6-40bcef1e35d1]: Jes 55,1
-[^bible-cf8f92b9-e18c-4165-a81b-583d66b50280]: Ps 19,11
+[^bible-a5ad212d-2407-53d4-acf8-f652033204f9]: Ps 18,11
 [^bible-f9dfd216-436e-40a2-9482-c879d5c76db0]: Jes 12,3

@@ -7,50 +7,50 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-58226f51-0a1f-42a3-468b-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wie die Flügel der Tauben über ihren Jungen liegen und die Schnäbel der Jungen denen der Tauben zugewandt sind, so liegen auch die Flügel des Geistes über meinem Herzen\.
+Wie die Flügel der Tauben über ihren Jungen liegen und die Schnäbel ihrer Jungen zu ihren Schnäbeln gewandt sind, so liegen auch die Flügel des Geistes über meinem Herzen\.
 
-Mein Herz freut sich und hüpft, wie ein Kind im Leib seiner Mutter hüpft[^bible-e483b105-ee3b-4fc0-988b-21931f5f0973]\.
+Mein Herz freut sich und hüpft wie ein Kind, das im Leib seiner Mutter hüpft[^bible-326042f7-75d4-503b-b712-d30080e635a0]\.
 
-Ich habe vertraut, darum fand ich auch Ruhe[^bible-2049f02c-3066-4634-8206-488dc0d03231]\. Denn der, dem ich vertraut habe, ist treu\.
+Ich habe geglaubt, darum fand ich auch Ruhe[^bible-22a9be0c-bade-5fdd-808f-47922af7bb9b], denn treu ist der, an den ich geglaubt habe\.
 
-Er hat mich reich gesegnet, und mein Haupt ist bei ihm\.
+Er hat mich reichlich gesegnet, und mein Haupt ist bei ihm\.
 
-Kein Dolch wird mich von ihm trennen, auch kein Schwert[^bible-4e613e98-b281-40ae-94fc-003d426155da]\.
+Kein Dolch wird mich von ihm trennen und auch kein Schwert[^bible-4e613e98-b281-40ae-94fc-003d426155da]\.
 
-Denn ich war bereit, ehe das Verderben kam, und wurde auf seine unvergänglichen Flügel gesetzt\.
+Denn ich war bereit, bevor das Verderben kam, und wurde auf seine unvergänglichen Flügel gesetzt\.
 
-Das Leben ohne Tod umfing mich und küsste mich\.
+Das unsterbliche Leben umarmte mich und küsste mich\.
 
-Aus diesem Leben stammt der Geist in mir\. Er kann nicht sterben, denn er ist Leben\.
+Aus ihm stammt der Geist in mir, und er kann nicht sterben, weil er Leben ist\.
 
 Die mich sahen, staunten, weil ich verfolgt wurde\.
 
-Sie dachten, ich sei verschlungen worden, denn ich erschien ihnen wie einer der Verlorenen\.
+Sie meinten, ich sei verschlungen worden, denn ich sah für sie aus wie einer der Verlorenen\.
 
-Aber das Unrecht, das ich erlitt, wurde mir zur Rettung\.
+Doch die Unterdrückung, die ich erlitt, wurde mir zur Rettung\.
 
-Ich aber wurde von ihnen verachtet, weil kein Neid in mir war\.
+Ich wurde zum Gegenstand ihrer Verachtung, weil kein Neid in mir war\.
 
-Weil ich allen Gutes tat, wurde ich gehasst\.
+Weil ich jedem Gutes tat, wurde ich gehasst\.
 
-Sie umringten mich wie unbändige Hunde[^bible-e6f451ee-3d61-4aff-8f51-f44b8697bffa], die ohne Verstand auf ihre Herren losgehen\.
+Sie umringten mich wie tollwütige Hunde[^bible-225fed96-fce3-5255-adb1-92176edde289], die ohne Verstand auf ihre Herren losgehen\.
 
 Denn ihre Gesinnung ist verdorben und ihr Denken verkehrt\.
 
-Ich aber hielt Wasser in meiner Rechten und ertrug ihre Bitterkeit mit meiner Süße\.
+Ich aber hielt Wasser in meiner Rechten und ertrug ihre Bitterkeit durch meine Süße\.
 
-Ich ging nicht zugrunde, denn ich war nicht ihr Bruder; auch meine Geburt war ja nicht wie ihre\.
+Und ich ging nicht zugrunde, weil ich nicht ihr Bruder war, denn auch meine Geburt war nicht wie ihre\.
 
-Sie suchten meinen Tod und fanden ihn nicht, denn ich war älter als ihre Erinnerung\. Vergeblich warfen sie das Los über mich[^bible-e82e3e7e-11b4-4fd4-9dc4-bf6a6b1ffa28]\.
+Sie suchten meinen Tod und fanden ihn nicht, denn ich war älter als ihre Erinnerung\. Vergeblich warfen sie das Los über mich[^bible-773717d0-babf-5042-9dcc-c2f497ae2833]\.
 
-Und die nach mir kamen, versuchten vergeblich, die Erinnerung an den auszulöschen, der vor ihnen war\.
+Und die nach mir kamen, suchten umsonst das Andenken dessen auszulöschen, der vor ihnen war\.
 
-Denn dem Plan des Höchsten kann niemand zuvorkommen, und sein Herz übertrifft alle Weisheit\. Halleluja\!
+Denn niemand kann dem Plan des Höchsten zuvorkommen, und sein Herz übertrifft alle Weisheit\. Halleluja\!
 
 ## Bibelverweise
 
-[^bible-2049f02c-3066-4634-8206-488dc0d03231]: Ps 116,10
+[^bible-225fed96-fce3-5255-adb1-92176edde289]: Ps 21,17
+[^bible-22a9be0c-bade-5fdd-808f-47922af7bb9b]: Hebr 4,3
+[^bible-326042f7-75d4-503b-b712-d30080e635a0]: Lk 1,41
 [^bible-4e613e98-b281-40ae-94fc-003d426155da]: Röm 8,35
-[^bible-e483b105-ee3b-4fc0-988b-21931f5f0973]: Lk 1,44
-[^bible-e6f451ee-3d61-4aff-8f51-f44b8697bffa]: Ps 22,17
-[^bible-e82e3e7e-11b4-4fd4-9dc4-bf6a6b1ffa28]: Ps 22,19
+[^bible-773717d0-babf-5042-9dcc-c2f497ae2833]: Ps 21,19

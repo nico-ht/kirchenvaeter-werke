@@ -7,16 +7,16 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-4a7b23b4-0606-4cc9-4692-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Sanft ließ der Herr seinen Tau auf mich fallen und stellte die Wolke des Friedens über mein Haupt\.
+Der feine Tau des Herrn überschattete mich sanft, und er stellte eine Wolke des Friedens über meinen Kopf\.
 
-Sie behütete mich zu jeder Zeit und war meine Rettung\.
+Sie behütete mich zu jeder Zeit und wurde mir zur Rettung\.
 
-Alle Dinge erbebten und gerieten in Schrecken, und aus ihnen gingen Rauch und Gericht hervor\.
+Alle Dinge bebten und erschraken, und aus ihnen gingen Rauch und Gericht hervor\.
 
-Ich aber blieb ruhig in der Schar des Herrn\. Er war mir mehr als Schatten und mehr als ein Fundament\.
+Ich aber blieb still in der Schar des Herrn\. Er war mir mehr als ein Schatten und mehr als ein Fundament\.
 
 Wie ein Kind von seiner Mutter wurde ich getragen, und der Tau des Herrn gab mir Milch\.
 
-Durch seine Gabe wuchs ich heran und fand Ruhe in seiner Vollendung\.
+Durch seine Gabe wuchs ich heran und fand Ruhe in seiner Vollkommenheit\.
 
-Ich breitete die Hände aus, als meine Seele emporstieg, und sie wandte sich dem Höchsten zu\. Bei ihr fand sie Rettung\. Halleluja\!
+Ich streckte meine Hände aus beim Aufstieg meiner Seele\. Sie richtete sich zum Höchsten hin aus und wurde bei ihm gerettet\. Halleluja\!

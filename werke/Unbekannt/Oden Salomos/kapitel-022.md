@@ -7,36 +7,36 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-dfac8caa-c015-4b9f-4687-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Eine Taube flog über dem Haupt unseres Herrn, des Messias[^bible-47649e5f-e0d8-410f-a763-e89f57b8a4c0], denn er war ihr Haupt\.
+Eine Taube flog über das Haupt unseres Herrn, des Messias[^bible-47649e5f-e0d8-410f-a763-e89f57b8a4c0], denn er war ihr Haupt\.
 
 Sie sang über ihm, und ihre Stimme war zu hören\.
 
-Die Bewohner fürchteten sich, und die Fremden erbebten\.
+Die Bewohner bekamen Angst, und die Fremden erzitterten\.
 
-Der Vogel breitete seine Flügel aus, und alles Kriechgetier starb in seinem Schlupfloch\.
+Der Vogel ließ seine Flügel sinken, und alles Kriechgetier starb in seinem Loch\.
 
-Die Abgründe taten sich auf[^bible-19cd467f-674d-4442-8003-d9149dca66ff] und wurden bedeckt\. Sie suchten den Herrn wie Frauen in den Wehen\.
+Die Abgründe taten sich auf[^bible-0d6f079b-f669-5cba-9083-a762eaaea7ab] und wurden wieder zugedeckt, und sie suchten den Herrn wie Frauen in den Wehen\.
 
-Er wurde ihnen nicht zur Speise gegeben, denn er gehörte ihnen nicht\.
+Er wurde ihnen nicht zur Speise gegeben, denn er gehörte nicht ihnen\.
 
-Die Abgründe aber versanken im Siegel des Herrn und gingen in jenem Plan zugrunde, in dem sie von Anfang an ihr Dasein hatten\.
+Die Abgründe aber versanken im Untertauchen des Herrn und gingen in jenem Gedanken zugrunde, in dem sie von Anfang an waren\.
 
-Denn sie lagen von Anfang an in den Wehen, und am Ende ihrer Wehen stand das Leben\.
+Denn sie verdarben von Anfang an, und das Ende ihres Verderbens war das Leben\.
 
-Alles, was an ihnen mangelhaft war, ging zugrunde, denn sie konnten kein Wort vorbringen, durch das sie hätten bestehen können\.
+Alles, was an ihnen mangelhaft war, ging zugrunde, denn sie hatten kein Wort vorzubringen, durch das sie hätten bestehen können\.
 
-Der Herr vereitelte die Pläne aller, die keine Wahrheit hatten[^bible-2e6955c7-87e4-4d75-9b09-e56722b7e70f]\.
+Der Herr vernichtete die Gedanken all derer, bei denen keine Wahrheit ist[^bible-3de5d575-d34c-5e2c-a9fa-c19b9d173435]\.
 
-Denn denen, die sich in ihrem Herzen überhoben, fehlte es an Weisheit\.
+Denn denen, die sich in ihrem Herzen überhoben, fehlte die Weisheit\.
 
-Sie wurden verworfen, weil sie keine Wahrheit hatten\.
+Sie wurden verworfen, weil bei ihnen keine Wahrheit war\.
 
 Denn der Herr zeigte seinen Weg und breitete seine Gnade aus\.
 
-Wer sie erkannt hat, kennt seine Reinheit\. Halleluja\!
+Und die sie erkannt haben, kennen seine Heiligkeit\. Halleluja\!
 
 ## Bibelverweise
 
-[^bible-19cd467f-674d-4442-8003-d9149dca66ff]: Gen 7,11
-[^bible-2e6955c7-87e4-4d75-9b09-e56722b7e70f]: Ps 33,10
+[^bible-0d6f079b-f669-5cba-9083-a762eaaea7ab]: Ps 17,16
+[^bible-3de5d575-d34c-5e2c-a9fa-c19b9d173435]: Ps 32,10
 [^bible-47649e5f-e0d8-410f-a763-e89f57b8a4c0]: Mt 3,16

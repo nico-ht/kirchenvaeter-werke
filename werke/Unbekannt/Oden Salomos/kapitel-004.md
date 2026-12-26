@@ -9,43 +9,41 @@ Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). �
 
 Wie der Wind durch die Leier streicht und die Saiten sprechen,
 
-so spricht der Geist des Herrn durch meine Glieder[^bible-bf7b2323-82c0-4abb-8ad3-23e17f0d02b6], und ich spreche aus seiner Liebe\.
+so spricht der Geist des Herrn in meinen Gliedern, und ich spreche in seiner Liebe\.
 
-Denn er vernichtet, was fremd ist, und alles gehört dem Herrn\.
+Denn er vernichtet alles Fremde, und alles gehört dem Herrn\.
 
-Denn so war es von Anfang an, und so wird es bis zum Ende sein,
+Denn so war es von Anfang an, und so bleibt es bis zum Ende,
 
-damit ihm nichts entgegensteht und sich nichts gegen ihn erhebt\.
+damit ihm nichts entgegensteht und nichts sich gegen ihn erhebt\.
 
-Der Herr ließ seine Erkenntnis wachsen\. Ihm war viel daran gelegen, dass erkannt werde, was uns durch seine Gnade gegeben wurde[^bible-0b5bf567-3f24-4ef3-9097-9b7389e46e29]\.
+Der Herr hat seine Erkenntnis gemehrt und eiferte darum, dass bekannt wird, was uns durch seine Gnade geschenkt wurde\.
 
-Seinen Lobpreis gab er uns um seines Namens willen; unsere Geister preisen seinen heiligen Geist\.
+Seinen Lobpreis gab er uns um seines Namens willen, und unsere Geister preisen seinen heiligen Geist\.
 
-Denn ein Bach trat hervor und wurde zu einem großen, breiten Fluss[^bible-66a3f5c3-9ad2-41fe-8456-5b0cd399b11c]\. Er riss alles mit, zermalmte es und brachte es zum Tempel\.
+Denn ein Bach brach hervor und wurde zu einem großen, breiten Strom[^bible-d9f62cb2-dc13-551b-aec7-9f3a3fc874dc]\. Er riss alles mit, zermalmte es und trug es zum Tempel\.
 
-Die Dämme der Menschen konnten ihn nicht aufhalten, und auch die Kunst derer nicht, die Wasser stauen\.
+Keine Dämme der Menschen konnten ihn aufhalten, und auch nicht die Künste derer, die Wasser eindämmen\.
 
-Denn er breitete sich über die ganze Erde aus und füllte alles\.
+Denn er breitete sich über die ganze Erde aus und erfüllte alles\.
 
-Alle Durstigen auf der Erde tranken, und ihr Durst wich und erlosch\.
+Alle Durstigen auf der Erde tranken, und ihr Durst löste sich und erlosch\.
 
-Denn den Trank hatte der Höchste gegeben\.
+Denn vom Höchsten war der Trank gegeben\.
 
 Selig sind also die Diener dieses Tranks, denen sein Wasser anvertraut wurde\.
 
-Sie erfrischten ausgedörrte Lippen und richteten den erschlafften Willen auf\.
+Sie erquickten trockene Lippen und richteten den erschlafften Willen wieder auf\.
 
-Seelen, die schon zu entweichen drohten, bewahrten sie vor dem Tod\.
+Seelen, die schon kurz davor waren auszufahren, hielten sie vor dem Tod zurück\.
 
-Glieder, die herabgesunken waren, streckten sie und richteten sie auf\.
+Glieder, die zusammengebrochen waren, streckten sie gerade und richteten sie auf\.
 
-Sie gaben ihnen Kraft für ihr Kommen und Licht für ihre Augen\.
+Sie gaben Kraft für ihr Kommen und Licht für ihre Augen\.
 
-Denn jeder erkannte sie im Herrn, und sie lebten vom lebendigen Wasser der Ewigkeit[^bible-1f02bbbc-74c6-4405-b929-3a19f50e2e68]\. Halleluja\!
+Denn jeder erkannte sie im Herrn, und sie lebten durch das lebendige Wasser der Ewigkeit[^bible-1f02bbbc-74c6-4405-b929-3a19f50e2e68]\. Halleluja\!
 
 ## Bibelverweise
 
-[^bible-0b5bf567-3f24-4ef3-9097-9b7389e46e29]: 1Kor 2,12
 [^bible-1f02bbbc-74c6-4405-b929-3a19f50e2e68]: Joh 4,14
-[^bible-66a3f5c3-9ad2-41fe-8456-5b0cd399b11c]: Sir 24,30–Sir 24,31
-[^bible-bf7b2323-82c0-4abb-8ad3-23e17f0d02b6]: 2Sam 23,2
+[^bible-d9f62cb2-dc13-551b-aec7-9f3a3fc874dc]: Hes 47,1–Hes 47,5

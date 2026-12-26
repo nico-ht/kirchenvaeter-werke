@@ -7,49 +7,49 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-747b8989-80e5-4977-4686-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Freude gehört den Heiligen\. Wer sollte sich in sie kleiden, wenn nicht sie allein?
+Die Freude gehört den Heiligen – wer wird sie anziehen außer ihnen allein?
 
-Die Gnade gehört den Erwählten\. Wer sollte sie empfangen, wenn nicht die, die von Anfang an auf sie vertrauen?
+Die Gnade gehört den Auserwählten – wer wird sie empfangen außer denen, die von Anfang an auf sie vertrauen?
 
-Die Liebe gehört den Erwählten\. Wer sollte sich in sie kleiden, wenn nicht die, die sie von Anfang an besitzen?
+Die Liebe gehört den Auserwählten – wer wird sie anziehen außer denen, die sie von Anfang an besessen haben?
 
-Geht euren Weg in der Erkenntnis des Herrn\. Dann werdet ihr die Gnade des Herrn erkennen, die er ohne Missgunst gewährt, und seinen Jubel und die Vollkommenheit seiner Erkenntnis\.
+Geht in der Erkenntnis des Herrn, dann werdet ihr die Gnade des Herrn ohne Missgunst erkennen, seinen Jubel und die Vollkommenheit seiner Erkenntnis\.
 
-Sein Gedanke war wie ein Schreiben, und dessen Wille kam aus der Höhe herab\.
+Und sein Gedanke war wie ein Brief, und sein Wille stieg aus der Höhe herab\.
 
-Er wurde ausgesandt wie ein Pfeil, der mit Wucht vom Bogen geschossen wird\.
+Er wurde abgesandt wie ein Pfeil, der mit Gewalt vom Bogen geschossen wird\.
 
-Viele Hände fuhren nach dem Schreiben, um es zu packen, an sich zu nehmen und zu lesen\.
+Viele Hände stürzten sich auf den Brief, um ihn zu greifen, an sich zu nehmen und zu lesen\.
 
-Doch es entglitt ihren Fingern, und sie fürchteten sich vor ihm und vor dem Siegel darauf\.
+Doch er entglitt ihren Fingern, und sie fürchteten sich vor ihm und vor dem Siegel auf ihm\.
 
-Denn es stand ihnen nicht zu, sein Siegel zu lösen[^bible-f2579834-27e3-4025-9880-2dfd2981a1bd]: Die Macht, die auf dem Siegel lag, war ihnen überlegen\.
+Denn sie hatten keine Vollmacht, sein Siegel zu brechen[^bible-f2579834-27e3-4025-9880-2dfd2981a1bd], weil die Macht auf dem Siegel stärker war als sie\.
 
-Wer das Schreiben gesehen hatte, folgte ihm, um herauszufinden, wo es landen würde, wer es lesen und wer es hören würde\.
+Die ihn gesehen hatten, folgten dem Brief, um zu erfahren, wo er landet, wer ihn liest und wer ihn hört\.
 
-Ein Rad aber nahm das Schreiben auf, und auf ihm kam es heran\.
+Ein Rad aber nahm ihn auf, und auf ihm kam er heran\.
 
-Bei ihm war ein Zeichen, ein Zeichen des Reiches und der Herrschaft\.
+Bei ihm war ein Zeichen des Königreichs und der Herrschaft\.
 
-Alles, was das Rad ins Wanken brachte, mähte es ab und schnitt es entzwei\.
+Alles, was das Rad aufhalten wollte, mähte es nieder und schnitt es ab\.
 
-Viele, die sich ihm entgegenstellten, trug es zusammen und begrub sie\. Es entwurzelte viele Wälder
+Eine große Menge Gegner raffte es zusammen und begrub sie, es entwurzelte viele Wälder
 
-und bahnte einen breiten Weg\.
+und machte einen breiten Weg\. …
 
-Das Haupt stieg zu den Füßen hinab, denn bis zu den Füßen rollte das Rad mitsamt dem, was auf ihm herankam\.
+Das Haupt stieg zu den Füßen hinab, denn bis zu den Füßen rollte das Rad mitsamt dem, was auf ihm kam\.
 
-Es war ein Schreiben mit einem Befehl, denn alle Länder hatten sich versammelt\.
+Es war ein Brief des Befehls, weil alle Länder zusammen versammelt wurden\.
 
-Am Kopf des Schreibens erschien das Haupt, das offenbart wurde: der Sohn der Wahrheit vom höchsten Vater\.
+An seiner Spitze erschien das Haupt, das offenbart wurde: der Sohn der Wahrheit vom höchsten Vater\.
 
-Er erbte alles[^bible-30e7bb11-12bf-4185-a606-99527accedd6] und nahm es in Besitz\. Der Plan vieler aber wurde zunichte\.
+Er erbte alles[^bible-30e7bb11-12bf-4185-a606-99527accedd6] und nahm es in Besitz, und der Gedanke vieler wurde zunichte\.
 
-Alle Verführer aber wurden dreist und flohen\. Die Verfolger erloschen und wurden getilgt\.
+Alle Verführer aber wurden dreist und flohen, und die Verfolger erloschen und wurden ausgelöscht\.
 
-Das Schreiben aber wurde zu einem großen Buch, ganz und gar vom Finger Gottes geschrieben[^bible-99ece104-6ea1-4a0c-82b8-ada30acb9b22]\.
+Der Brief aber wurde zu einer großen Tafel, ganz und gar geschrieben vom Finger Gottes[^bible-99ece104-6ea1-4a0c-82b8-ada30acb9b22]\.
 
-Darauf stand der Name des Vaters und des Sohnes und des Heiligen Geistes[^bible-254afb03-3d5f-499a-99c8-8f246bc9f7a9], um in alle Ewigkeit zu herrschen\. Halleluja\!
+Und der Name des Vaters stand darauf und des Sohnes und des Heiligen Geistes[^bible-254afb03-3d5f-499a-99c8-8f246bc9f7a9], um zu herrschen von Ewigkeit zu Ewigkeit\. Halleluja\!
 
 ## Bibelverweise
 

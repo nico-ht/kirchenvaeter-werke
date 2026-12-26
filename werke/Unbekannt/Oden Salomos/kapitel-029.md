@@ -7,35 +7,35 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/oden-salomos#kapitel-e933b526-b645-44bf-468e-08df47d17c23).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Vor dem Herrn lösten sich die Abgründe auf, und vor seiner Erscheinung wich die Finsternis\.
+Die Abgründe schmolzen vor dem Herrn dahin, und die Finsternis wurde vor seinem Anblick hinweggenommen\.
 
-Der Irrtum ging in die Irre und ging an ihm zugrunde\. Die Verachtung fand keinen Weg und versank vor der Wahrheit des Herrn\.
+Der Irrtum irrte umher und ging durch ihn zugrunde, und die Verachtung fand keinen Weg mehr und versank vor der Wahrheit des Herrn\.
 
-Er öffnete den Mund und sprach Worte der Gnade und der Freude\. Er trug ein neues Loblied auf seinen Namen vor[^bible-7ab0fb3c-47e4-4f18-b59b-f35e59f0984e]\.
+Er öffnete seinen Mund und sprach Gnade und Freude, und er sprach ein neues Loblied auf seinen Namen[^bible-e2c08a47-2ed8-5dba-94f5-2ce33b51323a]\.
 
-Er erhob seine Stimme zum Höchsten und brachte die Kinder vor ihn, die in seiner Hand waren\.
+Er erhob seine Stimme zum Höchsten und brachte ihm die Kinder dar, die in seiner Hand waren\.
 
-Und sein Angesicht wurde gerechtfertigt, denn so hatte sein heiliger Vater es ihm gewährt\.
+Sein Angesicht wurde gerechtfertigt, denn so hatte sein heiliger Vater es ihm gegeben\.
 
-„Kommt heraus, ihr Bedrängten, und empfangt Freude\.
+„Kommt heraus, ihr Bedrängten, und empfangt Freude\!
 
-Empfangt durch die Gnade eure Seele als Erbe[^bible-7ba11ee3-b808-44d3-a9d2-3cc576a25e53] und nehmt das Leben an, das keinen Tod kennt\.
+Erbt eure Seele durch die Gnade[^bible-7ba11ee3-b808-44d3-a9d2-3cc576a25e53] und nehmt euch unsterbliches Leben\.
 
-Als ich dastand, sprachen sie mich schuldig, mich, der ich keine Schuld hatte\.
+Sie verurteilten mich, als ich dastand, obwohl ich nicht schuldig war\.
 
-Sie teilten meine Beute unter sich[^bible-3858accd-b568-481c-a1dd-2e2b1f726e4f], obwohl man ihnen nichts schuldete\.
+Sie teilten meine Beute unter sich[^bible-6e61ce80-fd10-5618-9007-8c17c6723d18], obwohl man ihnen nichts schuldete\.
 
-Ich aber hielt aus, schwieg und blieb still[^bible-7bbbd932-c777-48d0-96fa-b186108d904b], um mich nicht von ihnen erschüttern zu lassen\.
+Ich aber hielt stand, schwieg und blieb ruhig[^bible-7bbbd932-c777-48d0-96fa-b186108d904b], um mich von ihnen nicht erschüttern zu lassen\.
 
-Vielmehr stand ich unerschüttert wie ein fester Fels, gegen den rollende Steine prallen und der standhält\.
+Sondern ich stand unerschüttert wie ein fester Fels, der von Steinen und Wellen gepeitscht wird und standhält\.
 
-Aus Demut ertrug ich ihre Bitterkeit, um mein Volk zu erlösen und es als Erbe zu empfangen
+Ich ertrug ihre Bitterkeit in Demut, damit ich mein Volk rette und es als Erbe besitze
 
-und um die Verheißungen an die Erzväter nicht zunichtezumachen, denen ich die Erlösung ihrer Nachkommen verheißen hatte\.“ Halleluja\!
+und damit ich die Versprechen an die Erzväter nicht zunichtemache, denen ich die Rettung ihrer Nachkommen versprochen habe\.“ Halleluja\!
 
 ## Bibelverweise
 
-[^bible-3858accd-b568-481c-a1dd-2e2b1f726e4f]: Ps 22,19
-[^bible-7ab0fb3c-47e4-4f18-b59b-f35e59f0984e]: Ps 96,1–Ps 96,2
+[^bible-6e61ce80-fd10-5618-9007-8c17c6723d18]: Ps 21,19
 [^bible-7ba11ee3-b808-44d3-a9d2-3cc576a25e53]: Lk 21,19
 [^bible-7bbbd932-c777-48d0-96fa-b186108d904b]: Jes 53,7
+[^bible-e2c08a47-2ed8-5dba-94f5-2ce33b51323a]: Ps 39,4

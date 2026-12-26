@@ -13,24 +13,24 @@ Denn er ist meine Sonne\. Seine Strahlen richteten mich auf, und sein Licht vert
 
 In ihm gewann ich Augen und sah seinen heiligen Tag[^bible-3e3777d3-b430-4fbc-bf2c-a58fbe58a02b]\.
 
-Ich bekam Ohren und hörte seine Wahrheit\.
+Ohren wurden mir gegeben, und ich hörte seine Wahrheit\.
 
-Ein von Erkenntnis geprägtes Denken wurde mir zuteil, und in seiner Hand fand ich Wonne\.
+Der Gedanke der Erkenntnis kam zu mir, und durch ihn genoss ich Wonne\.
 
-Ich verließ den Weg des Irrtums, ging zu ihm und empfing von ihm Rettung, die er mir nicht missgönnte\.
+Den Weg des Irrtums verließ ich, ging zu ihm und empfing von ihm Rettung ohne Missgunst\.
 
-Er beschenkte mich, wie es seiner Freigebigkeit entsprach, und schuf mich nach der Größe seiner Schönheit\.
+Nach seiner Freigebigkeit gab er mir, und nach der Größe seiner Schönheit machte er mich\.
 
-Durch seinen Namen zog ich die Unvergänglichkeit an[^bible-f36483ee-f255-4f70-ba33-90574256a45c], und durch seine Gnade legte ich die Vergänglichkeit ab\.
+Ich zog die Unvergänglichkeit durch seinen Namen an[^bible-f36483ee-f255-4f70-ba33-90574256a45c] und legte die Vergänglichkeit durch seine Gnade ab\.
 
-Vor meinem Angesicht wurde der Tod vernichtet[^bible-b5c0a338-9459-48e5-ba34-c72aacb03593], und durch mein Wort nahm das Totenreich ein Ende\.
+Der Tod wurde vor meinem Gesicht vernichtet[^bible-2b3c9f18-b1a7-535d-a440-40b21c92df11], und die Scheol nahm durch mein Wort ein Ende\.
 
-Im Land des Herrn ging das Leben ohne Tod auf und wurde denen bekannt, die an ihn glauben\.
+Im Land des Herrn stieg das unsterbliche Leben auf und wurde seinen Gläubigen bekannt\.
 
-Allen, die auf ihn vertrauen, wurde es ungeschmälert geschenkt\. Halleluja\!
+Und ohne Schmälerung wurde es allen gegeben, die auf ihn vertrauen\. Halleluja\!
 
 ## Bibelverweise
 
+[^bible-2b3c9f18-b1a7-535d-a440-40b21c92df11]: 1Kor 15,26
 [^bible-3e3777d3-b430-4fbc-bf2c-a58fbe58a02b]: Joh 8,56
-[^bible-b5c0a338-9459-48e5-ba34-c72aacb03593]: 2Tim 1,10
 [^bible-f36483ee-f255-4f70-ba33-90574256a45c]: 1Kor 15,53
