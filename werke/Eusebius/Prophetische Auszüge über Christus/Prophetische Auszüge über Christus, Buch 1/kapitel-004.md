@@ -1,0 +1,25 @@
+# Prophetische Auszüge über Christus, Buch 1 – Kapitel 4: Bei Hagar spricht das Wort durch einen Engel, während es Vollkommenen unmittelbar erscheint
+
+Autor: Eusebius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/prophetische-auszuege-ueber-christus-buch-1#kapitel-782c52ba-783b-499b-2d18-08df602506a0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Und Hagar floh vor ihr[^bible-69ecb621-72aa-5df6-8d88-4d6aa4386ade]“ – offensichtlich vor Sara –, „ein Engel des Herrn aber fand sie an der Wasserquelle\.[^bible-387dc521-6b26-58f5-8dc1-bfc8cc9a9601]“ Und im Folgenden heißt es ein zweites Mal: „Der Engel des Herrn aber sprach zu ihr[^bible-8a0d584a-91a6-5a2b-be1d-0cb32a086c6c]“, und ein drittes Mal: „Der Engel des Herrn sprach zu ihr: ‚Ich werde deine Nachkommen überaus zahlreich machen, und vor lauter Menge wird man sie nicht zählen können‘[^bible-af01967b-9cfc-5c22-a300-2a20ddbcf79b]“, und abermals: „Der Engel des Herrn sprach zu ihr: ‚Siehe, du wirst schwanger werden und einen Sohn gebären, und du sollst ihm den Namen Ismael geben, denn der Herr hat auf deine Erniedrigung gehört\.‘[^bible-e50bc26f-cd83-5039-84ad-25e793f14345]“ Und nach all diesen Worten heißt es: „Und sie nannte den Namen des Herrn, der zu ihr sprach: ‚Du bist der Gott, der mich angesehen hat\.‘[^bible-d66275cd-5a90-5fd6-840e-cb3a97907ad7]“ Wäre der, der der umherirrenden Hagar erschien, nicht auch von der heiligen Schrift selbst als Herr bezeichnet worden in dem Wort „Und sie nannte den Namen des Herrn, der zu ihr sprach[^bible-d66275cd-5a90-5fd6-840e-cb3a97907ad7]“, hätte jemand meinen können, Hagar habe den Engel irrtümlich für Gott gehalten\. Nun aber bezeugt die Schrift, dass es der Herr war, der durch den zuvor genannten Engel Bescheid gab, durch den er – da er ja Herr und Gott ist – auf eine ihm selbst angemessene Weise sagte: „Ich werde deine Nachkommen überaus zahlreich machen\.[^bible-af01967b-9cfc-5c22-a300-2a20ddbcf79b]“ Denn dies zu sagen, stünde allein Gott zu, nicht aber einem Engel\. Es liegt nahe, dass auch Hagar gerade auf dieses Wort geachtet, verstanden hat, dass eine solche Stimme nur von Gott kommen kann, und darum sagte: „Du bist der Gott, der mich angesehen hat\.[^bible-d66275cd-5a90-5fd6-840e-cb3a97907ad7]“ Aber auch ein zweites Mal, als sie mit ihrem Sohn flieht, steht geschrieben: „Da rief ein Engel Gottes Hagar vom Himmel her[^bible-21840af9-2b68-58f6-ba97-fdc1bc8d2eb1]“ und sagte ihr das Aufgezeichnete, worin auch das Wort steht: „denn zu einem Volk werde ich es machen[^bible-615f64a1-d03f-5cb1-a25b-2bbfbaffdf96]“ – offensichtlich das Kind\. Auch dies zu sagen, wäre für einen Engel nicht glaubwürdig, denn abermals handelt es sich um eine Verheißung Gottes\.
+
+Welches Herrn Namen nannte Hagar also „Du bist der Gott, der mich angesehen hat[^bible-d66275cd-5a90-5fd6-840e-cb3a97907ad7]“, zumal die Schrift auch hier beim Wort „Herr“ im Hebräischen den Namen mit den vier Buchstaben enthält? Offenkundig geht aus dem zuvor Dargelegten hervor, dass es der Name des Wortes ist, das im Anfang bei Gott war[^bible-64241453-1b60-55c7-bad9-64449c499867]\. Es ist stets zugegen, wacht von Anfang an über die Dinge der Menschen und lenkt sie\. Den herausragenden und vollkommenen Männern wie Abraham, Isaak und Jakob gewährte es die Erscheinungen selbst und unmittelbar\. Bei denen aber, die hinter deren Tugend zurückbleiben – wie Lot sowie Gideon und Manoe im Buch der Richter und alle, die diesen ähnlich sind –, bediente es sich der ihm unterstellten göttlichen Engel als Diener und Gehilfen und übermittelte ihnen durch sie auf vielerlei Art und Weise[^bible-9e36e57c-c9be-5fb8-811e-70758a9d9e0f] die Verheißungen\. Auf diese Weise erteilt es also auch der Hagar, da sie noch nicht imstande war, die Erscheinung des göttlichen Wortes selbst zu fassen, durch den Engel die aufgezeichneten Verheißungen\. Zudem erscheint es auch dem Jakob durch Engel\. Doch achte darauf, dass es auch dies am Anfang so tut, als würde er noch eingeführt, ihm aber, nachdem er fortgeschritten und zur Vollkommenheit gelangt ist, seinen eigenen Umgang unverhüllt und ohne Schleier gewährt – nicht mehr durch Engel und Dolmetscher, sondern er selbst unmittelbar: der Herr und Gott, das Wort, das nach der Gottheit des Vaters den zweiten Rang einnimmt, würdigt ihn seiner eigenen Erscheinung\.
+
+## Bibelverweise
+
+[^bible-21840af9-2b68-58f6-ba97-fdc1bc8d2eb1]: Gen 21,17
+[^bible-387dc521-6b26-58f5-8dc1-bfc8cc9a9601]: Gen 16,7
+[^bible-615f64a1-d03f-5cb1-a25b-2bbfbaffdf96]: Gen 21,18
+[^bible-64241453-1b60-55c7-bad9-64449c499867]: Joh 1,1
+[^bible-69ecb621-72aa-5df6-8d88-4d6aa4386ade]: Gen 16,6
+[^bible-8a0d584a-91a6-5a2b-be1d-0cb32a086c6c]: Gen 16,9
+[^bible-9e36e57c-c9be-5fb8-811e-70758a9d9e0f]: Hebr 1,1
+[^bible-af01967b-9cfc-5c22-a300-2a20ddbcf79b]: Gen 16,10
+[^bible-d66275cd-5a90-5fd6-840e-cb3a97907ad7]: Gen 16,13
+[^bible-e50bc26f-cd83-5039-84ad-25e793f14345]: Gen 16,11
