@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-bb8a77c7-d443-4c7a-0fbc-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Auch Väter sollen ihren Kindern gegenüber nicht hart sein\. Der Apostel Paulus an die Epheser: „Und ihr Väter, reizt eure Kinder nicht zum Zorn, sondern erzieht sie durch die Unterweisung und Zurechtweisung des Herrn\.[^bible-802246f7-ad5e-463f-817a-1a760cb4d96a]“
+Auch Väter sollen nicht hart zu ihren Kindern sein\. Der Apostel Paulus an die Epheser: „Und ihr Väter, reizt eure Kinder nicht zum Zorn, sondern zieht sie auf in der Unterweisung und Zurechtweisung des Herrn\.[^bible-802246f7-ad5e-463f-817a-1a760cb4d96a]“
 
 ## Bibelverweise
 

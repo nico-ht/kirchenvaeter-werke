@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-b7034a46-d5ce-498c-0fd1-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nicht alles, was erlaubt ist, soll man auch tun\. Der Apostel Paulus im ersten Brief an die Korinther: „Alles ist erlaubt, aber nicht alles ist nützlich\. Alles ist erlaubt, aber nicht alles baut auf\.[^bible-4fa2f3e5-5872-4b37-9fe5-772590051fbf]“
+Nicht alles, was erlaubt ist, soll man auch tun\. Der Apostel Paulus im ersten Brief an die Korinther: „Alles ist erlaubt, aber nicht alles nützt\. Alles ist erlaubt, aber nicht alles baut auf\.[^bible-4fa2f3e5-5872-4b37-9fe5-772590051fbf]“
 
 ## Bibelverweise
 

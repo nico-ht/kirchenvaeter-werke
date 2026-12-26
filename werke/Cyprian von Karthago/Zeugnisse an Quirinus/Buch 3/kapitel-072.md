@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-bb1c97b3-0fb4-4b23-0fbd-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Sklaven sollen, wenn sie zum Glauben gekommen sind, ihren irdischen Herren umso mehr dienen\. Paulus an die Epheser: „Ihr Sklaven, gehorcht euren irdischen Herren mit Furcht und Zittern, mit aufrichtigem Herzen wie Christus\. Dient nicht nur, wenn man euch sieht, als wolltet ihr Menschen gefallen, sondern als Sklaven Christi\.[^bible-aa81c37b-b8ef-4698-bddd-2258363d9196]“
+Sklaven sollen, wenn sie zum Glauben gekommen sind, ihren leiblichen Herren umso mehr dienen\. Paulus an die Epheser: „Sklaven, gehorcht euren leiblichen Herren mit Furcht und Zittern, in Aufrichtigkeit eures Herzens wie Christus, nicht nur zum Schein dienend, als wolltet ihr Menschen gefallen, sondern als Sklaven Christi\.[^bible-aa81c37b-b8ef-4698-bddd-2258363d9196]“
 
 ## Bibelverweise
 

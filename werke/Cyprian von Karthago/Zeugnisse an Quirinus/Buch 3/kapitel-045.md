@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-13c25c3e-8ef9-4383-0fa3-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Hoffnung gilt dem Zukünftigen; deshalb muss sich der Glaube im Blick auf das Verheißene in Geduld üben\. Der Apostel Paulus im Brief an die Römer: „In der Hoffnung sind wir gerettet\. Eine Hoffnung aber, die man sieht, ist keine Hoffnung\. Denn was jemand sieht, warum hofft er darauf? Wenn wir aber auf das hoffen, was wir nicht sehen, warten wir geduldig darauf\.[^bible-80e2593b-1011-46b8-9796-787e24d4c102]“
+Die Hoffnung richtet sich auf Zukünftiges, und deshalb muss der Glaube im Blick auf das Verheißene geduldig sein\. Der Apostel Paulus an die Römer: „Durch Hoffnung sind wir gerettet worden\. Eine Hoffnung aber, die man sieht, ist keine Hoffnung\. Denn was jemand sieht, warum hofft er noch darauf? Wenn wir aber auf das hoffen, was wir nicht sehen, warten wir geduldig darauf\.[^bible-80e2593b-1011-46b8-9796-787e24d4c102]“
 
 ## Bibelverweise
 

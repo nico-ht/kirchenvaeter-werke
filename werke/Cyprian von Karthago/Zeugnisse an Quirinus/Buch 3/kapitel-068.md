@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-277213f5-9b78-4209-0fb9-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Man muss sich von dem fernhalten, der ungeordnet und entgegen der Unterweisung lebt[^bible-909c7d90-54cd-4caa-843f-d6585d77a882]\. Der Apostel Paulus an die Thessalonicher: „Wir gebieten euch aber im Namen unseres Herrn Jesus Christus, euch von allen Brüdern fernzuhalten, die ein ungeordnetes Leben führen und nicht der Überlieferung folgen, die sie von uns empfangen haben\.[^bible-909c7d90-54cd-4caa-843f-d6585d77a882]“ Ebenso im Psalm: „Wenn du einen Dieb sahst, liefst du mit ihm mit und teiltest dein Los mit Ehebrechern\.[^bible-0f1113a8-fff3-4e26-bf90-6db3678c47b7]“
+Man muss sich von dem zurückziehen, der ungeordnet und gegen die Unterweisung lebt\. Der Apostel Paulus an die Thessalonicher: „Wir gebieten euch aber im Namen unseres Herrn Jesus Christus, dass ihr euch von allen Brüdern fernhaltet, die ungeordnet leben und nicht nach der Überlieferung, die sie von uns empfangen haben\.[^bible-909c7d90-54cd-4caa-843f-d6585d77a882]“ Ebenso im 49\. Psalm: „Wenn du einen Dieb sahst, liefst du zugleich mit ihm, und mit Ehebrechern teiltest du dein Los\.[^bible-0f1113a8-fff3-4e26-bf90-6db3678c47b7]“
 
 ## Bibelverweise
 

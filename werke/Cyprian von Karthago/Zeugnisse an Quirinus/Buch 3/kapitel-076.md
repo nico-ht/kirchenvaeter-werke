@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-7f50319b-7a79-4535-0fc1-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Einen Älteren soll man nicht leichtfertig anklagen[^bible-047707ef-69d3-4882-9350-190dc35797cb]\. Der Apostel Paulus im ersten Brief an Timotheus: „Nimm keine Anklage gegen einen Älteren an\.[^bible-047707ef-69d3-4882-9350-190dc35797cb]“
+Einen Älteren soll man nicht leichtfertig anklagen\. Der Apostel Paulus im ersten Brief an Timotheus: „Gegen einen Älteren nimm keine Anklage an\.[^bible-047707ef-69d3-4882-9350-190dc35797cb]“
 
 ## Bibelverweise
 

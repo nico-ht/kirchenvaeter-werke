@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-346d9ed6-9000-4f55-0fe3-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ohrenbläser sind verflucht[^bible-9cddae8d-b46f-4ac9-bbd2-3a8fa2abf8f9]\. Im Buch Jesus Sirach heißt es: „Verflucht ist der Ohrenbläser und Doppelzüngige, denn er hat viele, die in Frieden lebten, in Unruhe versetzt\.[^bible-9cddae8d-b46f-4ac9-bbd2-3a8fa2abf8f9]“
+Einflüsterer sind verflucht\. Im Buch Jesus Sirach: „Verflucht ist der Einflüsterer und der Doppelzüngige, denn er hat viele, die Frieden hatten, in Unruhe gebracht\.[^bible-9cddae8d-b46f-4ac9-bbd2-3a8fa2abf8f9]“
 
 ## Bibelverweise
 

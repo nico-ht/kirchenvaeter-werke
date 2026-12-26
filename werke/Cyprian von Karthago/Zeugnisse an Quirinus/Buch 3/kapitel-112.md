@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-15f777e4-728a-4969-0fe5-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Diejenigen, die in dieser Welt mehr Macht besessen haben, werden strenger gerichtet\. Im Buch Jesus Sirach heißt es: „Ein äußerst hartes Gericht wird über die ergehen, die an der Spitze stehen\. Denn dem Geringen wird Erbarmen gewährt, die Mächtigen aber werden gewaltige Qualen erleiden\.[^bible-0b95a0a7-3cc4-49f7-9380-71ed7c2e8e33]“ Ebenso im zweiten Psalm: „Und nun, ihr Könige, kommt zur Einsicht; lasst euch belehren, die ihr über die Erde richtet\.[^bible-bc93bf6d-2937-4818-bb25-3a45a8c76f5c]“
+Diejenigen, die in dieser Welt mehr Macht hatten, werden strenger gerichtet\. Im Buch Jesus Sirach: „Ein äußerst hartes Gericht wird über jene ergehen, die an der Spitze stehen\. Denn dem Geringen wird Barmherzigkeit gewährt, die Mächtigen aber werden gewaltig Qualen erleiden\.[^bible-0b95a0a7-3cc4-49f7-9380-71ed7c2e8e33]“ Ebenso im zweiten Psalm: „Und nun, ihr Könige, begreift und lasst euch belehren, die ihr die Erde richtet\.[^bible-bc93bf6d-2937-4818-bb25-3a45a8c76f5c]“
 
 ## Bibelverweise
 

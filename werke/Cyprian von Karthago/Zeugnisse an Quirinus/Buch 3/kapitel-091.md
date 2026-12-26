@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-ea09d5d8-b71a-40f4-0fd0-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Jeder wird nur so weit versucht, wie er es ertragen kann[^bible-3b44cc30-43df-4f39-a0f0-299d773ce30b]\. Der Apostel Paulus im ersten Brief an die Korinther: „Nur menschliche Versuchung wird euch treffen\. Gott aber ist treu: Er wird nicht zulassen, dass ihr über eure Kräfte hinaus versucht werdet, sondern mit der Versuchung auch die Möglichkeit schaffen, ihr zu entkommen, damit ihr sie ertragen könnt\.[^bible-3b44cc30-43df-4f39-a0f0-299d773ce30b]“
+Jeder wird nur so weit versucht, wie er es ertragen kann\. Der Apostel Paulus im ersten Brief an die Korinther: „Euch wird keine andere Versuchung treffen als eine menschliche\. Gott aber ist treu: Er wird nicht zulassen, dass ihr über eure Kraft hinaus versucht werdet, sondern wird mit der Versuchung auch einen Ausweg schaffen, damit ihr sie ertragen könnt\.[^bible-3b44cc30-43df-4f39-a0f0-299d773ce30b]“
 
 ## Bibelverweise
 

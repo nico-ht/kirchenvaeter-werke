@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-17d62054-6879-4c82-0fd7-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ein Katechumene darf nun nicht mehr sündigen\. Der Apostel Paulus schreibt an die Römer: „‚Lasst uns Böses tun, solange Gutes kommt\.[^bible-8419e08a-36d5-4098-a1b2-f1199580227b]‘ Ihre Verurteilung ist gerecht\.[^bible-8419e08a-36d5-4098-a1b2-f1199580227b]“
+Ein Katechumene darf nun nicht mehr sündigen\. Der Apostel Paulus an die Römer: „‚Lasst uns Böses tun, damit Gutes kommt‘: deren Verurteilung ist gerecht\.[^bible-8419e08a-36d5-4098-a1b2-f1199580227b]“
 
 ## Bibelverweise
 

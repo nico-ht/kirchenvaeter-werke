@@ -7,9 +7,8 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-1537180b-1717-4049-0fb8-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Es wurde vorausgesagt, dass sie die gesunde Unterweisung verschmähen würden[^bible-505c0008-91bd-4f83-903b-b84846b2c6ee]\. Der Apostel Paulus im zweiten Brief an Timotheus: „Es wird eine Zeit kommen, in der sie die gesunde Lehre nicht ertragen werden\. Stattdessen werden sie nach ihren eigenen Wünschen eine Menge Lehrer um sich scharen, weil es ihnen in den Ohren juckt\. Sie werden ihr Gehör von der Wahrheit abwenden und sich stattdessen Fabeln zuwenden\.[^bible-07d8ff69-55d0-4d7a-9cbd-285680b2760e]“
+Es wurde vorhergesagt, dass sie die gesunde Unterweisung verachten würden\. Der Apostel Paulus im zweiten Brief an Timotheus: „Es wird eine Zeit kommen, da werden sie die gesunde Lehre nicht ertragen, sondern sich nach ihren eigenen Begierden Lehrer in Menge anhäufen, mit juckendem Gehör, sich die Ohren kratzend\. Und von der Wahrheit werden sie ihr Gehör zwar abwenden, zu Fabeln aber werden sie sich hinwenden\.[^bible-07d8ff69-55d0-4d7a-9cbd-285680b2760e]“
 
 ## Bibelverweise
 
 [^bible-07d8ff69-55d0-4d7a-9cbd-285680b2760e]: 2Tim 4,3–2Tim 4,4
-[^bible-505c0008-91bd-4f83-903b-b84846b2c6ee]: 2Tim 4,3

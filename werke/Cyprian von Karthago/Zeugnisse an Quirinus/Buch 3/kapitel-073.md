@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-3284d0d5-51a0-404b-0fbe-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ebenso sollen die Herren milder sein\. Der Apostel Paulus an die Epheser: „Und ihr Herren, handelt ihnen gegenüber ebenso und verzichtet auf Drohungen, denn ihr wisst, dass euer Herr und der ihre im Himmel ist und dass es bei ihm kein Ansehen der Person gibt\.[^bible-aa358258-5abc-41ec-80c1-71dd50eea9cf]“
+Ebenso sollen Herren milder sein\. Der Apostel Paulus an die Epheser: „Und ihr Herren, handelt ihnen gegenüber ebenso und lasst das Drohen sein, denn ihr wisst, dass sowohl euer als auch ihr Herr im Himmel ist und es bei ihm kein Ansehen der Person gibt\.[^bible-aa358258-5abc-41ec-80c1-71dd50eea9cf]“
 
 ## Bibelverweise
 

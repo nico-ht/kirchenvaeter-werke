@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-15a5d0e2-9e27-4333-0f80-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Brüder sollen einander tragen\. Der Apostel Paulus schreibt an die Galater: „Achte auf dich selbst, damit nicht auch du in Versuchung gerätst\. Tragt gegenseitig eure Lasten, und so werdet ihr das Gesetz Christi erfüllen\.[^bible-31e284e5-0ea3-4c15-bc9a-a7c114c689ac]“
+Die Brüder müssen einander ertragen\. Der Apostel Paulus an die Galater: „Achte auf dich selbst, damit nicht auch du in Versuchung gerätst\. Tragt gegenseitig eure Lasten, und so werdet ihr das Gesetz Christi erfüllen\.[^bible-31e284e5-0ea3-4c15-bc9a-a7c114c689ac]“
 
 ## Bibelverweise
 

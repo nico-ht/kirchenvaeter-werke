@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-d3386192-cd60-4487-0fcd-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Man darf seinen Bruder nicht übervorteilen[^bible-0242061c-d3fd-4c73-8fe2-ea545416ef45]\. Der Apostel Paulus im ersten Brief an die Thessalonicher: „Niemand soll seinen Bruder in einer Angelegenheit übervorteilen, denn Gott rächt all dies\.[^bible-0242061c-d3fd-4c73-8fe2-ea545416ef45]“
+Man darf seinen Bruder nicht übervorteilen\. Der Apostel Paulus im ersten Brief an die Thessalonicher: „Niemand soll seinen Bruder in einer Angelegenheit übervorteilen, denn Gott ist ein Rächer für all das\.[^bible-0242061c-d3fd-4c73-8fe2-ea545416ef45]“
 
 ## Bibelverweise
 

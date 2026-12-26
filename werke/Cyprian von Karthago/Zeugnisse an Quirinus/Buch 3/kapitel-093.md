@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-43739bc3-3db9-490f-0fd2-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Es ist vorausgesagt worden, dass es Häresien geben werde\. Der Apostel Paulus: „Es muss auch Häresien geben, damit auch die Bewährten unter euch erkennbar werden\.[^bible-10f6de2a-0f79-47d5-94a7-f0d162d5928d]“
+Es wurde vorausgesagt, dass es Häresien geben wird\. Der Apostel Paulus: „Es muss auch Häresien geben, damit auch die Bewährten unter euch sichtbar werden\.[^bible-10f6de2a-0f79-47d5-94a7-f0d162d5928d]“
 
 ## Bibelverweise
 

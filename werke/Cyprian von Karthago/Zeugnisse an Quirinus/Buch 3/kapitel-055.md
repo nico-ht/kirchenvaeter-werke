@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-b2b169cc-a868-41f6-0fad-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nicht den Menschen, sondern Gott soll man gefallen\. Im Psalm heißt es: „Diejenigen, die den Menschen gefallen, sind zuschanden geworden, denn Gott hat sie für nichts geachtet\.[^bible-fbdb81b5-f64a-45e4-9755-c602e81cd988]“ Ebenso schreibt der Apostel Paulus an die Galater: „Wenn ich den Menschen gefallen wollte, wäre ich kein Sklave Christi\.[^bible-cce86835-5421-4f05-be29-14328deea442]“
+Nicht den Menschen, sondern Gott soll man gefallen\. Im 52\. Psalm: „Die den Menschen gefallen, sind zuschanden geworden, denn Gott hat sie für nichts geachtet\.[^bible-fbdb81b5-f64a-45e4-9755-c602e81cd988]“ Ebenso der Apostel Paulus an die Galater: „Wenn ich den Menschen gefallen wollte, wäre ich kein Sklave Christi\.[^bible-cce86835-5421-4f05-be29-14328deea442]“
 
 ## Bibelverweise
 

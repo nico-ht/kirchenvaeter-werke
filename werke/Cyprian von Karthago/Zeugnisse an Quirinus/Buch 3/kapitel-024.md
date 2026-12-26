@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-5efce8d5-2087-4a32-0f8f-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Zum Vater kann man nur durch Christus kommen[^bible-8fe28a1e-3bee-4147-9c4f-86266d139191]\. Im Evangelium nach Johannes: „Ich bin der Weg und die Wahrheit und das Leben\. Niemand kommt zum Vater außer durch mich\.[^bible-8fe28a1e-3bee-4147-9c4f-86266d139191]“ Ebenso dort: „Ich bin die Tür\. Wer durch mich hineingeht, wird gerettet werden\.[^bible-d168651d-104f-4f93-a070-65841b1d574b]“
+Zum Vater kann man nur durch Christus kommen\. Im Evangelium nach Johannes: „Ich bin der Weg und die Wahrheit und das Leben\. Niemand kommt zum Vater außer durch mich\.[^bible-8fe28a1e-3bee-4147-9c4f-86266d139191]“ Ebenso dort: „Ich bin die Tür\. Wenn jemand durch mich hineingeht, wird er gerettet werden\.[^bible-d168651d-104f-4f93-a070-65841b1d574b]“
 
 ## Bibelverweise
 

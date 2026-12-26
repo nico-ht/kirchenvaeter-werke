@@ -7,7 +7,7 @@ Autor: Cyprian von Karthago
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cyprian/zeugnisse-an-quirinus-buch-3#kapitel-0fb8bddc-043f-4aef-0fbb-08df2c80badb).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Den Eltern ist zu gehorchen\. Der Apostel Paulus an die Epheser: „Kinder, gehorcht euren Eltern, denn das ist gerecht\. Ehre deinen Vater und deine Mutter\. Das ist das erste Gebot mit einer Verheißung: damit es dir gut geht und du lange auf der Erde lebst\.[^bible-259b5fab-86d8-4ba9-827c-305b521b4def]“
+Man muss den Eltern gehorchen\. Der Apostel Paulus an die Epheser: „Kinder, seid euren Eltern gehorsam, denn das ist gerecht\. Ehre deinen Vater und deine Mutter — das ist das erste Gebot mit Verheißung —, damit es dir gut geht und du lange auf der Erde lebst\.[^bible-259b5fab-86d8-4ba9-827c-305b521b4def]“
 
 ## Bibelverweise
 
