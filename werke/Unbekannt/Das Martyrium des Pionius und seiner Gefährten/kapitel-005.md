@@ -7,15 +7,15 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-pionius-und-seiner-gefaehrten#kapitel-4ade647b-97a7-4a37-6ae8-08dd701b3248).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Während Pionius dies und noch vieles andere sagte und lange weiterredete, lauschten der Tempelhüter, seine Begleiter und die ganze Menge aufmerksam\. Es herrschte solche Stille, dass niemand auch nur einen Laut von sich gab\.
+Nachdem dies und noch vieles andere gesagt worden war, denn Pionius hörte lange nicht auf zu sprechen, spitzten der Tempelaufseher, seine Begleiter und die ganze Menge die Ohren, sodass eine solche Stille eintrat, dass niemand auch nur einen Laut von sich gab\.
 
-Als Pionius erneut sagte: „Wir dienen euren Göttern nicht und werfen uns vor dem goldenen Bild nicht nieder[^bible-cbaf295a-846c-4c76-b608-98a14992be72]“, führte man sie ins Freie, mitten unter die Leute\. Einige Männer vom Marktplatz umringten sie zusammen mit Polemon und baten ihn inständig:
+Als Pionius erneut sagte: „Euren Göttern dienen wir nicht und vor dem goldenen Standbild werfen wir uns nicht nieder[^bible-cbaf295a-846c-4c76-b608-98a14992be72]“, führten sie sie ins Freie mitten auf den Platz\. Einige Leute vom Marktplatz umringten sie zusammen mit Polemon, baten sie inständig und sagten:
 
-„Lass dich von uns überzeugen, Pionius, denn wir haben dich gern\. Aus vielen Gründen verdienst du es, zu leben, wegen deines Charakters und deiner Rechtschaffenheit\. Es ist schön, zu leben und dieses Licht zu sehen\.“ Noch vieles andere sagten sie\.
+„Lass dich von uns überzeugen, Pionius, denn wir mögen dich, und aus vielen Gründen verdienst du es zu leben, wegen deines Charakters und deiner Anständigkeit\. Es ist schön zu leben und dieses Licht zu sehen\.“ Und noch vieles andere sagten sie\.
 
-Er aber antwortete ihnen: „Auch ich sage, dass es schön ist, zu leben\. Doch besser ist jenes Leben, nach dem wir uns sehnen\. Auch das Licht ist schön, doch besser ist jenes wahre Licht[^bible-83387051-dbbd-46e7-a0a6-eaec0d2e6442]\.
+Er aber sagte zu ihnen: „Auch ich sage, dass es schön ist zu leben, doch jenes Leben, nach dem wir uns sehnen, ist besser\. Und auch das Licht ist schön, doch besser ist jenes wahre Licht[^bible-83387051-dbbd-46e7-a0a6-eaec0d2e6442]\.
 
-All diese Dinge sind also gut\. Wir fliehen vor ihnen nicht etwa, weil wir nach dem Tod verlangen oder Gottes Werke hassen\. Vielmehr verachten wir diese Dinge, die uns auflauern, weil jene anderen großen Güter sie weit übertreffen\.“
+All diese Dinge sind also gut\. Wir fliehen nicht vor ihnen, weil wir todessehnsüchtig wären oder Gottes Werke hassten, sondern weil jene anderen großen Güter sie weit übertreffen, verachten wir diese Dinge, die uns auflauern\.“
 
 ## Bibelverweise
 

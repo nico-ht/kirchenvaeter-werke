@@ -7,23 +7,23 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-pionius-und-seiner-gefaehrten#kapitel-45efabb8-79db-4358-6af8-08dd701b3248).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-In seinem Glaubenseifer eilte er ins Stadion und entkleidete sich aus freien Stücken, während der Gefängnisaufseher danebenstand\.
+In seinem Glaubenseifer eilte er ins Stadion, und als der Gefängnisbeamte hinzutrat, zog er sich freiwillig aus\.
 
-Als er dann sah, wie rein und wohlgestaltet sein Körper war, erfüllte ihn große Freude\. Er blickte zum Himmel auf und dankte Gott, der ihn so bewahrt hatte\. Dann streckte er sich auf dem Pfahl aus und ließ sich vom Soldaten die Nägel einschlagen\.
+Als er dann die Reinheit und Wohlgestalt seines Körpers betrachtete, erfüllte ihn große Freude\. Er blickte zum Himmel auf, dankte Gott, der ihn so bewahrt hatte, streckte sich auf dem Pfahl aus und überließ sich dem Soldaten, damit er die Nägel einschlug\.
 
-Nachdem er festgenagelt worden war, sagte der Henker noch einmal zu ihm: „Besinne dich, dann werden dir die Nägel herausgezogen\.“
+Als er festgenagelt war, sagte der Henker noch einmal zu ihm: „Besinne dich, dann werden dir die Nägel wieder herausgezogen\.“
 
-Er antwortete: „Ich habe ja gespürt, dass sie in mir stecken\.“ Nach kurzem Nachdenken sagte er: „Darum eile ich, damit ich schneller auferweckt werde\.“ Damit wies er auf die Auferstehung von den Toten hin\.
+Er antwortete: „Ich habe schon gespürt, dass sie drinstecken\.“ Und nachdem er kurz nachgedacht hatte, sagte er: „Darum eile ich, damit ich schneller auferweckt werde\.“ Damit deutete er die Auferstehung von den Toten an\.
 
-Darauf richteten sie ihn mitsamt dem Pfahl auf und anschließend auch einen Presbyter namens Metrodorus aus der Sekte der Marcioniten\.
+Sie richteten ihn also am Pfahl auf und danach auch einen gewissen Presbyter Metrodorus aus der Sekte der Markioniten\.
 
-Dabei kam Pionius rechts und Metrodorus links zu stehen; beide aber blickten nach Osten\.
+Dabei stand Pionius rechts und Metrodorus links, beide aber blickten nach Osten\.
 
-Als sie das Brennmaterial herbeigebracht und die Holzscheite ringsum aufgeschichtet hatten, schloss Pionius die Augen, sodass die Menge meinte, er sei gestorben\.
+Als sie das Reisig herbeigeschafft und das Holz ringsum aufgeschichtet hatten, schloss Pionius die Augen, sodass die Menge meinte, er habe schon ausgehaucht\.
 
-Er betete jedoch im Stillen, und als er sein Gebet beendet hatte, öffnete er die Augen\.
+Er aber betete im Stillen, und als er mit dem Gebet zu Ende war, schlug er die Augen wieder auf\.
 
-Während die Flamme bereits emporstieg, sprach er mit frohem Gesicht sein abschließendes „Amen“ und sagte: „Herr, nimm meine Seele auf\.[^bible-c4549835-939e-4206-a4a1-8107733a5edb]“ Ruhig und schmerzlos hauchte er sein Leben aus, als würde er aufstoßen, und vertraute seinen Geist dem Vater an[^bible-d7bb8bf1-d23b-45c6-8ed1-79aaa64ea53d], der versprochen hatte, alles Blut und jede zu Unrecht verurteilte Seele zu bewahren\.
+Als die Flammen bereits hochschlugen, sprach er mit freudigem Gesicht ein letztes „Amen“, sagte: „Herr, nimm meine Seele auf[^bible-c4549835-939e-4206-a4a1-8107733a5edb]“ und hauchte ruhig und schmerzlos, wie bei einem leisen Aufstoßen, sein Leben aus\. So übergab er seinen Geist als anvertrautes Gut dem Vater[^bible-d7bb8bf1-d23b-45c6-8ed1-79aaa64ea53d], der versprochen hat, alles Blut und jede unschuldig verurteilte Seele zu bewahren\.
 
 ## Bibelverweise
 

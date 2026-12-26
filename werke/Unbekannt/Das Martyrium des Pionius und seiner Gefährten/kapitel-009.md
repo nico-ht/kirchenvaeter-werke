@@ -7,24 +7,24 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-pionius-und-seiner-gefaehrten#kapitel-e739c669-db53-4517-6aec-08dd701b3248).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Darauf vernahm er ihn zu Protokoll, während der Schreiber alles festhielt: „Wie heißt du?“ Er antwortete: „Pionius\.“
+Danach verhörte er ihn zu Protokoll, während der Schreiber alles aufzeichnete, und fragte ihn: „Wie heißt du?“ Er antwortete: „Pionius\.“
 
-Polemon fragte: „Bist du Christ?“ Pionius antwortete: „Ja\.“ Der Tempelhüter Polemon fragte: „Welcher Kirche gehörst du an?“ Er antwortete: „Der katholischen, denn bei Christus gibt es keine andere\.“
+Polemon fragte: „Bist du Christ?“ Pionius antwortete: „Ja\.“ Der Tempelaufseher Polemon fragte: „Von welcher Kirche?“ Er antwortete: „Von der katholischen, denn bei Christus gibt es keine andere\.“
 
-Dann wandte er sich an Sabina\. Pionius hatte ihr zuvor gesagt: „Nenne dich Theodote“, damit sie nicht durch ihren Namen wieder in die Hände der ruchlosen Politta geriete, die früher ihre Herrin gewesen war\.
+Dann wandte er sich an Sabina\. Pionius hatte ihr zuvor gesagt: „Nenne dich Theodote“, damit sie wegen ihres Namens nicht wieder in die Hände der gesetzlosen Politta fiel, die früher ihre Herrin gewesen war\.
 
-Diese hatte nämlich zur Zeit Gordians Sabina in Fesseln gelegt und ins Gebirge verbannt, um sie vom Glauben abzubringen\. Dort versorgten die Brüder sie heimlich mit dem Lebensnotwendigen\. Danach setzte man sich für sie ein, sodass sie aus Polittas Gewalt und von ihren Fesseln befreit wurde\. Sie hielt sich die meiste Zeit bei Pionius auf und wurde in dieser Verfolgung festgenommen\.
+Diese hatte nämlich zur Zeit Gordians versucht, Sabina vom Glauben abzubringen, hatte sie in Fesseln gelegt und in die Berge verbannt, wo die Brüder sie heimlich mit dem Nötigsten versorgten\. Danach setzte man sich dafür ein, dass sie sowohl von Politta als auch von ihren Fesseln befreit wurde\. Meistens hielt sie sich bei Pionius auf und wurde in dieser Verfolgung verhaftet\.
 
-Polemon fragte nun auch sie: „Wie heißt du?“ Sie antwortete: „Theodote\.“ Er fragte: „Bist du Christin?“ Sie antwortete: „Ja, ich bin Christin\.“
+Polemon fragte also auch sie: „Wie heißt du?“ Sie antwortete: „Theodote\.“ Er fragte: „Bist du Christin?“ Sie sagte: „Ja, ich bin Christin\.“
 
-Polemon fragte: „Welcher Kirche gehörst du an?“ Sabina antwortete: „Der katholischen\.“ Polemon fragte: „Wen verehrst du?“ Sabina antwortete: „Den allmächtigen Gott, der den Himmel und die Erde geschaffen hat[^bible-ebce376e-4048-4c86-bb3f-63ba9bf280ba], auch uns alle, und den wir durch sein Wort, Jesus Christus, erkannt haben\.“
+Polemon fragte: „Von welcher Kirche?“ Sabina antwortete: „Von der katholischen\.“ Polemon fragte: „Wen verehrst du?“ Sabina antwortete: „Den allmächtigen Gott, der den Himmel und die Erde[^bible-c3abc8b8-d4bd-57ca-943d-baa4b4b2542d] und uns alle geschaffen hat, den wir durch sein Wort, Jesus Christus, erkannt haben\.“
 
-Dann fragte er Asklepiades: „Wie heißt du?“ Er antwortete: „Asklepiades\.“ Polemon fragte: „Bist du Christ?“ Asklepiades antwortete: „Ja\.“
+Dann verhörte er Asklepiades: „Wie heißt du?“ Er antwortete: „Asklepiades\.“ Polemon fragte: „Bist du Christ?“ Asklepiades antwortete: „Ja\.“
 
 Polemon fragte: „Wen verehrst du?“ Asklepiades antwortete: „Christus Jesus\.“
 
-Polemon fragte: „Ist das also ein anderer?“ Asklepiades antwortete: „Nein, sondern derselbe, den auch diese genannt haben\.“
+Polemon fragte: „Ist das also ein anderer?“ Asklepiades antwortete: „Nein, sondern derselbe, den auch diese hier genannt haben\.“
 
 ## Bibelverweise
 
-[^bible-ebce376e-4048-4c86-bb3f-63ba9bf280ba]: Gen 1,1
+[^bible-c3abc8b8-d4bd-57ca-943d-baa4b4b2542d]: Apg 4,24

@@ -7,18 +7,18 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-pionius-und-seiner-gefaehrten#kapitel-1d2e6147-d094-4019-6aed-08dd701b3248).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nach diesen Worten führte man sie ins Gefängnis ab\. Eine große Menschenmenge folgte ihnen, sodass der Marktplatz voll war\.
+Nach diesen Worten führten sie sie ins Gefängnis ab, und eine große Menge zog hinterher, sodass der ganze Marktplatz voll war\.
 
-Einige sagten über Pionius: „Wie kommt es, dass sein Gesicht jetzt rot ist, obwohl er sonst immer blass ist?“
+Einige sagten über Pionius: „Wie kommt es, dass er, der sonst immer blass ist, jetzt ein rotes Gesicht hat?“
 
-Sabina hielt sich wegen des Gedränges an seinen Kleidern fest\. Da spotteten einige: „Sie hat wohl Angst, dass man sie abstillt\!“
+Als Sabina sich wegen des Gedränges der Menge an seinen Kleidern festhielt, spotteten einige: „Schau an, als hätte sie Angst, abgestillt zu werden\!“
 
-Einer schrie: „Wenn sie nicht opfern, sollen sie bestraft werden\!“ Polemon erwiderte: „Aber uns gehen keine Rutenbündel voraus, die uns diese Vollmacht verleihen\.“
+Einer rief laut: „Wenn sie nicht opfern, sollen sie bestraft werden\!“ Polemon erwiderte: „Aber uns werden keine Rutenbündel vorausgetragen, sodass wir diese Vollmacht hätten\.“
 
-Ein anderer sagte: „Seht, das Männlein geht opfern\!“ Er meinte Asklepiades, der bei uns war\.
+Ein anderer sagte: „Seht, das Männchen geht opfern\!“ Er meinte Asklepiades, der bei uns war\.
 
-Pionius sagte: „Du lügst\! Das tut er nicht\.“ Andere sagten: „Der und der haben geopfert\.“ Pionius erwiderte: „Jeder entscheidet für sich selbst\. Was hat das also mit mir zu tun? Ich heiße Pionius\.“
+Pionius sagte: „Du lügst, denn das tut er nicht\.“ Andere sagten: „Der und der haben geopfert\.“ Pionius erwiderte: „Jeder hat seinen eigenen Willen\. Was geht das also mich an? Ich heiße Pionius\.“
 
-Andere sagten: „Was für eine schwere Züchtigung\!“ und: „Ja, so ist es\!“ Pionius erwiderte: „Diese Züchtigung kennt ihr vielmehr von den Hungersnöten, den Todesfällen und den anderen Plagen, die ihr erlebt habt\.“
+Andere sagten: „Was für eine Zucht\!“ und: „Ja, so ist es\.“ Pionius erwiderte: „Die kennt ihr vielmehr durch die Hungersnöte, Todesfälle und die anderen Plagen, die ihr durchgemacht habt\.“
 
-Da sagte einer zu ihm: „Auch du hast mit uns gehungert\.“ Pionius antwortete: „Ich aber habe in der Hoffnung auf Gott gehungert\.“
+Da sagte einer zu ihm: „Auch du hast mit uns gehungert\.“ Pionius antwortete: „Ich aber mit der Hoffnung auf Gott\.“

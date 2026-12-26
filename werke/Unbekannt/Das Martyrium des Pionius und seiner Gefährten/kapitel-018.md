@@ -7,30 +7,30 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-pionius-und-seiner-gefaehrten#kapitel-5e3cfb6f-e827-4c7f-6af5-08dd701b3248).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ein Mann von hohem weltlichem Rang und Ansehen sagte zusammen mit Lepidus: „Schrei nicht, Pionius\!“
+Ein Mann von hohem weltlichem Rang und Ansehen und Lepidus mit ihm sagten: „Schrei nicht, Pionius\!“
 
-Er erwiderte: „Dann zwinge mich auch nicht\! Zünde ein Feuer an, und wir steigen freiwillig hinauf\.“
+Er erwiderte ihm: „Dann wende auch keine Gewalt an\! Zünde ein Feuer an, und wir steigen von selbst hinauf\.“
 
-Ein gewisser Terentius rief aus der Menge: „Wisst ihr, dass dieser Mann auch die anderen aufwiegelt, damit sie nicht opfern?“
+Ein gewisser Terentius aus der Menge schrie: „Wisst ihr eigentlich, dass der da auch die anderen abschreckt, damit sie nicht opfern?“
 
-Nun setzte man ihnen also Kränze auf; sie aber rissen sie auseinander und warfen sie weg\.
+Daraufhin setzten sie ihnen Kränze auf, sie aber zerrissen sie und warfen sie weg\.
 
-Der Stadtsklave stand mit dem Götzenopferfleisch in der Hand da\. Er wagte jedoch nicht, sich einem von ihnen zu nähern, sondern aß es selbst vor aller Augen auf\.
+Der Stadtsklave stand mit dem Götzenopferfleisch in der Hand da\. Er wagte jedoch nicht, sich auch nur einem von ihnen zu nähern, sondern aß es vor aller Augen selbst auf\.
 
-Sie riefen weiter: „Wir sind Christen\!“ Da man nicht wusste, was man mit ihnen tun sollte, schickte man sie ins Gefängnis zurück\. Die Menge verspottete und schlug sie\.
+Während sie schrien: „Wir sind Christen\!“, wussten jene nicht mehr, was sie mit ihnen anfangen sollten, und schickten sie zurück ins Gefängnis\. Die Menge aber verspottete und ohrfeigte sie\.
 
 Jemand sagte zu Sabina: „Konntest du nicht in deiner Heimat sterben?“ Sie antwortete: „Was ist meine Heimat? Ich bin die Schwester des Pionius\.“
 
-Zu Asklepiades sagte Terentius, der damals die Tierhetzen veranstaltete: „Ich werde dich als Verurteilten für die Gladiatorenspiele meines Sohnes anfordern\.“
+Zu Asklepiades sagte Terentius, der damals die Tierhetzen veranstaltete: „Dich werde ich als Verurteilten für die Gladiatorenspiele meines Sohnes anfordern\.“
 
-Asklepiades erwiderte: „Damit machst du mir keine Angst\.“
+Asklepiades erwiderte ihm: „Damit machst du mir keine Angst\.“
 
-So wurden sie ins Gefängnis gebracht\. Als Pionius hineinging, schlug ihm einer der Polizeisoldaten so heftig auf den Kopf, dass er ihn verwundete\. Pionius aber blieb still\.
+So wurden sie wieder ins Gefängnis gebracht\. Und als Pionius das Gefängnis betrat, schlug ihm einer der Wachsoldaten so wuchtig auf den Kopf, dass er ihn verletzte\. Pionius aber blieb still\.
 
-Dem Mann, der ihn geschlagen hatte, schwollen jedoch die Hände und die Seiten so stark an, dass er kaum noch atmen konnte\.
+Dem Mann aber, der ihn geschlagen hatte, entzündeten sich die Hände und die Seiten so stark, dass er kaum noch atmen konnte\.
 
-Als sie hineingekommen waren, priesen sie Gott dafür, dass sie im Namen Christi unversehrt geblieben waren und weder der Feind noch Euktemon, der Heuchler, sie in seine Gewalt bekommen hatte\. Unablässig stärkten sie einander mit Psalmen und Gebeten\.
+Als sie hineingekommen waren, priesen sie Gott dafür, dass sie im Namen Christi unversehrt geblieben waren und weder der Feind noch Euktemon, der Heuchler, Macht über sie gewonnen hatte\. Und sie stärkten sich unaufhörlich mit Psalmen und Gebeten\.
 
-Später hieß es, Euktemon habe verlangt, uns zu zwingen\. Er habe auch selbst das kleine Schaf zum Nemesisheiligtum gebracht und es, nachdem er von dem gebratenen Tier gegessen hatte, ganz nach Hause mitnehmen wollen\.
+Später erzählte man sich, Euktemon habe gefordert, uns zu zwingen, und er habe selbst das kleine Schaf ins Heiligtum der Nemesis gebracht und es, nachdem es gebraten war und er davon gegessen hatte, im Ganzen mit nach Hause nehmen wollen\.
 
-So wurde er wegen seines Meineids zum Gespött\. Denn mit einem Kranz auf dem Kopf hatte er beim Glück des Kaisers und bei den Nemesisgöttinnen geschworen, kein Christ zu sein und anders als die übrigen nichts von dem ausgelassen zu haben, was zur Verleugnung gehörte\.
+Dadurch machte er sich wegen seines Meineids völlig lächerlich\. Denn mit einem Kranz auf dem Kopf hatte er beim Glück des Kaisers und bei den Nemesis\-Göttinnen geschworen, kein Christ zu sein, und im Gegensatz zu den übrigen ließ er nichts von dem aus, was zur Verleugnung gehörte\.

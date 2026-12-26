@@ -7,14 +7,14 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-pionius-und-seiner-gefaehrten#kapitel-f5ceb6b4-a9a0-4281-6aea-08dd701b3248).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Das Volk wollte im Theater eine Versammlung abhalten, um dort mehr zu hören\. Einige aber, die um den Strategen besorgt waren, traten an den Tempelhüter Polemon heran und sagten: „Lass ihn nicht reden, damit die Leute nicht ins Theater gehen und es nicht zu einem Aufruhr und einer Untersuchung wegen dieses Mannes kommt\.“
+Als das Volk im Theater eine Versammlung abhalten wollte, um dort mehr zu hören, traten einige, die um den Strategen besorgt waren, an den Tempelaufseher Polemon heran und sagten: „Lass ihn nicht weiter sprechen, damit sie nicht ins Theater strömen und ein Tumult und eine Untersuchung wegen dieses Mannes entstehen\.“
 
-Als Polemon das hörte, sagte er: „Pionius, wenn du nicht opfern willst, dann komm wenigstens ins Heiligtum der Nemesis\.“ Er aber antwortete: „Doch deinen Götzen nützt es nicht, wenn wir dorthin kommen\.“
+Als Polemon das hörte, sagte er: „Pionius, wenn du nicht opfern willst, dann komm wenigstens mit ins Heiligtum der Nemesis\.“ Pionius erwiderte: „Deinen Götzen bekommt es aber nicht gut, wenn wir dorthin kommen\.“
 
 Polemon sagte: „Lass dich von uns überzeugen, Pionius\.“ Pionius erwiderte: „Wenn ich euch doch überzeugen könnte, Christen zu werden\!“
 
-Da lachten sie laut auf und sagten: „So weit bringst du uns nicht, dass wir bei lebendigem Leib verbrannt werden\.“ Pionius antwortete: „Es ist viel schlimmer, nach dem Tod verbrannt zu werden\.“
+Da lachten sie laut auf und sagten: „So etwas bringst du nicht fertig, dass wir bei lebendigem Leib verbrannt werden\.“ Pionius antwortete: „Viel schlimmer ist es, nach dem Tod verbrannt zu werden\.“
 
-Als Sabina lächelte, fragten der Tempelhüter und seine Begleiter: „Du lachst?“ Sie antwortete: „Wenn Gott will, ja\. Denn wir sind Christen\. Alle, die an Christus glauben, werden ohne Zweifel in ewiger Freude lachen\.“
+Als Sabina lächelte, fragten der Tempelaufseher und seine Begleiter: „Du lachst?“ Sie antwortete: „Wenn Gott will, ja\. Denn wir sind Christen, und alle, die an Christus glauben, werden ohne jeden Zweifel in ewiger Freude lachen\.“
 
-Sie sagten zu ihr: „Du wirst etwas erleiden, was du nicht willst\. Frauen, die nicht opfern, werden nämlich in ein Bordell gebracht\.“ Sie erwiderte: „Darum wird sich der heilige Gott kümmern\.“
+Sie sagten zu ihr: „Du wirst etwas erleben, was du nicht willst, denn Frauen, die nicht opfern, stellt man ins Bordell\.“ Sie erwiderte: „Darum wird sich der heilige Gott kümmern\.“

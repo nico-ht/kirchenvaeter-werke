@@ -7,4 +7,10 @@ Autor: Unbekannt
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/das-martyrium-des-pionius-und-seiner-gefaehrten#kapitel-07f56fca-abc9-4b6a-6ae4-08dd701b3248).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Der Apostel fordert uns auf, an die Erinnerungen der Heiligen teilzuhaben, wohl wissend, dass das Gedächtnis an jene, die ihr Leben im Glauben gelebt haben, mit vollem Herzen denjenigen Kraft verleiht, die danach streben, die besseren Dinge nachzuahmen\. Es ist in der Tat angemessen, dass wir des Märtyrers Pionius gedenken, denn schon als er in der Welt weilte, bekehrte er viele vom Irrtum, ein apostolischer Mann aus unserer Zeit\. Als er schließlich zum Herrn gerufen wurde und Zeugnis ablegte, hinterließ er uns dieses Schriftstück zu unserem Unterricht, damit wir es bis zum heutigen Tag als Denkmal seiner Lehre bewahren können\.
+Der Apostel ermahnt uns, am Gedenken der Heiligen teilzuhaben[^bible-1a735363-14fa-5122-891b-8fc205e8716b]\. Er weiß nämlich, dass die Erinnerung an jene, die aufrichtig und mit ganzem Herzen im Glauben gelebt haben, alle stärkt, die dem Besseren nacheifern wollen\.
+
+An den Märtyrer Pionius aber sollten wir uns erst recht erinnern\. Denn schon als er in dieser Welt lebte, bekehrte er viele aus ihrem Irrtum und erwies sich als ein apostolischer Mann unserer Zeit\. Und als er schließlich zum Herrn gerufen wurde und das Martyrium erlitt, hinterließ er uns diese Schrift zur Mahnung, damit wir auch heute noch ein Andenken an seine Lehre haben\.
+
+## Bibelverweise
+
+[^bible-1a735363-14fa-5122-891b-8fc205e8716b]: Röm 12,13
