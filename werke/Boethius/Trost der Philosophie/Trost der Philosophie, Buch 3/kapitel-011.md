@@ -1,0 +1,46 @@
+# Trost der Philosophie, Buch 3 – Kapitel 11: Alles strebt nach Fortbestand und damit nach Einheit: Weil das Eine das Gute ist, ist das Gute das Ziel aller Dinge
+
+Autor: Boethius
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/boethius/trost-der-philosophie-buch-3#kapitel-d981e5b6-62c5-4f58-ce92-08df6265f037).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Ich stimme zu“, sagte ich, „denn alles ist durch die festesten Gründe miteinander verknüpft und steht sicher fest\.“ Da fragte sie: „Wie hoch wirst du es schätzen, wenn du erkennst, was das Gute selbst ist?“ „Unermesslich hoch“, sagte ich, „wenn ich zugleich auch Gott erkennen darf, der das Gute ist\.“ „Das will ich dir“, sagte sie, „durch die wahrhaftigste Beweisführung offenlegen – es muss nur bestehen bleiben, was wir eben geschlossen haben\.“ „Es wird bestehen bleiben\.“ „Haben wir nicht gezeigt“, sagte sie, „dass die Dinge, die von den meisten erstrebt werden, deshalb keine wahren und vollkommenen Güter sind, weil sie sich voneinander unterscheiden und – da dem einen jeweils das andere fehlt – kein volles und vollständiges Gut bringen können? Dass sie aber dann zum wahren Gut werden, wenn sie gleichsam in eine einzige Gestalt und Wirkkraft gesammelt sind, sodass genau das, was Selbstgenügsamkeit ist, zugleich Macht, Ehrwürdigkeit, Glanz und Freude ist – und dass sie, wenn nicht alle eins und dasselbe sind, nichts an sich haben, weshalb sie zum Erstrebenswerten gezählt werden könnten?“ „Das wurde bewiesen“, sagte ich, „und es lässt sich in keiner Weise bezweifeln\.“ „Die Dinge also, die überhaupt nicht gut sind, solange sie auseinanderfallen, aber gut werden, sobald sie eins zu sein beginnen – geschieht es nicht durch die Erlangung der Einheit, dass diese Dinge gut werden?“ „So scheint es“, sagte ich\. „Gibst du aber zu, dass alles, was gut ist, durch die Teilhabe am Guten gut ist, oder nicht?“ „So ist es\.“ „Folglich musst du nach derselben Logik zugeben, dass das Eine und das Gute dasselbe sind\. Denn das Wesen jener Dinge ist dasselbe, deren natürliche Wirkung sich nicht unterscheidet\.“ „Ich kann es nicht bestreiten“, sagte ich\. „Weißt du also“, fragte sie, „dass alles, was ist, genau so lange bleibt und besteht, wie es eins ist, aber in dem Augenblick zugrunde geht und sich auflöst, in dem es aufhört, eins zu sein?“ „Inwiefern denn?“ „Wie bei den Lebewesen“, sagte sie: „Wenn Seele und Körper zu einem Ganzen zusammentreten und beisammenbleiben, heißt das ein Lebewesen\. Sobald diese Einheit aber durch die Trennung beider aufgelöst wird, ist klar, dass es zugrunde geht und kein Lebewesen mehr ist\. Auch der Körper selbst zeigt eine menschliche Gestalt, solange er durch die Verbindung seiner Glieder in einer einzigen Form bleibt\. Werden aber die Teile des Körpers getrennt und auseinandergerissen, sodass die Einheit zerbricht, hört er auf zu sein, was er gewesen war\. Und wer auf diese Weise alles Übrige durchgeht, dem wird ohne jeden Zweifel klar werden, dass jedes Einzelne besteht, solange es eins ist, und zugrunde geht, sobald es aufhört, eins zu sein\.“ „Wenn ich noch mehr Beispiele bedenke“, sagte ich, „scheint es mir nicht im Geringsten anders zu sein\.“ „Gibt es also irgendetwas“, fragte sie, „das, soweit es seiner Natur gemäß handelt, das Streben nach Fortbestand aufgibt und nach Untergang und Zerstörung verlangt?“ „Wenn ich die Lebewesen betrachte“, sagte ich, „die irgendeine Fähigkeit zum Wollen und Nichtwollen haben, finde ich keines, das ohne äußeren Zwang das Streben nach Fortbestand wegwürfe und freiwillig in den Untergang eilte\. Denn jedes Lebewesen müht sich, seine Unversehrtheit zu bewahren, und meidet Tod und Verderben\. Was ich aber bei Pflanzen und Bäumen, was ich überhaupt bei unbelebten Dingen annehmen soll, da bin ich völlig im Zweifel\.“
+
+„Doch auch daran kannst du gar nicht zweifeln, wenn du Pflanzen und Bäume betrachtest: Zuerst einmal wachsen sie an Orten, die ihnen entsprechen, wo sie, soweit es ihre Natur erlaubt, nicht rasch verdorren und eingehen können\. Denn die einen wachsen auf Ebenen, andere auf Bergen, andere gedeihen in Sümpfen, andere haften an Felsen, für wieder andere ist unfruchtbarer Sand fruchtbar – wollte jemand sie an andere Orte verpflanzen, würden sie verdorren\. Die Natur aber gibt jedem Gewächs, was ihm entspricht, und sorgt dafür, dass es nicht zugrunde geht, solange es bestehen kann\. Und was sagst du dazu, dass sie alle gleichsam mit dem Mund in die Erde gesenkt durch ihre Wurzeln Nahrung einsaugen und sie durch das Mark in das harte Holz und die Rinde verteilen? Und dazu, dass das Weichste – wie eben das Mark – immer tief im Inneren geborgen liegt, außen aber von der Festigkeit des Holzes geschützt wird und ganz außen die Rinde dem rauen Wetter wie ein leidensfähiger Verteidiger entgegensteht? Und wie groß ist erst die Sorgfalt der Natur, damit sich alles durch vervielfältigten Samen fortpflanzt\! Wer wüsste nicht, dass all das gleichsam Einrichtungen sind, nicht nur für eine begrenzte Zeit zu bestehen, sondern der Art nach gewissermaßen für immer fortzudauern? Und verlangen nicht auch die Dinge, die man für unbelebt hält, auf ähnliche Weise jedes nach dem, was ihm zukommt? Warum nämlich trägt die Leichtigkeit die Flammen nach oben, während das Gewicht die Erde nach unten drückt, wenn nicht deshalb, weil jedem Einzelnen diese Orte und Bewegungen entsprechen? Ferner erhält genau das, was jedem entspricht, das jeweilige Ding, genau wie das, was ihm feindlich ist, es zerstört\. Und was hart ist wie die Steine, hängt mit seinen Teilen aufs Zäheste zusammen und leistet Widerstand, um nicht leicht aufgelöst zu werden\. Was dagegen flüssig ist wie Luft und Wasser, weicht dem Trennenden zwar leicht, fließt aber rasch wieder mit dem zusammen, wovon es abgeschnitten wurde\. Das Feuer aber entzieht sich jeder Zerschneidung\. Und wir sprechen hier gar nicht von den willentlichen Regungen einer erkennenden Seele, sondern vom natürlichen Trieb – so wie wir aufgenommene Speisen ohne Nachdenken verdauen und im Schlaf atmen, ohne es zu wissen\. Denn nicht einmal bei den Lebewesen kommt die Liebe zum Fortbestand aus den Willensentscheidungen der Seele, sondern aus den Grundkräften der Natur\. Denn oft nimmt der Wille aus zwingenden Gründen den Tod an, vor dem die Natur zurückschreckt, und umgekehrt zügelt der Wille zuweilen das Werk der Zeugung, nach dem die Natur stets verlangt und durch das allein der Fortbestand der sterblichen Dinge dauert\. So sehr entspringt diese Selbstliebe nicht einer seelischen Regung, sondern einem natürlichen Antrieb\. Denn die Vorsehung hat den von ihr geschaffenen Dingen gerade diesen größten Grund zum Fortbestand gegeben: dass sie von Natur aus, solange sie können, bestehen wollen\. Deshalb gibt es nichts, woran du irgendwie zweifeln könntest: Alles, was ist, strebt von Natur aus nach der Beständigkeit des Fortdauerns und meidet das Verderben\.“
+
+„Ich gebe zu“, sagte ich, „dass ich jetzt ohne jeden Zweifel klar sehe, was mir eben noch ungewiss schien\.“ „Was aber danach strebt zu bestehen und fortzudauern“, sagte sie, „das begehrt, eins zu sein\. Denn nimmt man das Eine weg, bleibt für kein Ding auch nur das Sein erhalten\.“ „Das ist wahr“, sagte ich\. „Also begehrt alles das Eine“, sagte sie\. Ich stimmte zu\. „Wir haben aber gezeigt, dass das Eine eben dasselbe ist wie das Gute\.“ „Allerdings\.“ „Folglich strebt alles nach dem Guten, und genau so darfst du es bestimmen: Das Gute selbst ist das, was von allem begehrt wird\.“ „Nichts Wahreres“, sagte ich, „lässt sich denken\. Denn entweder beziehen sich die Dinge auf gar kein Eines und werden, gleichsam ihres einen Gipfels beraubt, ohne Lenker dahintreiben – oder wenn es etwas gibt, zu dem das Ganze hinstrebt, dann wird genau das das höchste aller Güter sein\.“ Da sagte sie: „Über die Maßen freue ich mich, mein Zögling\! Denn du hast genau die Mitte der Wahrheit im Geist getroffen\. Und zugleich ist dir dabei klar geworden, wovon du vorhin noch sagtest, du wüsstest es nicht\.“ „Was denn?“, fragte ich\. „Was das Ziel aller Dinge ist“, sagte sie\. „Das ist nämlich unzweifelhaft das, was von allem begehrt wird\. Weil wir aber erschlossen haben, dass dies das Gute ist, müssen wir bekennen, dass das Gute das Ziel aller Dinge ist\.
+
+Wer mit tiefem Geist die Wahrheit erforscht
+
+und sich von keinen Irrwegen täuschen lassen will,
+
+der wende das Licht seines inneren Blicks in sich selbst zurück,
+
+biege die weiten Bewegungen zurück in einen Kreis
+
+und lehre seine Seele, dass alles, worum sie sich draußen abmüht,
+
+verborgen in ihren eigenen Schätzen liegt\.
+
+Was eben noch die schwarze Wolke des Irrtums verhüllte,
+
+wird heller aufleuchten als Phöbus selbst\.
+
+Denn nicht alles Licht hat der Körper, als er seine Masse des Vergessens
+
+herbeitrug, aus dem Geist vertrieben\.
+
+Gewiss haftet tief im Inneren der Same der Wahrheit,
+
+der durch den Windhauch der Lehre angefacht wird\.
+
+Denn warum urteilt ihr, wenn man euch fragt, von selbst richtig,
+
+lebte nicht tief im Herzen versenkt der Zündfunke?
+
+Und wenn die Muse Platons die Wahrheit kündet,
+
+so erinnert sich jeder, der lernt, nur an Vergessenes\.“
