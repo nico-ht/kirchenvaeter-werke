@@ -1,4 +1,4 @@
-# Welcher Reiche wird gerettet werden? – Kapitel 35
+# Welcher Reiche wird gerettet werden? – Kapitel 35: Die Heiligen helfen dir in aufrichtiger Liebe und dienen damit Gott, der in dir wohnt
 
 Autor: Clemens von Alexandria
 
@@ -7,8 +7,4 @@ Autor: Clemens von Alexandria
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-alexandria/welcher-reiche-wird-gerettet-werden#kapitel-1ce4f167-5837-4de0-5479-08df013cfca0).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Alle diese sind tatkräftige Soldaten und zuverlässige Beschützer; keiner ist untätig, keiner unnütz\. Der eine kann für dich bei Gott bitten, der andere dich trösten, wenn du leidest; einer kann aus Mitgefühl um deinetwillen weinen und zum Herrn des Alls seufzen, ein anderer dich etwas lehren, was dir zur Rettung dient; einer kann dich offen zurechtweisen, ein anderer dir wohlwollend Rat geben\. Sie alle aber können dich wahrhaftig lieben, ohne Falsch, ohne Furcht, ohne Heuchelei, ohne Schmeichelei, ohne Verstellung\. Wie wohltuend sind die Hilfeleistungen derer, die lieben\! Wie gesegnet sind die Dienste derer, die Vertrauen haben\! Wie aufrichtig ist der Glaube derer, die allein Gott fürchten\! Wie wahr sind die Worte derer, die nicht lügen können\! Wie schön sind die Werke derer, die überzeugt sind, Gott zu dienen, ihn zu bewegen und ihm zu gefallen\! Sie scheinen nicht dein Fleisch, sondern jeder seine eigene Seele zu berühren; nicht mit dir als Bruder zu sprechen, sondern mit dem König der Ewigkeit[^bible-c7501c9b-7138-40a0-85cc-beb78e0a84fc], der in dir wohnt\.
-
-## Bibelverweise
-
-[^bible-c7501c9b-7138-40a0-85cc-beb78e0a84fc]: 1Tim 1,17
+Sie alle sind tatkräftige Soldaten und verlässliche Wächter – keiner ist untätig, keiner unnütz\. Der eine kann dich bei Gott losbitten, der andere dich trösten, wenn du leidest\. Einer kann aus Mitgefühl für dich weinen und zum Herrn über alles seufzen, ein anderer dich etwas lehren, was dir zur Rettung dient\. Einer kann dich freimütig ermahnen, ein anderer dir wohlwollend raten\. Und alle zusammen können dich echt lieben: ohne List, ohne Angst, ohne Heuchelei, ohne Schmeichelei, ohne Verstellung\. Oh, wie wohltuend sind die Dienste derer, die lieben\! Wie gesegnet ist die Hilfe derer, die voller Zuversicht sind\! Was für ein aufrichtiger Glaube bei denen, die allein Gott fürchten\! Was für eine Wahrhaftigkeit der Worte bei denen, die nicht lügen können\! Was für eine Schönheit der Taten bei denen, die überzeugt sind, Gott zu dienen, Gott für sich zu gewinnen und Gott zu gefallen\! Es ist ihnen, als berührten sie nicht dein Fleisch, sondern jeder seine eigene Seele, und als sprächen sie nicht mit einem Bruder, sondern mit dem König der Ewigkeit, der in dir wohnt\.
