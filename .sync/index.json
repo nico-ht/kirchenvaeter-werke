@@ -413,6 +413,13 @@
     "contentRevision": "sha256:08f993e91b712d96e373940b22c130586ca7f8d88ca5595cc6f5e5c05130dea6"
   },
   {
+    "workId": "d3f442d9-856e-4fe9-be07-08df62c909e0",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Verteidigung des Propheten David",
+    "directory": "werke/Ambrosius von Mailand/Verteidigung des Propheten David",
+    "contentRevision": "sha256:8fb43d731084cda460e028343d71546a43f259283ee750b893e3e119efab6f74"
+  },
+  {
     "workId": "7bf2a7af-28fb-45d9-5a9d-08df1c172963",
     "authorName": "Ambrosius von Mailand",
     "title": "Über Elija und das Fasten",
@@ -984,7 +991,7 @@
     "authorName": "Athenagoras von Athen",
     "title": "Ein Plädoyer für die Christen",
     "directory": "werke/Athenagoras von Athen/Ein Plädoyer für die Christen",
-    "contentRevision": "sha256:66b8800b1602e6adffa51a6c70760ea7241be096b2d2c6b6a9cc92979ba1753a"
+    "contentRevision": "sha256:d1c4e8b3cbddb6e78ad1064305389d00167f564a59ffd64dc87acdfbf59a6bb4"
   },
   {
     "workId": "7d89d74d-df95-4c6b-7d58-08df134d0ace",
@@ -2513,6 +2520,41 @@
     "contentRevision": "sha256:afeef48b66afd8706d5182f402fa2d7c6d0ae4c965ede1d8e891800605cd0f52"
   },
   {
+    "workId": "92074663-8186-4de8-f9d3-08df6265ccfc",
+    "authorName": "Boethius",
+    "title": "Trost der Philosophie, Buch 1",
+    "directory": "werke/Boethius/Trost der Philosophie/Trost der Philosophie, Buch 1",
+    "contentRevision": "sha256:f3112da45f92204a7237d03c1868bff03581bf6fb481937536258f9aa5e3f02f"
+  },
+  {
+    "workId": "427c1003-711d-4308-f9d4-08df6265ccfc",
+    "authorName": "Boethius",
+    "title": "Trost der Philosophie, Buch 2",
+    "directory": "werke/Boethius/Trost der Philosophie/Trost der Philosophie, Buch 2",
+    "contentRevision": "sha256:81d8d817faa9a737f1893716eb45dc8b87d56e83199a8fddaa8136aa452afd1a"
+  },
+  {
+    "workId": "21e5ea7b-138c-4435-f9d5-08df6265ccfc",
+    "authorName": "Boethius",
+    "title": "Trost der Philosophie, Buch 3",
+    "directory": "werke/Boethius/Trost der Philosophie/Trost der Philosophie, Buch 3",
+    "contentRevision": "sha256:2eb58864a33485ccd8c00602728d8ac57ea914b674a8b47f60b1122dda8b80dd"
+  },
+  {
+    "workId": "e41455df-f3ba-4b5f-f9d6-08df6265ccfc",
+    "authorName": "Boethius",
+    "title": "Trost der Philosophie, Buch 4",
+    "directory": "werke/Boethius/Trost der Philosophie/Trost der Philosophie, Buch 4",
+    "contentRevision": "sha256:998f750ed9aee1785b93cbdd19a1d12fbd5f3ce0c0d229c38a311e1ddb9ded5a"
+  },
+  {
+    "workId": "c530db06-6649-4264-f9d7-08df6265ccfc",
+    "authorName": "Boethius",
+    "title": "Trost der Philosophie, Buch 5",
+    "directory": "werke/Boethius/Trost der Philosophie/Trost der Philosophie, Buch 5",
+    "contentRevision": "sha256:8117245eafb1908d38b1f141c610c4e261d21f71573ab19fee360d2e4c8228a9"
+  },
+  {
     "workId": "d85f5b30-6d52-4324-ae27-08df55ed0845",
     "authorName": "Boethius",
     "title": "Wie die Dinge durch ihr Sein gut sind",
@@ -2748,7 +2790,7 @@
     "authorName": "Clemens von Alexandria",
     "title": "Welcher Reiche wird gerettet werden?",
     "directory": "werke/Clemens von Alexandria/Welcher Reiche wird gerettet werden",
-    "contentRevision": "sha256:efd554fe76d66d8cc67fb5ee415a3a2d98e36d2cee9e3c43c873e2fe8a037b1a"
+    "contentRevision": "sha256:749671be40d11ab40b4b97d1443d086afd5aa045554dbccb6ad516a1e7a6efcc"
   },
   {
     "workId": "2c63e835-acc5-4912-726e-08dd13dac526",
@@ -2944,7 +2986,7 @@
     "authorName": "Clemens von Rom",
     "title": "Erkenntnisse, Buch 1",
     "directory": "werke/Clemens von Rom/Erkenntnisse des Clemens/Erkenntnisse, Buch 1",
-    "contentRevision": "sha256:ba4a3a5852143b927c1ee652797d45cf35e1e153848886df62e287090ea48415"
+    "contentRevision": "sha256:bf13d072351213f6be4661113e255395f5206c3e8d17918f4c0c95b46865f4a3"
   },
   {
     "workId": "63728871-7ac5-41c7-e4d4-08dd0635942f",
@@ -3010,6 +3052,125 @@
     "contentRevision": "sha256:11cd5caafebca500d85f221e308f726cf0e50aef356993a27e5ce3d0ad9f659d"
   },
   {
+    "workId": "7c808ba5-925b-4fa5-f9d8-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "1. Unterweisung – Der eine und dreieinige Gott",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/1. Unterweisung – Der eine und dreieinige Gott",
+    "contentRevision": "sha256:e7916373e65bc723b2ba0d7babfab5e0447342a5a650b5c5f0394486ea4bf007"
+  },
+  {
+    "workId": "54147e5b-6e35-4227-f9e1-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "10. Unterweisung – Wie wir dem Zorn des Richters entgehen",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/10. Unterweisung – Wie wir dem Zorn des Richters entgehen",
+    "contentRevision": "sha256:5559c89bb0d18e0b316cf544401aed009ec32acf0994c314d6c3f94eb412dc21"
+  },
+  {
+    "workId": "9e2d2e39-97f3-47f3-f9e2-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "11. Unterweisung – Die Liebe zu Gott und zum Nächsten",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/11. Unterweisung – Die Liebe zu Gott und zum Nächsten",
+    "contentRevision": "sha256:eb871535d4c1818ecac0cfdd0c0987a4aeb51df41b6eb543037acdf4b1140ba0"
+  },
+  {
+    "workId": "b7be3624-50b7-40e7-f9e3-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "12. Unterweisung – Mit wachem Herzen den Richter erwarten",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/12. Unterweisung – Mit wachem Herzen den Richter erwarten",
+    "contentRevision": "sha256:4a053cdb59c4ed0f3a67ef8afd557986069827071eb8c7f7be2e2c5863d01d44"
+  },
+  {
+    "workId": "128bfee6-7d09-44fd-f9e4-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "13. Unterweisung – Christus, die Quelle des Lebens",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/13. Unterweisung – Christus, die Quelle des Lebens",
+    "contentRevision": "sha256:900ba5b7ae5c6dd9c2f215579c34da906319e1d28934658f7467461a313c59d9"
+  },
+  {
+    "workId": "ae18f179-26cf-4298-f9e5-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "14. Unterweisung – Weisungen für das geistliche Leben",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/14. Unterweisung – Weisungen für das geistliche Leben",
+    "contentRevision": "sha256:92ab7b7e0fe137ba13e6c4be1018508f765398bd31048f576762f35b691826fb"
+  },
+  {
+    "workId": "49672975-4e5f-45e8-f9e6-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "15. Unterweisung – Mit Eifer Gott dienen",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/15. Unterweisung – Mit Eifer Gott dienen",
+    "contentRevision": "sha256:232300b6231f49de7d0893012ce849c2bab34506dc90d0943da45f89eebdf0a3"
+  },
+  {
+    "workId": "b0152170-9195-4a13-f9e7-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "16. Unterweisung – Was ist und was sein wird",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/16. Unterweisung – Was ist und was sein wird",
+    "contentRevision": "sha256:3c01e294d47d3734171ffa688ee3cdf3359b788c516baa4bc7a3538b474ee875"
+  },
+  {
+    "workId": "1f9e4e00-3fbe-4b33-f9e8-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "17. Unterweisung – Die acht Hauptlaster",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/17. Unterweisung – Die acht Hauptlaster",
+    "contentRevision": "sha256:28948b45dcb5b473fe5dd63256dc8f379d10bb30ce89e8b8afe80286073de86a"
+  },
+  {
+    "workId": "b84c8d81-ac06-404b-f9d9-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "2. Unterweisung – Laster ablegen und Tugenden erwerben",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/2. Unterweisung – Laster ablegen und Tugenden erwerben",
+    "contentRevision": "sha256:cf5cadc7047409290981e0126c235bc00e1f39b41d569fbbfcdb68afa52db47b"
+  },
+  {
+    "workId": "de7512b3-1514-480c-f9da-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "3. Unterweisung – Die Welt zurücklassen und nach dem Himmel streben",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/3. Unterweisung – Die Welt zurücklassen und nach dem Himmel streben",
+    "contentRevision": "sha256:1f59f2250b156576daeea72efb0365c01bd99c6141df210d5264b71c8295dd19"
+  },
+  {
+    "workId": "95d0c334-061f-4cd8-f9db-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "4. Unterweisung – Heute arbeiten, um einst zu ruhen",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/4. Unterweisung – Heute arbeiten, um einst zu ruhen",
+    "contentRevision": "sha256:1b3b266f506b0af0531530770ce468705b38787ba9499abdf46a332be54afdbb"
+  },
+  {
+    "workId": "ecf6800d-a4ea-4ccf-f9dc-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "5. Unterweisung – Dieses Leben ist ein Weg",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/5. Unterweisung – Dieses Leben ist ein Weg",
+    "contentRevision": "sha256:fd9dbea2a1ab531951cf0d3971072849229848263e8fa2e43ede5b5f4607647b"
+  },
+  {
+    "workId": "27723247-0288-4618-f9dd-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "6. Unterweisung – Das Leben gleicht einem Schatten",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/6. Unterweisung – Das Leben gleicht einem Schatten",
+    "contentRevision": "sha256:1deda45e15fef1d282ddfbc9efd18816e73be65c1e875389d7766295772d1b60"
+  },
+  {
+    "workId": "cf90c672-e377-47e9-f9de-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "7. Unterweisung – Wer seinen Geist vernachlässigt und dem Leib dient",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/7. Unterweisung – Wer seinen Geist vernachlässigt und dem Leib dient",
+    "contentRevision": "sha256:a53def01f1b8194f1d8e7d9b81463286e3f61f4e6aac5ab90ccc864cbb604763"
+  },
+  {
+    "workId": "fcff7b8c-fa54-4483-f9df-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "8. Unterweisung – Das Ende des Weges und die himmlische Heimat",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/8. Unterweisung – Das Ende des Weges und die himmlische Heimat",
+    "contentRevision": "sha256:7cb4f06331e5f5f070faa0587167e9b9453ca6923d2a684691489714f71ecace"
+  },
+  {
+    "workId": "2e82cb22-e033-48de-f9e0-08df6265ccfc",
+    "authorName": "Columban von Luxeuil",
+    "title": "9. Unterweisung – Das Jüngste Gericht",
+    "directory": "werke/Columban von Luxeuil/Unterweisungen/9. Unterweisung – Das Jüngste Gericht",
+    "contentRevision": "sha256:1244b272ef86b3aa5a96e73fbeaa0e62a7708c46c4f8efba8936f1ab8963a1a9"
+  },
+  {
     "workId": "322da0bc-c66e-4fa5-b515-08dee572e3c5",
     "authorName": "Commodian",
     "title": "Unterweisungen",
@@ -3021,7 +3182,7 @@
     "authorName": "Cyprian von Karthago",
     "title": "An Demetrianus",
     "directory": "werke/Cyprian von Karthago/An Demetrianus",
-    "contentRevision": "sha256:f42157c08cdedb86338a771f82ff1323179bc07c8529730e2ba44aff74d352ad"
+    "contentRevision": "sha256:fcdee61671a9626b7a8bff355349c600d54713303350d7c8fe22b89da1c53c29"
   },
   {
     "workId": "600cf12b-0069-4290-9d46-08df57c4ebf2",
@@ -3595,7 +3756,7 @@
     "authorName": "Cyprian von Karthago",
     "title": "Buch 3",
     "directory": "werke/Cyprian von Karthago/Zeugnisse an Quirinus/Buch 3",
-    "contentRevision": "sha256:f697c23eac2d355cf3eeff3ed0996544a4df3c863755b36bde065cbf785335c9"
+    "contentRevision": "sha256:488ad2bbe98060eaf0849b903f6547b2e2d03700a84b88fc5c022823ee45865e"
   },
   {
     "workId": "68b6abdb-691b-487f-ccc7-08dd2abb5377",
@@ -3623,7 +3784,7 @@
     "authorName": "Cyprian von Karthago",
     "title": "Über die Sinnlosigkeit der Götzen",
     "directory": "werke/Cyprian von Karthago/Über die Sinnlosigkeit der Götzen",
-    "contentRevision": "sha256:d535b9bd12d4cfa528ec4a7ed2cf63a22249c0615ae149f939a02ec31c3aa8f4"
+    "contentRevision": "sha256:b623d1db4c583ea55dbf3523cedf7b44490d122b9748745112c04269162eaf38"
   },
   {
     "workId": "3a1119bb-7adb-4c0c-ccc6-08dd2abb5377",
@@ -3637,7 +3798,7 @@
     "authorName": "Cyprian von Karthago",
     "title": "Über die Verfallenen",
     "directory": "werke/Cyprian von Karthago/Über die Verfallenen",
-    "contentRevision": "sha256:861f52be64470ea02ac58f9f82d2e4b45c80de98b3cd2e9a0c15c00a61d81aec"
+    "contentRevision": "sha256:e041ac207288ea36d2acf1e5fed77e4141eeab60f3c9c235ddbcc1a5b1073786"
   },
   {
     "workId": "2cb8164b-ab5b-4053-9181-08df200aaa32",
@@ -4065,6 +4226,34 @@
     "title": "Kirchengeschichte, Buch 9",
     "directory": "werke/Eusebius/Kirchengeschichte/Kirchengeschichte, Buch 9",
     "contentRevision": "sha256:332937cd06f3a141cbef3b87f6a40426232b12675c2952340643430da6a85562"
+  },
+  {
+    "workId": "5f26d510-93a6-4fe5-eeff-08df6024e7d4",
+    "authorName": "Eusebius",
+    "title": "Prophetische Auszüge über Christus, Buch 1",
+    "directory": "werke/Eusebius/Prophetische Auszüge über Christus/Prophetische Auszüge über Christus, Buch 1",
+    "contentRevision": "sha256:1bd6115dd39de734218507b394dc85e2b0298104a5146abb1f248e284373e381"
+  },
+  {
+    "workId": "0774c0f3-68c7-419b-ef00-08df6024e7d4",
+    "authorName": "Eusebius",
+    "title": "Prophetische Auszüge über Christus, Buch 2",
+    "directory": "werke/Eusebius/Prophetische Auszüge über Christus/Prophetische Auszüge über Christus, Buch 2",
+    "contentRevision": "sha256:08afde35c00dbf47c78bac43c9f55eac19e4e3c20b550f5f89cbc086fadbd6bb"
+  },
+  {
+    "workId": "d26f7ecb-b857-45fe-ef01-08df6024e7d4",
+    "authorName": "Eusebius",
+    "title": "Prophetische Auszüge über Christus, Buch 3",
+    "directory": "werke/Eusebius/Prophetische Auszüge über Christus/Prophetische Auszüge über Christus, Buch 3",
+    "contentRevision": "sha256:b62ac26a4fd225d01c743a87f61b1f993b08b211dada1b287ffc22905d8a8ee4"
+  },
+  {
+    "workId": "30ca304e-b85d-429d-ef02-08df6024e7d4",
+    "authorName": "Eusebius",
+    "title": "Prophetische Auszüge über Christus, Buch 4",
+    "directory": "werke/Eusebius/Prophetische Auszüge über Christus/Prophetische Auszüge über Christus, Buch 4",
+    "contentRevision": "sha256:e3f015285edf912b767b40b691ed5f2d3c8f305bb7439881b4787b5507b4f7c5"
   },
   {
     "workId": "87d60aac-477c-497d-252b-08dd75f9cbf5",
@@ -5264,6 +5453,27 @@
     "contentRevision": "sha256:19d4caa0f8d347f83acf4f14a65feab5c0f5ed723734f322dd82fc5c9d765fcd"
   },
   {
+    "workId": "52be7b44-dc87-4b6c-ef03-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "1. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/1. Homilie zum Hohelied",
+    "contentRevision": "sha256:44a3bb8c12cf06493d8bcf0738911dba5192cc9bc9dd6005531da4fc55cb3149"
+  },
+  {
+    "workId": "97ae644c-1362-4808-ef0c-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "10. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/10. Homilie zum Hohelied",
+    "contentRevision": "sha256:169afec70387ca200d92cf4f5a29115d886f38812f0130e20f36fb7dc0ec2b86"
+  },
+  {
+    "workId": "d272e3d3-52fc-4d04-ef0d-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "11. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/11. Homilie zum Hohelied",
+    "contentRevision": "sha256:c57255aa1168a1193de927ce4b7546ad224927e590a392bc9eb2b94c1495b962"
+  },
+  {
     "workId": "0da2d76f-cb35-46b1-e551-08df132a9e66",
     "authorName": "Gregor von Nyssa",
     "title": "12. Homilie zum Hohelied",
@@ -5271,11 +5481,95 @@
     "contentRevision": "sha256:b5849d2c500f03965e1d3cc5116c5f90ad3b03ecea45b3fc3e93983b2522897d"
   },
   {
+    "workId": "01e2b3d5-e5b7-4889-ef0e-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "13. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/13. Homilie zum Hohelied",
+    "contentRevision": "sha256:69f167a657d01546a3cf61337a36eea3c184addb56deb0ec5e012980955863ea"
+  },
+  {
+    "workId": "9c9e05a5-28c6-45a0-ef0f-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "14. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/14. Homilie zum Hohelied",
+    "contentRevision": "sha256:0ef290e36ba92a4b2bbf08beb0b450c5a9184268d83e2c29a16bad19f6f52782"
+  },
+  {
+    "workId": "da5c2a75-2e51-497d-ef10-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "15. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/15. Homilie zum Hohelied",
+    "contentRevision": "sha256:b88919406a52f4d55defb7de541aa1d786ccbd07203e7fc93e6652c6e50e28b4"
+  },
+  {
+    "workId": "6f65aec6-d531-4842-ef04-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "2. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/2. Homilie zum Hohelied",
+    "contentRevision": "sha256:db7704137503e1eeadbb486b2bb23986d369ac9be5dc9544f7fe6c4523758c6e"
+  },
+  {
+    "workId": "341f8093-5635-4436-ef05-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "3. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/3. Homilie zum Hohelied",
+    "contentRevision": "sha256:ebbfe740bd69661b9dd2385a00fa526ebacaa2ca2d6550d7be050fa2e08a5fc0"
+  },
+  {
+    "workId": "a6e4f38e-bb2c-4e8b-ef06-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "4. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/4. Homilie zum Hohelied",
+    "contentRevision": "sha256:d7a21f541c7d74643f42a13a20c68473e4883fa7735c71b9dad658c650ffed41"
+  },
+  {
+    "workId": "0f5dda16-5d5d-418f-ef07-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "5. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/5. Homilie zum Hohelied",
+    "contentRevision": "sha256:052058688a0995275366adb6b6a367631a4d393b4467ec6b14f969f59c6bc2d2"
+  },
+  {
+    "workId": "78581ba3-3ff3-4efa-ef08-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "6. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/6. Homilie zum Hohelied",
+    "contentRevision": "sha256:7f07465f7a0e954317d4f28b5fe3572dca95d6bc1071e6836fd3d3787fa848ef"
+  },
+  {
+    "workId": "851a9703-595c-4010-ef09-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "7. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/7. Homilie zum Hohelied",
+    "contentRevision": "sha256:81897d26b2a4e61dd78db112225540b052925830bd53bde1ab3c1c995ca1c65a"
+  },
+  {
+    "workId": "dfbb87b4-be50-43d7-ef0a-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "8. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/8. Homilie zum Hohelied",
+    "contentRevision": "sha256:541ece46c84defb702908587a16c7fd781c18fffc545cb7e049d3a24f046f0b2"
+  },
+  {
+    "workId": "0d443922-319e-4515-ef0b-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "9. Homilie zum Hohelied",
+    "directory": "werke/Gregor von Nyssa/Homilien/9. Homilie zum Hohelied",
+    "contentRevision": "sha256:5f4e00fc5605aba7161d18f6da6305629f0427af1e2c07376aadbe2e605acb58"
+  },
+  {
     "workId": "b093dd41-cbbb-4723-6199-08df382da9a2",
     "authorName": "Gregor von Nyssa",
     "title": "Achte Homilie über die Seligpreisungen",
     "directory": "werke/Gregor von Nyssa/Homilien über die Seligpreisungen/Achte Homilie über die Seligpreisungen",
     "contentRevision": "sha256:8a5c21f64c794e267d72bf29bb3697a1a6fbb84aabe155add728a42b2ac37055"
+  },
+  {
+    "workId": "0521b76f-e167-4194-67ed-08df60268af8",
+    "authorName": "Gregor von Nyssa",
+    "title": "An Theophilus gegen die Apollinaristen",
+    "directory": "werke/Gregor von Nyssa/An Theophilus gegen die Apollinaristen",
+    "contentRevision": "sha256:7b4568c9278529eb82874e8ed83915450fb685967d62f11e7fff4e2224f55e14"
   },
   {
     "workId": "0c49507c-0e74-4ec0-885e-08df34555aa5",
@@ -5290,6 +5584,13 @@
     "title": "Brief 2: Über Pilgerreisen",
     "directory": "werke/Gregor von Nyssa/Brief 2 Über Pilgerreisen",
     "contentRevision": "sha256:82cda7fbfc9e8420b12f6602eea00b0c8f847db741dab66d751d998218269a4a"
+  },
+  {
+    "workId": "74c9a41a-bcd6-44a8-f9d2-08df6265ccfc",
+    "authorName": "Gregor von Nyssa",
+    "title": "Das Leben Gregors des Wundertäters",
+    "directory": "werke/Gregor von Nyssa/Das Leben Gregors des Wundertäters",
+    "contentRevision": "sha256:5e5481f15b56eabb4ac27a8a3a2377c6bdcf7ddc35ed5bb9e76cfcbd50c89ccb"
   },
   {
     "workId": "961d938b-02d2-4028-84a2-08df2f513805",
@@ -5339,6 +5640,13 @@
     "title": "Fünfte Homilie über die Seligpreisungen",
     "directory": "werke/Gregor von Nyssa/Homilien über die Seligpreisungen/Fünfte Homilie über die Seligpreisungen",
     "contentRevision": "sha256:00c559ca32ff78506990c7fb8f1c27ea8012d8a98f8882a940bda57d75c81e9e"
+  },
+  {
+    "workId": "99aed5db-f342-41da-ef13-08df6024e7d4",
+    "authorName": "Gregor von Nyssa",
+    "title": "Gegen Apollinaris",
+    "directory": "werke/Gregor von Nyssa/Gegen Apollinaris",
+    "contentRevision": "sha256:b64a84ab038f8ef08755f0c9cbb7e3eacdd8d78b8ba356231838f2c26f3cadfb"
   },
   {
     "workId": "bbed88a1-fd67-491c-49f8-08df14d31b95",
@@ -5404,6 +5712,13 @@
     "contentRevision": "sha256:ded7fd890238a42ee0c0b854053bd664ebd1c738970aa51a2f91f30cb70e8a2b"
   },
   {
+    "workId": "26727b8b-c560-4aa5-be09-08df62c909e0",
+    "authorName": "Gregor von Nyssa",
+    "title": "Über den sechsten Psalm und den achten Tag",
+    "directory": "werke/Gregor von Nyssa/Über den sechsten Psalm und den achten Tag",
+    "contentRevision": "sha256:c87147a7a3f5cf724c68166104a38b45f99f2fe44970f1f314240fedea4f3e71"
+  },
+  {
     "workId": "63de06e9-57ed-4468-2092-08dead0f2325",
     "authorName": "Gregor von Nyssa",
     "title": "Über die Erschaffung des Menschen",
@@ -5465,6 +5780,13 @@
     "title": "Verspottung der heidnischen Philosophen",
     "directory": "werke/Hermias/Verspottung der heidnischen Philosophen",
     "contentRevision": "sha256:6712434865ad2c229cb1bdc5787a71c3a92e90ab4b5efd469ee4745cfcb9399d"
+  },
+  {
+    "workId": "cabb238d-c412-457d-eefe-08df6024e7d4",
+    "authorName": "Hesychius von Jerusalem",
+    "title": "Lazarus und der Einzug in Jerusalem",
+    "directory": "werke/Hesychius von Jerusalem/Lazarus und der Einzug in Jerusalem",
+    "contentRevision": "sha256:0c9f18a428681e95f977b0af24360470eb57e12f318bcbe6b628331410735a3f"
   },
   {
     "workId": "43aad0c7-ea88-4713-7890-08df33a684ef",
@@ -5744,21 +6066,21 @@
     "authorName": "Irenäus von Lyon",
     "title": "Gegen die Häresien – Buch I",
     "directory": "werke/Irenäus von Lyon/Gegen die Häresien/Gegen die Häresien – Buch I",
-    "contentRevision": "sha256:88b25ff043e238d5e8dadff8735546b4c3d06ecf68cb607b6d4cbe98c964628e"
+    "contentRevision": "sha256:789fd65be18fe367ee2f2bd5de9acab56e268c78f4ae32c067a14d17488e753e"
   },
   {
     "workId": "dcd2890b-6c8d-4699-58eb-08def5890780",
     "authorName": "Irenäus von Lyon",
     "title": "Gegen die Häresien – Buch II",
     "directory": "werke/Irenäus von Lyon/Gegen die Häresien/Gegen die Häresien – Buch II",
-    "contentRevision": "sha256:b90ceae3a38c502205916ae0d92d16b00c436f9be46ac82326ea974876f58abc"
+    "contentRevision": "sha256:f3d498e17ac491c746a2f90e3f2ae8e3baeb8065b9d6ee5227addacea5d4b941"
   },
   {
     "workId": "a40c8111-1c94-40a1-58ec-08def5890780",
     "authorName": "Irenäus von Lyon",
     "title": "Gegen die Häresien – Buch III",
     "directory": "werke/Irenäus von Lyon/Gegen die Häresien/Gegen die Häresien – Buch III",
-    "contentRevision": "sha256:78d277500617ea60a8b2f8c39084822ed111a9cf5027a92661ee9c129e0d489c"
+    "contentRevision": "sha256:7ddac90c98cea48b18af224ea3cbf6b6fbec194eb65b1116da56e0f726cedee7"
   },
   {
     "workId": "3052a516-7685-4c41-58ed-08def5890780",
@@ -8393,6 +8715,27 @@
     "contentRevision": "sha256:5bf73650ea1f2da4bd50a69f3260af4764cf0100e688e8714f2dc387c51f18b0"
   },
   {
+    "workId": "5ca54107-a2cb-4312-b5d0-08de35c67b3e",
+    "authorName": "Johannes Chrysostomus",
+    "title": "An Stagirius, der von einem Dämon gequält wird",
+    "directory": "werke/Johannes Chrysostomus/An Stagirius/An Stagirius, der von einem Dämon gequält wird",
+    "contentRevision": "sha256:a85943471822491b4cd3eede5998552c347674faf030b7a364c5057c94efe3d3"
+  },
+  {
+    "workId": "d7f42ee8-d8be-4696-be0a-08df62c909e0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "An Stagirius, der von einem Dämon gequält wird, Buch 2",
+    "directory": "werke/Johannes Chrysostomus/An Stagirius/An Stagirius, der von einem Dämon gequält wird, Buch 2",
+    "contentRevision": "sha256:683dc6872bf835b84835ec2b22c69186a78f2a41d3875247a6c70eafc5378c55"
+  },
+  {
+    "workId": "9929c41a-8282-4c6f-be0b-08df62c909e0",
+    "authorName": "Johannes Chrysostomus",
+    "title": "An Stagirius, der von einem Dämon gequält wird, Buch 3",
+    "directory": "werke/Johannes Chrysostomus/An Stagirius/An Stagirius, der von einem Dämon gequält wird, Buch 3",
+    "contentRevision": "sha256:8c327bf9f5784e88fc683c1bc93362982f22445957508a2f349303e1853810bc"
+  },
+  {
     "workId": "de48bc54-a165-473d-615d-08df5b539839",
     "authorName": "Johannes Chrysostomus",
     "title": "Auslegung zu Psalm 138 der Septuaginta",
@@ -9097,14 +9440,14 @@
     "authorName": "Laktanz",
     "title": "Über den Zorn Gottes (De ira Dei)",
     "directory": "werke/Laktanz/Über den Zorn Gottes (De ira Dei)",
-    "contentRevision": "sha256:394face3df92ef289b4d809e9d7da5ea4d171501dc619351ec8a3822b2afc42e"
+    "contentRevision": "sha256:67ad1784cef2dc453ee61b8ade034c4739b27f79eeba01106b080b0a70eafcab"
   },
   {
     "workId": "d6f1ae98-6b29-4b0c-2391-08debeedc93b",
     "authorName": "Laktanz",
     "title": "Über die Todesarten der Verfolger",
     "directory": "werke/Laktanz/Über die Todesarten der Verfolger",
-    "contentRevision": "sha256:bb89d9dd67ea268b9688aa51e136b237aafc1303a309d55019d8d0c4633b7c48"
+    "contentRevision": "sha256:87cca0a46a777b07ebec83ce63c66276ffac6338c635ce2361d77be123194ce7"
   },
   {
     "workId": "5ca4704a-b437-45f2-eb70-08df52bb1a7c",
@@ -9126,6 +9469,13 @@
     "title": "Niemand darf in Abwesenheit gerichtet oder verurteilt werden, Buch 2",
     "directory": "werke/Lucifer von Calaris/Über Athanasius an Constantius/Niemand darf in Abwesenheit gerichtet oder verurteilt werden, Buch 2",
     "contentRevision": "sha256:ad9a77931d92ae22dc8bfd5c94b735672fd729350128e51119021481c52e8230"
+  },
+  {
+    "workId": "60fa1bec-9c2d-4877-be08-08df62c909e0",
+    "authorName": "Lucifer von Calaris",
+    "title": "Warum man mit Häretikern keine Gemeinschaft halten soll",
+    "directory": "werke/Lucifer von Calaris/Warum man mit Häretikern keine Gemeinschaft halten soll",
+    "contentRevision": "sha256:d88dd832365a87f63359b00d6ce021069d51e50b9651dc72431a033c99026811"
   },
   {
     "workId": "df7b689f-fe1e-4088-ee65-08df2e803468",
@@ -9189,6 +9539,20 @@
     "title": "Drei Trinitätshymnen",
     "directory": "werke/Marius Victorinus/Drei Trinitätshymnen",
     "contentRevision": "sha256:72d602b353e4a84c653280952ba1bd05f90c158514e7647e52d04503421c3a26"
+  },
+  {
+    "workId": "84bb8f88-9e44-4ead-ef11-08df6024e7d4",
+    "authorName": "Marius Victorinus",
+    "title": "Kommentar zum Epheserbrief, Buch 1",
+    "directory": "werke/Marius Victorinus/Kommentar zum Epheserbrief/Kommentar zum Epheserbrief, Buch 1",
+    "contentRevision": "sha256:a0521dda09e0e6708331d952a0f2f2ac6eb8e2f846a45a440db8b4c375fc8b8d"
+  },
+  {
+    "workId": "7681b3b4-9047-404e-ef12-08df6024e7d4",
+    "authorName": "Marius Victorinus",
+    "title": "Kommentar zum Epheserbrief, Buch 2",
+    "directory": "werke/Marius Victorinus/Kommentar zum Epheserbrief/Kommentar zum Epheserbrief, Buch 2",
+    "contentRevision": "sha256:ef26c05a7eb1e562649821363d5fab19baaf0ca6f01a370cf32bc2df03ae3a9f"
   },
   {
     "workId": "6464f455-c4de-49eb-f4b8-08df1be94294",
@@ -9412,7 +9776,7 @@
     "authorName": "Nemesius von Emesa",
     "title": "Über die Natur des Menschen",
     "directory": "werke/Nemesius von Emesa/Über die Natur des Menschen",
-    "contentRevision": "sha256:e47f71ce8fab5038136bc519568e40e34dce918d9a425c095e684ab719d48b30"
+    "contentRevision": "sha256:5a3e62d3cf1567f6ac66b414d3dedd3b318ed4bd71c62621eb379631f9f29cea"
   },
   {
     "workId": "5e193384-334f-4283-eb71-08df52bb1a7c",
@@ -11267,7 +11631,7 @@
     "authorName": "Origenes",
     "title": "Über das Gebet",
     "directory": "werke/Origenes/Über das Gebet",
-    "contentRevision": "sha256:b38b3d9a8ddf1665f6c6236334188c55bfcbc9a37ae7bc8b71f1e02af96bb8c6"
+    "contentRevision": "sha256:1ad4446da541d99d371ad13307aeb2e6d612d8c66198cee3a8b2166d1355f69c"
   },
   {
     "workId": "e4e7683a-7c5a-4b0f-488a-08dd64125f97",
@@ -11281,21 +11645,21 @@
     "authorName": "Origenes",
     "title": "Über die Prinzipien, Buch 2",
     "directory": "werke/Origenes/Über die Prinzipien/Über die Prinzipien, Buch 2",
-    "contentRevision": "sha256:8f4526741e750bab1dee77179a8bbe32c455953bf9011964f38371117079fe32"
+    "contentRevision": "sha256:2db9f9d36ef184edf55e5715ee6303b5238245ba0ec1bca5dcc0456dc953cc42"
   },
   {
     "workId": "cb802a8c-654b-43a1-d669-08dee8a86fbb",
     "authorName": "Origenes",
     "title": "Über die Prinzipien, Buch 3",
     "directory": "werke/Origenes/Über die Prinzipien/Über die Prinzipien, Buch 3",
-    "contentRevision": "sha256:96eaba82d0a20aff283d86d63db327cc0f4c6227dc37a951f956521dcc0f48bd"
+    "contentRevision": "sha256:d638411efef519b49aae3c7339b6ed0b948965b26482a49da34d2b62a561fec3"
   },
   {
     "workId": "ee966a57-da05-4c12-92b8-08df1b60c991",
     "authorName": "Origenes",
     "title": "Über die Prinzipien, Buch 4",
     "directory": "werke/Origenes/Über die Prinzipien/Über die Prinzipien, Buch 4",
-    "contentRevision": "sha256:1cac4ab63e95fe01338b5120c272a43a0d2503e7481e993b9aac91206b369da2"
+    "contentRevision": "sha256:562a4256b3c198cdb574a62a213a3db8ecb9e997f7eba8271f6e6f348363f764"
   },
   {
     "workId": "b5ddd792-0e1c-4102-0883-08df584163df",
@@ -11407,7 +11771,7 @@
     "authorName": "Papias von Hierapolis",
     "title": "Fragmente",
     "directory": "werke/Papias von Hierapolis/Fragmente",
-    "contentRevision": "sha256:80d64585098fee2595478a70ac184e5f1b5c040b5b5bcc671ff6b960c1bee4c0"
+    "contentRevision": "sha256:1e067818a87d4575cafba72c78b1a3c362f04bfea4184ab4477350dce673857e"
   },
   {
     "workId": "e38549ff-9ac8-472c-362f-08df5254b530",
@@ -12821,7 +13185,7 @@
     "authorName": "Tertullian",
     "title": "An die Märtyrer",
     "directory": "werke/Tertullian/An die Märtyrer",
-    "contentRevision": "sha256:111775cca342979f645b6286d4fb5ee6abb9085dc7be42310e68eea11aa88674"
+    "contentRevision": "sha256:31e25f0ef555ddbf839f5ab0989843a53bbc43f94a3eeb7648bea9843668d196"
   },
   {
     "workId": "3422c701-de76-4959-37c7-08dd3fd6dc77",
@@ -12842,7 +13206,7 @@
     "authorName": "Tertullian",
     "title": "An seine Frau, Buch 1",
     "directory": "werke/Tertullian/An seine Frau/An seine Frau, Buch 1",
-    "contentRevision": "sha256:e7655b5a761f93b037b3cbee1f84648d1326b7f18501a019b4b213127863722b"
+    "contentRevision": "sha256:c5751050d5740496a90bc6ecdb1e18daeaaf73e18affb3464d44b554023711f5"
   },
   {
     "workId": "e79e40e9-8666-4d9f-2388-08debeedc93b",
@@ -12884,35 +13248,35 @@
     "authorName": "Tertullian",
     "title": "Gegen Marcion, Buch 2",
     "directory": "werke/Tertullian/Gegen Marcion/Gegen Marcion, Buch 2",
-    "contentRevision": "sha256:da217f33639568e6cdb7c55a2834c3f0ee2ab925de99574f6b2fcf08ff9fd138"
+    "contentRevision": "sha256:dddda1751ce5f5675e3f9c2f11249221c653cf16d636459716efee88419d32f8"
   },
   {
     "workId": "13ab86fa-b3c3-439a-2389-08debeedc93b",
     "authorName": "Tertullian",
     "title": "Gegen Marcion, Buch 3",
     "directory": "werke/Tertullian/Gegen Marcion/Gegen Marcion, Buch 3",
-    "contentRevision": "sha256:7145da07076c6fdf00c9e2ab6766a705b4465d1742c420bb55ece048b446f00c"
+    "contentRevision": "sha256:f3b1b2010d05afd3e6ed6d15514e1870f4b91f85a48f688e8443247cbfdb83c6"
   },
   {
     "workId": "d7dc27cf-4f37-47af-481b-08deae7e3625",
     "authorName": "Tertullian",
     "title": "Gegen Marcion, Buch 4",
     "directory": "werke/Tertullian/Gegen Marcion/Gegen Marcion, Buch 4",
-    "contentRevision": "sha256:82197e4fed6392ebfd180e3fb15e17890acaa209fd6a5a2f401c0d4691d04ab9"
+    "contentRevision": "sha256:f66aff3a1a7bf9b564388fbe24991108c13b16ba24e0515a1b06fd0673c46c41"
   },
   {
     "workId": "1d9cb802-36f2-4778-2b01-08dec56cd8cc",
     "authorName": "Tertullian",
     "title": "Gegen Marcion, Buch 5",
     "directory": "werke/Tertullian/Gegen Marcion/Gegen Marcion, Buch 5",
-    "contentRevision": "sha256:c7991b80867fb1c55c824d3dd34f49f60d9f7af777caaf60d3dd91ecbec5f2d7"
+    "contentRevision": "sha256:32a003f0001a72fd28cbcf09ca4347ce0f374aa627b9582df38ebb5a6f229625"
   },
   {
     "workId": "57e90f76-3a20-4a9f-9211-08deacf8527a",
     "authorName": "Tertullian",
     "title": "Gegen Praxeas",
     "directory": "werke/Tertullian/Gegen Praxeas",
-    "contentRevision": "sha256:49710b36483bdd5ead32efa2eba0c1d91635b519f8ea563f7e2e1ceb67ea6e3a"
+    "contentRevision": "sha256:6306d5039945cdc2268f8a4bb806f858d31574df8382ac918454f250f7318f48"
   },
   {
     "workId": "6ee1af48-6036-4372-1511-08dd1bad7a7e",
@@ -12926,7 +13290,7 @@
     "authorName": "Tertullian",
     "title": "Über das Fleisch Christi",
     "directory": "werke/Tertullian/Über das Fleisch Christi",
-    "contentRevision": "sha256:47a81352a6e65b6247f631106542f8222900d0590fefde2c5484317f4e41f19f"
+    "contentRevision": "sha256:d9e417394eb1d4720945704658f03af6fdcc036f7cfc4762f08f316600c0cb7d"
   },
   {
     "workId": "44e81786-7ca6-401d-b15c-08dd0a5aceeb",
@@ -12947,7 +13311,7 @@
     "authorName": "Tertullian",
     "title": "Über den Götzendienst",
     "directory": "werke/Tertullian/Über den Götzendienst",
-    "contentRevision": "sha256:7c135543c1d9466060be922fd9f40de8a11364b1bc0c9f3ceea6dcce46ea6408"
+    "contentRevision": "sha256:fed9ff3bd715f28cfd2afc46e12ff9b6c3f499dc391c52b7c8d3a85caba901e5"
   },
   {
     "workId": "3280f5d5-c553-401a-e6ff-08df282c8299",
@@ -12989,7 +13353,7 @@
     "authorName": "Tertullian",
     "title": "Über die Seele",
     "directory": "werke/Tertullian/Über die Seele",
-    "contentRevision": "sha256:ee779bccdf27fe481b1fc488343593029c4318e9d4b25e3b09410d9b2aff72b0"
+    "contentRevision": "sha256:2bd9be99ccab974386f476588334c9b4e4447b013d5149f4778c96a49cb6a56e"
   },
   {
     "workId": "59c3a0a1-0bd2-40cb-eb91-08dddb06930b",
@@ -13206,21 +13570,21 @@
     "authorName": "Theophilus von Antioch",
     "title": "An Autolycus, Buch 1",
     "directory": "werke/Theophilus von Antioch/An Autolycus/An Autolycus, Buch 1",
-    "contentRevision": "sha256:57ebdc258a2e5117deb894350a81a27d43863b1914798418a1fc763870290ed1"
+    "contentRevision": "sha256:22043a822afabaceac1d107e5ef9c74ebc2fa3ff2d3cd3402e2c34f5e8694312"
   },
   {
     "workId": "577daa5d-aaed-4da8-9587-08deb3464589",
     "authorName": "Theophilus von Antioch",
     "title": "An Autolycus, Buch 2",
     "directory": "werke/Theophilus von Antioch/An Autolycus/An Autolycus, Buch 2",
-    "contentRevision": "sha256:5d5a7ef72fe4ef466030dcab5da2855375454868022c961a2ba02572ecfa80f8"
+    "contentRevision": "sha256:b8ad28065b4173bbda9b07966ec6f9c06f916718b21e1f6928d60371f6944b53"
   },
   {
     "workId": "b0e6d17f-4d46-4c27-74fc-08df1c1edfbc",
     "authorName": "Theophilus von Antioch",
     "title": "An Autolycus, Buch 3",
     "directory": "werke/Theophilus von Antioch/An Autolycus/An Autolycus, Buch 3",
-    "contentRevision": "sha256:cfef0171250c847b1050e9d87c024f35a918558123be79ea535b3c490fc3a7ac"
+    "contentRevision": "sha256:04022409a60b6b0346a267c7426bf17064b64827b38d4780328ff66eae661b5f"
   },
   {
     "workId": "34a21167-97e3-4e92-eb40-08df52bb1a7c",
@@ -13248,7 +13612,7 @@
     "authorName": "Unbekannt",
     "title": "Akten des Maximilian von Theveste",
     "directory": "werke/Unbekannt/Akten des Maximilian von Theveste",
-    "contentRevision": "sha256:b38e03f5e0190d142ab7afc00ddea3eb0f3fbb08cab671d406f8797be95d560f"
+    "contentRevision": "sha256:d900b81db070cb100e5bbfe29a0f74b212217ad8fa83039d6123ed2723d48da5"
   },
   {
     "workId": "2003d492-5d87-4bbe-5a9e-08df5d4a3211",
@@ -13297,14 +13661,14 @@
     "authorName": "Unbekannt",
     "title": "Das Martyrium der heiligen Märtyrerinnen Perpetua und Felicitas",
     "directory": "werke/Unbekannt/Das Martyrium der heiligen Märtyrerinnen Perpetua und Felicitas",
-    "contentRevision": "sha256:fa94909dbc92b8bd5dd7b834f23a116066c10d90e0de11770f103aa6f0eba355"
+    "contentRevision": "sha256:dd47c3143e4975e15dd6f540ed6432a6471c0c7086d74e3f881deac2a2bb4fe3"
   },
   {
     "workId": "606048a9-d29d-46ea-4ce3-08dd701d72c3",
     "authorName": "Unbekannt",
     "title": "Das Martyrium des Pionius und seiner Gefährten",
     "directory": "werke/Unbekannt/Das Martyrium des Pionius und seiner Gefährten",
-    "contentRevision": "sha256:a0a7aa64762466252f42c8b0404a3ede2f1259b943456f02d6cf8dfa15800374"
+    "contentRevision": "sha256:b0396ddafd283390e7110ae0c19a63860926824b3c6b627118a9457488a4d08c"
   },
   {
     "workId": "e0a6ca66-94d0-41e3-6744-08dd08ce8c1c",
@@ -13325,7 +13689,7 @@
     "authorName": "Unbekannt",
     "title": "De spectaculis – Über die Schauspiele",
     "directory": "werke/Unbekannt/De spectaculis – Über die Schauspiele",
-    "contentRevision": "sha256:bdefe65c87fd5089fa4cc7a1a9bbb9ede7d15bbd6fd5054e4ddb698d629e90a0"
+    "contentRevision": "sha256:c17f8e69b3cd1fc7d7d6bb59ee9b9b2b92a7a51a29533cf9784a4bd0c891698f"
   },
   {
     "workId": "c6aeab39-0be4-40c6-59b7-08df5dbddcd4",
@@ -13395,7 +13759,7 @@
     "authorName": "Unbekannt",
     "title": "Oden Salomos",
     "directory": "werke/Unbekannt/Oden Salomos",
-    "contentRevision": "sha256:8d07e325aeeb1592d19f41a6d25a5066b43cbe86814bc62740b34966b4950377"
+    "contentRevision": "sha256:4a661a74923be8d0b9418eb2a699d21552975ee9267a7da8e36daf2a8c78e829"
   },
   {
     "workId": "b02d8ca4-1b39-4d0a-7246-08df1bbdfa0a",
@@ -13472,7 +13836,7 @@
     "authorName": "Unbekannt",
     "title": "Prozess und Martyrium Cyprians",
     "directory": "werke/Unbekannt/Prozess und Martyrium Cyprians",
-    "contentRevision": "sha256:eefaa3b118ba9a7ca359d07c66d3b7e1636ce7937ae5f938991ac47f760487f2"
+    "contentRevision": "sha256:482dd42e7641bfef938901fb5ec14c736438c9887224f3c607b8512c969a066d"
   },
   {
     "workId": "f75bbe59-de2d-4b61-ef77-08df374b6d26",

@@ -6,6 +6,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
+- [Kommentar zum Epheserbrief](Kommentar%20zum%20Epheserbrief/) · 2 Werke
 - [Kommentar zum Galaterbrief](Kommentar%20zum%20Galaterbrief/) · 2 Werke
 
 ## Einzelwerke
