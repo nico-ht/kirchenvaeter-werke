@@ -1,0 +1,31 @@
+# Verteidigung des Propheten David – Kapitel 13: David bittet Gott, ihn anzublicken und seine Sünden zu tilgen; Christus löscht die Schuld am Kreuz aus
+
+Autor: Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/ambrosius-verteidigung-des-propheten-david#kapitel-320dc3fb-4aa5-4b7d-41fc-08df62c9514c).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zu Recht jubelt er daher auch hier und spricht: „Meinem Gehör wirst du Freude und Jubel geben, und die gedemütigten Gebeine werden frohlocken\.[^bible-24a3c4ab-767c-50e9-98da-11b05c37ed13]“ Du hast bewiesen, Herr Jesus, dass deine Worte niemals vergehen[^bible-9af3f566-1cf9-5413-a680-ba34b7162fba]\. Du hast jenes Wort aus dem Evangelium bewahrheitet, das du gesprochen hast: „Viele Propheten und Gerechte wollten sehen, was ihr seht, und hören, was ihr hört\.[^bible-f85a5e1f-04d4-5743-a4ca-7fbe0ea8972d]“ Sieh: David freut sich schon allein über das Hören, weil es künftig Vergebung der Sünden geben sollte, und er prophezeit, dass die gedemütigten Gebeine frohlocken werden\. Wie alle Gebeine des Gerechten sagen werden „Herr, wer ist dir gleich?[^bible-f64165fe-7365-5d4c-986a-b03b3cf06074]“, so werden die gedemütigten Gebeine frohlocken – nämlich des Gerechten, der seine Seele demütigt\. „Gebeine“ werden also die Tugenden genannt, „Gebeine“ nennt man gleichsam bestimmte Regungen des Geistes oder der Seele, die durch Sünden gedemütigt werden und durch das Geschenk der himmlischen Gnade frohlocken\. „Gebeine“ nennt man aber auch die Völker der Kirchen, weshalb es auch im Psalm heißt: „Mein Gebein ist dir nicht verborgen, das du im Verborgenen geschaffen hast\.[^bible-d19448e9-7978-5a54-b847-41e486f538d7]“ Sein Gebein nannte er die Kirche und die heiligen Versammlungen des frommen Volkes, denn „wir sind Glieder am Leib Christi, von seinem Fleisch und von seinen Gebeinen[^bible-5c80766b-e866-5a47-8822-252994701001]“\. Damit sagt er also, dass die Kirche des Herrn alle göttlichen Werke erkennen und den Glauben an die Auferstehung empfangen wird\.
+
+Es folgt: „Wende dein Angesicht ab von meinen Sünden, und tilge alle meine Ungerechtigkeiten\.[^bible-bbf6d8a7-980f-5b4c-acca-8b8695070325]“ Es ist eine gewohnte Bitte, dass wir diejenigen, die wir verletzt haben, darum ersuchen, die zugefügte Kränkung zu vergessen\. Im sittlichen Sinn bittet der Prophet Gott also darum, sein Angesicht von seinen Sünden abzuwenden und sie gleichsam dem Vergessen anheimzugeben\. Doch weil Gott alles sieht und ihm nichts entgeht, kann er nicht vergessen wie wir, denen schon nach kurzer Zeit die Erinnerung an das entgleitet, was wir gewusst haben\. Deshalb sagt er treffend, Gott möge sein Angesicht nicht von ihm selbst abwenden – damit er nicht verlassen zugrunde gehe –, sondern von seinen Sünden, damit seine Sünden keine Macht mehr haben können\. Wen der Herr nämlich anblickt, den erleuchtet er, und im Angesicht des Herrn liegen Güte und Nachsicht\. Darum sagt derselbe Prophet auch: „Von deinem Angesicht gehe mein Urteil aus[^bible-d845f945-fa1c-586a-8c98-b6525299cc7b]“, denn vom Angesicht des Herrn geht Vergebung aus, nicht Strafe\. Wir müssen ihn also bitten, dass er uns anblickt, von unseren Sünden aber sein Angesicht abwendet, um sie auszulöschen\. Was er nämlich nicht ansieht, das löscht er aus, und was er ausgelöscht hat, wird im Vergessen begraben, wie der Herr selbst sagt: „Ich bin es, ich bin es, der deine Ungerechtigkeiten auslöscht, und ich werde nicht mehr an sie denken – du aber denk daran, und lass uns miteinander rechten\![^bible-55627afb-a139-5e18-8a7c-01162243684d]“
+
+Eine Sünde aber wird entweder erlassen oder ausgelöscht oder zugedeckt: erlassen durch Gnade, ausgelöscht durch das Blut des Kreuzes, zugedeckt durch Liebe\. Ähnlich verhält es sich mit der Ungerechtigkeit, die als die Grundhaltung eines ungerechten Sinns gilt\. Zwar sagt Johannes in seinem Brief, wer Sünde tut, tue auch Ungerechtigkeit, wie geschrieben steht: „Jeder, der Sünde tut, tut auch Ungerechtigkeit[^bible-1384fe06-86d4-54a3-b90c-e0d730c0b24e]“ – die Sünde ist Ungerechtigkeit, weil in der Sünde selbst Ungerechtigkeit steckt\. Dennoch ist nach unserer Auffassung die Sünde das Werk der Ungerechtigkeit, die Ungerechtigkeit aber die Urheberin von Schuld und Verfehlung\. Mehr bedeutet es also, dass die Ungerechtigkeit selbst getilgt wird, dass die Wurzel und Pflanzstätte der Sünden ausgerissen wird, dass die schlechte Wurzel entfernt wird, damit sie keine schlechten Früchte hervorbringt, dass jede Neigung zum Irrtum beseitigt wird und alle Arten von Ungerechtigkeit weggenommen werden\.
+
+Wie also die Schule der Weisheit, wenn sie in die Seele eintritt, den Unverstand beseitigt und die Erkenntnis die Unwissenheit, so tilgt vollkommene Tugend die Ungerechtigkeit, und die Vergebung der Sünden löscht jede Sünde aus\. Darum sagt der Apostel so treffend, dass der Herr Jesus uns die Sünden erlassen hat, „indem er den Schuldschein mit den Satzungen auslöschte, der gegen uns stand, und ihn aus der Mitte nahm und ans Kreuz heftete[^bible-9cdc0640-1328-5fd3-a747-a2f732b47ac8]“\. Mit seinem Blut löschte er die Tinte Evas aus, er löschte die Schuldverpflichtung des belasteten Erbes aus\. Der Glaube mindert also die Sünde\. Und darum sagte der Herr, wenn er Sünden vergab: „Dir geschehe nach deinem Glauben\.[^bible-28c94925-c477-5d56-8917-696f783bd054]“
+
+## Bibelverweise
+
+[^bible-1384fe06-86d4-54a3-b90c-e0d730c0b24e]: 1Joh 3,4
+[^bible-24a3c4ab-767c-50e9-98da-11b05c37ed13]: Ps 50,10
+[^bible-28c94925-c477-5d56-8917-696f783bd054]: Mt 8,13
+[^bible-55627afb-a139-5e18-8a7c-01162243684d]: Jes 43,25–Jes 43,26
+[^bible-5c80766b-e866-5a47-8822-252994701001]: Eph 5,30
+[^bible-9af3f566-1cf9-5413-a680-ba34b7162fba]: Mt 24,35
+[^bible-9cdc0640-1328-5fd3-a747-a2f732b47ac8]: Kol 2,14
+[^bible-bbf6d8a7-980f-5b4c-acca-8b8695070325]: Ps 50,11
+[^bible-d19448e9-7978-5a54-b847-41e486f538d7]: Ps 138,15
+[^bible-d845f945-fa1c-586a-8c98-b6525299cc7b]: Ps 16,2
+[^bible-f64165fe-7365-5d4c-986a-b03b3cf06074]: Ps 34,10
+[^bible-f85a5e1f-04d4-5743-a4ca-7fbe0ea8972d]: Mt 13,17
