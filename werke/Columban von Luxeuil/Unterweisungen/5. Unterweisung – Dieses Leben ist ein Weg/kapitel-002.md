@@ -1,0 +1,14 @@
+# 5\. Unterweisung – Dieses Leben ist ein Weg – Kapitel 2: Wer sich unterwegs an Vergängliches bindet, verliert die ewige Heimat
+
+Autor: Columban von Luxeuil
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/columban-von-luxeuil/5-unterweisung-dieses-leben-ist-ein-weg#kapitel-df385f85-a47d-440d-ceb0-08df6265f037).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Warum also wirst du, sterbliches Leben, bewohnt, geliebt und in Besitz genommen? Geliebt und in Besitz genommen wirst du von Dummen und Verlorenen, verachtet von den Einsichtigen, gemieden von denen, die gerettet werden sollen\. Darum muss man dich fürchten, menschliches Leben, und sich sehr vor dir hüten, da du so flüchtig bist, so glatt, so gefährlich, so kurz und so ungewiss, dass du dich wie ein Schatten, ein Trugbild, eine Wolke, ein Nichts oder Leere auflöst\. Da du also nichts bist, o sterbliches Leben, oder ein Trugbild, flüchtig wie ein Vogel, ungewiss wie eine Wolke und zerbrechlich wie ein Schatten, wie ein Traum, muss man den Weg durch dich so achtsam, so vorsichtig und so zügig gehen, dass alle Einsichtigen wie Wanderer zur wahren Heimat eilen müssen\. Über das Zurückgelegte unbesorgt, um das, was noch vor dir liegt, besorgt: Denn es nützt dir nichts, erstiegen zu haben, was du erstiegen hast, wenn du das, was noch vor dir liegt, nicht überwindest\. Denn man muss diesen Weg als einen Weg und eine Art Aufstieg ansehen\. Suchen wir auf dem Weg nicht das, was in der Heimat sein wird\. Denn Mühe und Erschöpfung herrschen unterwegs, in der Heimat werden Ruhe und Sicherheit bereitet\. Darum müssen wir uns hüten, dass wir unterwegs nicht etwa sorglos sind und unsere wahre Heimat nicht erreichen\. Denn es gibt auf diesem Reiseweg wirklich einige, die träge, sorglos und neidisch sind, sodass sie nicht so sehr auf dem Weg als vielmehr in der Heimat zu sein scheinen\. Und sie gehen nicht so sehr freiwillig als vielmehr widerwillig auf die Heimat zu, die zweifellos schon verloren ist\. Denn hier auf dem Weg sind sie von der Heimat abgeschnitten worden und haben sich für ein kurzes Leben den ewigen Tod eingehandelt\. Die Unglücklichen freuen sich über ein gescheitertes Geschäft: Sie haben fremdes Vergängliches geliebt und ihr eigenes Ewiges vernachlässigt\. Deshalb lasst uns fremde irdische Dinge meiden, so erfreulich, so verlockend und so glänzend sie auch sein mögen, damit wir unser eigenes Ewiges nicht verlieren\. Lasst uns im Fremden als treu befunden werden, damit wir in dem, was uns eigen ist und uns gehört, zu Erben werden[^bible-3645d44a-4b5c-5b0c-8f84-4947e06d10c6], durch die Gabe unseres Herrn Jesus Christus, dem die Herrlichkeit sei in alle Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-3645d44a-4b5c-5b0c-8f84-4947e06d10c6]: Lk 16,12
