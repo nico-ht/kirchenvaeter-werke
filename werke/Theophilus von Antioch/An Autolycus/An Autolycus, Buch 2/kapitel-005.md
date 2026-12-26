@@ -7,40 +7,40 @@ Autor: Theophilus von Antioch
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theophilus-von-antioch/an-autolycus-buch-2#kapitel-13872196-9c2c-476c-5d20-08df2e8543a2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-So sind sich die Philosophen und Schriftsteller in ihren Ansichten nicht einig\. Denn während jene diese Ansichten vertreten, legt der Dichter Homer eine andere Annahme zugrunde, wenn er nicht nur die Entstehung der Welt, sondern auch die der Götter darstellt\. Er sagt nämlich an einer Stelle:
+So widersprechen sich also die Meinungen bei den Philosophen und Schriftstellern\. Denn während diese so etwas behaupten, kommt der Dichter Homer mit einer ganz anderen Annahme daher und führt nicht nur eine Entstehung der Welt, sondern auch der Götter ein\. Er sagt nämlich irgendwo:
 
 „Okeanos, den Ursprung der Götter, und die Mutter Tethys,
 
-aus dem ja alle Flüsse und das ganze Meer stammen\.“
+aus dem ja alle Flüsse und das ganze Meer entspringen\.“
 
-Damit stellt er ihn nicht mehr als Gott dar\. Denn wer weiß nicht, dass Okeanos Wasser ist? Wenn er aber Wasser ist, dann ist er kein Gott\. Wenn Gott hingegen der Schöpfer des Alls ist, wie er es tatsächlich ist, dann ist er auch der Schöpfer des Wassers und der Meere\. Auch Hesiod schilderte nicht nur die Entstehung der Götter, sondern auch die der Welt selbst\. Zwar sagte er, dass die Welt entstanden sei, doch konnte er nicht sagen, durch wen sie entstanden ist\. Außerdem nannte er Kronos und dessen Sohn Zeus, ferner Poseidon und Pluton Götter; doch wir stellen fest, dass sie erst nach der Welt entstanden sind\. Er berichtet auch, dass Kronos von Zeus, seinem eigenen Sohn, bekämpft wurde\. So sagt er:
+Mit diesen Worten weist er nicht länger einen Gott nach\. Denn wer weiß nicht, dass Okeanos Wasser ist? Ist er aber Wasser, dann ist er kein Gott\. Gott hingegen, wenn er der Schöpfer aller Dinge ist – und das ist er ja –, ist folglich auch der Schöpfer des Wassers und der Meere\. Auch Hesiod hat nicht nur eine Entstehung der Götter geschildert, sondern auch der Welt selbst\. Zwar erklärte er die Welt für entstanden, aber er war nicht imstande zu sagen, durch wen sie entstanden ist\. Außerdem nannte er Kronos und dessen Sohn Zeus sowie Poseidon und Pluton Götter, obwohl wir feststellen, dass sie erst nach der Welt entstanden sind\. Zudem berichtet er, dass Kronos von Zeus, seinem eigenen Sohn, bekämpft wurde\. Denn so sagt er:
 
-„Nachdem er seinen Vater Kronos durch seine Stärke besiegt hatte, brachte er alles in gute Ordnung
+„Nachdem er mit Gewalt seinen Vater Kronos besiegt hatte, teilte er alles wohlgeordnet
 
-für die Unsterblichen und wies ihnen gleichermaßen ihre Ehren zu\.“
+den Unsterblichen gleichermaßen zu und wies ihnen ihre Ehren an\.“
 
-Darauf spricht er von den Töchtern des Zeus, die er auch Musen nennt\. An sie wendet er sich als Bittsteller, weil er von ihnen erfahren will, wie alles entstanden ist\. Denn er sagt:
+Dann fährt er fort und nennt die Töchter des Zeus, die er auch Musen nennt\. An sie wendet er sich als Bittsteller, weil er von ihnen erfahren will, auf welche Weise alles entstanden ist\. Denn er sagt:
 
-„Seid gegrüßt, Kinder des Zeus, schenkt mir lieblichen Gesang\.
+„Seid gegrüßt, Kinder des Zeus, und schenkt mir einen lieblichen Gesang\.
 
-Besingt das Geschlecht der seligen Unsterblichen, die ewig leben,
+Preist das Geschlecht der seligen, ewig lebenden Unsterblichen,
 
 die aus der Erde und dem sternenreichen Himmel
 
-und aus der finsteren Nacht hervorgingen und vom salzigen Meer ernährt wurden\.
+und aus der finsteren Nacht hervorgingen und die das salzige Meer genährt hat\.
 
-Erzählt, wie zuerst die Götter und die Erde entstanden,
+Erzählt, wie ganz am Anfang die Götter und die Erde entstanden,
 
 die Flüsse und das grenzenlose Meer, das mit seinen Wogen tobt,
 
-die strahlenden Sterne und der weite Himmel darüber,
+die leuchtenden Sterne und der weite Himmel darüber,
 
-wie sie den Reichtum verteilten und die Ehren unter sich aufteilten
+wie sie den Reichtum aufteilten und wie sie die Ehren unter sich vergaben
 
 und auch, wie sie zuerst den schluchtenreichen Olymp in Besitz nahmen\.
 
-Das erzählt mir, Musen, die ihr die Häuser des Olymps bewohnt,
+Das erzählt mir, Musen, die ihr die Häuser auf dem Olymp bewohnt,
 
-von Anfang an, und sagt, was von all dem zuerst entstand\.“
+von Anfang an, und sagt mir, was von ihnen als Erstes entstand\.“
 
-Wie aber konnten die Musen das wissen, da sie doch erst nach der Welt entstanden sind? Oder wie konnten sie es Hesiod erzählen, wo doch ihr Vater damals noch gar nicht geboren war?
+Wie aber sollten die Musen das wissen, wenn sie doch erst nach der Welt entstanden sind? Oder wie konnten sie es Hesiod erzählen, wo doch ihr Vater damals noch gar nicht geboren war?

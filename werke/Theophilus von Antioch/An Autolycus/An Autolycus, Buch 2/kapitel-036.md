@@ -7,183 +7,176 @@ Autor: Theophilus von Antioch
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/theophilus-von-antioch/an-autolycus-buch-2#kapitel-bbc9901f-e0c9-4058-5d3c-08df2e8543a2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Sibylle aber, die unter den Griechen und den übrigen Völkern als Prophetin auftrat, macht dem Menschengeschlecht zu Beginn ihrer Weissagung Vorwürfe und sagt:
+Die Sibylle aber, die unter den Griechen und den übrigen Völkern Prophetin wurde, tadelt am Anfang ihrer Weissagung das Menschengeschlecht und sagt:
 
 „Ihr sterblichen Menschen aus Fleisch, die ihr nichts seid,
 
-wie rasch überhebt ihr euch, ohne das Ende des Lebens zu sehen?
+wie schnell überhebt ihr euch, ohne das Ende des Lebens im Blick zu haben?
 
-Zittert ihr nicht und fürchtet ihr nicht Gott, der über euch wacht,
+Zittert ihr nicht und fürchtet ihr nicht Gott, euren Aufseher,
 
-den Höchsten, der alles weiß, alles überschaut und alles bezeugt,
+den Höchsten, der alles weiß, alles überblickt und Zeuge von allem ist,
 
-den Schöpfer, der alle nährt, der den süßen Lebenshauch in alle
+den allernährenden Schöpfer, der den süßen Lebenshauch in alle
 
-legte und ihn zum Führer aller Sterblichen machte?
+gelegt und ihn zum Führer aller Sterblichen gemacht hat?
 
-Ein Gott ist es, der allein herrscht, unermesslich groß, ungeschaffen,
+Ein einziger Gott ist es, der allein herrscht, übergroß, ungeworden,
 
-allmächtig, unsichtbar, der allein selbst alles sieht,
+Allherrscher, unsichtbar, der ganz allein alles sieht,
 
 selbst aber von keinem sterblichen Fleisch gesehen wird\.
 
-Denn welches Fleisch kann den himmlischen, wahren,
+Denn welches Fleisch kann den himmlischen und wahren,
 
-unsterblichen Gott, der im Himmelsgewölbe wohnt, mit Augen sehen?
+unsterblichen Gott, der den Himmel bewohnt, mit Augen sehen?
 
-Nicht einmal den Strahlen der Sonne
+Nicht einmal den Strahlen der Sonne gegenüber
 
-können Menschen standhalten, da sie sterblich sind,
+können Menschen standhalten, sterblich wie sie geboren sind,
 
-Menschen mit Knochen, aus Adern und Fleisch\.
+Menschen in Knochen, aus Adern und Fleisch\.
 
-Verehrt ihn, den einzigen Herrscher der Welt,
+Verehrt ihn allein, den Lenker der Welt,
 
-der allein von Ewigkeit her und in Ewigkeit besteht,
+der allein in Ewigkeit und von Ewigkeit her besteht,
 
-aus sich selbst hervorgegangen, ungeschaffen, der stets über alles herrscht
+aus sich selbst entstanden, ungeworden, der alles für immer in der Hand hält
 
-und über alle Sterblichen im Licht, das allen gemeinsam ist, Gericht hält\.
+und allen Sterblichen das Gericht im gemeinsamen Licht zuteilt\.
 
-Für eure böse Gesinnung aber werdet ihr den verdienten Lohn erhalten,
+Für eure böse Gesinnung aber werdet ihr den verdienten Lohn empfangen,
 
-weil ihr es aufgegeben habt, den wahren und ewigen Gott
+weil ihr aufgehört habt, den wahren und ewigen Gott
 
 zu verherrlichen und ihm heilige Opfer von hundert Tieren darzubringen,
 
 und eure Opfer stattdessen den Dämonen im Hades dargebracht habt\.
 
-In Hochmut und Wahnsinn geht ihr dahin; den rechten,
+In Hochmut und Wahnsinn geht ihr dahin, den rechten,
 
-geraden Pfad habt ihr verlassen und seid davongegangen; zwischen Dornen
+geraden Weg habt ihr verlassen und seid abgebogen, und durch Dornen
 
 und Stacheln seid ihr umhergeirrt\. Ihr nichtigen Sterblichen, hört auf,
 
-in der finsteren, lichtlosen, schwarzen Nacht umherzuschweifen,
+in der Finsternis und der lichtlosen, schwarzen Nacht umherzuirren,
 
-verlasst die Finsternis der Nacht und ergreift das Licht\.
+verlasst das Dunkel der Nacht und ergreift das Licht\!
 
-Seht, er ist allen deutlich erkennbar und unfehlbar\.
+Seht, er ist für alle klar und ohne Irrtum da\.
 
-Kommt und jagt nicht immer der Finsternis und dem Dunkel nach\.
+Kommt, jagt nicht immer der Finsternis und dem Dunkel nach\!
 
-Seht, wie herrlich das Licht der Sonne strahlt, dessen Anblick wohltut\.
+Seht, das süß leuchtende Licht der Sonne strahlt herrlich hervor\.
 
-Nehmt Weisheit in eure Herzen auf und erkennt:
+Nehmt Weisheit in euer Herz auf und erkennt:
 
-Ein Gott ist es, der Regen, Winde und Erdbeben sendet,
+Es gibt einen Gott, der Regen, Winde und Erdbeben sendet,
 
-Blitze, Hungersnöte, Seuchen und bitteres Leid,
+Blitze, Hungersnöte, Seuchen und trauriges Leid,
 
-auch Schnee und Eis\. Warum zähle ich alles einzeln auf?
+auch Schnee und Eis\. Doch warum zähle ich alles einzeln auf?
 
-Er lenkt den Himmel, beherrscht die Erde: Er selbst ist\.“
+Er lenkt den Himmel, er beherrscht die Erde – er selbst ist da\.“
 
-Und gegen die Götter, von denen es heißt, sie seien entstanden, sagte sie:
+Und gegen die Götter, die als geworden bezeichnet werden, sagte sie:
 
-„Wenn etwas überhaupt entstanden ist, vergeht es auch\. Kein Gott kann aus den Schenkeln eines Mannes
+„Wenn aber etwas überhaupt geworden ist, vergeht es auch – unmöglich kann ein Gott
 
-und einem Mutterleib gebildet sein\.
+aus den Lenden eines Mannes und einem Mutterleib geformt sein\.
 
-Vielmehr gibt es nur einen Gott, den Allerhöchsten, der
+Vielmehr gibt es allein den einen allerhöchsten Gott, der geschaffen hat
 
-den Himmel, die Sonne, die Sterne und den Mond geschaffen hat[^bible-b3c04384-8a6d-45a8-92e1-d3090209db28],
+den Himmel, die Sonne, die Sterne und den Mond,
 
-die fruchttragende Erde und die wogenden Wasser des Meeres,
+die fruchttragende Erde und die wogenden Fluten des Meeres,
 
 die hohen Berge und die unaufhörlich strömenden Quellen\.
 
-Auch bringt er die unzählbare große Schar der Wasserwesen hervor\.[^bible-0580abb5-ac49-475c-abed-9723b4605fcd]
+Wiederum bringt er die unzählige, große Schar der Wasserwesen hervor,
 
-Die kriechenden Tiere, die sich auf der Erde bewegen, werden genährt und am Leben erhalten,
+und die kriechenden Tiere, die sich auf der Erde regen, werden mit Leben genährt,
 
-ebenso die bunten Vögel, die hell rufen und zwitschern,
+dazu die bunte Schar hell tönender, zwitschernder Vögel,
 
-die flinken, deren Flügel hell rauschen und deren Schwingen die Luft bewegen\.
+die flinken, mit hell rauschenden Flügeln, die mit ihren Schwingen die Luft zerteilen\.
 
-In die bewaldeten Bergtäler setzte er die wilden Tiere\.
+In den Bergschluchten siedelte er das wilde Geschlecht der Raubtiere an,
 
-Uns Sterblichen unterwarf er alles Vieh[^bible-1c9eb5dd-c7e3-41e3-853c-fe2f139b4d01],
+und uns Sterblichen unterwarf er alles Vieh\.
 
-und zum Führer über alles setzte er den von Gott geschaffenen Menschen ein\.[^bible-1c9eb5dd-c7e3-41e3-853c-fe2f139b4d01]
+Zum Führer über alles setzte er den von Gott geschaffenen Menschen ein,
 
-Dem Menschen unterwarf er all die vielfältigen, unfassbaren Wesen\.[^bible-14447d5c-ee04-420b-b4bd-a146d8d4cb67]
+dem Menschen unterwarf er all die vielfältigen, unbegreiflichen Wesen\.
 
-Denn welches sterbliche Fleisch kann dies alles erkennen?
+Denn welches sterbliche Fleisch kann das alles erkennen?
 
-Doch er allein weiß es, der dies alles von Anfang an geschaffen hat,
+Er allein weiß es, der dies alles von Anfang an geschaffen hat,
 
-der unvergängliche, ewige Schöpfer, der in Himmelshöhen wohnt,
+der unvergängliche, ewige Schöpfer, der in den Himmelshöhen wohnt,
 
-der den Guten einen guten, weit reichlicheren Lohn gewährt,
+der den Guten einen guten, weit reicheren Lohn darreicht,
 
-gegen die Bösen und Ungerechten aber in Zorn und Grimm entbrennt
+gegen die Bösen und Ungerechten aber Zorn und Grimm weckt
 
-und Krieg, Seuche und tränenreiches Leid heraufbeschwört\.
+und Krieg, Seuche und tränenreiche Schmerzen\.
 
 Ihr Menschen, warum überhebt ihr euch vergeblich und werdet entwurzelt?
 
-Schämt euch, die ihr Wiesel und wilde Tiere zu Göttern macht\!
+Schämt euch, dass ihr Wiesel und wilde Tiere zu Göttern macht\!
 
-Rauben nicht Wahnsinn und Raserei dem Verstand die Einsicht,
+Rauben nicht Wahnsinn und Raserei dem Verstand das Gefühl,
 
 wenn Götter Schüsseln stehlen und Töpfe plündern?
 
 Statt im prächtigen goldenen Himmelsgewölbe zu wohnen,
 
-bietet solch ein Gott einen mottenzerfressenen Anblick und ist von dichtem Spinngewebe umsponnen\!
+blickt so einer mottenzerfressen drein und ist von dichten Spinnweben überzogen\!
 
-Ihr Dummen, ihr werft euch vor Schlangen, Hunden und Katzen nieder,
+Ihr Dummen, die ihr Schlangen, Hunde und Katzen anbetet,
 
-verehrt Vögel und die kriechenden Tiere der Erde,
+auch Vögel verehrt ihr und kriechende Tiere der Erde,
 
-steinerne Götzenbilder und von Händen gefertigte Standbilder,
+steinerne Schnitzbilder und von Hand gefertigte Standbilder
 
-auch Steinhaufen an den Wegen\. Das verehrt ihr
+und Steinhaufen an den Wegrändern – das verehrt ihr
 
-und noch viel anderes Nichtiges, das zu nennen schon schändlich wäre\.
+und vieles andere Nichtige, das auch nur auszusprechen schändlich ist\.
 
-Diese Götter betrügen die unbesonnenen Menschen;
+Das sind die trügerischen Götter unbesonnener Menschen,
 
-aus ihrem Mund strömt sogar todbringendes Gift\.
+und aus ihrem Mund strömt sogar tödliches Gift\.
 
-Doch vor ihm, bei dem das Leben und das unvergängliche, ewige Licht sind
+Vor ihm aber, bei dem das Leben und das unvergängliche, ewige Licht sind
 
 und der den Menschen Freude, süßer als süßer Honig,
 
-spendet, vor ihm allein muss man den Nacken beugen
+ausgießt – vor ihm allein muss man den Nacken beugen
 
 und seinen Weg für alle Zeiten unter die Frommen lenken\.
 
-Ihr habt dies alles verlassen und den Becher voll Strafe,
+Das alles habt ihr verlassen und den Becher voll Strafe,
 
-dessen Trank besonders stark, kräftig, schwer und ganz und gar unverdünnt ist,
+besonders stark, kräftig, schwer und völlig unverdünnt,
 
-in eurer Dummheit und mit rasendem Geist alle geleert\.
+habt ihr alle in eurer Dummheit und mit rasendem Geist hinuntergestürzt\.
 
-Und ihr wollt nicht nüchtern werden und zur Vernunft kommen,
+Und ihr wollt nicht nüchtern werden und zu klarem Verstand kommen,
 
-wollt Gott, den König, der alles sieht, nicht erkennen\.
+noch Gott, den König, der alles überblickt, erkennen\.
 
-Darum kommt der Glanz lodernden Feuers über euch;
+Darum kommt der Glanz lodernden Feuers über euch\.
 
-in Flammen werdet ihr in alle Ewigkeit unablässig brennen,
+In Flammen werdet ihr in alle Ewigkeit unaufhörlich brennen,
 
-beschämt durch die Lügen über nutzlose Götzen\.
+durch Lügen beschämt wegen der nutzlosen Götzenbilder\.
 
-Die aber den wahren und ewigen Gott ehren,
+Die aber, die den wahren und ewigen Gott ehren,
 
-erben das Leben und wohnen für alle Ewigkeit
+erben das Leben und bewohnen die ganze Ewigkeit hindurch
 
-gemeinsam im üppig blühenden Garten des Paradieses,
+gemeinsam den üppig blühenden Garten des Paradieses
 
-wo sie sich an süßem Brot aus dem sternenreichen Himmel laben\.“
+und genießen süßes Brot vom sternenreichen Himmel\.“
 
-Es ist also klar, dass all dies wahr, nützlich, gerecht und allen Menschen lieb ist und dass diejenigen, die Böses getan haben, eine ihren Taten angemessene Strafe erleiden müssen\.
-
-## Bibelverweise
-
-[^bible-0580abb5-ac49-475c-abed-9723b4605fcd]: Gen 1,20–Gen 1,21
-[^bible-14447d5c-ee04-420b-b4bd-a146d8d4cb67]: Gen 1,28
-[^bible-1c9eb5dd-c7e3-41e3-853c-fe2f139b4d01]: Gen 1,26–Gen 1,28
-[^bible-b3c04384-8a6d-45a8-92e1-d3090209db28]: Gen 1,1; Gen 1,14–Gen 1,16
+Es ist also offensichtlich, dass das alles wahr, nützlich, gerecht und allen Menschen willkommen ist – und dass alle, die Böses getan haben, zwangsläufig eine Strafe erleiden müssen, die ihren Taten entspricht\.
