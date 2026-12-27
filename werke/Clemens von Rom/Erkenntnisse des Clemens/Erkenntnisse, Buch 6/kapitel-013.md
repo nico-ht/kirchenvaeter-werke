@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 6 – Kapitel 13
+# Erkenntnisse, Buch 6 – Kapitel 13: Wer auf die ewige Welt hofft, soll das Gute der Götzenanbeter beibehalten und sie darin übertreffen
 
 Autor: Clemens von Rom
 
@@ -7,10 +7,11 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-6#kapitel-f36801ba-9b55-4457-601e-08dd1bada8d9).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Vielleicht wird jedoch jemand von euch sagen: „Müssen wir dann alle Dinge befolgen, die wir taten, während wir Götzen anbeteten?“ Nicht alles\. Aber was immer gut getan wurde, das sollt ihr auch jetzt einhalten; denn wenn etwas von denen, die im Irrtum sind, richtig getan wird, so ist gewiss, dass es aus der Wahrheit stammt\. Hingegen, wenn etwas in der wahren Religion nicht richtig getan wird, so stammt es ohne Zweifel aus dem Irrtum\.
+Aber vielleicht sagt jemand von euch: ‚Müssen wir denn alles beibehalten, was wir getan haben, als wir Götzen verehrten?‘ Nicht alles, aber was auch immer gut getan wurde, das gehört sich auch jetzt einzuhalten\. Denn wenn von denen, die im Irrtum sind, etwas richtig getan wird, ist es gewiss der Wahrheit entnommen\. Denn auch wenn in der wahren Religion etwas nicht richtig getan wird, ist es ohne Zweifel vom Irrtum geborgt\. Denn das Gute ist gut, selbst wenn es von Irrenden getan wird, und das Böse ist böse, selbst wenn es von denen getan wird, die der Wahrheit folgen\. Oder wären wir etwa so dumm, dass wir, wenn wir einen Götzenverehrer nüchtern sehen, uns als Gottesverehrer weigern, nüchtern zu sein, nur um nicht so auszusehen, als täten wir dasselbe wie der Götzenverehrer? Nein, so ist es nicht\! Vielmehr soll es unser Eifer sein: Wenn die Irrenden nicht morden, wollen wir nicht einmal zornig werden\.[^bible-a12023e3-3eb6-50fa-a1f7-6c13bb6f26ed] Wenn sie keinen Ehebruch begehen, wollen wir nicht einmal eine fremde Frau begehren\.[^bible-6418b4e7-0f62-5b82-9544-368c865876d9] Wenn sie ihre Nächsten lieben, wollen wir sogar unsere Feinde lieben\.[^bible-f1f09815-effc-531c-be33-48e282431d25] Wenn sie denen etwas leihen, die es zurückzahlen können, wollen wir auch denen geben, von denen wir nicht hoffen, etwas zurückzubekommen\.[^bible-645e546c-9fcf-524d-8149-061fa8a88317] Und in allem müssen wir, die wir auf das Erbe der ewigen Welt hoffen, diejenigen übertreffen, die nur die gegenwärtige Welt kennen\. Denn wir wissen: Wenn ihre Werke am Tag des Gerichts mit unseren Werken verglichen und als ähnlich und gleichwertig befunden werden, wird es eine Schande für uns sein, dass wir in unseren Werken denen gleich erfunden werden, die wegen ihrer Unwissenheit verurteilt werden und keine Hoffnung auf die kommende Welt hatten\.
 
-Denn das Gute bleibt gut, auch wenn es von denen getan wird, die im Irrtum sind; und das Böse bleibt böse, auch wenn es von denen getan wird, die der Wahrheit folgen\. Oder sollen wir so töricht sein, dass wir, wenn wir einen Götzenanbeter nüchtern sehen, uns weigern, nüchtern zu sein, damit wir nicht so scheinen, das Gleiche zu tun wie er? So ist es nicht\.
+## Bibelverweise
 
-Lasst uns vielmehr darauf achten, dass, wenn die Irrenden nicht morden, wir nicht einmal zornig sind; wenn sie nicht Ehebruch begehen, sollten wir nicht einmal nach der Frau eines anderen begehren; wenn sie ihre Nächsten lieben, sollten wir sogar unsere Feinde lieben; wenn sie denjenigen, die zahlen können, Geld leihen, sollten wir denjenigen geben, von denen wir nichts zu empfangen hoffen\.
-
-In allem sollten wir, die wir auf das Erbe der ewigen Welt hoffen, die übertreffen, die nur die gegenwärtige Welt kennen\. Denn wir wissen, dass, wenn ihre Werke im Vergleich zu unseren am Tag des Gerichts gleich und gleichwertig befunden werden, es für uns Verwirrung geben wird, weil wir in unseren Werken denjenigen gleich gefunden werden, die wegen Unwissenheit verurteilt wurden und keine Hoffnung auf die kommende Welt hatten\.
+[^bible-6418b4e7-0f62-5b82-9544-368c865876d9]: Mt 5,27–Mt 5,28
+[^bible-645e546c-9fcf-524d-8149-061fa8a88317]: Lk 6,34–Lk 6,35
+[^bible-a12023e3-3eb6-50fa-a1f7-6c13bb6f26ed]: Mt 5,21–Mt 5,22
+[^bible-f1f09815-effc-531c-be33-48e282431d25]: Mt 5,43–Mt 5,44

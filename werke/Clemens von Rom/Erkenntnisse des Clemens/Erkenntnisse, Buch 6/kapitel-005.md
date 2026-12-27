@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 6 – Kapitel 5
+# Erkenntnisse, Buch 6 – Kapitel 5: Die Trennung geht von den Unwissenden aus; die Glaubenden beten für die Bekehrung ihrer Angehörigen
 
 Autor: Clemens von Rom
 
@@ -7,19 +7,7 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-6#kapitel-19f05977-a8a6-4abd-6016-08dd1bada8d9).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-\-\-\-\-\-\-\-\-\-\-\-\-
-
-
-
-Wenn nun jemand sagt: Wie kann es richtig sein, dass Menschen von ihren Eltern getrennt werden? So will ich euch sagen, wie\. Denn wenn sie in ihrem Irrtum bei ihnen blieben, würden sie ihnen nicht nützen und selbst mit ihnen zugrunde gehen\. Es ist daher recht und sehr recht, dass der, der gerettet werden will, sich von dem trennt, der nicht gerettet werden will\.
-
-Beachtet jedoch auch, dass diese Trennung nicht von denen ausgeht, die richtig verstehen; denn sie wünschen, bei ihren Verwandten zu sein, ihnen Gutes zu tun und sie in besseren Dingen zu unterrichten\. Es ist vielmehr das Laster der Unwissenheit, dass sie das Licht der Wahrheit, das sie widerlegt, nicht ertragen können; daher geht diese Trennung von ihnen aus\.
-
-Diejenigen, die das Wissen um die Wahrheit empfangen, wünschen, wenn möglich, es mit allen zu teilen, da es von dem guten Gott gegeben ist, ja sogar mit denen, die sie hassen und verfolgen; denn sie wissen, dass die Unwissenheit die Ursache ihrer Sünde ist\.
-
-Deshalb betete der Meister selbst, als Er von denen, die Ihn nicht kannten, zum Kreuz geführt wurde, zum Vater für Seine Mörder und sagte: „Vater, vergib ihnen ihre Sünde, denn sie wissen nicht, was sie tun\!“[^bible-9818760b-09f6-47d8-991e-738d3c3d2920]
-
-Die Jünger beteten ebenfalls, in Nachahmung des Meisters, selbst als sie litten, in ähnlicher Weise für ihre Mörder\. Wenn wir also gelehrt werden, sogar für unsere Mörder und Verfolger zu beten, wie sollten wir dann nicht die Verfolgungen von Eltern und Verwandten ertragen und für ihre Bekehrung beten?
+Wenn aber jemand sagt: ‚Und wie kann es gerecht sein, sich von den Eltern zu trennen?‘, dann hör, wieso: Wenn sie mit ihnen im Irrtum bleiben, nützen sie ihnen nicht und gehen selbst mit ihnen gemeinsam zugrunde\. Es ist also gerecht und höchst gerecht, dass sich der, der gerettet werden will, von dem trennt, der es nicht will\. Achte aber auch darauf, dass diese Trennung nicht von denen ausgeht, die die rechte Einsicht haben\. Sie wollen nämlich zusammenbleiben, ihnen nützen und sie das Bessere lehren\. Vielmehr ist es gerade das eigene Gebrechen der Unwissenheit, das Licht der Wahrheit, das sie widerlegt, nicht in ihrer Nähe zu ertragen, und deshalb geht diese Trennung von jenen aus\. Denn alle, die die Erkenntnis der Wahrheit empfangen, möchten sie, weil sie voller Güte und vom guten Gott gegeben ist, wenn möglich mit allen teilen, selbst mit denen, die sie hassen und verfolgen\. Sie wissen nämlich, dass die Unwissenheit die Ursache für deren Sünde ist\. Genau deshalb betete der Meister selbst, als er von denen, die ihn nicht kannten, zum Kreuz geführt wurde, zum Vater für seine Mörder und sagte: ‚Vater, vergib ihnen die Sünde, denn sie wissen nicht, was sie tun\.‘[^bible-9818760b-09f6-47d8-991e-738d3c3d2920] Auch die Jünger ahmten den Meister nach und beteten, selbst als sie litten, ebenso für ihre Mörder\. Wenn wir aber die Weisung haben, sogar für unsere Mörder und Verfolger zu beten, wie sollten wir dann nicht auch die Verfolgungen von Eltern und Verwandten ertragen und für ihre Umkehr beten?
 
 ## Bibelverweise
 
