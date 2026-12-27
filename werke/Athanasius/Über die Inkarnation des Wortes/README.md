@@ -4,7 +4,7 @@ Athanasius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/ueber-die-inkarnation-des-wortes) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/athanasius-ueber-die-inkarnation-des-wortes) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Einleitung: Die Menschwerdung des Wortes und seine leibliche Erscheinung bei uns](kapitel-000.md)
 - [Kapitel 1: Das Wort nimmt aus Menschenliebe einen Leib an, um die von ihm geschaffene Welt zu erneuern](kapitel-001.md)
