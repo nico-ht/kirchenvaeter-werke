@@ -7,9 +7,9 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/8-katechetische-vorlesung#kapitel-b68f7611-0b2f-4a2a-7396-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Denn manche Griechen haben gesagt, Gott sei die Seele der Welt; andere, seine Macht reiche nur bis zum Himmel, nicht aber bis zur Erde\. Einige teilten diesen Irrtum und missbrauchten das Schriftwort „Und deine Wahrheit reicht bis zu den Wolken[^bible-ee5b1550-c03e-4503-ae63-320beb5f5746]“: Sie wagten es, Gottes Vorsehung auf die Wolken und den Himmel zu beschränken und das, was auf der Erde ist, von Gott zu trennen\. Dabei haben sie den Psalm vergessen, in dem es heißt: „Steige ich in den Himmel hinauf, bist du dort; steige ich in die Unterwelt hinab, bist du da\.[^bible-c9dfb8c2-ffc2-4d7b-a49f-b1ec4b7ca41c]“ Denn wenn es nichts Höheres gibt als den Himmel und die Unterwelt tiefer liegt als die Erde, dann reicht die Macht dessen, der über die Tiefen herrscht, auch bis zur Erde\.
+Manche Griechen haben nämlich gesagt, Gott sei die Seele der Welt, und andere, seine Macht reiche nur bis zum Himmel, nicht aber auch bis zur Erde\. Einige ließen sich zusammen mit ihnen in die Irre führen und missbrauchten das Schriftwort: „Und deine Wahrheit reicht bis zu den Wolken[^bible-204adfe9-d003-56aa-82ec-941038e04ad4]\.“ So wagten sie es, die Vorsehung Gottes bis zu den Wolken und dem Himmel zu begrenzen und das, was auf der Erde ist, von Gott abzutrennen\. Dabei haben sie den Psalm vergessen, in dem es heißt: „Steige ich in den Himmel hinauf, bist du dort\. Steige ich in den Hades hinab, bist du da\.[^bible-527ac2bb-5a2a-5b7f-b0ef-db0354f20123]“ Denn wenn nichts höher ist als der Himmel und der Hades tiefer liegt als die Erde, dann erreicht der, der das noch Tieferliegende in seiner Hand hält, auch die Erde\.
 
 ## Bibelverweise
 
-[^bible-c9dfb8c2-ffc2-4d7b-a49f-b1ec4b7ca41c]: Ps 138,8
-[^bible-ee5b1550-c03e-4503-ae63-320beb5f5746]: Ps 35,6
+[^bible-204adfe9-d003-56aa-82ec-941038e04ad4]: Ps 36,6
+[^bible-527ac2bb-5a2a-5b7f-b0ef-db0354f20123]: Ps 139,8
