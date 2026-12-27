@@ -7,10 +7,10 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/kyrill-katechetische-vorlesung-12#kapitel-6e3f9cf5-64b4-461d-74a4-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Doch all das beunruhigt die Juden sehr\. Auch das sah Jesaja voraus, als er sprach: „Und sie werden sich wünschen, sie wären im Feuer verbrannt; denn uns ist ein Kind geboren[^bible-d6e5a21a-eb27-40a7-8808-08104d2e704b]“ \(nicht ihnen\), „uns ist ein Sohn gegeben\.[^bible-9dbe1cb1-6832-485f-92c4-476439e44333]“ Beachte: Er war schon der Sohn Gottes, bevor er uns gegeben wurde\. Wenig später sagt Jesaja: „Und sein Friede hat keine Grenze\.[^bible-61c744a4-65a6-4970-9f5d-2fd054ee21f6]“ Die Römer haben Grenzen; das Reich des Sohnes Gottes hat keine Grenze[^bible-9dbe1cb1-6832-485f-92c4-476439e44333]\. Die Perser und die Meder haben Grenzen, der Sohn aber hat keine Grenze[^bible-9dbe1cb1-6832-485f-92c4-476439e44333]\. Darauf folgen die Worte: „auf dem Thron Davids und über seinem Reich, um es zu ordnen\.[^bible-61c744a4-65a6-4970-9f5d-2fd054ee21f6]“ Die heilige Jungfrau stammt also von David ab\.
+Doch darüber ärgern sich die Judäer\. Auch das wusste Jesaja schon voraus und sagte: „Und sie werden sich wünschen, im Feuer verbrannt worden zu sein, denn uns ist ein Kind geboren[^bible-3f43275b-1b95-5ed6-a3e0-c7c7494b934d]“ — nicht ihnen — „ein Sohn ist uns gegeben\.[^bible-0e4db695-e514-513a-a5e0-0ae5e5adfcf8]“ Merke dir aber, dass er zuerst Sohn Gottes war und uns dann gegeben wurde\. Und kurz danach sagt er: „Und sein Friede hat keine Grenze\.[^bible-9dbe1cb1-6832-485f-92c4-476439e44333]“ Die Römer haben Grenzen, das Reich des Sohnes Gottes hat keine Grenze\. Die Perser und Meder haben Grenzen, der Sohn aber hat keine Grenze\. Dann weiter: „auf dem Thron Davids und über seinem Königreich, um es aufzurichten\.[^bible-9dbe1cb1-6832-485f-92c4-476439e44333]“ Die heilige Jungfrau stammte also von David ab\.
 
 ## Bibelverweise
 
-[^bible-61c744a4-65a6-4970-9f5d-2fd054ee21f6]: Jes 9,7
+[^bible-0e4db695-e514-513a-a5e0-0ae5e5adfcf8]: Jes 9,5
+[^bible-3f43275b-1b95-5ed6-a3e0-c7c7494b934d]: Jes 9,4–Jes 9,5
 [^bible-9dbe1cb1-6832-485f-92c4-476439e44333]: Jes 9,6
-[^bible-d6e5a21a-eb27-40a7-8808-08104d2e704b]: Jes 9,5–Jes 9,6
