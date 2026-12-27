@@ -7,18 +7,18 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/buch-4#kapitel-036af0c4-4b1d-4774-4d2b-08df23f25b59).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wenn aber die Seele der Vögel für göttlich gelten soll, weil durch sie künftige Ereignisse vorhergesagt werden, warum sollten wir dann nicht vielmehr behaupten: Wenn Menschen Vorzeichen gelten lassen, sind die Seelen derjenigen göttlich, durch die man diese Vorzeichen vernimmt? Zu ihnen wäre also auch die bei Homer erwähnte Sklavin zu zählen, die Getreide mahlte, als sie über die Freier sagte:
+Wenn aber die Seele der Vögel göttlich sein soll, weil durch sie die Zukunft vorausgesagt wird, warum sollten wir dann nicht erst recht dort, wo Vorzeichen aus zufälligen Worten von Menschen genommen werden, die Seele jener Menschen für göttlich erklären, durch die solche Vorzeichen zu hören sind? Demnach wäre nach solchen Leuten wohl auch die „Mahlerin“ bei Homer göttlich gewesen, die über die Freier sagte:
 
-„Denn zum allerletzten Mal werden sie jetzt hier zu Abend essen\.“
+„Mögen sie heute hier zum allerletzten Mal schmausen\!“
 
-Diese Sklavin war also göttlich, während der große Odysseus, der Freund von Homers Pallas Athene, nicht göttlich war\. Doch er verstand die Worte dieser göttlichen Kornmahlerin als Vorzeichen und freute sich, wie der Dichter sagt:
+Sie also war göttlich, der große Odysseus hingegen, der Freund der homerischen Athene, war nicht göttlich, sondern verstand das von der göttlichen Mahlerin ausgesprochene Vorzeichen und freute sich, wie der Dichter sagt:
 
-„Der göttliche Odysseus freute sich über das Vorzeichen\.“
+„Und es freute sich über das Vorzeichen der göttliche Odysseus\.“
 
-Beachte nun: Da die Vögel eine göttliche Seele besitzen und Gott oder, wie Celsus sagt, die Götter wahrnehmen können, ist klar, dass auch wir Menschen, wenn wir niesen, dies aufgrund einer Art Gottheit tun, die in uns ist und unserer Seele prophetische Kraft verleiht\. Denn diese Überzeugung wird von vielen Zeugen bestätigt, und deshalb sagt auch der Dichter:
+Und nun sieh weiter: Wenn die Vögel eine göttliche Seele besitzen und Gott – oder, wie Celsus es nennt, die Götter – wahrnehmen, dann niesen offenbar auch wir Menschen, wenn wir niesen, aus einer in uns wohnenden Göttlichkeit und einer Weissagekraft unserer Seele heraus\! Denn auch das wird von vielen bezeugt\. Deshalb sagt auch der Dichter:
 
-„Und während er betete, nieste er\.“
+„Und er nieste dazu, während jener betete\.“
 
-Und auch Penelope sagte:
+Deshalb sagt auch Penelope:
 
-„Merkst du nicht, dass mein Sohn bei jedem Wort geniest hat?“
+„Siehst du nicht, wie mein Sohn auf deine Worte hin geniest hat?“
