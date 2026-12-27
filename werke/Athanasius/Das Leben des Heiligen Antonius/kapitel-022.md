@@ -1,4 +1,4 @@
-# Das Leben des Heiligen Antonius – Kapitel 22
+# Das Leben des Heiligen Antonius – Kapitel 22: Im Kampf gegen böse Geister gilt es, ihre List zu erkennen und das Herz wachsam zu hüten
 
 Autor: Athanasius
 
@@ -7,10 +7,11 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/das-leben-des-heiligen-antonius#kapitel-214890c2-aadf-4cc2-ba95-08dd392b6e8c).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und lasst uns streben, dass uns der Zorn nicht regiert und die Lust uns nicht überwindet, denn es ist geschrieben: „Der Zorn des Menschen wirkt nicht die Gerechtigkeit Gottes\. Und die Lust, wenn sie empfangen hat, gebiert die Sünde, und die Sünde, wenn sie vollendet ist, bringt den Tod hervor\.“ [^bible-9286ce84-8187-4872-b77e-5969b22509db]So lasst uns, indem wir leben, sorgfältig Wache halten, und wie es geschrieben steht: „Bewahre dein Herz mit aller Wachsamkeit\.“[^bible-82f97d96-8855-4a3e-bda1-cdb820a8730a] Denn wir haben schreckliche und listige Feinde – die bösen Geister – und gegen sie kämpfen wir, wie der Apostel sagte: „Nicht gegen Fleisch und Blut, sondern gegen die Fürstentümer und gegen die Mächte, gegen die Weltbeherrscher dieser Finsternis, gegen die geistlichen Heerscharen der Gottlosigkeit in den himmlischen Regionen\.“ [^bible-10215c0f-654b-4fc3-9a8b-a7e432331eeb]Groß ist ihre Zahl in der Luft um uns, und sie sind nicht fern von uns\. Nun gibt es große Unterschiede unter ihnen; und über ihre Natur und Unterschiede könnte viel gesagt werden, aber eine solche Beschreibung ist für andere, die größere Kräfte besitzen als wir\. Doch in diesem Moment ist es drängend und notwendig für uns, nur ihre List gegen uns zu erkennen\.
+Lasst uns aber darum kämpfen, dass der Zorn nicht über uns herrscht und die Begierde nicht Macht über uns gewinnt\. Denn es steht geschrieben: ‚Der Zorn eines Mannes bewirkt nicht die Gerechtigkeit Gottes[^bible-8b1f3fb1-c32b-5b14-ad2a-d05ee1602ac8]‘, und: ‚Wenn die Begierde empfangen hat, gebiert sie Sünde, und wenn die Sünde vollendet ist, bringt sie den Tod hervor\.[^bible-fbfdd7f5-9cfc-558a-a498-c2d40c1b3ebd]‘ Bei einer solchen Lebensweise wollen wir zuverlässig nüchtern und wachsam bleiben und, wie geschrieben steht, mit aller Wachsamkeit unser Herz bewahren\.[^bible-82f97d96-8855-4a3e-bda1-cdb820a8730a] Denn wir haben furchtbare und gerissene Feinde, die bösen Dämonen, und gegen sie geht unser Kampf, wie der Apostel gesagt hat: ‚nicht gegen Blut und Fleisch, sondern gegen die Mächte und gegen die Gewalten, gegen die Weltherrscher dieser Finsternis, gegen die geistigen Mächte der Bosheit in den himmlischen Bereichen\.[^bible-10215c0f-654b-4fc3-9a8b-a7e432331eeb]‘ Groß ist ihre Schar in der Luft um uns her, und sie sind nicht weit von uns entfernt\. Doch gibt es erhebliche Unterschiede unter ihnen\. Über ihre Natur und ihre Unterschiede ließe sich viel sagen, und eine solche Darlegung steht anderen zu, die größer sind als wir\. Was für uns jetzt aber dringend und notwendig ist, besteht allein darin, ihre Listen gegen uns zu kennen\.
 
 ## Bibelverweise
 
 [^bible-10215c0f-654b-4fc3-9a8b-a7e432331eeb]: Eph 6,12
 [^bible-82f97d96-8855-4a3e-bda1-cdb820a8730a]: Spr 4,23
-[^bible-9286ce84-8187-4872-b77e-5969b22509db]: Jak 1,15–Jak 1,20
+[^bible-8b1f3fb1-c32b-5b14-ad2a-d05ee1602ac8]: Jak 1,20
+[^bible-fbfdd7f5-9cfc-558a-a498-c2d40c1b3ebd]: Jak 1,15

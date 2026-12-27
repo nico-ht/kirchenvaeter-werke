@@ -1,4 +1,4 @@
-# Das Leben des Heiligen Antonius – Kapitel 76
+# Das Leben des Heiligen Antonius – Kapitel 76: Der Spott über das Kreuz übergeht Christi Auferstehung und die Wunder, die seine Gottheit bezeugen
 
 Autor: Athanasius
 
@@ -7,4 +7,8 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/das-leben-des-heiligen-antonius#kapitel-859c0159-3101-4002-74a7-08dd3ee82ebf).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Aber bezüglich des Kreuzes, was würdet ihr als das Bessere ansehen: es zu tragen, wenn eine Verschwörung von gottlosen Menschen geschmiedet wird, und dabei keine Furcht vor dem Tod zu haben, gleich in welcher Form er auch kommen mag; oder über die Wanderungen von Osiris und Isis, die Intrigen des Typhon, die Flucht des Kronos, sein Essen seiner Kinder und die Ermordung seines Vaters zu schwadronieren? Denn das ist eure Weisheit\. Aber wie könnt ihr, wenn ihr das Kreuz verspottet, die Auferstehung nicht bewundern? Denn dieselben Männer, die uns von letzterer berichteten, schrieben auch über ersteres\. Oder warum seid ihr, wenn ihr das Kreuz erwähnt, über die Toten, die auferweckt wurden, die Blinden, die ihr Augenlicht erhielten, die Gelähmten, die geheilt wurden, die Aussätzigen, die gereinigt wurden, das Gehen auf dem Meer und die anderen Zeichen und Wunder, die zeigen, dass Christus nicht mehr ein Mensch, sondern Gott ist, schweigsam? Mir scheint, dass ihr euch selbst großes Unrecht antut und unsere Schriften nicht sorgfältig gelesen habt\. Aber lest und seht, dass die Taten Christi beweisen, dass Er Gott ist, der auf die Erde gekommen ist zur Rettung der Menschen\.
+Was das Kreuz angeht, was würdet ihr besser nennen: wenn böse Menschen einem nachstellen, das Kreuz zu ertragen und vor dem Tod nicht zurückzuschrecken, auf welche Weise er auch herbeigeführt wird, oder über die Irrfahrten von Osiris und Isis, die Anschläge des Typhon, die Flucht des Kronos, das Verschlingen der eigenen Kinder und Vatermorde zu fabeln? Denn das sind eure klugen Geschichten\! Und wie könnt ihr über das Kreuz spotten, ohne über die Auferstehung zu staunen? Denn dieselben, die das eine berichtet haben, haben auch das andere aufgeschrieben\. Oder warum schweigt ihr, wenn ihr das Kreuz erwähnt, über die auferweckten Toten, die wieder sehend gewordenen Blinden, die geheilten Gelähmten, die gereinigten Aussätzigen[^bible-9f7def3b-7e00-5dbf-bf2b-5ebf6bed8c19], den Gang zu Fuß über das Meer und die anderen Zeichen und Wunder, die Christus nicht mehr bloß als Menschen, sondern als Gott erweisen? Ihr scheint mir euch selbst großes Unrecht zu tun und unsere Schriften nicht aufrichtig gelesen zu haben\. Lest sie doch selbst und seht, dass die Taten, die Christus vollbracht hat, ihn als Gott erweisen, der zum Heil der Menschen unter uns erschienen ist\.
+
+## Bibelverweise
+
+[^bible-9f7def3b-7e00-5dbf-bf2b-5ebf6bed8c19]: Mt 11,5

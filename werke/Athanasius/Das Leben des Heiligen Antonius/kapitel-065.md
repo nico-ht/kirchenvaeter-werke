@@ -1,4 +1,4 @@
-# Das Leben des Heiligen Antonius – Kapitel 65
+# Das Leben des Heiligen Antonius – Kapitel 65: Antonius mahnt zur Nachsicht: Der Angriff des Besessenen zeigt den Abzug des Dämons an
 
 Autor: Athanasius
 
@@ -7,4 +7,8 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/das-leben-des-heiligen-antonius#kapitel-65d7c202-4cc9-4e2e-749c-08dd3ee82ebf).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und ein anderer, ein Mann von Macht, kam zu ihm, von einem Dämon besessen; und der Dämon war so furchtbar, dass der Besessene nicht wusste, dass er zu Antonius kam\. Er aß sogar die Exkremente seines Körpers\. Diejenigen, die ihn brachten, baten Antonius, für ihn zu beten\. Und Antonius, den jungen Mann bemitleidend, betete und hielt die ganze Nacht Wache mit ihm\. Gegen Morgen griff der junge Mann plötzlich Antonius an und stieß ihn\. Als die Begleiter darüber wütend wurden, sagte Antonius: „Seid nicht zornig auf den jungen Mann, denn es ist nicht er, sondern der Dämon, der in ihm ist\. Und nachdem er zurechtgewiesen und befohlen wurde, in trockene Orte zu gehen, wurde der Dämon rasend und hat dies getan\. Darum dankt dem Herrn, denn sein Angriff auf mich ist ein Zeichen für den Fortgang des bösen Geistes\.“ Als Antonius dies gesagt hatte, wurde der junge Mann sofort gesund, und als er schließlich zu sich kam, wusste er, wo er war, begrüßte den alten Mann und dankte Gott\.
+Auch ein anderer, ein angesehener Mann, kam von einem Dämon besessen zu ihm\. Dieser Dämon war so furchtbar, dass der Besessene gar nicht wusste, dass er auf dem Weg zu Antonius war, ja er aß sogar seine eigenen Ausscheidungen\. Die ihn hergebracht hatten, baten Antonius, für ihn zu beten\. Antonius hatte Mitleid mit dem jungen Mann, betete und durchwachte die ganze Nacht mit ihm\. Gegen Morgen stürzte sich der junge Mann plötzlich auf Antonius und stieß ihn\. Als seine Begleiter darüber empört waren, sagte Antonius: „Seid dem jungen Mann nicht böse\! Das ist nicht er, sondern der Dämon in ihm\. Weil er zurechtgewiesen und ihm befohlen wurde, in wasserlose Gegenden[^bible-1b24e3da-8cd5-5e93-a88b-4433d3a62d35] zu weichen, geriet er in Raserei und hat das getan\. Preist also den Herrn\! Denn dass er so gegen mich losstürmte, ist euch zum Zeichen für die Ausfahrt des Dämons geworden\.“ Kaum hatte Antonius das gesagt, wurde der junge Mann sofort gesund\. Er kam wieder zu Verstand, erkannte, wo er war, umarmte den Greis und dankte Gott\.
+
+## Bibelverweise
+
+[^bible-1b24e3da-8cd5-5e93-a88b-4433d3a62d35]: Mt 12,43

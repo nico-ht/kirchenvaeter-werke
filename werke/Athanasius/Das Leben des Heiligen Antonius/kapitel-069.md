@@ -1,4 +1,4 @@
-# Das Leben des Heiligen Antonius – Kapitel 69
+# Das Leben des Heiligen Antonius – Kapitel 69: Antonius lehnt Gemeinschaft mit Schismatikern und Häretikern ab, weil sie der Seele schadet
 
 Autor: Athanasius
 
@@ -7,4 +7,4 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/das-leben-des-heiligen-antonius#kapitel-f961d288-73a3-417f-74a0-08dd3ee82ebf).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Er war in der Tat wunderbar im Glauben und fromm, denn er hielt niemals Gemeinschaft mit den Meletianern, den Schismatikern, da er ihre Gottlosigkeit und Abtrünnigkeit von Anfang an kannte\. Auch hatte er keine freundschaftlichen Beziehungen zu den Manichäern oder anderen Häretikern; oder wenn er es tat, dann nur in dem Sinne, dass er ihnen riet, sich zur Frömmigkeit zu bekehren\. Denn er dachte und behauptete, dass der Austausch mit diesen schädlich und zerstörerisch für die Seele sei\. Ebenso verabscheute er die Häresie der Arianer und ermahnte alle, sich ihnen weder zu nähern noch ihren irrigen Glauben zu halten\. Einmal, als ihm bestimmte arianische Wahnsinnige begegneten, befragte er sie und erkannte ihre Gottlosigkeit; daraufhin wies er sie vom Berg, indem er sagte, dass ihre Worte schlimmer seien als das Gift von Schlangen\.
+Auch im Glauben war er höchst bewundernswert und gottesfürchtig\. Denn mit den schismatischen Meletianern hatte er niemals Gemeinschaft, da er ihre von Anfang an bestehende Bosheit und ihren Abfall kannte\. Auch mit Manichäern oder irgendwelchen anderen Häretikern pflegte er keinen freundschaftlichen Umgang, höchstens soweit es um Ermahnung zur Umkehr zur Frömmigkeit ging\. Denn er war überzeugt und schärfte ein, dass Freundschaft und Umgang mit ihnen der Seele Schaden und Verderben bringen\. Ebenso verabscheute er die Häresie der Arianer und mahnte alle, ihnen weder nahezukommen noch ihren Irrglauben zu teilen\. Als einmal einige dieser rasenden Arianer zu ihm kamen, prüfte er sie, erkannte ihre Gottlosigkeit und jagte sie vom Berg, wobei er sagte, ihre Worte seien schlimmer als Schlangengift\.

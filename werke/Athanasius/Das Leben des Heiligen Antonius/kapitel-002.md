@@ -1,4 +1,4 @@
-# Das Leben des Heiligen Antonius – Kapitel 2
+# Das Leben des Heiligen Antonius – Kapitel 2: Schon als Kind lebt Antonius trotz reicher Herkunft genügsam und nimmt Gottes Wort zu Herzen
 
 Autor: Athanasius
 
@@ -7,4 +7,8 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/das-leben-des-heiligen-antonius#kapitel-29724600-d898-4eae-ba5c-08dd392b6e8c).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Antonius, das müsst ihr wissen, war von Geburt Ägypter: Seine Eltern stammten aus gutem Hause und besaßen beträchtlichen Reichtum\. Da sie Christen waren, wurde auch er im gleichen Glauben erzogen\. In der Kindheit wuchs er bei seinen Eltern auf und kannte nichts anderes als sie und sein Zuhause\. Als er jedoch heranwuchs und das Knabenalter erreichte, wollte er nicht das Lesen lernen, und hatte kein Interesse daran, mit anderen Jungen Umgang zu pflegen; vielmehr war sein ganzes Verlangen, wie es von Jakob geschrieben steht, als ein einfacher Mann zu Hause zu leben\. Mit seinen Eltern besuchte er das Haus des Herrn, und weder als Kind war er untätig, noch verachtete er sie, als er älter wurde; vielmehr war er sowohl gehorsam gegenüber seinem Vater und seiner Mutter als auch aufmerksam auf das, was gelesen wurde, und bewahrte in seinem Herzen, was nützlich war\. Obwohl er als Kind in mäßigem Wohlstand aufwuchs, machte er seinen Eltern keine Ansprüche auf vielfältige oder luxuriöse Speisen, noch war dies eine Quelle der Freude für ihn; vielmehr war er mit dem, was er fand, zufrieden und suchte nichts Weiteres\.
+Antonius war seiner Herkunft nach Ägypter und stammte von angesehenen Eltern ab, die ein ausreichendes Vermögen besaßen\. Da sie Christen waren, wurde auch er christlich erzogen\. Als kleines Kind wuchs er bei seinen Eltern auf und kannte nichts anderes als sie und das Elternhaus\. Als er aber zum Jungen heranwuchs und älter wurde, wollte er nicht lesen und schreiben lernen, weil er sich auch vom Umgang mit den anderen Jungen fernhalten wollte\. Sein ganzes Verlangen ging vielmehr dahin, wie es über Jakob geschrieben steht, als schlichter Mensch in seinem Haus zu wohnen[^bible-4cc4c997-69c5-59e3-8a31-8238844112d3]\. Doch ging er mit seinen Eltern ins Haus des Herrn\. Dabei war er weder als Junge nachlässig, noch wurde er respektlos, als er älter wurde\. Vielmehr gehorchte er seinen Eltern, hörte bei den Lesungen aufmerksam zu und bewahrte den Nutzen daraus in sich\. Und obwohl er als Junge in mäßigem Wohlstand lebte, bedrängte er seine Eltern nie wegen abwechslungsreicher und kostspieliger Speisen und suchte auch nicht den Genuss daran\. Er gab sich allein mit dem zufrieden, was er vorfand, und verlangte nichts darüber hinaus\.
+
+## Bibelverweise
+
+[^bible-4cc4c997-69c5-59e3-8a31-8238844112d3]: Gen 25,27

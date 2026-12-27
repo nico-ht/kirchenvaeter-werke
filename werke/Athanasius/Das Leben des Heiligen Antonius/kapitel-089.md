@@ -1,4 +1,4 @@
-# Das Leben des Heiligen Antonius – Kapitel 89
+# Das Leben des Heiligen Antonius – Kapitel 89: Antonius rüstet seine Besucher zum Kampf gegen Dämonen – sein väterlicher Rat bleibt über seinen Tod hinaus
 
 Autor: Athanasius
 
@@ -7,4 +7,8 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/das-leben-des-heiligen-antonius#kapitel-c41764dd-03bb-4d70-74b4-08dd3ee82ebf).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Denn das Wunderbare an Antonius Disziplin war, dass er, wie ich zuvor sagte, die Gabe hatte, Geister zu unterscheiden\. Er erkannte ihre Bewegungen und war sich nicht unbekannt, wohin sich einer von ihnen wandte und wo er seinen Angriff führte\. Und nicht nur ließ er sich selbst von ihnen nicht täuschen, sondern ermunterte auch die, die mit Zweifeln geplagt waren, und lehrte sie, wie sie ihre Pläne besiegen konnten, indem er ihnen von der Schwäche und List derer erzählte, die sie besaßen\. So kam jeder, als wäre er von ihm für den Kampf vorbereitet, vom Berg herab und stellte sich den Machenschaften des Teufels und seiner Dämonen entgegen\. Wie viele Jungfrauen, die Verehrer hatten, blieben, nachdem sie Antonius aus der Ferne gesehen hatten, um Christi willen Jungfrauen\. Und Menschen kamen auch aus fernen Ländern zu ihm, und wie alle anderen kehrten sie, nachdem sie einen Nutzen erhalten hatten, zurück, als wären sie von einem Vater gesegnet worden\. Und gewiss, als er starb, trösteten sich alle, als wären sie eines Vaters beraubt, allein durch ihre Erinnerungen an ihn und bewahrten gleichzeitig seinen Rat und seine Weisungen\.
+Denn auch das war etwas Großes an der Askese des Antonius: Weil er, wie ich schon sagte, die Gabe der Unterscheidung der Geister[^bible-bad0dce9-19b6-5e6f-a372-6926e68697f9] besaß, durchschaute er ihre Regungen, und ihm blieb nicht verborgen, worauf jeder einzelne von ihnen aus war und wohin sein Drang ging\. Und nicht nur er selbst ließ sich von ihnen nicht zum Narren halten, sondern er tröstete auch diejenigen, die von Gedanken geplagt wurden, und lehrte sie, wie sie deren Anschläge zunichtemachen konnten, indem er die Schwächen und die Verschlagenheit der Geister darlegte, die dabei am Werk sind\. So stieg jeder, gleichsam von ihm für den Kampf gesalbt, wieder hinab und trat den Anschlägen des Teufels und seiner Dämonen voll Zuversicht entgegen\. Und wie viele Jungfrauen, die schon verlobt waren, blieben für Christus Jungfrauen, bloß weil sie Antonius vom anderen Ufer aus gesehen hatten? Auch aus fremden Gegenden kamen Menschen zu ihm, und auch sie kehrten zusammen mit allen anderen mit Gewinn zurück, als wären sie von einem Vater verabschiedet worden\. Tatsächlich fühlen sich nach seinem Entschlafen alle wie vaterlose Waisen und trösten sich allein mit dem Gedenken an ihn, indem sie zugleich an seinen Ermahnungen und Weisungen festhalten\.
+
+## Bibelverweise
+
+[^bible-bad0dce9-19b6-5e6f-a372-6926e68697f9]: 1Kor 12,10
