@@ -1,0 +1,10 @@
+# Predigt zu dem ungerechten Verwalter – Kapitel 2: Was Menschen empfangen, gehört ihnen nicht; allein Gott besitzt Leben, Herrlichkeit und Macht unverlierbar
+
+Autor: Asterius von Amaseia
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/asterius-von-amaseia/asterius-homilie-2-ungerechter-verwalter#kapitel-cc6e1b76-62b5-4464-060c-08dd1fa7b534).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Oft habe ich euch in meinen Ansprachen gesagt, dass sich bei den Menschen eine eingebildete und falsche Vorstellung festgesetzt hat, die die Sünden vermehrt und das Gute schmälert, das jeder von uns in seiner Lebensführung einüben muss\. Sie besteht in der Meinung, dass wir alles, was wir im Leben gebrauchen, als Herren und Eigentümer besitzen\. Wegen dieser Annahme streiten wir erbittert darum, führen Kriege, prozessieren vor Gericht und klammern uns aufs Äußerste daran, als wäre es unser ausschließliches Eigentum\. In Wahrheit verhält es sich aber nicht so, sondern ganz im Gegenteil\. Denn alles, was wir empfangen haben, gehört nicht uns\. Wir wurden auch nicht als unumschränkte Herren in dieses Leben wie in unser eigenes Haus eingesetzt, sondern als Fremdlinge, Gäste und Wanderer werden wir weggeführt, wohin wir nicht wollen und wann wir es nicht erwarten\. Und der Besitz an dem, was da ist, wird uns genommen, sobald es dem Herrn gefällt\. Darum ist dieses vergängliche Leben eine höchst wandelbare Sache: Wer heute angesehen ist, ist morgen elend und auf Mitleid und Hilfe angewiesen\. Wer jetzt wohlhabend ist und im Überfluss des Reichtums schwelgt, ist bald darauf arm und hat nicht einmal im eigenen Haus das Brot, das er zum Leben braucht\. Genau darin überragt unser Gott die Sterblichen am meisten: dass er immer derselbe ist, unverändert bleibt und Leben, Herrlichkeit und Macht unverlierbar besitzt\.
