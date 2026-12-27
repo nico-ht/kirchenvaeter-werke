@@ -7,9 +7,9 @@ Autor: Apostolische Konstitutionen
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/apostolische-konstitutionen/apostolische-konstitutionen-buch-7#kapitel-e42f7d22-bfd2-41c9-8f1f-08df4263e4d8).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Du sollst deinen Vater und deine Mutter achten[^bible-33733c83-fdf6-4e81-ad73-8a07c1ac5c07], denen du deine Geburt verdankst, damit du lange auf der Erde lebst, die der Herr, dein Gott, dir gibt\.[^bible-33733c83-fdf6-4e81-ad73-8a07c1ac5c07] Vernachlässige deine Brüder oder deine Verwandten nicht[^bible-a23b2c0f-b2bf-4189-90b3-023587a432ad]; denn „du sollst deine nahen Verwandten nicht vernachlässigen\.[^bible-a23b2c0f-b2bf-4189-90b3-023587a432ad]“
+Sorge für deinen Vater und deine Mutter als die Urheber deiner Geburt, damit du lange lebst in dem Land, das der Herr, dein Gott, dir gibt\.[^bible-be7fa7eb-6bec-57af-bf38-3015c7024126] Übersieh deine Brüder und deine Verwandten nicht, denn „die Angehörigen deines eigenen Geschlechts sollst du nicht übersehen\.[^bible-a23b2c0f-b2bf-4189-90b3-023587a432ad]“
 
 ## Bibelverweise
 
-[^bible-33733c83-fdf6-4e81-ad73-8a07c1ac5c07]: Ex 20,12
 [^bible-a23b2c0f-b2bf-4189-90b3-023587a432ad]: Jes 58,7
+[^bible-be7fa7eb-6bec-57af-bf38-3015c7024126]: Ex 20,12; Dtn 5,16
