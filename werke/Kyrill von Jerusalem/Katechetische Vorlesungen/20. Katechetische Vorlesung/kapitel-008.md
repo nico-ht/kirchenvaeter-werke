@@ -7,7 +7,7 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/20-katechetische-vorlesung#kapitel-24993e52-96bb-4e85-73f2-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ihr seid in all dem hinreichend unterwiesen\. Behaltet es, so bitte ich euch, im Gedächtnis, damit auch ich, so unwürdig ich bin, von euch sagen kann: „Nun liebe ich euch, weil ihr immer an mich denkt und an den Überlieferungen festhaltet, die ich euch weitergegeben habe[^bible-7cc70269-ac4a-4363-94f2-7c1ed3876b2a]\.“ Und Gott, der euch gleichsam als Lebende aus den Toten[^bible-4f607be7-65cb-46fc-a6f5-0fb50d5d8536] hervortreten ließ, kann es euch schenken, in einem neuen Leben zu wandeln[^bible-3b5ee95d-3ef8-4422-9b97-4084195a3da1]\. Denn ihm gehören die Herrlichkeit und die Macht, jetzt und für immer\. Amen\.
+Darüber seid ihr nun ausreichend belehrt\. Behaltet es, ich bitte euch, im Gedächtnis, damit auch ich, der ich unwürdig bin, über euch sagen kann: „Ich liebe euch aber, weil ihr immer an mich denkt und die Überlieferungen festhaltet, die ich euch weitergegeben habe\.[^bible-7cc70269-ac4a-4363-94f2-7c1ed3876b2a]“ Gott aber, der euch wie Lebende aus den Toten[^bible-4f607be7-65cb-46fc-a6f5-0fb50d5d8536] vor sich gestellt hat, kann euch schenken, dass ihr ein neues Leben führt[^bible-3b5ee95d-3ef8-4422-9b97-4084195a3da1]\. Denn ihm gehören Herrlichkeit und Macht, jetzt und in Ewigkeit\. Amen\.
 
 ## Bibelverweise
 
