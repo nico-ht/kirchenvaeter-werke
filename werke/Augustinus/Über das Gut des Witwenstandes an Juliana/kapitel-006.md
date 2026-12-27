@@ -1,0 +1,24 @@
+# Über das Gut des Witwenstandes an Juliana – Kapitel 6: Unverheiratete sind umfassender geheiligt, doch auch der Leib gläubiger Ehefrauen ist ein Tempel des Heiligen Geistes
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-des-witwenstandes-an-juliana#kapitel-98434b0a-4210-4c69-8a23-08df633b5fe5).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Deshalb darf man auch das Wort des Apostels Paulus über die Unverheiratete – „damit sie heilig sei an Leib und Geist[^bible-a2529cce-0131-509e-8614-5fd1b1a2e52f]“ – nicht so verstehen, als wäre eine gläubige, keusche und nach der Schrift ihrem Mann untergeordnete Ehefrau nicht am Leib heilig, sondern nur im Geist\. Es ist nämlich unmöglich, dass bei einem geheiligten Geist nicht auch der Leib heilig wäre, dessen sich der geheiligte Geist bedient\. Doch damit niemand meint, wir würden bloß herumargumentieren statt dies aus dem Wort Gottes zu beweisen – denn Petrus sagt bei der Erwähnung Saras nur „heilige Frauen[^bible-a5caa65a-bf60-534e-a2ab-cc8833d7467c]“ und fügt nicht hinzu „auch am Leib“ –, lasst uns jene Stelle desselben Paulus betrachten, wo er Hurerei verbietet und sagt: „Wisst ihr nicht, dass eure Leiber Glieder Christi sind? Soll ich also die Glieder Christi nehmen und sie zu Gliedern einer Hure machen? Niemals\![^bible-8ef14611-51e8-54c2-83c1-78b59836e7d2]“ Wer würde es also wagen zu behaupten, die Glieder Christi seien nicht heilig, oder die Leiber gläubiger Ehefrauen von den Gliedern Christi zu trennen? Darum sagt er auch wenig später: „Euer Leib ist ein Tempel des Heiligen Geistes in euch, den ihr von Gott habt, und ihr gehört nicht euch selbst\. Denn ihr seid um einen hohen Preis erkauft worden\.[^bible-bddc8bf5-3b59-583a-9922-da85d9767989]“ Den Leib der Gläubigen nannte er sowohl Glieder Christi als auch Tempel des Heiligen Geistes, und dabei sind zweifellos Gläubige beider Geschlechter gemeint\. Dort sind also die Verheirateten und dort auch die Unverheirateten, allerdings nach Verdienst abgestuft und gleichsam als Glieder, von denen manche anderen vorangestellt sind, ohne dass jedoch die einen oder die anderen vom Leib getrennt wären\. Wenn er also von der Unverheirateten sagt „damit sie heilig sei an Leib und Geist[^bible-a2529cce-0131-509e-8614-5fd1b1a2e52f]“, dann wollte er damit eine umfassendere Heiligung der Unverheirateten an Leib und Geist zum Ausdruck bringen, nicht aber den Leib der Verheirateten jeder Heiligung berauben\.
+
+Lerne also dein Gut kennen – mehr noch: erinnere dich an das, was du gelernt hast –, dass dein Gut höher gelobt wird, weil es ein anderes Gut gibt, dem gegenüber es besser ist, als wenn es nur dadurch gut sein könnte, dass jenes andere schlecht wäre oder gar nicht bestünde\. Die Augen haben am Leib eine hohe Ehre, aber sie hätten eine geringere, wenn sie allein wären und es keine anderen Glieder geringerer Ehre gäbe\. Selbst am Himmel übertrifft die Sonne den Mond an Licht, aber sie tadelt ihn nicht, und ein Stern unterscheidet sich vom anderen an Glanz[^bible-3d7a28a2-1d04-5273-8065-5f425911793f], doch sie streiten nicht im Hochmut\. Darum machte Gott alles, und siehe, es war sehr gut – nicht nur gut, sondern sogar sehr gut, aus keinem anderen Grund, als weil es alles zusammen war\. Denn bei den einzelnen Werken hieß es jeweils: „Gott sah, dass es gut ist\.[^bible-60c0dfb3-f5a3-5194-aff0-89b4bda289c2]“ Wo aber alles genannt wurde, wurde „sehr“ hinzugefügt, und es hieß: „Gott sah alles, was er gemacht hatte, und siehe, es war sehr gut\.[^bible-705c797b-cd2e-54f8-adcd-4836515b4778]“ Manches Einzelne ist nämlich besser als anderes Einzelne, doch alles zusammen ist besser als jedes Einzelne für sich\. So möge die gesunde Lehre Christi dich durch seine Gnade in seinem Leib gesund erhalten, damit derselbe Geist in dir, der deinen Leib lenkt, das, was du an Leib und Geist Besseres besitzt als andere, weder anmaßend überhebt noch unverständig beurteilt\.
+
+Und nur weil ich gesagt habe, Ruth sei glücklich und Anna noch glücklicher – da jene zweimal heiratete, diese aber nach einem einzigen Mann früh verwitwet lange lebte –, darfst du dich nicht gleich auch für besser halten als Ruth\.
+
+## Bibelverweise
+
+[^bible-3d7a28a2-1d04-5273-8065-5f425911793f]: 1Kor 15,41
+[^bible-60c0dfb3-f5a3-5194-aff0-89b4bda289c2]: Gen 1,10
+[^bible-705c797b-cd2e-54f8-adcd-4836515b4778]: Gen 1,31
+[^bible-8ef14611-51e8-54c2-83c1-78b59836e7d2]: 1Kor 6,15
+[^bible-a2529cce-0131-509e-8614-5fd1b1a2e52f]: 1Kor 7,34
+[^bible-a5caa65a-bf60-534e-a2ab-cc8833d7467c]: 1Petr 3,5
+[^bible-bddc8bf5-3b59-583a-9922-da85d9767989]: 1Kor 6,19–1Kor 6,20

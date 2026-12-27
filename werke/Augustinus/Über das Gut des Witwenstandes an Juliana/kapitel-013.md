@@ -1,0 +1,14 @@
+# Über das Gut des Witwenstandes an Juliana – Kapitel 13: Das Verdienst einer Witwe bemisst sich an ihrer Standhaftigkeit in der Enthaltsamkeit, nicht an der Zahl ihrer Ehen
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-des-witwenstandes-an-juliana#kapitel-8d159e80-a94d-4f4d-8a2a-08df633b5fe5).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Denn nicht unklug wird gewöhnlich auch jene Frage gestellt, damit antworte, wer es kann, welche Witwe nach ihrem Verdienst höher steht: die Frau eines einzigen Mannes, die lange mit ihrem Mann zusammenlebte, Kinder zur Welt brachte und erst dann, als diese wohlbehalten heranwuchsen, verwitwete und sich zur Enthaltsamkeit bekannte – oder jene, die noch ganz jung innerhalb von zwei Jahren zwei Ehemänner verlor, keine Kinder zum Trost hatte, Gott Enthaltsamkeit gelobte und darin in ausdauerndster Heiligkeit alt wurde\. Hier sollen sich, wenn sie können, im Streitgespräch versuchen und uns etwas beweisen alle jene, die das Verdienst von Witwen nach der Zahl ihrer Ehemänner abwägen und nicht nach der Kraft ihrer Enthaltsamkeit selbst\. Wenn sie nämlich behaupten, die Frau eines einzigen Mannes sei jener zweimal verheirateten Frau vorzuziehen, ohne einen besonderen Grund oder eine besondere Autorität anzuführen, dann wird man zweifellos feststellen, dass sie der Tugend der Seele nicht eine größere Tugend der Seele, sondern das Glück des Fleisches vorziehen\. Zum Glück des Fleisches gehörte es ja, sowohl lange mit dem Ehemann zu leben als auch Kinder zu bekommen\. Doch selbst wenn sie sie nicht deshalb vorziehen, weil sie Kinder hatte – genau das, dass sie lange mit ihrem Mann lebte, was war es anderes als Glück des Fleisches? Das Verdienst jener Anna dagegen wird gerade deshalb am höchsten gerühmt, weil sie ihren Mann so früh zu Grabe tragen musste und dann über ein langes Leben hinweg lange mit dem Fleisch gerungen und gesiegt hat\. Denn so steht es geschrieben: „Und es war eine Prophetin Anna, die Tochter Phanuels, aus dem Stamm Asser\. Sie war hochbetagt und hatte nach ihrer Jungfräulichkeit sieben Jahre mit ihrem Mann gelebt\. Und sie war eine Witwe bis zum Alter von 84 Jahren, die den Tempel nicht verließ und Tag und Nacht mit Fasten und Beten diente\.[^bible-461097cb-d770-5aef-9c14-04954b7c73cd]“ Du siehst, wie die heilige Witwe nicht nur dafür gepriesen wird, dass sie nur einen Mann hatte, sondern auch dafür, dass sie nach ihrer Jungfräulichkeit nur wenige Jahre mit ihrem Mann lebte und die Gabe der Enthaltsamkeit im Witwenstand bis in ein so hohes Alter in so großem Dienst der Frömmigkeit durchtrug\.
+
+## Bibelverweise
+
+[^bible-461097cb-d770-5aef-9c14-04954b7c73cd]: Lk 2,36–Lk 2,37

@@ -1,0 +1,22 @@
+# Über das Gut des Witwenstandes an Juliana – Kapitel 5: Warum Paulus mit dem Lob der Enthaltsamkeit als des höheren Gutes der Ehe nicht ihre Ehre abspricht
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-des-witwenstandes-an-juliana#kapitel-908733a6-6b3c-4119-8a22-08df633b5fe5).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Von diesen unerlaubten Dingen aber ist diejenige weit entfernt, die sich in der Freiheit eines Gelübdes gebunden und nicht unter dem Zwang eines Gesetzes, sondern aus dem Rat der Liebe dafür gesorgt hat, dass ihr selbst das Erlaubte nicht mehr erlaubt ist\. Auch die eheliche Keuschheit ist ein Gut, doch ein noch besseres Gut ist die Enthaltsamkeit im Witwenstand\. Dieses Bessere wird also dadurch geehrt, dass jenes Gut sich ihm unterordnet, und nicht wird jenes Gut durch das Lob dieses Besseren verdammt\.
+
+Wenn der Apostel ferner den Ertrag der Ehelosen und Unverheirateten rühmt – weil sie auf das bedacht sind, was dem Herrn gehört, wie sie Gott gefallen[^bible-b424c248-d76d-53aa-9c98-48c5f15cf83c] – und dann hinzufügt: „Das sage ich aber zu eurem Nutzen, nicht um euch eine Schlinge umzuwerfen[^bible-538a78b7-53b9-5c03-8cf4-188052818226]“ – das heißt: nicht um euch zu zwingen –, „sondern für das, was ehrenhaft ist[^bible-538a78b7-53b9-5c03-8cf4-188052818226]“, dürfen wir aus der Tatsache, dass er das Gut der Unverheirateten ehrenhaft genannt hat, nicht schließen, das Band der Ehe sei schändlich\. Sonst müssten wir auch die erste Ehe verdammen, die weder die Kataphryger noch die Novatianer noch ihr wortgewaltigster Fürsprecher Tertullian als schändlich zu bezeichnen wagten\. Doch genau wie er bei den Worten „Ich sage aber den Unverheirateten und den Witwen: Es ist gut für sie, wenn sie so bleiben[^bible-e43786f7-8f72-574b-9d6d-3b604f4abbf5]“ offenkundig „gut“ anstelle von „besser“ setzte – denn alles, was im Vergleich mit etwas Gutem „besser“ genannt wird, ist zweifellos selbst auch gut \(was ist schließlich das, was man „besser“ nennt, anderes als das, was in höherem Maß gut ist?\) – und wir daraus nicht folgern, er habe das Heiraten für schlecht gehalten, nur weil er sagte „Es ist gut für sie, wenn sie so bleiben[^bible-e43786f7-8f72-574b-9d6d-3b604f4abbf5]“, genauso verhält es sich auch, wenn er sagt „sondern für das, was ehrenhaft ist[^bible-538a78b7-53b9-5c03-8cf4-188052818226]“\. Damit wollte er nicht zeigen, dass die Ehe schändlich sei, sondern er hat das, was noch ehrenhafter ist als das Ehrenhafte, mit dem allgemeinen Wort „ehrenhaft“ empfohlen\. Denn was ist das Ehrenhaftere anderes als das, was in höherem Maß ehrenhaft ist? Was aber in höherem Maß ehrenhaft ist, ist selbstverständlich ehrenhaft\. Er hat ja ganz offen ausgesprochen, dass dieses Gut besser ist als jenes Gut, als er sagte: „Wer zur Ehe gibt, tut gut, und wer nicht zur Ehe gibt, tut besser[^bible-7bac5038-0adf-5fad-a58f-89ee7d098b52]“, und dass es glücklicher ist als jenes Glück, als er sagte: „Glücklicher aber wird sie sein, wenn sie so bleibt\.[^bible-dacabdfa-e8b2-5bc3-ab24-4afc252374d6]“ Wie also etwas besser ist als das Gute und glücklicher als das Glückliche, so ist auch das, was er „ehrenhaft“ nennen wollte, noch ehrenhafter als das Ehrenhafte\. Fern sei es nämlich, dass etwas schändlich wäre, worüber der Apostel Petrus sagt: „Ihr Männer, erweist euren Frauen als dem schwächeren und untergeordneten Gefäß Ehre, da sie Miterbinnen der Gnade sind\.[^bible-1bda63b3-9d2d-5cd7-b755-b85d98950f02]“ Und wenn er die Frauen anspricht, ermahnt er sie am Beispiel Saras, ihren Männern untergeordnet zu sein: „Denn so schmückten sich manche heilige Frauen, die auf Gott hofften, indem sie ihren Männern gehorchten, so wie Sara dem Abraham gehorchte und ihn Herr nannte\. Ihre Töchter seid ihr geworden, wenn ihr Gutes tut und euch vor keiner Einschüchterung fürchtet\.[^bible-2e65d110-6185-5504-805f-155e8e4faa90]“
+
+## Bibelverweise
+
+[^bible-1bda63b3-9d2d-5cd7-b755-b85d98950f02]: 1Petr 3,7
+[^bible-2e65d110-6185-5504-805f-155e8e4faa90]: 1Petr 3,5–1Petr 3,6
+[^bible-538a78b7-53b9-5c03-8cf4-188052818226]: 1Kor 7,35
+[^bible-7bac5038-0adf-5fad-a58f-89ee7d098b52]: 1Kor 7,38
+[^bible-b424c248-d76d-53aa-9c98-48c5f15cf83c]: 1Kor 7,32–1Kor 7,34
+[^bible-dacabdfa-e8b2-5bc3-ab24-4afc252374d6]: 1Kor 7,40
+[^bible-e43786f7-8f72-574b-9d6d-3b604f4abbf5]: 1Kor 7,8
