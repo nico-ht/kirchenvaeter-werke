@@ -7,10 +7,10 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/14-katechetische-vorlesung#kapitel-5a22c707-0be8-4b53-73c8-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nun aber muss ich euch an einige der vielen Aussagen erinnern, die davon handeln, dass der Sohn zur Rechten des Vaters sitzt\. Denn im hundertneunten Psalm heißt es ausdrücklich: „Der Herr sprach zu meinem Herrn: Setz dich zu meiner Rechten, bis ich deine Feinde zu deinem Fußschemel mache\.[^bible-6a41b468-7cfd-4111-a379-e8c969ee68a4]“ Der Erlöser bestätigt dieses Wort in den Evangelien und erklärt, David habe diese Worte nicht von sich aus gesprochen, sondern auf Eingebung des Heiligen Geistes\. Er fragt: „Wie kommt es dann, dass David ihn im Geist Herr nennt und sagt[^bible-2c6691f8-9c40-49f5-9919-cb840d35387c]: ‚Der Herr sprach zu meinem Herrn: Setz dich zu meiner Rechten‘?“, und so weiter\. Auch in der Apostelgeschichte findet sich dieses Zeugnis aus dem hundertneunten Psalm: Petrus steht am Pfingsttag mit den Elf vor den Israeliten[^bible-ec60a810-d097-49b6-8dcb-718affc08a65] und führt es in seiner Ansprache wörtlich an\.
+Jetzt aber muss ich euch noch an einige wenige der vielen Zeugnisse dafür erinnern, dass der Sohn zur Rechten des Vaters sitzt\. Der 109\. Psalm sagt nämlich ganz klar: „Es sprach der Herr zu meinem Herrn: ‚Setze dich zu meiner Rechten, bis ich deine Feinde zum Schemel deiner Füße mache\.‘[^bible-906d3369-5fbc-53d6-8172-a512b9f624dc]“ Der Retter bestätigt dieses Wort in den Evangelien und sagt, dass David das nicht aus sich selbst, sondern aus Eingebung des Heiligen Geistes gesprochen hat, indem er fragt: „Wie nennt David ihn dann im Geist Herr, wenn er sagt: ‚Es sprach der Herr zu meinem Herrn: Setze dich zu meiner Rechten‘[^bible-cef54f1b-e17b-5b1b-af84-cf66e1dd9b76]?“, und das Folgende\. Und in der Apostelgeschichte trat Petrus am Pfingsttag zusammen mit den Elf auf, sprach zu den Israeliten und führte genau dieses Zeugnis aus dem 109\. Psalm wörtlich an[^bible-8d13c0a4-170c-56ae-a08c-35031a1590a2]\.
 
 ## Bibelverweise
 
-[^bible-2c6691f8-9c40-49f5-9919-cb840d35387c]: Mt 22,43
-[^bible-6a41b468-7cfd-4111-a379-e8c969ee68a4]: Ps 109,1
-[^bible-ec60a810-d097-49b6-8dcb-718affc08a65]: Apg 2,14
+[^bible-8d13c0a4-170c-56ae-a08c-35031a1590a2]: Apg 2,14; Apg 2,34–Apg 2,35
+[^bible-906d3369-5fbc-53d6-8172-a512b9f624dc]: Ps 110,1
+[^bible-cef54f1b-e17b-5b1b-af84-cf66e1dd9b76]: Mt 22,43–Mt 22,44
