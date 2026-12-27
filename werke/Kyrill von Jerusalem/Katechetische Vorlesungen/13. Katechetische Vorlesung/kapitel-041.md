@@ -7,11 +7,11 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/13-katechetische-vorlesung#kapitel-9ac21737-792b-43ec-7441-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Dieses Kreuz wird wieder mit Jesus vom Himmel her erscheinen[^bible-fc50202f-24e6-452c-864e-2c08b10ba30c], denn das Siegeszeichen wird dem König vorausgehen, damit die Juden umkehren und klagen, wenn sie den sehen, den sie durchbohrt haben[^bible-94cbaff2-189e-429a-b2e0-ef60f0267472], und am Kreuz den erkennen, der entehrt wurde \(doch sie werden klagen, Stamm für Stamm[^bible-d842f7d1-455b-42e6-a2a1-a2b51313d285]; denn sie werden umkehren, wenn keine Zeit mehr zur Umkehr bleibt\), und damit wir uns rühmen und über das Kreuz jubeln[^bible-1c9109ed-688c-4465-a6c3-b8e17680435c] und dabei den Herrn anbeten, der gesandt und für uns gekreuzigt wurde, und ebenso Gott, seinen Vater, der ihn gesandt hat, und mit ihm den Heiligen Geist\. Ihm sei die Ehre in alle Ewigkeit\. Amen\.
+Dieses Kreuz wird wieder mit Jesus vom Himmel her erscheinen[^bible-fc50202f-24e6-452c-864e-2c08b10ba30c]\. Denn das Siegeszeichen wird dem König vorausgehen, damit die Judäer, wenn sie den sehen, den sie durchbohrt haben[^bible-162c9225-da72-5259-8649-6ed03858bb6f], und anhand des Kreuzes den Entehrten erkennen, umkehren und wehklagen \(doch sie werden klagen, Stamm für Stamm[^bible-d842f7d1-455b-42e6-a2a1-a2b51313d285], denn sie werden erst dann umkehren, wenn es für sie keine Zeit zur Umkehr mehr gibt\), wir aber uns rühmen und stolz über das Kreuz jubeln[^bible-1c9109ed-688c-4465-a6c3-b8e17680435c], indem wir den gesandten und für uns gekreuzigten Herrn anbeten und ebenso Gott, den Vater, der ihn gesandt hat, mit dem Heiligen Geist\. Ihm sei die Herrlichkeit in alle Ewigkeit\. Amen\.
 
 ## Bibelverweise
 
+[^bible-162c9225-da72-5259-8649-6ed03858bb6f]: Sach 12,10
 [^bible-1c9109ed-688c-4465-a6c3-b8e17680435c]: Gal 6,14
-[^bible-94cbaff2-189e-429a-b2e0-ef60f0267472]: Joh 19,37
 [^bible-d842f7d1-455b-42e6-a2a1-a2b51313d285]: Sach 12,12
 [^bible-fc50202f-24e6-452c-864e-2c08b10ba30c]: Mt 24,30
