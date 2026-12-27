@@ -1,4 +1,4 @@
-# 1\. Katechetische Vorlesung – Kapitel 3
+# 1\. Katechetische Vorlesung – Kapitel 3: Gott prüft die Gesinnung und schenkt das Siegel des Heils nur aufrichtigen, gläubigen Herzen
 
 Autor: Kyrill von Jerusalem
 
@@ -7,8 +7,9 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/1-katechetische-vorlesung#kapitel-6e3e17bd-1f4c-42f6-b43f-08dd14608a5f).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Denn wenn einer der Anwesenden versucht, die Gnade Gottes zu versuchen, so betrügt er sich selbst und erkennt nicht ihre Kraft\. Halte deine Seele, o Mensch, frei von Heuchelei, wegen dem, der Herzen und Nieren durchforscht\. Denn wie die, die eine Einberufung zum Krieg vornehmen, die Altersgruppen und Körper derjenigen prüfen, die in den Dienst treten, so untersucht auch der Herr bei der Berufung der Seelen deren Absicht: und wenn jemand eine geheime Heuchelei hat, weist Er den Menschen als ungeeignet für seinen wahren Dienst zurück; findet Er jedoch einen, der würdig ist, so schenkt Er ihm bereitwillig seine Gnade\. „Heilige Dinge gibt Er nicht den Hunden;“ [^bible-c6274d10-f8b8-4fe1-b17e-14e104c99789]aber wo Er das gute Gewissen erkennt, dort gibt Er das Siegel des Heils, dieses wunderbare Siegel, vor dem die Teufel zittern und das die Engel erkennen; damit die einen in die Flucht geschlagen werden und die anderen es als Verwandte umgeben\. Diejenigen, die dieses geistliche und rettende Siegel empfangen, benötigen daher auch die dazu passende Gesinnung\. Denn wie eine Schreibfeder oder ein Pfeil einen Benutzer braucht, so benötigt auch die Gnade gläubige Herzen\.
+Denn wenn jemand von den Anwesenden meint, er könne die Gnade auf die Probe stellen, täuscht er sich selbst und kennt ihre Kraft nicht\. Halte deine Seele frei von Heuchelei, Mensch, wegen dessen, der Herzen und Nieren prüft[^bible-62673094-51c0-5f39-8f65-b50d833d0bda]\. Denn wie diejenigen, die zum Kriegsdienst ausheben, Alter und Körper der Rekruten prüfen, so prüft auch der Herr, wenn er Seelen für seinen Dienst anwirbt, ihre Gesinnung\. Findet er eine verborgene Heuchelei, weist er den Menschen als untauglich für den wahren Kriegsdienst ab\. Erkennt er ihn aber als würdig, schenkt er ihm bereitwillig die Gnade\. Er gibt das Heilige nicht den Hunden[^bible-c6274d10-f8b8-4fe1-b17e-14e104c99789], sondern wo er eine gute Gesinnung sieht, dort verleiht er das rettende Siegel – jenes wunderbare Siegel, vor dem die Dämonen zittern und das die Engel erkennen, sodass die einen vertrieben die Flucht ergreifen und die anderen ihn wie einen Vertrauten behüten\. Wer also dieses geistliche und rettende Siegel empfängt, braucht auch den eigenen Entschluss\. Denn wie ein Schreibrohr oder auch ein Pfeil jemanden braucht, der damit wirkt, so braucht auch die Gnade Menschen, die glauben\.
 
 ## Bibelverweise
 
+[^bible-62673094-51c0-5f39-8f65-b50d833d0bda]: Ps 7,10
 [^bible-c6274d10-f8b8-4fe1-b17e-14e104c99789]: Mt 7,6
