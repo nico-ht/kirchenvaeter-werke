@@ -7,4 +7,4 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-4#kapitel-6a98446b-eea6-47f8-7ea6-08df4fa9a554).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Etwa im zwölften Regierungsjahr Trajans starb der bereits erwähnte Bischof der Gemeinde von Alexandria, und Primus, der Vierte in der Nachfolge der Apostel, wurde in dieses Amt gewählt\. Damals erhielt auch Alexander, der Fünfte in der Nachfolge von Petrus und Paulus, das Bischofsamt in Rom, nachdem Evarestus es acht Jahre lang innegehabt hatte\.
+Etwa im zwölften Regierungsjahr Trajans starb der kurz zuvor von uns erwähnte Bischof der Gemeinde von Alexandria\. Als Vierter nach den Aposteln erhielt Primus den dortigen Dienst\. Um dieselbe Zeit übernahm in Rom Alexander das Bischofsamt, nachdem Evarestus sein achtes Amtsjahr vollendet hatte\. Er war der Fünfte in der Nachfolge von Petrus und Paulus\.
