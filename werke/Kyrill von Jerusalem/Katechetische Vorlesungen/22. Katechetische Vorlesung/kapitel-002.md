@@ -7,7 +7,7 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/22-katechetische-vorlesung#kapitel-588528f9-3822-4b5f-73fb-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Einst verwandelte er im galiläischen Kana Wasser in Wein[^bible-7f7045a1-714f-4a77-a934-21986e553c7f], der dem Blut verwandt ist\. Und da soll es unglaubhaft sein, dass er Wein in Blut verwandelt hat? Als er zu einer Hochzeit eingeladen war[^bible-835f9036-3208-408a-a5d3-19c83e099671], zur Feier einer körperlichen Verbindung, wirkte er dieses erstaunliche Wunder\. Muss man da nicht erst recht anerkennen, dass er den Kindern des Brautgemachs[^bible-3696cc12-6bf4-4b75-8c2b-5f03cd9a6ed5] Anteil an seinem Leib und Blut[^bible-8b044526-a469-4f02-8cc2-6160daff95a7] geschenkt hat?
+Einst hat er in Kana in Galiläa auf seinen eigenen Wink hin Wasser in Wein verwandelt[^bible-7f7045a1-714f-4a77-a934-21986e553c7f]\. Ist er da nicht glaubwürdig, wenn er Wein in Blut verwandelt hat? Als er zu einer leiblichen Hochzeit eingeladen war[^bible-835f9036-3208-408a-a5d3-19c83e099671], wirkte er dieses erstaunliche Wunder\. Wird man da nicht erst recht bekennen, dass er den Söhnen des Brautgemachs[^bible-3696cc12-6bf4-4b75-8c2b-5f03cd9a6ed5] den Genuss seines Leibes und seines Blutes[^bible-8b044526-a469-4f02-8cc2-6160daff95a7] geschenkt hat?
 
 ## Bibelverweise
 

@@ -7,12 +7,14 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/22-katechetische-vorlesung#kapitel-f1cc4e4c-4800-45fa-73fa-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Ich habe vom Herrn empfangen, was ich euch auch weitergegeben habe: Der Herr Jesus nahm in der Nacht, in der er verraten wurde, Brot[^bible-337f3314-14cb-41c0-a162-a11a6eda646a] …“ Die Lehre des seligen Paulus allein genügt, um euch volle Gewissheit über diese göttlichen Geheimnisse zu geben\. Ihr seid dieser Geheimnisse für würdig befunden worden und seid so mit Christus ein Leib und ein Blut geworden\. Denn ihr habt eben gehört, was er ausdrücklich sagte: Unser Herr Jesus Christus nahm in der Nacht, in der er verraten wurde, Brot, dankte, brach es und gab es seinen Jüngern mit den Worten: „Nehmt, esst: Das ist mein Leib[^bible-4d940d14-45ad-404c-92e2-44263e039edc]\.“ Dann nahm er den Kelch, dankte und sprach: „Nehmt, trinkt: Das ist mein Blut[^bible-76618f71-5bb6-44b4-895b-585072aaf65d]\.“ Er selbst hat also über das Brot ausdrücklich gesagt: „Das ist mein Leib[^bible-27f0eab4-58a9-42d1-b560-2808fd6a753d]\.“ Wer wagt da noch zu zweifeln? Und er selbst hat bekräftigt: „Das ist mein Blut[^bible-dea8fed7-3ffb-4cbe-b1d2-e1ab54f9e03c]\.“ Wer wird da je zögern und sagen, es sei nicht sein Blut?
+Lesung aus dem Brief an die Korinther: „Denn ich habe vom Herrn empfangen, was ich euch auch weitergegeben habe[^bible-337f3314-14cb-41c0-a162-a11a6eda646a]“ und so weiter\.
+
+Schon diese Lehre des seligen Paulus reicht aus, um euch volle Gewissheit über die göttlichen Geheimnisse zu geben, deren ihr für würdig befunden wurdet, indem ihr ein Leib und ein Blut mit Christus geworden seid\. Denn er selbst rief eben laut aus: „In der Nacht, in der er ausgeliefert wurde, nahm unser Herr Jesus Christus Brot, dankte, brach es und gab es seinen Jüngern mit den Worten: ‚Nehmt, esst, das ist mein Leib\.[^bible-23e0108b-188c-565c-a291-a57aaf85ab29]‘ Und er nahm einen Kelch, dankte und sprach: ‚Nehmt, trinkt, das ist mein Blut\.[^bible-fea28116-8833-592d-a26b-5e734e452a92]‘“ Er selbst hat also über das Brot erklärt und gesagt: „Das ist mein Leib[^bible-b4cf0573-59ee-5c64-9fb0-3ee2d56cd9f4]\.“ Wer wird es da noch wagen zu zweifeln? Und er selbst hat bekräftigt und gesagt: „Das ist mein Blut[^bible-406bc3ce-1804-5534-860c-8d94e9ed52a6]\.“ Wer wird da jemals zögern und sagen, es sei nicht sein Blut?
 
 ## Bibelverweise
 
-[^bible-27f0eab4-58a9-42d1-b560-2808fd6a753d]: 1Kor 11,24
+[^bible-23e0108b-188c-565c-a291-a57aaf85ab29]: Mt 26,26; 1Kor 11,23–1Kor 11,24
 [^bible-337f3314-14cb-41c0-a162-a11a6eda646a]: 1Kor 11,23
-[^bible-4d940d14-45ad-404c-92e2-44263e039edc]: 1Kor 11,23–1Kor 11,24
-[^bible-76618f71-5bb6-44b4-895b-585072aaf65d]: Mt 26,27–Mt 26,28
-[^bible-dea8fed7-3ffb-4cbe-b1d2-e1ab54f9e03c]: Mt 26,28
+[^bible-406bc3ce-1804-5534-860c-8d94e9ed52a6]: Mt 26,28; 1Kor 11,25
+[^bible-b4cf0573-59ee-5c64-9fb0-3ee2d56cd9f4]: Mt 26,26; 1Kor 11,24
+[^bible-fea28116-8833-592d-a26b-5e734e452a92]: Mt 26,27–Mt 26,28; 1Kor 11,25

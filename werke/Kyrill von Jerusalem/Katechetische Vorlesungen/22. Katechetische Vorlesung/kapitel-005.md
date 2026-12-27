@@ -7,10 +7,10 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/22-katechetische-vorlesung#kapitel-b50b40b6-de9d-4662-73fe-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Auch im Alten Testament gab es Schaubrote[^bible-1227a04c-c966-402e-95d2-34e1941ef76a]\. Sie gehörten aber zum Alten Testament, und darum gibt es sie nicht mehr\. Im Neuen Testament dagegen gibt es Brot vom Himmel[^bible-c922c397-ea85-4a5c-8e58-41ce989de514] und einen Kelch des Heils[^bible-90435256-b72e-4033-828f-cd1a45569eee], die Seele und Leib heiligen\. Denn wie das Brot unserem Leib entspricht, so ist das Wort unserer Seele angemessen\.
+Auch im Alten Bund gab es Schaubrote[^bible-53d8f185-ac4e-56a6-9fd4-15c12b90c1a2]\. Weil sie aber zum Alten Bund gehörten, haben sie ein Ende gefunden\. Im Neuen Bund dagegen gibt es himmlisches Brot[^bible-601977a2-074a-58c8-beb8-0f1e40cbd186] und einen Kelch des Heils[^bible-cb666202-f8fb-5e1c-bdfd-5b51be378f21], die Seele und Leib heiligen\. Denn wie das Brot zum Leib passt, so entspricht auch das Wort der Seele\.
 
 ## Bibelverweise
 
-[^bible-1227a04c-c966-402e-95d2-34e1941ef76a]: Hebr 9,2
-[^bible-90435256-b72e-4033-828f-cd1a45569eee]: Ps 116,13
-[^bible-c922c397-ea85-4a5c-8e58-41ce989de514]: Joh 6,32
+[^bible-53d8f185-ac4e-56a6-9fd4-15c12b90c1a2]: Ex 25,30
+[^bible-601977a2-074a-58c8-beb8-0f1e40cbd186]: Joh 6,32–Joh 6,33
+[^bible-cb666202-f8fb-5e1c-bdfd-5b51be378f21]: Ps 115,4
