@@ -7,4 +7,6 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/4-katechetische-vorlesung#kapitel-e7174811-ac92-49ba-de69-08dd58467b22).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Von der Kleidung\. Lass deine Kleidung schlicht sein, nicht zur Zierde, sondern zur notwendigen Bedeckung: nicht um deiner Eitelkeit zu dienen, sondern um dich im Winter warm zu halten und das Unansehnliche des Körpers zu verbergen\. Hüte dich, dass du nicht unter dem Vorwand, das Unansehnliche zu verbergen, in eine andere Art von Unansehnlichkeit fällst durch deine extravagante Kleidung\.
+Über die Kleidung\.
+
+Trage schlichte Kleidung – nicht zum Putz, sondern als notwendige Bedeckung, und nicht um dich aufzublasen, sondern um dich im Winter zu wärmen und die Blöße des Körpers zu bedecken\. Pass auf, dass du unter dem Vorwand, die Blöße zu bedecken, nicht durch übertriebene Gewänder in eine andere Art von Schande gerätst\.

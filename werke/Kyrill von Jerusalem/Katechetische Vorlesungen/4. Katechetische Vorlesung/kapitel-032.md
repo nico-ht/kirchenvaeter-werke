@@ -7,4 +7,6 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/4-katechetische-vorlesung#kapitel-1caff1d7-8221-4809-de6c-08dd58467b22).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Vom Waschbecken\. Aus diesem Grund hat der Herr, der uns in Seiner Liebe zuvorgekommen ist, die Buße bei der Taufe gewährt, damit wir die Hauptlast – ja, vielmehr die gesamte Last unserer Sünden ablegen können\. Nachdem wir das Siegel des Heiligen Geistes empfangen haben, werden wir Erben des ewigen Lebens\. Da wir jedoch bereits ausreichend über das Waschbecken gesprochen haben, wollen wir nun zu den verbleibenden Themen unserer einführenden Lehre zurückkehren\.
+Über das Taufbad\.
+
+Darum hat der Herr uns in seiner Menschenfreundlichkeit zuvorkommend die Umkehr im Taufbad geschenkt, damit wir den Großteil unserer Sünden – ja vielmehr ihre ganze Last – abwerfen, im Heiligen Geist das Siegel empfangen und Erben des ewigen Lebens werden\. Da wir aber über das Taufbad neulich schon genug gesagt haben, wollen wir nun zu dem übergehen, was von unseren einführenden Lehren noch übrig ist\.
