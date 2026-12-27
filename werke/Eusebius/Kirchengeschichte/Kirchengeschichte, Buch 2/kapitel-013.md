@@ -7,4 +7,12 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-7c2fe311-8571-41a2-a094-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-"Zu dieser Zeit trat eine große Hungersnot in Judäa ein\. Die Königin Helena kaufte mit großen Summen Getreide aus Ägypten und verteilte es an die Bedürftigen\." Diese Aussage findet sich auch in den Apostelgeschichten, wo berichtet wird, dass die Jünger in Antiochien, jeder nach seinen Möglichkeiten, beschlossen, den Brüdern in Judäa Hilfe zukommen zu lassen\. Dies taten sie auch und schickten die Unterstützung durch die Hände von Barnabas und Paulus zu den Ältesten\. Die prächtigen Denkmäler dieser Helena, von der der Historiker berichtet hat, sind noch immer in den Vororten der Stadt zu sehen, die heute Ælia genannt wird\. Man sagt, sie sei Königin der Adiabenen gewesen\.
+„Danach brach auch die große Hungersnot in Judäa aus, während der Königin Helena für viel Geld Getreide aus Ägypten kaufte und an die Notleidenden verteilte\.“
+
+Auch das wirst du in Übereinstimmung mit dem Bericht der Apostelgeschichte finden, wo es heißt, dass jeder der Jünger in Antiochien, je nachdem, was er vermochte, beschloss, den Bewohnern von Judäa Hilfe zu schicken – was sie auch taten, indem sie sie durch die Hand von Barnabas und Paulus an die Presbyter sandten[^bible-91b38850-7885-513a-a99e-7bd099778cc6]\.
+
+Von Helena, die auch der Geschichtsschreiber erwähnt hat, zeigt man bis heute prachtvolle Denkmäler in den Vororten des heutigen Aelia\. Sie soll über das Volk der Adiabener geherrscht haben\.
+
+## Bibelverweise
+
+[^bible-91b38850-7885-513a-a99e-7bd099778cc6]: Apg 11,29–Apg 11,30

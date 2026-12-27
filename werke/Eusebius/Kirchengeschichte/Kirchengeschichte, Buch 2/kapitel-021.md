@@ -7,14 +7,14 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-4a2c6095-e7e8-42bb-a09c-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Josephus berichtet im zwanzigsten Buch seiner Antiquitäten von einem Streit, der während der Herrschaft Neros entstand, als Felix Prokurator von Judäa war\.
+Unter Nero, als Felix Prokurator von Judäa war, beschreibt Josephus im zwanzigsten Buch seiner Altertümer wiederum wörtlich den Aufruhr der Priester gegeneinander, und zwar etwa so:
 
-Seine Worte lauten wie folgt: "Es entstand ein Streit zwischen den Hohepriestern auf der einen Seite und den Priestern sowie den Führern des Volkes von Jerusalem auf der anderen\. Jeder von ihnen sammelte eine Gruppe der kühnsten und unruhigsten Männer und stellte sich an deren Spitze\. Wann immer sie sich trafen, beschimpften und bewarfen sie sich mit Steinen\. Es gab niemanden, der dazwischen ging; diese Dinge geschahen nach Belieben, als wäre die Stadt ohne Herrscher\.
+„Es entbrannte aber auch ein Streit zwischen den Hohepriestern einerseits und den Priestern sowie den führenden Männern der Bevölkerung von Jerusalem andererseits\. Jeder von ihnen stellte sich eine Truppe der dreistesten und aufrührerischsten Leute zusammen und trat an ihre Spitze\. Sobald sie aufeinanderstießen, beschimpften sie einander und warfen mit Steinen\. Niemand war da, der sie zurechtwies, sondern wie in einer führungslosen Stadt geschah dies völlig ungehindert\.
 
-So groß war die Schamlosigkeit und Dreistigkeit der Hohepriester, dass sie es wagten, ihre Diener zu den Tennen zu schicken, um die Zehnten, die den Priestern zustanden, zu beschlagnahmen\. Dadurch waren die armen Priester zu sehen, die vor Mangel zugrunde gingen\. So setzte sich die Gewalt der Fraktionen über die gesamte Gerechtigkeit hinweg\.
+Eine solche Unverschämtheit und Dreistigkeit erfasste die Hohepriester, dass sie sogar Sklaven zu den Tennen schickten, um die Zehnten einzutreiben, die den Priestern zustanden\. So musste man mit ansehen, wie die mittellosen unter den Priestern vor Mangel zugrunde gingen\. So sehr siegte die Gewalt der Aufrührer über jedes Recht\.“
 
-Der gleiche Autor berichtet weiter, dass zu dieser Zeit in Jerusalem eine Art von Räubern auftauchte, die, wie er sagt, tagsüber und mitten in der Stadt diejenigen töteten, die ihnen begegneten\.
+Derselbe Geschichtsschreiber berichtet weiter, dass zur selben Zeit in Jerusalem eine neue Art von Räubern aufkam, die, wie er sagt, am helllichten Tag und mitten in der Stadt die Leute ermordeten, denen sie begegneten\.
 
-Besonders während der Feste mischten sie sich unter die Menge und stachen mit kurzen Schwertern, die sie unter ihren Kleidern verbargen, die angesehensten Männer nieder\. Und als diese fielen, gehörten die Mörder selbst zu denen, die ihre Empörung äußerten\. Aufgrund des Vertrauens, das ihnen von allen entgegengebracht wurde, blieben sie unentdeckt\.
+Vor allem an den Festtagen hätten sie sich unter die Menge gemischt, kurze Dolche unter ihren Gewändern verborgen und damit ihre Gegner niedergestochen\. Sobald die Opfer zu Boden sanken, hätten die Mörder selbst in die Empörung eingestimmt\. Durch ihr glaubwürdiges Auftreten seien sie daher völlig unentdeckt geblieben\.
 
-Der erste, der von ihnen getötet wurde, war Jonathan, der Hohepriester; und nach ihm wurden täglich viele getötet, bis die Angst schlimmer wurde als das Übel selbst, da jeder, wie im Kampf, stündlich mit dem Tod rechnete\."
+Als Erster sei von ihnen der Hohepriester Jonathan niedergemetzelt worden, und nach ihm seien Tag für Tag viele umgebracht worden\. Die Angst aber sei noch schlimmer gewesen als das Unglück selbst, da jeder wie im Krieg zu jeder Stunde mit dem Tod rechnete\.

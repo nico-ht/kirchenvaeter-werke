@@ -7,6 +7,6 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-cffcc08c-b7ad-4b93-a098-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Sie sagen, dass dieser Markus der erste war, der nach Ägypten gesandt wurde\. Er verkündete das Evangelium, das er geschrieben hatte, und gründete als Erster Gemeinden in Alexandria\.
+Dieser Markus soll als Erster nach Ägypten aufgebrochen sein, dort das Evangelium verkündet haben, das er auch selbst aufgeschrieben hatte, und als Erster Gemeinden in Alexandria selbst gegründet haben\.
 
-Die Menge der Gläubigen, sowohl Männer als auch Frauen, die sich dort zu Beginn versammelten und ein Leben in höchster philosophischer und übermäßiger Askese führten, war so groß, dass Philo es für wert hielt, ihre Bestrebungen, ihre Zusammenkünfte, ihre Vergnügungen und ihre gesamte Lebensweise zu beschreiben\.
+Schon beim ersten Anlauf bildete sich dort durch eine äußerst philosophische und strenge Askese eine so große Schar gläubiger Männer und Frauen, dass Philo ihre Beschäftigungen, ihre Zusammenkünfte, ihre gemeinsamen Mahlzeiten und ihre gesamte übrige Lebensführung sogar einer schriftlichen Aufzeichnung für würdig hielt\.

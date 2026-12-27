@@ -7,11 +7,13 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-653c50c6-6587-4b40-a093-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-In der Apostelgeschichte lässt Lukas Gamaliel bei der Beratung über die Apostel sagen: „Damals trat Theudas auf und prahlte damit, jemand von Bedeutung zu sein\. Er wurde getötet, und alle, die ihm gehorchten, wurden zerstreut\.[^bible-7f0f572c-9589-47da-a447-de8fda808d9a]“ Fügen wir daher hinzu, was Josephus über diesen Mann berichtet\. In dem eben erwähnten Werk schildert er Folgendes:
+Da Lukas in der Apostelgeschichte wiederum Gamaliel bei der Beratung über die Apostel auftreten lässt, der sagt, zu der angegebenen Zeit sei Theudas aufgestanden und habe sich für etwas Besonderes ausgegeben, sei aber beseitigt worden, und alle, die ihm gefolgt waren, hätten sich zerstreut[^bible-7f0f572c-9589-47da-a447-de8fda808d9a], wollen wir auch den Bericht des Josephus darüber anführen\. In seinem eben erwähnten Werk berichtet er nämlich wieder wörtlich genau Folgendes:
 
-„Als Fadus Prokurator von Judäa war, überredete ein Betrüger namens Theudas eine gewaltige Menschenmenge, ihren Besitz mitzunehmen und ihm an den Jordan zu folgen\. Denn er behauptete, er sei ein Prophet und der Fluss werde sich auf seinen Befehl hin teilen, sodass sie ihn mühelos überqueren könnten\.
+„Als Fadus Prokurator von Judäa war, überredete ein gewisser Zauberer namens Theudas eine riesige Menschenmenge, ihr Hab und Gut mitzunehmen und ihm an den Fluss Jordan zu folgen\. Er gab sich nämlich als Prophet aus und behauptete, er werde auf seinen Befehl hin den Fluss teilen und ihnen einen leichten Durchgang verschaffen\. Mit solchen Reden täuschte er viele\.
 
-Mit diesen Worten täuschte er viele\. Doch Fadus ließ sie in ihrer Dummheit nicht gewähren, sondern schickte eine Reitertruppe gegen sie\. Die Reiter fielen unerwartet über sie her, töteten viele von ihnen und nahmen viele andere lebend gefangen\. Theudas selbst nahmen sie gefangen, schlugen ihm den Kopf ab und brachten den Kopf nach Jerusalem\.“ Außerdem erwähnt Josephus mit den folgenden Worten die Hungersnot, die unter Claudius ausbrach\.
+Fadus ließ sie jedoch keinen Nutzen aus ihrer Dummheit ziehen, sondern schickte eine Reiterabteilung gegen sie aus\. Diese überfiel sie unerwartet, tötete viele und nahm viele lebend gefangen\. Auch Theudas selbst nahmen sie lebend gefangen, schlugen ihm den Kopf ab und brachten diesen nach Jerusalem\.“
+
+Direkt im Anschluss daran erwähnt er auch die Hungersnot unter Claudius mit etwa folgenden Worten:
 
 ## Bibelverweise
 

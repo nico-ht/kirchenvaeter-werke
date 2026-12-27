@@ -7,8 +7,8 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-6aaf2e06-6220-43d3-a088-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wir haben im vorangegangenen Buch die Themen der Kirchengeschichte behandelt, die es notwendig war, einführend zu erörtern, und haben sie mit kurzen Beweisen untermauert\. Dazu gehörten die Göttlichkeit des rettenden Wortes und die Antike der Lehren, die wir verkünden, sowie das evangelische Leben, das von den Christen geführt wird, zusammen mit den Ereignissen, die im Zusammenhang mit dem jüngsten Erscheinen Christi, seinem Leiden und der Wahl der Apostel stattgefunden haben\.
+Alles, was wir für die Kirchengeschichte gewissermaßen als Einleitung klarstellen mussten, haben wir im vorigen Buch mit knapp gefassten Belegen behandelt\. Dazu gehörten die Lehre von der Göttlichkeit des rettenden Wortes, das hohe Alter der Grundsätze unserer Lehre und der christlichen Lebensweise nach dem Evangelium sowie alles über sein kürzlich erfolgtes Erscheinen, die Ereignisse vor seinem Leiden und die Auswahl der Apostel\.
 
-Im vorliegenden Buch wollen wir die Ereignisse untersuchen, die nach seiner Himmelfahrt stattfanden, und einige davon aus den göttlichen Schriften bestätigen, während wir andere aus den Schriften heranziehen, auf die wir von Zeit zu Zeit verweisen werden\.
+Nun wollen wir in diesem Buch auch die Ereignisse nach seiner Himmelfahrt betrachten\. Einiges davon stützen wir auf die göttlichen Schriften, anderes ergänzen wir von außen her aus Aufzeichnungen, die wir jeweils an passender Stelle erwähnen werden\.
 
-Derselbe Schriftsteller, Clemens von Alexandria, berichtet im siebten Buch desselben Werkes auch Folgendes über ihn: „Der Herr gab nach seiner Auferstehung Jakobus dem Gerechten und Johannes und Petrus Erkenntnis; diese gaben sie den übrigen Aposteln weiter, und die übrigen Apostel den Siebzig, zu denen Barnabas gehörte\.“
+Derselbe Verfasser sagt im siebten Buch desselben Werkes noch Folgendes über ihn: „Jakobus dem Gerechten, Johannes und Petrus übergab der Herr nach der Auferstehung die Erkenntnis\. Diese gaben sie an die übrigen Apostel weiter, und die übrigen Apostel an die Siebzig, zu denen auch Barnabas gehörte\.“

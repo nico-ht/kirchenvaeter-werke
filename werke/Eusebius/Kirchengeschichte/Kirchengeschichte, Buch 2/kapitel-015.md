@@ -7,17 +7,17 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-2dfb4aec-f1d7-435d-a096-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die böse Macht, die alles Gute hasst und gegen das Heil der Menschen plant, stellte Simon zu jener Zeit als Vater und Urheber solcher Bosheit auf, als wollte sie ihn zu einem mächtigen Widersacher der großen, inspirierten Apostel unseres Retters machen\.
+Diesen Simon, den Vater und Urheber solcher Übel, stellte damals die böse Macht, die alles Gute hasst und der Rettung der Menschen nachstellt, gewissermaßen als großen Gegenspieler gegen die großen, gottinspirierten Apostel unseres Retters auf\.
 
-Denn die göttliche und himmlische Gnade, die mit ihren Dienern zusammenwirkt, löschte durch ihr Erscheinen und ihre Gegenwart schnell die entzündete Flamme des Bösen aus\. Sie erniedrigte und stürzte durch sie alles Hohe, das sich gegen die Erkenntnis Gottes erhob\.[^bible-648d225c-68a6-4d56-9c62-df09c5befe4b]
+Dennoch kam die göttliche und überhimmlische Gnade ihren Dienern zu Hilfe: Durch deren Erscheinen und Gegenwart löschte sie aufs Schnellste die auflodernde Flamme des Bösen, indem sie durch sie jede Überhebung demütigte und niederriss, die sich gegen die Erkenntnis Gottes erhebt[^bible-648d225c-68a6-4d56-9c62-df09c5befe4b]\.
 
-Deshalb konnte weder die Verschwörung Simons noch die der anderen, die zu jener Zeit auftraten, in den apostolischen Zeiten etwas bewirken\. Denn alles wurde durch den Glanz der Wahrheit und durch das göttliche Wort selbst, das erst kürzlich vom Himmel auf die Menschen zu leuchten begonnen hatte, überwunden und unterworfen\. Dieses Wort blühte damals auf der Erde und wohnte in den Aposteln selbst\.
+Deshalb hielt während jener apostolischen Zeiten weder die Bande Simons noch die irgendeines anderen der damals aufgekommenen Irrlehrer stand\. Denn alles überragte und besiegte der Glanz der Wahrheit und das göttliche Wort selbst, das eben erst von Gott her den Menschen aufgeleuchtet war, auf Erden in voller Blüte stand und inmitten seiner eigenen Apostel wirkte\.
 
-Sogleich wurde der oben genannte Betrüger im Inneren seines Geistes von einem göttlichen und wunderbaren Lichtblitz getroffen\. Nachdem die bösen Taten, die er begangen hatte, zuerst von dem Apostel Petrus in Judäa aufgedeckt worden waren, floh er und unternahm eine große Reise über das Meer von Osten nach Westen, in der Annahme, nur so könnte er nach seinem Sinn leben\.
+Sogleich trat der erwähnte Zauberer, nachdem er zuvor in Judäa vom Apostel Petrus bei seinen Bosheiten ertappt und in den Augen seines Verstandes wie von einem göttlichen, wundersamen Blitz getroffen worden war, eine riesige Reise übers Meer von Osten nach Westen an und machte sich auf die Flucht, weil er meinte, nur auf diese Weise noch nach seinem Geschmack leben zu können\.
 
-Als er in die Stadt Rom kam, war er durch die mächtige Unterstützung jener Macht, die dort lauerte, in kurzer Zeit so erfolgreich in seinem Vorhaben, dass die dort Wohnenden ihn durch die Errichtung einer Statue als Gott ehrten\.
+Als er Rom betrat, stand ihm die dort lauernde Macht gewaltig bei, sodass sein Unternehmen binnen Kurzem solchen Erfolg hatte, dass die Bewohner ihn sogar mit der Errichtung einer Statue wie einen Gott ehrten\. Lange ging das für ihn jedoch nicht gut\.
 
-Doch dies währte nicht lange\. Denn sogleich, während der Herrschaft Claudius', führte die allgütige und gnädige Vorsehung, die über alles wacht, Petrus, den stärksten und größten der Apostel, der wegen seiner Tugend für alle anderen sprach, nach Rom gegen diesen großen Verderber des Lebens\. In göttliche Rüstung gekleidet, wie ein edler Befehlshaber Gottes, brachte er die kostbare Ware des Licht des Verstehens von Osten zu den dort Wohnenden im Westen\. Er verkündete das Licht selbst und das Wort, das Seelen Heil bringt, und predigte das Reich des Himmels\.
+Denn unmittelbar darauf, noch unter derselben Regierung des Claudius, führte die allgütige und zutiefst menschenfreundliche Vorsehung über das All den standhaften und großen Apostel Petrus, der wegen seiner Tugend der Wortführer aller übrigen war, an der Hand nach Rom gegen diesen gewaltigen Verderber des Lebens\. Wie ein tapferer Feldherr Gottes mit göttlichen Waffen gerüstet, brachte er das kostbare Gut des geistigen Lichts aus dem Osten zu den Menschen im Westen und verkündete das Licht selbst und das Wort zur Rettung der Seelen, die Botschaft vom Himmelreich\.
 
 ## Bibelverweise
 

@@ -7,23 +7,29 @@ Autor: Eusebius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-2#kapitel-fb02d358-73ad-4db9-a09e-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Festus wurde von Nero als Nachfolger von Felix entsandt\. Unter ihm wurde Paulus, nachdem er seine Verteidigung abgelegt hatte, gefesselt nach Rom geschickt\. Aristarchus war bei ihm, den er in seinen Briefen ganz natürlich als seinen Mitgefangenen bezeichnet\. Lukas, der die Apostelgeschichte verfasste, schloss seine Erzählung an dieser Stelle ab, nachdem er erwähnt hatte, dass Paulus zwei volle Jahre in Rom als freier Gefangener verbrachte und das Wort Gottes ungehindert verkündete\.
+Als sein Nachfolger wurde Festus von Nero entsandt\. Unter ihm hielt Paulus seine Verteidigungsrede und wurde gefesselt nach Rom gebracht\. Aristarchus begleitete ihn, den er in einem seiner Briefe mit gutem Grund seinen Mitgefangenen[^bible-ffbca77b-93c3-570d-bc38-17205e6cede9] nennt\. Und Lukas, der auch die Apostelgeschichte niederschrieb, schloss seinen Bericht an dieser Stelle ab, nachdem er noch vermerkt hatte, dass Paulus zwei volle Jahre in Rom frei lebte und das Wort Gottes ungehindert verkündete[^bible-239ac36c-9023-541d-9d96-8f43b2149130]\.
 
-Nachdem er also seine Verteidigung abgelegt hatte, wird gesagt, dass der Apostel erneut zum Predigen gesandt wurde\. Als er ein zweites Mal in dieselbe Stadt kam, erlitt er das Martyrium\. In dieser Gefangenschaft schrieb er seinen zweiten Brief an Timotheus, in dem er seine erste Verteidigung und seinen bevorstehenden Tod erwähnt\.
+Es heißt nun, dass der Apostel nach seiner damaligen Verteidigung erneut zum Dienst der Verkündigung aufgebrochen und, als er ein zweites Mal dieselbe Stadt betrat, durch sein Martyrium vollendet worden sei\. Während er dabei in Fesseln lag, verfasste er den zweiten Brief an Timotheus und wies darin zugleich auf seine frühere Verteidigung und auf sein unmittelbar bevorstehendes Ende hin\.
 
-Doch höre sein Zeugnis zu diesen Angelegenheiten: „Bei meiner ersten Verteidigung stand niemand bei mir, sondern alle verließen mich\. Ich bitte Gott, dass es ihnen nicht angerechnet werde\. Doch der Herr stand mir bei und stärkte mich, damit durch mich die Verkündigung vollständig bekannt gemacht werden konnte und alle Heiden hören: und ich wurde aus dem Rachen des Löwen gerettet\.“[^bible-ae76036c-b401-4d92-b34f-8fbb1fa1e554]
+Nimm denn auch seine eigenen Zeugnisse dafür entgegen: „Bei meiner ersten Verteidigung[^bible-60098e7c-0dc9-5883-bed8-8fed6790e701]“, sagt er, „stand mir niemand bei, sondern alle ließen mich im Stich – möge es ihnen nicht angerechnet werden\. Der Herr aber stand mir bei und stärkte mich, damit durch mich die Verkündigung vollständig erfüllt werde und alle Völker sie hören, und ich wurde aus dem Rachen des Löwen gerettet\.[^bible-ae76036c-b401-4d92-b34f-8fbb1fa1e554]“
 
-Er deutet in diesen Worten klar an, dass er bei der ersten Gelegenheit, damit die Verkündigung durch ihn erfüllt werden konnte, aus dem Rachen des Löwen gerettet wurde\. Mit dieser Ausdrucksweise bezieht er sich wahrscheinlich auf Nero, aufgrund dessen Grausamkeit\. Daher fügte er später nicht die ähnliche Aussage hinzu: „Er wird mich aus dem Rachen des Löwen retten“, denn er sah im Geist, dass sein Ende nicht lange auf sich warten lassen würde\.
+Damit zeigt er klar, dass er beim ersten Mal aus dem Rachen des Löwen gerettet wurde[^bible-40236f37-b077-508d-8c56-3f17f3f1d8a6], damit die Verkündigung durch ihn erfüllt werde\. Mit diesem Ausdruck meinte er offenbar Nero wegen dessen Grausamkeit\. Darum fügte er im Folgenden auch nichts Ähnliches hinzu wie „Er wird mich aus dem Rachen des Löwen retten“, denn er sah im Geist, dass sein Tod unmittelbar bevorstand\.
 
-Deshalb fügt er den Worten „Und er hat mich aus dem Rachen des Löwen gerettet“ diesen Satz hinzu: „Der Herr wird mich von jedem bösen Werk retten und mich in sein himmlisches Reich bewahren“[^bible-f729c55c-43c6-43c0-9aca-73b1e50a2d1e], was auf sein baldiges Martyrium hinweist\. Dies kündigt er auch noch deutlicher in demselben Brief an, als er schreibt: „Denn ich bin jetzt bereit, geopfert zu werden, und die Zeit meines Abschieds ist gekommen\.“
+Deshalb fügt er an die Worte „Und ich wurde aus dem Rachen des Löwen gerettet[^bible-40236f37-b077-508d-8c56-3f17f3f1d8a6]“ den Satz an: „Der Herr wird mich aus jedem bösen Werk retten und mich in sein himmlisches Reich retten[^bible-f729c55c-43c6-43c0-9aca-73b1e50a2d1e]“, womit er auf das unmittelbar bevorstehende Martyrium hinweist\. Noch deutlicher sagt er das in demselben Schreiben voraus, wenn er schreibt: „Denn ich werde schon als Trankopfer ausgegossen, und die Zeit meines Aufbruchs ist da\.[^bible-d2038549-fe7c-511a-90f3-421e0bdfec80]“
 
-In seinem zweiten Brief an Timotheus weist er zudem darauf hin, dass Lukas bei ihm war, als er schrieb, aber bei seiner ersten Verteidigung war nicht einmal er anwesend\. Daher ist es wahrscheinlich, dass Lukas die Apostelgeschichte zu diesem Zeitpunkt verfasste und seine Erzählung bis zu dem Zeitpunkt fortsetzte, als er bei Paulus war\.
+Im zweiten Brief an Timotheus gibt er nun zu erkennen, dass beim Schreiben allein Lukas bei ihm war[^bible-3eac38d4-703d-5317-9215-2e620ee9b8a7], bei seiner ersten Verteidigung aber nicht einmal dieser\. Daher ist es nur folgerichtig, dass Lukas die Apostelgeschichte mit jener Zeit abschloss und den Bericht genau so weit führte, wie er mit Paulus zusammen war\.
 
-Diese Dinge haben wir angeführt, um zu zeigen, dass Paulus' Martyrium nicht zu der Zeit stattfand, die Lukas in seinen Aufzeichnungen erwähnt\.
+Das haben wir deshalb ausgeführt, um zu zeigen, dass Paulus sein Martyrium nicht während des von Lukas beschriebenen Romaufenthalts erlitt\.
 
-Es ist in der Tat wahrscheinlich, dass, da Nero zu Beginn milder gestimmt war, Paulus' Verteidigung seiner Lehre leichter angenommen wurde\. Doch als Nero zu gesetzlosen und gewalttätigen Taten überging, machte er sowohl die Apostel als auch andere zu Zielen seiner Angriffe\.
+Es liegt ja nahe, dass Paulus’ Verteidigung seiner Lehre leichter angenommen wurde, solange Nero anfangs noch milder gestimmt war, dass aber, als dieser zu gesetzlosen Gewalttaten überging, neben anderem auch die Angriffe gegen die Apostel unternommen wurden\.
 
 ## Bibelverweise
 
+[^bible-239ac36c-9023-541d-9d96-8f43b2149130]: Apg 28,30–Apg 28,31
+[^bible-3eac38d4-703d-5317-9215-2e620ee9b8a7]: 2Tim 4,11
+[^bible-40236f37-b077-508d-8c56-3f17f3f1d8a6]: 2Tim 4,17
+[^bible-60098e7c-0dc9-5883-bed8-8fed6790e701]: 2Tim 4,16
 [^bible-ae76036c-b401-4d92-b34f-8fbb1fa1e554]: 2Tim 4,16–2Tim 4,17
+[^bible-d2038549-fe7c-511a-90f3-421e0bdfec80]: 2Tim 4,6
 [^bible-f729c55c-43c6-43c0-9aca-73b1e50a2d1e]: 2Tim 4,18
+[^bible-ffbca77b-93c3-570d-bc38-17205e6cede9]: Kol 4,10
