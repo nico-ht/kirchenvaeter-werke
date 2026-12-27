@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 37
+# Über das Leben des Mose, Buch 1 – Kapitel 37: Jeder erhält Himmelsnahrung nach Bedarf, unabhängig von seiner Kraft; Vorräte für den nächsten Tag verderben
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-df50db27-3b53-44fa-8270-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Mit diesem Wunder wurde zugleich noch ein anderes geschaut: Alle gingen hinaus, um zu sammeln, verschieden, wie es naheliegt, an Alter und Kräften, und doch brachte keiner je nach dem Unterschied seiner Kraft mehr oder weniger ein als ein anderer; vielmehr wurde das Gesammelte nach dem Bedarf eines jeden bemessen, sodass weder der Stärkere mehr hatte noch der Schwächere um seinen gleichen Anteil verkürzt wurde\. Wiederum nennt die Geschichte in diesem Zusammenhang ein weiteres Wunder: Was jeder für den Tag holte, legte er nicht für den folgenden zurück; wer aber aus einer gewissen Sparsamkeit von der gegenwärtigen Speise etwas für den nächsten Tag aufbewahrte, dem war das Zurückgelegte als Nahrung unbrauchbar, da es in die Natur von Würmern verwandelt wurde\.
+Mit diesem Wunder war zugleich noch ein weiteres verbunden: Alle zogen zum Sammeln aus, naturgemäß unterschiedlich an Alter und Körperkraft, und doch brachte niemand wegen seiner größeren oder geringeren Kraft mehr oder weniger ein als ein anderer\. Vielmehr bemaß sich das Gesammelte genau nach dem Bedarf eines jeden, sodass weder der Stärkere mehr besaß noch der Schwächere bei der gleichen Zuteilung zu kurz kam\. Darüber hinaus berichtet die Geschichte noch ein weiteres Wunder: Während jeder nur so viel mitnahm, wie er für den Tag brauchte, legten sie nichts für den nächsten Tag zurück\. Wer dennoch aus Sparsamkeit etwas von der Tagesration für den folgenden Tag aufhob, dem wurde der Vorrat als Nahrung unbrauchbar, weil er sich in Würmer verwandelte\.

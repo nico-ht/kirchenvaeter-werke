@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 50
+# Über das Leben des Mose, Buch 1 – Kapitel 50: Für die kunstvolle Ausstattung des Heiligtums wird jeder Stoff seinem Zweck entsprechend gewählt
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-3c09935e-fe32-4277-827d-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Vorhänge aber, die Behänge, die Umfriedung des Heiligtums und die über die Säulen gespannte Decke wurden alle kunstgerecht durch die Webkunst ausgeführt, jedes aus dem passenden Stoff\. Bei den einen Geweben gaben Hyazinth, Purpur und das feurig leuchtende Rot der Karmesinfärbung die Farbe, dazu kam der Glanz des Byssos in seiner natürlichen und ungekünstelten Erscheinung\. Für andere wurden Leinen, für wieder andere Haare verwendet, entsprechend den Erfordernissen der Gewebe\. Stellenweise waren auch rot gefärbte Häute zur Zierde des Bauwerks geeignet\.
+Die Vorhänge und Behänge, die Umfriedung des Tempels und die Decke, die sich über die Säulen spannte, wurden allesamt fachgerecht durch Webkunst gefertigt, jedes Stück aus dem passenden Stoff\. Manche Gewebe waren in Hyazinthblau, Purpur und dem feurigen Rot der Karmesinfarbe gefärbt, dazu kam der Glanz des Byssos in seiner natürlichen, ungekünstelten Art\. Für andere Gewebe nahm man Leinen, für wieder andere Haare, je nach Bedarf\. Stellenweise passten auch rot gefärbte Häute gut zur Schönheit des Bauwerks\.

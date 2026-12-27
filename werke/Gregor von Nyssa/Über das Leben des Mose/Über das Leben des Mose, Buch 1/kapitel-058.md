@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 58
+# Über das Leben des Mose, Buch 1 – Kapitel 58: Während Mose bei Gott verweilt, wird das Volk zügellos und zwingt Aaron zum Götzendienst
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-0029340b-8935-40dc-8285-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Denn da Mose eine ziemlich lange Zeit im Umgang mit Gott verbrachte, ganz jener göttlichen Einweihung hingegeben, und vierzig Tage und ebenso viele Nächte unter der dunklen Wolke an jenem ewigen Leben Anteil hatte und selbst über die Grenzen der Natur hinausgeraten war, ohne in jener Zeit für den Körper Nahrung zu benötigen, da wurde das Volk wie ein unreifer Jüngling, der den Blicken seines Erziehers entzogen ist, von ungehemmten Trieben in die Unordnung fortgerissen; es drängte sich auf Aaron hin zusammen und zwang den Priester, ihnen im Götzendienst voranzugehen\.
+Mose hatte nämlich eine geraume Zeit im Gespräch mit Gott verbracht, ganz in jene göttliche Einweihung vertieft\. Vierzig Tage und ebenso viele Nächte hatte er unter dem Dunkel an jenem ewigen Leben teilgehabt und war sogar über die Grenzen der Natur hinausgetreten, denn in dieser ganzen Zeit brauchte sein Körper keine Nahrung\. Da ließ sich das Volk wie ein halbwüchsiger Junge, der aus den Augen seines Erziehers geraten ist, von zügellosen Trieben in die Unordnung fortreißen\. Es rottete sich gegen Aaron zusammen und zwang den Priester, ihnen beim Götzendienst voranzugehen\.

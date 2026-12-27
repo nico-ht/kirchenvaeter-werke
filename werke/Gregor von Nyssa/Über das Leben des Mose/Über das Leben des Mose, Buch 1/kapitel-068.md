@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 68
+# Über das Leben des Mose, Buch 1 – Kapitel 68: Der Blick auf die erhöhte Bronzeschlange macht das Gift der wirklichen Schlangen unschädlich
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-de1ee3ce-1246-40e5-828f-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als nun ein Fall nach dem anderen durch die wilden Tiere eintrat, wurde der Gesetzgeber durch göttlichen Rat angetrieben: Er goss Bronze in der Gestalt einer Schlange und ließ sie auf einer erhöhten Stelle über dem ganzen Lager sichtbar aufrichten\. So brachte er den Schaden, der von den wilden Tieren ausging, im Volk zum Stillstand und befreite es vom Verderben\. Denn wer auf das Abbild der Schlange in der Bronze blickte, hatte vor dem Biss der wirklichen Schlange nichts mehr zu fürchten, weil das Hinschauen durch eine unaussprechliche Gegenwirkung das Gift abstumpfte\.
+Als die Tiere einen nach dem anderen niederstreckten, folgte der Gesetzgeber einem göttlichen Rat: Er goss Bronze in Gestalt einer Schlange und ließ sie hoch über dem ganzen Lager sichtbar aufrichten\. So brachte er das Unheil durch die Tiere im Volk zum Stillstand und rettete es vor dem Verderben\. Denn wer auf das bronzene Abbild der Schlange blickte, brauchte den Biss der echten Schlange nicht mehr zu fürchten, weil der Anblick durch eine unaussprechliche Gegenwirkung das Gift abstumpfte\.

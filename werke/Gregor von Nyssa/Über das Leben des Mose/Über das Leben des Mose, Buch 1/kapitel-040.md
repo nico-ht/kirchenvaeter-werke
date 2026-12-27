@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 40
+# Über das Leben des Mose, Buch 1 – Kapitel 40: Moses Helfer halten seine Hände zum Himmel erhoben und ermöglichen so den Sieg der Israeliten
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-166d9f68-a7d3-4986-8273-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Damals hören wir von der Geschichte, dass sich in diesen Vorgängen ein solches Wunder ereignete: Wenn Mose die Hände zum Himmel erhob, gewann das ihm unterstellte Volk Kraft gegen die Feinde; wenn er sie aber sinken ließ, wich auch das Heer dem Ansturm der Fremdstämmigen\. Als die, die bei ihm standen, dies erkannten und bemerkten, dass Moses Hände aus irgendeiner verborgenen Ursache schwer und kaum beweglich geworden waren, traten sie von beiden Seiten unter sie und stützten sie\. Da sie jedoch zu schwach waren, ihn in aufrechter Haltung zu halten, unterlegten sie ihm zum Sitzen einen Stein und bewirkten so durch sich selbst, dass Mose die Hände zum Himmel erhob\. Als dies geschehen war, wurde das fremdstämmige Volk von den Israeliten mit voller Gewalt besiegt\.
+Dabei hören wir aus der Geschichte von folgendem Wunder in diesem Geschehen: Wenn Mose die Hände zum Himmel erhob, erstarkte das ihm unterstellte Volk gegen die Feinde\. Ließ er sie aber sinken, gab auch das Heer dem Ansturm der Fremdstämmigen nach\. Als seine Begleiter das erkannten und sahen, dass die Hände des Mose aus einer verborgenen Ursache schwer und kaum noch beweglich geworden waren, traten sie von beiden Seiten darunter und stützten sie\. Weil sie aber zu schwach waren, um ihn in aufrechter Haltung zu stützen, legten sie ihm einen Stein als Sitz unter und bewirkten so durch ihre Hilfe, dass Mose die Hände zum Himmel erhob\. Daraufhin wird das fremdstämmige Volk von den Israeliten vernichtend besiegt\.

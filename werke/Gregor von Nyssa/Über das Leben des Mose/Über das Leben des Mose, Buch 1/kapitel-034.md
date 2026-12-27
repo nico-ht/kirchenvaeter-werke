@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 34
+# Über das Leben des Mose, Buch 1 – Kapitel 34: Der Wolke folgend erreicht das Volk zwölf ergiebige Quellen und einen Hain von siebzig prächtigen Palmen
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-a8f65571-2a80-477b-826d-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als die Wolke weiter nach vorn zog, brachen auch sie mit der Bewegung des Führenden zugleich auf; so taten sie es stets: Sie hielten auf dem Weg dort inne, wo der Stillstand der Wolke das Zeichen zur Rast gab, und brachen wiederum von dort auf, wohin die Wolke sie auf ihrem Weg führte\. Indem sie also diesem Führer folgten, gelangten sie an einen Ort, der reich von trinkbarem Wasser durchströmt war, von zwölf Quellen in Fülle umspült und vom Hain der Palmen überschattet\. Siebzig Palmen waren es; obwohl ihre Zahl gering war, genügten sie, um bei den Betrachtern großes Staunen hervorzurufen, weil sie an Schönheit und Größe alles überragten\.
+Als die Wolke weiterzog, brachen auch sie zusammen mit der Bewegung ihres Führers auf\. So hielten sie es immer: Sie unterbrachen den Marsch überall dort, wo das Stehenbleiben der Wolke das Zeichen zur Rast gab, und brachen wieder auf, wohin die Wolke ihnen den Weg wies\. Indem sie diesem Führer folgten, gelangten sie an einen Ort, der reichlich von trinkbarem Wasser durchströmt, von zwölf Quellen in Fülle bewässert und von einem Palmenhain beschattet war\. Es waren siebzig Palmen – trotz ihrer kleinen Zahl reichten sie aus, um bei jedem Betrachter großes Staunen zu wecken, weil sie an Schönheit und Größe alles überragten\.

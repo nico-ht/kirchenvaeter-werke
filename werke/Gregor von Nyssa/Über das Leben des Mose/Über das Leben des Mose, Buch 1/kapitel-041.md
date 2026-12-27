@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 41
+# Über das Leben des Mose, Buch 1 – Kapitel 41: Solange die Wolke verweilt, bleibt das Volk mühelos versorgt und ohne Kummer am Fuß des Berges
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-dcebcb66-913f-49d0-8274-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Solange aber die Wolke, die dem Volk auf dem Weg voranging, an derselben Stelle verweilte, war es zwingend notwendig, dass auch das Volk nicht aufbrach, da niemand da war, der den Aufbruch angeführt hätte\. Da ihnen auf diese Weise die Fülle dessen, was sie zum Leben brauchten, mühelos gegenwärtig war, indem von oben die Luft ihnen fertiges Brot regnete, von unten der Fels ihnen den Trank darbot und die Wolke wiederum die Beschwerlichkeit des Aufenthalts im Freien linderte, sodass sie am Tag zur Scheidewand gegen die Hitze wurde und in der Nacht die Finsternis auflöste, indem sie in feuerartigem Glanz erhellte, war ihnen der Aufenthalt in jener Wüste am Fuß des Berges, wo das Lager aufgeschlagen war, ohne Kummer\.
+Solange die Wolke, die dem Volk auf dem Weg voranging, an derselben Stelle blieb, konnte natürlich auch das Volk nicht weiterziehen, weil niemand da war, der den Aufbruch angeführt hätte\. Da sie auf diese Weise mühelos alles zum Leben in Fülle hatten – von oben ließ die Luft fertiges Brot auf sie herabregnen, von unten spendete der Fels das Trinkwasser, und die Wolke linderte ihrerseits die Mühsal des Lebens unter freiem Himmel, indem sie am Tag eine Schutzwand gegen die Hitze bildete und in der Nacht mit feurigem Glanz die Finsternis vertrieb –, verbrachten sie eine unbeschwerte Zeit in jener Wüste am Fuß des Berges, wo ihr Lager aufgeschlagen war\.

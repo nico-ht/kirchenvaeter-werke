@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 1
+# Über das Leben des Mose, Buch 1 – Kapitel 1: Der Zuruf des Freundes ermuntert zu noch größerem Eifer im Wettlauf der Tugend
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,8 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-ae5b44ff-bf18-47c2-a7a6-08ded8765659).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ähnlich wie es den Liebhabern von Pferderennen ergeht: Auch wenn diejenigen, denen sie in den Wettläufen ihre besondere Aufmerksamkeit schenken, an Eifer für Schnelligkeit nichts fehlen lassen, rufen sie ihnen doch aus leidenschaftlichem Verlangen nach dem Sieg von oben her zu, führen den Blick mit dem Lauf mit und treiben, wie sie jedenfalls meinen, den Wagenlenker zu noch schärferem Antrieb an; zugleich schreien sie den Pferden zu und strecken und schwingen die Hand gegen sie, als wäre sie eine Peitsche\. Nicht als ob sie durch solches Tun wirklich etwas zum Sieg beitrügen, sondern weil sie in Wohlwollen gegen die Wettkämpfer mit Stimme und Gebärde ihren Eifer aus innerer Bereitwilligkeit anzeigen\. Etwas Derartiges, so scheint mir, tue auch ich selbst, hochverehrter unter meinen Freunden und Brüdern: Da du auf der Bahn der Tugend im göttlichen Lauf trefflich kämpfst und dich mit dichten und leichten Sprüngen nach dem Siegespreis der Berufung von oben ausstreckst, rufe auch ich dir zu, dränge dich voran und mahne dich, in deinem Eifer die Geschwindigkeit noch zu steigern\. Dies tue ich nicht, weil mich irgendeine unvernünftige Regung dahin reißt, sondern weil ich dir als geliebtem Kind gewähre, was dir Freude macht\.
+Ähnlich wie es den begeisterten Zuschauern bei Pferderennen ergeht: Auch wenn diejenigen, denen im Wettlauf ihre ganze Aufmerksamkeit gilt, an Eifer für Schnelligkeit nichts vermissen lassen, rufen sie ihnen im Eifer um den Sieg doch von oben her zu, folgen dem Lauf mit den Augen und treiben, wie sie jedenfalls meinen, den Wagenlenker zu noch schärferem Antritt an\. Zugleich gehen sie mit den Pferden in die Knie und strecken und schwingen statt einer Peitsche die Hand gegen sie\. Sie tun das nicht, weil ihr Verhalten tatsächlich etwas zum Sieg beitrüge, sondern weil sie aus Wohlwollen gegenüber den Wettkämpfern mit Stimme und Gebärde voller Hingabe ihre Anteilnahme zeigen\. Genau so handle wohl auch ich selbst, du geschätztester unter meinen Freunden und Brüdern: Da du auf der Bahn der Tugend im göttlichen Lauf stark kämpfst und dich mit raschen, leichten Sprüngen nach dem Siegespreis der Berufung von oben[^bible-32bdecd7-a541-5005-b016-5115274e7dbe] ausstreckst, rufe ich dir zu, treibe dich an und fordere dich auf, in deinem Eifer das Tempo noch zu steigern\. Das tue ich nicht, weil mich irgendein unvernünftiger Drang dazu treibt, sondern weil ich dir als geliebtem Kind gern gewähre, was dir Freude macht\.
+
+## Bibelverweise
+
+[^bible-32bdecd7-a541-5005-b016-5115274e7dbe]: Phil 3,14

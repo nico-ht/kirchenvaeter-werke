@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 61
+# Über das Leben des Mose, Buch 1 – Kapitel 61: Mose ordnet Heiligtum und Gottesdienst nach Gottes Weisung und weckt damit den Neid der ihm Nahestehenden
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-24732f27-5842-49f9-8288-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und so errichtete er ihnen die Stiftshütte und legte die gesetzlichen Ordnungen vor, nachdem er das Priestertum nach der Unterweisung eingesetzt hatte, die ihm von Gott zuteilgeworden war\. Als er dann alles nach göttlicher Anleitung durch die materielle Ausführung eingerichtet hatte, die Stiftshütte, die Vorhallen, alles im Inneren, Räucheraltar, Opferaltar, Leuchter, Vorhänge, Scheidevorhänge, die Sühnestätte im Inneren des Allerheiligsten, den Schmuck des Priestertums, das Salböl, die verschiedenen heiligen Dienste, die Reinigungsriten, die Dankgaben, die Mittel zur Abwehr von Übeln und die Sühnmittel für begangene Verfehlungen, und nachdem er dies alles in der ihnen gebührenden Weise geordnet hatte, rief er unter den ihm Nahestehenden den Neid gegen sich hervor, jene Krankheit, die der menschlichen Natur verwandt ist,
+So errichtete er ihnen die Stiftshütte, legte ihnen die gesetzlichen Ordnungen vor und setzte das Priestertum nach der Unterweisung ein, die er von Gott empfangen hatte\. Alles stellte er nach göttlicher Anleitung in materieller Ausführung her: die Stiftshütte, die Vorhallen, die gesamte innere Ausstattung, Räucheraltar, Opferaltar, Leuchter, Behänge und Vorhänge, den Sühnedeckel im Inneren des Allerheiligsten, den priesterlichen Schmuck, das Salböl und die verschiedenen heiligen Dienste – Reinigungsriten, Dankgaben, Riten zur Abwehr von Unheil und Sühnmittel für begangene Verfehlungen\. Doch kaum hatte er all das in der gebührenden Ordnung unter ihnen eingerichtet, weckte er bei seinen eigenen Vertrauten Neid gegen sich, jene Krankheit, die der menschlichen Natur angeboren ist\.

@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 66
+# Über das Leben des Mose, Buch 1 – Kapitel 66: Mose verwandelt erneut den Felsen in Wasser, obwohl er dem Unglauben des Volkes nachzugeben scheint
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-c2351d66-8139-4cf6-828d-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als sie aber durch die Wüste weiterzogen, fehlte ihnen wieder das Wasser, und zugleich schwand auch die Erinnerung an Gottes Macht\. Denn durch das vorausgegangene Wunder am Felsen fassten sie nicht Vertrauen, dass ihnen auch jetzt das Nötige nicht fehlen werde; vielmehr wichen sie von den besseren Hoffnungen ab und gingen zu Schmähungen gegen Gott selbst und gegen Mose über, sodass sogar Mose den Anschein erweckte, unter dem Unglauben des Volkes mit nachzugeben\. Gleichwohl aber wirkte er ihnen wieder Wunderbares, indem er jenen steil aufragenden Felsen in die Natur von Wasser verwandelte\.
+Als sie durch die Wüste weiterzogen und ihnen wieder das Wasser ausging, versiegte zugleich auch ihre Erinnerung an Gottes Macht\. Trotz des früheren Wunders am Felsen vertrauten sie nicht darauf, dass es ihnen auch jetzt nicht am Nötigen fehlen würde\. Stattdessen ließen sie jede bessere Hoffnung fahren und gingen zu Schmähungen gegen Gott selbst und gegen Mose über – so sehr, dass sogar Mose unter dem Unglauben des Volkes einzuknicken schien\. Dennoch wirkte er erneut ein Wunder für sie und verwandelte jenen schroffen Felsen in Wasser\.

@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 27
+# Über das Leben des Mose, Buch 1 – Kapitel 27: Gottes Gebot bringt die Frösche ohne natürliche Vermehrung hervor und verschont die Hebräer von der Plage
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-50df66ba-df3a-4641-8266-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ebenso kamen auch die Frösche in einer einzigen Masse über Ägypten; ihre Entstehung war nicht einer als natürlich geltenden Abfolge entsprechend zu einer so großen Menge ausgegossen worden, sondern das Gebot selbst brachte damals die sichtbar gewordene Natur dieses Tieres als neuartige Bildung hervor\. Während nun ganz Ägypten in seinen Wohnungen von diesen Tieren bedrängt wurde und zugrunde ging, blieb das Leben der Hebräer von diesem Ekel rein\.
+Ebenso krochen auch die Frösche in dichten Massen über Ägypten\. Sie entstanden nicht nach dem gewohnten Lauf der Natur in solcher Menge, sondern allein der Befehl, dass Frösche entstehen sollten, brachte damals die Natur dieses Tieres auf neuartige Weise hervor\. Während nun ganz Ägypten in seinen Wohnungen von diesen Tieren bedrängt wurde und zugrunde ging, blieb das Leben der Hebräer von diesem Ekel rein\.

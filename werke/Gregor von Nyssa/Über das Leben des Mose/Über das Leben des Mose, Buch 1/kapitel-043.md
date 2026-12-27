@@ -1,4 +1,4 @@
-# Über das Leben des Mose, Buch 1 – Kapitel 43
+# Über das Leben des Mose, Buch 1 – Kapitel 43: Feuer und Dunkel am Sinai erschrecken selbst Mose, der dem Volk seine Furcht offen bekennt
 
 Autor: Gregor von Nyssa
 
@@ -7,4 +7,4 @@ Autor: Gregor von Nyssa
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nyssa/ueber-das-leben-des-mose-buch-1#kapitel-c21b1943-b210-4f9e-8276-08ded879412e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Dann verdunkelte sich das Licht in der Luft aus heiterer Klarheit zu finsterem Dunkel, sodass der Berg unsichtbar wurde, ringsum von der Wolke umschlossen\. Aus der Dunkelwolke aber schimmerte Feuer hervor und bot denen, die es sahen, einen furchtbaren Anblick; es fraß sich von allen Seiten um den Berg herum, sodass alles Sichtbare durch den Umlauf des Feuers auch vom Rauch geschwärzt wurde\. Mose führte das Volk zum Aufstieg an, doch auch er selbst fasste keinen Mut angesichts dessen, was er sah; vielmehr war seine Seele von Scheu niedergedrückt und sein Körper bebte vor Furcht, sodass er auch vor den Israeliten die Erschütterung seiner Seele nicht verbergen konnte, sondern ihnen bekannte, dass er über die Erscheinungen tief erschrocken sei und am Körper nicht ruhig bleibe\.
+Dann verdunkelte sich das Licht in der Luft aus strahlender Klarheit zu tiefer Finsternis, sodass der Berg, ringsum vom Wolkendunkel eingehüllt, unsichtbar wurde\. Aus dem Dunkel heraus zuckte Feuer auf und bot den Zuschauern einen schreckenerregenden Anblick\. Es fraß sich rings um den ganzen Berg entlang, sodass durch das umlaufende Feuer alles Sichtbare in Rauch gehüllt wurde\. Mose führte das Volk beim Aufstieg an, doch nicht einmal er selbst blieb angesichts dieses Anblicks mutig: Seine Seele war von Entsetzen niedergedrückt und sein Körper bebte vor Angst, sodass er die Erschütterung seiner Seele nicht einmal vor den Israeliten verbergen konnte, sondern ihnen offen gestand, dass er von den Erscheinungen zutiefst erschüttert sei und sein Körper nicht ruhig bleibe\.
