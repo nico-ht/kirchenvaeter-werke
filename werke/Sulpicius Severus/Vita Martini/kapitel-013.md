@@ -7,4 +7,24 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-1686f526-3811-4a92-e620-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als er später einmal unterwegs war, begegnete ihm der Leichnam eines Heiden, den man unter abergläubischen Begräbnisriten zum Grab trug\. Als er von Weitem die herankommende Menschenmenge sah, blieb er kurz stehen, ohne zu wissen, was das zu bedeuten hatte\. Sie war nämlich etwa fünfhundert Doppelschritte entfernt, sodass sich nur schwer erkennen ließ, was er vor sich hatte\. Da er jedoch eine Schar Bauern sah und die über den Leichnam gebreiteten Tücher im Wind flatterten, glaubte er, man vollziehe gottlose Opferriten\. Denn die Bauern Galliens pflegten in ihrem erbärmlichen Wahn Dämonenbilder, mit einem weißen Tuch verhüllt, über ihre Felder umherzutragen\. Er machte also mit erhobener Hand das Kreuzzeichen in Richtung der Entgegenkommenden und befahl der Menge, stehen zu bleiben und ihre Last abzusetzen\. Da konnte man auf wunderbare Weise sehen, wie die Unglücklichen zuerst wie Steine erstarrten\. Dann versuchten sie mit aller Kraft voranzukommen, konnten aber keinen Schritt weitergehen und drehten sich auf lächerliche Weise im Kreis, bis sie sich geschlagen gaben und ihre Last, den Leichnam, absetzten\. Bestürzt sahen sie einander an und fragten sich schweigend, was ihnen widerfahren war\. Als der selige Mann aber erfuhr, dass sich die Menge zu einem Begräbnis und nicht zu einer Opferfeier versammelt hatte, hob er erneut die Hand und gab ihnen die Möglichkeit, weiterzugehen und den Leichnam aufzunehmen\. So zwang er sie stillzustehen, als er es wollte, und ließ sie, als es ihm beliebte, weiterziehen\.
+In der Folgezeit geschah es auf einer Reise, dass ihm der Leichenzug eines Heiden begegnete, dessen Körper unter abergläubischen Bräuchen zu Grabe getragen wurde\.
+
+Als er von weitem die herankommende Menge erblickte, blieb er einen Augenblick stehen, weil er nicht wusste, was da vorging\. Der Abstand betrug nämlich fast fünfhundert Schritt, sodass sich schwer erkennen ließ, was er vor sich hatte\.
+
+Da er aber eine Schar Landleute sah und die über den Leichnam gebreiteten Leinentücher im Wind flatterten, glaubte er, es würden heidnische Opferbräuche begangen\.
+
+Denn bei den gallischen Bauern herrschte die Sitte, in kläglicher Verblendung Götzenbilder von Dämonen, mit weißen Tüchern verhüllt, über ihre Felder zu tragen\.
+
+Also erhob er gegen sie das Zeichen des Kreuzes und befahl der Menge, sich nicht von der Stelle zu rühren und ihre Last abzusetzen\.
+
+Da hätte man ein erstaunliches Schauspiel sehen können: Zuerst erstarrten die Unglücklichen wie Steine\.
+
+Als sie sich dann mit äußerster Anstrengung vorwärtszukämpfen versuchten, kamen sie keinen Schritt weiter und drehten sich lächerlich im Kreis, bis sie sich geschlagen gaben und die Last des Toten absetzten\.
+
+Verblüfft sahen sie einander an und fragten sich schweigend, was ihnen da zugestoßen war\.
+
+Doch bald erkannte der selige Mann, dass es sich um einen Trauerzug und nicht um heidnische Opferbräuche handelte\.
+
+Da hob er erneut die Hand und gab ihnen die Kraft zurück, den Leichnam wieder aufzunehmen und weiterzugehen\.
+
+So zwang er sie stehen zu bleiben, als er es wollte, und ließ sie weiterziehen, als es ihm gefiel\.

@@ -7,4 +7,32 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-f87ae7d1-ca4d-484a-e619-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Darauf verließ er den Militärdienst und suchte den heiligen Hilarius, den Bischof der Stadt Poitiers, auf, dessen Glaube in göttlichen Dingen damals als bewährt galt und anerkannt war\. Einige Zeit blieb er bei ihm\. Hilarius versuchte, ihn durch die Übertragung des Diakonenamtes enger an sich zu ziehen und durch den Dienst an Gott zu binden\. Doch Martinus widersetzte sich immer wieder und rief laut, er sei unwürdig\. Da erkannte der scharfsinnige Mann, dass er ihn dadurch binden konnte, dass er ihm ein Amt übertrug, dem etwas Herabsetzendes anzuhaften schien\. Deshalb bestimmte er ihn zum Exorzisten\. Diese Weihe lehnte Martinus nicht ab, um nicht den Eindruck zu erwecken, er verachte sie als zu gering\. Nicht lange danach wurde er im Schlaf ermahnt, in seine Heimat zu reisen und seine Eltern, die noch im Heidentum gefangen waren, aus frommer Sorge zu besuchen\. Er brach mit dem Einverständnis des heiligen Hilarius auf, der ihn mit vielen Bitten und Tränen zur Rückkehr verpflichtete\. Schweren Herzens, so erzählt man, trat er diese Reise an und erklärte den Brüdern nachdrücklich, er werde viel Widriges erleiden\. Das bestätigte sich später durch die Ereignisse\. Zuerst kam er in den Alpen vom Weg ab und fiel Räubern in die Hände\. Einer hob die Axt und holte zum Schlag gegen seinen Kopf aus, doch ein anderer hielt die rechte Hand des Angreifers zurück\. Man fesselte ihm jedoch die Hände hinter dem Rücken und übergab ihn einem der Räuber, der ihn bewachen und ausplündern sollte\. Dieser führte ihn weiter abseits und begann ihn zu fragen, wer er sei\. Er antwortete, er sei Christ\. Der Räuber fragte ihn auch, ob er Angst habe\. Da erklärte Martinus mit unerschütterlicher Festigkeit, er sei noch nie so sicher gewesen, denn er wisse, dass die Barmherzigkeit des Herrn ihm besonders in Prüfungen beistehen werde\. Vielmehr habe er Mitleid mit ihm, weil er als Räuber der Barmherzigkeit Christi unwürdig sei\. Dann begann er, ihm das Evangelium darzulegen, und verkündete dem Räuber das Wort Gottes\. Warum soll ich mich länger dabei aufhalten? Der Räuber kam zum Glauben, begleitete Martinus und führte ihn auf den Weg zurück\. Dabei bat er ihn, für ihn zum Herrn zu beten\. Später sah man ihn ein frommes Leben führen; ja, es heißt sogar, dass man das eben Berichtete von ihm selbst gehört habe\.
+Nachdem er den Militärdienst verlassen hatte, suchte er den heiligen Hilarius auf, den Bischof von Poitiers, dessen Glaube in göttlichen Dingen damals weithin bewährt und anerkannt war\.
+
+Einige Zeit blieb er bei ihm\.
+
+Hilarius versuchte, ihn durch das Diakonenamt enger an sich zu binden und in den Dienst Gottes einzuspannen\.
+
+Doch Martin wehrte sich immer wieder und rief laut, er sei unwürdig\.
+
+Da erkannte der scharfsinnige Mann, dass er ihn nur dann für sich gewinnen konnte, wenn er ihm ein Amt übertrug, das wie eine Zurücksetzung aussah\.
+
+Also bestimmte er ihn zum Exorzisten\. Diese Weihe lehnte Martin nicht ab, damit es nicht so aussehe, als verachte er sie als zu gering\.
+
+Nicht lange danach wurde er im Traum ermahnt, aus frommer Sorge seine Heimat und seine Eltern zu besuchen, die noch im Heidentum gefangen waren\.
+
+Er brach mit dem Einverständnis des heiligen Hilarius auf, der ihn mit vielen Bitten und Tränen auf eine Rückkehr verpflichtete\.
+
+Schweren Herzens, so erzählt man, trat er diese Reise an und versicherte den Brüdern ausdrücklich, dass ihm viel Schweres bevorstehe, was die Ereignisse später auch bestätigten\.
+
+Zuerst verirrte er sich in den Alpen auf abgelegene Pfade und fiel Räubern in die Hände\.
+
+Als einer von ihnen die Axt hob und zum Schlag auf seinen Kopf ausholte, fing ein anderer die rechte Hand des Angreifers ab\.
+
+Dennoch fesselte man ihm die Hände auf den Rücken und übergab ihn einem der Räuber, der ihn bewachen und ausplündern sollte\.
+
+Dieser führte ihn weiter abseits und fragte ihn aus, wer er eigentlich sei, worauf Martin antwortete, er sei Christ\.
+
+Als der Räuber weiter fragte, ob er Angst habe, bekannte Martin mit unerschütterlicher Festigkeit, er habe sich noch nie so sicher gefühlt, denn er wisse, dass die Barmherzigkeit des Herrn gerade in Prüfungen beistehe\. Vielmehr tue ihm der Räuber leid, weil er durch sein Räuberhandwerk der Barmherzigkeit Christi unwürdig sei\. Sogleich begann Martin, ihm das Evangelium darzulegen und das Wort Gottes zu verkünden\.
+
+Warum soll ich mich lange dabei aufhalten? Der Räuber kam zum Glauben, begleitete Martin auf den Weg zurück und bat ihn, beim Herrn für ihn zu beten\. Später sah man ihn ein frommes Leben führen, und es heißt sogar, dass man das eben Berichtete von ihm selbst gehört hat\.

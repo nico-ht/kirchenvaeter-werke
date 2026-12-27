@@ -7,7 +7,37 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-bb551543-4219-418b-e61d-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Etwa zur selben Zeit wollte man ihn zum Bischof der Kirche von Tours machen\. Da er sich aber nicht leicht aus seinem Kloster herausholen ließ, warf sich ein gewisser Ruricius, einer der Bürger, der vorgab, seine Frau sei krank, vor ihm auf die Knie und erreichte, dass er herauskam\. Bürgerscharen waren bereits entlang des Weges aufgestellt worden, und so wurde er gleichsam unter Bewachung bis in die Stadt geführt\. Staunenswert war, welch unglaublich große Menschenmenge nicht nur aus dieser Stadt, sondern auch aus den Nachbarstädten zusammengekommen war, um ihre Stimme abzugeben\. Alle waren sich einig, hatten denselben Wunsch und dasselbe Urteil: Martin sei des Bischofsamtes in höchstem Maß würdig; glücklich werde die Kirche mit einem solchen Priester sein\. Einige wenige jedoch, darunter auch manche der Bischöfe, die zur Einsetzung des Bischofs gerufen worden waren, widersetzten sich in gottloser Weise\. Sie erklärten nämlich, er sei eine verächtliche Person, des Bischofsamtes unwürdig, ein Mann mit unansehnlichem Gesicht, schmutziger Kleidung und ungepflegtem Haar\. Das Volk aber urteilte vernünftiger und lachte über ihren Wahn\. Denn während sie den hervorragenden Mann schmähen wollten, priesen sie ihn\. Ihnen blieb nichts anderes übrig, als zu tun, wozu das Volk sie nach dem Willen des Herrn zwang\. Unter den anwesenden Bischöfen soll sich jedoch besonders einer namens Defensor widersetzt haben\. Daher erkannte man, dass ihn die prophetische Lesung damals scharf zurechtgewiesen hatte\. Denn als zufällig der Lektor, der an diesem Tag zum Lesen eingeteilt war, von der Menge am Durchkommen gehindert wurde und ausblieb, gerieten die Diener in Unruhe\. Während man auf den Abwesenden wartete, nahm einer der Umstehenden den Psalter und las den ersten Vers, auf den er stieß\. Es war dieses Psalmwort: „Aus dem Mund der Unmündigen und Säuglinge hast du das Lob zur Vollendung gebracht um deiner Feinde willen, um den Feind und den Verteidiger zu vernichten\.[^bible-e961abd1-7d22-445e-898d-61aa7f80e562] “ Als dies gelesen wurde, erhob das Volk ein lautes Geschrei, und die Gegenpartei wurde beschämt\. So nahm man an, dieser Psalm sei auf Gottes Wink hin gelesen worden, damit Defensor das Zeugnis über sein eigenes Tun höre\. Denn aus dem Mund[^bible-e961abd1-7d22-445e-898d-61aa7f80e562] der Unmündigen und Säuglinge[^bible-e961abd1-7d22-445e-898d-61aa7f80e562] war an Martin das Lob des Herrn zur Vollendung gebracht worden[^bible-e961abd1-7d22-445e-898d-61aa7f80e562], und zugleich wurde der Feind[^bible-e961abd1-7d22-445e-898d-61aa7f80e562] entlarvt und vernichtet[^bible-e961abd1-7d22-445e-898d-61aa7f80e562]\.
+Etwa um dieselbe Zeit begehrte man ihn für das Bischofsamt der Kirche von Tours\.
+
+Da er sich jedoch nicht leicht aus seinem Kloster herauslocken ließ, gab ein Bürger namens Ruricius vor, seine Frau sei schwer krank, warf sich ihm zu Füßen und erreichte so, dass Martin herauskam\.
+
+Weil entlang des Weges bereits Scharen von Bürgern aufgestellt waren, wurde er gleichsam unter Bewachung bis in die Stadt geleitet\.
+
+Eine schier unglaubliche Menschenmenge war nicht nur aus jener Stadt, sondern auch aus den Nachbarstädten zusammengeströmt, um ihre Stimme abzugeben\.
+
+Alle hatten nur einen Willen, denselben Wunsch und dasselbe Urteil: Martin sei des Bischofsamtes am würdigsten, und die Kirche dürfe sich mit einem solchen Priester glücklich schätzen\.
+
+Nur wenige, darunter einige der Bischöfe, die zur Einsetzung des neuen Oberhirten gerufen worden waren, widersetzten sich in boshafter Weise\.
+
+Sie behaupteten nämlich, er sei eine verächtliche Erscheinung und des Bischofsamtes unwürdig – ein Mann von ärmlichem Aussehen, in schmutziger Kleidung und mit ungepflegtem Haar\.
+
+Doch das vernünftiger denkende Volk lachte über diesen Wahnsinn jener Leute, die den herausragenden Mann gerade dadurch rühmten, dass sie ihn schlechtmachen wollten\.
+
+Und tatsächlich blieb ihnen nichts anderes übrig, als zu tun, wozu das Volk sie nach dem Willen des Herrn drängte\.
+
+Unter den anwesenden Bischöfen soll sich jedoch besonders einer namens Defensor widersetzt haben, und man bemerkte damals, wie scharf ihn eine prophetische Lesung bloßstellte\.
+
+Denn als zufällig der Lektor, der an diesem Tag den Dienst hatte, von der Menschenmenge aufgehalten wurde und ausblieb, gerieten die Helfer in Unruhe\.
+
+Während man auf den Fehlenden wartete, griff einer der Umstehenden zum Psalter und las den ersten Vers vor, auf den sein Blick fiel\.
+
+Das Psalmwort aber lautete: „Aus dem Mund der Kinder und Säuglinge hast du dir Lob bereitet wegen deiner Feinde, um den Feind und den Verteidiger zu vernichten\.[^bible-e961abd1-7d22-445e-898d-61aa7f80e562]“
+
+Als das verlesen wurde, erhob das Volk ein lautes Geschrei, und die Gegenpartei stand beschämt da\.
+
+So war man überzeugt, dieser Psalm sei auf Gottes Fügung hin verlesen worden, damit Defensor das Urteil über sein eigenes Treiben zu hören bekam\.
+
+Denn aus dem Mund der Kinder und Säuglinge hatte sich an Martin das Lob des Herrn erfüllt, und zugleich war der Feind entlarvt und vernichtet worden\.
 
 ## Bibelverweise
 

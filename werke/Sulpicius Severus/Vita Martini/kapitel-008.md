@@ -7,4 +7,36 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-4b237d68-b348-4c14-e61b-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da Hilarius bereits weitergereist war, folgte er ihm auf demselben Weg\. Nachdem Hilarius ihn sehr herzlich aufgenommen hatte, gründete er für sich nicht weit von der Stadt entfernt ein Kloster\. Zu dieser Zeit schloss sich ihm ein Katechumene an, der sich von diesem überaus heiligen Mann unterweisen lassen wollte\. Nur wenige Tage später wurde er krank und litt an heftigem Fieber\. Martinus war damals gerade verreist; als er nach drei Tagen Abwesenheit zurückkehrte, fand er ihn tot vor\. Der Tod war so plötzlich gekommen, dass er ohne Taufe aus dem Leben geschieden war\. Der Leichnam war in der Mitte aufgebahrt\. Die trauernden Brüder umstanden ihn und erwiesen ihm den letzten Dienst, als Martinus weinend und wehklagend herbeieilte\. Nun aber nahm er den Heiligen Geist mit ganzer Seele in sich auf, befahl den anderen, die Zelle zu verlassen, in der der Leichnam lag, und legte sich, nachdem er die Türen verriegelt hatte, ausgestreckt auf die leblosen Glieder des verstorbenen Bruders\. Nachdem er eine Weile inständig gebetet und durch den Geist gespürt hatte, dass die Kraft des Herrn gegenwärtig war, richtete er sich ein wenig auf und blickte dem Verstorbenen unverwandt ins Gesicht\. Voll Zuversicht wartete er darauf, was sein Gebet und die Barmherzigkeit des Herrn bewirken würden\. Kaum waren etwa zwei Stunden vergangen, da sah er, wie sich nach und nach alle Glieder des Toten bewegten und er die Augen öffnete und blinzelnd wieder zu sehen begann\. Da wandte er sich mit lauter Stimme an den Herrn, dankte ihm und erfüllte die Zelle mit seinem Rufen\. Als die vor der Tür Stehenden das hörten, stürzten sie sofort hinein\. Welch erstaunlicher Anblick: Sie sahen den leben, den sie tot zurückgelassen hatten\! So ins Leben zurückgekehrt, empfing er sofort die Taufe und lebte danach noch viele Jahre\. Er war bei uns der Erste, an dem sich die Wunderkräfte des Martinus zeigten oder der als Zeugnis für sie diente\. Er selbst pflegte jedoch zu erzählen, dass er, von seinem Körper getrennt, vor den Richterstuhl geführt worden sei und ein betrübliches Urteil erhalten habe: Man habe ihn finsteren Orten und gewöhnlichen Scharen zugewiesen\. Dann hätten zwei Engel den Richter darauf hingewiesen, dass Martinus für ihn bete\. Daraufhin habe der Richter befohlen, dieselben Engel sollten ihn zurückführen, und so sei er Martinus zurückgegeben und in sein früheres Leben zurückversetzt worden\. Erst von diesem Zeitpunkt an begann der Name des seligen Mannes zu strahlen, sodass er, den schon alle für heilig hielten, nun auch als mächtig und wahrhaft apostolisch galt\.
+Da Hilarius schon weitergezogen war, folgte Martin seinen Spuren\.
+
+Hilarius nahm ihn überaus herzlich auf, und Martin gründete sich nicht weit von der Stadt ein Kloster\.
+
+Zu dieser Zeit schloss sich ihm ein Katechumene an, der von dem überaus heiligen Mann unterwiesen werden wollte, doch nach wenigen Tagen erkrankte er und litt unter heftigem Fieber\.
+
+Gerade damals war Martin zufällig fortgegangen, und als er nach drei Tagen Abwesenheit zurückkehrte, fand er den Mann leblos vor\.
+
+So plötzlich war der Tod eingetreten, dass er ohne Taufe aus dieser Welt geschieden war\.
+
+Der Leichnam war in der Mitte aufgebahrt, und die trauernden Brüder hielten ihre traurige Totenwache, als Martin weinend und klagend herbeilief\.
+
+Dann aber empfing er mit ganzem Herzen den Heiligen Geist und wies alle anderen an, die Zelle zu verlassen, in der der Tote lag\.
+
+Er verriegelte die Tür und streckte sich über den leblosen Gliedern des verstorbenen Bruders aus\.
+
+Als er eine Zeit lang inständig gebetet hatte und spürte, dass durch den Geist des Herrn göttliche Kraft gegenwärtig war, richtete er sich ein wenig auf, heftete den Blick auf das Gesicht des Toten und wartete furchtlos auf die Erhörung seines Gebets und das Erbarmen des Herrn\.
+
+Kaum waren etwa zwei Stunden vergangen, da sah er, wie sich allmählich alle Glieder des Verstorbenen regten und seine Augen sich wieder zum Sehen öffneten und blinzelten\.
+
+Da wandte sich Martin mit lauter Stimme dankend an den Herrn und erfüllte die ganze Zelle mit seinem Ruf\.
+
+Als die Brüder draußen vor der Tür das hörten, stürzten sie sofort herein\.
+
+Was für ein erstaunlicher Anblick: Sie sahen denjenigen lebendig vor sich, den sie als Toten zurückgelassen hatten\!
+
+So ins Leben zurückgekehrt, empfing er sofort die Taufe und lebte danach noch viele Jahre\. Er war bei uns der erste Anlass und zugleich der erste Zeuge für Martins Wundertaten\.
+
+Derselbe Mann erzählte später oft, er sei nach dem Verlassen seines Körpers vor den Richterstuhl geführt worden und habe das traurige Urteil erhalten, an finstere Orte unter die gewöhnliche Menge verwiesen zu werden\.
+
+Da hätten zwei Engel dem Richter gemeldet, dies sei der Mann, für den Martin bete\. Daraufhin sei denselben Engeln befohlen worden, ihn zurückzubringen, sodass er Martin wiedergegeben und in sein früheres Leben zurückversetzt wurde\.
+
+Von diesem Zeitpunkt an strahlte der Name des seligen Mannes so hell, dass alle ihn, der ohnehin schon als heilig galt, nun auch als mächtig und wahrhaft apostolisch ansahen\.

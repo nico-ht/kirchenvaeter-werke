@@ -7,4 +7,28 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-b53ec8c8-f8ad-4a1b-e61f-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Doch nun will ich auf die weiteren Wundertaten eingehen, die er als Bischof vollbrachte\. Nicht weit von der Stadt lag in der Nähe des Klosters ein Ort, den die Menschen in dem irrigen Glauben geheiligt hatten, dort seien Märtyrer gemeinsam bestattet\. Dort stand nämlich auch ein Altar, den frühere Bischöfe errichtet hatten\. Martin jedoch schenkte ungewissen Dingen nicht leichtfertig Glauben\. Er verlangte von den älteren Presbytern oder Klerikern, ihm den Namen des Märtyrers oder die Zeit seines Leidens zu nennen\. Ihn plagten schwere Bedenken, weil ihm die verlässliche Überlieferung der Vorfahren nichts Sicheres vermittelt habe\. Er hielt sich daher eine Zeit lang von jenem Ort fern\. Er tastete die dortige Verehrung nicht an, da er sich nicht sicher war, stellte aber auch seine Autorität nicht in den Dienst der Volksmeinung, damit der Aberglaube nicht noch stärker wurde\. Eines Tages nahm er einige wenige Brüder mit und ging zu dem Ort\. Dann stellte er sich unmittelbar an das Grab und betete zum Herrn, er möge offenbaren, wer dort begraben sei und wie sein Lebenswandel gewesen sei\. Darauf wandte er sich nach links und sah nahe bei sich einen schmutzigen, grimmigen Schatten stehen\. Er befahl ihm, seinen Namen zu nennen und über seinen Lebenswandel zu berichten\. Der Schatten nannte seinen Namen und bekannte sein Verbrechen: Er sei ein Räuber gewesen, wegen seiner Verbrechen hingerichtet worden und werde durch den Irrtum des Volkes verehrt\. Mit den Märtyrern habe er nichts gemeinsam, denn jene seien in der Herrlichkeit, er aber bleibe der Strafe unterworfen\. Auf wunderbare Weise hörten die Anwesenden die Stimme des Sprechenden, sahen aber seine Gestalt nicht\. Darauf erklärte Martin, was er gesehen hatte, und befahl, den Altar, der dort stand, von diesem Ort zu entfernen\. So befreite er das Volk von jenem abergläubischen Irrtum\.
+Um nun auf die übrigen Taten einzugehen, die er als Bischof vollbrachte: Nicht weit von der Stadt, ganz in der Nähe des Klosters, gab es einen Ort, den die Leute aus einer falschen Meinung heraus für heilig hielten, als seien dort Märtyrer begraben\.
+
+Denn sogar ein Altar war dort von früheren Bischöfen errichtet worden\.
+
+Martin aber schenkte unsicheren Behauptungen nicht leichtfertig Glauben und verlangte von den älteren Presbytern und Klerikern, ihm den Namen des Märtyrers oder die Zeit seines Leidens zu nennen\.
+
+Er erklärte, ihn beunruhige es sehr, dass die verlässliche Überlieferung der Vorfahren nichts Sicheres darüber weitergegeben habe\.
+
+Nachdem er sich eine Zeit lang von diesem Ort ferngehalten hatte – ohne der Frömmigkeit zu schaden, da er unsicher war, aber auch ohne der Menge mit seinem Ansehen recht zu geben, damit kein Aberglaube um sich greife –, ging er eines Tages mit wenigen Brüdern dorthin\.
+
+Dort stellte er sich unmittelbar an das Grab und betete zum Herrn, er möge ihm zeigen, wer dort begraben lag und welches Verdienst er hatte\.
+
+Als er sich dann nach links wandte, sah er dicht neben sich einen finsteren, grimmigen Schatten stehen\.
+
+Er befahl ihm, seinen Namen und sein Verdienst zu nennen\.
+
+Die Gestalt nannte ihren Namen und gestand ihr Verbrechen: Er sei ein Räuber gewesen, wegen seiner Untaten hingerichtet und nur durch einen Irrtum des Volkes verehrt worden\.
+
+Mit den Märtyrern habe er nichts gemeinsam, denn jene umgebe die Herrlichkeit, ihn aber halte die Strafe fest\.
+
+Auf wunderbare Weise hörten die Anwesenden die Stimme des Sprechenden, sahen aber keine Gestalt\.
+
+Da erklärte Martin, was er gesehen hatte, und ließ den Altar, der dort gestanden hatte, entfernen\.
+
+So befreite er das Volk von diesem abergläubischen Irrtum\.

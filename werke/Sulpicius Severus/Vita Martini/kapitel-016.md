@@ -7,4 +7,14 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-216c5d76-1029-4674-e623-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Ich will auch berichten, was sich im Gebiet der Häduer ereignete\. Während er dort ebenfalls einen Tempel niederriss, stürzte sich eine wütende Menge heidnischer Bauern auf ihn\. Als einer, der verwegener war als die anderen, mit gezogenem Schwert auf ihn losging, warf Martin den Mantel zurück und hielt dem Angreifer seinen nackten Hals hin\. Der Heide zögerte nicht zuzuschlagen; doch als er die Rechte höher hob, stürzte er rücklings zu Boden\. Von Schrecken vor Gott erfasst, bat er um Verzeihung\. Ähnlich war auch dieser Vorfall: Als jemand mit einem Messer auf ihn einstechen wollte, während er Götzenbilder zerstörte, wurde dem Angreifer im Augenblick des Stoßes die Klinge aus den Händen geschlagen und war nicht mehr zu sehen\. Oft aber, wenn die Bauern sich ihm widersetzten, damit er ihre Heiligtümer nicht zerstörte, besänftigte er durch seine heilige Predigt die Herzen der Heiden so sehr, dass sie ihre Tempel selbst niederrissen, nachdem ihnen das Licht der Wahrheit gezeigt worden war\.
+Ich will auch erzählen, was im Gebiet der Häduer geschah\.
+
+Als er dort ebenfalls einen Tempel zerstörte, stürzte sich eine rasende Menge heidnischer Bauern auf ihn, und einer, der dreister war als die übrigen, ging mit gezogenem Schwert auf ihn los\.
+
+Martin warf seinen Mantel zurück und hielt dem Angreifer den bloßen Nacken hin\.
+
+Der Heide zögerte nicht zuzuschlagen, doch gerade als er die Rechte hoch erhob, stürzte er rücklings zu Boden, wurde von Furcht vor Gott gepackt und bat um Verzeihung\.
+
+Ganz ähnlich war jener Vorfall: Als jemand ihn beim Zerstören von Götzenbildern mit einem Messer erstechen wollte, wurde dem Mann genau im Augenblick des Stoßes die Klinge aus den Händen geschlagen und verschwand spurlos\.
+
+Meistens jedoch, wenn die Landleute Einspruch erhoben, dass er ihre Heiligtümer zerstöre, besänftigte er die Gemüter der Heiden durch seine heilige Predigt so sehr, dass ihnen das Licht der Wahrheit aufging und sie ihre Tempel selbst einrissen\.

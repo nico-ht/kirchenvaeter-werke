@@ -7,4 +7,30 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-fb3bfe39-da25-4110-e629-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Es steht auch fest, dass er häufig Engel sah, die in seiner Gegenwart miteinander Gespräche führten\. Den Teufel aber hatte er so deutlich und sichtbar vor Augen, dass dieser, ob er in seiner eigenen Substanz blieb oder sich in verschiedene Gestalten seiner bösen Geistesnatur verwandelte, unter jeder Erscheinungsform von ihm erkannt wurde\. Da der Teufel wusste, dass er ihm nicht entgehen konnte, bedrängte er ihn häufig mit Beschimpfungen, weil er ihn durch seine Hinterlist nicht täuschen konnte\. Einmal hielt er ein blutiges Ochsenhorn in der Hand und stürmte mit lautem Gebrüll in die Zelle des Martinus\. Er hielt ihm seine blutige Rechte vor, frohlockte über die eben begangene Untat und sagte: „Wo ist deine Kraft, Martinus? Gerade habe ich einen von deinen Leuten getötet\.“ Da rief Martinus die Brüder zusammen und berichtete ihnen, was der Teufel mitgeteilt hatte\. Er wies sie an, in den einzelnen Zellen sorgfältig nachzuforschen, wen dieses Unglück getroffen hatte\. Sie meldeten, dass zwar keiner der Mönche fehlte, aber ein Landarbeiter, der gegen Lohn Holz mit einem Wagen herbeischaffen sollte, in den Wald gegangen war\. Daraufhin befahl er einigen, ihm entgegenzugehen\. So fanden sie ihn nicht weit vom Kloster schon fast leblos\. Doch noch mit seinen letzten Atemzügen berichtete er den Brüdern, wodurch er die tödliche Verletzung erlitten hatte: Während er bei den angespannten Ochsen die gelockerten Riemen fester zog, hatte einer der Ochsen den Kopf hochgerissen und ihm das Horn in die Leistengegend gestoßen\. Kurz darauf starb er\. Man mag selbst beurteilen, nach welchem Urteil des Herrn dem Teufel diese Macht gegeben worden war\. An Martinus war bewundernswert, dass er nicht nur das eben Berichtete, sondern auch viele ähnliche Ereignisse, sooft sie eintraten, lange zuvor voraussah oder sie, nachdem sie ihm gemeldet worden waren, den Brüdern mitteilte\.
+Es steht zudem fest, dass er häufig auch Engel sah, die bei ihm im Gespräch miteinander sprachen\.
+
+Den Teufel aber hatte er so deutlich und sichtbar vor Augen, dass er ihn unter jeder Gestalt durchschaute, ob er nun in seinem eigenen Wesen auftrat oder sich in verschiedene Gestalten geistlicher Bosheit verwandelt hatte\.
+
+Weil der Teufel wusste, dass er sich ihm nicht entziehen konnte, überschüttete er ihn häufig mit Schmähungen, da er ihn mit Hinterlisten nicht täuschen konnte\.
+
+Einmal aber stürmte er mit einem blutigen Ochsenhorn in der Hand unter gewaltigem Toben in Martins Zelle\.
+
+Er hielt ihm die blutige Rechte entgegen, freute sich über das eben begangene Verbrechen und rief: „Wo ist jetzt deine Kraft, Martin? Einen von deinen Leuten habe ich gerade umgebracht\!“
+
+Da rief Martin die Brüder zusammen, berichtete ihnen, was der Teufel behauptet hatte, und trug ihnen auf, sorgfältig in den Zellen der einzelnen nachzusehen, wen dieses Unglück getroffen habe\.
+
+Sie meldeten, dass zwar keiner der Mönche fehle, dass aber ein gegen Lohn angestellter Bauer in den Wald gefahren sei, um mit dem Wagen Holz zu holen\.
+
+Also schickte er einige los, ihm entgegenzugehen\.
+
+So fanden sie ihn nicht weit vom Kloster schon fast leblos liegen\.
+
+Doch mit letztem Atem nannte er den Brüdern noch die Ursache seiner Wunde und seines Todes\.
+
+Als er den angespannten Ochsen die gelockerten Riemen fester schnüren wollte, habe ein Ochse den Kopf hochgeworfen und ihm das Horn in die Weichen gestoßen\.
+
+Kurz darauf starb er\.
+
+Jeder möge selbst beurteilen, nach welchem Urteil des Herrn dem Teufel diese Macht gegeben wurde\.
+
+An Martin aber war wunderbar, dass er nicht nur das eben Erzählte, sondern viele derartige Ereignisse, sooft sie eintrafen, lange im Voraus sah oder den Brüdern weitergab, was ihm geoffenbart worden war\.

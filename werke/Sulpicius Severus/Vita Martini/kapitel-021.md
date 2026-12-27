@@ -7,4 +7,46 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-52c38561-2a6d-4754-e628-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Auch kleinere Begebenheiten will ich in den Bericht von diesen großen Taten einfügen \(obwohl es in unserer Zeit, in der bereits alles entstellt und verdorben ist, fast als das Größte gelten muss, dass priesterliche Standhaftigkeit nicht der Schmeichelei am Kaiserhof gewichen ist\): Als bei Kaiser Maximus, einem Mann von wildem Wesen, den sein Sieg in den Bürgerkriegen hochmütig gemacht hatte, mehrere Bischöfe aus verschiedenen Gegenden zusammengekommen waren und auffiel, wie sie alle den Herrscher schamlos umschmeichelten und sich die priesterliche Würde in unwürdiger Haltlosigkeit in ein Klientelverhältnis zum Kaiser begeben hatte, bewahrte allein Martinus die apostolische Autorität\. Denn auch wenn er beim Herrscher für andere eine Bitte vorbringen musste, befahl er eher, als dass er bat\. Und obwohl er häufig eingeladen wurde, blieb er dessen Gastmahl fern\. Er erklärte, er könne nicht am Tisch eines Mannes sitzen, der zwei Kaiser, den einen um die Herrschaft, den anderen um das Leben gebracht habe\. Schließlich versicherte Maximus, er habe nicht aus eigenem Antrieb die Herrschaft übernommen, sondern die ihm von den Soldaten auf göttlichen Wink aufgezwungene Herrschaft mit Waffen verteidigt\. Auch scheine Gottes Wille demjenigen nicht entgegenzustehen, dem auf so unglaubliche Weise der Sieg zugefallen sei; keiner seiner Gegner sei anders als im Kampf gefallen\. Schließlich gab Martinus nach, sei es den Gründen oder den Bitten, und kam zum Gastmahl\. Der Herrscher freute sich außerordentlich darüber, dass er dies erreicht hatte\. Als Gäste waren, wie zu einem Festtag zusammengerufen, Männer von höchstem Rang und Ansehen zugegen: der Präfekt und zugleich Konsul Evodius \(einen gerechteren Mann hat es nie gegeben\), und zwei mit höchster Amtsgewalt ausgestattete Comites, der Bruder und der Onkel väterlicherseits des Herrschers\. Zwischen ihnen lag der Presbyter des Martinus zu Tisch; Martinus selbst hatte auf einem kleinen Stuhl neben dem Herrscher Platz genommen\. Etwa in der Mitte des Gastmahls reichte ein Diener dem Herrscher, wie es Brauch ist, eine Trinkschale\. Dieser ließ sie jedoch zuerst dem überaus heiligen Bischof geben\. Er erwartete und wünschte, den Becher aus dessen rechter Hand zu empfangen\. Doch nachdem Martinus getrunken hatte, reichte er die Schale seinem Presbyter weiter\. Er hielt nämlich niemanden für würdiger, nach ihm als Erster zu trinken; auch wäre es seiner Ansicht nach nicht recht gewesen, wenn er den Herrscher selbst oder dessen engste Vertraute dem Presbyter vorgezogen hätte\. Der Kaiser und alle damals Anwesenden bewunderten diese Handlung so sehr, dass ihnen gerade das gefiel, worin sie missachtet worden waren\. Im ganzen Palast sprach man davon, dass Martinus beim Mahl des Herrschers getan hatte, was bei Gastmählern untergeordneter Amtsträger keiner der Bischöfe getan hätte\. Auch sagte er demselben Maximus lange im Voraus, dass er, falls er nach Italien ziehen würde, wie er es wünschte, um gegen Kaiser Valentinian Krieg zu führen, wissen solle: Beim ersten Angriff werde er zwar siegen, aber schon kurze Zeit später umkommen\. Und so haben wir es tatsächlich erlebt: Bei seinem ersten Anrücken wurde Valentinian in die Flucht geschlagen\. Doch etwa ein Jahr später hatte dieser seine Kräfte wieder gesammelt, nahm Maximus innerhalb der Mauern von Aquileia gefangen und tötete ihn\.
+Ich will nun auch Geringeres zwischen so große Taten einfügen, obwohl es in unserer heutigen Zeit, in der schon alles verdorben und verkommen ist, fast als das Wichtigste gelten muss, wenn priesterliche Standhaftigkeit der höfischen Schmeichelei nicht nachgibt\.
+
+Bei Kaiser Maximus, einem Mann von rauer Natur, den der Sieg in den Bürgerkriegen hochmütig gemacht hatte, waren zahlreiche Bischöfe aus verschiedenen Gegenden zusammengekommen\.
+
+Rings um den Herrscher fiel die widerwärtige Kriecherei aller auf, und in würdeloser Charakterlosigkeit hatte sich die priesterliche Würde in höfische Abhängigkeit begeben\.
+
+Allein bei Martin blieb die apostolische Autorität ungebrochen\.
+
+Denn selbst wenn er beim Herrscher für jemanden Fürsprache einlegen musste, befahl er eher, als dass er bat\.
+
+Und obwohl er häufig zu dessen Gastmahl eingeladen wurde, blieb er fern und erklärte, er könne nicht mit einem Mann an einem Tisch sitzen, der zwei Kaiser vertrieben habe – den einen aus seiner Herrschaft, den anderen aus dem Leben\.
+
+Schließlich beteuerte Maximus, er habe die Herrschaft nicht aus eigenem Antrieb an sich gerissen, sondern nur die ihm von den Soldaten nach göttlicher Fügung auferlegte Pflicht zur Regierung mit den Waffen verteidigt\.
+
+Zudem scheine Gottes Wille ihm wohl nicht entgegen gewesen zu sein, da ihm durch eine so unglaubliche Wendung der Sieg zugefallen und keiner seiner Gegner anders als in der Schlacht gefallen sei\.
+
+Endlich gab Martin diesen Gründen oder auch den Bitten nach und kam zum Gastmahl, worüber der Herrscher sich außerordentlich freute, weil er das erreicht hatte\.
+
+Als Gäste waren, wie zu einem Festtag geladen, die höchsten und vornehmsten Männer erschienen\.
+
+Unter ihnen war Evodius, Präfekt und zugleich Konsul, ein Mann, wie es niemals einen gerechteren gegeben hat, sowie zwei Hofbeamte von höchster Macht, der Bruder und der Onkel des Herrschers\.
+
+Mitten zwischen ihnen hatte Martins Presbyter seinen Platz erhalten, während Martin selbst auf einem kleinen Hocker direkt neben dem Herrscher saß\.
+
+Etwa in der Mitte des Mahls reichte ein Diener, wie es üblich ist, dem Herrscher den Becher\.
+
+Dieser aber befahl, ihn lieber dem überaus heiligen Bischof zu geben, weil er darauf wartete und danach strebte, den Becher aus dessen rechter Hand zu empfangen\.
+
+Doch nachdem Martin getrunken hatte, reichte er den Becher seinem Presbyter weiter\.
+
+Er hielt nämlich niemanden für würdiger, unmittelbar nach ihm zu trinken, und hielt es für nicht statthaft, den Herrscher selbst oder die ihm Nächststehenden einem Presbyter vorzuziehen\.
+
+Über diese Tat staunten der Kaiser und alle Anwesenden so sehr, dass ihnen genau das gefiel, worin sie zurückgesetzt worden waren\.
+
+Im ganzen Palast sprach man bewundernd davon, Martin habe an der Tafel des Herrschers getan, was keiner der anderen Bischöfe bei den Gastmählern noch so unbedeutender Richter gewagt hätte\.
+
+Demselben Maximus sagte Martin auch lange im Voraus vorher, was geschehen werde, falls er wie geplant nach Italien ziehe und Kaiser Valentinian mit Krieg überziehe\.
+
+Er solle wissen, dass er im ersten Ansturm zwar Sieger bleiben, aber kurze Zeit später untergehen werde\.
+
+Genau so haben wir es dann auch erlebt: Bei Maximus’ erstem Vorstoß wurde Valentinian in die Flucht geschlagen\.
+
+Doch nach etwa einem Jahr sammelte dieser neue Kräfte, nahm Maximus gefangen und ließ ihn innerhalb der Mauern von Aquileia hinrichten\.

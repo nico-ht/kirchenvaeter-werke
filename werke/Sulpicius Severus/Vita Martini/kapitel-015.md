@@ -7,4 +7,32 @@ Autor: Sulpicius Severus
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/sulpicius-severus/vita-martini-sulpicius-severus#kapitel-f2b2f5f9-b077-4ec1-e622-08df1edf27ba).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Etwa zur selben Zeit vollbrachte er bei demselben Werk ein nicht geringeres Wunder\. Denn als er in einem Dorf ein uraltes, viel besuchtes Heiligtum in Brand gesetzt hatte, trieb der Wind Flammenballen gegen ein benachbartes, ja unmittelbar angrenzendes Haus\. Als Martin das bemerkte, erklomm er in aller Eile das Dach des Hauses und stellte sich den heranrückenden Flammen entgegen\. Nun konnte man sehen, wie das Feuer auf wunderbare Weise gegen die Kraft des Windes zurückgedrängt wurde, sodass es aussah, als würden die Elemente miteinander kämpfen\. So wirkte das Feuer durch Martins Wunderkraft nur dort, wo es ihm befohlen war\. In einem Dorf namens Leprosum wollte er ebenfalls einen Tempel zerstören, der durch abergläubische Verehrung überaus reich ausgestattet war\. Doch eine Menge Heiden widersetzte sich ihm so heftig, dass er unter Misshandlungen zurückgedrängt wurde\. Daraufhin zog er sich in die nähere Umgebung zurück, wo er, in ein raues Haartuch gehüllt und mit Asche bedeckt, drei Tage lang unablässig fastete und betete\. Weil Menschenhand jenen Tempel nicht hatte zerstören können, flehte er den Herrn an, göttliche Macht möge ihn niederreißen\. Da erschienen ihm plötzlich zwei Engel mit Speeren und Schilden, wie Krieger des himmlischen Heeres\. Sie erklärten, sie seien vom Herrn gesandt, um die Bauernmenge in die Flucht zu schlagen und Martin Schutz zu gewähren, damit niemand Widerstand leiste, während der Tempel zerstört werde\. Er solle also zurückkehren und das begonnene Werk in treuer Hingabe vollenden\. So kehrte er in das Dorf zurück\. Unter den Augen der Heidenscharen, die stillhielten, während er das gottlose Heiligtum bis auf die Grundmauern niederriss, zermalmte er alle Altäre und Götterbilder zu Staub\. Als die Bauern das sahen und erkannten, dass sie durch Gottes Willen in Erstarrung und Schrecken versetzt worden waren, damit sie dem Bischof keinen Widerstand leisteten, glaubten fast alle an den Herrn Jesus\. Sie riefen laut und bekannten öffentlich, den Gott Martins müsse man verehren, die Götzen dagegen unbeachtet lassen, da sie ihnen nicht beistehen könnten\.
+Eine nicht geringere Wundertat vollbrachte er ungefähr um dieselbe Zeit bei derselben Aufgabe\.
+
+Als er nämlich in einem Dorf ein uraltes, weithin berühmtes Heiligtum in Brand gesteckt hatte, trieb der Wind gewaltige Feuerballen auf das nächste, ja unmittelbar angrenzende Haus zu\.
+
+Sobald Martin das bemerkte, stieg er in raschem Lauf auf das Dach des Hauses und stellte sich den heranzüngelnden Flammen in den Weg\.
+
+Da hätte man auf erstaunliche Weise sehen können, wie das Feuer gegen die Gewalt des Windes zurückgedrängt wurde, sodass es wie ein regelrechter Kampf der Elemente gegeneinander aussah\.
+
+So wirkte das Feuer durch Martins Kraft nur genau dort, wo es ihm befohlen war\.
+
+Als er dagegen in dem Dorf namens Leprosum ebenfalls einen durch abergläubischen Kult überaus reichen Tempel zerstören wollte, widersetzte sich ihm eine ganze Menge von Heiden so heftig, dass er nicht ohne Misshandlungen vertrieben wurde\.
+
+Darum zog er sich an einen nahegelegenen Ort zurück, lag dort drei Tage lang in Bußgewand und Asche, fastete und betete unablässig und flehte den Herrn an, er möge jenen Tempel durch göttliche Macht niederreißen, da Menschenhand ihn nicht hatte zerstören können\.
+
+Da traten plötzlich zwei Engel mit Lanzen und Schilden wie Krieger eines himmlischen Heeres vor ihn\.
+
+Sie sagten, der Herr habe sie geschickt, um die Schar der Bauern in die Flucht zu schlagen und Martin Schutz zu geben, damit sich niemand entgegenstelle, während der Tempel eingerissen werde\.
+
+Er solle also zurückkehren und das begonnene Werk voller Hingabe vollenden\.
+
+So ging er ins Dorf zurück, und während die Mengen der Heiden zusahen und stillhielten, riss er den heidnischen Bau bis auf die Grundmauern nieder und zerschlug alle Altäre und Götzenbilder zu Staub\.
+
+Als die Landleute das sahen, begriffen sie, dass eine göttliche Fügung sie gelähmt und in Schrecken versetzt hatte, damit sie sich dem Bischof nicht widersetzen konnten\.
+
+Fast alle kamen zum Glauben an den Herrn Jesus\.
+
+Sie riefen laut aus und bekannten offen, dass man den Gott Martins verehren müsse\.
+
+Die Götzenbilder aber müsse man verachten, da sie nicht einmal sich selbst helfen könnten\.
