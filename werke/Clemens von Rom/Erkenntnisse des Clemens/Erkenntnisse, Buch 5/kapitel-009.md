@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 5 – Kapitel 9
+# Erkenntnisse, Buch 5 – Kapitel 9: Niemand kann beiden Königreichen dienen: Wer im Bösen verharrt, hat keinen Anteil am Guten
 
 Autor: Clemens von Rom
 
@@ -7,7 +7,7 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-5#kapitel-5465f50b-19a8-4a73-4be1-08dd123715ec).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Denn wer im Bösen verharrt und ein Diener des Bösen ist, kann nicht Teil des Guten werden, solange er im Bösen bleibt\. Denn von Anfang an, wie wir gesagt haben, hat Gott zwei Königreiche eingesetzt und jedem Menschen die Macht gegeben, Teil des Königreichs zu werden, dem er sich zu gehorchen bereit erklärt\. Und da von Gott beschlossen ist, dass kein Mensch beiden Königreichen dienen kann, bemüht euch daher mit aller Ernsthaftigkeit, euch dem Bund und den Gesetzen des guten Königs zuzuwenden\. Deshalb hat auch der wahre Prophet, als Er unter uns war und einige reiche Männer in Bezug auf die Anbetung Gottes nachlässig sah, die Wahrheit dieser Angelegenheit so entfaltet: „Niemand kann zwei Herren dienen; ihr könnt nicht Gott und dem Mammon dienen\.“ [^bible-4c417f2d-5111-49af-8cee-7eb0f3f84bde]Er nennt Reichtum, in der Sprache seines Landes Mammon\.
+Denn wer im Bösen bleibt und ein Sklave des Bösen ist, kann kein Anteil des Guten werden, solange er im Bösen verharrt\. Denn von Anfang an hat Gott, wie wir schon früher sagten, zwei Reiche festgesetzt und jedem Menschen die Macht gegeben, ein Anteil jenes Reiches zu werden, dem er sich selbst zum Gehorsam unterwirft\. Und da bei Gott feststeht, dass ein einzelner Mensch nicht Sklave beider Reiche sein kann, setzt alles daran, in den Bund und unter das Recht des guten Königs einzutreten\. Deshalb hat schließlich auch der wahre Prophet, als er bei uns war und sah, wie einige der Reichen in der Verehrung Gottes nachlässig waren, die Wahrheit darüber offengelegt, indem er sagte: ‚Niemand kann zwei Herren dienen\. Ihr könnt nicht Gott dienen und dem Mammon\.[^bible-4c417f2d-5111-49af-8cee-7eb0f3f84bde]‘ Dabei nannte er mit dem Wort ihrer Heimatsprache den Reichtum Mammon\.
 
 ## Bibelverweise
 
