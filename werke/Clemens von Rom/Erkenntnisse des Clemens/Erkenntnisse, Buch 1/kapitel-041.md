@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 1 – Kapitel 41
+# Erkenntnisse, Buch 1 – Kapitel 41: Wunder bezeugen den Propheten, doch selbst die Erschütterung der Welt bei seinem Leiden bewegt die Gottlosen nicht
 
 Autor: Clemens von Rom
 
@@ -7,8 +7,8 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-1#kapitel-e5c7c53e-3562-4871-9fec-08de579aa9c5).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Aber vielleicht wendet jetzt jemand ein, dass es ja jedem möglich ist, eine Zahl nachzuahmen; was aber wird er zu den Zeichen und Wunderkräften sagen, die dieser tat? Denn tatsächlich hat schon Mose in Ägypten Wunderkräfte und Heilungen vollbracht\. Auch jener, den er selbst als Propheten ankündigte, der so wie er aufstehen werde, wurde von den Gottlosen ans Kreuz getrieben – während er „jede Krankheit und jedes Gebrechen“[^bible-b8672f86-2cdf-4e36-b5c1-1ed1923ad1dc] im Volk heilte, unzählige Wunderkräfte wirkte und das ewige Leben verkündete\. Doch diese Tat wurde durch seine Kraft zum Guten gewendet\. Schließlich litt, als er litt, die ganze Welt mit ihm\. Denn sogar die Sonne verfinsterte sich, die Berge zerrissen und die Gräber sprangen auf; der Vorhang des Tempels zerriss, als würde er die Vernichtung beklagen, die dem Ort drohte\. Und trotzdem: Obwohl die ganze Welt erschüttert wurde, lassen sich diese Leute selbst jetzt keineswegs erschüttern, um solch gewaltigen Dingen auf den Grund zu gehen\.
+Aber vielleicht könnte jemand einwenden, eine Zahl nachzuahmen sei jedem möglich – was aber wird er zu den Zeichen und Machttaten sagen, die dieser vollbrachte? Denn schon Mose hatte in Ägypten Machttaten und Heilungen gewirkt\. Auch jener, den er selbst als den Propheten angekündigt hatte, der wie er selbst auftreten werde, heilte jede Krankheit und jedes Gebrechen[^bible-f1f6c9b9-8c03-5bbe-8379-cef6fd07fd24] im Volk, tat unzählige Wunder und verkündete das ewige Leben – und wurde doch von Gottlosen ans Kreuz gebracht\. Dennoch wurde diese Tat durch seine Kraft zum Guten gewendet\. Denn als er litt, litt die ganze Welt mit ihm: Die Sonne verfinsterte sich, die Berge barsten, die Gräber öffneten sich und der Vorhang des Tempels zerriss, als beklage er die Vernichtung, die dem Ort bevorstand\. Und obwohl die ganze Welt erschüttert wurde, lassen sich diese Menschen bis heute in keiner Weise dazu bewegen, so großen Dingen nachzuforschen\.
 
 ## Bibelverweise
 
-[^bible-b8672f86-2cdf-4e36-b5c1-1ed1923ad1dc]: Mt 9,35
+[^bible-f1f6c9b9-8c03-5bbe-8379-cef6fd07fd24]: Mt 4,23

@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 1 – Kapitel 61
+# Erkenntnisse, Buch 1 – Kapitel 61: Jesu Verheißungen entsprechen denen der Propheten, doch er erklärt auch, wie sie zu verstehen sind
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,10 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-1#kapitel-8a0e58c0-dc7e-45af-a000-08de579aa9c5).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da versuchte Kajaphas, die Lehre Jesu schlechtzumachen, und sagte, er habe nichtiges Zeug geredet: „Er hat nämlich die Armen seliggepriesen und versprochen, dass die Vergeltung irdisch sein werde; und den Gipfel der Gabe hat er in einem irdischen Erbe festgemacht und versprochen, dass die, die die Gerechtigkeit bewahren, mit Speise und Trank gesättigt werden sollen; und man überführt ihn, dass er vieles dergleichen gelehrt hat\!“ Ihm antwortete Thomas und wies ihm nach, dass seine Vorwürfe völlig ins Leere gehen; er zeigte auf, dass vielmehr die Propheten – denen er ja selbst glaubt\! – genau so gelehrt haben, aber dennoch nicht aufgezeigt haben, wie das geschehen oder wie es empfangen werden soll\. Jesus aber hat dargelegt, wie dies verstanden werden muss\. Und als er dies und vieles Ähnliche gesagt hatte, schwieg auch Thomas\.
+Darauf versuchte Kajaphas, die Lehre Jesu anzugreifen, und sagte, er habe nur leere Worte gesprochen\. Denn er habe die Armen seliggepriesen[^bible-72791b2d-1498-5355-8325-c4cb067beb3c], irdische Belohnungen in Aussicht gestellt, den Höhepunkt der Gabe in einem irdischen Erbe[^bible-e1b7f1a9-c140-5a96-a126-3a3731d104f2] gesehen und versprochen, dass diejenigen, die die Gerechtigkeit bewahren, mit Speise und Trank gesättigt werden sollen[^bible-4a72a488-9da8-5455-92d3-ec9d9a357035]\. Und es lasse sich nachweisen, dass er vieles Ähnliche gelehrt habe\. Ihm antwortete Thomas und wies ihm nach, dass er grundlose Vorwürfe erhebe\. Er zeigte nämlich, dass vielmehr die Propheten, denen doch auch Kajaphas selbst glaubt, so gelehrt hätten, ohne jedoch darzulegen, wie dies geschehen oder wie es empfangen werden soll, während Jesus gezeigt habe, wie dies aufzufassen ist\. Und als er dies und vieles Ähnliche gesagt hatte, schwieg auch Thomas\.
+
+## Bibelverweise
+
+[^bible-4a72a488-9da8-5455-92d3-ec9d9a357035]: Mt 5,6
+[^bible-72791b2d-1498-5355-8325-c4cb067beb3c]: Mt 5,3
+[^bible-e1b7f1a9-c140-5a96-a126-3a3731d104f2]: Mt 5,5
