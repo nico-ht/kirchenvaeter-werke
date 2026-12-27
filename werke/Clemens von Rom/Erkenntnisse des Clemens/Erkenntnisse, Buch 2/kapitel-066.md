@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 2 – Kapitel 66
+# Erkenntnisse, Buch 2 – Kapitel 66: Nicht alles Denkbare besteht wirklich: Derselbe Ort jenseits der Welt kann nicht zugleich Licht und Dunkelheit sein
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-2#kapitel-fee66fcb-837b-472b-54da-08dd130c175e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Simon antwortete daraufhin: „O du, der ein Netz aus vielen Belanglosigkeiten gesponnen hat, höre jetzt zu\. Es ist unmöglich, dass etwas, das in die Gedanken eines Menschen kommt, nicht auch in Wahrheit und Wirklichkeit besteht\. Denn Dinge, die nicht existieren, haben keine Erscheinung und Dinge ohne Erscheinung können sich nicht unseren Gedanken darstellen\.“ Da sagte Petrus: „Wenn alles, was uns in den Sinn kommen kann, eine Existenz hat, wie kann dann, in Bezug auf diesen Ort der Unermesslichkeit, von dem du sagst, dass er außerhalb der Welt liegt, ein und derselbe Ort sowohl Licht als auch Dunkelheit sein, entsprechend den unterschiedlichen Gedanken darüber?“ Simon sagte daraufhin: „Lass das Gesagte fürs Erste so stehen und sage uns, was deiner Meinung nach über den Himmeln ist\.“
+Darauf sagte Simon: „Du hast ja ein ganzes Gespinst aus leerem Geschwätz gewoben – hör jetzt endlich zu\! Es ist unmöglich, dass irgendetwas, das einem Menschen in den Sinn kommt, nicht auch tatsächlich und in Wahrheit besteht\. Denn was nicht besteht, hat auch keine Gestalt, und was keine Gestalt hat, kann gar nicht in das Denken treten\.“ Petrus entgegnete: „Wenn alles, was einem in den Sinn kommen kann, wirklich besteht: Nehmen wir diesen Ort der Unermesslichkeit, von dem du sagst, er liege außerhalb der Welt\. Wenn jemand sich in seinem Herzen vorstellt, dieser Ort sei Licht, ein anderer aber, er sei Finsternis – wie könnte ein und derselbe Ort entsprechend den Leuten, die Verschiedenes über ihn gedacht haben, zugleich Licht und Finsternis sein?“ Da sagte Simon: „Lass jetzt das beiseite, was ich gesagt habe, und sag du, was deiner Meinung nach über den Himmeln ist\.“

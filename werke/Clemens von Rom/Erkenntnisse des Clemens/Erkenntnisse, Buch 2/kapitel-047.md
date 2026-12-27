@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 2 – Kapitel 47
+# Erkenntnisse, Buch 2 – Kapitel 47: Da die Patriarchen den Schöpfer kannten, bezieht Simon Jesu Wort vom unbekannten Vater nicht auf ihn
 
 Autor: Clemens von Rom
 
@@ -7,8 +7,10 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-2#kapitel-c74d9c78-6fc1-48c2-54c7-08dd130c175e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Simon antwortete daraufhin: „Ich werde dich mit den Worten deines Meisters widerlegen, denn auch er offenbart allen Menschen einen bestimmten Gott, der bekannt war\. Denn sowohl Adam kannte den Gott, der sein Schöpfer und der Schöpfer der Welt war; und Henoch kannte ihn, da er von ihm entrückt wurde; und Noah, da er von ihm beauftragt wurde, die Arche zu bauen\. Und obwohl auch Abraham, Isaak, Jakob, Mose und alle, sogar jedes Volk und alle Nationen, den Schöpfer der Welt kennen und ihn als Gott bekennen, sagt dein Jesus, der lange nach den Patriarchen erschien: ‚Niemand kennt den Sohn, außer dem Vater; und niemand kennt den Vater, außer dem Sohn, und dem, dem der Sohn es offenbaren will\.‘[^bible-8623c8be-a5ff-466e-bae5-0efc8ace4245] Somit gesteht auch dein Jesus ein, dass es einen anderen Gott gibt, der unbegreiflich und allen unbekannt ist\.“
+Darauf sagte Simon: „Mit den Worten deines Meisters werde ich dich überführen, dass auch er selbst einen Gott einführt, der allen unbekannt war\. Denn während schon Adam seinen Schöpfer als Gott und Urheber der Welt kannte, ebenso Henoch, da er ja von ihm entrückt wurde[^bible-c8c68af3-5a7b-5ea8-ae47-83e7f3558ee6], und Noah, der von ihm den Auftrag erhielt, die Arche zu bauen[^bible-de328226-dea7-5495-abd2-90a462bfc250], und während auch Abraham, Isaak, Jakob, Mose und alle – das ganze Volk und alle Völker – den Schöpfer der Welt kennen und als Gott bekennen, sagt euer Jesus, der lange nach den Vätern erschien: ‚Niemand kennt den Sohn außer dem Vater, und niemand kennt den Vater außer dem Sohn und dem, dem der Sohn es offenbaren will\.[^bible-b9f725f2-726b-5c81-b575-02df478a9c33]‘ So bekennt also auch euer Jesus, dass es einen anderen Gott gibt, der für alle unbegreiflich und unbekannt ist\.“
 
 ## Bibelverweise
 
-[^bible-8623c8be-a5ff-466e-bae5-0efc8ace4245]: Lk 10,22
+[^bible-b9f725f2-726b-5c81-b575-02df478a9c33]: Mt 11,27
+[^bible-c8c68af3-5a7b-5ea8-ae47-83e7f3558ee6]: Gen 5,24
+[^bible-de328226-dea7-5495-abd2-90a462bfc250]: Gen 6,14

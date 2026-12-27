@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 2 – Kapitel 20
+# Erkenntnisse, Buch 2 – Kapitel 20: Gottes Wille ist zuerst zu erkennen und zu tun, denn sein Gericht gilt den Taten, nicht den Fragen
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,8 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-2#kapitel-08bc52b7-c1ff-4079-80d5-08dd12f1415a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-"Friede sei mit euch allen, die bereit sind, der Wahrheit ihre rechte Hand zu reichen\. Denn wer der Wahrheit gehorcht, scheint zwar, als ob er Gott einen Gefallen tut; doch in Wirklichkeit empfängt er von Ihm das größte Geschenk, indem er auf Seinen Pfaden der Gerechtigkeit wandelt\. Daher besteht die erste Pflicht darin, nach der Gerechtigkeit Gottes und Seinem Königreich zu forschen\. Seine Gerechtigkeit, damit wir lernen, recht zu handeln; Sein Königreich, damit wir verstehen, welche Belohnung für Arbeit und Geduld vorgesehen ist\. In diesem Königreich gibt es ewige Güter für die Gerechten, aber für jene, die gegen den Willen Gottes gehandelt haben, gibt es gerechte Strafen, die den Taten jedes Einzelnen entsprechen\. Es ist daher ratsam, solange ihr noch hier seid – das heißt, solange ihr in diesem Leben verweilt –, den Willen Gottes zu erkennen und die Gelegenheit zu nutzen, diesen auch auszuführen\. Wenn jemand, bevor er sein Handeln verbessert, nach Dingen forschen möchte, die er nicht entdecken kann, wird diese Untersuchung sinnlos und erfolglos sein\. Denn die Zeit ist kurz, und das Gericht Gottes wird sich mit den Taten befassen, nicht mit Fragen\. Daher sollten wir vor allem danach streben, zu erfahren, wie wir handeln müssen, um das ewige Leben zu verdienen\.
+„Friede sei mit euch allen, die ihr bereit seid, der Wahrheit die Hand zu reichen\. Denn alle, die ihr gehorchen, meinen vielleicht, Gott einen Gefallen zu tun, empfangen in Wirklichkeit aber selbst von ihm die höchste Gabe, indem sie auf den Wegen seiner Gerechtigkeit gehen\. Darum ist es das Allerwichtigste, nach der Gerechtigkeit Gottes und seinem Reich zu suchen[^bible-ec154614-6473-5e23-bb6f-cb26fab8cf6b]: nach der Gerechtigkeit, damit wir lernen, recht zu handeln, und nach dem Reich, damit wir wissen, welcher Lohn für Mühe und Geduld bereitliegt\. Dort wartet auf die Guten die Belohnung ewiger Güter, auf die aber, die gegen den Willen Gottes gehandelt haben, die verdiente Vergeltung an Strafen für die Taten eines jeden\. Hier also, solange ihr in diesem gegenwärtigen Leben steht, wo auch der Raum zum Handeln ist, müsst ihr den Willen Gottes erkennen\. Denn wenn jemand, bevor er sein eigenes Handeln bessert, nach Dingen forschen will, die er nicht finden kann, wird solch ein Nachforschen dumm und fruchtlos sein\. Die Zeit ist nämlich kurz, und das Gericht Gottes wird über Taten gehalten, nicht über Streitfragen\. Darum lasst uns vor allem danach fragen, was wir tun und wie wir handeln müssen, um das ewige Leben zu erlangen\.
+
+## Bibelverweise
+
+[^bible-ec154614-6473-5e23-bb6f-cb26fab8cf6b]: Mt 6,33

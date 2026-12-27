@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 2 – Kapitel 7
+# Erkenntnisse, Buch 2 – Kapitel 7: Simon beansprucht, über dem Schöpfergott zu stehen und als „Stehender“ leiblich unvergänglich zu sein
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-2#kapitel-d2a6f72a-3167-493b-80c8-08dd12f1415a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Simons Vater war Antonius, und seine Mutter hieß Rachel\. Er ist von Geburt ein Samariter, aus einem Dorf der Gettonen\. Vom Beruf her ist er Magier, aber äußerst gut in der griechischen Literatur ausgebildet\. Er strebt nach Ruhm und rühmt sich über das gesamte Menschengeschlecht, so dass er möchte, dass man ihn für eine erhabene Macht hält, die über dem Schöpfergott steht, und dass man ihn für den Christus hält und als den 'Stehenden' bezeichnet\. Er verwendet diesen Namen, um zu behaupten, dass er niemals vergehen könnte, und sagt, dass sein Fleisch durch die Kraft seiner Göttlichkeit so fest zusammengefügt sei, dass es in Ewigkeit bestehen könnte\. Deshalb wird er der 'Stehende' genannt, als ob er durch kein Verderbnis fallen könnte\.
+Dieser Simon ist der Sohn des Antonius und der Rachel, seiner Herkunft nach ein Samariter aus dem Dorf der Gethonen\. Von Beruf ist er Zauberer, dabei aber in den freien griechischen Wissenschaften hervorragend geschult\. Er giert mehr als jeder andere Mensch nach Ruhm und Prahlerei, sodass er will, dass man ihn für eine erhabene Macht hält, die noch über dem Schöpfergott steht, ihn für den Christus ansieht und ihn ‚den Stehenden‘ nennt\. Diesen Namen benutzt er, als wolle er bestreiten, jemals vergehen zu können, und behauptet, sein Fleisch sei durch die Kraft seiner Göttlichkeit so fest gefügt, dass es in Ewigkeit bestehen könne\. Deshalb wird er ‚der Stehende‘ genannt, als könne er durch keine Vergänglichkeit zugrunde gehen\.

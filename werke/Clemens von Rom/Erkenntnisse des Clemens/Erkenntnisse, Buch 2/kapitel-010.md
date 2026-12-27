@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 2 – Kapitel 10
+# Erkenntnisse, Buch 2 – Kapitel 10: Simons Vertraute verbreiten wissentlich Lügen, und schon vor den versprochenen Taten gilt er manchen als Gott
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-2#kapitel-ce6813c4-9efa-4a1d-80cb-08dd12f1415a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als er jedoch von der Erzeugung der Triebe und der Durchbohrung des Berges sprach, war ich verwirrt, weil er uns, in die er scheinbar Vertrauen setzte, täuschen wollte\. Denn wir wussten, dass diese Dinge bereits seit den Tagen unserer Väter existierten, obwohl er behauptete, sie kürzlich selbst vollbracht zu haben\. Obwohl wir diese Gräueltaten von ihm hörten und sogar noch schlimmere, folgten wir dennoch seinen Verbrechen und ließen zu das andere durch ihn getäuscht werden, indem wir viele Lügen zu seinen Gunsten erzählten\. Und all dies geschah, bevor er auch nur eines der Dinge getan hatte, die er versprochen hatte, sodass er, obwohl er noch nichts vollbracht hatte, von einigen bereits für einen Gott gehalten wurde\.
+Als er das von den hervorgebrachten Trieben und dem durchbohrten Berg erzählte, war ich fassungslos, dass er selbst uns hinters Licht führen wollte, denen er sich doch zu empfehlen und anzuvertrauen schien\. Wir wussten nämlich, dass diese Dinge schon seit den Tagen unserer Vorfahren bestanden, obwohl er behauptete, sie erst kürzlich selbst vollbracht zu haben\. Obwohl wir also diese Schandtaten von ihm hörten – und noch schlimmere dazu –, folgten wir dennoch selbst seinen Verbrechen, ließen zu, dass andere von ihm betrogen wurden, und logen sogar viel zu seinen Gunsten\. Und das alles noch bevor er auch nur etwas von dem getan hatte, was er versprochen hatte, sodass er von manchen schon für einen Gott gehalten wurde, obwohl er noch gar nichts vollbracht hatte\.

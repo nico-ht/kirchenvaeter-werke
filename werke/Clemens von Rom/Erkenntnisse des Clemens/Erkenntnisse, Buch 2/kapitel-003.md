@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 2 – Kapitel 3
+# Erkenntnisse, Buch 2 – Kapitel 3: Petrus erkundigt sich nach Simon, um die Worte der Unsterblichkeit keinem Unwürdigen anzuvertrauen
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,9 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-2#kapitel-428a7eba-f919-4958-80c4-08dd12f1415a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da freute sich Petrus, als er hörte, dass ich den Sinn seiner Rede verstanden hatte und dass er sie zu unserem Nutzen gegeben hatte\. Er lobte mich um mich zu ermutigen und anzuspornen, und begann dann mit der folgenden Rede: „Es scheint mir passend und notwendig zu sein, eine Diskussion über die Dinge zu führen, die unmittelbar bevorstehen, damit meine ich Simon\. Denn ich möchte wissen, was für ein Mensch er ist und wie er sich verhält\. Wenn also jemand von euch etwas über ihn weiß, soll er es mir unbedingt mitteilen\. Es ist wichtig, diese Dinge im Voraus zu wissen, denn wenn wir den Auftrag haben, dass wir, wenn wir in eine Stadt eintreten, zuerst herausfinden sollten, wer in ihr würdig ist, damit wir bei ihm essen können, wie viel angemessener ist es, dass wir herausfinden, wer oder was für ein Mann derjenige ist, dem die Worte der Unsterblichkeit anvertraut werden sollen\! Denn wir sollten vorsichtig sein, ja, äußerst vorsichtig, dass wir unsere Perlen nicht vor die Schweine werfen
+Petrus nahm es erfreut auf, dass ich den Sinn seiner Einleitung verstanden hatte, die er zu unserem Nutzen vorangestellt hatte\. Er lobte mich – zweifellos um mich zu ermutigen und anzuspornen – und begann dann mit seiner eigentlichen Rede: „Es scheint mir jetzt passend und nötig, einiges über das zu besprechen, was unmittelbar bevorsteht, nämlich über Simon\. Ich möchte gern wissen, welchen Charakter er hat und wie er lebt\. Wenn jemand von euch das weiß, soll er nicht zögern, es mir zu sagen\. Es ist nämlich wichtig, das vorher zu wissen\. Denn wenn wir den Auftrag haben, dass wir, wenn wir in eine Stadt kommen, zuerst herausfinden sollen, wer darin würdig ist[^bible-aface289-f48e-5c4d-971e-d29554dec2fb], damit wir bei ihm essen können, wie viel mehr gehört es sich dann zu wissen, wer und was für ein Mensch der ist, dem die Worte der Unsterblichkeit anvertraut werden sollen? Wir müssen nämlich sehr, ja äußerst sorgfältig darauf achten, dass wir unsere Perlen nicht vor die Schweine werfen[^bible-5742a879-0ff1-559c-b3e9-07fefe38625f]\.
+
+## Bibelverweise
+
+[^bible-5742a879-0ff1-559c-b3e9-07fefe38625f]: Mt 7,6
+[^bible-aface289-f48e-5c4d-971e-d29554dec2fb]: Mt 10,11
