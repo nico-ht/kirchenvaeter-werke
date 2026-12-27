@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 7 – Kapitel 31
+# Erkenntnisse, Buch 7 – Kapitel 31: Beim Wiedersehen mit ihren totgeglaubten Söhnen fällt die Mutter vor Freude in Ohnmacht
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-7#kapitel-d5013cef-8eeb-4860-2045-08dd2595307e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Während sie noch sprach, konnten meine Brüder sich nicht länger zurückhalten\. Sie stürzten in die Arme ihrer Mutter, weinten viele Tränen und küssten sie\. Doch sie fragte: „Was bedeutet das?“ Da sagte Petrus: „Sei nicht beunruhigt, o Frau; sei fest\. Das sind deine Söhne Faustinus und Faustus, von denen du dachtest, sie seien im Meer umgekommen\. Wie sie jedoch lebendig sind, wie sie in jener schrecklichen Nacht entkommen konnten und wie der eine von ihnen Niceta und der andere Aquila heißt, werden sie dir selbst erklären können, und wir werden es auch zusammen mit dir hören\.“ Als Petrus dies gesagt hatte, fiel unsere Mutter in Ohnmacht, überwältigt von übergroßer Freude\. Nach einiger Zeit, als sie wieder zu sich kam, sagte sie: „Ich bitte euch, geliebte Söhne, erzählt mir, was euch seit jener düsteren und grausamen Nacht widerfahren ist\.“
+Als sie das sagte, konnten meine Brüder sich nicht länger zurückhalten, stürzten unter vielen Tränen in die Arme ihrer Mutter und küssten sie\. Sie aber fragte: „Was hat das zu bedeuten?“ Da sagte Petrus: „Erschrick nicht, Frau, bleib gefasst\! Das sind Faustinus und Faustus, deine Söhne, von denen du sagtest, sie seien in der Tiefe umgekommen\. Wie sie aber am Leben geblieben sind, wie sie in jener furchtbaren Nacht aus der Tiefe entkommen sind und wie der eine von ihnen zu dem Namen Niketa und der andere zu dem Namen Aquila kam, das können sie dir selbst erzählen, und wir hören es zusammen mit dir\.“ Als Petrus das sagte, brach unsere Mutter von übergroßer Freude überwältigt zusammen\. Als sie schließlich wieder zu sich kam und sich gefasst hatte, sagte sie: „Ich bitte euch, meine liebsten Söhne, erzählt mir, was euch nach jener tödlichen und grausamen Nacht geschehen ist\.“

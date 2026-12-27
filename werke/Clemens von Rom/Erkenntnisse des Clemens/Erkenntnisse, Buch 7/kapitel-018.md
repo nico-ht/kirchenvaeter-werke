@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 7 – Kapitel 18
+# Erkenntnisse, Buch 7 – Kapitel 18: Weil beide hilflos sind, erbittet die Bettlerin einen schmerzlosen Tod für sich und ihre gelähmte Gastgeberin
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-7#kapitel-60f6cc36-0b2b-4a93-2038-08dd2595307e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Um euch nicht mit einer langen und nutzlosen Geschichte aufzuhalten, lebte ich gerne mit ihr zusammen, wegen der treuen Zuneigung, die sie für ihren Mann bewahrte\. Doch nicht lange danach wurden meine Hände, unglückliche Frau, die ich war, von quälendem Hunger zerrissen und kraftlos\. Diejenige, die mich aufgenommen hatte, fiel in Lähmung und liegt nun zu Hause im Bett\. Auch die Zuneigung der Frauen, die mir früher Mitleid entgegenbrachten, erlosch\. Wir sind beide hilflos\. Ich, wie ihr seht, sitze hier und bettle; und wenn ich etwas bekomme, reicht eine Mahlzeit für zwei Elende\. Siehe, nun du hast genug von meinen Angelegenheiten gehört\. Warum zögerst du, dein Versprechen zu erfüllen und mir ein Mittel zu geben, durch das wir beide unser elendes Leben ohne Qual beenden können?“
+Um es nicht unnötig in die Länge zu ziehen: Ich wohnte gern bei ihr wegen der treuen Liebe, die sie ihrem Mann bewahrt hatte\. Doch nicht lange danach wurden mir Unglücklichen die Hände gelähmt, die ich mir zuvor mit Bissen zerfleischt hatte, und die Frau, die mich aufgenommen hatte, erlitt eine Lähmung und liegt zu Hause im Bett\. Bei jenen Frauen aber, die früher Mitleid hatten, erkaltete die Anteilnahme\. Wir beide sind hilflos, ich sitze wie du siehst hier und bettle um Almosen, und wenn ich überhaupt etwas bekomme, ist das die einzige Nahrung für uns zwei Unglückliche\. Nun hast du genug von meinem Schicksal gehört – warum zögerst du jetzt noch, einzulösen, was du versprochen hast, und mir das Mittel zu geben, mit dem wir beide, wie du sagst, ohne Qual diesem elenden Leben ein Ende setzen können?“

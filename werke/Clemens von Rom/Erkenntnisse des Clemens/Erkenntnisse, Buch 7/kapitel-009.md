@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 7 – Kapitel 9
+# Erkenntnisse, Buch 7 – Kapitel 9: Die Suche nach Clemens’ Mutter und Brüdern ergibt, dass sie Athen nie erreicht haben
 
 Autor: Clemens von Rom
 
@@ -7,6 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-7#kapitel-1a506b8e-b023-455f-202f-08dd2595307e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Dann setzte mein Vater, der seine Söhne zärtlich liebte, sie mit ihrer Mutter auf ein Schiff und sandte sie nach Athen, um dort ausgebildet zu werden, mit Sklaven und Dienstmädchen sowie einem ausreichenden Geldbetrag\. Mich behielt er nur, um ihm Trost zu spenden, und ich war dankbar, dass die Vision mir nicht auch befohlen hatte, mit meiner Mutter zu gehen\.
-
-Am Ende eines Jahres sandte mein Vater Männer nach Athen mit Geld für sie, um auch zu erfahren, wie es ihnen ging; doch die Gesandten kehrten nie zurück\. Im dritten Jahr sandte mein betrübter Vater erneut andere Männer mit Geld, die im vierten Jahr zurückkamen und berichteten, dass sie weder meine Mutter noch meine Brüder gesehen hatten, dass sie Athen nie erreicht hatten und dass keine Spur von denjenigen gefunden worden war, die mit ihnen gewesen waren\.
+Da gab mein Vater, der seine Söhne zärtlich liebte, ihnen Sklaven und Mägde mit, stattete sie ausreichend mit Geld aus, setzte die Söhne samt ihrer Mutter auf ein Schiff und schickte sie zur Ausbildung nach Athen\. Mich allein behielt er als Sohn zum Trost bei sich und war zumindest dafür dankbar, dass der Traum nicht auch mir befohlen hatte, zusammen mit der Mutter abzureisen\. Nach einem vollen Jahr schickte mein Vater Leute mit Geld zu ihnen nach Athen, da er zugleich erfahren wollte, wie es ihnen ging – doch die Abgesandten kehrten nicht zurück\. Im dritten Jahr schickte mein tief betrübter Vater erneut andere mit Geld los\. Sie kamen im vierten Jahr zurück und meldeten, dass sie weder meine Mutter noch meine Brüder gesehen hatten, dass diese überhaupt nie in Athen angekommen waren und dass nirgendwo auch nur eine Spur von jemandem gefunden wurde, der bei ihnen gewesen war\.

@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 7 – Kapitel 20
+# Erkenntnisse, Buch 7 – Kapitel 20: Petrus erzählt der Bettlerin aus Mitgefühl von der verschwundenen Familie seines römischen Gefährten
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-7#kapitel-b2e2d565-44e4-4af0-203a-08dd2595307e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Dann begann Petrus, unfähig zur Täuschung und von Mitgefühl bewegt, zu sagen: „Es gibt einen jungen Mann unter denen, die mir aus Glauben und der Bewegung folgen\. Er ist römischer Bürger und erzählte mir, dass er einen Vater und zwei Zwillingsbrüder hatte, von denen keiner mehr übrig ist\. ‚Meine Mutter‘, sagte er, ‚sah, wie ich von meinem Vater erfuhr, eine Vision, dass sie für eine Zeit mit ihren Zwillingssöhnen die römische Stadt verlassen sollte, sonst würden sie durch einen schrecklichen Tod umkommen\. Und als sie gegangen war, wurde sie nie wieder gesehen\.‘ Danach machte sich sein Vater auf, um nach seiner Frau und seinen Söhnen zu suchen, und ging ebenfalls verloren\.“
+Da begann Petrus, der nicht lügen konnte und von Mitleid bewegt war, zu erzählen: „Unter denen, die mir um des Glaubens und unserer Lehre willen folgen, ist ein junger Mann, ein römischer Bürger, der mir erzählte, er habe einen Vater und zwei Zwillingsbrüder gehabt, von denen ihm keiner mehr geblieben ist\. ‚Meine Mutter‘, sagte er, ‚hatte, wie ich von meinem Vater erfuhr, einen Traum, sie solle die Stadt Rom mit ihren beiden Zwillingskindern auf Zeit verlassen, damit sie nicht auf verderbliche Weise zugrunde gingen\. Als sie fortgezogen war, ist sie nirgendwo auf der Erde mehr aufgetaucht\.‘ Sein Vater aber machte sich danach auf, um Frau und Söhne zu suchen, und auch er ist verschollen\.“

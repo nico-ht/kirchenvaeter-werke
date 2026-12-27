@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 7 – Kapitel 12
+# Erkenntnisse, Buch 7 – Kapitel 12: Beim Besuch der Kunstwerke auf Aradus sollen die Gefährten nicht als Gruppe auffallen
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-7#kapitel-f0ab3e02-9c78-4e76-2032-08dd2595307e).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nachdem einer der Anwesenden Petrus bat, am nächsten Tag zu einer benachbarten Insel namens Aradus zu fahren, die nicht mehr als sechs Furlongs entfernt war, um ein wunderbares Werk zu sehen, nämlich riesige Säulen aus Weinstockholz, stimmte Petrus zu, da er sehr gefällig war\. Er wies uns jedoch an, dass wir, wenn wir das Schiff verließen, uns nicht alle zusammen drängten, um es zu sehen: „Denn“, sagte er, „ich möchte nicht, dass ihr von der Menge bemerkt werdet\.“ Als wir am nächsten Tag also nach einer Stunde mit dem Schiff die Insel erreichten, eilten wir sofort zu dem Ort, wo die wunderbaren Säulen standen\. Sie waren in einem bestimmten Tempel aufgestellt, in dem sich sehr prächtige Werke von Phidias befanden, auf die jeder von uns gebannt blickte\.
+Nach diesen Worten bat einer der Umstehenden Petrus, wir möchten am nächsten Tag recht früh zur nahe gelegenen Insel namens Arados übersetzen, die nicht mehr als sechs Stadien entfernt lag, um dort ein staunenswertes Werk zu besichtigen: gewaltige Säulen aus Rebenholz\. Da Petrus überaus freundlich war, stimmte er zu, ermahnte uns aber, nach dem Aussteigen aus dem Schiff nicht alle zusammen dorthin zu strömen, um sie anzuschauen: „Denn ich will nicht“, sagte er, „dass ihr in der Menge auffallt\.“ Als wir also am nächsten Tag zu Schiff in kürzester Zeit auf die Insel gelangt waren, eilten wir sofort zu dem Ort, an dem die wunderbaren Säulen standen\. Sie befanden sich in einem Tempel, in dem es auch großartige Werke des Phidias gab, deren Anblick jeden von uns gebannt festhielt\.
