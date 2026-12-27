@@ -1,4 +1,4 @@
-# Verschreibung gegen Häretiker – Kapitel 18
+# Verschreibung gegen Häretiker – Kapitel 18: Der Schriftstreit lässt Zweifelnde ratlos, weil beide Seiten Wahrheit beanspruchen und einander Verfälschung vorwerfen
 
 Autor: Tertullian
 
@@ -7,4 +7,4 @@ Autor: Tertullian
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/tertullian/verschreibung-gegen-haeretiker#kapitel-d064f1df-60a8-4e44-a96d-08dd1c831870).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Was den Mann betrifft, wegen dem ihr die Diskussion über die Schriften beginnt, ihn zu stärken, wenn er von Zweifeln geplagt wird, frage ich: Wird er sich der Wahrheit zuwenden oder eher den häretischen Meinungen? Da er sieht, dass ihr keinen Fortschritt gemacht habt, während die andere Seite in der Leugnung und Verteidigung auf gleicher Höhe mit euch steht, wird er, zumindest auf ähnlichem Stand, in seiner Unsicherheit aus der Diskussion hervorgehen, ohne zu wissen, welche Seite er als häretisch beurteilen soll\. Zweifellos sind sie auch in der Lage, uns diese Dinge entgegenzuhalten\. Es ist in der Tat eine notwendige Konsequenz, dass sie so weit gehen, zu behaupten, die Verfälschungen der Schriften und deren falsche Auslegungen seien eher von uns eingeführt worden, da sie, ebenso wie wir, behaupten, die Wahrheit sei auf ihrer Seite\.
+Und jener andere – falls es jemanden gibt, um dessentwillen du in das Streitgespräch über die Schriften hinabsteigst, um ihn, den Zweifelnden, zu festigen –, wird er sich dann der Wahrheit oder nicht vielmehr den Häresien zuwenden? Gerade dadurch verunsichert, dass er sieht, wie du nichts ausgerichtet hast, während die Gegenseite mit gleichem Einsatz bestreitet und verteidigt und die Lage zumindest unentschieden bleibt, wird er nach dem Wortgefecht noch unsicherer weggehen und nicht wissen, welche Seite er überhaupt für die Häresie halten soll\. Genau das können natürlich auch sie selbst gegen uns umkehren\. Denn zwangsläufig behaupten auch sie, vielmehr würden von uns Schriftfälschungen und erlogene Auslegungen eingeschleppt, da sie ja ebenso die Wahrheit für sich beanspruchen\.

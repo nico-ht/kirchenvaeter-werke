@@ -1,4 +1,4 @@
-# Verschreibung gegen Häretiker – Kapitel 31
+# Verschreibung gegen Häretiker – Kapitel 31: Das Gleichnis von Weizen und Unkraut zeigt: Häresien verfälschen die zuvor vom Herrn überlieferte Wahrheit
 
 Autor: Tertullian
 
@@ -7,4 +7,9 @@ Autor: Tertullian
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/tertullian/verschreibung-gegen-haeretiker#kapitel-70c4b6cd-4e83-4182-a97a-08dd1c831870).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Doch lasst mich von der Abschweifung zurückkehren zum Prinzip der Wahrheit und zur Widerlegung späterer Falschheiten, wobei ich auch auf die Unterstützung jener Parabel zurückgreife, in der der Herr zuerst den guten Weizen sät, aber danach der Feind, der Teufel, kommt und die Verfälschung der unfruchtbaren Unkräuter sät\. Denn dies bedeutet treffend die Unterscheidung zwischen den Lehren, da das Wort Gottes auch an anderer Stelle mit Samen verglichen wird\. So ist aus der Reihenfolge selbst offensichtlich: Das dass, was zuerst überliefert wurde, vom Herrn kommt und wahr ist; Und das, was später eingeführt wurde, fremd und falsch ist\. Dieses Prinzip wird allen späteren Häresien standhalten, die keine bleibende Qualität des verwandten Wissens enthalten – um die Wahrheit für sich zu beanspruchen\.
+Doch ich kehre von diesem Exkurs zurück, um den Vorrang der Wahrheit und das Nachhinken der Lüge zu erörtern – gestützt auch auf jenes Gleichnis, das den guten Weizensamen, vom Herrn gesät, an den Anfang stellt, die Verfälschung durch Wildhafer, ein unfruchtbares Gras, aber erst später durch den Feind, den Teufel, dazwischenbringen lässt[^bible-24ccff5d-ecdf-53a5-bba2-0fadeabbd223]\. Denn das Gleichnis bildet genau den Unterschied zwischen den Lehren ab, weil das Wort Gottes auch anderswo mit Samen verglichen wird[^bible-546fc4d2-a52e-532a-b203-60f254e7a5d8]\. So zeigt sich schon an der bloßen Reihenfolge: Was zuerst überliefert wurde, stammt vom Herrn und ist wahr, was dagegen später eingeschleust wurde, ist fremd und falsch\. Dieser Spruch bleibt gegen alle späteren Häresien bestehen, denen keine auf ein gutes Gewissen gegründete Sicherheit zusteht, um die Wahrheit für sich zu beanspruchen\.
+
+## Bibelverweise
+
+[^bible-24ccff5d-ecdf-53a5-bba2-0fadeabbd223]: Mt 13,24–Mt 13,25
+[^bible-546fc4d2-a52e-532a-b203-60f254e7a5d8]: Lk 8,11
