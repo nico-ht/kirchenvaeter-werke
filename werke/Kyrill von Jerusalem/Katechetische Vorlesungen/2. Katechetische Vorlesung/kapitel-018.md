@@ -1,4 +1,4 @@
-# 2\. Katechetische Vorlesung – Kapitel 18
+# 2\. Katechetische Vorlesung – Kapitel 18: Gott züchtigt Nebukadnezar zu seiner Rettung und gibt ihm nach seiner Umkehr die Königswürde zurück
 
 Autor: Kyrill von Jerusalem
 
@@ -7,8 +7,9 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/2-katechetische-vorlesung#kapitel-177e3151-2e1a-44b7-dcea-08dd30bdeab5).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Du hast die Größe seiner bösen Taten gesehen: Komm nun zur Güte Gottes\. Er wurde in ein wildes Tier verwandelt, er lebte in der Wüste, er wurde gegeißelt, damit er gerettet werden könnte\. Er hatte Krallen wie ein Löwe; denn er war ein Zerstörer des Heiligtums\. Er hatte eine Löwenmähne; denn er war ein raubgieriger und brüllender Löwe\. Er fraß Gras wie ein Ochse; denn ein brutales Tier war er, das nicht wusste, wer ihm das Königreich gegeben hatte\. Sein Körper war nass vom Tau; denn nachdem er das Feuer gesehen hatte, das durch den Tau gelöscht wurde, glaubte er nicht\. Und was geschah? „Nach diesem hob ich, Nebukadnezar, meine Augen zum Himmel und lobte den Höchsten und pries den ewig Lebenden…“[^bible-bcb7932a-7c58-4d62-a88d-0e8c4b03f57f] Als er also den Höchsten erkannte, diese Worte des Dankes an Gott richtete, umkehrte und seine eigene Schwäche erkannte, gab Gott ihm die Ehre des Königreichs zurück\.
+Du hast das Ausmaß seiner Untaten gesehen — komm nun zur Menschenfreundlichkeit Gottes\! Er verwilderte wie ein Tier, lebte in der Wüste und wurde gegeißelt, damit er gerettet würde\. Er hatte Krallen wie ein Löwe, denn er hatte gierig nach dem Heiligen gegriffen\. Er hatte Haare wie Löwen, denn er war ein reißender und brüllender Löwe[^bible-2627328c-41a2-5439-8bd6-0951f2a830b4]\. Er fraß Gras wie ein Rind, denn er war ein Tier und kannte den nicht, der ihm das Königreich gegeben hatte\. Sein Körper wurde vom Tau benetzt, weil er zuvor gesehen hatte, wie das Feuer vom Tau gelöscht wurde, und dennoch nicht geglaubt hatte\. Und was geschieht? „Danach“, sagt er, „hob ich, Nebukadnezar, meine Augen zum Himmel auf, pries den Höchsten und lobte und verherrlichte den, der in alle Ewigkeit lebt\.[^bible-bfb415cd-fda9-56f4-82c0-dfb42978882d]“ Weil er also den Höchsten erkannte, Worte des Dankes zu Gott emporsandte, bereute, was er getan hatte, und seine eigene Schwäche einsah, gab Gott ihm die Ehre seines Königreichs zurück\.
 
 ## Bibelverweise
 
-[^bible-bcb7932a-7c58-4d62-a88d-0e8c4b03f57f]: Dan 4,34–Dan 4,35
+[^bible-2627328c-41a2-5439-8bd6-0951f2a830b4]: Ps 22,14
+[^bible-bfb415cd-fda9-56f4-82c0-dfb42978882d]: Dan 4,31

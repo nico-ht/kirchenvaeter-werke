@@ -1,4 +1,4 @@
-# 2\. Katechetische Vorlesung – Kapitel 20
+# 2\. Katechetische Vorlesung – Kapitel 20: Von Herzen bekennen, um Vergebung zu empfangen, des himmlischen Geschenks würdig zu werden und das Himmelreich zu erben
 
 Autor: Kyrill von Jerusalem
 
@@ -7,4 +7,4 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/2-katechetische-vorlesung#kapitel-b33a7170-171a-485f-dcec-08dd30bdeab5).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Habt daher, Brüder, viele Beispiele von denen, die gesündigt, umgekehrt und gerettet wurden\. Bekennet euch auch ihr von Herzen vor dem Herrn, damit ihr sowohl die Vergebung eurer früheren Sünden empfangt als auch als würdig des himmlischen Geschenks erachtet werdet und das himmlische Königreich mit allen Heiligen in Christus Jesus erbt; dem sei die Ehre von Ewigkeit zu Ewigkeit\. Amen\.
+Da wir also, Brüder, so viele Vorbilder von Menschen haben, die gesündigt haben, umgekehrt sind und gerettet wurden, bekennt auch ihr bereitwillig vor dem Herrn, damit ihr Vergebung für eure früheren Sünden empfangt, der himmlischen Gabe gewürdigt werdet und mit allen Heiligen das himmlische Reich erbt — in Christus Jesus, dem die Herrlichkeit gehört in alle Ewigkeit\. Amen\.

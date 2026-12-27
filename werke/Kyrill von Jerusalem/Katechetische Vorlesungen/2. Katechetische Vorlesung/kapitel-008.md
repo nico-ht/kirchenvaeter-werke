@@ -1,4 +1,4 @@
-# 2\. Katechetische Vorlesung – Kapitel 8
+# 2\. Katechetische Vorlesung – Kapitel 8: Gott verzögerte die Sintflut um hundert Jahre, um den Menschen Zeit zur Buße zu geben
 
 Autor: Kyrill von Jerusalem
 
@@ -7,4 +7,4 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/2-katechetische-vorlesung#kapitel-1cc8cc21-d5bd-4b76-dce0-08dd30bdeab5).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Selbst dies war wahrhaftig Güte in Gott, doch im Vergleich zu dem, was folgt, noch gering\. Denn bedenke, was in den Tagen Noahs geschah\. Die Riesen sündigten, und viel Gottlosigkeit breitete sich über die Erde aus, und deshalb sollte die Flut über sie kommen\. Im fünfhundertsten Jahr äußert Gott Seine Drohung; aber im sechshundertsten Jahr brachte Er die Flut über die Erde\. Siehst du die Weite von Gottes Güte, die sich über einhundert Jahre erstreckt? Hätte Er nicht sofort das tun können, was Er nach diesen einhundert Jahren tat? Doch Er verlängerte die Zeit absichtlich und gewährte eine Frist zur Buße\. Siehst du die Güte Gottes? Und wenn die Menschen jener Zeit Buße getan hätten, hätten sie die Güte Gottes nicht verpasst\.
+Auch das ist wahrhaftig Menschenfreundlichkeit Gottes, aber noch gering im Vergleich zu dem, was nun folgt\. Denk nur an die Ereignisse zur Zeit Noahs\! Die Riesen sündigten, und große Gesetzlosigkeit ergoss sich damals über die Erde, sodass ihretwegen die Sintflut hereinbrechen sollte\. Und im 500\. Jahr spricht Gott die Drohung aus, doch erst im 600\. Jahr brachte er die Sintflut über die Erde\. Siehst du die Weite der Menschenfreundlichkeit Gottes, die sich über hundert Jahre erstreckt? Hätte er denn das, was er damals nach den hundert Jahren tat, nicht auch sofort tun können? Aber er zögerte es absichtlich hinaus, um eine Frist für die Umkehr zu gewähren\. Siehst du die Güte Gottes? Und wenn die Menschen damals umgekehrt wären, hätten sie die Menschenfreundlichkeit Gottes nicht verfehlt\.

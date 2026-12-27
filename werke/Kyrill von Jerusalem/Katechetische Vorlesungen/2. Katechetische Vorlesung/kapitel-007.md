@@ -1,4 +1,4 @@
-# 2\. Katechetische Vorlesung – Kapitel 7
+# 2\. Katechetische Vorlesung – Kapitel 7: Gottes Langmut an Adam und Kain: Er straft, lässt sie aber am Leben und eröffnet Raum zur Buße
 
 Autor: Kyrill von Jerusalem
 
@@ -7,4 +7,8 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/2-katechetische-vorlesung#kapitel-4c45a389-1e98-4a38-dcdf-08dd30bdeab5).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Möchtest du die Güte Gottes sehen, o du, der du kürzlich zum Unterricht gekommen bist? Möchtest du die Güte Gottes und die Fülle Seiner Langmut erkennen? Höre von Adam\. Adam, der erste von Gott geschaffene Mensch, übertrat das Gebot: Hätte Er ihn nicht sofort mit dem Tod bestrafen können? Sieh jedoch, was der Herr in Seiner großen Liebe zu den Menschen tat\. Er verbannte ihn aus dem Paradies, denn wegen der Sünde war er unwürdig, dort zu leben; aber Er lässt ihn gegenüber dem Paradies wohnen, damit er, indem er sieht, woher er gefallen ist und in welchen Zustand er herabgebracht wurde, später durch Buße gerettet werden kann\. Kain, der erstgeborene Mensch, wurde zum Mörder seines Bruders, der Erfinder des Bösen, der erste Autor von Morden und der erste Neidische\. Doch nachdem er seinen Bruder erschlagen hatte, wozu wird er verurteilt? „Seufzend und zitternd sollst du auf der Erde sein\.“ Wie groß ist das Vergehen, wie leicht das Urteil\!
+Willst du die Menschenfreundlichkeit Gottes sehen, du, der du erst vor Kurzem zur Katechese gekommen bist? Willst du die Menschenfreundlichkeit Gottes und die Fülle seiner Langmut sehen? Hör von Adam\! Adam, der erstgeschaffene Mensch Gottes, war ungehorsam\. Hätte Gott nicht sofort den Tod über ihn bringen können? Doch sieh, was der überaus menschenfreundliche Herr tut\! Er vertreibt ihn zwar aus dem Paradies, denn wegen seiner Sünde war er nicht mehr würdig, dort zu bleiben\. Er lässt ihn aber gegenüber dem Paradies wohnen, damit er sieht, woher er gefallen ist und aus welchem Zustand er in welchen hinabgestürzt ist, und so schließlich durch Umkehr gerettet wird\. Kain, der erstgeborene Mensch, wurde zum Brudermörder, zum Erfinder des Bösen, zum Urheber der Morde und zum ersten Neider\. Doch als er seinen Bruder erschlagen hatte, zu welcher Strafe wird er verurteilt? „Stöhnend und zitternd wirst du auf der Erde sein\.[^bible-74a72059-e048-5061-a5af-0f1efd6b5331]“ Groß war die Sünde, und klein war das Urteil\.
+
+## Bibelverweise
+
+[^bible-74a72059-e048-5061-a5af-0f1efd6b5331]: Gen 4,12
