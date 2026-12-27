@@ -7,7 +7,7 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/15-katechetische-vorlesung#kapitel-c2c4d86a-62ec-42fa-74b6-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Du hast auch dieses Zeichen: „Und dieses Evangelium vom Reich wird in der ganzen Welt als Zeugnis für alle Völker verkündet werden, und dann wird das Ende kommen\.[^bible-d24f9620-26e9-4334-a282-2faed5255abe]“ Und wie wir sehen, ist jetzt fast die ganze Welt von der Lehre Christi erfüllt\.
+Du hast auch noch dieses Zeichen: „Und dieses Evangelium vom Reich wird auf der ganzen bewohnten Erde verkündet werden zum Zeugnis für alle Völker, und dann wird das Ende kommen\.[^bible-d24f9620-26e9-4334-a282-2faed5255abe]“ Und wie wir sehen, ist fast die ganze Welt bereits von der Lehre über Christus erfüllt\.
 
 ## Bibelverweise
 

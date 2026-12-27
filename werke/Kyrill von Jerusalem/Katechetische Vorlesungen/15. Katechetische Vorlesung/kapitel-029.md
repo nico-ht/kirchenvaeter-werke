@@ -7,7 +7,7 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/15-katechetische-vorlesung#kapitel-21ae6ad6-b558-46c4-74cb-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und willst du wissen, wie diejenigen, die das Gegenteil lehren, einem solchen Wahnsinn verfallen sind? Sie verstehen jenes gute Wort des Apostels falsch: „Denn er muss herrschen, bis er alle Feinde unter seine Füße gelegt hat[^bible-81b3300d-c879-48dd-a69d-7b9a8e3a0420]\.“ Sie sagen, er werde aufhören zu herrschen, wenn ihm seine Feinde unter die Füße gelegt sind[^bible-81b3300d-c879-48dd-a69d-7b9a8e3a0420]\. Das ist eine falsche und törichte Behauptung\. Denn wenn er schon König ist, bevor er seine Feinde unterworfen hat, wie sollte er dann nicht erst recht König sein, nachdem er die Herrschaft über sie erlangt hat?
+Und willst du wissen, wie diejenigen, die das Gegenteil lehren, in einen solchen Wahnsinn geraten sind? Sie haben das gute Wort des Apostels schlecht gelesen: „Denn er muss als König herrschen, bis er alle seine Feinde unter seine Füße gelegt hat\.[^bible-81b3300d-c879-48dd-a69d-7b9a8e3a0420]“ Und sie sagen: Wenn die Feinde unter seine Füße gelegt sind, herrscht er nicht mehr als König\. Das sagen sie falsch und dumm\! Denn wer schon als König herrscht, bevor er seine Feinde niedergerungen hat – wie sollte der nicht erst recht herrschen, nachdem er die Feinde überwältigt hat?
 
 ## Bibelverweise
 

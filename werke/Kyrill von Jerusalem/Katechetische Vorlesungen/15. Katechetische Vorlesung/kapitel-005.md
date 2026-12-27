@@ -7,7 +7,7 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/15-katechetische-vorlesung#kapitel-9dca815e-02d8-4156-74b3-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Gebt acht, dass euch niemand in die Irre führt\. Denn viele werden in meinem Namen kommen und sagen: ‚Ich bin der Christus‘, und sie werden viele in die Irre führen\.[^bible-53f8e676-9c33-4e50-9cef-989d65479ea6]“ Das ist zum Teil eingetreten\. Denn schon Simon Magus hat das gesagt, ebenso Menander und einige andere gottlose Anführer der Häresie; andere werden es in unseren Tagen oder nach uns sagen\.
+„Gebt acht, dass euch niemand verführt\. Denn viele werden unter meinem Namen kommen und sagen: ‚Ich bin der Christus‘, und sie werden viele verführen\.[^bible-53f8e676-9c33-4e50-9cef-989d65479ea6]“ Das ist zum Teil schon eingetroffen\. Denn das haben bereits Simon der Magier, Menander und einige andere der gottlosen Sektenführer behauptet\. Andere werden es zu unserer Zeit oder auch nach uns behaupten\.
 
 ## Bibelverweise
 
