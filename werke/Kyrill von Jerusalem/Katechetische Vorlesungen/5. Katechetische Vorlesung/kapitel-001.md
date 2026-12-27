@@ -7,9 +7,11 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/5-katechetische-vorlesung#kapitel-f19f1d9d-5404-4a8e-51ff-08dd5c1adbb2).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Vom Glauben\. „Der Glaube aber ist die Substanz der Dinge, die man hofft, die Überzeugung von Dingen, die man nicht sieht\.“[^bible-d850bd91-36d9-4ebb-8eff-2591cf102ef9] Durch ihn haben die Alten ein gutes Zeugnis erhalten\. Wie groß ist die Würde, die der Herr dir verleiht, wenn Er dich vom Stand der Katechumenen in den der Gläubigen erhebt\! Der Apostel Paulus zeigt dies, wenn er bekräftigt: „Gott ist treu, durch den ihr in die Gemeinschaft Seines Sohnes Jesus Christus berufen worden seid\.“[^bible-d35291a0-313e-4ba8-8b27-beea82c37f79] Da Gott als treu bezeichnet wird, erhältst auch du, indem du diesen Titel annimmst, eine große Würde\. Denn wie Gott als gut, gerecht und allmächtig sowie als Schöpfer des Universums bezeichnet wird, so wird Er auch als treu bezeichnet\. Überlege daher, zu welcher Würde du aufsteigst, da du Teil eines göttlichen Titels wirst\.
+Fünfte Katechese an die Taufbewerber, frei vorgetragen in Jerusalem\. Über den Glauben\. Und Lesung aus dem Hebräerbrief: „Der Glaube aber ist die feste Grundlage erhoffter Dinge, ein Beweis für das, was man nicht sieht\. Denn in ihm haben die Alten ein gutes Zeugnis erhalten[^bible-d55d366c-7738-5a9d-be43-b31d77f9fbd0]“ und so weiter\.
+
+Welch große Würde der Herr euch verleiht, wenn ihr aus dem Stand der Katechumenen in den der Gläubigen versetzt werdet, macht der Apostel Paulus deutlich, wenn er sagt: „Treu ist Gott, durch den ihr berufen worden seid in die Gemeinschaft seines Sohnes Jesus Christus\.[^bible-d35291a0-313e-4ba8-8b27-beea82c37f79]“ Denn da Gott treu genannt wird, empfängst auch du diese Bezeichnung und erhältst damit eine große Würde\. Denn wie Gott gut, gerecht, allmächtig und Schöpfer des Alls genannt wird, so auch treu\. Bedenke also, zu welcher Würde du aufsteigst, da du an einer Bezeichnung Gottes Anteil bekommen sollst\.
 
 ## Bibelverweise
 
 [^bible-d35291a0-313e-4ba8-8b27-beea82c37f79]: 1Kor 1,9
-[^bible-d850bd91-36d9-4ebb-8eff-2591cf102ef9]: Hebr 11,1
+[^bible-d55d366c-7738-5a9d-be43-b31d77f9fbd0]: Hebr 11,1–Hebr 11,2
