@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 4 – Kapitel 26
+# Erkenntnisse, Buch 4 – Kapitel 26: Abtrünnige Engel begründen den Götzendienst und geben ihre Dienste am Laster als magisch erzwungen aus
 
 Autor: Clemens von Rom
 
@@ -7,6 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-4#kapitel-28f12272-26fb-48a8-dae6-08dd0e6866b6).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da ihr nun noch nicht versteht, wie große Dunkelheit der Unwissenheit euch umgibt, möchte ich euch zunächst erklären, woher der Götzendienst in dieser Welt stammt\. Mit „Götzen“ meine ich jene leblosen Bilder, die ihr anbetet, sei es aus Holz, Ton, Stein, Messing oder anderen Metallen\. Der Ursprung dieser Dinge war folgender: Bestimmte Engel, die ihren rechtmäßigen Platz verlassen hatten, begannen, die Laster der Menschen zu begünstigen und in gewissem Maße unwürdige Hilfe für ihre Begierden zu leisten, um auf diese Weise ihren eigenen Vergnügungen nachzugehen\.
-
-Um nicht den Anschein zu erwecken, dass sie von sich aus zu unwürdigen Diensten neigen, lehrten sie die Menschen, dass Dämonen durch bestimmte Künste – das heißt, durch magische Beschwörungen – dazu gebracht werden könnten, den Menschen zu gehorchen\. So füllten sie, gleichsam aus einem Ofen und einer Werkstatt des Bösen, die ganze Welt mit dem Rauch der Gottlosigkeit, während das Licht der Frömmigkeit zurückgezogen wurde\.
+Da ihr nun noch nicht erkennt, welch dichter Nebel der Unwissenheit euch umgibt, will ich euch einstweilen erklären, woher die Verehrung der Götzen in dieser Welt ihren Anfang genommen hat\. Mit Götzen meine ich aber jene leblosen Standbilder, die ihr verehrt, ob sie nun aus Holz, Ton, Stein, Bronze oder aus irgendwelchen anderen Metallen gefertigt sind\. Ihr Ursprung war also folgender: Einige Engel verließen die Bahn ihrer eigenen Ordnung, begannen die Verfehlungen der Menschen zu begünstigen und leisteten deren Begierde gewissermaßen unwürdige Dienste, um durch deren Mitwirkung noch mehr ihren eigenen Lüsten nachzugehen\. Und damit es nicht so aussah, als hätten sie sich aus eigenem Antrieb auf unwürdige Dienste eingelassen, lehrten sie die Menschen, dass Dämonen durch bestimmte Künste, nämlich durch magische Beschwörungen, den Sterblichen gehorchen könnten\. So füllten sie wie aus einem Schmelzofen und einer Werkstatt der Bosheit die ganze Welt mit dem Rauch der Gottlosigkeit, nachdem das Licht der Gottesfurcht entzogen worden war\.

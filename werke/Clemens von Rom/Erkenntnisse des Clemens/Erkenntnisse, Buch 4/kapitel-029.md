@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 4 – Kapitel 29
+# Erkenntnisse, Buch 4 – Kapitel 29: Magier verleiten durch scheinbare Himmelszeichen zum Bilderkult; Zoroasters Asche gilt als göttliches Feuer
 
 Autor: Clemens von Rom
 
@@ -7,6 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-4#kapitel-d46656c0-54b5-4ea8-dae9-08dd0e6866b6).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-An erster Stelle wird ein gewisser König Nimrod genannt, dem die magische Kunst wie durch einen Blitz überliefert wurde\. Die Griechen nannten ihn ebenfalls Ninus, und von ihm erhielt die Stadt Ninive ihren Namen\. So nahmen also verschiedene und abwegige Aberglauben ihren Anfang aus der magischen Kunst\. Da es schwierig war, die Menschheit von der Liebe zu Gott abzubringen und sie an taube und leblose Bilder zu binden, bedienten sich die Magier höherer Mittel, um die Menschen zu einem abwegigen Gottesdienst zu verleiten, durch Zeichen unter den Sternen und Bewegungen, die wie vom Himmel herabgebracht schienen, und durch den Willen Gottes\.
-
-Diejenigen, die zuerst getäuscht wurden, sammelten die Asche Zoroasters – der, wie wir gesagt haben, durch den Zorn des Dämons, dem er zu lästig geworden war, verbrannt wurde – und brachten sie zu den Persern, damit diese sie mit ewiger Wachsamkeit bewahren, als göttliches Feuer, das vom Himmel gefallen war, und sie als einen himmlischen Gott verehren könnten\.
+Unter ihnen wird als Erster ein gewisser Nimrod zum König ausgerufen, auf den die Zauberkunst gleichfalls wie durch einen Blitz übergegangen war\. Auch ihn nannten die Griechen Ninus, und von seinem Namen hat die Stadt Ninive ihren Namen erhalten\. So also nahmen die verschiedenen und irrigen Formen des Aberglaubens ihren Anfang in der Zauberkunst\. Weil es nämlich schwer war, das Menschengeschlecht von der Liebe zu Gott wegzuziehen und zu tauben, leblosen Standbildern zu führen, griffen die Magier zu höher angesetzten Machenschaften und bedienten sich der Zeichen und Bewegungen der Sterne, als wären sie vom Himmel und nach dem Willen Gottes herabgesandt, um irrige Kulte einzureden\. Und die Asche der Brandstätte dessen, von dem wir oben sagten, dass er durch den Zorn des Dämons verbrannte, dem er allzu lästig geworden war, sammelten diejenigen, die als Erste getäuscht worden waren, wie Überreste eines Blitzfeuers ein und brachten sie zu den Persern, damit sie von ihnen wie ein göttliches, vom Himmel gefallenes Feuer in ununterbrochener Wache bewahrt und als himmlischer Gott verehrt werde\.

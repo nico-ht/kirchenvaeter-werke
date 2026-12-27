@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 4 – Kapitel 33
+# Erkenntnisse, Buch 4 – Kapitel 33: Gläubige gebieten Dämonen durch Gottes Macht, nicht durch eigene Stärke oder eine überlegene Natur
 
 Autor: Clemens von Rom
 
@@ -7,8 +7,8 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-4#kapitel-8f8a5d62-470e-4462-daed-08dd0e6866b6).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Sind wir, so fragt ihr, von einer anderen und überlegenen Natur, und fürchten sich daher die Dämonen vor uns? Nein, wir sind von derselben Natur wie ihr, unterscheiden uns jedoch in der Religion\. Wenn ihr jedoch auch so sein wollt wie wir, so gönnen wir es euch nicht nur, sondern ermutigen euch vielmehr und möchten, dass ihr euch dessen versichert, dass, wenn der gleiche Glaube, die gleiche Religion und die Unschuld des Lebens in euch sind, wie sie in uns sind, ihr die gleiche Macht und Tugend gegen die Dämonen haben werdet, durch Gott, der euren Glauben belohnt\.
+Sind wir etwa von einer anderen, höheren Natur, sodass die Dämonen uns deshalb fürchten? Nein, wir haben genau dieselbe Natur wie ihr, unterscheiden uns aber durch die Gottesverehrung\. Und wenn auch ihr so werden wollt, missgönnen wir es euch nicht, sondern ermutigen euch sogar und wollen, dass ihr dessen gewiss seid: Sobald derselbe Glaube, dieselbe Gottesverehrung und dieselbe Unschuld des Lebens wie bei uns auch in euch sind, wird Gott euren Glauben belohnen, und ihr werdet gegen die Dämonen genau dieselbe Macht und Kraft besitzen\. Denn wie ein Mann, dem Soldaten unterstellt sind – selbst wenn er persönlich schwächer und sie an Körperkraft stärker sind –, dennoch zu dem einen sagt: ‚Geh\!‘, und er geht, zu einem anderen: ‚Komm\!‘, und er kommt, und zu einem weiteren: ‚Tu das\!‘, und er tut es[^bible-4b8c191c-c9f0-5d5d-b92c-84ece2faf0d0], und das nicht aus eigener Kraft vermag, sondern durch die Furcht vor dem Kaiser, genauso gebietet jeder Gläubige den Dämonen, auch wenn sie viel stärker zu sein scheinen als Menschen, nicht aus eigener Kraft, sondern durch die Macht Gottes, der sie unterworfen hat\. Denn selbst das, was wir gerade sagten – dass der Kaiser bei allen Soldaten, in allen Lagern und im ganzen Reich gefürchtet wird, obwohl er nur ein einziger Mensch und vielleicht von geringer Körperkraft ist –, geschieht einzig durch die Macht Gottes, der allen Furcht eingibt, damit sie einem Einzigen gehorchen\.
 
-Denn wie derjenige, der Soldaten unter sich hat, obwohl er vielleicht schwächer ist und sie ihm überlegen sind, zu diesem sagt: „Geh\!“, und er geht; und zu einem anderen: „Komm\!“, und er kommt; und zu einem anderen: „Tu dies\!“, und er tut es; und dies vermag er nicht durch seine eigene Kraft, sondern durch die Furcht vor Cäsar\. So befiehlt jeder Gläubige den Dämonen, obwohl sie viel stärker erscheinen als die Menschen, und das nicht durch seine eigene Kraft, sondern durch die Macht Gottes, der sie unterworfen hat\.
+## Bibelverweise
 
-Denn auch das, was wir gerade gesagt haben, dass Cäsar von allen Soldaten und in jedem Lager und in seinem ganzen Königreich gefürchtet wird, obwohl er nur ein Mann ist und vielleicht in Bezug auf körperliche Stärke schwach, geschieht nicht anders als durch die Macht Gottes, der alle mit Furcht erfüllt, damit sie einem untertan sind\.
+[^bible-4b8c191c-c9f0-5d5d-b92c-84ece2faf0d0]: Mt 8,9

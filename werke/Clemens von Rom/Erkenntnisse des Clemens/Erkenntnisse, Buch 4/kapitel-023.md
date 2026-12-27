@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 4 – Kapitel 23
+# Erkenntnisse, Buch 4 – Kapitel 23: Weil kein Übel im Wesen der Geschöpfe liegt, wird der Schöpfer zu Unrecht beschuldigt
 
 Autor: Clemens von Rom
 
@@ -7,6 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-4#kapitel-7e917028-1b1b-4807-dae3-08dd0e6866b6).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wenn nun jemand, der neugieriger ist, fragt: Welchen Nutzen hatte es, dass Gott diese bösen Dinge geschaffen hat, die so sehr dazu neigen, die Gedanken der Menschen zu untergraben? Auf eine solche Frage antworten wir, dass wir zunächst untersuchen müssen, ob es überhaupt ein Übel im Wesen gibt\.
-
-Obwohl es bereits ausreichend wäre zu sagen, dass es nicht angemessen ist, dass das Geschöpf den Schöpfer beurteilt, da das Urteil über das Werk einem zusteht, der entweder über gleiches Können oder gleiche Macht verfügt, kommen wir direkt zur Sache und sagen absolut, dass es kein Übel im Wesen gibt\. Wenn dem so ist, dann wird der Schöpfer des Wesens zu Unrecht beschuldigt\.
+Wenn aber jemand noch neugieriger weiterfragt: ‚Wozu musste Gott denn solche Übel schaffen, die mit solcher Zielstrebigkeit darauf aus sind, die Sinne der Menschen zu verdrehen?‘, dem werden wir auf diesen Einwand antworten, dass man zuallererst prüfen muss, ob irgendetwas seinem Wesen nach böse ist\. Und obwohl es genügen würde, ihm zu entgegnen, dass es einem Geschöpf nicht zusteht, den Schöpfer zu richten, sondern nur derjenige ein fremdes Werk beurteilen darf, der über eine vergleichbare Kunstfertigkeit oder eine vergleichbare Macht verfügt, sagen wir dennoch ohne Umschweife rundheraus, dass nichts seinem Wesen nach böse ist\. Wenn dem aber so ist, wird der Schöpfer aller Wesenheiten zu Unrecht getadelt\.

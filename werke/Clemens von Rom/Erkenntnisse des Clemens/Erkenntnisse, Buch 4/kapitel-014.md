@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 4 – Kapitel 14
+# Erkenntnisse, Buch 4 – Kapitel 14: Wahrer Gottesdienst führt zum Heil, seine Ablehnung zur Strafe: Gott ist nicht nur gut, sondern auch gerecht
 
 Autor: Clemens von Rom
 
@@ -7,8 +7,8 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-4#kapitel-a2e94338-7466-4264-dada-08dd0e6866b6).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da nun so viele falsche und irrige Religionen in die Welt eingeführt wurden, sind wir als gute Händler gesandt worden, um euch den Gottesdienst des wahren Gottes zu bringen, der von den Vätern überliefert und bewahrt wurde\. Wie die Samen, die wir unter euch streuen, legen wir es in eure Wahl, das zu wählen, was euch richtig erscheint\.
+Da nun so viele falsche und irrige Religionen in diese Welt eingeführt worden sind, sind wir gesandt worden, um euch wie gute Kaufleute die von den Vätern überlieferte und bewahrte Verehrung des wahren Gottes zu bringen\. Gleichsam als deren Samenkörner streuen wir euch diese Worte aus und überlassen es eurem Urteil, das zu wählen, was euch richtig erscheint\. Denn wenn ihr annehmt, was wir bringen, werdet ihr nicht nur selbst den Angriffen des Dämons entgehen, sondern sie auch aus anderen vertreiben können, und zugleich werdet ihr den Lohn der ewigen Güter erlangen\. Diejenigen aber, die es verachten, unsere Worte anzunehmen, werden in diesem gegenwärtigen Leben verschiedenen Dämonen und allerlei Krankheitsleiden ausgeliefert sein, und nach dem Verlassen des Körpers werden auch ihre Seelen auf ewig gequält werden\. Denn Gott ist nicht nur gut, sondern auch gerecht\. Wäre er nämlich immer nur gut und niemals gerecht, um jedem nach seinen Taten zu vergelten[^bible-2a39d174-c215-55d0-af79-797ab25f7213], würde sich das Gute als ungerecht erweisen\. Denn es wäre ungerecht, wenn der Gottlose bei ihm genauso behandelt würde wie der Gottesfürchtige\.
 
-Wenn ihr das annehmt, was wir euch bringen, werdet ihr nicht nur selbst in der Lage sein, den Übergriffen der Dämonen zu entkommen, sondern auch andere von ihnen zu befreien\. Gleichzeitig werdet ihr die Belohnungen ewiger Güter erlangen\. Wer jedoch die Dinge, die wir verkünden, ablehnt, wird in diesem Leben verschiedenen Dämonen und Krankheiten ausgesetzt sein, und seine Seele wird nach dem Verlassen des Körpers für immer gequält werden\.
+## Bibelverweise
 
-Denn Gott ist nicht nur gut, sondern auch gerecht\. Wäre Er immer nur gut und niemals gerecht, um jedem gemäß seinen Taten zu vergelten, würde die Güte als Ungerechtigkeit erscheinen\. Es wäre ungerecht, wenn die Gottlosen und die Frommen von Ihm gleich behandelt werden würden\.
+[^bible-2a39d174-c215-55d0-af79-797ab25f7213]: Mt 16,27

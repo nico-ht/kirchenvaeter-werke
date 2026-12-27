@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 4 – Kapitel 1
+# Erkenntnisse, Buch 4 – Kapitel 1: Gläubige aus mehreren Städten folgen Petrus zur weiteren Unterweisung nach Tripolis
 
 Autor: Clemens von Rom
 
@@ -7,10 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-4#kapitel-bd961f68-baf0-4122-a0a3-08dd0631e784).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nachdem wir von Cäsarea aufgebrochen waren, hielten wir in einer kleinen Stadt namens Dora an, da sie nicht weit entfernt lag\. Fast alle, die durch die Predigt des Petrus zum Glauben gekommen waren, konnten es kaum ertragen, von ihm getrennt zu sein\. Sie begleiteten uns, schauten immer wieder zu ihm, umarmten ihn immer wieder und sprachen immer wieder mit ihm, bis wir die Unterkunft erreichten\.
-
-Am folgenden Tag kamen wir nach Ptolemais, wo wir zehn Tage verweilten\. Als eine beträchtliche Anzahl das Wort Gottes empfangen hatte, signalisierten wir einigen von ihnen, die besonders aufmerksam schienen und uns länger für Unterweisung behalten wollten, dass sie, wenn sie es wünschten, uns nach Tripolis folgen könnten\.
-
-In Tyros, Sidon und Berytus verfuhr man ebenso und kündigte denen, die weitere Lehren hören wollten, an, dass wir den Winter in Tripolis verbringen würden\. So folgten uns alle, die besorgt waren, aus jeder Stadt, und wir waren eine große Menge auserwählter, als wir in Tripolis eintraten\.
-
-Bei unserer Ankunft trafen uns die Brüder, die zuvor gesandt worden waren, vor den Toren der Stadt\. Sie nahmen uns in ihre Obhut und führten uns zu den verschiedenen Unterkünften, die sie vorbereitet hatten\. Dann entstand ein Aufruhr in der Stadt, und eine große Versammlung von Menschen wollte Petrus sehen\.
+Wir brachen von Cäsarea in Richtung Tripolis auf und machten unseren ersten Halt in Dora, einer kleinen Stadt, da sie gar nicht weit entfernt lag\. Fast alle, die durch die Predigt des Petrus zum Glauben gekommen waren, brachten es kaum übers Herz, sich von ihm zu trennen\. So zogen wir gemeinsam weiter, denn es tat ihnen gut, ihn immer wieder anzusehen, ihn immer wieder zu umarmen und immer wieder das Gespräch mit ihm zu suchen, bis wir unsere Herberge erreichten\. Am nächsten Tag kamen wir nach Ptolemais und blieben dort zehn Tage\. Als eine ganze Reihe von Menschen das Wort Gottes angenommen hatte, gaben wir einigen von ihnen, die besonders aufmerksam wirkten und uns um der Lehre willen noch länger bei sich behalten wollten, zu verstehen, dass sie uns nach Tripolis folgen könnten, wenn sie möchten\. Genauso machten wir es in Tyrus, Sidon und Berytus und kündigten allen an, die die Lehre noch ausführlicher hören wollten, dass wir den Winter in Tripolis verbringen würden\. Da nun aus jeder einzelnen Stadt alle Eifrigen Petrus begleiteten, zogen wir als eine sehr große Schar Auserwählter in Tripolis ein\. Sofort kamen uns vor den Stadttoren die Brüder entgegen, die vorausgeschickt worden waren, nahmen uns in Empfang und führten uns in die Unterkünfte, die sie vorbereitet hatten\. In der Stadt aber entstand große Aufregung und ein gewaltiger Auflauf von Menschen, die Petrus sehen wollten\.

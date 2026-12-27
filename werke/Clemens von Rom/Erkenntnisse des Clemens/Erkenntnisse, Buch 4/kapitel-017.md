@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 4 – Kapitel 17
+# Erkenntnisse, Buch 4 – Kapitel 17: Wachsender Glaube drängt Dämonen zurück, vollkommener Glaube vertreibt sie ganz
 
 Autor: Clemens von Rom
 
@@ -7,9 +7,7 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-4#kapitel-dca1b4c4-0965-459c-dadd-08dd0e6866b6).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Du siehst also, wie wichtig die Anerkennung Gottes und die Beachtung der göttlichen Religion sind\. Diese schützt nicht nur die Gläubigen vor den Angriffen der Dämonen, sondern verleiht ihnen auch Macht über diejenigen, die über andere herrschen\. Daher ist es notwendig, dass ihr, die ihr aus den Heiden stammt, euch zu Gott wendet und euch von aller Unreinheit fernhaltet, damit die Dämonen vertrieben werden und Gott in euch wohnen kann\.
-
-Gleichzeitig sollt ihr euch durch Gebete Gott anvertrauen und um Seine Hilfe gegen die Unverschämtheit der Dämonen bitten; denn „alles, was ihr im Glauben bittet, werdet ihr empfangen\.“[^bible-e58dee05-9932-4925-91cf-4ebe9d7d317f] Die Dämonen selbst ziehen sich zurück, je mehr sie den Glauben in einem Menschen wachsen sehen\. Sie verweilen nur in dem Teil, in dem noch etwas Unglauben bleibt; von denen, die mit vollem Glauben glauben, ziehen sie ohne Verzögerung ab\. Wenn eine Seele zum Glauben an Gott gelangt, erlangt sie die Kraft des himmlischen Wassers, durch das sie den Dämon wie einen Funken Feuer auslöscht\.
+Ihr seht also, wie viel die Erkenntnis Gottes und das Festhalten an der göttlichen Religion vermögen: Sie schützen die Gläubigen nicht nur vor den Angriffen des Dämons, sondern verleihen ihnen sogar die Macht, denen zu gebieten, die über andere herrschen\. Deshalb ist es für euch, die ihr aus den Völkern stammt, notwendig, zu Gott Zuflucht zu nehmen und euch vor jeder Unreinheit zu hüten, damit die Dämonen vertrieben werden und Gott in euch seine Wohnung nimmt\. Vertraut euch zugleich im Gebet Gott an und ruft ihn gegen die Dreistigkeit der Dämonen zu Hilfe, denn alles, worum ihr im Glauben bittet, werdet ihr empfangen[^bible-e58dee05-9932-4925-91cf-4ebe9d7d317f]\. Aber auch die Dämonen selbst weichen umso mehr vor einem Menschen zurück, je stärker sie den Glauben in ihm wachsen sehen, und bleiben nur noch in dem Bereich sitzen, in dem noch etwas Unglaube zurückgeblieben ist\. Von denen aber, die mit vollem Glauben glauben, ziehen sie ohne jedes Zögern ab\. Denn sobald eine Seele zum Glauben an Gott gelangt, empfängt sie die Kraft des himmlischen Wassers, mit der sie den Dämon wie einen Feuerfunken auslöscht\.
 
 ## Bibelverweise
 
