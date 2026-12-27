@@ -7,9 +7,8 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/23-katechetische-vorlesung#kapitel-07fbeb96-58b8-4fd9-740c-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und ich möchte euch mit einem Beispiel überzeugen\. Denn ich weiß, dass viele fragen: „Was nützt es einer Seele, die mit Sünden oder ohne Sünden aus dieser Welt scheidet, wenn man ihrer im Gebet gedenkt?“ Denn wenn ein König einige Menschen verbannt, die ihn gekränkt haben, und ihre Angehörigen daraufhin einen Kranz flechten und ihn dem König zugunsten der Bestraften überreichen, würde er ihnen dann nicht die Strafe erlassen? Ebenso tragen wir Gott unsere Bitten für die Entschlafenen vor, auch wenn sie Sünder sind[^bible-6b27018d-c56b-453a-a1c5-b2d3f75a04d5]\. Dabei flechten wir keinen Kranz, sondern bringen Christus dar, der für unsere Sünden geopfert wurde[^bible-396b5756-a538-4914-b690-4ddb13a1e26b]\. So stimmen wir unseren barmherzigen Gott gnädig, ihnen ebenso wie uns selbst gegenüber\.
+Und ich will euch durch ein Beispiel überzeugen\. Denn ich weiß, dass viele sagen: „Was nützt es einer Seele, die mit Sünden oder ohne Sünden aus dieser Welt scheidet, wenn man ihrer bei der Opfergabe gedenkt?“ Wenn nämlich ein König Leute, die sich gegen ihn vergangen haben, in die Verbannung schickte und ihre Angehörigen dann einen Kranz flechten und ihm diesen für die Bestraften überreichen würden, gäbe er ihnen da nicht Nachlass der Strafen? Genauso bringen auch wir ihm unsere Bitten für die Entschlafenen dar, selbst wenn sie Sünder sind\. Dabei flechten wir keinen Kranz, sondern bringen Christus dar, der für unsere Sünden geschlachtet wurde[^bible-601c494b-5ade-5000-a97e-7fe80ca1be5a], und stimmen so für sie wie für uns den menschenfreundlichen Gott gnädig\.
 
 ## Bibelverweise
 
-[^bible-396b5756-a538-4914-b690-4ddb13a1e26b]: 1Kor 15,3
-[^bible-6b27018d-c56b-453a-a1c5-b2d3f75a04d5]: 2Makk 12,44–2Makk 12,45
+[^bible-601c494b-5ade-5000-a97e-7fe80ca1be5a]: 1Kor 5,7

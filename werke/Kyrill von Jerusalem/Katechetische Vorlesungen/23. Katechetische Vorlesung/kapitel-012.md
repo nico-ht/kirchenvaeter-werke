@@ -7,7 +7,7 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/23-katechetische-vorlesung#kapitel-c2b9cdea-8748-46d9-740e-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Geheiligt werde dein Name\.[^bible-940c6f35-519c-4dd6-a2dd-83d18be6a195]“ Gottes Name ist von Natur aus heilig, ob wir das sagen oder nicht\. Unter Sündern aber wird er mitunter entweiht, wie es heißt: „Durch euch wird mein Name unter den Heiden unablässig gelästert\.[^bible-8d813b01-ae96-4e5a-bc8a-c7935f94d25b]“ Deshalb beten wir darum, dass Gottes Name in uns geheiligt wird[^bible-940c6f35-519c-4dd6-a2dd-83d18be6a195]\. Das bedeutet nicht, dass er erst heilig wird, als wäre er es zuvor nicht gewesen\. Vielmehr beten wir so, weil er in uns heilig wird, wenn wir geheiligt werden und tun, was der Heiligkeit würdig ist\.
+„Geheiligt werde dein Name\.[^bible-940c6f35-519c-4dd6-a2dd-83d18be6a195]“ Gottes Name ist von Natur aus heilig, ob wir es sagen oder nicht\. Weil er aber bei den Sündern manchmal entweiht wird gemäß dem Wort: „Wegen euch wird mein Name allezeit unter den Völkern gelästert[^bible-8d813b01-ae96-4e5a-bc8a-c7935f94d25b]“, beten wir darum, dass Gottes Name in uns geheiligt wird\. Wir beten darum nicht deshalb, weil er erst heilig würde, als wäre er es zuvor nicht gewesen, sondern weil er in uns heilig wird, wenn wir geheiligt werden und tun, was der Heiligung würdig ist\.
 
 ## Bibelverweise
 
