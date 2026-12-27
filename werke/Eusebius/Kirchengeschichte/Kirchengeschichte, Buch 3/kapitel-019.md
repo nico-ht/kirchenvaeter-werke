@@ -4,7 +4,7 @@ Autor: Eusebius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3#kapitel-8214e449-c518-44c8-7e91-08df4fa9a554).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-3#kapitel-8214e449-c518-44c8-7e91-08df4fa9a554).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als aber eben dieser Domitian befohlen hatte, die Nachkommen Davids zu töten, erhoben nach einer alten Überlieferung einige der Häretiker Anklage gegen die Nachkommen des Judas \(der dem Fleisch nach ein Bruder des Erlösers gewesen sein soll\)\. Als Grund für die Anklage führten sie an, diese stammten aus dem Geschlecht Davids und seien mit Christus selbst verwandt\. Hegesippus schildert diese Vorgänge mit folgenden Worten:
+Als derselbe Domitian befahl, die Nachkommen aus dem Geschlecht Davids hinzurichten, sollen einer alten Überlieferung nach einige Häretiker die Nachkommen des Judas – eines leiblichen Bruders des Retters – angezeigt haben, weil sie aus dem Geschlecht Davids stammten und mit Christus selbst verwandt waren\. Das berichtet Hegesippus wörtlich etwa folgendermaßen:

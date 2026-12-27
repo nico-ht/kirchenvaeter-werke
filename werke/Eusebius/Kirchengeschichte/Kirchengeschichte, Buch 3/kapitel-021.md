@@ -4,7 +4,7 @@ Autor: Eusebius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3#kapitel-98c0ef95-42e4-488d-7e93-08df4fa9a554).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-3#kapitel-98c0ef95-42e4-488d-7e93-08df4fa9a554).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nachdem Nerva etwas mehr als ein Jahr regiert hatte, folgte ihm Trajan\. Im ersten Jahr seiner Herrschaft folgte Kerdon auf Abilius, der die Kirche von Alexandria dreizehn Jahre lang geleitet hatte\. Kerdon war der Dritte, der dieser Kirche vorstand; der Erste war Annianus gewesen\. Damals leitete Clemens noch die Kirche von Rom\. Auch er war der Dritte, der dort nach Paulus und Petrus das Bischofsamt innehatte\. Der Erste war Linus, nach ihm kam Anenkletus\.
+Auf Nerva, der etwas mehr als ein Jahr geherrscht hatte, folgte Trajan\. In dessen erstem Regierungsjahr folgte Kerdon auf Abilius, der die Gemeinde in Alexandria 13 Jahre lang geleitet hatte\. Er war dort der Dritte nach dem ersten Bischof Annianus\. Zur selben Zeit leitete in Rom noch immer Clemens die Gemeinde, der seinerseits die dritte Stelle unter den dortigen Bischöfen nach Paulus und Petrus einnahm – der Erste war Linus, nach ihm folgte Anenkletus\.

@@ -4,12 +4,13 @@ Autor: Eusebius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3#kapitel-06f030fd-3bfe-4093-7e90-08df4fa9a554).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-3#kapitel-06f030fd-3bfe-4093-7e90-08df4fa9a554).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Es heißt, der Apostel und Evangelist Johannes, der damals noch lebte, sei während dieser Verfolgung dazu verurteilt worden, auf der Insel Patmos zu leben, weil er für das Wort Gottes Zeugnis abgelegt hatte[^bible-c5563782-7fc3-4699-9725-ec84a3739f25]\. Im fünften Buch seiner Schrift Gegen die Häresien erörtert Irenäus die Zahl des Namens des Antichrists[^bible-1fb7902c-62fc-40ed-b918-f2cd6dd4cf84], die in der sogenannten Apokalypse des Johannes angegeben wird\. Dabei sagt er über ihn: „Wenn es nötig wäre, seinen Namen jetzt öffentlich bekannt zu machen, hätte ihn derjenige genannt, der die Offenbarung gesehen hat\. Denn man hat sie nicht vor langer Zeit gesehen, sondern fast noch in unserer eigenen Generation, am Ende der Herrschaft Domitians\.“ Die Lehre unseres Glaubens blühte damals tatsächlich so sehr, dass selbst Schriftsteller, die unserer Religion fernstanden, nicht zögerten, in ihren Geschichtswerken die Verfolgung und die dabei erlittenen Martyrien zu erwähnen\. Auch die Zeit gaben sie genau an\. Sie hielten nämlich fest, dass Flavia Domitilla im fünfzehnten Regierungsjahr Domitians wegen des Zeugnisses für Christus mit vielen anderen auf die Insel Pontia verbannt wurde\. Sie war die Tochter einer Schwester des Flavius Clemens, der damals einer der Konsuln Roms war\.
+Damals, so berichtet die Überlieferung, war der Apostel und Evangelist Johannes noch am Leben und wurde wegen seines Zeugnisses für das göttliche Wort auf die Insel Patmos verbannt\.
 
-## Bibelverweise
+So schreibt Irenäus über die Zahl des Namens des Antichristen, die in der sogenannten Offenbarung des Johannes überliefert wird, im fünften Buch seines Werkes „Gegen die Häresien“ wörtlich Folgendes über Johannes:
 
-[^bible-1fb7902c-62fc-40ed-b918-f2cd6dd4cf84]: Offb 13,17–Offb 13,18
-[^bible-c5563782-7fc3-4699-9725-ec84a3739f25]: Offb 1,9
+„Wenn sein Name in der gegenwärtigen Zeit offen verkündet werden sollte, hätte ihn derjenige ausgesprochen, der auch die Offenbarung geschaut hat\. Denn sie wurde nicht vor langer Zeit geschaut, sondern fast erst in unserer Generation, gegen Ende der Herrschaft Domitians\.“
+
+So hell leuchtete damals die Lehre unseres Glaubens, dass selbst Schriftsteller, die unserem Glauben fernstehen, nicht zögerten, in ihren Geschichtswerken sowohl die Verfolgung als auch die Martyrien darin zu überliefern\. Sie gaben sogar den Zeitpunkt genau an und berichteten, dass im 15\. Jahr Domitians neben vielen anderen auch Flavia Domitilla, die Tochter einer Schwester des Flavius Clemens, eines der damaligen Konsuln in Rom, wegen ihres Zeugnisses für Christus zur Strafe auf die Insel Pontia verbannt wurde\.

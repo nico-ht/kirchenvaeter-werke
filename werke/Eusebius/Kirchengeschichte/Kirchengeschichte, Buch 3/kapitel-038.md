@@ -4,7 +4,15 @@ Autor: Eusebius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3#kapitel-ee285fbc-d18d-45fd-7ea4-08df4fa9a554).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-3#kapitel-ee285fbc-d18d-45fd-7ea4-08df4fa9a554).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-So tat es Ignatius in den Briefen, die wir erwähnt haben, und ebenso Clemens in seinem Brief, den alle anerkennen und den er im Namen der Kirche von Rom an die Kirche von Korinth schrieb\. Darin greift er viele Gedanken aus dem Hebräerbrief auf und zitiert auch einige seiner Wendungen wörtlich\. Daran zeigt sich mit aller Deutlichkeit, dass der Hebräerbrief keine Schrift jüngeren Datums ist\. Darum schien es gerechtfertigt, ihn zu den übrigen Schriften des Apostels zu zählen\. Da Paulus in seiner Muttersprache an die Hebräer geschrieben hatte, sagen nämlich die einen, der Evangelist Lukas habe den Brief übersetzt, die anderen, Clemens selbst habe ihn übersetzt\. Letzteres scheint wahrscheinlicher, weil der Brief des Clemens und der Hebräerbrief einander im Stil ähneln, mehr noch aber, weil sich die Gedanken in beiden Schriften nicht sehr unterscheiden\. Man muss aber auch beachten, dass es einen zweiten Brief des Clemens geben soll\. Wir wissen jedoch nicht, ob er ebenso anerkannt ist wie der erste, denn wir finden keinen Hinweis darauf, dass die Alten ihn je herangezogen hätten\. Neuerdings haben einige unter seinem Namen weitere weitschweifige und umfangreiche Schriften vorgelegt, die Dialoge zwischen Petrus und Apion enthalten\. Die Alten erwähnen diese Schriften jedoch mit keinem Wort, denn sie tragen nicht einmal den unverfälschten Stempel apostolischer Rechtgläubigkeit\. Die anerkannte Schrift des Clemens ist wohlbekannt\. Auch über die Werke des Ignatius und des Polykarp haben wir bereits gesprochen\.
+So ist es ohne Zweifel bei Ignatius in den von uns aufgezählten Briefen und ebenso bei Clemens in jenem von allen anerkannten Brief, den er im Namen der Gemeinde in Rom an die Gemeinde in Korinth schrieb\. Darin übernimmt er viele Gedanken aus dem Hebräerbrief und gebraucht sogar einige Stellen daraus wörtlich\.
+
+Damit beweist er völlig eindeutig, dass diese Schrift nicht erst aus jüngerer Zeit stammt\. Daher hat man sie auch mit gutem Grund zu den übrigen Briefen des Apostels gezählt\. Denn nachdem Paulus schriftlich in seiner Muttersprache zu den Hebräern gesprochen hatte, sagen die einen, der Evangelist Lukas habe die Schrift übersetzt, die anderen, genau dieser Clemens selbst\.
+
+Letzteres dürfte sogar noch eher zutreffen, weil der Brief des Clemens und der Hebräerbrief einen ähnlichen Sprachstil bewahren und weil die Gedanken in beiden Schriften nicht weit voneinander entfernt liegen\.
+
+Man muss aber wissen, dass es auch einen sogenannten zweiten Brief des Clemens gibt\. Von ihm ist uns jedoch nicht bekannt, dass er ebenso anerkannt wäre wie der erste, da wir auch nicht wissen, dass die Alten ihn gebraucht hätten\.
+
+Neuerdings haben einige sogar noch weitere wortreiche und lange Schriften unter seinem Namen vorgelegt, die Dialoge zwischen Petrus und Apion enthalten\. Bei den Alten findet sich darüber aber nicht die geringste Erwähnung, denn sie bewahren auch gar nicht das reine Gepräge der apostolischen Rechtgläubigkeit\.

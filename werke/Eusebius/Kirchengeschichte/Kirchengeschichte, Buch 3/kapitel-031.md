@@ -4,16 +4,23 @@ Autor: Eusebius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3#kapitel-25e3006f-1deb-469d-7e9d-08df4fa9a554).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-3#kapitel-25e3006f-1deb-469d-7e9d-08df4fa9a554).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wir haben bereits dargelegt, wann und auf welche Weise Paulus und Petrus starben und wo sie begraben liegen\. Auch den Zeitpunkt von Johannes’ Tod haben wir schon in groben Zügen angegeben\. Wo er begraben liegt, geht dagegen aus einem Brief hervor, den Polykrates \(Bischof der Gemeinde von Ephesus\) an Viktor, den Bischof von Rom, richtete\. Darin erwähnt er Johannes zusammen mit dem Apostel Philippus und dessen Töchtern mit folgenden Worten: „Denn auch in Asia sind große Lichter entschlafen\. Sie werden am letzten Tag auferstehen[^bible-75ec1f6e-dd2f-42fa-bc5b-4191c785f984] bei der Ankunft des Herrn, wenn er in Herrlichkeit vom Himmel kommen und alle Heiligen aufsuchen wird[^bible-34eb359e-c7a0-4b57-ace6-a62f3036d21c]\. Zu ihnen gehören Philippus, einer der zwölf Apostel, der in Hierapolis schläft, seine beiden betagten Töchter, die Jungfrauen waren, und eine weitere Tochter, die im Heiligen Geist lebte und jetzt in Ephesus ruht\. Dazu kommt Johannes: Er war Zeuge und Lehrer, lag an der Brust des Herrn[^bible-b2cff72b-0cff-4b7d-9fb9-c16c83e4d44e] und trug als Priester das priesterliche Stirnblech[^bible-a0e9db4d-cc38-415b-8a8a-1697886e3d53]\. Auch er schläft in Ephesus\.“ So viel zu ihrem Tod\. In dem kurz zuvor erwähnten Dialog des Gaius spricht dessen Kontrahent Proklus über den Tod des Philippus und seiner Töchter\. Was er sagt, stimmt mit dem eben Angeführten überein: „Nach ihm gab es in Hierapolis in Asia ‚vier Prophetinnen, die Töchter des Philippus[^bible-9000ef21-74fb-4532-ae1d-fca23dc6b402]‘\. Dort ist ihr Grab, und dort ist auch das Grab ihres Vaters\.“ So weit Proklus\. Lukas dagegen erwähnt in der Apostelgeschichte die Töchter des Philippus, die sich damals mit ihrem Vater in Cäsarea in Judäa aufhielten und mit der Gabe der Prophetie ausgezeichnet waren[^bible-7496a7e2-a338-4b26-b658-8bcb620bdabe]\. Er schreibt: „Wir kamen nach Cäsarea, gingen in das Haus des Evangelisten Philippus, der einer der Sieben war, und blieben bei ihm\. Er hatte vier Töchter, die Jungfrauen waren und prophetisch redeten[^bible-7496a7e2-a338-4b26-b658-8bcb620bdabe]\.“ Damit haben wir auf diesen Seiten dargelegt, was uns bekannt geworden ist: über die Apostel selbst und die apostolische Zeit, über die heiligen Schriften, die sie uns hinterlassen haben, über die umstrittenen Schriften, die dennoch in zahlreichen Kirchen von vielen öffentlich gebraucht worden sind, und schließlich über jene, die ganz und gar verworfen werden und mit der apostolischen Rechtgläubigkeit nicht im Einklang stehen\. Nun wollen wir mit unserer Geschichtsdarstellung fortfahren\.
+Wann und auf welche Weise Paulus und Petrus starben und wo ihre Leiber nach dem Abschied aus diesem Leben beigesetzt wurden, haben wir schon früher dargelegt\.
+
+Bei Johannes ist der Zeitpunkt schon ungefähr genannt worden\. Die Ruhestätte seines Leibes aber geht aus einem Brief des Polykrates hervor – er war Bischof der Gemeinde in Ephesus –, den er an Viktor, den Bischof der Römer, schrieb\. Darin erwähnt er ihn zusammen mit dem Apostel Philippus und dessen Töchtern etwa mit diesen Worten:
+
+„Denn auch in Asia sind große Lichter entschlafen, die am letzten Tag bei der Ankunft des Herrn auferstehen werden, wenn er in Herrlichkeit vom Himmel kommt[^bible-95d0294a-4d35-5698-b272-4c48c00e769e] und alle Heiligen aufsuchen wird: Philippus, einer der zwölf Apostel, der in Hierapolis entschlafen ist, zusammen mit zwei seiner Töchter, die als Jungfrauen alt wurden, während seine andere Tochter, die im Heiligen Geist lebte, in Ephesus ruht\. Und ebenso Johannes, der an der Brust des Herrn lag[^bible-e460f50b-59a8-5b68-a284-4de458779a68], der ein Priester wurde und das Stirnblech trug, Zeuge und Lehrer – dieser ist in Ephesus entschlafen\.“
+
+So viel auch über deren Tod\. Und im Dialog des kurz zuvor erwähnten Gaius äußert sich Proklus, sein Gesprächspartner in diesem Streitgespräch, über den Tod des Philippus und seiner Töchter ganz im Einklang mit dem eben Angeführten: „Nach ihm gab es vier Prophetinnen, die Töchter des Philippus, in Hierapolis in Asia\. Ihr Grab ist dort und auch das ihres Vaters\.“
+
+So weit dieser\. Lukas aber erwähnt in der Apostelgeschichte die Töchter des Philippus, die damals bei ihrem Vater in Cäsarea in Judäa lebten und mit der Gabe der Prophetie beschenkt waren, und schreibt wörtlich etwa so: „Wir kamen nach Cäsarea, gingen in das Haus des Evangelisten Philippus, der einer der Sieben war, und blieben bei ihm\. Er hatte vier Töchter, Jungfrauen, die weissagten\.[^bible-7496a7e2-a338-4b26-b658-8bcb620bdabe]“
+
+Damit haben wir dargelegt, was zu unserer Kenntnis gelangt ist über die Apostel und die apostolische Zeit, über die heiligen Schriften, die sie uns hinterlassen haben, über die umstrittenen Schriften, die dennoch in den meisten Gemeinden bei vielen öffentlich gebraucht wurden, sowie über die völlig unechten, die der apostolischen Rechtgläubigkeit fremd sind\. Gehen wir nun zum weiteren Verlauf der Geschichte über\.
 
 ## Bibelverweise
 
-[^bible-34eb359e-c7a0-4b57-ace6-a62f3036d21c]: Mt 24,30–Mt 24,31
 [^bible-7496a7e2-a338-4b26-b658-8bcb620bdabe]: Apg 21,8–Apg 21,9
-[^bible-75ec1f6e-dd2f-42fa-bc5b-4191c785f984]: Joh 11,24
-[^bible-9000ef21-74fb-4532-ae1d-fca23dc6b402]: Apg 21,9
-[^bible-a0e9db4d-cc38-415b-8a8a-1697886e3d53]: Ex 28,36–Ex 28,38
-[^bible-b2cff72b-0cff-4b7d-9fb9-c16c83e4d44e]: Joh 13,23
+[^bible-95d0294a-4d35-5698-b272-4c48c00e769e]: Mt 24,30
+[^bible-e460f50b-59a8-5b68-a284-4de458779a68]: Joh 13,25

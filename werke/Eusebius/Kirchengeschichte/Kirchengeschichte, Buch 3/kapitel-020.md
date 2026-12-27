@@ -4,16 +4,28 @@ Autor: Eusebius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3#kapitel-646dee8f-7c35-46ab-7e92-08df4fa9a554).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-3#kapitel-646dee8f-7c35-46ab-7e92-08df4fa9a554).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Von den Angehörigen des Herrn lebten noch die Enkel des Judas, der dem Fleisch nach ein Bruder des Herrn gewesen sein soll[^bible-4e57aaac-0375-4c68-9275-c69c3ca686a0]\. Man meldete, dass sie aus dem Geschlecht Davids stammten, und der Evokat führte sie Kaiser Domitian vor\. Denn Domitian fürchtete das Kommen Christi, wie es auch Herodes gefürchtet hatte[^bible-14db7f9c-6830-4c2a-806f-524c9420a298]\. Er fragte sie, ob sie Nachkommen Davids seien, und sie bekannten, dass sie von David abstammten\. Darauf fragte er sie, wie groß ihr Vermögen sei oder wie viel Geld sie besäßen\. Beide antworteten, sie hätten nur neuntausend Denare, von denen jedem die Hälfte gehöre\. Dieses Vermögen bestand aber nicht aus Silber, sondern aus einem Stück Land von nur neununddreißig Acres\. Auf diesem Land erwirtschafteten sie durch eigene Arbeit, was sie für ihre Steuern und ihren Lebensunterhalt brauchten\. Dann zeigten sie ihre Hände\. Ihre abgehärteten Körper und die Schwielen, die ihnen die unablässige Arbeit an den Händen hinterlassen hatte, führten sie als Beweis dafür an, dass sie selbst arbeiteten\. Als man sie nach Christus und seinem Reich fragte, was für ein Reich es sei und wo und wann es erscheinen werde, antworteten sie, es sei weder ein zeitliches noch ein irdisches Reich[^bible-c6ed8eff-4e99-4856-b44a-eb1eee924190], sondern ein himmlisches Reich, ein Reich der Engel\. Es werde am Ende der Welt erscheinen, wenn Christus in Herrlichkeit komme[^bible-8fdd9df7-eb71-4f61-8f7b-7c0c1e84d5e8], um die Lebenden und die Toten zu richten[^bible-5e0cb817-e741-4d30-8755-31ea66573876] und jedem nach seinen Werken zu vergelten[^bible-8fdd9df7-eb71-4f61-8f7b-7c0c1e84d5e8]\. Als Domitian das hörte, verurteilte er sie nicht, sondern ließ sie ziehen, da er sie als unbedeutende Leute verachtete\. Durch einen Erlass setzte er der Verfolgung der Kirche ein Ende\. Nach ihrer Freilassung aber leiteten sie die Kirchen, weil sie Zeugen und zugleich Verwandte des Herrn waren\. Es kehrte Frieden ein, und sie lebten bis in die Zeit Trajans\.“ So berichtet Hegesippus\. Auch Tertullian erwähnt Domitian mit folgenden Worten: „Auch Domitian, der etwas von Neros Grausamkeit hatte, versuchte einmal, dasselbe zu tun wie Nero\. Doch weil er, wie ich vermute, ein wenig Verstand hatte, ließ er sehr bald davon ab und rief sogar die zurück, die er verbannt hatte\.“ Nachdem aber Domitian fünfzehn Jahre regiert und Nerva die Herrschaft übernommen hatte, beschloss der römische Senat nach dem Bericht der Geschichtsschreiber, die jene Zeit schildern, Domitians Ehrungen aufzuheben\. Die zu Unrecht Verbannten sollten nach Hause zurückkehren und ihren Besitz zurückerhalten\. Damals kehrte der Apostel Johannes aus der Verbannung auf der Insel[^bible-4c90ec48-c773-42bc-90df-03ca8936cfa4] zurück und ließ sich in Ephesus nieder, wie eine alte christliche Überlieferung berichtet\.
+Es lebten noch Verwandte des Herrn, Enkel des Judas, der sein leiblicher Bruder genannt wurde\. Man zeigte sie als Nachkommen aus dem Geschlecht Davids an, und der Evokatus brachte sie vor Kaiser Domitian\. Denn dieser fürchtete die Ankunft Christi ebenso wie Herodes\.
+
+Er fragte sie, ob sie von David abstammten, und sie bejahten es\. Darauf fragte er sie, wie viel Besitz sie hätten oder über wie viel Geld sie verfügten\. Sie antworteten, zusammen besäßen sie beide nur 9\.000 Denare, wovon jedem die Hälfte gehöre\. Und auch das hätten sie nicht in barem Silber, sagten sie, sondern im Schätzwert von bloß 39 Plethren Land, von dem sie ihre Steuern bezahlten und sich durch eigene Arbeit ernährten\.
+
+Dann zeigten sie auch ihre Hände vor und wiesen als Beweis ihrer eigenen Arbeit die Härte ihrer Körper und die Schwielen vor, die sich durch die unaufhörliche Arbeit in ihre Hände eingegraben hatten\.
+
+Als sie nach Christus und seinem Reich gefragt wurden – welcher Art es sei und wo und wann es erscheinen werde –, gaben sie zur Antwort, es sei kein weltliches und kein irdisches, sondern ein himmlisches und engelgleiches Reich, das am Ende der Weltzeit anbrechen werde, wenn er in Herrlichkeit kommen, die Lebenden und die Toten richten[^bible-5e0cb817-e741-4d30-8755-31ea66573876] und jedem nach seinen Taten vergelten[^bible-8fdd9df7-eb71-4f61-8f7b-7c0c1e84d5e8] werde\.
+
+Daraufhin verurteilte Domitian sie in keiner Weise, sondern verachtete sie als arme Leute, ließ sie frei und beendete durch einen Erlass die Verfolgung gegen die Kirche\.
+
+Nach ihrer Freilassung leiteten sie die Gemeinden, sowohl als Zeugen als auch als Verwandte des Herrn\. Nachdem Frieden eingekehrt war, blieben sie bis zur Zeit Trajans am Leben\.
+
+So weit Hegesippus\. Doch auch Tertullian erwähnt Domitian mit folgenden Worten: „Einmal versuchte auch Domitian dasselbe wie jener, da er ein Stück von Neros Grausamkeit in sich trug\. Aber da er, meine ich, noch etwas Verstand besaß, hörte er sehr schnell wieder auf und rief sogar diejenigen zurück, die er verbannt hatte\.“
+
+Nachdem Domitian 15 Jahre geherrscht hatte und Nerva ihm in der Herrschaft nachfolgte, beschloss der römische Senat, die Ehrenbezeugungen für Domitian aufzuheben und den zu Unrecht Verbannten die Rückkehr in ihre Heimat sowie die Rückgabe ihres Vermögens zu gewähren\. Das berichten die Geschichtsschreiber jener Zeit\.
+
+Damals also, so überliefert es der Bericht unserer Alten, kehrte auch der Apostel Johannes aus der Verbannung auf der Insel zu seinem Aufenthalt in Ephesus zurück\.
 
 ## Bibelverweise
 
-[^bible-14db7f9c-6830-4c2a-806f-524c9420a298]: Mt 2,3–Mt 2,4
-[^bible-4c90ec48-c773-42bc-90df-03ca8936cfa4]: Offb 1,9
-[^bible-4e57aaac-0375-4c68-9275-c69c3ca686a0]: Mt 13,55
 [^bible-5e0cb817-e741-4d30-8755-31ea66573876]: 2Tim 4,1
 [^bible-8fdd9df7-eb71-4f61-8f7b-7c0c1e84d5e8]: Mt 16,27
-[^bible-c6ed8eff-4e99-4856-b44a-eb1eee924190]: Joh 18,36

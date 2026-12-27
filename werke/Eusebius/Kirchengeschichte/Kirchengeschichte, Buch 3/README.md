@@ -4,7 +4,7 @@ Eusebius
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/kirchengeschichte-buch-3) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/eusebius/eusebius-kirchengeschichte-buch-3) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Wo die Apostel nach der Überlieferung wirkten und wie Petrus und Paulus in Rom starben](kapitel-001.md)
 - [Kapitel 2: Nach dem Martyrium von Petrus und Paulus wird der im Timotheusbrief erwähnte Linus erster Bischof von Rom](kapitel-002.md)
