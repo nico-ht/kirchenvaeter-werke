@@ -1,4 +1,4 @@
-# Gegen Celsus, Buch 7 – Kapitel 49
+# Gegen Celsus, Buch 7 – Kapitel 49: Propheten und Apostel lehren höhere Weisheit; auch einfache Christen übertreffen vermeintlich Weise oft an Tugend
 
 Autor: Origenes
 
@@ -7,8 +7,11 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/gegen-celsus-buch-7#kapitel-8756ea59-ad25-4839-0954-08df1c1e7919).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Was ich nun gesagt habe, soll nicht irgendwelche richtigen Ansichten oder gesunden Lehren bemängeln, die auch Griechen vertreten, sondern zeigen, dass dasselbe, ja noch weit Besseres und Göttlicheres, von jenen göttlichen Männern gesagt worden ist, den Propheten Gottes und den Aposteln Jesu\. Diese Wahrheiten erforschen alle gründlich, die eine vollkommene Erkenntnis des Christentums erlangen wollen und wissen, dass ‚der Mund des Gerechten Weisheit spricht und seine Zunge vom Recht redet; das Gesetz seines Gottes ist in seinem Herzen‘\. Aber auch bei denen, die sich nicht auf diese tiefen Fragen eingelassen haben, sei es aus Mangel an Erkenntnis oder an Neigung, sei es, weil sie Jesus nicht hatten, der sie zu einer vernunftgemäßen Auffassung der Religion geführt hätte, finden wir, dass sie an den höchsten Gott glauben und an seinen eingeborenen Sohn, das Wort und Gott, und dass sie in ihrem Wesen oft ein hohes Maß an Ernst, Reinheit und Rechtschaffenheit zeigen\. Die dagegen, die sich weise nennen, haben diese Tugenden verachtet und sich im Schmutz der Sodomie gewälzt, in gesetzloser Begierde, indem Männer mit Männern Schändliches trieben[^bible-73be05d1-29b1-5b56-a26e-ebfde02f9212]\.
+Das habe ich nun nicht aus Streitlust gegen das gesagt, was auch bei den Griechen gut gedacht wurde, und auch nicht, um gesunde Lehren anzuklagen\. Vielmehr wollte ich darlegen, dass genau das – ja sogar noch Größeres und Göttlicheres – bei den göttlichen Männern gesagt worden ist, den Propheten Gottes und den Aposteln Jesu, und von denen erforscht wird, die vollkommener als Christen leben wollen und wissen: „Der Mund des Gerechten wird Weisheit bedenken, und seine Zunge wird Recht sprechen\. Das Gesetz seines Gottes ist in seinem Herzen\.[^bible-660db234-2eaf-59b9-bd3c-27bce503e515]“ Aber auch bei jenen, denen dies entweder wegen großer Unbildung oder aus Schlichtheit oder auch aus Mangel an Menschen, die sie zur vernunftgeleiteten Frömmigkeit anleiten, nicht im Einzelnen entfaltet worden ist, die aber an den Gott über allem glauben und an seinen „eingeborenen Sohn[^bible-1a7cc776-37b8-586c-b603-513a9da86fd7]“, das Wort und Gott, dürfte man oft eine überlegene Schlichtheit und Geradlinigkeit an Würde, Reinheit und Charakter finden\. Gerade diese aber haben jene, die „behaupten, weise zu sein[^bible-fad52be5-205d-5c84-9e61-c832a81c6a5c]“, nicht angenommen, sondern sie wälzen sich mit Knaben in Dingen, die gegen göttliches Recht verstoßen, „indem Männer mit Männern Schamlosigkeit treiben[^bible-73be05d1-29b1-5b56-a26e-ebfde02f9212]“\.
 
 ## Bibelverweise
 
+[^bible-1a7cc776-37b8-586c-b603-513a9da86fd7]: Joh 1,18
+[^bible-660db234-2eaf-59b9-bd3c-27bce503e515]: Ps 36,30–Ps 36,31
 [^bible-73be05d1-29b1-5b56-a26e-ebfde02f9212]: Röm 1,27
+[^bible-fad52be5-205d-5c84-9e61-c832a81c6a5c]: Röm 1,22
