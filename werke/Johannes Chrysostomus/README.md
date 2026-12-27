@@ -25,6 +25,8 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Einzelwerke
 
+- [An dieselbe junge Witwe über die einmalige Ehe](An%20dieselbe%20junge%20Witwe%20%C3%BCber%20die%20einmalige%20Ehe/) · 6 Kapitel
+- [Brief an eine junge Witwe](Brief%20an%20eine%20junge%20Witwe/) · 7 Kapitel
 - [Dass Frauen nicht mit Männern zusammenwohnen sollen](Dass%20Frauen%20nicht%20mit%20M%C3%A4nnern%20zusammenwohnen%20sollen/) · 12 Kapitel
 - [Gegen die Zirkusspiele und das Theater](Gegen%20die%20Zirkusspiele%20und%20das%20Theater/) · 1 Kapitel
 - [Kommentar zu Jesaja](Kommentar%20zu%20Jesaja/) · 9 Kapitel

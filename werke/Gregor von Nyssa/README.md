@@ -14,6 +14,8 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Einzelwerke
 
 - [An Theophilus gegen die Apollinaristen](An%20Theophilus%20gegen%20die%20Apollinaristen/) · 1 Kapitel
+- [An die, die sich über Zurechtweisung ärgern](An%20die%2C%20die%20sich%20%C3%BCber%20Zurechtweisung%20%C3%A4rgern/) · 1 Kapitel
+- [An diejenigen, die die Taufe aufschieben](An%20diejenigen%2C%20die%20die%20Taufe%20aufschieben/) · 1 Kapitel
 - [Apologie zum Hexaemeron](Apologie%20zum%20Hexaemeron/) · 1 Kapitel
 - [Brief 2: Über Pilgerreisen](Brief%202%20%C3%9Cber%20Pilgerreisen/) · 1 Kapitel
 - [Das Leben Gregors des Wundertäters](Das%20Leben%20Gregors%20des%20Wundert%C3%A4ters/) · 1 Kapitel
