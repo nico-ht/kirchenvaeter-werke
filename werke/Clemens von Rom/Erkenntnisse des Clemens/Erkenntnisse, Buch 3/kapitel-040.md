@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 3 – Kapitel 40
+# Erkenntnisse, Buch 3 – Kapitel 40: Petrus betet unter Tränen, dass Gott die Umkehr der Menge gnädig annimmt
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-3#kapitel-18c48968-846f-4eb5-9759-08dd0a5c7235).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Ihr, die ihr euch durch Buße dem Herrn zugewandt habt, beugt eure Knie vor Ihm\.“ Nachdem er dies gesagt hatte, beugte die gesamte Menge ihre Knie vor Gott\. Peter blickte zum Himmel und betete mit Tränen für sie, dass Gott, in Seiner Güte, es gnädig annehmen möge, dass sich die Menschen zu Ihm begeben\. Nachdem er gebetet und ihnen aufgetragen hatte, sich am nächsten Tag früh zu versammeln, entließ er die Menge\. Dann, wie es Brauch war, nahmen wir Nahrung zu uns und gingen schlafen\.
+„Ihr also, die ihr durch Buße zum Herrn umkehrt, beugt eure Knie vor ihm\.“ Als er das gesagt hatte, beugte die ganze Menge vor Gott die Knie\. Petrus aber blickte zum Himmel auf und betete unter Tränen über ihnen, Gott möge sie nach seiner Güte aufnehmen, da sie zu ihm ihre Zuflucht nähmen\. Und nachdem er gebetet und ihnen aufgetragen hatte, am nächsten Tag noch früher zusammenzukommen, entließ er die Menge\. Danach aßen wir wie gewohnt und ruhten uns aus\.

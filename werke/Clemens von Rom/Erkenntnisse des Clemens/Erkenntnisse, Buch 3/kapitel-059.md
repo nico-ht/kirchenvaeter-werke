@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 3 – Kapitel 59
+# Erkenntnisse, Buch 3 – Kapitel 59: Mit Zustimmung der Zwölf beauftragt Petrus sie, über Simon zu berichten und die Heiden auf sein Kommen vorzubereiten
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-3#kapitel-5f33defd-7660-4eb1-976c-08dd0a5c7235).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nachdem er mich, Clemens, sowie Niceta und Aquila getrennt hatte, wandte er sich an die zwölf und sagte: "Ich wünsche, dass ihr übermorgen zu den Heiden geht und den Fußstapfen Simons folgt, damit ihr mir von all seinen Handlungen berichten könnt\. Ihr sollt auch sorgfältig die Meinungen jedes Einzelnen erfragen und ihnen mitteilen, dass ich ohne Verzögerung zu ihnen kommen werde\. Kurz gesagt, in allen Orten sollt ihr die Heiden anweisen, auf mein Kommen zu warten\." Nachdem er diese und ähnliche Dinge gesagt hatte, fügte er hinzu: "Wenn ihr, meine Brüder, zu diesen Dingen etwas zu sagen habt, dann sprecht es aus, damit nicht nur mein Urteil als richtig erscheint\." Daraufhin riefen alle einstimmig: "Wir bitten dich vielmehr, alles nach deinem eigenen Ermessen zu regeln und zu ordnen, was dir gut erscheint\. Denn wir halten es für das vollkommene Werk der Frömmigkeit, wenn wir das erfüllen, was du befiehlst\."
+Nachdem er also mich, Clemens, sowie Niceta und Aquila beiseitegenommen hatte, sagte er zu jenen Zwölf: „Ich möchte, dass ihr übermorgen zu den Völkern aufbrecht und den Spuren Simons folgt, um mir alles offenzulegen, was er treibt\. Erkundigt euch aber auch sorgfältig nach der Gesinnung der Einzelnen, kündigt ihnen an, dass ich ohne Verzögerung kommen werde, und kurz gesagt: Bereitet die Heiden in jeder Hinsicht darauf vor, mein Kommen zu erwarten\.“ Nachdem er diese und ähnliche Worte gesagt hatte, fügte er hinzu: „Auch ihr, Brüder, sagt, was euch dazu gut scheint, damit nicht etwa falsch ist, was mir allein gefällt\.“ Da lobten ihn alle einmütig und sagten: „Wir bitten dich vielmehr, alles nach deinem Ermessen zu ordnen und anzuordnen, was dir selbst gut erscheint\. Denn wir halten es für das vollkommene Werk der Frömmigkeit, wenn wir erfüllen, was du befiehlst\.“
