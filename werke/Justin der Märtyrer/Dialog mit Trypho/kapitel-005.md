@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 5
+# Dialog mit Trypho – Kapitel 5: Seelen sind als Geschöpfe nicht von Natur aus unsterblich, sondern bestehen durch Gottes Willen fort
 
 Autor: Justin der Märtyrer
 
@@ -7,6 +7,30 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-2dfd46e2-cdc8-4d80-2f6e-08de09a6435b).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Dann wissen jene Philosophen also überhaupt nichts über solche Dinge“, fuhr er fort, „denn sie können nicht einmal das Wesen der Seele erklären\.“ „Danach sieht es aus“, stimmte ich zu\. „Man sollte die Seele auch nicht unsterblich nennen; denn wäre sie unsterblich, müsste man sie notwendig ungezeugt nennen\.“ „Einige Platoniker halten die Seele für ungezeugt und unsterblich“, entgegnete ich\. „Behauptest du dann, auch das Universum sei ungezeugt?“ „Es gibt welche, die das meinen“, sagte ich, „ich gehöre nicht dazu\.“ „Damit liegst du richtig“, sagte er weiter\. „Warum sollte man meinen, dass ein Körper, so dicht, fest, zusammengesetzt und veränderlich, ein Körper, der täglich verfällt und erneuert wird, nicht aus irgendeiner ersten Ursache hervorgegangen ist? Wenn aber das Universum entstanden ist, dann sind notwendigerweise auch die Seelen entstanden\. Vielleicht gibt es eine Zeit, in der sie nicht existieren; denn sie wurden um der Menschen und der anderen Lebewesen willen geschaffen, selbst wenn du sagst, sie seien für sich, getrennt von ihren eigenen Körpern, hervorgebracht worden und nicht zusammen mit ihnen\.“ „Ich denke, du hast recht\.“ „Damit sind Seelen also nicht unsterblich\.“ „Nein“, sagte ich, „denn offenbar ist die Welt selbst entstanden\.“ „Andererseits behaupte ich nicht, dass irgendeine Seele je zugrunde geht; das wäre den Sündern ja gerade zum Vorteil\. Was geschieht mit ihnen? Die Seelen der Frommen weilen an einem besseren Ort, die Seelen der Ungerechten und Bösen an einem schlechteren, und dort erwarten sie den Tag des Gerichts\. Diejenigen also, die als würdig erachtet werden, Gott zu sehen, werden niemals vergehen; die anderen aber werden Strafe erleiden, solange Gott will, dass sie existieren, und solange er will, dass sie bestraft werden\.“
+„Jene Philosophen wissen also nichts darüber, denn sie können nicht einmal sagen, was die Seele überhaupt ist\.“
 
-„Stimmt deine Behauptung nicht mit dem überein, was Platon in seinem Timaios über die Welt lehrt, nämlich dass sie zwar vernichtet werden kann, weil sie geschaffen ist, dass sie aber nicht vernichtet wird und auch nicht zum Untergang bestimmt ist, weil Gott es so will? Meinst du nicht, dass man dasselbe von der Seele sagen kann und überhaupt von allen anderen Geschöpfen? Denn alles, was nach Gott ist oder sein wird, hat eine Natur, die dem Verderben unterliegt und daher der gänzlichen Vernichtung fähig ist; allein Gott ist ungezeugt und unverderblich\. Darum ist er Gott, und alles andere nach ihm ist geschaffen und verderblich\. Dies ist auch der Grund, warum Seelen sterben und bestraft werden; denn wären sie ungezeugt, hätten sie nicht gesündigt und wären nicht so dumm geworden, sie wären nicht einmal furchtsam und ein andermal verwegen, und sie wären aus eigenem Antrieb nie in Schweine, Schlangen und Hunde eingegangen\. Wären sie zudem ungezeugt, dürfte man sie nicht zwingen; denn wer ungezeugt ist, ist dem anderen Ungezeugten ähnlich und gleich und kann dem anderen weder an Macht noch an Ehre vorgezogen werden\. Wir müssen daher schließen, dass es nicht viele Wesen gibt, die ungezeugt sind; denn wenn zwischen ihnen irgendein Unterschied bestünde, könntest du, so sehr du auch suchtest, die Ursache eines solchen Unterschieds nicht finden, sondern du würdest deinen Gedanken immer ins Unendliche hinausschicken, schließlich müde werden und vor dem einen Ungezeugten haltmachen und erklären, er sei die Ursache aller Dinge\. Denkst du“, sagte ich, „dass dies Platon und Pythagoras entgangen ist, jenen Weisen, die gleichsam zur Mauer und zum Bollwerk unserer Philosophie geworden sind?“
+„Offenbar nicht\.“
+
+„Man darf sie aber auch nicht unsterblich nennen\. Denn wenn sie unsterblich ist, dann offensichtlich auch ungeworden\.“
+
+„Nach einigen sogenannten Platonikern ist sie tatsächlich ungeworden und unsterblich\.“
+
+„Behauptest du denn auch von der Welt, sie sei ungeworden?“
+
+„Es gibt manche, die das behaupten, aber ich stimme ihnen keineswegs zu\.“
+
+„Und damit tust du recht\. Welchen Sinn hätte es denn zu glauben, ein so fester, widerstandsfähiger, zusammengesetzter Körper, der sich täglich verändert, vergeht und neu entsteht, habe keinen Anfang genommen? Wenn aber die Welt entstanden ist, müssen notwendig auch die Seelen entstanden sein und können vielleicht einmal gar nicht mehr existieren\. Denn sie wurden um der Menschen und der übrigen Lebewesen willen geschaffen – wenn du überhaupt behauptest, sie seien für sich allein und nicht zusammen mit ihren eigenen Körpern entstanden\.“
+
+„Das scheint richtig zu sein\.“
+
+„Also sind sie nicht unsterblich\.“
+
+„Nein, da sich uns ja auch die Welt als entstanden erwiesen hat\.“
+
+„Allerdings behaupte ich auch nicht, dass alle Seelen sterben – das wäre ja wirklich ein Glücksfall für die Bösen\! Wie dann? Die Seelen der Frommen bleiben an einem besseren Ort, die ungerechten und schlechten aber an einem schlechteren und warten dann auf die Zeit des Gerichts\. So sterben die einen, die sich Gottes würdig erwiesen haben, nicht mehr, die anderen aber werden bestraft, solange Gott will, dass sie bestehen und bestraft werden\.“
+
+„Meinst du also etwas Ähnliches wie das, was auch Platon im ‚Timaios‘ über die Welt andeutet, wenn er sagt, sie sei zwar vergänglich, insofern sie entstanden ist, werde aber durch den Willen Gottes weder aufgelöst noch dem Los des Todes verfallen? Scheint dir genau dasselbe auch von der Seele und überhaupt von allen Dingen zu gelten?“ „Ja, denn alles, was nach Gott besteht oder je bestehen wird, hat eine vergängliche Natur und kann ausgelöscht werden und aufhören zu sein\. Allein Gott ist ungeworden und unvergänglich, und eben deshalb ist er Gott, alles Übrige nach ihm aber ist geworden und vergänglich\.
+
+Deshalb sterben die Seelen auch und werden bestraft\. Denn wären sie ungeworden, würden sie weder sündigen noch voller Unvernunft sein, noch einmal feige und dann wieder übermütig, und erst recht würden sie nicht freiwillig in Schweine, Schlangen und Hunde fahren – und man dürfte sie auch nicht dazu zwingen, wenn sie wirklich ungeworden wären\. Denn ein Ungewordenes ist einem anderen Ungewordenen ähnlich, gleich und wesensgleich, und keines könnte dem anderen an Macht oder Ehre vorgezogen werden\.
+
+Daher gibt es auch nicht viele Ungewordene\. Denn gäbe es irgendeinen Unterschied unter ihnen, würdest du bei deiner Suche keine Ursache für diesen Unterschied finden, sondern müsstest deinen Verstand immer weiter ins Unendliche schicken, bis du schließlich erschöpft bei einem einzigen Ungewordenen stehen bleibst und dieses als Ursache von allem bezeichnest\.“ „Oder ist das etwa“, fragte ich, „Platon und Pythagoras entgangen, so weisen Männern, die uns wie eine Mauer und ein Bollwerk der Philosophie geworden sind?“

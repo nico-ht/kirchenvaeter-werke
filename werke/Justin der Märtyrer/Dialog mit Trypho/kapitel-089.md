@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 89
+# Dialog mit Trypho – Kapitel 89: Trypho verweist auf den Fluch über Gekreuzigte; Justin erkennt Christus an der prophetisch angekündigten Schmach
 
 Autor: Justin der Märtyrer
 
@@ -7,9 +7,14 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-9fcbfe76-00c7-4a3a-76d6-08de61c94152).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Du weißt ganz genau,“ sagte Trypho, „dass wir Juden alle der Ankunft des Christus entgegenfiebern, und wir geben zu, dass sich alle deine Schriftzitate auf ihn beziehen\. Ich gestehe auch, dass der Name Jesus, der dem Sohn des Nun gegeben wurde, mich dazu gebracht hat, zu dieser Ansicht zu neigen\. Aber wir bezweifeln, dass der Christus so schändlich gekreuzigt werden sollte, denn das Gesetz erklärt: 'Verflucht ist der, der gekreuzigt wird\.'[^bible-5a45d08d-fdfd-4d0e-bd91-4aadc6e29b7d] Folglich wird es dir sehr schwerfallen, mich in diesem Punkt zu überzeugen\. Es ist zwar offensichtlich, dass die Schriften sagen, Christus müsse leiden, aber du musst uns beweisen, wenn du kannst, ob es diese vom Gesetz verfluchte Art des Leidens sein sollte\.“ „Wenn Christus tatsächlich nicht leiden sollte,“ antwortete ich ihm, „und wenn die Propheten nicht vorhergesagt hätten, dass er wegen der Sünden des Volkes getötet, entehrt und ausgepeitscht, dass er 'zu den Sündern gezählt' und 'wie ein Schaf zur Schlachtbank geführt' würde, dessen Herkunft – wie der Prophet erklärt – 'niemand beschreiben kann'[^bible-8394b782-6c48-4d38-b0c6-f0a89b09b993], dann wäre dein Erstaunen berechtigt\! Aber wenn genau diese Dinge die Merkmale sind, die ihn allen offenbaren, wie können wir dann anders, als voller Zuversicht an ihn zu glauben? Und alle, die den Sinn der Prophetenworte begriffen haben, werden, sobald sie hören, dass er gekreuzigt wurde, bestätigen: Er ist der Christus und kein anderer\!“
+Da sagte Tryphon: „Du sollst wissen, dass unser ganzes Volk den Christus erwartet und wir anerkennen, dass alle Schriften, die du angeführt hast, von ihm gesagt sind\. Und ich gebe auch zu, dass der Name Jesus, der dem Sohn Nuns beigelegt wurde, mich bewogen hat, auch darin nachzugeben\.
+
+Ob aber der Christus so schmachvoll gekreuzigt werden sollte, daran zweifeln wir\. Denn im Gesetz heißt es, dass der Gekreuzigte verflucht ist[^bible-5a45d08d-fdfd-4d0e-bd91-4aadc6e29b7d]\. Deshalb bin ich in diesem Punkt noch immer schwer zu überzeugen\. Dass die Schriften einen leidensfähigen Christus verkünden, ist offensichtlich\. Ob es aber durch das im Gesetz verfluchte Leiden geschehen sollte, das wollen wir erfahren – falls du auch dafür einen Beweis hast\.“
+
+„Wenn der Christus nicht leiden sollte“, entgegnete ich ihm, „und die Propheten nicht vorausgesagt hätten, dass er wegen der Gesetzlosigkeiten des Volkes in den Tod geführt, entehrt, gegeißelt, zu den Gesetzlosen gerechnet und wie ein Schaf zur Schlachtbank geführt werden wird[^bible-b481e975-4e88-5d82-9da6-11ecb48d4efa] – von dem der Prophet sagt, dass niemand seine Herkunft erklären kann[^bible-e7eb7c9a-a18c-5cf2-8dd4-36ce51d7fdb6] –, dann gäbe es guten Grund, sich zu wundern\. Wenn aber genau das ihn kennzeichnet und allen zu erkennen gibt, warum sollten wir dann nicht voll Zuversicht an ihn glauben? Und alle, die die Worte der Propheten verstanden haben, werden sagen, dass er es ist und kein anderer, sobald sie nur hören, dass er gekreuzigt wurde\.“
 
 ## Bibelverweise
 
 [^bible-5a45d08d-fdfd-4d0e-bd91-4aadc6e29b7d]: Dtn 21,23
-[^bible-8394b782-6c48-4d38-b0c6-f0a89b09b993]: Jes 53,3–Jes 53,12
+[^bible-b481e975-4e88-5d82-9da6-11ecb48d4efa]: Jes 53,7–Jes 53,12
+[^bible-e7eb7c9a-a18c-5cf2-8dd4-36ce51d7fdb6]: Jes 53,8

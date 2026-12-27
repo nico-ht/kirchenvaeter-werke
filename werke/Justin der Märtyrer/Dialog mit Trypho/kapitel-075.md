@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 75
+# Dialog mit Trypho – Kapitel 75: Gott heißt Jesus; seine früheren Erscheinungen machen auch seine Geburt aus einer Jungfrau glaubhaft
 
 Autor: Justin der Märtyrer
 
@@ -7,9 +7,16 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-3690d0a2-d20a-47c3-57e9-08de5b572cf0).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wir wissen zudem, dass Mose im Buch Exodus ebenfalls auf geheimnisvolle Weise angedeutet hat, dass der Name Gottes selbst – von dem er sagt, er sei Abraham oder Jakob nicht offenbart worden – auch Jesus war\. Denn so steht es geschrieben: „Und der Herr sprach zu Mose: Sag diesem Volk: Siehe, ich sende meinen Engel vor deinem Angesicht her, um dich auf deinem Weg zu bewachen und dich an den Ort zu bringen, den ich für dich bereitet habe\. Achte auf ihn und gehorche seiner Stimme; sei ihm nicht ungehorsam, denn er wird euch nicht vergeben, weil mein Name in ihm ist\.“ [^bible-ed6c12fc-4123-4d26-bea0-2a5d0c152266]Bedenkt gut, wer es war, der eure Väter in das verheißene Land führte, nämlich derjenige, der zuerst Auses hieß, später aber in Jesus umbenannt wurde\. Wenn ihr das im Gedächtnis behaltet, werdet ihr auch erkennen, dass der Name dessen, der zu Mose sagte: „Mein Name ist in ihm“, Jesus war\. Tatsächlich wurde er auch Israel genannt\. Und er verlieh diesen Namen gleichermaßen Jakob\. Von Jesaja wissen wir, dass die Propheten, die gesandt wurden, um seine Botschaften zu den Menschen zu tragen, Engel und Apostel Gottes genannt werden, denn Jesaja verwendet den Ausdruck: „Sende mich\.“[^bible-9dee870d-664a-48a4-8cfb-912cdc21a73a] Ebenso offensichtlich für alle ist die Tatsache, dass derjenige, der den Namen Jesus trug, ein mächtiger und großer Prophet wurde\. Wenn wir also davon überzeugt sind, dass dieser Gott Abraham, Jakob und Mose in so vielen Gestalten erschienen ist, wie können wir dann zweifeln und uns weigern zu glauben, dass er in Übereinstimmung mit dem Willen des Vaters aller auch als Mensch von einer Jungfrau geboren werden konnte, besonders wenn wir so viele Schrifttexte haben, die klar zeigen, dass auch dies nach dem Willen des Vaters geschehen ist?
+Auch im Buch Exodus ist durch Mose ebenso im Geheimnis angekündigt worden – und wir haben es verstanden –, dass der Name Gottes selbst auch Jesus war, von dem er sagt, er sei weder Abraham noch Jakob geoffenbart worden\. Es heißt dort nämlich so: ‚Und der Herr sprach zu Mose: Sag diesem Volk: Siehe, ich sende meinen Engel vor deinem Angesicht her, damit er dich auf dem Weg behütet, um dich in das Land hineinzuführen, das ich dir bereitet habe\. Achte auf ihn und hör auf ihn, widersetze dich ihm nicht\! Denn er wird dich nicht verschonen, denn mein Name ist auf ihm\.[^bible-ed6c12fc-4123-4d26-bea0-2a5d0c152266]‘
+
+Wer also hat eure Väter in das Land hineingeführt? Begreift doch endlich, dass es jener war, der mit diesem Namen Jesus benannt wurde und zuvor Auses hieß\! Wenn ihr das begreift, werdet ihr auch erkennen, dass der Name dessen, der zu Mose sprach ‚denn mein Name ist auf ihm[^bible-443301a7-a4b4-5c90-ae26-ad0fd7aca86a]‘, Jesus war\. Denn er wurde ja auch Israel genannt und hat Jakob ebenso mit diesem Namen umbenannt\.
+
+Dass aber die Propheten, die ausgesandt werden, um Botschaften von Gott zu verkünden, auch Engel und Gesandte Gottes genannt werden, ist bei Jesaja deutlich geworden\. Denn dort sagt Jesaja: ‚Sende mich\![^bible-9dee870d-664a-48a4-8cfb-912cdc21a73a]‘ Und dass jener, der den Namen Jesus erhielt, ein starker und großer Prophet gewesen ist, liegt für alle auf der Hand\.
+
+Wenn wir also wissen, dass jener Gott sich Abraham, Jakob und Mose in so vielen Gestalten gezeigt hat, wie können wir dann zweifeln und ungläubig meinen, er habe nach dem Ratschluss des Vaters des Alls nicht auch als Mensch durch eine Jungfrau geboren werden können – zumal wir so viele Schriftstellen haben, aus denen klar zu erkennen ist, dass auch dies nach dem Ratschluss des Vaters geschehen ist?
 
 ## Bibelverweise
 
+[^bible-443301a7-a4b4-5c90-ae26-ad0fd7aca86a]: Ex 23,21
 [^bible-9dee870d-664a-48a4-8cfb-912cdc21a73a]: Jes 6,8
 [^bible-ed6c12fc-4123-4d26-bea0-2a5d0c152266]: Ex 23,20–Ex 23,21

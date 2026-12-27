@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 118
+# Dialog mit Trypho – Kapitel 118: Die Propheten bestätigen Christus als ewigen Priester und König und den Glauben der Heiden an ihn
 
 Autor: Justin der Märtyrer
 
@@ -7,12 +7,24 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-dc773169-ef42-4cc0-efff-08de65b8739d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Es wäre daher viel besser für euch, mit der Zanksucht aufzuhören und umzukehren, bevor der große Tag des Gerichts kommt, denn dann werden, wie ich aus der Schrift bewiesen habe, all jene aus euren Stämmen jammern, die Christus gekreuzigt haben\.[^bible-4566c03a-49bc-450d-9638-9f71e586fd4e] Nun habe ich die Bedeutung der Worte erklärt: ‚Der Herr hat geschworen: Du bist Priester in Ewigkeit nach der Ordnung Melchisedeks\.‘[^bible-b2bcbcb9-c387-40e6-8244-29d647c352f7] Ich habe auch gezeigt, dass sich die Prophezeiung Jesajas ‚Sein Begräbnis wurde aus der Mitte hinweggenommen‘[^bible-b41f079f-f86f-452d-8291-ccd97878b2b8] auf Christus bezog, der begraben werden und wieder auferstehen sollte\. Ich habe bei vielen Gelegenheiten festgestellt, dass eben dieser Christus der Richter sowohl der Lebenden als auch der Toten sein wird\. Ferner sprach Nathan so über ihn zu David: ‚Ich werde ihm ein Vater sein, und er soll mir ein Sohn sein, und ich werde meine Barmherzigkeit nicht von ihm nehmen, wie ich sie von denen nahm, die vor ihm waren; und ich werde ihn in meinem Haus und in seinem Königreich auf ewig festsetzen\.‘[^bible-ad325157-9eba-4717-a8dd-51da83a431ad] Und Ezechiel stellt fest, dass er der einzige Fürst in diesem Haus sein soll, denn er ist der auserwählte Priester und Ewige König und der Christus, da er der Sohn Gottes ist\. Und bildet euch bloß nicht ein, dass Jesaja oder die anderen Propheten davon sprechen, dass bei seiner zweiten Ankunft Blutopfer oder Trankopfer auf dem Altar dargebracht werden, sondern nur von wahrem und geistlichem Lobpreis und Danksagung\. Wir haben tatsächlich nicht vergeblich an ihn geglaubt, noch wurden wir von unseren Lehrern in die Irre geführt, sondern durch wundersame göttliche Vorsehung ist es dazu gekommen, dass wir durch die Berufung des neuen und ewigen Bundes, nämlich Christus, verständiger und gottesfürchtiger gefunden werden als ihr, die ihr im Ruf steht, verständige Männer und Liebhaber Gottes zu sein, es aber in Wirklichkeit nicht seid\. Jesaja sagte voller Verwunderung darüber: ‚Und Könige werden ihren Mund halten; denn die, denen nichts von ihm erzählt wurde, werden sehen; und die, die nichts gehört haben, werden verstehen\. Herr, wer hat unserer Botschaft geglaubt? Und wem ist der Arm des Herrn offenbart worden?‘[^bible-cff6be03-a62b-4b7d-837f-d98204c8065f] Trypho, soweit es möglich ist, versuche ich, in kurzer und knapper Form zu wiederholen, was ich bereits gesagt habe, zum Nutzen derer, die heute mit euch hierhergekommen sind\.“ „Das ist gut“, erwiderte Trypho, „aber selbst wenn du dasselbe noch ausführlicher wiederholen würdest, sei versichert, dass wir alle, die hier anwesend sind, dir gerne zuhören werden\.“
+Hört also lieber mit der Streitsucht auf und kehrt um, bevor der große Tag des Gerichts[^bible-7c80eb28-ad42-54be-bc31-1d2f65ceb91d] kommt, an dem alle aus euren Stämmen wehklagen werden, die diesen Christus durchbohrt haben[^bible-4566c03a-49bc-450d-9638-9f71e586fd4e], wie ich aus der Schrift als vorhergesagt bewiesen habe\. Auch dass der Herr geschworen hat: „nach der Ordnung Melchisedeks“[^bible-dc445a31-8423-5e3f-ade9-f1441f6b491f], und was diese Weissagung bedeutet, habe ich bereits erklärt\. Ebenso habe ich schon gesagt, dass die Prophezeiung Jesajas, der sprach: „Sein Begräbnis ist aus der Mitte weggenommen[^bible-ce10028d-179b-55c7-9bf0-6b1297aebaf7]“, von Christus handelte, der begraben werden und auferstehen sollte\. Und dass genau dieser Christus der Richter über alle Lebenden und Toten[^bible-cc3b4f40-9e6d-5d1a-9357-c9038a43889e] ist, habe ich schon an vielen Stellen dargelegt\.
+
+Und ebenso fügte Nathan, als er zu David über ihn sprach, hinzu: „Ich will ihm Vater sein, und er wird mir Sohn sein, und meine Barmherzigkeit werde ich nicht von ihm abwenden, wie ich es bei denen vor ihm getan habe\. Und ich werde ihn in meinem Haus und in seinem Reich fest hinstellen bis in Ewigkeit\.[^bible-ad325157-9eba-4717-a8dd-51da83a431ad]“ Und auch mit dem Fürsten im Haus[^bible-5e38018f-8bc9-50a5-81f2-4558726cbeeb] meint Hesekiel keinen anderen als eben ihn\. Denn er ist der auserlesene Priester und ewige König, der Christus, als Sohn Gottes\. Meint aber nicht, Jesaja oder die anderen Propheten würden sagen, bei seiner Wiederkunft würden Blut\- oder Trankopfer auf dem Altar dargebracht, sondern wahre und geistliche Lobgesänge und Danksagungen\.
+
+Und wir haben nicht vergeblich an ihn geglaubt und sind nicht von denen in die Irre geführt worden, die uns so gelehrt haben, sondern durch die wunderbare Vorsehung Gottes ist dies geschehen, damit wir einsichtiger und gottesfürchtiger erfunden werden als ihr – die ihr zwar für gottesliebend und einsichtig geltet, es aber nicht seid –, durch die Berufung des neuen und ewigen Bundes, das heißt Christi\.
+
+Darüber staunend sprach Jesaja: „Und Könige werden ihren Mund verschließen, denn die, denen nichts über ihn verkündet wurde, werden sehen, und die nicht gehört haben, werden verstehen\.[^bible-d1ecaeb1-61ad-5aaf-804f-078ba11f0682] Herr, wer hat unserer Botschaft geglaubt, und wem ist der Arm des Herrn offenbart worden?[^bible-204b7e5c-ffb4-569f-adbc-2ee900c319ad]“ „Indem ich dies sage, Tryphon“, fuhr ich fort, „versuche ich wegen derer, die heute mit dir gekommen sind, soweit es möglich ist, noch einmal dasselbe zu sagen, allerdings kurz und knapp gefasst\.“
+
+Und er erwiderte: „Daran tust du gut\. Und selbst wenn du noch ausführlicher wieder dasselbe sagst, sollst du wissen, dass ich und meine Begleiter dir gerne zuhören\.“
 
 ## Bibelverweise
 
+[^bible-204b7e5c-ffb4-569f-adbc-2ee900c319ad]: Jes 53,1
 [^bible-4566c03a-49bc-450d-9638-9f71e586fd4e]: Sach 12,10–Sach 12,12
+[^bible-5e38018f-8bc9-50a5-81f2-4558726cbeeb]: Hes 44,3
+[^bible-7c80eb28-ad42-54be-bc31-1d2f65ceb91d]: Jud 1,6
 [^bible-ad325157-9eba-4717-a8dd-51da83a431ad]: 1Chr 17,13–1Chr 17,14
-[^bible-b2bcbcb9-c387-40e6-8244-29d647c352f7]: Ps 109,4
-[^bible-b41f079f-f86f-452d-8291-ccd97878b2b8]: Jes 53,8
-[^bible-cff6be03-a62b-4b7d-837f-d98204c8065f]: Jes 52,15–Jes 53,1
+[^bible-cc3b4f40-9e6d-5d1a-9357-c9038a43889e]: Apg 10,42
+[^bible-ce10028d-179b-55c7-9bf0-6b1297aebaf7]: Jes 57,2
+[^bible-d1ecaeb1-61ad-5aaf-804f-078ba11f0682]: Jes 52,15
+[^bible-dc445a31-8423-5e3f-ade9-f1441f6b491f]: Ps 110,4

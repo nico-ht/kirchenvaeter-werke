@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 90
+# Dialog mit Trypho – Kapitel 90: Israel siegt über Amalek nicht durch Moses Gebet, sondern durch das Kreuzzeichen und den Namen Jesus
 
 Autor: Justin der Märtyrer
 
@@ -7,8 +7,23 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-98569213-48f3-4b26-76d7-08de61c94152).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Führ uns also weiter anhand der Schriften“, sagte Trypho, „damit auch wir dir glauben können\! Wir wissen sehr wohl, dass er leiden und ‚wie ein Schaf zur Schlachtbank geführt‘ werden sollte\. Aber was du uns beweisen musst, ist, dass er gekreuzigt und einem so schändlichen und ehrlosen Tod unterworfen werden sollte – der ja sogar im Gesetz verflucht ist\. Dass dies so sein könnte, halten wir für absolut unmöglich\!“ „Ihr wisst“, sagte ich, „tatsächlich habt ihr uns gegenüber bereits zugegeben, dass die Propheten das, was sie sagten oder taten, oft in Gleichnissen und Typen ausdrückten und so die Wahrheit, die sie besaßen, verhüllten\. Deshalb ist es für die große Masse nicht leicht, das meiste von dem zu verstehen, was sie lehrten, sondern nur für diejenigen, die sich die Mühe machen, es herauszufinden und zu lernen\.“ „Daran haben wir nie gezweifelt“, antworteten sie\. „Dann hört bitte zu“, sagte ich, „was ich sagen werde\. Mose war der Erste, der diesen scheinbaren Fluch Christi durch symbolische Handlungen bekannt machte, die er vollzog\.“ „Welche Handlungen meinst du?“, fragte Trypho\. „Als dein Volk“, antwortete ich, „Krieg gegen Amalek führte und der Sohn des Nun, Jesus, der Anführer im Kampf war, streckte Mose selbst beide Hände aus und betete zu Gott um Hilfe\.[^bible-01575a93-c73c-442a-8f89-b1f5df25d2df] Nun hielten Hur und Aaron seine Hände den ganzen Tag lang hoch, damit er nicht müde würde und sie an seinen Seiten herabsinken ließe\. Denn wenn Mose diese Haltung aufgab, die ein Abbild des Kreuzes war, wurde das Volk besiegt – wie Mose selbst bezeugt; aber solange er in dieser Position verharrte, wurde Amalek besiegt und das Volk schöpfte seine Kraft aus dem Kreuz\! In Wahrheit siegte sein Volk nicht deshalb, weil Mose betete, sondern weil – während der Name Jesus an der Front war – Mose das Zeichen des Kreuzes formte\. Wer unter euch weiß nicht, dass dasjenige Gebet Gott am meisten gefällt, das unter Wehklagen und Tränen, mit niedergestrecktem Körper oder gebeugten Knien gesprochen wird? Aber bei dieser Gelegenheit betete Mose – oder irgendeiner nach ihm – nicht auf diese Weise; er saß auf einem Stein\. Und ich habe gezeigt, dass auch der Stein ein Symbol für Christus ist\.
+„Dann führe auch uns aus den Schriften dahin“, sagte er, „damit auch wir dir glauben können\. Denn dass er leiden und wie ein Schaf abgeführt werden soll[^bible-808999ea-7780-5b09-8da0-0a9d71672610], wissen wir\. Ob er aber auch gekreuzigt werden und so schändlich und ehrlos durch den im Gesetz verfluchten Tod[^bible-83461faf-88fe-519d-bdb2-c1f7bb861beb] sterben sollte, das beweise uns\! Wir können uns das nämlich nicht einmal vorstellen\.“
+
+„Du weißt“, erwiderte ich, „dass die Propheten alles, was sie sagten und taten – wie ihr auch schon zugestanden habt –, in Gleichnissen und Vorbildern enthüllt haben, sodass das meiste nicht leicht von jedem verstanden wird\. Sie verbargen die Wahrheit darin, damit die Suchenden sich auch anstrengen müssen, um zu finden und zu lernen\.“
+
+Sie antworteten: „Ja, das haben wir zugestanden\.“
+
+„Dann hör dir an, was daraus folgt“, sagte ich\. „Denn Mose hat als Erster diesen scheinbaren Fluch über ihn durch die Zeichen enthüllt, die er vollbrachte\.“
+
+„Welche Zeichen meinst du?“, fragte er\.
+
+„Als das Volk gegen Amalek kämpfte“, sagte ich, „und der Sohn Nuns, der den Beinamen Jesus trug, die Schlacht anführte, betete Mose selbst zu Gott und breitete seine Hände nach beiden Seiten aus\. Hur und Aaron stützten sie den ganzen Tag, damit sie nicht herabsanken, wenn er ermüdete\.[^bible-4a797453-8146-5dd8-be66-731ebef80735] Denn sobald er auch nur ein wenig von dieser Haltung abließ, die das Kreuz nachbildete, unterlag das Volk, wie in den Schriften des Mose geschrieben steht\. Blieb er aber in dieser Stellung, wurde Amalek im gleichen Maß besiegt, und wer stark war, hatte seine Stärke durch das Kreuz\.
+
+Das Volk gewann nämlich nicht deshalb die Oberhand, weil Mose auf diese Weise betete, sondern weil an der Spitze der Schlacht der Name Jesus stand und er selbst das Zeichen des Kreuzes bildete\. Denn wer von euch wüsste nicht, dass Gott vor allem durch ein Gebet mit Klagen und Tränen besänftigt wird, wenn man sich mit dem Gesicht zu Boden wirft oder auf den Knien niederfällt? Auf diese Weise aber, auf einem Stein sitzend[^bible-d43d400f-1c9b-5c41-b915-88035f6ef477], hat weder er selbst noch sonst jemand später gebetet\. Doch auch der Stein ist, wie ich gezeigt habe, ein Sinnbild für Christus\.
 
 ## Bibelverweise
 
-[^bible-01575a93-c73c-442a-8f89-b1f5df25d2df]: Ex 17,8–Ex 17,13
+[^bible-4a797453-8146-5dd8-be66-731ebef80735]: Ex 17,8–Ex 17,12
+[^bible-808999ea-7780-5b09-8da0-0a9d71672610]: Jes 53,7
+[^bible-83461faf-88fe-519d-bdb2-c1f7bb861beb]: Dtn 21,23
+[^bible-d43d400f-1c9b-5c41-b915-88035f6ef477]: Ex 17,12

@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 113
+# Dialog mit Trypho – Kapitel 113: Josua weist auf Christus voraus, der ewiges Erbe schenkt und durch sein Wort die Herzen beschneidet
 
 Autor: Justin der Märtyrer
 
@@ -7,12 +7,33 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-2db9fa51-7258-4865-effa-08de65b8739d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Hier ist ein Beispiel für das, wovon ich spreche\. Jesus, wie ich schon oft sagte, dessen Name Hosea war, wurde von Mose Jesus genannt, als er als Kundschafter mit Kaleb in das Land Kanaan gesandt wurde\. [^bible-efa8e71b-3d67-47e9-81c3-9434b8b31b80]Nun seid ihr aber überhaupt nicht neugierig zu wissen, warum er das tat, noch fragt ihr nach oder untersucht den Grund\. Daher habt ihr Christus niemals entdeckt, und wenn ihr lest, versteht ihr nicht; wenn ihr uns jetzt sagen hört, dass Jesus unser Christus ist, studiert ihr die Frage nicht, um zu entdecken, dass ihm dieser Name mit voller Absicht und nicht zufällig gegeben wurde\. Stattdessen führt ihr eine theologische Debatte über die Frage, warum dem ursprünglichen Namen Abrahams ein ‚a‘ hinzugefügt wurde, und ihr streitet ernsthaft darüber, warum dem Namen der Sara ein ‚r‘ angefügt wurde\. Aber warum fragt ihr niemals, wieso der Name des Hosea, des Sohnes des Nun, den sein Vater ihm gab, in Jesus geändert wurde? Besonders da nicht nur sein Name geändert wurde, sondern er auch – nachdem er Moses Nachfolger geworden war – als Einziger von all seinen Zeitgenossen, die aus Ägypten geflohen waren, den Rest des Volkes in das Heilige Land führte\. Und genau wie er, und nicht Mose, das Volk in das Heilige Land führte und es durch das Los unter jene verteilte, die hineinkamen, so wird auch Jesus der Christus das zerstreute Volk sammeln und jedem das gute Land austeilen, wenngleich nicht auf dieselbe Weise\. Denn jener Jesus gab ihnen ein Erbe nur für eine Zeit, da er nicht Christus unser Gott war, noch der Sohn Gottes; aber Jesus wird uns nach der heiligen Auferstehung ein Erbe für die Ewigkeit geben\.
+Was ich meine, ist Folgendes: Jesus, der, wie ich schon oft gesagt habe, ursprünglich Auses hieß – jener, der zusammen mit Kaleb als Kundschafter in das Land Kanaan gesandt wurde –, ihn nannte Mose Jesus[^bible-8100fe4f-bc05-5ce3-ac41-29b48cd8504e]\. Du fragst nicht, aus welchem Grund er das tat, du wunderst dich nicht und forschst nicht neugierig nach\. Darum ist dir Christus verborgen geblieben, und beim Lesen begreifst du nicht\. Nicht einmal jetzt, da du hörst, dass Jesus unser Christus ist, überlegst du dir, dass jenem dieser Name nicht ohne Grund und nicht zufällig gegeben wurde\.
 
-Jener Jesus ließ tatsächlich die Sonne stillstehen, weil er den Beinamen Jesus erhalten hatte und die Kraft von seinem Geist empfangen hatte\. Denn ich habe bewiesen, dass es Jesus war, der Mose, Abraham und kurzum allen Patriarchen erschien und mit ihnen sprach, indem er den Willen des Vaters tat\. Er wurde auch Mensch durch die Jungfrau Maria und lebt in Ewigkeit\. Nach seinem Kommen wird der Vater durch ihn Himmel und Erde erneuern\. Das ist der, der in Jerusalem leuchten soll als ein ewiges Licht\. Das ist der, welcher ‚König von Salem und Priester des Höchsten auf ewig nach der Ordnung Melchisedeks‘ [^bible-d6b0f731-9f35-40e4-b558-2fff0f6b39a2]ist\. Von Jesus wird berichtet, er habe das Volk ‚ein zweites Mal mit Steinmessern beschnitten‘[^bible-35110c5e-0f60-4a27-914a-1646c165bbcd]  – was ein Zeichen jener Beschneidung war, durch die Jesus Christus selbst uns von Götzen aus Stein und anderen Materialien abgeschnitten hat –, und er habe jene gesammelt, die überall aus der Unbeschnittenheit, das heißt aus dem weltlichen Irrtum, mit Steinmessern beschnitten wurden, nämlich mit den Worten unseres Herrn Jesus\. Denn ich habe bereits aufgezeigt, dass die Propheten ihn bildlich einen Stein und einen Fels nannten\. Unter den Steinmessern verstehen wir daher seine Worte, durch die so viele, die im Irrtum waren, aus ihrer Unbeschnittenheit mit der Beschneidung des Herzens beschnitten wurden\. Von jener Zeit an befahl Gott durch Jesus, dass jene, welche die Beschneidung hatten, die mit Abraham begann, erneut mit der Beschneidung des Herzens beschnitten werden sollten, denn er sagte, dass Jesus eine zweite Beschneidung mit Steinmessern an denen vollzog, die in das Heilige Land einzogen\.
+Stattdessen betreibst du hohe Theologie darüber, warum dem ursprünglichen Namen Abrahams ein einzelnes Alpha hinzugefügt wurde[^bible-c489042e-0666-554a-b333-6d920eb5c196], und hältst ebenso hochtrabende Reden darüber, warum dem Namen der Sara ein einzelnes Rho angefügt wurde[^bible-2df61df5-da28-5eed-a661-50ebc26616fc]\. Warum aber der väterliche Name des Auses, des Sohnes Nuns, vollständig in Jesus geändert wurde[^bible-8100fe4f-bc05-5ce3-ac41-29b48cd8504e], danach fragst du nicht in derselben Weise\.
+
+Dabei wurde nicht nur sein Name geändert, sondern er wurde auch Nachfolger von Mose und führte als Einziger von denen, die in jenem Alter aus Ägypten ausgezogen waren, das übrig gebliebene Volk in das Heilige Land[^bible-42775ab4-99e3-5806-a415-d17c4ddf2ef1]\. Und wie jener – und nicht Mose – das Volk in das Heilige Land hineinführte und es durch das Los unter denen verteilte, die mit ihm hineingezogen waren[^bible-a6df5307-2b58-594a-9e43-8f8aaaf4bf49], so wird auch Jesus Christus die Zerstreuung des Volkes zurückführen und jedem das gute Land zuteilen, allerdings nicht mehr auf dieselbe Weise\.
+
+Denn jener gab ihnen ein zeitlich begrenztes Erbe, da er weder Christus, der Gott, noch der Sohn Gottes war\. Dieser aber wird uns nach der heiligen Auferstehung einen ewigen Besitz geben\.
+
+Jener ließ die Sonne stillstehen[^bible-013c0963-ef6a-5998-a913-ccbd707c7173], nachdem er zuvor den Namen Jesus erhalten und Kraft von seinem Geist empfangen hatte\. Denn ich habe bereits bewiesen, dass es Jesus war, der Mose, Abraham und überhaupt allen anderen Patriarchen erschienen ist und mit ihnen gesprochen hat, im Dienst am Willen des Vaters\. Er ist es auch, der gekommen ist, um durch die Jungfrau Maria als Mensch geboren zu werden, und der ewig ist\.
+
+Denn er ist es, von dem aus und durch den der Vater Himmel und Erde erneuern wird[^bible-2c580cc7-950c-5efc-898d-dd3ee14cf925]\. Er ist es, der in Jerusalem als ewiges Licht leuchten wird[^bible-db36cc71-d1c4-5076-82da-9085b3f5ea00]\. Er ist es, der nach der Ordnung Melchisedeks[^bible-f03957b1-7d10-540d-b350-213b8a4aa640] König von Salem und ewiger Priester des Höchsten[^bible-b8ecc964-81e8-5b18-bb63-e967488117f3] ist\.
+
+Von jenem heißt es, er habe das Volk ein zweites Mal mit Steinmessern beschnitten[^bible-e7723aad-0755-54f6-bee6-81fd6a7d0c53]\. Das war eine Ankündigung dieser Beschneidung, mit der Jesus Christus selbst uns von den steinernen und den übrigen Götzen abgeschnitten hat, indem er ganze Haufen aus denen sammelte, die aus der Unbeschnittenheit – das heißt aus dem Irrtum der Welt – an jedem Ort mit Steinmessern beschnitten wurden, nämlich durch die Worte unseres Herrn Jesus\. Denn dass Christus von den Propheten in Gleichnissen als Stein und Fels verkündet wurde, habe ich bereits bewiesen\.
+
+Unter den Steinmessern werden wir also seine Worte verstehen, durch die so viele Irrende aus der Unbeschnittenheit die Beschneidung des Herzens[^bible-6f3cb782-fdc6-5102-bdbd-2ccaa1ba6004] empfangen haben\. Zu dieser Beschneidung hat Gott schon damals durch Jesus auch diejenigen aufgefordert, die bereits die mit Abraham begonnene Beschneidung hatten, als er sagte, Jesus habe die, die in jenes Heilige Land einzogen, ein zweites Mal mit Steinmessern beschnitten[^bible-e7723aad-0755-54f6-bee6-81fd6a7d0c53]\.
 
 ## Bibelverweise
 
-[^bible-35110c5e-0f60-4a27-914a-1646c165bbcd]: Jos 5,2
-[^bible-d6b0f731-9f35-40e4-b558-2fff0f6b39a2]: Ps 109,4
-[^bible-efa8e71b-3d67-47e9-81c3-9434b8b31b80]: Num 13,17
+[^bible-013c0963-ef6a-5998-a913-ccbd707c7173]: Jos 10,12–Jos 10,13
+[^bible-2c580cc7-950c-5efc-898d-dd3ee14cf925]: Jes 65,17
+[^bible-2df61df5-da28-5eed-a661-50ebc26616fc]: Gen 17,15
+[^bible-42775ab4-99e3-5806-a415-d17c4ddf2ef1]: Num 14,29–Num 14,30
+[^bible-6f3cb782-fdc6-5102-bdbd-2ccaa1ba6004]: Dtn 10,16
+[^bible-8100fe4f-bc05-5ce3-ac41-29b48cd8504e]: Num 13,16
+[^bible-a6df5307-2b58-594a-9e43-8f8aaaf4bf49]: Jos 14,1–Jos 14,2
+[^bible-b8ecc964-81e8-5b18-bb63-e967488117f3]: Gen 14,18
+[^bible-c489042e-0666-554a-b333-6d920eb5c196]: Gen 17,5
+[^bible-db36cc71-d1c4-5076-82da-9085b3f5ea00]: Jes 60,19
+[^bible-e7723aad-0755-54f6-bee6-81fd6a7d0c53]: Jos 5,2–Jos 5,3
+[^bible-f03957b1-7d10-540d-b350-213b8a4aa640]: Ps 110,4

@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 33
+# Dialog mit Trypho – Kapitel 33: Nicht Hezekiah, sondern Jesus ist der verheißene ewige Priester für Unbeschnittene und gläubige Beschnittene
 
 Autor: Justin der Märtyrer
 
@@ -7,10 +7,11 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-5d727223-e239-4d2f-f0be-08de139a3c1c).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Jetzt weiß ich,“ fuhr ich fort, „dass ihr es wagt, die Worte des oben zitierten Psalms auf König Hezekiah zu beziehen, aber ich werde euch aus den Worten des Psalms selbst zeigen, dass ihr im Irrtum seid\. Zu den Worten des Psalms gehören diese beiden Sätze: „Der Herr hat geschworen, und es reut ihn nicht,“ und „Du bist Priester in Ewigkeit nach der Ordnung Melchisedeks,“[^bible-9f9f2c3e-ae2f-4db8-ad88-da89bcbf67de] nun müsst ihr zugeben, dass Hezekiah weder ein Priester Gottes war noch ein Priester Gottes auf ewig ist\. Wären eure Ohren nicht so schwerhörig und eure Herzen nicht so verhärtet, würdet ihr sehen, dass die Worte auf unseren Jesus zielen\. Denn mit den Worten, „Der Herr hat geschworen, und es reut ihn nicht; du bist Priester in Ewigkeit nach der Ordnung Melchisedeks,“ [^bible-13922bd9-a6a0-461c-982e-df6388ff9a14]hat Gott, wegen eures Unglaubens, geschworen, dass Jesus der Hohepriester nach der Ordnung Melchisedeks ist\. Denn wie Melchisedek Priester des Höchsten war, wie Mose berichtet, und wie er Priester der Unbeschnittenen war und den beschnittenen Abraham segnete, der ihm den Zehnten gab, so hat Gott kundgetan, dass sein ewiger Priester, den der Heilige Geist Herr nennt, Priester der Unbeschnittenen sein soll\. Die Beschnittenen, die mit Glauben im Herzen und einem Gebet auf den Lippen zu ihm kommen, wird er aufnehmen und segnen\. Die Schlussworte des Psalms, „Er wird trinken aus dem Bach am Wegesrand; darum wird er sein Haupt erheben,“[^bible-e6af60a1-516e-4757-a630-0f74ebd657a0] beweisen, dass Christus zuerst demütiger Mensch war und später erhöht werden sollte\.
+Und ich weiß sehr wohl, dass ihr es wagt, diesen Psalm auf König Ezekias zu deuten“, fügte ich hinzu, „doch dass ihr im Irrtum seid, werde ich euch sogleich aus den Worten selbst beweisen\. ‚Der Herr hat geschworen und es wird ihn nicht reuen[^bible-2b4460ee-8770-5337-a259-76383f010aca]‘, heißt es, und: ‚Du bist Priester in Ewigkeit nach der Ordnung Melchisedeks[^bible-2b4460ee-8770-5337-a259-76383f010aca]‘, samt dem, was davor und danach steht\. Dass Ezekias aber weder Priester gewesen ist noch ewiger Priester Gottes ist, werdet nicht einmal ihr zu bestreiten wagen\. Dass es hingegen über unseren Jesus gesagt ist, zeigen die Worte selbst an\. Doch eure Ohren sind verstopft und eure Herzen verhärtet\.
+
+Denn durch das Wort ‚Der Herr hat geschworen und es wird ihn nicht reuen: Du bist Priester in Ewigkeit nach der Ordnung Melchisedeks[^bible-2b4460ee-8770-5337-a259-76383f010aca]‘ hat Gott wegen eures Unglaubens mit einem Eid kundgetan, dass er Hohepriester nach der Ordnung Melchisedeks ist\. Das heißt: So wie Melchisedek nach dem Bericht des Mose Priester des Höchsten und zugleich Priester der Unbeschnittenen war und den beschnittenen Abraham segnete, der ihm den Zehnten brachte, so gab Gott kund, dass sein ewiger Priester – den der Heilige Geist auch Herr nennt – Priester der Unbeschnittenen sein wird\. Aber auch die Beschnittenen, die zu ihm kommen, das heißt an ihn glauben und den Segen bei ihm suchen, wird er annehmen und segnen\. Und dass er zuerst ein niedriger Mensch sein und danach erhöht werden wird, zeigt das Ende des Psalms\. Denn ‚aus dem Bach am Weg wird er trinken[^bible-5a3f145c-70c8-5c01-824a-e49c9323f177]‘, und sogleich heißt es: ‚Darum wird er das Haupt erheben\.[^bible-5a3f145c-70c8-5c01-824a-e49c9323f177]‘
 
 ## Bibelverweise
 
-[^bible-13922bd9-a6a0-461c-982e-df6388ff9a14]: Ps 109,4
-[^bible-9f9f2c3e-ae2f-4db8-ad88-da89bcbf67de]: Ps 109,4
-[^bible-e6af60a1-516e-4757-a630-0f74ebd657a0]: Ps 109,7
+[^bible-2b4460ee-8770-5337-a259-76383f010aca]: Ps 110,4
+[^bible-5a3f145c-70c8-5c01-824a-e49c9323f177]: Ps 110,7

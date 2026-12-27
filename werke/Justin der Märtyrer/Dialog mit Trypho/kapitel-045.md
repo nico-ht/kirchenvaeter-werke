@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 45
+# Dialog mit Trypho – Kapitel 45: Wer unter dem Gesetz des Mose das ewig Gute tat, wird bei der Auferstehung mit den Christusgläubigen gerettet
 
 Autor: Justin der Märtyrer
 
@@ -7,10 +7,18 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-aa50df28-d768-4131-2b28-08de1f7dfc7a).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da fiel Trypho ein: „Auch wenn du darauf bestehst, deine Argumente in der von dir selbst festgelegten Ordnung vorzutragen, erlaube mir an dieser Stelle, eine sehr dringende Frage einzuschieben\.“ Ich erwiderte: „Frag mich, was immer du willst\. Danach, wenn wir solche Fragen und Antworten erledigt haben, nehme ich meinen Vortrag wieder auf und versuche, ihn zu vollenden\.“ Er fuhr fort: „Dann sag mir, ob die, die ihr Leben nach dem mosaischen Gesetz geordnet haben, in der Auferstehung der Toten zusammen mit Jakob, Henoch und Noah wieder leben werden?“ Ich antwortete: „Mein Freund, als ich Ezechiel so zitierte: ‚Auch wenn Noah, Daniel und Jakob für ihre Söhne und Töchter flehen, wird es ihnen nicht gewährt werden, sondern jeder wird durch seine eigene Tugend gerettet werden,‘ [^bible-c50e4e21-7ec4-49bc-8e0e-8d2fb37b672d]habe ich zugleich gesagt, dass auch die gerettet werden, die dem Gesetz des Mose gehorchten\. Denn die, die das Gesetz des Mose zu halten verpflichtet sind, finden darin nicht nur Vorschriften, die wegen der Verstocktheit eures Volkes angeordnet wurden, sondern auch solche, die an sich gut, heilig und gerecht sind\. Weil diejenigen, die das tun, was allgemein, natürlich und ewig gut ist, Gott wohlgefällig sind, werden sie in der Auferstehung gerettet werden, zusammen mit ihren gerechten Vätern, Noah, Henoch, Jakob und anderen, zusammen mit denen, die an Christus glauben, den Sohn Gottes, der ‚vor dem Morgenstern‘[^bible-6adbde6a-3341-4610-8ea4-875fee150d59] und ‚vor der Sonne und vor dem Mond‘[^bible-f013ce97-635e-496f-a31b-ae3198b21e0c] ist, der es dennoch herabgelassen hat, Fleisch anzunehmen und von dieser Jungfrau aus dem Haus Davids geboren zu werden, damit er durch diese Heilsordnung die Schlange, die erste Sünderin, und die Engel, die ihrem Beispiel folgten, besiege und den Tod vereitle und ihm ein Ende mache, sodass beim zweiten Kommen des Christus der Tod über die, die an ihn glauben und nach seinen Grundsätzen leben, keine Macht mehr hat\. Dann werden die einen zur Gerichts\- und Feuerstrafe gesandt, um ewig bestraft zu werden, die anderen aber werden bei Gott wohnen, frei von Leiden, Verderbnis, Trauer und Tod\.“
+Da sagte Tryphon: „Auch wenn es so aussieht, als würde ich deine Ausführungen unterbrechen, die unbedingt untersucht werden müssen, hab dennoch zuerst Geduld mit mir, weil die Frage drängt, die ich klären möchte\.“
+
+Ich antwortete: „Frag so viel du willst, wie es dir in den Sinn kommt\. Denn ich werde versuchen, nach den Fragen und Antworten meine Ausführungen wieder aufzunehmen und zu Ende zu führen\.“
+
+„So sag mir denn“, erwiderte er: „Werden jene, die nach dem durch Mose angeordneten Gesetz gelebt haben, bei der Auferstehung der Toten genauso leben wie Jakob, Henoch und Noah, oder nicht?“
+
+Ich antwortete ihm: „Als ich, guter Mann, die Worte Hesekiels anführte – dass, selbst wenn Noah, Daniel und Jakob Söhne und Töchter freibitten wollten, sie ihnen nicht gegeben würden, sondern offensichtlich jeder durch seine eigene Gerechtigkeit gerettet wird[^bible-b50fa254-6fe1-5b12-8bbb-0d79ac1de4a6] –, habe ich damit doch schon gesagt, dass auch jene, die nach dem Gesetz des Mose gelebt haben, gleichermaßen gerettet werden\. Denn im Gesetz des Mose ist denen, die ihm folgen, gesetzlich vorgeschrieben, das von Natur aus Gute, Gottesfürchtige und Gerechte zu tun, und ebenso ist darin aufgeschrieben, was wegen der Hartherzigkeit des Volkes angeordnet wurde und was die Menschen unter dem Gesetz ebenfalls taten\.
+
+Denn alle, die das allgemein, von Natur aus und ewig Gute getan haben, sind Gott wohlgefällig und werden durch diesen Christus bei der Auferstehung ebenso wie die Gerechten vor ihnen – Noah, Henoch, Jakob und wer es sonst noch war – gerettet werden, zusammen mit denen, die diesen Christus als Sohn Gottes erkannt haben\. Er war ja schon vor Morgenstern[^bible-6adbde6a-3341-4610-8ea4-875fee150d59] und Mond[^bible-149fc080-1c7b-506c-9052-429f6a7f3bdf] und nahm es auf sich, Fleisch zu werden und durch diese Jungfrau aus dem Geschlecht Davids geboren zu werden, damit durch diesen Heilsplan die Schlange, die am Anfang das Böse tat, und die ihr gleich gewordenen Engel entmachtet werden, der Tod verachtet wird und bei der zweiten Ankunft dieses Christus von denen, die an ihn glauben und ihm wohlgefällig leben, vollständig ablässt und künftig nicht mehr ist – wenn die einen zum Gericht und zur Verurteilung ins Feuer geschickt werden, um ohne Ende bestraft zu werden, die anderen aber in Leidensfreiheit, Unvergänglichkeit, Schmerzlosigkeit und Unsterblichkeit beieinander sind\.“
 
 ## Bibelverweise
 
+[^bible-149fc080-1c7b-506c-9052-429f6a7f3bdf]: Ps 71,5
 [^bible-6adbde6a-3341-4610-8ea4-875fee150d59]: Ps 109,3
-[^bible-c50e4e21-7ec4-49bc-8e0e-8d2fb37b672d]: Hes 14,14; Hes 14,20
-[^bible-f013ce97-635e-496f-a31b-ae3198b21e0c]: Ps 71,5; Ps 71,17
+[^bible-b50fa254-6fe1-5b12-8bbb-0d79ac1de4a6]: Hes 14,20

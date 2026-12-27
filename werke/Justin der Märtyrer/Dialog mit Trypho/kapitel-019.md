@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 19
+# Dialog mit Trypho – Kapitel 19: Die Gerechten vor Mose zeigen, dass Beschneidung und Sabbat nicht für alle Menschen heilsnotwendig sind
 
 Autor: Justin der Märtyrer
 
@@ -7,12 +7,24 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-56c9e34c-9d60-4eb9-7df0-08de10218dbc).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Darauf entgegnete Trypho: „Genau das verwirrt uns – warum ertragt ihr alle möglichen Qualen, weigert euch aber, die jetzt besprochenen jüdischen Bräuche zu befolgen?“ Ich antwortete: Wie ich schon erklärt habe, ist die Beschneidung nicht für alle Menschen notwendig, sondern nur für euch Juden, um euch für das Leiden zu kennzeichnen, das ihr jetzt mit Recht erduldet\. Auch eure nutzlose Brunnenwaschung billigen wir nicht; sie hat mit unserer Taufe des Lebens überhaupt nichts zu tun\. So hat Gott bezeugt, dass ihr ihn, die Quelle lebendigen Wassers, verlassen habt und euch Zisternen gegraben habt, zerbrochene Zisternen, die kein Wasser halten\. Ihr, die ihr die Beschneidung des Fleisches habt, braucht dringend unsere Beschneidung; wir aber, da wir unsere haben, brauchen die eure nicht\. Denn wenn – wie ihr behauptet – die Beschneidung zum Heil notwendig gewesen wäre, hätte Gott Adam nicht unbeschnitten geschaffen; er hätte nicht das Opfer des unbeschnittenen Abel angesehen; und er hätte nicht an dem unbeschnittenen Henoch Gefallen gefunden, der nicht mehr gesehen wurde, weil Gott ihn nahm\.
+Und Tryphon sagte: „Genau das gibt Anlass zum Staunen: dass ihr so etwas ertragt und dennoch nicht auch alles andere haltet, worüber wir gerade sprechen\.“
 
-Der Herr und seine Engel führten Lot aus Sodom; so wurde er ohne Beschneidung gerettet\. Noah, der unbeschnittene Vater unseres Geschlechts, war mit seinen Kindern in der Arche in Sicherheit\. Melchisedek, der Priester des Höchsten, war nicht beschnitten, dennoch zahlte ihm Abraham, der zuerst die Beschneidung des Fleisches annahm, den Zehnten und wurde von ihm gesegnet; ja, Gott kündigte durch David an, „er werde ihn zum Priester in Ewigkeit nach der Ordnung Melchisedeks machen\.“[^bible-7cc05a50-88ac-48d3-9387-d0a6def95b08] Daher ist die Beschneidung nur für euch Juden nötig, damit – wie Hosea, einer der Zwölf, sagt – „euer Volk kein Volk sei und eure Nation keine Nation\.“[^bible-fdf4ef49-e6a0-4f15-9f4c-1c7f56403f52] Zugleich waren all diese Männer gerecht und Gott wohlgefällig, und doch hielten sie keine Sabbate\. Dasselbe gilt von Abraham und seinen Nachkommen bis zur Zeit des Mose, als euer Volk in der Wüste seine Bosheit und Undankbarkeit gegen Gott zeigte, indem es sich ein goldenes Kalb als Götzen machte\. Darum hat Gott, indem er sein Gesetz an dieses schwache Volk anpasste, euch befohlen, seinem Namen Opfer darzubringen, um euch vom Götzendienst abzuhalten; aber ihr habt nicht einmal dann gehorcht, denn ihr habt nicht gezögert, eure Kinder den Dämonen zu opfern\. Außerdem wurde euch die Einhaltung der Sabbate von Gott auferlegt, damit ihr gezwungen seid, seiner zu gedenken, wie er selbst gesagt hat: „Damit ihr erkennt, dass ich Gott, euer Retter, bin\.“[^bible-a751f02b-c256-4113-9668-c0bac599919b]
+„Diese Beschneidung ist nämlich nicht für alle notwendig, sondern allein für euch, damit ihr, wie ich schon sagte, genau das erleidet, was ihr jetzt zu Recht erleidet\. Auch jene nutzlose Waschung aus Zisternen nehmen wir nicht an, denn sie ist nichts im Vergleich zu dieser Taufe des Lebens\. Darum hat Gott ja auch ausgerufen, dass ihr ‚ihn, die lebendige Quelle, verlassen und euch zerbrochene Zisternen gegraben habt, die kein Wasser halten können[^bible-86034e4a-fbce-5882-869b-792ebaa83324]‘\.
+
+Und ihr, die ihr am Fleisch beschnitten seid, braucht unsere Beschneidung, wir aber, die wir diese haben, brauchen jene überhaupt nicht\. Denn wäre sie so notwendig, wie ihr meint, hätte Gott Adam nicht unbeschnitten geformt, hätte nicht auf die Gaben Abels geblickt[^bible-dc98b683-b4e5-5e7c-a643-61ee3fdd216b], der seine Opfer mit unbeschnittenem Fleisch darbrachte, und Henoch hätte Gott in der Unbeschnittenheit nicht gefallen und ‚wurde nicht mehr gefunden, weil Gott ihn entrückt hatte[^bible-eded14e7-4f59-58ac-b701-04695ea4247c]‘\.
+
+Lot wurde unbeschnitten aus Sodom gerettet, als genau jene Engel und der Herr selbst ihn hinausgeleiteten\. Noah, der Anfang eines neuen Geschlechts, ging samt seinen Kindern unbeschnitten in die Arche hinein\. Unbeschnitten war Melchisedek, der Priester des Höchsten, dem sogar Abraham – der als Erster die Beschneidung am Fleisch empfing – den Zehnten als Gabe brachte und der ihn segnete[^bible-e581e41b-63c7-5b4a-a71b-4fe61e2e580b]\. Und nach dessen Ordnung, so hat Gott durch David angekündigt, wird er den ewigen Priester einsetzen[^bible-9122dd8e-5bd8-514f-88c0-4bb3c54b6044]\.
+
+Allein für euch war diese Beschneidung also notwendig, damit ‚das Volk kein Volk sei und die Nation keine Nation[^bible-fdf4ef49-e6a0-4f15-9f4c-1c7f56403f52]‘, wie auch Hosea, einer der zwölf Propheten, sagt\. Denn alle eben genannten Gerechten haben Gott gefallen, ohne den Sabbat zu halten, und nach ihnen auch Abraham und alle seine Söhne bis zu Mose – unter dem sich euer Volk in der Wüste als ungerecht und undankbar gegen Gott erwies, als es ein Kalb anfertigte\.
+
+Deshalb passte sich Gott jenem Volk an und gebot ihm auch, Opfer gleichsam für seinen Namen darzubringen, damit ihr keinen Götzendienst treibt\. Doch nicht einmal das habt ihr gehalten, sondern ihr habt sogar eure Kinder den Dämonen geopfert\. Und ebenso hat er euch befohlen, den Sabbat zu halten, damit ihr an Gott denkt\. Denn genau das zeigt sein Wort an, wenn es sagt: ‚Damit ihr erkennt, dass ich der Gott bin, der euch erlöst hat\.[^bible-a751f02b-c256-4113-9668-c0bac599919b]‘
 
 ## Bibelverweise
 
-[^bible-7cc05a50-88ac-48d3-9387-d0a6def95b08]: Ps 109,4
+[^bible-86034e4a-fbce-5882-869b-792ebaa83324]: Jer 2,13
+[^bible-9122dd8e-5bd8-514f-88c0-4bb3c54b6044]: Ps 110,4
 [^bible-a751f02b-c256-4113-9668-c0bac599919b]: Hes 20,12
+[^bible-dc98b683-b4e5-5e7c-a643-61ee3fdd216b]: Gen 4,4
+[^bible-e581e41b-63c7-5b4a-a71b-4fe61e2e580b]: Gen 14,18–Gen 14,20
+[^bible-eded14e7-4f59-58ac-b701-04695ea4247c]: Gen 5,24
 [^bible-fdf4ef49-e6a0-4f15-9f4c-1c7f56403f52]: Hos 1,9

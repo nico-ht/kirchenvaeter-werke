@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 104
+# Dialog mit Trypho – Kapitel 104: Jesu Hinrichtung und die Teilung seiner Kleider erfüllen die Psalmprophetie, wie die Apostel bezeugen
 
 Autor: Justin der Märtyrer
 
@@ -7,8 +7,10 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-5d0adc22-ee88-4aff-eff1-08de65b8739d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Der Psalm fährt fort: ‚Du hast mich in den Staub des Todes hinabgebracht\. Denn viele Hunde haben mich umringt; eine Versammlung von Übeltätern hat mich belagert\. Sie haben meine Hände und Füße durchbohrt\. Sie haben alle meine Knochen gezählt\. Und sie haben mich angeschaut und angestarrt\. Sie haben meine Kleider unter sich geteilt, und über mein Gewand warfen sie das Los\.‘[^bible-89807ea9-5a28-4f53-8d5a-8060e20a1f95] Dieser Abschnitt war, wie ich bereits gezeigt habe, eine Prophezeiung über die Art des Todes, zu dem er von der Versammlung der Übeltäter verurteilt werden würde; er nennt sie sowohl Hunde als auch Jäger und bekräftigt damit, dass jene, die ihn jagten, sich zusammentaten, um jedes nur erdenkliche Mittel zu nutzen, ihn zu verurteilen\. Auch dieses Ereignis ist in den Aufzeichnungen der Apostel festgehalten\. Und ich habe dargelegt, dass jene, die ihn kreuzigten, nach seiner Kreuzigung seine Kleider unter sich aufteilten\.
+Auch das Wort ‚In den Staub des Todes hast du mich hinabgeführt, denn viele Hunde umringten mich, eine Schar von Übeltätern umschloss mich\. Sie durchbohrten meine Hände und meine Füße, sie zählten alle meine Knochen\. Sie aber betrachteten und musterten mich\. Sie teilten meine Kleider unter sich auf, und über mein Gewand warfen sie das Los[^bible-477825ba-e175-504b-a339-03a1a8910453]‘ war, wie ich schon sagte, eine Vorhersage darüber, zu welchem Tod ihn die Schar der Übeltäter verurteilen würde\. Er nennt sie auch Hunde und deutet damit Jäger an, weil genau die, die ihn jagten, sich auch versammelten und alles daransetzten, seine Verurteilung durchzusetzen – was ja auch in den Erinnerungen seiner Apostel als geschehen aufgeschrieben ist\.
+
+Und dass diejenigen, die ihn gekreuzigt hatten, nach seiner Kreuzigung seine Kleider unter sich aufteilten, habe ich bereits dargelegt\.
 
 ## Bibelverweise
 
-[^bible-89807ea9-5a28-4f53-8d5a-8060e20a1f95]: Ps 21,16–Ps 21,19
+[^bible-477825ba-e175-504b-a339-03a1a8910453]: Ps 22,16–Ps 22,19

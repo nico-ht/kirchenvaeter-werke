@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 57
+# Dialog mit Trypho – Kapitel 57: Das Essen des Herrn und der Engel bei Abraham ist bildlich zu verstehen, nicht als menschliche Nahrungsaufnahme
 
 Autor: Justin der Märtyrer
 
@@ -7,7 +7,15 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-621b67aa-755c-4f21-ff22-08de24907839).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Als ich fertig war, sagte Trypho: „Offenbar zwingt uns die Schrift, dir in diesem Punkt zuzustimmen\. Aber du musst doch zugeben, dass unsere Verwirrung bei jenen Worten berechtigt ist, in denen beschrieben wird, wie der Herr die Speisen aß, die Abraham für ihn zubereitet und ihm vorgesetzt hat\.“ „Die Schrift sagt in der Tat“, erwiderte ich, „dass sie aßen\. Wenn aber berichtet wird, dass die drei aßen – und nicht nur die zwei, die in Wirklichkeit Engel waren und die offensichtlich im Himmel genährt werden, wenn auch nicht mit derselben Art Nahrung, wie Menschen sie zu sich nehmen \(denn von dem Manna, das eure Väter in der Wüste aßen, heißt es in der Schrift, sie hätten ‚das Brot der Engel gegessen,‘[^bible-58eb9b02-bea3-4499-9f10-0da115ee52c6] – dann sage ich: Wenn das Wort behauptet, sie hätten gegessen, ist das so zu verstehen, wie wir sagen, das Feuer ‚frisst‘ alles, nicht so, als hätten sie die Speise mit Zähnen und Kiefern zerkaut\. Wenn wir also auch nur ein wenig mit bildhafter Redeweise vertraut sind, sollte uns nicht einmal diese Schriftstelle irgendwie befremden\.“ „Es ist möglich“, gab Trypho zu, „dass deine Erklärung der verschiedenen Arten des Essens bei der Aussage über die Art, wie die Speise verzehrt wurde, die vor Abrahams Gästen stand, weiterhilft\. Geh also jetzt dazu über zu beweisen, wie dieser Gott, der Abraham erschienen ist und dem Schöpfer des Universums diente, aus einer Jungfrau geboren wurde und ein Mensch geworden ist, wie du behauptest, der wie alle anderen gelitten hat\.“ „Bevor ich den Beweis erbringe, den du verlangst, Trypho“, sagte ich, „erlaube mir, dir noch einige weitere Argumente zu dem gerade behandelten Thema vorzulegen, damit auch du darin überzeugt wirst\.“ „Tu das“, antwortete er, „denn das ist mir sehr willkommen\.“
+Als ich schwieg, sagte Tryphon: „Dass die Schrift uns zwingt, das zuzugeben, liegt auf der Hand\. Doch dass man über die Aussage ins Grübeln kommen muss, er habe das gegessen, was Abraham zubereitet und aufgetischt hatte, wirst wohl auch du zugeben\.“
+
+Und ich antwortete: „Dass sie gegessen haben, steht geschrieben\. Wenn wir aber annehmen, es werde von allen dreien gesagt, dass sie gegessen haben, und nicht nur von den beiden – die ja tatsächlich Engel waren und, wie uns klar ist, im Himmel Nahrung empfangen, auch wenn sie sich nicht von derselben Speise ernähren wie wir Menschen \(denn über die Nahrung des Manna, von der eure Väter in der Wüste lebten, sagt die Schrift so: ‚Brot der Engel aßen sie[^bible-58eb9b02-bea3-4499-9f10-0da115ee52c6]‘\) –, dann würde ich sagen: Das Wort, das sagt, sie hätten gegessen, meint es so, wie auch wir vom Feuer sagen, es habe alles verzehrt, ohne dass man es unbedingt so verstehen müsste, als hätten sie es mit Zähnen und Kiefern zerkaut und gegessen\. So hätten wir also auch hier keinerlei Schwierigkeit, wenn wir auch nur ein wenig Erfahrung mit bildhafter Redeweise haben\.“
+
+Und Tryphon sagte: „Auch das lässt sich wohl so auflösen, was die Art des Essens betrifft – in dem Sinn, dass geschrieben steht, sie hätten gegessen, weil sie das von Abraham Zubereitete aufgezehrt haben\. Komm also jetzt dazu, uns Rechenschaft darüber zu geben, wie dieser Gott, der dem Abraham erschien und der Diener Gottes, des Schöpfers des Alls, ist, durch die Jungfrau geboren wurde und ein Mensch wurde, der denselben Leiden ausgesetzt ist wie alle, wie du vorher gesagt hast\.“
+
+Und ich sagte: „Erlaube mir vorher, Tryphon, zu diesem Punkt noch einige weitere Beweise aus vielen Stellen zusammenzutragen, damit auch ihr in dieser Sache völlig überzeugt seid\. Danach werde ich dir die Erklärung geben, die du forderst\.“
+
+„Tu es so, wie es dir richtig scheint“, erwiderte er, „denn du wirst mir damit sogar einen sehr willkommenen Dienst erweisen\.“
 
 ## Bibelverweise
 

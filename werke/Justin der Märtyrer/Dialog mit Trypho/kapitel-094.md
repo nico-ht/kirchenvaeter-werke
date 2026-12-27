@@ -1,4 +1,4 @@
-# Dialog mit Trypho – Kapitel 94
+# Dialog mit Trypho – Kapitel 94: Die eherne Schlange trotz Bilderverbots erklärt, warum der Kreuzesfluch Christus nicht trifft
 
 Autor: Justin der Märtyrer
 
@@ -7,4 +7,17 @@ Autor: Justin der Märtyrer
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/justin-der-maertyrer/dialog-mit-trypho#kapitel-a1e3be01-e8ca-4a85-efe7-08de65b8739d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Sagt mir jetzt: Hat Gott nicht durch Mose verboten, ein Bildnis oder Abbild von irgendetwas im Himmel oder auf der Erde zu machen? Und doch hat er selbst Mose veranlasst, die eherne Schlange in der Wüste anzufertigen und sie als Zeichen aufzustellen, durch das die geheilt wurden, die von den Schlangen gebissen worden waren – und war er dabei nicht frei von jeder Sünde? Damit hat er, wie ich vorhin schon sagte, ein Geheimnis angekündigt, mit dem er verkündete, dass er die Macht der Schlange brechen würde, die die Sünde Adams ausgelöst hat, und dass er alle von den Bissen der Schlange \(das heißt: böse Taten, Götzendienst und andere Sünden\) befreien würde, die an den glauben, der durch dieses Zeichen – nämlich das Kreuz – zu Tode gebracht werden sollte\. Wenn das nicht die Auslegung dieser Stelle ist, dann nennt mir einen Grund, warum Mose die eherne Schlange an dem Zeichen aufstellte und allen Gebissenen befahl, darauf zu blicken, woraufhin sie geheilt wurden – und das, obwohl er ihnen selbst verboten hatte, ein Bildnis von irgendetwas zu machen\!“ Ein anderer von denen, die am zweiten Tag dazugekommen waren, unterbrach mich und sagte: „Du hast recht\. Wir können keinen Grund nennen\. Ich habe unsere Lehrer persönlich bei zahlreichen Gelegenheiten zu dieser Frage befragt, aber keiner von ihnen konnte mir jemals eine vernünftige Antwort geben\. Deshalb fahr bitte mit diesem Thema fort, denn wir hören ganz genau zu, während du ein Geheimnis aufdeckst, durch das die Lehren der Propheten verleumdet werden\.“ „So wie Gott befahl, das Zeichen durch die eherne Schlange zu machen“, fuhr ich fort, „und dabei doch nicht schuldig ist, so liegt im Gesetz ein Fluch auf Menschen, die gekreuzigt werden, aber nicht auf dem Christus Gottes, durch den alle gerettet werden, die Taten begangen haben, die einen Fluch verdienen\.
+Denn sagt mir: War es nicht Gott, der durch Mose befahl, überhaupt kein Bild und kein Gleichnis zu machen, weder von dem, was oben im Himmel ist, noch von dem, was auf der Erde ist[^bible-14a80178-5112-5ee1-8bda-792ca40fb546]? Und doch ließ derselbe Gott in der Wüste durch Mose die bronzene Schlange anfertigen und als Zeichen aufrichten, durch welches Zeichen die von Schlangen Gebissenen gerettet wurden[^bible-e75fb7c6-ee7e-5f57-bd31-f9db0ff19a9a] – und ist dabei frei von jeder Ungerechtigkeit?
+
+Denn er verkündete dadurch, wie ich schon sagte, ein Geheimnis\. Er verkündete, dass er dadurch die Macht der Schlange brechen werde, die auch bewirkt hatte, dass Adam übertrat, und dass er denen, die an diesen glauben, der durch dieses Zeichen – das heißt, das Kreuz – getötet werden sollte, Rettung schenken werde vor den Bissen der Schlange, nämlich den bösen Taten, dem Götzendienst und den übrigen Ungerechtigkeiten\.
+
+Denn wenn man das nicht so versteht, gebt mir eine Erklärung dafür, weshalb Mose die bronzene Schlange als Zeichen aufstellte und den Gebissenen befahl, auf sie zu blicken, sodass die Gebissenen geheilt wurden[^bible-e75fb7c6-ee7e-5f57-bd31-f9db0ff19a9a] – und das, obwohl er selbst befohlen hatte, überhaupt kein Abbild von irgendetwas zu machen\.“
+
+Da sagte der andere von denen, die am zweiten Tag dazugekommen waren: „Du hast recht, wir können dafür keine Erklärung geben\. Ich habe nämlich oft die Lehrer danach gefragt, und niemand konnte mir eine Antwort geben\. Sprich also ruhig weiter\! Denn wir hören dir aufmerksam zu, wie du das Geheimnis enthüllst hinter den Dingen, derentwegen sogar die Lehren der Propheten verleumdet werden\.“
+
+Und ich erwiderte: „Genauso also, wie Gott befahl, das Zeichen durch die bronzene Schlange anzufertigen, und dabei schuldlos ist, liegt im Gesetz zwar ein Fluch auf den Menschen, die gekreuzigt werden, aber keineswegs auf dem Christus Gottes, durch den er alle rettet, die Fluchwürdiges getan haben\.
+
+## Bibelverweise
+
+[^bible-14a80178-5112-5ee1-8bda-792ca40fb546]: Ex 20,4
+[^bible-e75fb7c6-ee7e-5f57-bd31-f9db0ff19a9a]: Num 21,8–Num 21,9
