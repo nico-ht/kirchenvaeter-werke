@@ -1,4 +1,4 @@
-# Octavius – Kapitel 15
+# Octavius – Kapitel 15: Der Richter weist Caecilius’ Einwand zurück: Sachliche Prüfung dient allen Beteiligten
 
 Autor: Minucius Felix
 
@@ -7,4 +7,4 @@ Autor: Minucius Felix
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/minucius-felix/octavius#kapitel-55043ac9-6332-4be9-3735-08df04f3eaa6).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-„Du entziehst dich“, sagt Caecilius, „deinem Amt als religiös gewissenhafter Richter; denn es ist höchst ungerecht, die Kraft meines Plädoyers durch die Einschaltung eines so gewichtigen Gesichtspunkts zu schwächen, da Octavius alles, was ich gesagt habe, vollständig und unverkürzt vor sich hat; mag er es widerlegen, wenn er kann\.“ „Was du mir vorwirfst“, sagte ich, „habe ich, wenn ich mich nicht irre, zu unser aller Nutzen vorgebracht, damit wir nach gewissenhafter Prüfung unser Urteil abwägen und dabei nicht den prunkvollen Stil der Rede zum Maßstab nehmen, sondern die Tragfähigkeit der Sache selbst\. Auch darf unsere Aufmerksamkeit nicht länger abgelenkt werden, wie du beklagst\. Hören wir vielmehr in völligem Schweigen auf die Erwiderung unseres Freundes Januarius, der uns jetzt zuwinkt\.“
+„Du weichst“, warf Caecilius ein, „von der Pflicht eines gewissenhaften Richters ab\. Denn es ist höchst ungerecht, dass du die Wirkung meines Plädoyers durch das Dazwischenschieben einer so gewichtigen Erörterung schwächst, wo Octavius doch jeden einzelnen Punkt unversehrt und ungeschmälert vor sich hat, um ihn zu widerlegen – wenn er kann\.“ „Was du mir vorwirfst“, antwortete ich, „habe ich, wenn ich mich nicht täusche, zu unser aller Nutzen vorgebracht, damit wir unser Urteil nach gewissenhafter Prüfung nicht nach dem Prunk der Beredsamkeit, sondern nach dem festen Gehalt der Sache selbst abwägen\. Doch wir dürfen unsere Aufmerksamkeit nicht länger ablenken, wie du beklagst, sondern wollen nun in völliger Stille die Antwort unseres Januarius hören, der schon darauf brennt zu sprechen\.“
