@@ -7,7 +7,7 @@ Autor: Kyrill von Jerusalem
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/kyrill-von-jerusalem/17-katechetische-vorlesung#kapitel-055149e0-edec-4489-74f3-08df4d69fbe4).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Und möge Gott selbst, der Gott aller Dinge, der durch den Heiligen Geist aus dem Mund der Propheten sprach und an diesem Ort am Pfingsttag den Geist auf die Apostel herabsandte[^bible-b67e4bde-5e46-4737-90cf-a41e6fd22a53], ihn auch jetzt auf euch herabsenden\. Durch ihn möge er auch uns bewahren und uns dabei alle an seiner Wohltat teilhaben lassen, damit wir in Christus Jesus, unserem Herrn, stets die Früchte des Heiligen Geistes darbringen: Liebe, Freude, Frieden, Langmut, Freundlichkeit, Güte, Glauben, Sanftmut und Selbstbeherrschung[^bible-685e2a42-b898-4922-843d-37102cbc7b55]\. Durch ihn und mit ihm, zusammen mit dem Heiligen Geist, sei dem Vater die Ehre, jetzt und allezeit und von Ewigkeit zu Ewigkeit\. Amen\.
+Der Gott des Alls aber selbst, der im Heiligen Geist durch die Propheten gesprochen und ihn hier am Tag von Pfingsten auf die Apostel ausgesandt hat[^bible-b67e4bde-5e46-4737-90cf-a41e6fd22a53], möge ihn auch jetzt selbst auf euch aussenden und dadurch auch uns bewahren\. Er schenke uns allen gemeinsam diese Wohltat, damit wir allezeit die Früchte des Heiligen Geistes hervorbringen: Liebe, Freude, Frieden, Langmut, Freundlichkeit, Güte, Glauben, Sanftmut und Selbstbeherrschung[^bible-685e2a42-b898-4922-843d-37102cbc7b55], in Christus Jesus, unserem Herrn, durch den und mit dem, samt dem Heiligen Geist, dem Vater Ehre sei jetzt und allezeit und in alle Ewigkeit\. Amen\.
 
 ## Bibelverweise
 
