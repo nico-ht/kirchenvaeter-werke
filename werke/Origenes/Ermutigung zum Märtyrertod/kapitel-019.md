@@ -7,10 +7,9 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/ermutigung-zum-maertyrertod#kapitel-e03256cd-ba57-4dda-7931-08dd11809e0c).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wahrscheinlich werden uns unsere Nachbarn schmähen, und manche werden sich um uns versammeln, uns verspotten und den Kopf über uns schütteln[^bible-9d8e88e9-02df-4e5f-b516-47a5df37b315], als wären wir Dummköpfe\. Doch wenn das geschieht, dürfen wir zu Gott sagen: ‚Du hast uns der Schmähung unserer Nachbarn preisgegeben, dem Spott und Gelächter derer, die uns umgeben\. Du hast uns zum Gespött unter den Nationen gemacht, und die Völker schütteln den Kopf über uns\. Den ganzen Tag steht mir meine Zuversicht vor Augen, und die Scham, die mir im Gesicht steht, hat mich bedeckt, wegen der Stimme dessen, der mich schmäht und anklagt, angesichts des Feindes und Verfolgers\.[^bible-d8045d86-4ddc-436a-b231-241352d86fc0]‘ Geschieht all das, so sind wir selig, wenn wir zu Gott die Worte sagen können, die der Prophet kühn auf diese Lage bezogen hat: ‚All das ist über uns gekommen, und wir haben dich nicht vergessen, wir haben deinen Bund nicht verletzt, und unser Herz ist nicht zurückgewichen\.[^bible-e7b45b96-832e-46e0-9ab9-71899237b7b7]‘
+Wahrscheinlich werden wir auch von Nachbarn geschmäht und von Leuten, die uns umringen, verhöhnt, während sie über uns den Kopf schütteln, als wären wir dumm\. Doch wenn das geschieht, wollen wir zu Gott sagen: „Du hast uns zur Schmach für unsere Nachbarn gemacht, zum Hohn und Gelächter für die rings um uns her\. Du hast uns zum Sprichwort unter den Völkern gemacht, zum Kopfschütteln unter den Nationen\. Den ganzen Tag steht meine Schande vor mir, und die Scham meines Angesichts hat mich bedeckt wegen der Stimme des Schmähenden und Verleumdenden, angesichts des Feindes und Verfolgers\.[^bible-3e920ab8-42f0-5ceb-96be-72a534e12257]“ Selig aber ist es, wenn all dies eintritt, zu Gott auch das Wort voller Freimut zu sprechen, das der Prophet daran anschließt: „All das ist über uns gekommen, und wir haben dich nicht vergessen und an deinem Bund nicht unrecht gehandelt, und unser Herz ist nicht zurückgewichen\.[^bible-716f1f18-7ae5-5e78-89da-99deb6074b31]“
 
 ## Bibelverweise
 
-[^bible-9d8e88e9-02df-4e5f-b516-47a5df37b315]: Ps 43,14–Ps 43,15
-[^bible-d8045d86-4ddc-436a-b231-241352d86fc0]: Ps 43,14–Ps 43,17
-[^bible-e7b45b96-832e-46e0-9ab9-71899237b7b7]: Ps 43,18–Ps 43,19
+[^bible-3e920ab8-42f0-5ceb-96be-72a534e12257]: Ps 44,14–Ps 44,17
+[^bible-716f1f18-7ae5-5e78-89da-99deb6074b31]: Ps 44,18–Ps 44,19

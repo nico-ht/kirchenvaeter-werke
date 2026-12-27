@@ -7,10 +7,10 @@ Autor: Origenes
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/ermutigung-zum-maertyrertod#kapitel-57b45b48-d832-43f7-7932-08dd11809e0c).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Denken wir daran: Solange wir dieses Leben leben, sollen wir an die Wege denken, die jenseits dieses Lebens liegen, und zu Gott sagen: ‚Du hast unsere Pfade von deinem Weg weggeführt\.[^bible-e591a21c-0c88-4f4c-a104-bdba9f829c29]‘ Jetzt ist es Zeit, uns zu vergegenwärtigen, dass diese Erde für die Seele ein Ort der Bedrängnis ist, an dem wir erniedrigt werden, sodass wir in unseren Gebeten sagen können: ‚Du hast uns am Ort der Bedrängnis erniedrigt, und der Schatten des Todes hat uns bedeckt\.[^bible-1928dee8-264a-41f5-9e01-e1b4eb944c56]‘ Und sagen wir kühn: ‚Wenn wir den Namen unseres Gottes vergessen haben und wenn wir unsere Hände zu einem fremden Gott ausgestreckt haben, wird Gott das nicht erforschen?[^bible-add6bfd1-0dcd-4374-918e-4de6d468509f]‘
+Erinnern wir uns daran, dass wir, solange wir in diesem Leben sind und die Wege außerhalb dieses Lebens bedenken, zu Gott sagen: „Du hast unsere Pfade von deinem Weg abgebogen\.[^bible-25a1f305-f376-5356-8306-3337b6d5f42e]“ Jetzt ist die Zeit, sich daran zu erinnern, dass dieser Ort, an dem wir erniedrigt sind, ein Ort der Bedrängnis für die Seele ist, damit wir im Gebet sagen können: „Denn du hast uns erniedrigt an einem Ort der Bedrängnis, und der Schatten des Todes hat uns bedeckt\.[^bible-0e181762-c763-57bf-8233-0dc962686265]“ Voll Zuversicht aber wollen wir auch sagen: „Wenn wir den Namen unseres Gottes vergessen und unsere Hände zu einem fremden Gott ausgestreckt haben – wird Gott das nicht erforschen?[^bible-2cc776d7-15e5-58de-b3c9-0e6641693260]“
 
 ## Bibelverweise
 
-[^bible-1928dee8-264a-41f5-9e01-e1b4eb944c56]: Ps 43,20
-[^bible-add6bfd1-0dcd-4374-918e-4de6d468509f]: Ps 43,21–Ps 43,22
-[^bible-e591a21c-0c88-4f4c-a104-bdba9f829c29]: Ps 43,19
+[^bible-0e181762-c763-57bf-8233-0dc962686265]: Ps 44,20
+[^bible-25a1f305-f376-5356-8306-3337b6d5f42e]: Ps 44,19
+[^bible-2cc776d7-15e5-58de-b3c9-0e6641693260]: Ps 44,21–Ps 44,22
