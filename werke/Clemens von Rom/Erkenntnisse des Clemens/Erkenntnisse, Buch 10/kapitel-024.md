@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 10 – Kapitel 24
+# Erkenntnisse, Buch 10 – Kapitel 24: Die Gräber der verehrten Götter zeigen: Sie waren Menschen, die für ihre Verbrechen bestraft wurden
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-10#kapitel-adf633fa-e94c-4521-7538-08dd36600a1f).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Auch die Gräber seiner Söhne, die unter diesen Heiden als Götter angesehen werden, werden offen gezeigt, eines an einem Ort und ein anderes an einem anderen: das von Merkur in Hermopolis; das von der zyprischen Venus auf Zypern; das von Mars in Thrakien; das von Bacchus in Theben, wo gesagt wird, dass er in Stücke gerissen wurde; das von Herkules in Tyros, wo er mit Feuer verbrannt wurde; das von Äskulap in Epidaurus\. Und all diese werden nicht nur als Männer, die gestorben sind, sondern als gottlose Männer, die für ihre Verbrechen bestraft wurden, bezeichnet; und dennoch werden sie von törichten Menschen als Götter verehrt\.
+Aber auch die Gräber seiner Kinder, die bei ihnen als Götter gelten, werden an den einzelnen Orten ganz offen gezeigt: das des Merkur in Hermopolis, das der zyprischen Venus auf Zypern, das des Mars in Thrakien, das des Liber in Theben, wo er der Überlieferung nach zerrissen wurde, das des Herkules in Tyros, wo er im Feuer verbrannt wurde, und in Epidauros das des Äskulap\. Von ihnen allen wird nicht nur gelehrt, dass sie als Menschen gestorben sind, sondern dass sie als verkommene Menschen für ihre Verbrechen bestraft wurden – und dennoch werden sie von dummen Menschen als Götter angebetet\.

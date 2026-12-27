@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 10 – Kapitel 6
+# Erkenntnisse, Buch 10 – Kapitel 6: Clemens soll Gut und Böse im Gespräch klären; bei offenem Ausgang entscheidet Petrus als Schiedsrichter
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,4 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-10#kapitel-fc7cf8ff-8b80-4b60-7526-08dd36600a1f).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Aber ich möchte, dass einer von euch, und nicht Petrus, auf das, was ich gesagt habe, antwortet; denn es ist nicht angemessen, Worte und Lehren aus seiner Hand zu nehmen, wenn Fragen gestellt werden; vielmehr sollte, wenn er zu einem Thema eine Entscheidung trifft, diese ohne weitere Antwort gelten\. Lasst uns ihn daher als Schiedsrichter behalten; so dass, wenn unsere Diskussion zu keinem Ergebnis kommt, er erklären kann, was ihm gut erscheint, und somit einen unzweifelhaften Schluss zu zweifelhaften Angelegenheiten geben kann\. Und jetzt könnte ich also, zufrieden mit seiner alleinigen Meinung, glauben, falls er eine Meinung äußert; und das ist es, was ich schließlich tun werde\. Doch zunächst möchte ich sehen, ob es möglich ist, durch Diskussion das Gesuchte zu finden\. Mein Wunsch ist daher, dass Clemens zuerst beginnt und zeigt, ob es in der Substanz oder in den Handlungen etwas Gutes oder Böses gibt\.“
+Auf das, was ich gesagt habe, soll aber einer von euch antworten und nicht Petrus\. Denn es gehört sich nicht, seine Worte und seine Lehre mit Gegenfragen aufzunehmen – vielmehr muss, was immer er ausspricht, ohne jede Widerrede gelten\. Deshalb wollen wir ihn uns gewissermaßen als Schiedsrichter aufsparen: Wenn unser Streitgespräch irgendwo zu keinem Ergebnis kommt, soll er aussprechen, was ihm richtig erscheint, und so dem Zweifel ein unumstößliches Ende setzen\. Schon jetzt könnte ich mich mit seinem Urteil allein zufriedengeben und glauben, was immer er für richtig hält, und genau das werde ich am Ende auch tun\. Dennoch möchte ich vorher sehen, ob sich das Gesuchte im Gespräch finden lässt\. Es gefällt mir also, dass Clemens als Erster beginnt und zeigt, ob es im Wesen und im Handeln etwas Gutes oder Böses gibt\.“

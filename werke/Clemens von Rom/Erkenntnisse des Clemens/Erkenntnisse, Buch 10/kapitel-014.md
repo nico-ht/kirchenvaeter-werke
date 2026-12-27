@@ -1,4 +1,4 @@
-# Erkenntnisse, Buch 10 – Kapitel 14
+# Erkenntnisse, Buch 10 – Kapitel 14: Unwissen ist keine Schande: Nur Gott weiß alles, wir wissen, was der wahre Prophet uns gelehrt hat
 
 Autor: Clemens von Rom
 
@@ -7,4 +7,8 @@ Autor: Clemens von Rom
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/clemens-von-rom/erkenntnisse-buch-10#kapitel-7e5095ff-1815-4669-752e-08dd36600a1f).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Darauf sagte Petrus: „Diese Dinge kommen nicht nur aus Neid oder Zorn; manchmal gibt es auch eine Schüchternheit bei manchen Personen, aus Angst, sie könnten die Fragen, die gestellt werden, nicht vollständig beantworten und so die Entdeckung ihres Mangels an Fähigkeiten vermeiden\. Doch niemand sollte sich dafür schämen, denn es gibt keinen Menschen, der behaupten sollte, alles zu wissen; denn es gibt nur Einen, der alles weiß, nämlich den, der auch alles geschaffen hat\. Wenn unser Meister erklärt hat, dass Er den Tag und die Stunde, deren Zeichen Er sogar vorhergesagt hat, nicht kennt und alles dem Vater überlässt, wie sollten wir es dann als beschämend erachten, zuzugeben, dass wir in einigen Dingen unwissend sind, da wir in diesem Punkt das Beispiel unseres Meisters haben? Aber dies bekennen wir nur: dass wir die Dinge wissen, die wir vom wahren Propheten gelernt haben; und dass uns die Dinge überliefert wurden, die der wahre Prophet für ausreichend für das menschliche Wissen hielt\.“
+Da sagte Petrus: „So etwas kommt nicht nur aus Neid oder Entrüstung\. Manchmal steckt in manchen auch eine Scheu, weil sie fürchten, die gestellten Fragen nicht erschöpfend beantworten zu können, und dem Makel der Unwissenheit entgehen wollen\. Dafür muss sich aber niemand schämen, denn es gibt keinen Menschen, der von sich behaupten dürfte, alles zu wissen\. Nur einer weiß alles – genau der, der auch alles geschaffen hat\. Denn wenn schon unser Meister – um alles auf den Vater zurückzuführen – erklärt hat, er kenne den Tag und die Stunde nicht[^bible-c38d8345-0705-542f-b793-875aafd1b73c], deren Zeichen er doch vorausgesagt hat, wie könnten wir es dann für eine Schande halten, zuzugeben, dass wir manches nicht wissen, da wir gerade darin das Vorbild unseres Meisters haben? Das eine aber bekennen wir: Wir wissen das, was wir vom wahren Propheten gelernt haben – und vom wahren Propheten ist uns genau das überliefert worden, was er für das menschliche Wissen als ausreichend erachtet hat\.“
+
+## Bibelverweise
+
+[^bible-c38d8345-0705-542f-b793-875aafd1b73c]: Mk 13,32
