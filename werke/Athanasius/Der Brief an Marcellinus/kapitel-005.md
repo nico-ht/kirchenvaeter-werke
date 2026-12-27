@@ -1,4 +1,4 @@
-# Der Brief an Marcellinus – Kapitel 5
+# Der Brief an Marcellinus – Kapitel 5: Die Psalmen verkünden den kommenden Erlöser als Gottes Sohn und Wort, durch das alles geschaffen wurde
 
 Autor: Athanasius
 
@@ -7,16 +7,14 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/der-brief-an-marcellinus#kapitel-18d9ada7-0bf9-4281-4e6e-08dd85707658).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Die Verkündigungen der Propheten finden sich in nahezu jedem Psalm\. Über die Ankunft des Erlösers und dass er seinen Aufenthalt als Gottessohn verbringen wird, heißt es im neunundvierzigsten Psalm: „Der Herr, unser Gott, wird offenbar kommen und wird nicht schweigen\.“[^bible-680ab67a-23ef-4e2d-b769-c23fb228c729] Im einhundertsiebzehnten Psalm steht: „Gesegnet ist, wer im Namen des Herrn kommt: Wir haben euch aus dem Haus des Herrn gesegnet\. Gott ist der Herr, und er hat über uns geleuchtet\.“[^bible-eeaf54a7-7028-4609-9f0d-badc7d0d8bfe]
-
-Dass dieser Erlöser das Wort des Vaters ist, besingt der Psalm 106: „Er sandte sein Wort und heilte sie und rettete sie aus ihren Zerstörungen\.“[^bible-9a23496d-ddb1-4969-9faf-a2639f2743af] Der Kommende ist Gott selbst und das gesandte Wort\. Da der Psalter weiß, dass dieses Wort der Sohn Gottes ist, erklingt die Stimme des Vaters im vierundvierzigsten Psalm: „Mein Herz hat ein gutes Wort ausgesprochen\.“[^bible-12939642-f2f8-4b1c-b5c9-06d90db39b75] Und erneut im einhundertneunten Psalm: „Ich habe dich aus dem Schoß vor dem Morgen gezeugt\.“ Was könnte man anderes sagen, als dass der Sohn des Vaters sein Wort und seine Weisheit ist?
-
-Weil die Schrift wusste, dass es dieser ist, zu dem der Vater sprach: „Es werde Licht, und es werde eine Feste“ und alle Dinge, enthält dieses Buch auch die Aussage: „Durch das Wort des Herrn wurden die Himmel gegründet, und all ihre Heerscharen durch den Hauch seines Mundes\.“[^bible-a8e0f168-a6ce-44db-b783-f53eb94a8526]
+Was bei den Propheten steht, deutet es fast in jedem einzelnen Psalm an\. Über das Kommen des Retters und dass er als Gott kommen wird, sagt es in Psalm 49: „Der Herr wird sichtbar kommen, unser Gott, und er wird nicht schweigen\.[^bible-7dbcfd3c-c972-50a0-aa57-31147cce0d7e]“ Und in Psalm 117: „Gepriesen sei, der kommt im Namen des Herrn\. Wir haben euch gesegnet vom Haus des Herrn her\. Gott ist der Herr, und er ist uns erschienen\.[^bible-987bdf44-960f-56b8-ab26-03b2781407ea]“ Dass er das Wort des Vaters ist, besingt es in Psalm 106 so: „Er sandte sein Wort und heilte sie und rettete sie aus ihrem Verderben\.[^bible-0d95090c-2e5b-5b80-919a-b47647af92ea]“ Denn der kommende Gott ist derselbe, der als das Wort gesandt wird\. Und weil das Buch weiß, dass dieses Wort der Sohn Gottes ist, singt es die Stimme des Vaters in Psalm 44: „Mein Herz hat ein gutes Wort hervorgebracht\.[^bible-a79240d6-22f9-5fe3-89bb-b0ed0decaf62]“ Und wieder in Psalm 109: „Aus dem Schoß vor dem Morgenstern habe ich dich gezeugt\.[^bible-f6d3bb8a-d31e-5b31-a972-ef9785198043]“ Denn was anderes könnte man als das aus dem Vater Gezeugte bezeichnen als sein Wort und seine Weisheit? Weil auch dieses Buch weiß, dass er es ist, zu dem der Vater sprach: „Es werde Licht[^bible-42881fba-5890-5a5f-b01f-d91c78a8254a]“ und ein Firmament und alles Übrige, enthält es auch die Worte: „Durch das Wort des Herrn wurden die Himmel gefestigt und durch den Hauch seines Mundes all ihre Macht\.[^bible-19ff57b2-7390-5121-af9c-9264b3ab7e9c]“
 
 ## Bibelverweise
 
-[^bible-12939642-f2f8-4b1c-b5c9-06d90db39b75]: Ps 45,1
-[^bible-680ab67a-23ef-4e2d-b769-c23fb228c729]: Ps 50,3
-[^bible-9a23496d-ddb1-4969-9faf-a2639f2743af]: Ps 107,20
-[^bible-a8e0f168-a6ce-44db-b783-f53eb94a8526]: Ps 33,6
-[^bible-eeaf54a7-7028-4609-9f0d-badc7d0d8bfe]: Ps 118,26–Ps 118,27
+[^bible-0d95090c-2e5b-5b80-919a-b47647af92ea]: Ps 106,20
+[^bible-19ff57b2-7390-5121-af9c-9264b3ab7e9c]: Ps 32,6
+[^bible-42881fba-5890-5a5f-b01f-d91c78a8254a]: Gen 1,3
+[^bible-7dbcfd3c-c972-50a0-aa57-31147cce0d7e]: Ps 49,3
+[^bible-987bdf44-960f-56b8-ab26-03b2781407ea]: Ps 117,26–Ps 117,27
+[^bible-a79240d6-22f9-5fe3-89bb-b0ed0decaf62]: Ps 44,2
+[^bible-f6d3bb8a-d31e-5b31-a972-ef9785198043]: Ps 109,3

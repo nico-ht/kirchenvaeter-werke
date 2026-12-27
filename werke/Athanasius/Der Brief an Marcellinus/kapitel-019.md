@@ -1,4 +1,4 @@
-# Der Brief an Marcellinus – Kapitel 19
+# Der Brief an Marcellinus – Kapitel 19: Psalmen leiten zu standhafter Hoffnung und tätigem Mitgefühl an und erinnern an Gottes Wohltaten
 
 Autor: Athanasius
 
@@ -7,10 +7,4 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/der-brief-an-marcellinus#kapitel-df4136af-8e4a-4346-4e7c-08dd85707658).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Wenn du also auch für dich selbst sorgen möchtest und siehst, dass der Feind angreift – denn zu diesem Zeitpunkt ist er besonders gegen solche Menschen erregt – und du dich für den Kampf gegen ihn stärken möchtest, rezitiere den achtunddreißigsten Psalm\. Und wenn die Feinde dich angreifen und du inmitten der Prüfungen standhaft bleibst, und du lernen möchtest, welchen Vorteil die Ausdauer hat, singe den neununddreißigsten Psalm\.
-
-Wenn du jedoch zahlreiche Menschen in Not und Armut siehst und sie barmherzig behandeln möchtest, kannst du, indem du den vierzigsten Psalm sagst, sowohl die anerkennen, die bereits mit Mitgefühl handeln, als auch andere dazu anregen, es ihnen gleichzutun\.
-
-Wenn du dann ein großes Verlangen nach Gott hast und die Widersacher dich schmähen, lass dich nicht beunruhigen\. Wisse um die unvergängliche Frucht, die aus solchem Verlangen hervorgeht, und ermutige deine eigene Seele durch die Hoffnung, die auf Gott gesetzt ist\. Und in dieser Hoffnung, die die Sorgen der Seele im Leben stützt und mildert, sage den einundvierzigsten Psalm\.
-
-Wenn du unaufhörlich die gütigen Taten Gottes, die für die Väter vollbracht wurden, in Erinnerung rufen möchtest, und über den Auszug aus Ägypten und die Zeit, die in der Wüste vergangen ist, nachdenkst, wie gut Gott ist, aber die Menschen undankbar sind, hast du die Psalmen 43, 77, 88, 104, 105, 106 und 113\. Und wenn du zu Gott fliegst und vor den Bedrängnissen, die dich umgeben, in Sicherheit bist, und du Gott danken und die Philanthropie, die dir zuteilwurde, erzählen möchtest, hast du den fünfundvierzigsten Psalm\.
+Wenn auch du dir vorgenommen hast, auf dich selbst zu achten, und merkst, dass der Feind dich angreift – denn gegen solche Menschen erhebt er sich erst recht –, und dich gegen ihn wappnen willst, dann sing Psalm 38\. Erträgst du bei den Angriffen der Feinde die Bedrängnisse geduldig und willst den Nutzen der Geduld kennenlernen, dann sing Psalm 39\. Siehst du viele Bedürftige und Arme und willst, dass man sich ihrer erbarmt, dann kannst du die loben, die bereits Barmherzigkeit gezeigt haben, und die anderen dazu anspornen, indem du Psalm 40 sprichst\. Hast du tiefe Sehnsucht nach Gott und hörst den Spott der Feinde, dann lass dich nicht aus der Ruhe bringen\. Erkenne vielmehr die unvergängliche Frucht dieser Sehnsucht, tröste deine Seele mit der Hoffnung auf Gott, lindere und besänftige damit ihren Kummer im Leben und sprich Psalm 41\. Willst du dich immer wieder an die Wohltaten Gottes für die Väter erinnern – an den Auszug aus Ägypten und den Weg durch die Wüste, wie gut Gott war und wie undankbar die Menschen –, dann hast du Psalm 43, Psalm 77, Psalm 88, Psalm 104, Psalm 105, Psalm 106 und Psalm 113\. Hast du bei Gott Zuflucht gesucht, bist aus den Bedrängnissen rings um dich gerettet worden und willst nun Gott danken und von seiner Menschenliebe dir gegenüber erzählen, dann hast du Psalm 45\.

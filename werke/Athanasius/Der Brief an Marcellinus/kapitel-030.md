@@ -1,4 +1,4 @@
-# Der Brief an Marcellinus – Kapitel 30
+# Der Brief an Marcellinus – Kapitel 30: Den ganzen Psalter lesen und die zur eigenen Lebenslage passenden Worte als Gebet vor Gott bringen
 
 Autor: Athanasius
 
@@ -7,8 +7,4 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/der-brief-an-marcellinus#kapitel-24d8809e-c480-422f-4e87-08dd85707658).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nun, mein Sohn, ist es notwendig, dass jeder Leser dieses Buches es in seiner Gesamtheit liest, denn wahrlich, die darin enthaltenen Dinge sind göttlich inspiriert\. Er soll jedoch auch Nutzen daraus ziehen, wie aus den Früchten eines Gartens, auf den er blicken kann, wenn die Notwendigkeit es erfordert\. Denn ich glaube, dass das gesamte menschliche Dasein, sowohl die Neigungen der Seele als auch die Bewegungen der Gedanken, in diesen Worten des Psalters gemessen und zusammengefasst sind\. Und nichts darüber hinaus findet sich unter den Menschen\.
-
-Ob es nun notwendig war, Buße zu tun oder zu bekennen, ob uns Bedrängnis und Prüfung widerfahren sind, ob jemand verfolgt wurde oder, gegen den ein Komplott geschmiedet wurde, er beschützt wurde, oder ob jemand tieftraurig und unruhig geworden ist und etwas erleidet, das in den zuvor genannten Dingen beschrieben wird – in all diesen Fällen hat er Anweisungen in den göttlichen Psalmen\.
-
-Lass ihn daher die Dinge auswählen, die über jede dieser Umstände gesagt werden, und indem er das, was über ihn geschrieben steht, rezitiert und von den Schriften berührt wird, erhebe er sie zum Herrn\.
+Darum, mein Kind, muss jeder, der dieses Buch liest, alle darin enthaltenen, von Gott eingegebenen Worte aufrichtig auf sich wirken lassen und sich dann wie aus einem Garten voller Früchte den Nutzen nehmen, den er für seine jeweilige Not braucht\. Ich bin nämlich überzeugt, dass in diesen Worten des Buches das gesamte menschliche Leben, alle Haltungen der Seele und alle Regungen der Gedanken genau ermessen und erfasst sind, und dass es im Menschen nichts gibt, was darüber hinausginge\. Ob jemand Umkehr oder Bekenntnis braucht, ob Bedrängnis und Prüfung ihn treffen, ob er verfolgt oder aus Nachstellungen gerettet wird, ob er tief betrübt und verstört ist und etwas Derartiges durchmacht, wie zuvor beschrieben, oder ob er sieht, dass er selbst Fortschritte macht und der Feind entmachtet wird, oder ob er den Herrn loben, ihm danken und ihn preisen will – für all das findet er die Unterweisung in den göttlichen Psalmen\. Er soll sich also heraussuchen, was dort jeweils darüber gesagt wird, es so sprechen, als sei es über ihn selbst geschrieben, innerlich mit dem Geschriebenen eins werden und es dem Herrn darbringen\.

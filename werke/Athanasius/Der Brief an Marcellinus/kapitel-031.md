@@ -1,4 +1,4 @@
-# Der Brief an Marcellinus – Kapitel 31
+# Der Brief an Marcellinus – Kapitel 31: Die Psalmen unverändert beten, damit der Geist seine eigenen Worte erkennt und Beistand gewährt
 
 Autor: Athanasius
 
@@ -7,6 +7,8 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/der-brief-an-marcellinus#kapitel-c767c6ca-cf83-4213-4e88-08dd85707658).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Lass niemanden diese Worte des Psalters mit den überzeugenden Phrasen der Welt zu erweitern, und lass ihn nicht versuchen, die Worte umzuformulieren oder völlig zu verändern\. Vielmehr soll er die Dinge, die geschrieben stehen, ohne Kunstgriffe rezitieren und singen, genau so, wie sie gesprochen wurden, damit die heiligen Männer, die diese Worte geliefert haben, das Ihre erkennen und sich deinem Gebet anschließen\. Oder vielmehr, damit auch der Geist, der in den Heiligen spricht, die von ihm inspirierten Worte in ihnen sieht und uns Unterstützung gewährt\.
+Niemand soll diese Worte aber mit fremden, glatt klingenden Ausdrücken ausschmücken oder versuchen, die Formulierungen umzugestalten oder überhaupt zu verändern\. Vielmehr soll man das Geschriebene schlicht und kunstlos so sprechen und singen, wie es gesagt ist, damit sowohl die Menschen, die als Werkzeuge dafür gedient haben, ihre eigenen Worte wiedererkennen und mit uns zusammen beten, als auch vor allem der Geist, der in den Heiligen gesprochen hat, seine eigenen Worte sieht, die er ihnen eingegeben hat, und uns zu Hilfe kommt\. Denn um wie viel besser das Leben der Heiligen ist als das der übrigen Menschen, um so viel besser und kraftvoller darf man zu Recht auch ihre Worte nennen als das, was wir selbst zusammensetzen\. Durch diese Worte haben sie nämlich Gott gefallen, und mit ihnen auf den Lippen haben sie, wie der Apostel sagt, „Königreiche bezwungen, Gerechtigkeit geübt, Verheißungen erlangt, Löwen den Rachen gestopft, die Gewalt des Feuers gelöscht, sind der Schärfe des Schwertes entkommen, wurden aus Schwachheit stark, mächtig im Krieg, schlugen fremde Heerlager in die Flucht, und Frauen erhielten durch Auferstehung ihre Toten zurück[^bible-ebaf15a4-e4d2-5a4c-9fe5-56737d159cc3]“\.
 
-Denn so viel besser ist das Leben der Heiligen als das der anderen Menschen, so viel überlegen sind auch ihre Ausdrücke im Vergleich zu den unseren und, um die Wahrheit zu sagen, auch kraftvoller\. Denn sie haben Gott in diesen Worten sehr erfreut, und als sie sie sagten, wie der Apostel es ausdrückte, eroberten sie Königreiche, setzten Gerechtigkeit durch, empfingen Verheißungen, schlossen die Mäuler der Löwen, löschten das lodernde Feuer, entkamen dem Schwert, gewannen Stärke aus Schwäche, wurden mächtig im Krieg, jagten fremde Heere in die Flucht, und Frauen erhielten ihre Toten durch die Auferstehung zurück\.
+## Bibelverweise
+
+[^bible-ebaf15a4-e4d2-5a4c-9fe5-56737d159cc3]: Hebr 11,33–Hebr 11,35

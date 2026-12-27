@@ -1,4 +1,4 @@
-# Der Brief an Marcellinus – Kapitel 24
+# Der Brief an Marcellinus – Kapitel 24: Psalmen ermutigen in Erschöpfung, leiten zum Gotteslob an und begleiten jeden geistlichen Fortschritt
 
 Autor: Athanasius
 
@@ -7,8 +7,8 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/der-brief-an-marcellinus#kapitel-8799886c-0344-4c66-4e81-08dd85707658).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Da unsere Natur schwach ist, wirst du, wenn du wegen der Nöte des Lebens wie ein Bettler erscheinst, manchmal erschöpft sein und dir wünschen, ermutigt zu werden\. Für diesen Fall hast du den einhundertersten Psalm\. Und da es angemessen ist, Gott in allen Umständen Dank zu sagen, wenn du ihn loben möchtest, musst du deine eigene Seele anregen und die Psalme 102 und 103 sprechen\.
+Da unsere Natur schwach ist: Wenn du durch die Bedrängnisse des Lebens einmal wie ein Armer mutlos wirst und getröstet werden möchtest, dann hast du Psalm 101\. Und da es sich gehört, dass wir Gott durch alles und in allem danken, kannst du, wann immer du ihn preisen willst, deine Seele dazu anspornen und Psalm 102 und Psalm 103 sprechen\. Willst du Gott loben und wissen, wie und wofür man loben muss und wer das Lob aussprechen soll? Dann hast du Psalm 104, Psalm 106, Psalm 134, Psalm 145, Psalm 146, Psalm 147, Psalm 148 und Psalm 150\. Hast du Glauben, wie der Herr gesagt hat, und glaubst du an das, was du im Gebet sprichst? Dann sprich Psalm 115\. Und wenn du spürst, dass du durch deine Taten voranschreitest, sodass du sagen kannst: „Was hinter mir liegt, vergesse ich, und nach dem, was vor mir liegt, strecke ich mich aus[^bible-2329f3df-0a49-512e-8b2e-4b89f6cbd7e7]“, dann hast du für jeden Schritt des Fortschritts die 15 Stufenpsalmen zu sprechen\.
 
-Möchtest du deiner Lobpreisung Ausdruck verleihen und wissen, wie und wem es notwendig ist, sie zu äußern, sowie was es angemessen ist, in der Lobpreisung zu sagen? Dann hast du die Psalme 104, 106, 134, 145, 146, 147, 148 und 150\. Hast du Glauben, wie der Herr gesagt hat, und glaubst du beim Beten an die Dinge, die du sprichst? Dann sage den einhundertfünfzehnten Psalm\.
+## Bibelverweise
 
-Siehst du dich selbst als jemanden, der durch Taten vorankommt, sodass du sagen kannst: „Ich vergesse, was hinter mir liegt, und strecke mich nach dem aus, was vor mir ist“? Für jeden Fortschritt kannst du die fünfzehn Oden aus den allmählichen Psalmen rezitieren\.
+[^bible-2329f3df-0a49-512e-8b2e-4b89f6cbd7e7]: Phil 3,13

@@ -1,4 +1,4 @@
-# Der Brief an Marcellinus – Kapitel 7
+# Der Brief an Marcellinus – Kapitel 7: Der schuldlose Erlöser trägt nach den Psalmen am Kreuz den Zorn über unsere Übertretung
 
 Autor: Athanasius
 
@@ -7,13 +7,15 @@ Autor: Athanasius
 Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/athanasius/der-brief-an-marcellinus#kapitel-3b166519-5ced-449a-4e70-08dd85707658).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-Nachdem erklärt wurde, dass er Mensch werden würde, weist der Psalter anschließend auch auf seine Leidensfähigkeit im Fleisch hin\. Er erkennt, dass eine Verschwörung der Juden stattfinden würde, und singt im Psalm 2: „Warum toben die Heiden, und die Völker sinnen auf Nichtiges? Die Könige der Erde treten zusammen, und die Herrscher versammeln sich gegen den Herrn und gegen seinen Gesalbten\.“[^bible-36594bc5-2731-4f66-bdfc-9e2ba5451baf] Im einundzwanzigsten Psalm beschreibt er die Art des Todes aus den eigenen Lippen des Erlösers: „\.\.\.Du hast mich in den Staub des Todes gebracht\. Denn viele Hunde haben mich umgeben; die Versammlung der Gottlosen hat mich von allen Seiten umzingelt\. Sie haben meine Hände und Füße durchbohrt\. Sie haben alle meine Knochen gezählt\. Sie haben meine Kleider unter sich geteilt und um mein Gewand das Los geworfen\.“[^bible-00ed2bf4-9f42-48c9-bb9a-9878fc055d29] Wenn von dem Durchbohren der Hände und Füße die Rede ist, was anderes als ein Kreuz wird damit angedeutet?
-
-Nachdem all dies gelehrt wurde, fügt er hinzu, dass der Herr diese Dinge nicht um seiner selbst willen erleidet, sondern um unseretwillen\. Und er sagt erneut durch seine eigenen Lippen im Psalm 87: „Dein Zorn lastet schwer auf mir\.“ Und im Psalm 68: „Dann stellte ich wieder her, was ich nicht weggenommen hatte\.“ Denn obwohl er selbst nicht verpflichtet war, für irgendein Verbrechen Rechenschaft abzulegen, starb er – aber er litt für uns und nahm den Zorn auf sich, der gegen uns wegen der Übertretung gerichtet war, wie es in Jesaja heißt: „Er hat unsere Schwächen auf sich genommen\.“[^bible-feabdcac-dcf8-4840-8942-27b5dc1ae4a4] Dies wird auch deutlich, wenn wir im Psalm 137 sagen: „Der Herr wird sie mir vergelten\.“ Und der Geist sagt im einundsiebzigsten Psalm: „Und er wird die Kinder der Bedürftigen retten und den falschen Ankläger erniedrigen\.\.\. denn er hat die Armen vom Unterdrücker befreit und den Arbeiter, der keinen Helfer hatte\.“[^bible-36c59b93-b9d7-43e6-97d0-b1285f7647df]
+Nachdem das Buch gesagt hat, dass er Mensch werden wird, zeigt es folgerichtig auch, dass er im Fleisch leidensfähig ist\. Es sieht die Verschwörung der Judäer voraus und singt in Psalm 2: „Warum toben die Völker, und warum sinnen die Nationen auf Nichtiges? Die Könige der Erde treten an, und die Herrscher versammeln sich gemeinsam gegen den Herrn und gegen seinen Gesalbten\.[^bible-36594bc5-2731-4f66-bdfc-9e2ba5451baf]“ In Psalm 21 nennt es aus der Person des Retters heraus die Art seines Todes: „In den Staub des Todes hast du mich hinabgeführt, denn viele Hunde haben mich umringt, eine Versammlung von Übeltätern hat mich eingeschlossen\. Sie haben meine Hände und meine Füße durchbohrt, sie haben alle meine Knochen gezählt\. Sie selbst aber musterten mich und starrten mich an, sie teilten meine Kleider unter sich auf und warfen das Los über mein Gewand\.[^bible-36388453-5477-5a71-a8e6-31a448076256]“ Wenn es vom Durchbohren der Hände und Füße spricht, was anderes als das Kreuz deutet es damit an? Zu all diesen Lehren fügt es noch hinzu, dass der Herr das nicht für sich selbst, sondern für uns leidet\. Wieder aus seiner Person heraus sagt es in Psalm 87: „Auf mir lastet schwer dein Zorn[^bible-062e02d5-e0b1-52cf-8c8b-3d6539de154f]“, und in Psalm 68: „Was ich nicht geraubt hatte, musste ich damals erstatten\.[^bible-b4041d56-12e9-5599-90ae-f7966bede0cf]“ Denn er starb nicht als Schuldiger, sondern er litt für uns und trug den Zorn, der wegen der Übertretung gegen uns gerichtet war, auf sich selbst, wie durch Jesaja gesagt ist: „Er selbst hat unsere Schwachheiten auf sich genommen\.[^bible-fdedb165-f30d-5406-9381-066dd409cbe6]“ So sagen auch wir in Psalm 137: „Der Herr wird an meiner Stelle erstatten[^bible-ea2b9eb7-4228-5347-85ed-e473fc654511]“, und auch der Geist sagt in Psalm 71: „Und er wird die Kinder der Bedürftigen retten und den Verleumder erniedrigen[^bible-20628095-744b-5949-8a9f-eb8b2f095b69]“, „denn er hat den Armen aus der Hand des Mächtigen gerettet und den Bedürftigen, der keinen Helfer hatte[^bible-0c29b96b-2c15-514f-81d7-642fe0c60859]“\.
 
 ## Bibelverweise
 
-[^bible-00ed2bf4-9f42-48c9-bb9a-9878fc055d29]: Ps 22,15–Ps 22,18
+[^bible-062e02d5-e0b1-52cf-8c8b-3d6539de154f]: Ps 87,8
+[^bible-0c29b96b-2c15-514f-81d7-642fe0c60859]: Ps 71,12
+[^bible-20628095-744b-5949-8a9f-eb8b2f095b69]: Ps 71,4
+[^bible-36388453-5477-5a71-a8e6-31a448076256]: Ps 21,16–Ps 21,19
 [^bible-36594bc5-2731-4f66-bdfc-9e2ba5451baf]: Ps 2,1–Ps 2,2
-[^bible-36c59b93-b9d7-43e6-97d0-b1285f7647df]: Ps 72,4–Ps 72,14
-[^bible-feabdcac-dcf8-4840-8942-27b5dc1ae4a4]: Mt 8,17
+[^bible-b4041d56-12e9-5599-90ae-f7966bede0cf]: Ps 68,5
+[^bible-ea2b9eb7-4228-5347-85ed-e473fc654511]: Ps 137,8
+[^bible-fdedb165-f30d-5406-9381-066dd409cbe6]: Jes 53,4
