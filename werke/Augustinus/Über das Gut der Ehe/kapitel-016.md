@@ -1,0 +1,10 @@
+# Über das Gut der Ehe – Kapitel 16: Eine Nebenfrau auf Zeit rechtfertigt ihr Verhältnis nicht einmal durch den alleinigen Wunsch nach Kindern
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-der-ehe#kapitel-075bf825-60d9-4a7d-7f7c-08df6455d6d9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn also vielleicht — ob das überhaupt vorkommen kann, weiß ich nicht, und ich halte es eher für unmöglich, aber angenommen, es käme vor — eine auf Zeit genommene Nebenfrau aus dieser Verbindung allein Kinder wollte, wäre diese Verbindung selbst dann nicht der Ehe jener Frauen vorzuziehen, die jenes Lässliche tun\. Man muss nämlich betrachten, was das Wesen der Ehe ausmacht, nicht was das Verhalten der Verheirateten ausmacht, die die Ehe unmäßig gebrauchen\. Denn wenn jemand widerrechtlich und frevelhaft an sich gerissene Äcker so nutzt, dass er von ihren Erträgen reichlich Almosen gibt, rechtfertigt er damit noch lange nicht den Raub — und wenn ein anderer voller Habgier auf seinem väterlichen oder rechtmäßig erworbenen Landgut sitzt, ist deshalb nicht die Regel des bürgerlichen Rechts zu tadeln, durch die er rechtmäßiger Eigentümer geworden ist\. Auch die Verkehrtheit einer Tyrannenherrschaft wird nicht lobenswert, wenn der Tyrann seine Untertanen mit königlicher Milde behandelt, und die Ordnung der königlichen Gewalt wird nicht tadelnswert, wenn ein König mit tyrannischer Grausamkeit wütet\. Denn es ist das eine, eine ungerechte Macht gerecht gebrauchen zu wollen, und etwas anderes, eine gerechte Macht ungerecht zu gebrauchen\. Genauso machen auf Zeit genommene Nebenfrauen, selbst wenn sie um der Kinder willen mit einem Mann schlafen, ihr Konkubinat nicht rechtmäßig — und verheiratete Frauen laden, wenn sie sich mit ihren Ehemännern der Lust hingeben, der Ordnung der Ehe keine Schuld auf\.

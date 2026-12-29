@@ -1,0 +1,16 @@
+# Über das Gut der Ehe – Kapitel 3: Die Ehe ist gut wegen der Gemeinschaft der Geschlechter, der Treue im Alter und der Zügelung der Lust
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-der-ehe#kapitel-2397fb3b-3135-4499-7f71-08df6455d6d9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dies sagen wir jetzt: Unter den Bedingungen von Geburt und Tod, die wir kennen und in denen wir erschaffen sind, ist die Ehe von Mann und Frau etwas Gutes\. Ihren Bund empfiehlt die Heilige Schrift so nachdrücklich, dass weder eine von ihrem Mann entlassene Frau einen anderen heiraten darf, solange ihr Mann lebt, noch ein von seiner Frau entlassener Mann eine andere nehmen darf, solange die, die weggegangen ist, nicht gestorben ist[^bible-ee27d9de-9655-5299-b507-0d39e59d8b1d]\. Warum also das Gut der Ehe, das auch der Herr im Evangelium bestätigt hat — nicht nur, weil er verbot, die Ehefrau zu entlassen, außer wegen Hurerei[^bible-d6236351-cbf5-56e7-922c-84e1ec3dc861], sondern auch, weil er auf eine Einladung hin zu einer Hochzeit kam[^bible-1bb0cb72-f2a7-5017-9d69-69ef386b4c32] — ein Gut ist, danach wird zu Recht gefragt\. Mir scheint es nicht allein wegen der Zeugung von Kindern ein Gut zu sein, sondern auch wegen der natürlichen Gemeinschaft zwischen den beiden Geschlechtern selbst\. Sonst würde man bei alten Menschen nicht mehr von Ehe sprechen, vor allem wenn sie ihre Kinder verloren oder gar keine gezeugt hätten\. Nun aber blüht in einer guten, auch hochbetagten Ehe, selbst wenn die Glut der Jugend zwischen Mann und Frau erloschen ist, dennoch die Ordnung der Liebe zwischen Ehemann und Ehefrau\. Denn je besser sie sind, desto früher haben sie begonnen, sich im gemeinsamen Einverständnis der körperlichen Vereinigung zu enthalten — nicht damit es später aus Zwang geschieht, nicht mehr zu können, was sie wollen, sondern damit es ihnen zum Lob gereicht, zuerst nicht gewollt zu haben, was sie konnten\. Wird also die Treue gegenseitiger Achtung und geschuldeter Fürsorge zwischen Mann und Frau bewahrt, dann bleibt — selbst wenn bei beiden die Glieder kraftlos und fast schon wie abgestorben sind — die Keuschheit rechtmäßig verbundener Seelen umso reiner, je bewährter sie ist, und umso sicherer, je ruhiger sie geworden ist\. Ehen haben außerdem auch das Gute, dass die fleischliche oder jugendliche Unbeherrschtheit, auch wenn sie ein Fehler ist, auf das ehrenwerte Ziel der Weitergabe von Nachkommenschaft hingelenkt wird, sodass die eheliche Verbindung aus dem Übel der Lust etwas Gutes macht\. Und weiter, weil die Begierde des Fleisches gezügelt wird und gewissermaßen schamhafter brennt, wenn elterliche Zuneigung sie mäßigt\. Denn in die glühende Lust tritt ein gewisser Ernst ein, wenn Mann und Frau, während sie einander angehören, daran denken, Vater und Mutter zu sein\.
+
+## Bibelverweise
+
+[^bible-1bb0cb72-f2a7-5017-9d69-69ef386b4c32]: Joh 2,2
+[^bible-d6236351-cbf5-56e7-922c-84e1ec3dc861]: Mt 19,9
+[^bible-ee27d9de-9655-5299-b507-0d39e59d8b1d]: 1Kor 7,10–1Kor 7,11

@@ -1,0 +1,17 @@
+# Über das Gut der Ehe – Kapitel 14: Selten sind Ehen, die dem Vorbild des Petrus entsprechen und allein danach trachten, Gott zu gefallen
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-der-ehe#kapitel-37edb878-104b-4db7-7f7a-08df6455d6d9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ob er das nun von allen verheirateten Frauen gesagt hat oder von solchen, die so zahlreich sind, dass man sie fast für alle halten könnte, wird nicht ohne Grund gefragt\. Denn auch was er über die Unverheirateten sagt — „Die Unverheiratete sorgt sich um die Dinge des Herrn, damit sie heilig sei an Leib und Geist[^bible-fc7e3303-605d-5275-be4e-0ed1bd24d716]“ — trifft nicht auf alle Unverheirateten zu, da es ja manche Witwen gibt, die tot sind, weil sie in Genüssen leben[^bible-05c4d842-8439-5c84-be50-9fb775fcbcda]\. Was aber eine gewisse Unterscheidung und gleichsam Eigenart von Unverheirateten und Verheirateten betrifft: So wie eine Frau aufs Schärfste abzulehnen ist, die sich der Ehe — also einer erlaubten Sache — enthält, aber sich nicht vor Vergehen der Ausschweifung, des Hochmuts oder der Neugier und Geschwätzigkeit zurückhält, so selten ist eine verheiratete Frau, die selbst im ehelichen Gehorsam an nichts anderes denkt als daran, wie sie Gott gefalle, indem sie sich nicht mit geflochtenen Haaren oder mit Gold, Perlen und kostbarer Kleidung schmückt, sondern so, wie es sich für Frauen gehört, die sich zur Gottesfurcht bekennen, durch einen guten Lebenswandel[^bible-0a9c134b-e47f-52a0-874f-1011df7fba25]\. Genau solche Ehen beschreibt ja auch der Apostel Petrus in seinen Weisungen: „Ebenso“, sagt er, „seien die Frauen ihren Männern gehorsam, damit auch solche, die dem Wort nicht glauben, durch den Lebenswandel der Frauen ohne Worte gewonnen werden können, wenn sie eure Ehrfurcht und euren keuschen Wandel sehen\. Ihr Schmuck bestehe nicht im Äußeren — im Kräuseln der Haare, im Umhängen von Gold oder im Anlegen prächtiger Kleider —, sondern in dem verborgenen Menschen eures Herzens in jener unvergänglichen Art eines ruhigen und bescheidenen Geistes, der auch vor dem Herrn kostbar ist\. Denn so schmückten sich manche heilige Frauen, die ihre Hoffnung auf den Herrn setzten, indem sie sich ihren Männern unterordneten, wie Sara dem Abraham gehorchte und ihn Herr nannte\. Ihre Töchter seid ihr geworden, wenn ihr Gutes tut und euch vor keiner leeren Furcht schrecken lasst\. Ihr Männer, lebt in gleicher Weise einträchtig und keusch mit euren Frauen zusammen, erweist ihnen als dem schwächeren und untergeordneten Gefäß Ehre, als Miterben der Gnade, und achtet darauf, dass eure Gebete nicht behindert werden\.[^bible-8faa6396-18aa-57a8-a23a-3c8b495ee60f]“ Denken solche Eheleute etwa nicht an die Dinge des Herrn, wie sie dem Herrn gefallen? Aber sie sind sehr selten — wer bestreitet das? Und selbst unter diesen wenigen sind fast alle, die so leben, nicht zusammengekommen, um so zu sein, sondern sind erst so geworden, nachdem sie schon verheiratet waren\.
+
+## Bibelverweise
+
+[^bible-05c4d842-8439-5c84-be50-9fb775fcbcda]: 1Tim 5,6
+[^bible-0a9c134b-e47f-52a0-874f-1011df7fba25]: 1Tim 2,9–1Tim 2,10
+[^bible-8faa6396-18aa-57a8-a23a-3c8b495ee60f]: 1Petr 3,1–1Petr 3,7
+[^bible-fc7e3303-605d-5275-be4e-0ed1bd24d716]: 1Kor 7,34

@@ -1,0 +1,18 @@
+# Über das Gut der Ehe – Kapitel 22: Abrahams Schwur unter der Hüfte zeigt, wie die Väter Kinder allein um Christi willen suchten
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-der-ehe#kapitel-b3d56e79-76c8-4a68-7f82-08df6455d6d9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn also nicht einmal die, die sich allein um der Zeugung willen verbinden, für die die Ehe eingesetzt ist, mit den Vätern zu vergleichen sind, weil jene die Kinder selbst auf ganz andere Weise suchten als diese — schonte Abraham doch, als ihm befohlen wurde, seinen Sohn zu opfern, unerschrocken und ergeben nicht einmal den einzigen Sohn, den er gegen alle Hoffnung empfangen hatte, bis derselbe, auf dessen Befehl er die Hand erhoben hatte, es ihm verbot und er die Hand wieder senkte[^bible-d086082f-1d1a-58d8-a5d8-d05b924d5338] —,
+
+dann bleibt zu prüfen, ob wenigstens unsere Enthaltsamen mit jenen verheirateten Vätern zu vergleichen sind — es sei denn, diese wären am Ende denen vorzuziehen, für die wir noch niemanden gefunden haben, den wir ihnen an die Seite stellen könnten\. Denn in der Ehe jener lag ein größeres Gut als das eigentliche Gut der Ehe, dem das Gut der Enthaltsamkeit ohne jeden Zweifel vorzuziehen ist\. Sie suchten nämlich Kinder aus der Ehe nicht aus jener Pflicht heraus, von der unsere Zeitgenossen geleitet werden — aus jenem Empfinden der sterblichen Natur, das für das Ausscheiden durch den Tod einen Nachfolger sucht\. Wer dieses Gut leugnet, weiß nicht, dass Gott der Schöpfer aller Güter ist, von den himmlischen bis zu den irdischen, von den unsterblichen bis zu den sterblichen\. Dieses Empfinden für die Fortpflanzung fehlt ja nicht einmal den Tieren ganz, besonders nicht den Vögeln, bei denen die Sorge um den Nestbau und eine gewisse Ähnlichkeit mit der Ehe zum gemeinsamen Zeugen und Aufziehen klar zutage liegt\. Doch jene Männer übertrafen dieses Empfinden der sterblichen Natur — dessen Keuschheit in ihrer Art, wenn Gottesverehrung hinzukommt, wie manche es verstanden haben, der dreißigfachen Frucht[^bible-e16d8481-fc2e-5645-bb62-62a1231e75d1] zugerechnet wird — mit weit heiligerem Sinn, weil sie aus ihren Ehen Kinder um Christi willen suchten, um seine Abstammung dem Fleisch nach von allen Völkern zu unterscheiden\. So gefiel es Gott anzuordnen, damit dies vor allem anderen dazu diene, ihn prophetisch anzukündigen, indem vorausgesagt wurde, aus welchem Geschlecht sogar und aus welchem Volk er im Fleisch kommen sollte\. Ein weit größeres Gut also als die keusche Ehe unserer Gläubigen war das, was Vater Abraham in seiner Hüfte wusste, als er seinem Knecht befahl, die Hand darunterzulegen, um wegen der Frau zu schwören, die sein Sohn heiraten sollte[^bible-321a0427-29f9-5702-8728-1258a270048d]\. Denn indem er die Hand unter die Hüfte eines Menschen legte und beim Gott des Himmels schwor, was deutete er anderes an, als dass der Gott des Himmels in dem Fleisch kommen werde, das aus jener Hüfte seinen Ursprung nehmen würde? Ein Gut also ist die Ehe, in der Eheleute umso besser sind, je keuscher und treuer sie Gott fürchten — vor allem, wenn sie die Kinder, die sie sich leiblich wünschen, auch geistlich ernähren\.
+
+## Bibelverweise
+
+[^bible-321a0427-29f9-5702-8728-1258a270048d]: Gen 24,2–Gen 24,4
+[^bible-d086082f-1d1a-58d8-a5d8-d05b924d5338]: Gen 22,12
+[^bible-e16d8481-fc2e-5645-bb62-62a1231e75d1]: Mt 13,8

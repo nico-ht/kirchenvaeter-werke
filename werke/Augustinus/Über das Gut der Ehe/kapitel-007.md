@@ -1,0 +1,19 @@
+# Über das Gut der Ehe – Kapitel 7: Warum das Band der Ehe im Volk Gottes selbst bei Unfruchtbarkeit oder Scheidung unauflöslich bleibt
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-ueber-das-gut-der-ehe#kapitel-6e16feb3-f78f-4341-7f75-08df6455d6d9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich frage mich aber, ob man, so wie man eine ehebrecherische Frau entlassen darf, nach ihrer Entlassung auch eine andere heiraten darf\. Die Heilige Schrift stellt in dieser Sache nämlich einen schwer zu lösenden Knoten auf, wenn der Apostel aufgrund eines Gebotes des Herrn sagt, die Frau solle sich nicht von ihrem Mann trennen, wenn sie sich aber doch getrennt habe, solle sie unverheiratet bleiben oder sich mit ihrem Mann versöhnen[^bible-c4ae7c95-c2f8-5298-a7cb-84cf7e8141dc] — obwohl sie sich doch gewiss nur von einem ehebrecherischen Mann trennen und unverheiratet bleiben darf, damit sie nicht, indem sie sich von einem Mann trennt, der kein Ehebrecher ist, ihn zum Ehebruch bringt\. Sich wieder mit ihrem Mann zu versöhnen vermag sie aber vielleicht zu Recht, sei es indem sie ihn erträgt, wenn sie selbst nicht enthaltsam leben kann, sei es wenn er sich gebessert hat\. Wie aber der Mann die Erlaubnis haben sollte, eine andere zu heiraten, wenn er eine Ehebrecherin verlassen hat, während die Frau keinen anderen heiraten darf, wenn sie einen Ehebrecher verlassen hat, das sehe ich nicht\. Wenn das so ist, wiegt jenes Gemeinschaftsband der Eheleute so schwer, dass es, obwohl es um der Zeugung willen geknüpft wird, nicht einmal um der Zeugung willen gelöst wird\. Ein Mann könnte ja eine unfruchtbare Frau entlassen und eine heiraten, von der er Kinder bekommt — und doch ist es nicht erlaubt\. Und zu unserer Zeit und nach römischer Sitte darf er auch keine weitere dazunehmen, sodass er mehr als eine lebende Frau hätte\. Und gewiss könnten, wenn eine Ehebrecherin oder ein Ehebrecher verlassen wurde, mehr Menschen geboren werden, wenn sie einen anderen oder er eine andere heiraten würde\. Wenn das dennoch nicht erlaubt ist, wie die göttliche Regel vorzuschreiben scheint, wen sollte das nicht aufmerksam machen, was eine so große Festigkeit des Ehebandes wohl bedeutet? Ich meine, sie hätte unmöglich so viel Gewicht haben können, wenn nicht aus dieser schwachen Sterblichkeit der Menschen heraus ein heiliges Zeichen einer größeren Wirklichkeit herangezogen würde, das denen, die es verlassen und auflösen wollen, unerschütterlich zur Strafe bestehen bleibt\. Denn auch wenn eine Scheidung dazwischentritt, wird jener Ehebund nicht aufgehoben — so sehr, dass sie einander Eheleute bleiben, auch getrennt, und mit denen Ehebruch begehen, mit denen sie sich sogar nach ihrer Scheidung verbinden, sie mit einem anderen Mann oder er mit einer anderen Frau\. Doch gilt eine solche Bindung an die Ehefrau nur in der Stadt unseres Gottes, auf seinem heiligen Berg[^bible-82f15904-d243-5e17-bad9-40a2b4e9b6cf]\.
+
+Übrigens weiß jeder, dass die Gesetze der Heiden anders aussehen, wo nach ausgesprochener Scheidung ohne jede Schuld vor menschlicher Strafverfolgung sie heiratet, wen sie will, und er nimmt, wen er will\. Etwas Ähnliches scheint Mose wegen der Hartherzigkeit der Israeliten[^bible-51833073-bb06-5a14-8413-e09abbdb13f1] mit dem Scheidebrief[^bible-5ec0f75b-0a3e-59e9-85cc-49731560e0d8] zugelassen zu haben\. Darin zeigt sich aber eher ein Tadel als eine Billigung der Scheidung\.
+
+## Bibelverweise
+
+[^bible-51833073-bb06-5a14-8413-e09abbdb13f1]: Mt 19,8
+[^bible-5ec0f75b-0a3e-59e9-85cc-49731560e0d8]: Dtn 24,1
+[^bible-82f15904-d243-5e17-bad9-40a2b4e9b6cf]: Ps 47,2
+[^bible-c4ae7c95-c2f8-5298-a7cb-84cf7e8141dc]: 1Kor 7,10–1Kor 7,11
