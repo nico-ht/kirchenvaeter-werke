@@ -1,0 +1,24 @@
+# 1\. Homilie zu Psalm 15 – Kapitel 7: Weshalb Schwachheiten die Gerechten zu Gott eilen lassen und Christus ihrer im Herzen statt bloß mit den Lippen gedenkt
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-1-homilie-zu-psalm-15#kapitel-d8ac48f2-0ed7-4cb2-4cce-08df64c3c1dd).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Dann scheint hier etwas Dunkles gesagt zu werden – betet mit uns wegen dieser Dunkelheit\! „Vermehrt wurden[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“, sagt er, „ihre Schwachheiten, danach eilten sie\.[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“ Wessen Schwachheiten? Derer im heiligen Land\! Denn bei denen, die ins heilige Land kommen sollen oder schon im heiligen Land sind – nach beiden Auslegungen –, „wurden ihre Schwachheiten vermehrt, danach eilten sie[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“\. Wenn „die Kraft in Schwachheit vollendet wird[^bible-0d8cb240-96c8-5e32-a712-ad6d4fad3773]“ und wenn der Heilige „dann stark ist, wenn er schwach ist[^bible-4d6e82ac-47e3-5af1-b0d4-1d90ce730ba6]“, wenn der Gerechte „Gefallen hat an Schwachheiten, an Misshandlungen und Nöten, an Verfolgungen und Bedrängnissen[^bible-4d6e82ac-47e3-5af1-b0d4-1d90ce730ba6]“ und „viele die Bedrängnisse der Gerechten sind[^bible-35cab769-31c2-5f3f-8a54-8e969ff1722a]“, dann ist klar, dass die Schwachheiten der Gerechten vermehrt wurden\. Wenn aber die Schwachheiten der Gerechten vermehrt werden, eilen die, die auf dem Weg zum Guten sind, zu Gott – denn diese Schwachheiten wirken ja zum Eilen mit\. Darum, wenn du eilen willst auf dem Weg zum Guten, scheue dich nicht, Gefallen an Schwachheiten zu haben und ein Mensch zu sein, der sagen kann: „Wenn ich schwach bin, dann bin ich stark\.[^bible-4d6e82ac-47e3-5af1-b0d4-1d90ce730ba6]“ „Vermehrt wurden ihre Schwachheiten[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“ – denn „viele sind die Bedrängnisse der Gerechten[^bible-35cab769-31c2-5f3f-8a54-8e969ff1722a]“ –, „danach eilten sie[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“, nach den vielen Schwachheiten: „danach eilten sie[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“\.
+
+„Ich werde ihre Versammlungen nicht aus Blut zusammenführen[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“: „Ich muss jene zusammenführen, deren Schwachheiten vermehrt wurden und die danach eilten\. Ihr aber, Blutmänner, die der Herr verabscheut – denn ‚einen Blutmenschen und Betrüger verabscheut der Herr[^bible-dd52d932-371d-5c1f-879e-0235b878f632]‘ –, wisst, dass ihr als Sünder nicht versammelt werdet\. Denn ich werde ihre Versammlungen nicht aus Blut zusammenführen\.[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“ Rein von Blut und Befleckung, von Mordtaten und Wunden muss sein, wer unter der Person Christi versammelt werden soll\. Ist es bei diesen Worten nicht ganz klar die Person Christi – dessen, der die Versammlungen zusammenführt, die nicht aus Blut sind –, die hier spricht? Denn „nicht aus Blut noch aus dem Willen des Fleisches noch aus dem Willen eines Mannes, sondern aus Gott[^bible-38630c95-9dc1-54a9-86b3-20928a8eff2c]“ wurden die Heiligen geboren\.
+
+„Ich werde also ihre Versammlungen nicht aus Blut zusammenführen noch ihre Namen über meine Lippen in Erinnerung bringen\.[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“ Gut: Ihre Schwachheiten wurden vermehrt, durch Gott wurden sie gerettet, danach eilten sie, und ebenso: „Ich werde ihre Versammlungen nicht aus Blut zusammenführen\.[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“ Wie lässt sich dazu passend das Wort deuten: „noch werde ich ihre Namen über meine Lippen in Erinnerung bringen[^bible-c9930208-5ac6-5061-b676-08688ccbf149]“? „Nicht oberflächlich werde ich an die denken, die gerettet werden, sondern im Herzen und in der Tiefe werde ich an sie denken\.“ Du siehst ja, wie die Lippen für das Oberflächliche stehen in dem Wort: „Dieses Volk ehrt mich mit den Lippen, sein Herz aber ist weit entfernt von mir\.[^bible-a90bb810-69a5-54bc-ac63-0002941a0e53]“ „Ich werde also nicht mit den Lippen an jene denken, die ich versammle\. Nicht mit den Lippen werde ich an die denken, deren Schwachheiten vermehrt wurden und die danach eilten, sondern im Herzen, in der Tiefe werde ich an sie denken\.“
+
+## Bibelverweise
+
+[^bible-0d8cb240-96c8-5e32-a712-ad6d4fad3773]: 2Kor 12,9
+[^bible-35cab769-31c2-5f3f-8a54-8e969ff1722a]: Ps 33,20
+[^bible-38630c95-9dc1-54a9-86b3-20928a8eff2c]: Joh 1,13
+[^bible-4d6e82ac-47e3-5af1-b0d4-1d90ce730ba6]: 2Kor 12,10
+[^bible-a90bb810-69a5-54bc-ac63-0002941a0e53]: Mt 15,8
+[^bible-c9930208-5ac6-5061-b676-08688ccbf149]: Ps 15,4
+[^bible-dd52d932-371d-5c1f-879e-0235b878f632]: Ps 5,7
