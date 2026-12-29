@@ -1,0 +1,24 @@
+# 3\. Homilie zu Psalm 77 – Kapitel 1: Geistliche Zeichen übertreffen leibliche Wunder, weil Gott uns durch das Meer dieses Lebens rettet
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-3-homilie-zu-psalm-77#kapitel-b7450839-e500-4e93-7794-08df64c4199e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn schlichte Menschen das hören und von dem Volk der alten Zeit erfahren, wie Gott das Meer zerteilte und es hindurchführte[^bible-f8d993d1-cd80-5e25-ac2e-7cf7a8004960], wie er gleichsam die Wasser wie in einen Schlauch auseinanderstellte[^bible-f8d993d1-cd80-5e25-ac2e-7cf7a8004960] und es am Tag in einer Wolke führte und die ganze Nacht im Lichtschein eines Feuers[^bible-04afd7e8-257f-5a82-897c-3265735c2217], dann preisen sie jene glücklich, weil sie solche Zeichen und Wunder gesehen haben, und meinen, selbst weniger als jene davonzutragen, weil sie so etwas nicht wahrgenommen haben\. Lasst uns aber alle lernen, dass es bei Zeichen und Wundern Unterschiede gibt: Die einen Zeichen und Wunder sind leiblich, die anderen Zeichen und Wunder sind geistlich\. Und so sehr der Geist den Leib übertrifft, so viel wirksamer und nützlicher sind die geistlichen Zeichen als die leiblichen Zeichen\. Darum: Gesetzt den Fall, Gott selbst gäbe uns eine Offenbarung und ließe uns wählen, was wir wollen – so wie er es einst David gab –, und er spräche in seiner Offenbarung zu uns: „Eines von beiden will ich dir schenken, entweder die geistlichen Zeichen zu dieser Stelle oder die leiblichen\.“ Dann wird der Schlichte und Ungläubige, der nicht glaubt, wenn er nicht Zeichen und Wunder sieht[^bible-14a74238-ebff-5b91-99ed-7d6d8455ad80], die leiblichen wählen\. Der Fortgeschrittene aber, der Gott nicht erst aufgrund solcher Dinge glaubt und nicht zweifelt, wird die geistlichen Zeichen wählen\.
+
+Im vorliegenden Text heißt es: „Er zerteilte das Meer und führte sie hindurch\.[^bible-f8d993d1-cd80-5e25-ac2e-7cf7a8004960]“ Was ist schon Großes daran, dass Gott ein leibliches Meer zerteilt und mich auf meiner Wanderung hindurchführt? Wenn ich aber das Meer dieses Lebens erkenne, die Wogen im Leben und das Bittere und Salzige der irdischen Dinge, und wenn ich durch Gottes Wohltat verstehe, wie mich kein leiblicher Pharao und keine leiblichen Ägypter verfolgen, sodass ich dem geistlichen Pharao entfliehen kann – was sollte ich mir dann anderes erbitten, als dass Gott das Meer der Dinge dieses Lebens zerteilt und diese Wogen wie einen Schlauch aufstellt, damit ich durch alles hindurchziehe, während mir Mauern zur Rechten und zur Linken[^bible-152fb6df-bd41-5212-afdd-e3b5ab6d7566] entstehen? Und ich möchte die Ägypter, die mich verfolgen – die geistlichen Ägypter –, im Meer versunken sehen, damit ich, wenn ich durch das Rote Meer gezogen bin, weil Gott es mir auftut, sagen kann: „Lasst uns dem Herrn singen, herrlich hat er sich verherrlicht\! Pferd und Reiter[^bible-831041c2-9ee3-5f44-b08a-252b8a0c4616]“ – nicht die leiblichen, sondern die geistlichen Mächte der Bosheit[^bible-faddd435-a4a5-5397-85b0-13ad24b8146e] – „hat er ins Meer geworfen[^bible-831041c2-9ee3-5f44-b08a-252b8a0c4616]“, und damit ich sagen kann: „Helfer und Beschützer wurde er mir zum Heil\.[^bible-fd0aa8ca-3628-5140-89e4-ddbcf63f255b]“
+
+Wenn du also irgendwann von Zeichen und Wundern liest, sei es in den Schriften des Alten Bundes, sei es in den Berichten über das Kommen Christi, dann pass auf, dass du nicht wirst wie jenes hartherzige, nur aufs Leibliche gerichtete Volk, indem du nach Zeichen und Wundern verlangst und das Materielle und Leibliche dem Größeren und Geistlichen vorziehst\. Im Vergleich zu jenen sind die leiblichen Zeichen nichts\. Denn diese machen zwar einen Ungläubigen gläubig, jene aber können dem Gläubigen und Fortgeschrittenen den größten Nutzen bringen\. Darum lasst auch uns beten, wenn wir uns einmal am Meer stehen sehen – in Verfolgungen, in Bedrängnissen, in Gefahren, in Nöten –, dass Gott das Meer solcher Umstände zerteilt und uns unversehrt hindurchführt, diese Wasser wie einen Schlauch gebändigt aufstellt und uns am Tag in einer Wolke führt und die ganze Nacht im Lichtschein eines Feuers[^bible-04afd7e8-257f-5a82-897c-3265735c2217]\.
+
+## Bibelverweise
+
+[^bible-04afd7e8-257f-5a82-897c-3265735c2217]: Ps 77,14
+[^bible-14a74238-ebff-5b91-99ed-7d6d8455ad80]: Joh 4,48
+[^bible-152fb6df-bd41-5212-afdd-e3b5ab6d7566]: Ex 14,22
+[^bible-831041c2-9ee3-5f44-b08a-252b8a0c4616]: Ex 15,1
+[^bible-f8d993d1-cd80-5e25-ac2e-7cf7a8004960]: Ps 77,13
+[^bible-faddd435-a4a5-5397-85b0-13ad24b8146e]: Eph 6,12
+[^bible-fd0aa8ca-3628-5140-89e4-ddbcf63f255b]: Ex 15,2
