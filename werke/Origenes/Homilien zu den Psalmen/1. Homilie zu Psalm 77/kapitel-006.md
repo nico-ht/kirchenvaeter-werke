@@ -1,0 +1,22 @@
+# 1\. Homilie zu Psalm 77 – Kapitel 6: Christus löst den Jüngern die Rätselfragen der Schrift, deren Niederschrift die Welt erschüttert hätte
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-1-homilie-zu-psalm-77#kapitel-0ead3ddb-3ace-4cee-778b-08df64c4199e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Ich will Rätselfragen von Anfang an aussprechen[^bible-69fac611-036f-50c4-930a-f2187883f1ca]“: Wie es bei den griechischen Philosophen bestimmte Rätselfragen gibt, die entweder die Lehrenden oder jene, die die Vortragenden solcher Lehren auf die Probe stellen, denen vorlegen, die sich üben wollen, damit sie darüber nachdenken – so gibt es auch bestimmte Rätselfragen der Schrift\. Welche sind das? Wie sind drei Tage entstanden, als weder Sonne noch Mond noch Sterne erschaffen waren? Denn erst am vierten Tag wurden, wie Mose aufgeschrieben hat, die Himmelslichter und die Sterne gemacht\. Und wieder gehört zu den Rätselfragen von Anfang an, wie „Finsternis über dem Abgrund war, der Geist Gottes aber über dem Wasser[^bible-e3339488-946c-5b3f-981c-d686f7768641]“, und warum nicht der Geist Gottes über dem Abgrund und die Finsternis über dem Wasser war\. Auch das ist eine der Rätselfragen von Anfang an\. Und wenn jemand klug die Fragen aus der Schrift zu stellen weiß, wird er die Rätselfragen von Anfang an entdecken\. Wenn also der Retter sagt: „Ich will Rätselfragen von Anfang an aussprechen[^bible-69fac611-036f-50c4-930a-f2187883f1ca]“, dann höre ihn so sprechen: „Ich will die Rätselfragen von Anfang an klären\.“ Denn im vertrauten Kreis löste er seinen eigenen Jüngern alle Rätselfragen auf[^bible-fc4d2726-8b89-5d2d-9ba0-31a566036efb] und sprach mit ihnen das Wort über Gott\. Das waren jene Rätselfragen, über die er sie erklärend belehrte – worauf Johannes anspielt, wenn er sagt: „Ich meine, selbst die Welt könnte die geschriebenen Bücher nicht fassen\.[^bible-401b9809-721e-52c7-b4eb-bcaff9f47918]“
+
+Stell dir nämlich einmal vor, all das, was der Retter mit den Jüngern über Gott sprach, wäre aufgeschrieben worden – die Welt hätte es nicht ertragen, sondern wäre von einem Beben und einer Erschütterung erfasst worden\. Es heißt ja, dass von den göttlichen Worten die Erde beben und der Himmel erschrecken wird\. Und wenn man den Grund für das Erdbeben nennen soll, das beim Leiden des Retters geschah, und für die Sonnenfinsternis, dann werden wir sagen: Weil die Größe seines Gebets zum Vater alles Begreifen überstieg, brachte sie sogar die Elemente und die Welt in Bewegung\. Es gab wirklich solche Worte des Retters, die oft unausgesprochen blieben, weil die Welt über ihnen in Aufruhr geraten wäre\. So treten denn auch die Heiligen mit unaussprechlichen Seufzern[^bible-9debb016-9018-56c2-8e78-7031593f9333] vor Gott für andere ein – vielleicht gerade deshalb mit unaussprechlichen, damit sie die Welt nicht in Bewegung setzen\. Denn auch Paulus hörte, als er „unaussprechliche Worte[^bible-f5baa513-8193-5160-bf97-c1a104bf9059]“ hören sollte, diese nicht auf der Erde, denn die Erde hätte gezittert und gewankt\. Ich aber will noch kühner sprechen: Er hörte sie auch nicht in der Luft, er hörte sie nicht im ersten Himmel, er hörte sie auch nicht im zweiten Himmel\. Denn all diese Geschöpfe wären erschüttert worden, wenn ihm die unaussprechlichen Worte gesagt worden wären, solange er sich in diesen Geschöpfen befand\. Deshalb wurde er, als er die heiligen und unaussprechlichen Lehren hören sollte, „bis in den dritten Himmel entrückt[^bible-2cdb0c7d-8ecb-5dfd-bf16-9871db84aa0c]“\. So viel zu „Ich will Rätselfragen von Anfang an aussprechen[^bible-69fac611-036f-50c4-930a-f2187883f1ca]“: Er sprach die Rätselfragen zwar aus und löste sie den Jüngern auf, aber sie wurden nicht aufgeschrieben – denn ihre Niederschrift wäre für die Welt nicht heilsam gewesen\.
+
+## Bibelverweise
+
+[^bible-2cdb0c7d-8ecb-5dfd-bf16-9871db84aa0c]: 2Kor 12,2
+[^bible-401b9809-721e-52c7-b4eb-bcaff9f47918]: Joh 21,25
+[^bible-69fac611-036f-50c4-930a-f2187883f1ca]: Ps 77,2
+[^bible-9debb016-9018-56c2-8e78-7031593f9333]: Röm 8,26
+[^bible-e3339488-946c-5b3f-981c-d686f7768641]: Gen 1,2
+[^bible-f5baa513-8193-5160-bf97-c1a104bf9059]: 2Kor 12,4
+[^bible-fc4d2726-8b89-5d2d-9ba0-31a566036efb]: Mk 4,34

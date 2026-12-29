@@ -1,0 +1,27 @@
+# 1\. Homilie zu Psalm 77 – Kapitel 3: Christus kommt als neuer Gesetzgeber für die Völker und stiftet den neuen Bund der Liebe statt der Furcht
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-1-homilie-zu-psalm-77#kapitel-d281956e-8bdb-4865-7788-08df64c4199e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Hören wir nun Wort für Wort zu: „Achtet, mein Volk, auf mein Gesetz\.[^bible-f35e7b5f-fde4-58f0-830a-0faa264bef09]“ „Setze ihnen einen Gesetzgeber ein, damit die Völker erkennen, dass sie Menschen sind[^bible-adc6f6ef-2a11-5346-bb5a-7eb2790f9185]“: Der Geist im Propheten betet also im neunten Psalm, obwohl es das Gesetz des Mose bereits gab, Gott möge den Völkern einen Gesetzgeber erstehen lassen\. Denn unser Retter wollte uns bei seinem Kommen nicht dem Gesetz des Dieners unterwerfen\. Wenn nämlich das Gesetz des Dieners gerettet hätte und jenes Gesetz ausreichend gewesen wäre, über das geschrieben steht: „Gedenkt des Gesetzes meines Knechtes Mose[^bible-fccf4f51-91c2-5c13-b9b8-3f53498ec005]“ – wozu bräuchte es dann noch das Kommen Christi? Dann hätte ich ja eine Gesetzgebung, lebte nach ihr und bräuchte keine andere Gesetzgebung\. Doch nun sah Gott, der Vater des Alls, dass die Beschaffenheit der Zeiten neue Grundlagen von Gesetzen und Ordnungen verlangte: So begann er zwar zur Zeit des Mose mit der Gesetzgebung durch Mose, doch beim Kommen Christi zeigte und erließ er auch andere, nützlichere Gesetze für die Menschen aus den Völkern – und hatte das sogar schon früher getan\.
+
+Denn auch die Menschen vor Mose wurden gerettet, ohne das Gesetz des Mose zu lesen, und wurden auch nicht am achten Tag beschnitten\. Selbst wenn die Judäer darauf bestehen: Weder Henoch noch Abel befolgten die Buchstaben des Gesetzes und all das, was im Levitikus aufgeschrieben ist, sondern in jeder Generation gab es das, was zu ihrer Zeit passte und jene rettete, die gerettet werden wollten\. Gott ließ also nicht zu, dass den Menschen aus den Völkern das Gesetz gegeben wurde, das den Söhnen Israels gegeben worden war, die nach ihm lebten\. Denn selbst wenn die Söhne Israels nach dem Gesetz des Mose leben wollen – was immer sie tun, sie können es gar nicht\. Sie sollen das Passah an dem Ort feiern, den der Herr erwählt hat[^bible-fd1433a3-374b-5620-9150-739e5da52cbb], aber es ist ihnen nicht erlaubt\. Sie sollen den Ehebrecher steinigen, aber sie selbst stehen unter der Steinigung der Herrschenden\. Und es steht noch anderes über Reinigungen geschrieben – vorausgesetzt, jene Bräuche reinigen überhaupt –, aber es geschieht nicht: Die Menschen unter dem Gesetz des Mose werden nicht gereinigt, sondern stehen unter dem Fluch[^bible-119cadc7-b8d0-5550-8ac6-12848322bab8]\.
+
+Es ist also offensichtlich, dass nach den Worten der Propheten mein Herr als Gesetzgeber für die Völker gekommen ist, genau wie es auch durch Jeremias heißt: „Siehe, es kommen Tage, spricht der Herr, da will ich mit dem Haus Israel und mit dem Haus Judas einen neuen Bund schließen, nicht wie den Bund, den ich mit ihren Vätern geschlossen habe\.[^bible-d30adcc5-898c-51df-9e09-88e268873ce4]“ Und an anderer Stelle heißt es: „Ich werde ihnen ein anderes Herz geben, um mich zu fürchten, und einen anderen Weg\.[^bible-b37a67cb-a9d8-5093-8936-237e2334d28a]“ Hat er etwa einen anderen Weg gegeben und kein anderes Herz? Doch die Judäer reden sich mit Spitzfindigkeiten heraus und behaupten, das sei für das kommende Zeitalter gesagt\. Ihnen aber werden wir entgegenhalten: Es heißt „um mich zu fürchten[^bible-b37a67cb-a9d8-5093-8936-237e2334d28a]“ – soll das etwa auch für das kommende Zeitalter gelten, wo wir doch jetzt fürchten sollen, damit wir in der Vollendung keine Furcht mehr haben? Denn „die vollkommene Liebe treibt die Furcht aus[^bible-0c3eca11-e43a-5497-872c-0cd2976f4853]“\. Wenn der, der sich fürchtet, Strafe zu erwarten hat[^bible-0c3eca11-e43a-5497-872c-0cd2976f4853], werden wir uns dann etwa auch dort noch fürchten? Dann wäre es ja möglich, dass wir selbst nach der Seligkeit noch in Strafe geraten\! Dort kann also Furcht weder Erzieher noch nützlich sein – dort herrscht immer die Liebe\. Dass aber Furcht dann nicht mehr nützlich sein kann, hör von Paulus, der sagt: „Gebt allen, was ihr schuldig seid: die Steuer, wem die Steuer gebührt, die Furcht, wem die Furcht gebührt, den Zoll, wem der Zoll gebührt, die Ehre, wem die Ehre gebührt\.[^bible-845ba437-4a0e-54a4-8183-3863260f2d92]“ Was man aber nicht abzahlen muss, genau das gebietet er uns schuldig zu bleiben, wenn er sagt: „Bleibt niemandem etwas schuldig, außer einander zu lieben\.[^bible-aebe761e-3520-5720-a4f4-607d01f916d1]“
+
+## Bibelverweise
+
+[^bible-0c3eca11-e43a-5497-872c-0cd2976f4853]: 1Joh 4,18
+[^bible-119cadc7-b8d0-5550-8ac6-12848322bab8]: Gal 3,10
+[^bible-845ba437-4a0e-54a4-8183-3863260f2d92]: Röm 13,7
+[^bible-adc6f6ef-2a11-5346-bb5a-7eb2790f9185]: Ps 9,21
+[^bible-aebe761e-3520-5720-a4f4-607d01f916d1]: Röm 13,8
+[^bible-b37a67cb-a9d8-5093-8936-237e2334d28a]: Jer 39,39
+[^bible-d30adcc5-898c-51df-9e09-88e268873ce4]: Jer 38,31–Jer 38,32
+[^bible-f35e7b5f-fde4-58f0-830a-0faa264bef09]: Ps 77,1
+[^bible-fccf4f51-91c2-5c13-b9b8-3f53498ec005]: Mal 3,22
+[^bible-fd1433a3-374b-5620-9150-739e5da52cbb]: Dtn 16,2
