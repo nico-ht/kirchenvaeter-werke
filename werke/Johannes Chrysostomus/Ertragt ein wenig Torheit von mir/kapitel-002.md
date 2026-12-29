@@ -1,0 +1,18 @@
+# Ertragt ein wenig Torheit von mir – Kapitel 2: Warum Paulus’ Briefe ihn lebendig vor Augen stellen und sein Wort von der „Torheit“ genaue Prüfung verlangt
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/johannes-chrysostomus-ertragt-ein-wenig-torheit-von-mir#kapitel-1cc815b0-56fa-4ae8-39ca-08df639ffdde).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Da also der Gewinn für alle, die Gemeinschaft mit den Heiligen suchen, so gewaltig ist, teilt diese Liebe mit mir und lasst uns diesen Heiligen über alle Maßen lieben\! Denn wenn diese Liebe in unsere Seele einzieht und eine helle Flamme entzündet, verbrennt sie alles Dornige und macht alles Steinige, Harte und Gefühllose in euren Gedanken weich\. So macht sie aus unserer Seele ein tiefes, fruchtbares Ackerfeld, bereit für die Aussaat der göttlichen Samen\. Und niemand soll mir einwenden: „Paulus ist jetzt nicht mehr da und unseren Augen verborgen – wie soll man jemanden lieben, den man nicht sieht?“ Für diese Liebe ist das kein Hindernis\. Man kann ihn lieben, auch wenn er gegangen ist, und ihn im Herzen tragen, auch wenn man ihn nicht sieht – erst recht, wenn wir Tag für Tag so viele und so gewaltige Zeugnisse seiner Tugend vor Augen haben: die Gemeinden auf der ganzen Erde, den Sturz der Gottlosigkeit, die Wende eines verdorbenen Lebens zum Besseren, die Befreiung vom Irrtum, die umgestürzten Altäre, die verschlossenen Tempel, das Schweigen der Dämonen\. All das und noch mehr hat die Kraft von Paulus’ Zunge, inspiriert von der Gnade Gottes, bewirkt und überall die helle Flamme der Frömmigkeit entzündet\. Neben diesen großen Taten besitzen wir auch seine heiligen Briefe, die uns das Wesen jener seligen Seele Zug um Zug genau vor Augen malen\. Lasst uns also wie Menschen, die mit dem lebendigen Paulus selbst sprechen und ihm nahe sind, bereitwillig auf das Geschriebene hören, den inneren Sinn entfalten und verstehen, was er heute ausruft: „Ach, ertrügt ihr doch ein wenig Torheit von mir\! Doch ihr ertragt mich ja, denn ich eifere um euch mit dem Eifer Gottes\.[^bible-ee3d78b8-99c5-59ec-ab16-dbc12bcf6c3d]“ Was sagst du da, Paulus? Du, der deinen Schülern befiehlt, gegenüber Außenstehenden in Weisheit zu wandeln[^bible-68767a54-c061-5f7e-9ab2-60d1f898f332], der sagt: „Eure Rede sei allezeit voller Gnade, mit Salz gewürzt, damit ihr wisst, wie ihr jedem Einzelnen antworten sollt[^bible-00a4b1eb-3353-5bda-8902-49e58e974111]“, du, der für alle betet, dass sie mit geistlicher Weisheit erfüllt werden[^bible-42380e4e-f2bd-5c2a-a672-ffe247acac38] – ausgerechnet du sagst: „Ach, ertrügt ihr doch ein wenig Unvernunft von mir[^bible-9f5947a2-ccd1-5bbf-8380-d748633ad707]“? Reichte es dir nicht, ein Wort der Torheit auszusprechen, sondern du trägst es auch noch vor deine Schüler hinaus – und nicht nur vor deine Schüler, sondern machst es durch deinen Brief allen Menschen bekannt, die jemals danach leben werden? Seht ihr, dass man an diesen Worten nicht einfach vorbeieilen darf, sondern jedes einzelne genau prüfen muss? Liest man den Satz bloß obenhin, befremdet er die Zuhörer\. Erforscht man ihn aber gründlich, zeigt er die große Weisheit des Paulus, seine tiefe Einsicht und seine unaussprechliche Fürsorge\.
+
+## Bibelverweise
+
+[^bible-00a4b1eb-3353-5bda-8902-49e58e974111]: Kol 4,6
+[^bible-42380e4e-f2bd-5c2a-a672-ffe247acac38]: Kol 1,9
+[^bible-68767a54-c061-5f7e-9ab2-60d1f898f332]: Kol 4,5
+[^bible-9f5947a2-ccd1-5bbf-8380-d748633ad707]: 2Kor 11,1
+[^bible-ee3d78b8-99c5-59ec-ab16-dbc12bcf6c3d]: 2Kor 11,1–2Kor 11,2

@@ -1,0 +1,19 @@
+# Ertragt ein wenig Torheit von mir – Kapitel 5: Heilige bekennen ihre Sünden offen ohne Zwang, wie Paulus sich selbst den ersten der Sünder nennt
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/johannes-chrysostomus-ertragt-ein-wenig-torheit-von-mir#kapitel-19bde5fc-999e-4af3-39cd-08df639ffdde).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+So ist nämlich die Art der Heiligen: Haben sie etwas Schlechtes getan, tragen sie es offen zur Schau, beweinen es Tag für Tag und machen es allen bekannt\. Haben sie aber etwas Großes und Edles vollbracht, verbergen sie es und überlassen es dem Vergessen\. Genau dieser Heilige hat seine eigenen Sünden, ohne dass irgendjemand ihn dazu zwang, unaufhörlich zur Sprache gebracht und offen vor aller Welt bekannt\. Einmal sagt er: „Christus Jesus ist in die Welt gekommen, um Sünder zu retten, von denen ich der erste bin\.[^bible-1ed7fd16-f394-57ae-a7a8-08c1cea8d69f]“ Ein anderes Mal sagt er: „Ich danke Christus, der mich stark gemacht hat, weil er mich für treu hielt und mich in seinen Dienst stellte – mich, der ich früher ein Lästerer, Verfolger und Gewalttäter war\. Doch ich habe Erbarmen gefunden, weil ich unwissend im Unglauben handelte\.[^bible-b665b036-f808-5c62-a2b0-0c3bb987794d]“ Und wieder: „Zuletzt von allen erschien er gleichsam der Fehlgeburt, auch mir\. Denn ich bin der geringste der Apostel und nicht wert, Apostel genannt zu werden, weil ich die Gemeinde Gottes verfolgt habe\.[^bible-027b0d26-5076-5324-8ed3-10062894d863]“ Und noch einmal: „Mir, dem allergeringsten aller Heiligen, ist diese Gnade geschenkt worden\.[^bible-6b50f59d-c578-53ba-b4fc-bc0697c9dd33]“ Siehst du, wie er sich nicht nur als den letzten der Apostel, sondern schlechthin als den letzten aller Gläubigen bezeichnet, indem er sagt: „Mir, dem allergeringsten aller Heiligen, ist diese Gnade geschenkt worden[^bible-6b50f59d-c578-53ba-b4fc-bc0697c9dd33]“? So sehr betont er, dass er nicht einmal der Rettung würdig war, durch die er gerettet wurde\. Denn nachdem er gesagt hat: „Christus Jesus ist in die Welt gekommen, um Sünder zu retten, von denen ich der erste bin[^bible-1ed7fd16-f394-57ae-a7a8-08c1cea8d69f]“, hör auch den Grund, warum er das sagt: „Doch gerade deshalb habe ich Erbarmen gefunden, damit Jesus Christus an mir als Erstem seine ganze Langmut zeige, als Vorbild für alle, die an ihn glauben werden zum ewigen Leben\.[^bible-f217cafc-8c0a-5430-83cd-18428efcefc2]“ Damit will er sagen: „Glaub bloß nicht, ich hätte Erbarmen gefunden, weil die Wende meines Lebens das verdient hätte\! Nein, sondern damit niemand von denen, die in Bosheit gelebt oder gegen Christus gekämpft haben, verzweifelt, wenn er sieht, dass der allerletzte – der schlimmste Feind, den Christus je hatte – gerettet worden ist\.“ Christus selbst sagt über ihn: „Er ist mir ein auserwähltes Gefäß, um meinen Namen vor Heiden und Könige zu tragen\.[^bible-55b83896-33ab-5834-8be5-a92728bcbf37]“ Er aber lässt sich von solchem Lob kein bisschen aufblähen, sondern beklagt sich selbst nach einer so großen Vertrautheit mit Gott weiter als elend, nennt sich den ersten der Sünder und erklärt, er habe deshalb Erbarmen gefunden, damit niemand, der bis in die äußerste Bosheit abgesunken ist, an seiner eigenen Rettung verzweifelt, wenn er auf ihn und auf die Menschenfreundlichkeit schaut, die ihm erwiesen wurde\.
+
+## Bibelverweise
+
+[^bible-027b0d26-5076-5324-8ed3-10062894d863]: 1Kor 15,8–1Kor 15,9
+[^bible-1ed7fd16-f394-57ae-a7a8-08c1cea8d69f]: 1Tim 1,15
+[^bible-55b83896-33ab-5834-8be5-a92728bcbf37]: Apg 9,15
+[^bible-6b50f59d-c578-53ba-b4fc-bc0697c9dd33]: Eph 3,8
+[^bible-b665b036-f808-5c62-a2b0-0c3bb987794d]: 1Tim 1,12–1Tim 1,13
+[^bible-f217cafc-8c0a-5430-83cd-18428efcefc2]: 1Tim 1,16

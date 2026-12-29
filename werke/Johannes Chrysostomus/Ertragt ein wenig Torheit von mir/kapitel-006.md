@@ -1,0 +1,17 @@
+# Ertragt ein wenig Torheit von mir – Kapitel 6: Paulus schwieg vierzehn Jahre über seine Entrückung, während wir gute Taten ausbreiten und Sünden verdrängen
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/johannes-chrysostomus-ertragt-ein-wenig-torheit-von-mir#kapitel-07707517-2963-461c-39ce-08df639ffdde).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Seine Sünden also trägt er jeden Tag in allen seinen Briefen offen zur Schau, auch ohne jede Notlage\. Er stellt sie an den Pranger und macht sie nicht nur den Menschen seiner Zeit bekannt, sondern allen, die je nach ihm kommen werden\. Seine Vorzüge hingegen zögert er selbst dann zu erzählen, wenn er die Notwendigkeit vor Augen hat, und weicht davor zurück\. Das zeigt sich schon daran, dass er die Sache tausendmal als Torheit bezeichnet hat – und ebenso an der ganzen langen Zeit, über die er jene wunderbare, göttliche Offenbarung verschwieg\. Er hatte sie ja nicht erst damals gesehen, auch nicht vor zwei, drei oder zehn Jahren, sondern noch viel länger zuvor\. Genau deshalb nennt er ausdrücklich die Zeitspanne: „Ich kenne einen Menschen, der vor vierzehn Jahren bis in den dritten Himmel entrückt wurde\.[^bible-c7052c6d-2e36-5870-a1e1-66c9a187ca4e]“ Daran sollst du erkennen, dass er nicht einmal damals den Mund aufgemacht hätte, wenn ihn nicht eine gewaltige Notlage gedrängt hätte\. Denn hätte er sein eigenes Lob ausbreiten wollen, hätte er sofort davon erzählt, als er es schaute, oder im ersten, zweiten oder dritten Jahr\. Stattdessen hielt er vierzehn Jahre lang aus, schwieg und erzählte es keinem einzigen Menschen – außer den Korinthern allein\. Und wann? Erst als er sah, wie die falschen Apostel aufkamen\. Damit zeigt er, dass er selbst dann noch geschwiegen hätte, wenn er nicht ein solches Verderben unter den Schülern gesehen hätte\. Wir aber machen es nicht so, sondern genau umgekehrt\! An unsere Sünden erinnern wir uns nicht einmal einen einzigen Tag lang\. Wenn wir sogar hören, dass andere sie erwähnen, regen wir uns auf, werden unwirsch, halten das für eine Beleidigung und überschütten sie mit tausend Beschimpfungen\. Haben wir aber irgendeine Kleinigkeit Gutes getan, wälzen wir das ständig hin und her, sind denen dankbar, die daran erinnern, und halten genau solche Leute für unsere Freunde\. Dabei hat Christus genau das Gegenteil befohlen: Unsere guten Taten sollen wir vergessen, an unsere Sünden aber denken\. Das hat er uns deutlich gezeigt, als er seine Jünger ermahnte: „Wenn ihr alles getan habt, sagt: ‚Wir sind unnütze Knechte\.‘[^bible-813013f1-ef01-5886-95a6-c53540306026]“ Und ebenso durch das Gleichnis vom Pharisäer, dem er den Zöllner vorzog[^bible-553d9fc0-1fcf-56ea-bdd1-53c1d80cb95c]\. Denn wie diesen die Erinnerung an seine Sünden rechtfertigte, so richtete jenen die Erinnerung an seine guten Taten zugrunde\. Genau dasselbe legt Gott auch den Judäern ans Herz, wenn er sagt: „Ich bin es, der deine Sünden auslöscht, und ich will nicht mehr an sie denken – du aber denke daran\![^bible-c1c81734-5f4a-5e86-b595-07ea99ac30d0]“
+
+## Bibelverweise
+
+[^bible-553d9fc0-1fcf-56ea-bdd1-53c1d80cb95c]: Lk 18,9–Lk 18,14
+[^bible-813013f1-ef01-5886-95a6-c53540306026]: Lk 17,10
+[^bible-c1c81734-5f4a-5e86-b595-07ea99ac30d0]: Jes 43,25–Jes 43,26
+[^bible-c7052c6d-2e36-5870-a1e1-66c9a187ca4e]: 2Kor 12,2

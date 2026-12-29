@@ -1,0 +1,14 @@
+# Ertragt ein wenig Torheit von mir – Kapitel 8: Samuel legt erst nach dem Ende seines Amtes Rechenschaft ab, um Saul unaufdringlich das rechte Herrschen zu lehren
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/johannes-chrysostomus-ertragt-ein-wenig-torheit-von-mir#kapitel-790c585d-9ea7-4b68-39d0-08df639ffdde).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Das lässt sich aber nicht nur an ihm beobachten, sondern genauso an Samuel\. Denn auch er hatte so viele Jahre lang das Volk der Judäer ganz nach Gottes Willen angeführt und niemals ein großes Wort über sich selbst verloren – obwohl er genug zu erzählen gehabt hätte, wenn er gewollt hätte: seine Erziehung von frühester Kindheit an, sein Leben im Tempel, seine Prophetengabe von den Windeln an, die späteren Kriege und die Siege, die er nicht mit Waffengewalt, sondern im Beistand Gottes errungen hatte\. In all den früheren Jahren sagte er nichts davon\. Erst als er von der Leitung zurücktreten und die Herrschaft einem anderen übergeben sollte, sah er sich gezwungen, seine eigenen Vorzüge darzulegen – und selbst das ganz zurückhaltend\. Er rief das ganze Volk zusammen, auch im Beisein Sauls, und sprach: „Seht, ich habe auf eure Stimme gehört und einen König über euch eingesetzt\. Und ich, seht, ich bin von meiner Jugend an bis zum heutigen Tag vor euch gewandelt und bin alt geworden\. Legt Zeugnis gegen mich ab vor dem Herrn und vor seinem Gesalbten: Wessen Kalb habe ich genommen? Oder wessen Esel habe ich genommen? Wen von euch habe ich unterdrückt oder wen bedrängt? Aus wessen Hand habe ich ein Bestechungsgeschenk oder auch nur eine Sandale genommen und dabei meine Augen verschlossen? Sagt es gegen mich aus, und ich werde es euch zurückgeben\.[^bible-2ad60d0e-2f94-5971-a934-f7a9f7fb8a19]“ Und welche Notlage gab es, so etwas zu sagen, fragt man vielleicht? Eine gewaltige und sehr ernste\! Da er ihnen nämlich Saul als neuen Herrscher vorstellen wollte, beabsichtigte er, ihn durch seine eigene Rechenschaftslegung zu lehren, wie man ein Volk anführen und für seine Untertanen sorgen muss\. Darum ruft er die Untertanen selbst als Zeugen seiner Lebensweisheit auf\. Und er tut das nicht während seiner Amtszeit, damit niemand behaupten kann, sie hätten aus Furcht und Angst vor ihm falsch ausgesagt\. Erst als seine Volksführung beendet und das Amt an einen anderen übergegangen war und dem Ankläger keinerlei Gefahr mehr drohte, stellt er sich ihrem Urteil\. Jeder andere hätte den Judäern etwas nachgetragen und gar nicht gewollt, dass sein Nachfolger milde und maßvoll sei – nicht nur aus Groll, sondern auch, um selbst umso mehr gelobt zu werden\.
+
+## Bibelverweise
+
+[^bible-2ad60d0e-2f94-5971-a934-f7a9f7fb8a19]: 1Sam 12,1–1Sam 12,3

@@ -1,0 +1,25 @@
+# Ertragt ein wenig Torheit von mir – Kapitel 3: Falsche Apostel in Korinth zwingen Paulus, widerwillig über seine Kämpfe und Vorzüge zu sprechen
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/johannes-chrysostomus-ertragt-ein-wenig-torheit-von-mir#kapitel-44302763-45c0-4f00-39cb-08df639ffdde).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Was genau hat es also mit diesem Wort auf sich? Bei den Korinthern gab es viele falsche Apostel, die die Gemeinde verdarben, Paulus anklagten, sein Ansehen bei den Schülern untergruben, ihm höhnisch Verstellung vorwarfen und ihn als Prahler hinstellten\. Gegen genau diese Leute zieht er an vielen Stellen des Briefes merklich zu Felde\. Denn wenn er sagt: „Wir sind nicht wie die übrigen, die mit dem Wort Gottes Geschäfte machen[^bible-98261782-582d-596d-89a3-45a5e4110e02]“, und an anderer Stelle erklärt: „Ich habe mich gehütet, euch zur Last zu fallen[^bible-e7b89f75-36cc-52b6-8954-655487d6fa55]“, und verspricht, an diesem Grundsatz für immer unverrückbar festzuhalten – „So wahr die Wahrheit Christi in mir ist, dieses Rühmen wird mir in den Gebieten von Achaia nicht verwehrt werden[^bible-f63ea893-124c-5328-aa78-c0b3b7d0a066]“ –, dann spielt er bei der Begründung verdeckt auf jene schändlichen Leute an: „Warum? Weil ich euch nicht liebe? Gott weiß es\! Was ich aber tue, das werde ich auch weiter tun, um denen den Vorwand abzuschneiden, die einen Vorwand suchen\.[^bible-3521582c-be0b-5181-a751-d891c52facaa]“ Schon weiter oben bittet er seine Schüler, ihn nicht in die Zwangslage zu bringen, ihnen seine eigene Vollmacht zeigen zu müssen: „Ich bitte euch aber, dass ich bei meiner Anwesenheit nicht mit jener Zuversicht auftreten muss, mit der ich gegen einige vorzugehen gedenke, die meinen, wir lebten nach rein menschlicher Art\.[^bible-7e973568-717e-51ee-a057-e67c810b4402]“ Genau diese Leute, von denen er hier spricht, verleumdeten ihn als Heuchler und behaupteten: „Die Briefe des Paulus strotzen vor Aufgeblasenheit und anmaßenden Worten, er selbst aber ist ein armseliger, verächtlicher Niemand\. Sobald er persönlich hier erscheint, ist er keiner Rede mehr wert\.“ Genau darauf spielt er auch an, wenn er sagt: „Damit es nicht so aussieht, als wollte ich euch mit meinen Briefen einschüchtern\. Denn die Briefe, sagt man, sind wuchtig und stark, aber seine persönliche Erscheinung ist schwach und seine Rede erbärmlich\.[^bible-6ac4c131-c8c9-5520-a93e-2ae6cec96770]“
+
+ Dann hält er den Korinthern, die sich hatten umstimmen lassen, entgegen: „Oder habe ich etwa eine Sünde begangen, weil ich mich selbst erniedrigte, damit ihr erhöht werdet?[^bible-63ac9717-12e0-580c-a87e-7857d07b1656]“ Und um genau diesen Vorwurf abzuschütteln, fügt er hinzu: „Wie wir abwesend in den Briefen sind, so werden wir auch anwesend in der Tat sein\.[^bible-b6f443c5-ab8b-510d-9c97-23ca6acf59bd]“ Weil es also viele falsche Apostel bei ihnen gab – die er auch betrügerische Arbeiter nennt: „Denn solche Leute sind falsche Apostel, betrügerische Arbeiter, die sich als Apostel Christi verkleiden\. Und das ist kein Wunder, denn selbst der Satan verkleidet sich als Engel des Lichts\. Daher ist es nichts Besonderes, wenn auch seine Diener sich als Diener der Gerechtigkeit verkleiden[^bible-3496526f-7d34-5ad3-b5bb-b2aa643f5e5b]“ – und weil sie zahllose Verleumdungen gegen ihn ausstreuten und den Schülern schadeten, indem sie ihnen die gebührende Achtung vor ihm ausredeten, sieht er sich schließlich gezwungen, seine eigenen Vorzüge darzulegen\. Denn länger zu schweigen war nicht mehr ohne Gefahr\. Da er uns nun also seine eigenen Kämpfe schildern will, die Offenbarungen, die er geschaut hat, und die Mühen, die er ertragen hat, nennt er es dennoch ein Stück Torheit, um allen zu zeigen, dass er das widerwillig und nur unter Zwang tut, weil er die Notlage vor Augen hat\. Deshalb sagt er: „Ach, ertrügt ihr doch ein wenig Torheit von mir\![^bible-5742cc7d-6be5-516a-af05-2c7689bc8088]“ Er will damit sagen: „Ich bin im Begriff, etwas Unvernünftiges zu tun, mich selbst zu loben und zu rühmen\. Doch nicht ich bin daran schuld, sondern die, die mich in eine solche Zwangslage gedrängt haben\. Darum bitte ich euch, es zu ertragen und die Schuld ihnen anzurechnen\.“
+
+## Bibelverweise
+
+[^bible-3496526f-7d34-5ad3-b5bb-b2aa643f5e5b]: 2Kor 11,13–2Kor 11,15
+[^bible-3521582c-be0b-5181-a751-d891c52facaa]: 2Kor 11,11–2Kor 11,12
+[^bible-5742cc7d-6be5-516a-af05-2c7689bc8088]: 2Kor 11,1
+[^bible-63ac9717-12e0-580c-a87e-7857d07b1656]: 2Kor 11,7
+[^bible-6ac4c131-c8c9-5520-a93e-2ae6cec96770]: 2Kor 10,9–2Kor 10,10
+[^bible-7e973568-717e-51ee-a057-e67c810b4402]: 2Kor 10,2
+[^bible-98261782-582d-596d-89a3-45a5e4110e02]: 2Kor 2,17
+[^bible-b6f443c5-ab8b-510d-9c97-23ca6acf59bd]: 2Kor 10,11
+[^bible-e7b89f75-36cc-52b6-8954-655487d6fa55]: 2Kor 11,9
+[^bible-f63ea893-124c-5328-aa78-c0b3b7d0a066]: 2Kor 11,10
