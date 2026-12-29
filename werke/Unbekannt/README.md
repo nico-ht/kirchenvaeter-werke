@@ -30,6 +30,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Gegen die Häresie des Artemon (erhaltene Fragmente)](Gegen%20die%20H%C3%A4resie%20des%20Artemon%20%28erhaltene%20Fragmente%29/) · 3 Kapitel
 - [Gegen die Montanisten, an Avircius Marcellus (Fragmente)](Gegen%20die%20Montanisten%2C%20an%20Avircius%20Marcellus%20%28Fragmente%29/) · 4 Kapitel
 - [Gespräch des Archelaus](Gespr%C3%A4ch%20des%20Archelaus/) · 54 Kapitel
+- [Gib deinen Augen keinen Schlaf](Gib%20deinen%20Augen%20keinen%20Schlaf/) · 1 Kapitel
 - [Homilie zum Gelähmten, den man durch das Dach hinablässt](Homilie%20zum%20Gel%C3%A4hmten%2C%20den%20man%20durch%20das%20Dach%20hinabl%C3%A4sst/) · 1 Kapitel
 - [Homilie über den Gelähmten am Teich](Homilie%20%C3%BCber%20den%20Gel%C3%A4hmten%20am%20Teich/) · 1 Kapitel
 - [Lehrgedicht über die Auferstehung und das Gericht](Lehrgedicht%20%C3%BCber%20die%20Auferstehung%20und%20das%20Gericht/) · 11 Kapitel

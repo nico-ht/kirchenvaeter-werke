@@ -7,3 +7,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Werksammlungen
 
 - [Predigten](Predigten/) · 4 Werke
+
+## Einzelwerke
+
+- [Regel für Nonnen](Regel%20f%C3%BCr%20Nonnen/) · 63 Kapitel

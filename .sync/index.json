@@ -1652,6 +1652,13 @@
     "contentRevision": "sha256:2ee3b9758b258831ce1d13075bc8079893db8c8faaf3c6c8c4a2b59648ca3d7a"
   },
   {
+    "workId": "5ccf1bc7-6e69-4625-9127-08df200aaa32",
+    "authorName": "Augustinus",
+    "title": "Über das Gut der Ehe",
+    "directory": "werke/Augustinus/Über das Gut der Ehe",
+    "contentRevision": "sha256:e9b44bcea285f36f9f8752f09a10563213ae0d95d0f1a96ee9ad6b3f0d028484"
+  },
+  {
     "workId": "cf662648-6f50-4565-4537-08df633b08ba",
     "authorName": "Augustinus",
     "title": "Über das Gut des Witwenstandes an Juliana",
@@ -1720,6 +1727,27 @@
     "title": "Über die Lüge",
     "directory": "werke/Augustinus/Über die Lüge",
     "contentRevision": "sha256:0a0d44f7e2d0b950866d25bb0530137c5a21b415cfe076e32f863ba185110ffb"
+  },
+  {
+    "workId": "3cba00e4-290d-4ff1-5555-08df639fc156",
+    "authorName": "Augustinus",
+    "title": "Über die Wahrsagekunst der Dämonen",
+    "directory": "werke/Augustinus/Über die Wahrsagekunst der Dämonen",
+    "contentRevision": "sha256:c3e23b4021f922f7e7a18a843c9b496ad5e5a824ed332d83f8dd3a905b214c8e"
+  },
+  {
+    "workId": "3a43d5f9-02f7-48a3-f7b8-08df6471b8f1",
+    "authorName": "Augustinus",
+    "title": "Über ehebrecherische Ehen, Buch 1",
+    "directory": "werke/Augustinus/Über ehebrecherische Ehen/Über ehebrecherische Ehen, Buch 1",
+    "contentRevision": "sha256:12171f69d236826f41d9317b050faf64178373daa583e3a2fa8661ffeb13852d"
+  },
+  {
+    "workId": "d1d0c0b5-d14b-4fee-f7b9-08df6471b8f1",
+    "authorName": "Augustinus",
+    "title": "Über ehebrecherische Ehen, Buch 2",
+    "directory": "werke/Augustinus/Über ehebrecherische Ehen/Über ehebrecherische Ehen, Buch 2",
+    "contentRevision": "sha256:dd1c1aa05054e084b122c18b86e9667a6aa278c43efd1de2e898d1632d150559"
   },
   {
     "workId": "0a1fd180-c029-43c1-70c1-08df3a508666",
@@ -3836,6 +3864,13 @@
     "contentRevision": "sha256:08ceaafa1bec942d302c62f4c1a09317a125560b42e479d69a464702c005a7a3"
   },
   {
+    "workId": "4210edd3-cfa8-4f28-9180-08df200aaa32",
+    "authorName": "Cäsarius von Arles",
+    "title": "Regel für Nonnen",
+    "directory": "werke/Cäsarius von Arles/Regel für Nonnen",
+    "contentRevision": "sha256:f475eee68d4c4af9a6ef5b9039da47cdbae56aebba374d7e326f948750b90cfd"
+  },
+  {
     "workId": "9f29df8d-850a-42a3-e031-08de10211c06",
     "authorName": "Cäsarius von Arles",
     "title": "Über Kinderlosigkeit und Abtreibung - 51. Predigt",
@@ -4576,6 +4611,13 @@
     "title": "Brief 7",
     "directory": "werke/Fulgentius von Ruspe/Briefe/Brief 7",
     "contentRevision": "sha256:12247a9ff4bfb175df786b46144e7a9dddeedf9fb4e536b06b146edbc3e73b04"
+  },
+  {
+    "workId": "bc3b9d88-1938-4eb1-cb29-08df64555115",
+    "authorName": "Fulgentius von Ruspe",
+    "title": "Über die Menschwerdung des Sohnes Gottes und den Schöpfer der kleinen Tiere",
+    "directory": "werke/Fulgentius von Ruspe/Über die Menschwerdung des Sohnes Gottes und den Schöpfer der kleinen Tiere",
+    "contentRevision": "sha256:d964e363585a25395cca348b64db7de9bec55318bd707b2143f552d00cb6fa93"
   },
   {
     "workId": "179ca801-5097-4591-914a-08df200aaa32",
@@ -5656,6 +5698,13 @@
     "contentRevision": "sha256:140287000578082543dd5778527862d4bf975d07d56c4df040d77be291c4b747"
   },
   {
+    "workId": "fd48337d-eaa0-49a8-9a60-08de1b0ddbbf",
+    "authorName": "Gregor von Nyssa",
+    "title": "Es gibt keinen Grund, um die Toten zu trauern",
+    "directory": "werke/Gregor von Nyssa/Es gibt keinen Grund, um die Toten zu trauern",
+    "contentRevision": "sha256:bdd10fcd74e1cd200963cbbf8f25ea7b15a805f0a72d9d2b226924127f5ee528"
+  },
+  {
     "workId": "014f2f74-f280-4ad1-619d-08df382da9a2",
     "authorName": "Gregor von Nyssa",
     "title": "Fünfte Homilie zum Vaterunser",
@@ -5675,6 +5724,13 @@
     "title": "Gegen Apollinaris",
     "directory": "werke/Gregor von Nyssa/Gegen Apollinaris",
     "contentRevision": "sha256:b64a84ab038f8ef08755f0c9cbb7e3eacdd8d78b8ba356231838f2c26f3cadfb"
+  },
+  {
+    "workId": "89bc045b-bff9-4953-5554-08df639fc156",
+    "authorName": "Gregor von Nyssa",
+    "title": "Gegen den Schicksalsglauben",
+    "directory": "werke/Gregor von Nyssa/Gegen den Schicksalsglauben",
+    "contentRevision": "sha256:3f27d50126d9184e45e4b96eea5a9362c0502e3a101d52605861545eae1fd0f3"
   },
   {
     "workId": "bbed88a1-fd67-491c-49f8-08df14d31b95",
@@ -5759,6 +5815,13 @@
     "title": "Über die Seele und die Auferstehung",
     "directory": "werke/Gregor von Nyssa/Über die Seele und die Auferstehung",
     "contentRevision": "sha256:f5c78d5d7073ff4f9315b6621bfa8752d214f649c0a729a8054fe25f565b414a"
+  },
+  {
+    "workId": "cb880ee4-6646-4723-9d1b-08deaee192a0",
+    "authorName": "Gregor von Nyssa",
+    "title": "Über die Worte: Dann wird auch der Sohn selbst dem unterworfen sein",
+    "directory": "werke/Gregor von Nyssa/Über die Worte Dann wird auch der Sohn selbst dem unterworfen sein",
+    "contentRevision": "sha256:da65dbe498b8096a6ca0ce5fbd46a027b3f6b116b30a7eaefbaf3447ea0485fd"
   },
   {
     "workId": "cf81dedb-0a9a-4c71-ffcd-08df3004285f",
@@ -8799,6 +8862,13 @@
     "contentRevision": "sha256:02ae4d83420e14cb49814986f7697bf5c2d62938ced19077943a2ea0a6cc3456"
   },
   {
+    "workId": "412a7110-5f74-4d4d-5552-08df639fc156",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Denen, die Gott lieben, wirkt alles zum Guten",
+    "directory": "werke/Johannes Chrysostomus/Denen, die Gott lieben, wirkt alles zum Guten",
+    "contentRevision": "sha256:327342015048b7f05f0bff06b432cfdfb7c8bcc91894204b351b8c02f409d435"
+  },
+  {
     "workId": "29ea4b1e-ee0c-4404-5ba0-08df27871084",
     "authorName": "Johannes Chrysostomus",
     "title": "Einleitung zu den Homilien über Philemon",
@@ -8811,6 +8881,13 @@
     "title": "Erste Lobrede auf die Märtyrerin Pelagia",
     "directory": "werke/Johannes Chrysostomus/Einzelne Predigten/Erste Lobrede auf die Märtyrerin Pelagia",
     "contentRevision": "sha256:7d8a98f55279828754376cbc277dfb12206fbba4bac75adb9f52a7e0ddd072d3"
+  },
+  {
+    "workId": "0d11d498-a507-4212-5553-08df639fc156",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Ertragt ein wenig Torheit von mir",
+    "directory": "werke/Johannes Chrysostomus/Ertragt ein wenig Torheit von mir",
+    "contentRevision": "sha256:b99fc76f90c88a521bcd5022e5abe4c1009283eea65ff24a617acf48c07efa9a"
   },
   {
     "workId": "e49f9c44-087c-4910-68b2-08dd1182264d",
@@ -9020,7 +9097,7 @@
     "authorName": "Justin der Märtyrer",
     "title": "1. Apologie",
     "directory": "werke/Justin der Märtyrer/1. Apologie",
-    "contentRevision": "sha256:ea2e739086e79bcc27894b724eac854ee58dd3a2b89c1b40e85c9049a0a5aebd"
+    "contentRevision": "sha256:c5ab39f687517b0cb70bcc85743bbe961f26ef6befd68c8139382de80ed0e558"
   },
   {
     "workId": "c885ee6e-4032-459a-e31c-08dd179e6f06",
@@ -10031,6 +10108,55 @@
     "contentRevision": "sha256:02af4641387020ab5977147b3b4b8cd226ec8e3dd8a6c07c86a4f51ca0236d41"
   },
   {
+    "workId": "6340d4fb-1a5a-4781-d866-08df64c01fd2",
+    "authorName": "Origenes",
+    "title": "1. Homilie zu Psalm 15",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/1. Homilie zu Psalm 15",
+    "contentRevision": "sha256:49f6908cd41062d4dc94ff67901704f30831ba75861bc7ab718296869d305c9a"
+  },
+  {
+    "workId": "b250f27d-0144-4be2-4c0e-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "1. Homilie zu Psalm 36",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/1. Homilie zu Psalm 36",
+    "contentRevision": "sha256:c4a7c2c0b0bdf05eff5a764816adea07331c41cc0fa409b75795daff9d7a753e"
+  },
+  {
+    "workId": "c897357a-16df-4e0c-66bf-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "1. Homilie zu Psalm 67",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/1. Homilie zu Psalm 67",
+    "contentRevision": "sha256:ca2c9816cb0519e43f1bc52ca07e003152bb0b09273e78b08eb9665ce5b0327b"
+  },
+  {
+    "workId": "7f447fbf-26a8-4336-b882-08df3e3756d6",
+    "authorName": "Origenes",
+    "title": "1. Homilie zu Psalm 73",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/1. Homilie zu Psalm 73",
+    "contentRevision": "sha256:e31df0f32941574730f99db14db7caaae888deac119e0ddf7535cf8ed32026cb"
+  },
+  {
+    "workId": "7776792b-bd22-4561-66c3-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "1. Homilie zu Psalm 76",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/1. Homilie zu Psalm 76",
+    "contentRevision": "sha256:7100fea35a925b79916fad49d0584d00b83176a4d16a1564c31ab8473dadf173"
+  },
+  {
+    "workId": "24dcd286-b916-4b87-66c7-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "1. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/1. Homilie zu Psalm 77",
+    "contentRevision": "sha256:e1dc7a800c7882be6d2d1cf9e77e46990fa21f6077ce4d591e4cdc40547e4852"
+  },
+  {
+    "workId": "d68a26cf-55da-481f-4c18-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "1. Homilie zu Psalm 80",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/1. Homilie zu Psalm 80",
+    "contentRevision": "sha256:e61a0d59b7732a9607522b914c2cf66b382b090e4d249089f675a3540823e561"
+  },
+  {
     "workId": "42e1cce6-4fcf-4322-a670-08df44cc0105",
     "authorName": "Origenes",
     "title": "1. Homilie über Jeremia",
@@ -10500,6 +10626,55 @@
     "contentRevision": "sha256:8e820bba7d352c1f185f995bf8d16012de56e6addbcec5d2f5c4d83303d58f9e"
   },
   {
+    "workId": "4a6aff2a-f572-41c9-66be-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "2. Homilie zu Psalm 15",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/2. Homilie zu Psalm 15",
+    "contentRevision": "sha256:05092cd23cac9c4ae12e84325107ddd0d4eb1e86797728976bfa7ad5ceafe231"
+  },
+  {
+    "workId": "94b933fa-046e-45f9-4c0f-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "2. Homilie zu Psalm 36",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/2. Homilie zu Psalm 36",
+    "contentRevision": "sha256:14f06eda90bf541bdce6f0d618c487ec81097aea92866384af377f0bd2884424"
+  },
+  {
+    "workId": "f3ab85f9-bcf7-4f65-66c0-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "2. Homilie zu Psalm 67",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/2. Homilie zu Psalm 67",
+    "contentRevision": "sha256:305e9842f2ea11f29918c853608919454fe8398bb98eee1b1a9982a5ea38618c"
+  },
+  {
+    "workId": "33a85266-1345-4bd8-4c1a-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "2. Homilie zu Psalm 73",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/2. Homilie zu Psalm 73",
+    "contentRevision": "sha256:67c96469a4d89f1d6e2cd9b9f1d273f4604a62afe8d90b3934550326198d5b7f"
+  },
+  {
+    "workId": "135676b2-daa3-40a1-66c4-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "2. Homilie zu Psalm 76",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/2. Homilie zu Psalm 76",
+    "contentRevision": "sha256:550282fdc6e4f1fb264e744b446ff396fa971ccaca8ee7a6150d134ab130f85e"
+  },
+  {
+    "workId": "23d40c3f-16de-48ce-4c10-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "2. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/2. Homilie zu Psalm 77",
+    "contentRevision": "sha256:278c30d2a96c47726c8e54842bea122ffe30f557cc2e33e6a5126d089eee9c1c"
+  },
+  {
+    "workId": "f37a9629-5571-403f-4c19-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "2. Homilie zu Psalm 80",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/2. Homilie zu Psalm 80",
+    "contentRevision": "sha256:29ada7332bc0e942581698878b35a72c9737201d2aaf378614d94579a32d3249"
+  },
+  {
     "workId": "2689f42e-237a-4d67-a671-08df44cc0105",
     "authorName": "Origenes",
     "title": "2. Homilie über Jeremia",
@@ -10766,6 +10941,34 @@
     "contentRevision": "sha256:0491b9f678089e2270b187effe051a5e8850f3c2b1f5c3a85c46014461f9dc28"
   },
   {
+    "workId": "56915c00-ef1e-4e80-6c8f-08df64c6f5e3",
+    "authorName": "Origenes",
+    "title": "3. Homilie zu Psalm 36 (griechische Fassung)",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/3. Homilie zu Psalm 36 (griechische Fassung)",
+    "contentRevision": "sha256:5993f5cc5898ed6a2bb6ea9e9c0a1b5331a9a44bb16f933b8d253bc54bec8f02"
+  },
+  {
+    "workId": "351eeede-457b-40e4-4c1b-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "3. Homilie zu Psalm 73",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/3. Homilie zu Psalm 73",
+    "contentRevision": "sha256:eb3606f7c2d22c29a024e06ee57c8269500a40735b5e220b3d163a0b6f06dbdd"
+  },
+  {
+    "workId": "4f532077-9976-42ea-66c5-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "3. Homilie zu Psalm 76",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/3. Homilie zu Psalm 76",
+    "contentRevision": "sha256:069c0995cb3f7d0078787c5cf64948decb3eaefa4f6cfd14fc971351b617c026"
+  },
+  {
+    "workId": "f87daef1-15c3-4662-4c11-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "3. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/3. Homilie zu Psalm 77",
+    "contentRevision": "sha256:85bc18f178aa1dc0cefd95e99b6321920f115d756503979ba54b7dcb44542cf2"
+  },
+  {
     "workId": "e20597a0-6b60-47e2-a66f-08df44cc0105",
     "authorName": "Origenes",
     "title": "3. Homilie über Jeremia",
@@ -10899,6 +11102,27 @@
     "contentRevision": "sha256:2811ff90d751863cc563468e3e1cdf0302b6ca0500041ba961614e4cf3a77040"
   },
   {
+    "workId": "504ea3b3-c1cf-4f50-6c90-08df64c6f5e3",
+    "authorName": "Origenes",
+    "title": "4. Homilie zu Psalm 36 (griechische Fassung)",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/4. Homilie zu Psalm 36 (griechische Fassung)",
+    "contentRevision": "sha256:a7859d004a07d303beb72a8a8b77c6773b05f3a41b179bba3228a03de1c45665"
+  },
+  {
+    "workId": "73b1d98a-d28e-428e-66c6-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "4. Homilie zu Psalm 76",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/4. Homilie zu Psalm 76",
+    "contentRevision": "sha256:00c3364cdc96bde82a8044b6178b22fd1428fab1561102b659779ae81f5a3917"
+  },
+  {
+    "workId": "2c98ba75-4aff-4393-4c12-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "4. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/4. Homilie zu Psalm 77",
+    "contentRevision": "sha256:ba4e91f531cadcbb6dd5e4306ef0aa9b0c83a9a9ef5022629affa9569e0c3b80"
+  },
+  {
     "workId": "fab64da4-619f-44b2-a672-08df44cc0105",
     "authorName": "Origenes",
     "title": "4. Homilie über Jeremia",
@@ -10960,6 +11184,13 @@
     "title": "4. Predigt zu Genesis",
     "directory": "werke/Origenes/Predigten zu Genesis/4. Predigt zu Genesis",
     "contentRevision": "sha256:ec80465bbc4da1ce584f03a66c26e24acfeac4924aad23c4c59627c00bc99cae"
+  },
+  {
+    "workId": "60a681d7-404d-4e62-4c13-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "5. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/5. Homilie zu Psalm 77",
+    "contentRevision": "sha256:7ff179b60c6f306278e32fda4df4f86b7238820aa28afaebab020436ace4f0b4"
   },
   {
     "workId": "7780bc21-c9b6-4bd3-a673-08df44cc0105",
@@ -11025,6 +11256,13 @@
     "contentRevision": "sha256:0153eb7feb9233dced8c9625c15748541cad6480e36dc02a69a2222a7081f1e7"
   },
   {
+    "workId": "90b7b581-3055-46f5-4c14-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "6. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/6. Homilie zu Psalm 77",
+    "contentRevision": "sha256:efee38fb90b70a48aff26bfd55a4a3a5cc7fa679fa30e299d2cdcbc336040ba3"
+  },
+  {
     "workId": "c9e72e5e-dfe4-45e3-a674-08df44cc0105",
     "authorName": "Origenes",
     "title": "6. Homilie über Jeremia",
@@ -11086,6 +11324,13 @@
     "title": "6. Predigt zu Genesis",
     "directory": "werke/Origenes/Predigten zu Genesis/6. Predigt zu Genesis",
     "contentRevision": "sha256:4edda4b23efefb956402720e02bde4fe24a3f0af3b4fd8053d466ea1c94d0961"
+  },
+  {
+    "workId": "b5a56573-cfe9-48e5-4c15-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "7. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/7. Homilie zu Psalm 77",
+    "contentRevision": "sha256:18160da43bb089d76f888408443a2af538dad4ca8d0365d15034ed5ef9c4c8fe"
   },
   {
     "workId": "f6302063-5167-4742-a675-08df44cc0105",
@@ -11151,6 +11396,13 @@
     "contentRevision": "sha256:33b3b57e3d862a0f65340d96757828bbddf3f996e42299562f95ea1e6bf36cc6"
   },
   {
+    "workId": "5b6d4f75-5c40-4497-4c16-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "8. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/8. Homilie zu Psalm 77",
+    "contentRevision": "sha256:f8f2ca47690eccb1eee406572e0757f1a8f8f1be296e17118a46d8b9224dcd3b"
+  },
+  {
     "workId": "a4eb44ff-844c-44e4-a676-08df44cc0105",
     "authorName": "Origenes",
     "title": "8. Homilie über Jeremia",
@@ -11212,6 +11464,13 @@
     "title": "8. Predigt zu Genesis",
     "directory": "werke/Origenes/Predigten zu Genesis/8. Predigt zu Genesis",
     "contentRevision": "sha256:4b006fd75f6303480ea0f795171e95f852297c477673efcd1075866825e266bb"
+  },
+  {
+    "workId": "61249a0e-776c-475e-4c17-08df64c416bd",
+    "authorName": "Origenes",
+    "title": "9. Homilie zu Psalm 77",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/9. Homilie zu Psalm 77",
+    "contentRevision": "sha256:b067190a1b3b22d1b6fc031b07bf12ac273e697f29af2add5bcbb331bec75dc5"
   },
   {
     "workId": "33d5880e-1715-4840-a677-08df44cc0105",
@@ -11365,7 +11624,7 @@
     "authorName": "Origenes",
     "title": "Gegen Celsus, Buch 4",
     "directory": "werke/Origenes/Gegen Celsus/Gegen Celsus, Buch 4",
-    "contentRevision": "sha256:b0b493bb9ffc7cd138c675ba5bd51b19120c1dfe2a48b45e832d53d4f9101a34"
+    "contentRevision": "sha256:f5beb64b33baa55b71d8b5a2d930495ca4c56fec89537a9bf8d0b8476bb67c9f"
   },
   {
     "workId": "0fd8cffb-efa7-498f-0f20-08dea89af5e5",
@@ -11394,6 +11653,27 @@
     "title": "Gegen Celsus, Buch 8",
     "directory": "werke/Origenes/Gegen Celsus/Gegen Celsus, Buch 8",
     "contentRevision": "sha256:6b76c57bec1efd820e0db5a8202509981e3d9349f96ae99c8a0dbb7bd2aec402"
+  },
+  {
+    "workId": "3882706c-c963-4862-66c1-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "Homilie zu Psalm 74",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/Homilie zu Psalm 74",
+    "contentRevision": "sha256:022be4960224fe50c534e2361ee12e83240ee0fab17e051d50a2ad31cd207942"
+  },
+  {
+    "workId": "d24c2d73-815e-4214-66c2-08df64c3c9fc",
+    "authorName": "Origenes",
+    "title": "Homilie zu Psalm 75",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/Homilie zu Psalm 75",
+    "contentRevision": "sha256:03179c3676a3c9f74c931eb47c225d639311b49a6ee6d248e17b6a69bf2aa397"
+  },
+  {
+    "workId": "f1518c4a-2307-4804-6796-08df22f6e0d7",
+    "authorName": "Origenes",
+    "title": "Homilie zu Psalm 81",
+    "directory": "werke/Origenes/Homilien zu den Psalmen/Homilie zu Psalm 81",
+    "contentRevision": "sha256:53b3aab928f519509965c5ec1b574d7706f59dc5f48d5cb1cc338719ab41695a"
   },
   {
     "workId": "afc0309b-8c65-4623-a682-08df44cc0105",
@@ -11650,23 +11930,23 @@
   {
     "workId": "6fb01b34-08de-4c89-2b72-08dd75e33c20",
     "authorName": "Origenes",
-    "title": "Psalm 1",
-    "directory": "werke/Origenes/Predigten zu den Psalmen/Psalm 1",
-    "contentRevision": "sha256:efc912eadb725eee9ed97d4024de9784c6770313dfdf2c56cc32a0449d2f2aaf"
+    "title": "Kommentarfragmente zu Psalm 1",
+    "directory": "werke/Origenes/Kommentar- und Katenenfragmente zu den Psalmen/Kommentarfragmente zu Psalm 1",
+    "contentRevision": "sha256:d267c45738cc2d6b60238f2c84a6e9350de04281e4ba5d092ac9821dd4ae62bc"
   },
   {
     "workId": "89d01808-cfbc-4d93-6e5e-08dd7a819d15",
     "authorName": "Origenes",
-    "title": "Psalm 2",
-    "directory": "werke/Origenes/Predigten zu den Psalmen/Psalm 2",
-    "contentRevision": "sha256:9c94d6cb1f71c347ccf487a7c53006d5297c9db7098f3c403f335040ec60addc"
+    "title": "Kommentarfragmente zu Psalm 2",
+    "directory": "werke/Origenes/Kommentar- und Katenenfragmente zu den Psalmen/Kommentarfragmente zu Psalm 2",
+    "contentRevision": "sha256:b47aa40f6c83f187a82be0f34a93c2f53f000ad8ca8eeba8e32d65af574268b8"
   },
   {
     "workId": "3cf851da-acbb-44dd-be3a-08ddb418bd05",
     "authorName": "Origenes",
-    "title": "Psalm 3",
-    "directory": "werke/Origenes/Predigten zu den Psalmen/Psalm 3",
-    "contentRevision": "sha256:ed68763a8f68ee771f2a8c17964e1d6dadcb3e50904d39d6c0651a56a613e87e"
+    "title": "Kommentarfragmente zu Psalm 3",
+    "directory": "werke/Origenes/Kommentar- und Katenenfragmente zu den Psalmen/Kommentarfragmente zu Psalm 3",
+    "contentRevision": "sha256:8ba0c2d240f263eb65fe51d8ac7577c148dbc1bfc1149cf13114f39c4fbb4fbb"
   },
   {
     "workId": "3c992217-1ec0-4d0e-65a5-08dd071bbf24",
@@ -13781,6 +14061,13 @@
     "title": "Gespräch des Archelaus",
     "directory": "werke/Unbekannt/Gespräch des Archelaus",
     "contentRevision": "sha256:584704adbc53beced909733925d7eb564270b7408c333d50b2c37f547217d6b7"
+  },
+  {
+    "workId": "dc5cb18b-4051-41b1-5551-08df639fc156",
+    "authorName": "Unbekannt",
+    "title": "Gib deinen Augen keinen Schlaf",
+    "directory": "werke/Unbekannt/Gib deinen Augen keinen Schlaf",
+    "contentRevision": "sha256:5326464feaec29ec7747a676683f64de9284338021ea88062b4e37f80d277363"
   },
   {
     "workId": "37e01fc1-b73a-47aa-3635-08df5254b530",

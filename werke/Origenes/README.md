@@ -9,6 +9,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Fragmente zu Exodus](Fragmente%20zu%20Exodus/) · 3 Werke
 - [Fragmente zu Genesis](Fragmente%20zu%20Genesis/) · 3 Werke
 - [Gegen Celsus](Gegen%20Celsus/) · 8 Werke
+- [Homilien zu den Psalmen](Homilien%20zu%20den%20Psalmen/) · 29 Werke
 - [Homilien über Jeremia](Homilien%20%C3%BCber%20Jeremia/) · 22 Werke
 - [Homilien über Jesaja](Homilien%20%C3%BCber%20Jesaja/) · 9 Werke
 - [Homilien über Josua (Jesus)](Homilien%20%C3%BCber%20Josua%20%28Jesus%29/) · 26 Werke
@@ -20,9 +21,9 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Kommentar zu Matthäus](Kommentar%20zu%20Matth%C3%A4us/) · 10 Werke
 - [Kommentar zu Römer](Kommentar%20zu%20R%C3%B6mer/) · 11 Werke
 - [Kommentar zum Römerbrief](Kommentar%20zum%20R%C3%B6merbrief/) · 1 Werk
+- [Kommentar- und Katenenfragmente zu den Psalmen](Kommentar-%20und%20Katenenfragmente%20zu%20den%20Psalmen/) · 3 Werke
 - [Predigten zu Exodus](Predigten%20zu%20Exodus/) · 13 Werke
 - [Predigten zu Genesis](Predigten%20zu%20Genesis/) · 16 Werke
-- [Predigten zu den Psalmen](Predigten%20zu%20den%20Psalmen/) · 3 Werke
 - [Über die Prinzipien](%C3%9Cber%20die%20Prinzipien/) · 5 Werke
 
 ## Einzelwerke
