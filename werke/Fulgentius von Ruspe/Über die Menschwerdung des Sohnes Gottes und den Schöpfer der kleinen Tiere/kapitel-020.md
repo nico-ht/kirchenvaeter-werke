@@ -1,0 +1,17 @@
+# Über die Menschwerdung des Sohnes Gottes und den Schöpfer der kleinen Tiere – Kapitel 20: Jesus unterscheidet Vater und Beistand als eigene Personen in der einen unermesslichen Majestät
+
+Autor: Fulgentius von Ruspe
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/fulgentius-von-ruspe/fulgentius-ueber-die-menschwerdung-des-sohnes-gottes-und-den-schoepfer-der-kleinen-tiere#kapitel-dbee4768-300e-4772-7fa3-08df6455d6d9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Natur nach wird also kein anderer Gott neben dem Sohn gerechnet, weil kein anderer Gott neben dem Vater gerechnet wird und kein anderer Gott neben dem Heiligen Geist gerechnet wird\. In den Personen aber ist der Vater ein anderer, der Sohn ein anderer und der Heilige Geist ein anderer: Weder ist der Vater derselbe wie der Sohn, noch ist der Heilige Geist derselbe wie der Vater oder der Sohn, sondern ein und derselbe eine Gott sind Vater, Sohn und Heiliger Geist\. Der Sohn selbst aber zeigt, dass sowohl der Vater als auch der Heilige Geist der Person nach ein anderer ist, wenn er sagt: „Es ist ein anderer, der über mich Zeugnis ablegt, und ich weiß, dass das Zeugnis wahr ist, das er über mich ablegt\.[^bible-f972b73f-d0be-5f8c-ad13-ed148e5e2db8]“ Und damit niemand meint, er habe das über Johannes gesagt, fügt er kurz danach hinzu: „Ich aber habe ein größeres Zeugnis als das des Johannes\. Denn die Werke, die der Vater mir gegeben hat, damit ich sie vollbringe – genau diese Werke, die ich tue, legen Zeugnis über mich ab, dass der Vater mich gesandt hat\. Und der Vater, der mich gesandt hat, er selbst legt Zeugnis über mich ab\.[^bible-8b358db1-8c1a-5a16-9938-5a78151f0284]“ Auch vom Heiligen Geist zeigt er, dass er der Person nach ein anderer ist, wenn er sagt: „Wenn ihr mich liebt, haltet meine Gebote\. Und ich werde den Vater bitten, und er wird euch einen anderen Beistand geben, damit er in Ewigkeit bei euch bleibt: den Geist der Wahrheit\.[^bible-745f1f40-36a6-50ae-97d7-40d8790147d1]“ Über ihn sagt er auch an einer anderen Stelle: „Wenn der Beistand kommt, den ich euch vom Vater senden werde, der Geist der Wahrheit, der vom Vater ausgeht, wird er Zeugnis über mich ablegen\.[^bible-2bfdb7ca-9c34-551c-b514-409c671cc83a]“ Die Majestät des Vaters und des Sohnes aber ist eine einzige, die nicht vom Himmel zu einem Ort herabsteigt\. Denn die höchste und wahre Gottheit kann nicht von einem Ort zum anderen wechseln, weil sie immer überall ganz ist\. Dieselbe eine Majestät gehört nämlich der Dreieinigkeit, die der Natur nach die eine unermessliche Gottheit ist\. Doch wie ich oben schon sagte, hat die Dreieinigkeit so eine einzige Natur, dass sie nicht eine einzige Person ist\. Deshalb nahm allein der Sohn – während die Unermesslichkeit seiner Majestät, die er mit dem Vater und dem Heiligen Geist gemeinsam hat, unverändert blieb – die menschliche Natur in die Einheit seiner Person auf\. Gerade deshalb hat er mit dem Vater und dem Heiligen Geist keine Gemeinschaft am angenommenen Fleisch, weil Vater, Sohn und Heiliger Geist keine gemeinsame Person haben\.
+
+## Bibelverweise
+
+[^bible-2bfdb7ca-9c34-551c-b514-409c671cc83a]: Joh 15,26
+[^bible-745f1f40-36a6-50ae-97d7-40d8790147d1]: Joh 14,15–Joh 14,17
+[^bible-8b358db1-8c1a-5a16-9938-5a78151f0284]: Joh 5,36–Joh 5,37
+[^bible-f972b73f-d0be-5f8c-ad13-ed148e5e2db8]: Joh 5,32
