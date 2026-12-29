@@ -1,0 +1,26 @@
+# 2\. Homilie zu Psalm 67 – Kapitel 4: Gott zu singen bezeichnet das rechte Denken im Geist, seinem Namen zu spielen den Körper als Psalterion
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-2-homilie-zu-psalm-67#kapitel-6457e4aa-a4b8-472f-4ce8-08df64c3c1dd).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Schön ist es also, Gott zu singen[^bible-8e68f423-1476-5c86-b3af-8c0dcdc47fe7] – und das ist das erste Schöne –, das zweite Schöne aber ist es, seinem Namen zu spielen[^bible-8e68f423-1476-5c86-b3af-8c0dcdc47fe7]\. Denn genau so, wie er selbst sich von seinem Namen unterscheidet, unterscheiden sich auch das Singen und das Spielen\. Deshalb hat die Schrift das Höhere, das Singen, auf ihn selbst bezogen, das Geringere aber, das Spielen, nicht auf ihn selbst, sondern auf seinen Namen\. Und sie sagte nicht „Singt dem Namen des Herrn“, sondern „Gott“, und „Spielt“ nicht dem Herrn, sondern „seinem Namen[^bible-8e68f423-1476-5c86-b3af-8c0dcdc47fe7]“\. Damit nun der Unterschied zwischen Singen und Spielen klar wird, greife ich wieder auf das Sinnliche zurück\. Denn das Sinnliche dient als Sprungbrett, um das Höhere zu verstehen\. Deshalb hat die ganze Schrift in sinnlichen Bildern gesprochen, damit wir über sie zum Geistlichen aufsteigen\. Und hätte die Schrift das Gesetz nicht auf sinnliche Weise ausgesprochen, hätte ich von vornherein gar nicht sagen können: „Denn wir wissen, dass das Gesetz geistlich ist\.[^bible-b010ea45-d960-56ec-a852-70a6b314c184]“ Wer nun singt, gebraucht die bloße Stimme, wer aber spielt, gebraucht auch das Instrument\. Das Psalterion ist ein Instrument, und ein Lied ist etwas Deutlicheres – das Instrument, das Psalterion, kann die Deutlichkeit der menschlichen Stimme nicht erreichen, sondern ahmt gewissermaßen nach seinen Möglichkeiten die Deutlichkeit der menschlichen Stimme nach\. Wenn du nun den Unterschied zwischen Singen und Spielen begreifen willst, dann betrachte dich zunächst einmal ohne Körper und verstehe darin das Singen\. Denke dann auch deinen Körper hinzu – du kennst ja seine Auferstehung – und sieh darin das Spielen\.
+
+Wenn wir aber den Unterschied zwischen Singen und Spielen auch auf die gegenwärtigen Dinge übertragen wollen, dann können wir sagen: Wo du richtig über Gott denkst und recht von Gott sprichst, singst du ihm\. Wo du aber richtig handelst durch die Bewegung des Instruments, das dir ein geistliches Psalterion ist – ich meine den Körper –, spielst du für Gott\. Ein Könner schlägt beim Spielen nicht wirr auf die Saiten ein, sondern kennt den richtigen Zeitpunkt und die rechte Stelle: wann er die Hypate, wann die Parypate und wann die Nete anschlagen soll, wann er höher greifen und wann er den Ton tiefer ansetzen soll\. Genauso stimmt der, der auf diesem Psalterion zu spielen versteht, es nach dem Wort Gottes ab und weiß, wann er die Saite der Hand bewegen und wann er die Saite des Fußes bewegen soll, damit er recht wandelt und tut, was sich gehört\. Er weiß, wann er sein Auge zum Schauen einsetzen darf, damit das Auge niemals etwas Misstönendes sieht – misstönend aber blickt jeder, der eine Frau ansieht, um sie zu begehren[^bible-3481a6da-5e04-57d3-922d-bc14ca5b3cf4] –, und damit das Ohr niemals etwas Misstönendes aufnimmt und hört\. Was tut nämlich das Ohr, wenn jemand das Gebot übertritt, das sagt „Du sollst kein nichtiges Gerede annehmen[^bible-121d294c-b04e-58b1-971b-0a28ce993d9d]“? Und er achtet darauf, dass auch diese Saite, der Mund, niemals misstönend singt\. Misstönend aber singt auch diese Saite, der Mund, wenn wir ein unnützes Wort[^bible-7f6508b7-ab54-5dcc-9269-e4b99b8689d0] sprechen, von dem geschrieben steht, dass ihr „am Tag des Gerichts Rechenschaft darüber ablegen werdet[^bible-7f6508b7-ab54-5dcc-9269-e4b99b8689d0]“\.
+
+Man kann auch die Saite des Bauches wohlklingend gebrauchen, wenn wir zur Ehre Gottes essen und trinken[^bible-f0cea2dc-c0f4-5eda-a450-540ec498d503] – und man kann sie misstönend gebrauchen, wenn wir das aus Gefräßigkeit tun, sodass es über uns heißt: „deren Gott der Bauch ist[^bible-dd08e722-f4cb-5be0-b5a8-e766ddc74499]“\. Das Weitere ergänzt für euch selbst, denn es gehört sich, nachdem wir es an diesen Beispielen angedeutet haben, die Worte über das Übrige zu verschweigen\. Und weil der Apostel gebietet „Alles tut im Namen Jesu[^bible-57759f81-d88e-556a-be21-369edf28ed1c]“, deshalb muss man verstehen, dass „Gott singen[^bible-7f4b8366-65d9-5250-950e-df52729ee780]“ für das Höhere gesagt ist, „seinem Namen spielen[^bible-7f4b8366-65d9-5250-950e-df52729ee780]“ aber, wie gezeigt wurde, für das Spielen durch den Körper\.
+
+## Bibelverweise
+
+[^bible-121d294c-b04e-58b1-971b-0a28ce993d9d]: Ex 23,1
+[^bible-3481a6da-5e04-57d3-922d-bc14ca5b3cf4]: Mt 5,28
+[^bible-57759f81-d88e-556a-be21-369edf28ed1c]: Kol 3,17
+[^bible-7f4b8366-65d9-5250-950e-df52729ee780]: Ps 67,5
+[^bible-7f6508b7-ab54-5dcc-9269-e4b99b8689d0]: Mt 12,36
+[^bible-8e68f423-1476-5c86-b3af-8c0dcdc47fe7]: Ps 67,5
+[^bible-b010ea45-d960-56ec-a852-70a6b314c184]: Röm 7,14
+[^bible-dd08e722-f4cb-5be0-b5a8-e766ddc74499]: Phil 3,19
+[^bible-f0cea2dc-c0f4-5eda-a450-540ec498d503]: 1Kor 10,31
