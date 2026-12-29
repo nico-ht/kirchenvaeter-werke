@@ -1,0 +1,56 @@
+# 2\. Homilie zu Psalm 77 – Kapitel 7: Gottes Wunder an Sonne, Mond, Sternen, Weizenkorn und Deuteronomium widerlegen die Verachtung des Schöpfers
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-2-homilie-zu-psalm-77#kapitel-41fac366-bbc3-4b61-7793-08df64c4199e).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der geschichtliche Bericht enthält nichts davon, dass jene Söhne Ephraims zur Zeit Jerobeams den Bogen gespannt und abgeschossen hätten\. Wenn du aber siehst, wie die Worte der Irrlehrer selbst ein verwundendes Geschoss sind, und wenn du auch das verstehst, was in den Psalmen gesagt wird, dann wirst du erkennen, dass sie „Söhne Ephraims[^bible-850bd567-755f-5f14-b5ee-7aa3b771fa81]“ geworden sind, „die den Bogen spannen und abschießen[^bible-850bd567-755f-5f14-b5ee-7aa3b771fa81]“: „Siehe, die Sünder haben den Bogen gespannt und Pfeile für den Köcher bereitgelegt, um in mondloser Finsternis abzuschießen[^bible-df8cfb12-0d05-5bf4-9e30-63d4497b1408]“ – im Licht können sie nämlich nicht schießen auf „die, die aufrichtigen Herzens sind[^bible-df8cfb12-0d05-5bf4-9e30-63d4497b1408]“\.
+
+„Sie aber wandten sich ab[^bible-00a9cdba-de09-5b9e-9582-29c353a354d6]“ – wann? „Am Tag des Krieges\.[^bible-00a9cdba-de09-5b9e-9582-29c353a354d6]“ Ein Tag des Krieges ist nun der ganze Tag dieses gegenwärtigen Zeitalters\. Denn in diesem Leben herrscht kein gewöhnlicher Krieg, und besonders am Tag des Krieges wird alles, was zum Frieden gehört, in ihren Seelen aufhören\. Dann nämlich wenden sie sich ab, spannen den Bogen und schießen\.
+
+„Und sie bewahrten den Bund Gottes nicht\.[^bible-bc8b3c0c-450d-5d18-ab09-1fdc6a34d880]“ Allein diese Söhne Ephraims – denn Söhne Ephraims sind alle, die auf Lehren außerhalb der Kirche hören –, genau sie „bewahrten seinen Bund nicht[^bible-bc8b3c0c-450d-5d18-ab09-1fdc6a34d880]“, sondern treten aus dem Alten Bund heraus, aus dem unser Herr Jesus Christus geweissagt wird, wie er selbst lehrt, wenn er spricht: „Wenn ihr Mose glauben würdet, dann würdet ihr auch mir glauben, denn über mich hat er geschrieben\.[^bible-20b5f27a-8988-5e0b-b73f-f98993dc1c81]“ Er selbst lehrt auch im Gleichnis des Evangeliums: „Sie haben Mose und die Propheten, auf sie sollen sie hören\.[^bible-855de5a2-99cc-5950-8eaf-e0b1eefe2f02]“ Und das Evangelium ist geschehen gemäß dem, was gesagt wurde „aus dem Mund der heiligen Propheten Gottes von jeher[^bible-77baf6f9-1917-5e2a-9fe3-73894a052921]“\.
+
+Die Söhne Ephraims also – die in Spaltungen und in Häresien leben – bewahrten den Bund Gottes nicht, „und in seinem Gesetz wollten sie nicht wandeln[^bible-9435718a-63e8-52b5-93ef-978332ea5d4d]“\. Wir wandeln im Gesetz Gottes, im wahren, nicht im bildhaften\. Sollen die Judäer also das bildhafte Gesetz behalten – obwohl sie nicht einmal dieses halten können\! Wo ist der Opferdienst? Wir aber haben ihn – „wir wissen, dass das Gesetz Gottes geistlich ist[^bible-f97b9de5-8936-55a1-b496-476368058463]“ – und wandeln im Gesetz Gottes\. „Denn nicht der ist ein Judäer, der es äußerlich ist, und Beschneidung ist die des Herzens im Geist, nicht im Buchstaben, dessen Lob nicht von Menschen kommt, sondern von Gott\.[^bible-89d01e73-c07d-5c93-b09f-e03d8b5f7156]“
+
+„Und sie vergaßen seine Wohltaten\.[^bible-9fd8a856-0477-5e1d-bf7d-f170a7dd0d19]“ Schau dir die Häretiker an, ob nicht haargenau auf sie passt: „Sie vergaßen seine Wohltaten[^bible-9fd8a856-0477-5e1d-bf7d-f170a7dd0d19]“ – dass wir als Menschen in der Welt leben, Himmel und Erde genießen und so gewaltige Schauspiele sehen, und dann schlecht über den Schöpfer und die Welt sprechen und uns „dem Nichts zuwenden[^bible-661f08cb-3fc9-55fb-ad0e-535cdc235ab2]“, wie im Propheten zu ihnen gesagt wird\! Dabei müssten wir doch, wenn wir „von der Erschaffung der Welt an das durch die Werke geistig klar Gesehene[^bible-f1e5ced0-1c05-5e9d-8427-ad185208a9c4]“ betrachten, von dort aufsteigen und sagen: „Wenn schon dies in dem Vergänglichen und Kurzlebigen so groß ist, wie gewaltig muss dann erst das Ewige sein, ‚was Gott denen bereitet hat, die ihn lieben[^bible-fa3e983b-e17f-58c2-82e5-98dc01d52ce3]‘\!“ So also gilt: „Sie vergaßen seine Wohltaten und seine Wunder, die er ihnen gezeigt hat\.[^bible-9fd8a856-0477-5e1d-bf7d-f170a7dd0d19]“ Die Wunder Gottes sind nicht allein die in den Schriften, sondern auch diese hier\. Wir aber staunen aus Gewohnheit nicht mehr darüber, obwohl alle Wunder dem Verstand offenstehen, der sie betrachten will\.
+
+Oder ist es etwa kein Wunder, dass die Sonne jeden Tag aus den Gegenden des Ostens aufgeht, in zwölf Stunden diesen gewaltigen Himmel umkreist und im Westen ankommt? Und warum sollte es kein Wunder sein, dass der Mond auf seinem Lauf einmal vor der Sonne flieht und einmal wieder auf die Sonne zueilt, dass sein Ende im Zusammentreffen mit der Sonne liegt und sein Anfang im Weggehen von der Sonne, damit die beiden Lichter sich trennend und vereinend die Pflanzen und die Tiere auf der Erde regieren? Und warum sollte es kein Wunder sein, dass die Sonne das Maß der Tage und Nächte einhält und die Tage bald länger und bald kürzer macht – kürzer zu der Zeit, in der wir mehr nächtliche Erholung brauchen, und länger zu der Zeit, in der wir mehr Licht genießen können \(denn das Licht des Tages im Sommer ist reichlicher\)? Noch gar nicht spreche ich von dem, was es mit dem Sternbild des Bären auf sich hat, das Gott an den Himmel gesetzt hat, damit die Steuermänner durch das Meer fahren, das keinen Pfad hat, keine Spuren und keinen Weg: Sie blicken zum Himmel, betrachten die Sterne und erkennen, woher, wohin und wie sie fahren müssen, wie es die Sterne ihnen beständig zeigen\. Und noch mehr über die Stellungen der Sterne können die Fachleute auf diesem Gebiet, die sich gründlich damit beschäftigt haben, im Betrachten erkennen – dass alles, was von Gott kommt, wunderbar ist\.
+
+Noch bin ich mit meiner Rede gar nicht auf die Erde herabgestiegen, um auch die Wunder hier zu betrachten\. Ein Weizenkorn wird gesät, und innerhalb weniger Monate richtet sich eine Ähre auf – und genauso ist es bei den anderen Samen\. Ist das etwa kein Wunder? Wenn wir das niemals gesehen hätten und uns jemand ein Weizenkorn zeigen und sagen würde: „Schau dir dieses Korn an\! Es wird eines Tages auferstehen und hundertfach, sechzigfach oder dreißigfach Frucht bringen“ – wir hätten nicht geglaubt, dass dieses eine Korn so viele Weizenkörner hervorbringen kann\. Dennoch zeigt Gott beständig seine Wunder, damit wir auch an die Auferstehung glauben und nicht meinen, wir glaubten an unmögliche Dinge\. Wenn jemand fragt: „Wie werden die Toten auferweckt, und mit was für einem Leib kommen sie?[^bible-9e42cfd5-7300-5e9f-98c0-e4cda7de00e2]“, dann antwortet ihm der Apostel und sagt: „Du Dummkopf, was du säst, wird nicht lebendig gemacht, wenn es nicht stirbt\. Und was du säst, da säst du nicht den Leib, der entstehen wird, sondern ein bloßes Korn, etwa von Weizen oder von einem der übrigen Samen\. Gott aber gibt ihm einen Leib, wie er es gewollt hat, und jedem einzelnen Samen seinen eigenen Leib\.[^bible-cd97d74d-30aa-54e6-a219-e1b19c0e572f]“
+
+Aber „die Wunder, die er vor ihren Vätern tat[^bible-d263309c-4f53-57d0-92d3-333f4b85446b]“, bewahrten die Söhne Ephraims nicht\. Du wirst nämlich erleben, dass sie über das Gesetz und den Bund sagen: „‚Das Alte ist vergangen, siehe, Neues ist entstanden\.[^bible-90f7f02d-6b79-58e6-9e6f-9852d5b68eb6]‘ Was habe ich noch mit Mose zu tun?“ Und ich kenne selbst einen Fall, dass jemand das Deuteronomium in der Kirche vorlesen hörte und sagte: „Das ist eine Synagoge der Judäer\! Hier wird vorgelesen, als gäbe es keine Evangelien\!“ Derjenige sah nicht, welche gewaltige Empfehlung der Retter und Herr dem Deuteronomium gegeben hat\. Als er nämlich mit dem Teufel rang, sprach er da nicht genau diese Worte aus dem Deuteronomium: „Den Herrn, deinen Gott, sollst du anbeten und ihm allein dienen[^bible-991fdf0d-5682-5daf-82b4-728e777d58c2]“ und „Nicht vom Brot allein wird der Mensch leben, sondern von jedem Wort, das aus dem Mund Gottes hervorgeht, wird der Mensch leben[^bible-8601a4f6-0df0-5828-bf90-ba1454ee3b0a]“? Auch das Wort „Du sollst den Herrn, deinen Gott, nicht auf die Probe stellen[^bible-a8dd04a7-c4c7-5f47-bcce-b653ac2e675f]“ hat er aus dem Deuteronomium genommen\. Wenn also der Retter selbst das Alte empfiehlt und der Apostel lehrt, dass „die Decke weggenommen[^bible-a9e9c9d7-df39-5158-be55-7cc12f001004]“ wird und wir es „mit unverhülltem Gesicht[^bible-eb919766-77ab-585e-a463-5de14bc814c6]“ lesen sollen – sollte ich da das Alte verwerfen?
+
+Ich aber erinnere mich an „die Wunder, die er vor den Vätern tat im Land Ägypten, in der Ebene von Tanis[^bible-963928ae-a5b6-51a8-b8dd-01184206fafc]“, und ich suche Ägypten zu verstehen, damit ich die Zeichen sehe, die beständig in Ägypten geschehen\. Denn wann rettet Gott sein Volk nicht aus dem Land Ägypten? Wann sagt er nicht: „Ich bin es, der dich herausgeführt hat aus dem Land Ägypten, aus dem Haus der Sklaverei[^bible-701ed0d6-5cf1-5ba8-8790-e025cf42e989]“? Wann rettet er nicht Seelen „aus dem eisernen Schmelzofen[^bible-d142cc4d-5424-5c12-8abf-8ac3f7061da9]“ der Sünde, um sie durch viele Übungen, durch viele Wunder, durch himmlisches Brot und durch Wasser aus dem Felsen – „der Fels aber ist Christus[^bible-89643c6c-aa9a-5191-8278-50481d4edf7c]“ – in die heilige Verheißung hineinzuführen, in Christus Jesus, dem die Herrlichkeit und die Macht gehört in alle Ewigkeit\. Amen\.
+
+## Bibelverweise
+
+[^bible-00a9cdba-de09-5b9e-9582-29c353a354d6]: Ps 77,9
+[^bible-20b5f27a-8988-5e0b-b73f-f98993dc1c81]: Joh 5,46
+[^bible-661f08cb-3fc9-55fb-ad0e-535cdc235ab2]: Hos 7,16
+[^bible-701ed0d6-5cf1-5ba8-8790-e025cf42e989]: Ex 20,2
+[^bible-77baf6f9-1917-5e2a-9fe3-73894a052921]: Lk 1,70
+[^bible-850bd567-755f-5f14-b5ee-7aa3b771fa81]: Ps 77,9
+[^bible-855de5a2-99cc-5950-8eaf-e0b1eefe2f02]: Lk 16,29
+[^bible-8601a4f6-0df0-5828-bf90-ba1454ee3b0a]: Dtn 8,3
+[^bible-89643c6c-aa9a-5191-8278-50481d4edf7c]: 1Kor 10,4
+[^bible-89d01e73-c07d-5c93-b09f-e03d8b5f7156]: Röm 2,28–Röm 2,29
+[^bible-90f7f02d-6b79-58e6-9e6f-9852d5b68eb6]: 2Kor 5,17
+[^bible-9435718a-63e8-52b5-93ef-978332ea5d4d]: Ps 77,10
+[^bible-963928ae-a5b6-51a8-b8dd-01184206fafc]: Ps 77,12
+[^bible-991fdf0d-5682-5daf-82b4-728e777d58c2]: Dtn 6,13
+[^bible-9e42cfd5-7300-5e9f-98c0-e4cda7de00e2]: 1Kor 15,35
+[^bible-9fd8a856-0477-5e1d-bf7d-f170a7dd0d19]: Ps 77,11
+[^bible-a8dd04a7-c4c7-5f47-bcce-b653ac2e675f]: Dtn 6,16
+[^bible-a9e9c9d7-df39-5158-be55-7cc12f001004]: 2Kor 3,16
+[^bible-bc8b3c0c-450d-5d18-ab09-1fdc6a34d880]: Ps 77,10
+[^bible-cd97d74d-30aa-54e6-a219-e1b19c0e572f]: 1Kor 15,36–1Kor 15,38
+[^bible-d142cc4d-5424-5c12-8abf-8ac3f7061da9]: Dtn 4,20
+[^bible-d263309c-4f53-57d0-92d3-333f4b85446b]: Ps 77,12
+[^bible-df8cfb12-0d05-5bf4-9e30-63d4497b1408]: Ps 10,2
+[^bible-eb919766-77ab-585e-a463-5de14bc814c6]: 2Kor 3,18
+[^bible-f1e5ced0-1c05-5e9d-8427-ad185208a9c4]: Röm 1,20
+[^bible-f97b9de5-8936-55a1-b496-476368058463]: Röm 7,14
+[^bible-fa3e983b-e17f-58c2-82e5-98dc01d52ce3]: 1Kor 2,9
