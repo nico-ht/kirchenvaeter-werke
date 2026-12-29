@@ -1,0 +1,10 @@
+# Regel für Nonnen – Kapitel 42: Prunkstickereien, Malereien und fremde Kleider sind im Kloster verboten, damit nur Geistliches gefällt
+
+Autor: Cäsarius von Arles
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/caesarius-von-arles/caesarius-regel-fuer-nonnen#kapitel-48065669-3179-4e82-7ff2-08df6455d6d9).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Federstickereien, Stickarbeiten und alle bunt gewebten Stoffe, Prunkdecken oder Zierstücke dürfen im Kloster niemals angefertigt werden\. Auch die Ausstattungsstücke im Kloster selbst sollen schlicht sein, niemals federbestickt und niemals aus reiner Seide, und außer schwarzen oder milchweißen Kreuzen darf darauf nichts angebracht werden – und auch diese nur in schlichter Näharbeit aus Tuch oder Leinen\. Denn weder dürfen gewachste Vorhänge aufgehängt noch gemalte Tafeln angebracht noch irgendwelche Malereien an den Wänden oder Decken ausgeführt werden, weil im Kloster nur das sein darf, was nicht den menschlichen, sondern allein den geistlichen Augen gefällt\. Werden aber irgendwelche Zierstücke von euch oder von einem anderen der Gläubigen dem Kloster überlassen, dann sollen sie entweder zum Nutzen des Klosters verkauft oder, wenn es nötig ist, der Basilika der heiligen Maria zugewiesen werden\. Stickarbeiten dürfen niemals angefertigt werden außer auf kleinen Tüchern und Handtüchern, bei denen die Äbtissin es anordnet\. Keine von euch darf es wagen, ohne Anordnung der Äbtissin Kleider von Klerikern, Laien, Verwandten oder irgendwelchen fremden Männern oder Frauen zum Waschen, Nähen, Aufbewahren oder Färben anzunehmen, damit durch eine solche unvorsichtige und der Ehrbarkeit schädliche Vertraulichkeit der gute Ruf des Klosters nicht verletzt werden kann\. Wer dies aber nicht einhalten will, soll mit der Zuchtstrafe des Klosters getroffen werden, als hätte sie ein Verbrechen begangen\.
