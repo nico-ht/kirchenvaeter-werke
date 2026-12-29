@@ -1,10 +1,10 @@
-# Psalm 2 – Kapitel 9
+# Kommentarfragmente zu Psalm 2 – Kapitel 9: Erst das vollkommene Festhalten an der Zurechtweisung befreit vom erziehenden Zorn Gottes
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-2#kapitel-a4519e81-243c-457b-d4c9-08dd82975194).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-2#kapitel-a4519e81-243c-457b-d4c9-08dd82975194).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Halte an der Zurechtweisung fest, damit der Herr nicht zornig wird und du vom gerechten Weg umkommst\.“ Tatsächlich wird durch den Ausdruck „lass dich unterweisen“ der Fortschritt angedeutet, während die Vollkommenheit durch „halte an der Zurechtweisung fest“ vorgeschlagen wird\. Wer sorgfältig darüber nachdenkt, erkennt klar, dass der Unvollkommene, der in der Zurechtweisung noch nicht vorangekommen ist, weiterhin dem Zorn des Herrn unterliegt, während der Vollkommene nicht mehr in der Lage ist, diesen zu erfahren\. Denn wenn einem befohlen wird, an der Zurechtweisung festzuhalten, damit der Herr nicht zornig auf ihn wird, folgt daraus, dass derjenige, der noch nicht an der Zurechtweisung festhält, am Zorn teilhat, auch wenn er bereits einige Fortschritte von jenen Neigungen gemacht haben mag, die aus dem Zorn hervorgehen – und zwar vollkommen befreit durch den vollständigen Besitz der Zurechtweisung, nicht lediglich durch ihren Anfang und die erste Einführung\.

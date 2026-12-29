@@ -1,10 +1,10 @@
-# Psalm 2 – Kapitel 4
+# Kommentarfragmente zu Psalm 2 – Kapitel 4: Gott will durch Tadel heilen und züchtigt erst, wenn Sünder diese Heilung ablehnen
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-2#kapitel-27363dbb-0ada-4354-d4c4-08dd82975194).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-2#kapitel-27363dbb-0ada-4354-d4c4-08dd82975194).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 Darüber hinaus, so sagen die Sprachkundigen, unterscheidet sich Zorn von Wut, da Zorn eine aufbrausende und weiterhin entflammte Form des Wut ist, während Wut ein Verlangen nach Rache darstellt\. So ist Zorn eine Art unvollkommener Wut, während Wut in gewisser Weise eine Perfektion erreicht hat\. Rache muss nun, sozusagen, zu unserem Nutzen verstanden werden, als Strafe für Sünden; und das Verlangen ist gemäß dem Willen\.

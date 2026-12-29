@@ -1,10 +1,10 @@
-# Psalm 2 – Kapitel 1
+# Kommentarfragmente zu Psalm 2 – Kapitel 1: Der Aufruhr von Menschen und Mächten gegen Christus richtet sich zugleich gegen den Vater
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-2#kapitel-1203ddab-ba59-443e-d4c1-08dd82975194).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-2#kapitel-1203ddab-ba59-443e-d4c1-08dd82975194).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Warum tobten die Nationen,[^bible-cac02537-439c-4fef-9f60-e32b99858909] und warum sannen die Nationen über Nichtiges? Die Könige der Erde treten zusammen, und die Fürsten versammeln sich als Eins gegen den Herrn und gegen Seinen Christus\.“[^bible-cdf2851f-b8fa-48dc-aef7-2fd898e6d195] Als wir auf zwei hebräische Exemplare stießen, fanden wir in dem einen tatsächlich den Anfang des zweiten Psalms mit diesen Worten, während im anderen dieser mit dem vorhergehenden verbunden war\. In der Apostelgeschichte wird dieser Abschnitt zitiert: „Du bist mein Sohn; heute habe ich dich gezeugt,“[^bible-54461229-c417-4544-84e1-8212324147b8] wie es geschrieben steht, sagt er, im ersten Psalm: „Du bist mein Sohn; heute habe ich dich gezeugt\.“[^bible-e55148c3-498e-43bb-a698-97d00bd6ed23] In der Tat zeigen die griechischen Exemplare, dass dies der zweite Psalm ist\. Es darf jedoch nicht übersehen werden, dass in den hebräischen Exemplaren kein Psalm eine Nummer erhält, sei es der erste, der zweite oder der dritte\.

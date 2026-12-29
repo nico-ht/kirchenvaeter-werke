@@ -1,10 +1,10 @@
-# Psalm 2
+# Kommentarfragmente zu Psalm 2
 
 Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-2) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-2) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Der Aufruhr von Menschen und Mächten gegen Christus richtet sich zugleich gegen den Vater](kapitel-001.md)
 - [Kapitel 2: Wer die Fesseln der Sünde zerbricht, kann das süße Joch Jesu annehmen](kapitel-002.md)

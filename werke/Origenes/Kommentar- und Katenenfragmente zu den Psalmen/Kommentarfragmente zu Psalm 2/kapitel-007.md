@@ -1,10 +1,10 @@
-# Psalm 2 – Kapitel 7: Auch die Heiligen sind als Könige und Richter der Erde zur Selbstbeherrschung und Unterweisung gerufen
+# Kommentarfragmente zu Psalm 2 – Kapitel 7: Auch die Heiligen sind als Könige und Richter der Erde zur Selbstbeherrschung und Unterweisung gerufen
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-2#kapitel-064bc378-b9f4-4fe5-d4c7-08dd82975194).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-2#kapitel-064bc378-b9f4-4fe5-d4c7-08dd82975194).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 Vers 10: „Und nun, o Könige, versteht; lasst euch unterweisen, ihr alle, die ihr die Erde richtet,“[^bible-196e5fdc-b47e-44a0-bcd8-355852a08509] Es ist nicht fremd für die Güte des Erlösers, den Fürsten und Königen der Erde, die sich gegen Ihn erhoben haben, zu sagen: „Und nun, o Könige, versteht\.“[^bible-5fee7b74-84aa-42a8-bfc2-3e3decf4e944] Obwohl ihr früher unklug Fallstricke für Mich gelegt habt, so bereut nun, da ihr weiser geworden seid\. Darüber hinaus könnte es sein, dass diese Stimme nicht an die Könige eines anderen Landes gerichtet ist; vielleicht versteht er unter dem Namen Könige die Heiligen\. Denn richtig betrachtet ist derjenige ein König, der weiß, wie man unschuldig regiert\. Und wie könnte er nicht ein König sein, der das Reich des Himmels erben wird und der im Reich Gottes sein wird? Es ist jedoch angemessen, dass der fromme Mensch, der zu regieren sucht, bei sich selbst und seinen eigenen Neigungen beginnt\. Denn diese muss er regieren und darf sich nicht länger von der Sünde überwinden lassen, die danach strebt, in unserem sterblichen Körper zu herrschen\. Nun scheint das Wort ἐπιστημώθητε \(„lasst euch unterweisen“\), wie Aquila es übersetzt, mehr Gewicht zu haben als σύνετε \(„versteht“\)\. Denn es gibt einen Befehl, dass Wissen als etwas betrachtet werden soll, das allein den Königen zusteht: „Lasst euch unterweisen, ihr alle, die ihr die Erde richtet\.“

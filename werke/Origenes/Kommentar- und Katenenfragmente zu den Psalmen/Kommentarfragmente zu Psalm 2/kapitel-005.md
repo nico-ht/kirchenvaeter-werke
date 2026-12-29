@@ -1,10 +1,10 @@
-# Psalm 2 – Kapitel 5
+# Kommentarfragmente zu Psalm 2 – Kapitel 5: Christus empfängt als Mensch die Völker zum Erbe, die ihm als Gottes Wort bereits gehören
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-2#kapitel-535e8b43-4065-483e-d4c5-08dd82975194).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-2#kapitel-535e8b43-4065-483e-d4c5-08dd82975194).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Erbitte von mir, und ich werde dir die Nationen zum Erbe geben und die Enden der Erde zu deinem Besitz\.“[^bible-f3908475-ca38-4672-9a78-530b8cee08c0]

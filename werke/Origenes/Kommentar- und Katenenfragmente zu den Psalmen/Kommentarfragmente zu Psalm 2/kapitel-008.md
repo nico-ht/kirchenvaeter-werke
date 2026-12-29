@@ -1,10 +1,10 @@
-# Psalm 2 – Kapitel 8
+# Kommentarfragmente zu Psalm 2 – Kapitel 8: Die Furcht der Heiligen ist Ehrfurcht, ihr Zittern bewahrt die Freude vor Hochmut
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-2#kapitel-d51f01f0-8111-4baf-d4c8-08dd82975194).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-2#kapitel-d51f01f0-8111-4baf-d4c8-08dd82975194).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Dient dem Herrn mit Furcht und freut euch vor Ihm mit Zittern\.“ [^bible-c2a2ca3a-c6ea-46ac-8c89-9d68829f5171]Einige werden vielleicht denken, dass derjenige, der dient, ganz und gar ein Diener ist, insbesondere an diesem Ort, wo auch „mit Furcht“ hinzugefügt wird\. Denn wer den Geist der Knechtschaft empfangen hat, ist in Furcht\. Und es wird nicht falsch erscheinen\. Doch auch ein Sohn kann dienen\. Es ist nicht nur die Furcht, sondern auch die Liebe, die die Ursache des Dienstes ist\. Daher lehrt der Apostel, einander durch die Liebe zu dienen\. Und selbst der Erlöser, unser Herr, war inmitten Seiner Jünger nicht als einer, der sich zurücklehnt, sondern als einer, der dient, indem Er ihnen die Füße wäscht\. Und es ist wahrlich nicht recht, zu sagen, dass Er dies aus Furcht tat; denn es ist klar, dass Er dies aus vollkommener Liebe tat\. Wenn also diejenigen, die zuvor Könige der Erde genannt wurden, nun wieder Könige genannt werden, kann ihnen zu Recht befohlen werden, dem Herrn in Furcht zu dienen, als Diener von Anfang an, die den Geist der Sohnschaft noch nicht empfangen hatten\.
