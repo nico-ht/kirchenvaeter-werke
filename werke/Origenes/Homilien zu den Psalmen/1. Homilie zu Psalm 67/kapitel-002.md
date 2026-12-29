@@ -1,0 +1,44 @@
+# 1\. Homilie zu Psalm 67 – Kapitel 2: Die Schrift nutzt Befehlsformen für Bitten, doch Gott schenkt seinen Söhnen Freimut bis zum Gegenbefehl
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-1-homilie-zu-psalm-67#kapitel-3644fef8-0f44-40a9-4cdc-08df64c3c1dd).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Zuerst muss man wissen, dass die Schrift an vielen Stellen die Befehlsform anstelle der Wunschform verwendet\. Das lässt sich oft finden, doch jetzt genügt es, eine Stelle aus dem Evangelium anzuführen: Wenn unser Retter uns beten lehrt, lehrt er uns nicht, Gott Befehle zu erteilen, sondern das, was wir wünschen, in Befehlsformen auszusprechen\. Denn er sagt, man spreche: „Unser Vater in den Himmeln, geheiligt werde dein Name, dein Reich komme, dein Wille geschehe[^bible-2e14f53a-ff5c-5d6c-b733-e102a2054a75]“, anstelle von: „Möge dein Name geheiligt werden, möge dein Reich kommen, möge dein Wille geschehen\.“
+
+Wenn also auch diese Worte in Befehlsformen stehen, wollen wir sie im Sinne von Wunschformen hören\. Niemand erteilt nämlich Gott Befehle oder spricht über ihn im befehlenden Sinn „Gott stehe auf[^bible-6050fd9b-1f2b-57aa-9ade-0aaa046cf035]“, sondern man betet und sagt: „Möge Gott aufstehen und mögen seine Feinde zerstreut werden, und mögen die ihn hassen vor seinem Angesicht fliehen, wie Rauch vergeht, mögen sie vergehen, wie Wachs vor dem Feuer schmilzt, so mögen sie umkommen\.[^bible-95433a47-622a-541b-9674-c56b58be53be]“ Jetzt hat der Text die Wunschform sogar schon offen und klar verwendet: „So mögen die Sünder umkommen vor dem Angesicht Gottes[^bible-ce1c5516-ed50-5314-95a5-fdb2fb26242a]“, sagt er\. Danach heißt es: „und die Gerechten sollen sich freuen[^bible-32a8257b-47fc-5d32-bff9-5170814e20e3]“ anstelle von „mögen sie sich freuen“, „sie sollen jubeln vor Gott[^bible-32a8257b-47fc-5d32-bff9-5170814e20e3]“ anstelle von „mögen sie jubeln“, „sie sollen sich erfreuen in Fröhlichkeit[^bible-32a8257b-47fc-5d32-bff9-5170814e20e3]“ anstelle von „mögen sie sich erfreuen“\.
+
+Jemand, der kühner ist als ich, könnte aber sagen, dass dies auch wirklich als Befehlsform gemeint sein kann\. Denn wenn die Herren von Christus, der in Paulus spricht[^bible-00044065-af90-5cd6-9c64-8bb8655a04ab], das Gebot erhalten haben, „den Sklaven Recht und Gleichheit zu gewähren[^bible-e3d4bf20-3dce-5fcd-9285-4cc3d4cf8c4d]“, und der gute Herr den Sklaven Gleichheit gewährt, was ist dann abwegig daran, dass jemand, der von Gott Befehle erhält und seine Gebote empfängt, im Vertrauen darauf, diese Gebote gehalten zu haben, mit einem gewissen Freimut im Gebet Gott sozusagen einen Gegenbefehl gibt? Und er wird diese Auffassung durch andere Schriftworte stützen, die darüber geschrieben stehen, und sagen: „Ich bitte den Herrn, unseren Gott, um etwas im Vertrauen auf den, der gesagt hat: ‚Jeder, der bittet, empfängt\.[^bible-5379d532-6118-5192-9f71-d2892b52ad2e]‘“ Genauso also, wie wir von Gott bitten, steht auch über Gott selbst geschrieben, dass er – wie es auf den ersten Blick und ganz schlicht erscheint – nicht auf seiner göttlichen Würde beharrt, sondern etwas von uns erbittet\. Gleichsam, um es so zu nennen, erniedrigt sich Gott, wenn er von uns das erbittet, wovon geschrieben steht, dass er es erbittet\. Was aber erbittet er? Hör es aus diesem Wort: „Und nun, Israel, was erbittet der Herr, dein Gott, von dir anderes, als dass du den Herrn, deinen Gott, fürchtest, in allen seinen Geboten wandelst, ihn liebst und dem Herrn, deinem Gott, dienst aus deinem ganzen Herzen und aus deiner ganzen Seele?[^bible-f25fa76f-6765-52d5-a660-0dc62a95525a]“ So wie er also von uns bittet, so bitten auch wir von ihm und empfangen den Freimut, ihm zu befehlen, wenn wir seine Befehle halten\.
+
+Denn es ist nichts Größeres, Gott etwas zu befehlen, als sein Erbe zu werden[^bible-08d0a783-e25b-5f45-ace2-d9f272c4608c]\. Es ist nichts Größeres, Gott etwas zu befehlen, als für ihn Miterbe seines Christus zu werden[^bible-08d0a783-e25b-5f45-ace2-d9f272c4608c]\. Es ist nichts Größeres, Gott etwas zu befehlen, als dass der so große Sohn Gottes mitten unter Menschen war, „nicht als der, der zu Tisch liegt, sondern als der, der zur Verfügung steht, der dient[^bible-94f38c02-e4df-518f-832d-3f74f7e2eebe]“\. Es ist nichts Größeres, Gott etwas zu befehlen, als dass der Sohn Gottes sich entkleidete, „seine Gewänder ablegte, ein Leinentuch nahm, es sich umband, Wasser in ein Becken goss und die Füße der Jünger wusch[^bible-13955d67-fc6c-5261-bb35-fa56bb64bb4c]“\. Vielmehr entspricht es dem, der sich waschen lässt, versteht, dass er durch das Waschen gereinigt wird, und erwartet, durch das Waschen „Anteil bei ihm zu empfangen[^bible-dde76259-47a1-52b1-bb7b-debc4c137e8e]“: Selbst in der Befehlsform spricht er zu ihm – nicht weil wir würdig wären zu befehlen, sondern weil die Menschenfreundlichkeit und Güte Gottes zu uns so groß ist\. Hören wir doch auch auf das Wort: „Geliebte, wenn das Herz uns nicht verurteilt, haben wir Freimut vor Gott, und was wir erbitten, empfangen wir von ihm[^bible-e38e4c48-9fc9-512a-bdc3-59d5306c866b]“, wie Johannes im Brief sagt\. Nur das Herz darf uns also nicht verurteilen, sondern das Gewissen soll Freimut vor Gott haben\.
+
+Und damit wir noch stärker von dem Freimut überzeugt werden, den der Mensch nach Gottes Willen ihm gegenüber haben soll, will ich etwas anführen, das vielleicht noch größer ist, als Gott etwas zu befehlen: dass der Richter mit mir vor Gericht treten will\. Darum sagt ein Mensch: „damit du recht behältst in deinen Worten und siegst, wenn du gerichtet wirst[^bible-e335523a-3d9f-57e6-887b-0d69c9f16306]“, was manche aus Unverständnis in „wenn ich gerichtet werde“ geändert haben\. Was aber wollen solche Leute bei den anderen Schriftstellen tun, wo geschrieben steht: „Der Herr selbst wird ins Gericht kommen mit den Ältesten des Volkes und mit seinen Obersten[^bible-714fad67-9288-571f-8543-5055b825256a]“? Wenn dir aber auch das noch nicht klar genug zeigt, dass der Richter gleichsam mit dir vor Gericht tritt, dann hör auf dieses Wort: „Kommt, lasst uns miteinander rechten, spricht der Herr\.[^bible-da96103e-9904-54dc-aa4e-4de39a8c17d8]“ Der Herr hat dir erlaubt, mit Freimut zu ihm zu sprechen, und hat sich selbst wie einer Zurechtweisung ausgesetzt, falls du dir sogar einbildest, ihn zurechtweisen zu können, als habe er in seiner Fürsorge für dich nachgelassen, und mit Freimut solche Dinge sagst\. Denn genau das zeigt das Wort: „Kommt, lasst uns miteinander rechten, spricht der Herr\.[^bible-da96103e-9904-54dc-aa4e-4de39a8c17d8]“ Das entspricht auch ganz dem „Geist der Sohnschaft[^bible-b2fbb73e-1372-530c-ad58-654d45c7bc69]“ und dem Wort: „Du bist nicht mehr Sklave, sondern Sohn\.[^bible-e3e83037-b467-5093-8480-344b73aef13a]“ Und Gott ist dein Vater, und dein Bruder ist der Herr, der sagt: „Ich will deinen Namen deinen Brüdern[^bible-e0ccf805-4f5b-5cbb-ae31-9a92a4ca236b]“ – vielmehr meinen Brüdern – „verkünden, mitten in der Gemeinde will ich dir lobsingen\.[^bible-e0ccf805-4f5b-5cbb-ae31-9a92a4ca236b]“ Was ist also Befremdliches daran, wenn ein Sohn, der Freimut vor dem Vater hat und den „Geist der Sohnschaft[^bible-b2fbb73e-1372-530c-ad58-654d45c7bc69]“ nicht beschämt, nachdem er vom Vater Befehle erhalten hat, dem Vater auch einen Gegenbefehl gibt, wenn er um das bittet, was er wünscht?
+
+So viel zu dem Wort „Gott stehe auf[^bible-d2971201-d661-5e79-811c-252eb1e194f6]“\.
+
+## Bibelverweise
+
+[^bible-00044065-af90-5cd6-9c64-8bb8655a04ab]: 2Kor 13,3
+[^bible-08d0a783-e25b-5f45-ace2-d9f272c4608c]: Röm 8,17
+[^bible-13955d67-fc6c-5261-bb35-fa56bb64bb4c]: Joh 13,4–Joh 13,5
+[^bible-2e14f53a-ff5c-5d6c-b733-e102a2054a75]: Mt 6,9–Mt 6,10
+[^bible-32a8257b-47fc-5d32-bff9-5170814e20e3]: Ps 67,4
+[^bible-5379d532-6118-5192-9f71-d2892b52ad2e]: Mt 7,8
+[^bible-6050fd9b-1f2b-57aa-9ade-0aaa046cf035]: Ps 67,2
+[^bible-714fad67-9288-571f-8543-5055b825256a]: Jes 3,14
+[^bible-94f38c02-e4df-518f-832d-3f74f7e2eebe]: Lk 22,27
+[^bible-95433a47-622a-541b-9674-c56b58be53be]: Ps 67,2–Ps 67,3
+[^bible-b2fbb73e-1372-530c-ad58-654d45c7bc69]: Röm 8,15
+[^bible-ce1c5516-ed50-5314-95a5-fdb2fb26242a]: Ps 67,3
+[^bible-d2971201-d661-5e79-811c-252eb1e194f6]: Ps 67,2
+[^bible-da96103e-9904-54dc-aa4e-4de39a8c17d8]: Jes 1,18
+[^bible-dde76259-47a1-52b1-bb7b-debc4c137e8e]: Joh 13,8
+[^bible-e0ccf805-4f5b-5cbb-ae31-9a92a4ca236b]: Ps 21,23
+[^bible-e335523a-3d9f-57e6-887b-0d69c9f16306]: Ps 50,6
+[^bible-e38e4c48-9fc9-512a-bdc3-59d5306c866b]: 1Joh 3,21–1Joh 3,22
+[^bible-e3d4bf20-3dce-5fcd-9285-4cc3d4cf8c4d]: Kol 4,1
+[^bible-e3e83037-b467-5093-8480-344b73aef13a]: Gal 4,7
+[^bible-f25fa76f-6765-52d5-a660-0dc62a95525a]: Dtn 10,12
