@@ -1,0 +1,22 @@
+# 4\. Homilie zu Psalm 76 – Kapitel 1: Gott weckt die träge Menschennatur über alle Sinne und den reinen Geist, damit sie den Schöpfer erkennt
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-4-homilie-zu-psalm-76#kapitel-98b1bf85-e5d5-4446-4d11-08df64c3c1dd).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Die träge menschliche Natur will Gott auf vielfältige Weise aufrütteln und wie aus dem Schlaf wecken, damit sie mit den Augen die Welt sieht und beim Anblick der Welt und der Ordnung auf der Erde aus der Ordnung des Alls den Schöpfer bewundert\. Und für das Gehör hat er ein Mittel gefunden, um das Geschöpf auch darüber zu seinem Schöpfer zu wecken\. Welches Mittel hat Gott gefunden und geschaffen? Er hat den Donner hervorgebracht, um durch den Donner die schlafende Seele zu wecken und wachzurütteln, damit sie fragt, wer den Donner erschaffen hat und wer so gewaltige Stimmen im All hervorbringt\. Wir Elenden aber hören auf, die Welt und alles, was in ihr ist, zu betrachten, und beschäftigen uns lieber mit menschlichen Künsten: Was diese Künste zur Täuschung herstellen, schauen wir lieber an als die Welt\. Und die musikalischen Darbietungen, die die Seele erschlaffen lassen, sie anziehen und zum Götzendienst führen – genau die nehmen wir gern an\! Dabei sollten wir mit den Augen Gottes Werk betrachten und den Schöpfer bewundern, und sobald wir Donner hören, durch das Gehör an eine himmlische Stimme erinnert werden und an Gott, der uns von oben aus dem Himmel daran erinnert, auf eine Stimme zu hören, die besser und größer ist als jede Stimme auf der Erde\.
+
+Ich sage aber: Auch durch die übrigen sinnlichen Dinge, die im Rang unter dem Sehen und Hören stehen, drängt uns Gottes Kunst dazu, auf den Schöpfer zu blicken\. Denn er hat gleichsam von selbst und ohne jedes menschliche Zutun Dinge für den Geschmack geschaffen, damit der Sinn, wenn er mit ihnen in Berührung kommt, nach der natürlichen Süße der einen Pflanze fragt, nach der Herbe einer anderen und nach der besonderen Beschaffenheit einer dritten – und damit die menschliche Natur durch dieses Fragen den bewundert, der uns zu einem so vielfältigen Gastmahl eingeladen hat\. Auch beim Geruchssinn lässt sich sehen, dass Gott natürliche Dinge geschaffen hat, die den Geruchssinn von selbst anziehen, wie man es an den Pflanzen und Blumen beobachten kann\. Und auch durch den Tastsinn rüttelt er uns wach, indem er die Luft mal warm und mal kalt macht\.
+
+Wenn Gott nun in den Sinnen eben solche Mittel gefunden hat, um uns zur Gottesfurcht zu drängen, dann müssen wir fragen, ob er nicht in dem Höheren – ich meine das, was über den Sinnen steht – eine Kraft angelegt hat, die das Urteil über die Sinne fällt, das sinnlich Wahrnehmbare erfasst und von der Welt hinauf auf den Schöpfer der Welt schließt\. Denn „Gott hat kein Mensch gesehen und kann ihn auch nicht sehen[^bible-cea66269-dea3-5a17-ae59-702abb89a09e]“\. Dennoch sieht das in uns, was über dem bloß Menschlichen steht – und das ist der Geist –, Gott, wenn er rein ist\. Denn „glückselig sind, die ein reines Herz haben, denn sie werden Gott sehen[^bible-05efc122-524c-5252-aa22-db3f28044c4a]“\.
+
+Genau deshalb erkennen die meisten Menschen Gott nicht, weil das Auge ihrer Seele unrein ist\. Und auch die meisten von uns erkennen Gott umso klarer, je mehr wir das Auge der Seele, den Geist, reinigen und die Leidenschaften von ihm fernhalten\. Je mehr aber unser Geist durch Bosheit, durch die Liebe zum irdischen Leben, durch Sorgen und Bekümmernisse behindert wird und das Auge von den Übeln des Alltags zerstochen wird, desto mehr wird er daran gehindert, Gott rein zu erkennen\. Und selbst so hat Gott es in seiner Menschenliebe gewollt, dem, der die Zusammenhänge nicht begreift, die Rettung aus dem Glauben zu schenken\. Auch wenn dies als Exkurs etwas ausführlicher geworden ist, nahm meine Rede doch ihren Ausgang von dem Wort: „Die Stimme deines Donners im Rad[^bible-37d39183-f720-595d-bf0d-ecfca71adb30]\.“ Denn wir mussten zuerst auch ein wenig über den sinnlich wahrnehmbaren Donner sprechen\.
+
+## Bibelverweise
+
+[^bible-05efc122-524c-5252-aa22-db3f28044c4a]: Mt 5,8
+[^bible-37d39183-f720-595d-bf0d-ecfca71adb30]: Ps 76,19
+[^bible-cea66269-dea3-5a17-ae59-702abb89a09e]: 1Tim 6,16
