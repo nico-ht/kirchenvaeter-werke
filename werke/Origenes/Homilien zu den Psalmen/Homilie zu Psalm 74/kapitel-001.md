@@ -1,0 +1,21 @@
+# Homilie zu Psalm 74 – Kapitel 1: Die Kirche bekennt zuerst ihre Sünden, damit Christus zur rechten Zeit die Wunder des Vaters erzählen kann
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-homilie-zu-psalm-74#kapitel-af40ef90-0cb4-47bf-4ced-08df64c3c1dd).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wer auf das Ziel schaut, spricht gerade durch dieses Schauen: „Bis zum Ziel: Vernichte nicht\![^bible-62df39e5-fa3c-51e5-91ba-fbe2f9aa791f]“ Denn wer die Werke der Unvergänglichkeit tut, ruft: „Vernichte nicht\!“ – wofür einer der Übersetzer statt „Bis zum Ziel: Vernichte nicht“ gesetzt hat: „Für die Unvergänglichkeit“\. Was hier aufgeschrieben steht, führt uns also zur Unvergänglichkeit hinauf, wenn es verstanden und getan wird\. Und es ist ein Psalm Asaphs, der sowohl mit einem Instrument als auch mit der Stimme vorgetragen wird – ein Zeichen dafür, dass wir Gott sowohl mit dem Instrument durch die Bewegungen unseres Körpers loben sollen als auch mit geistiger Stimme, indem der Geist sich dem Schöpfer weiht und das Heil erwirbt\. Dieser Psalm wird am Anfang von einer Menge gesprochen, danach aber von einem Einzelnen – und wie die Menge und der Einzelne nicht dasselbe sind, so spricht auch nicht ein und dieselbe Person durch den ganzen Psalm hindurch\. Denn die Menge sagt: „Wir wollen dir bekennen, Gott, und deinen Namen anrufen[^bible-e85c3743-94f0-5c6c-b10d-f63c3e485d1b]“, der Einzelne aber sagt: „Ich will deine Wunder erzählen, wenn ich die rechte Zeit erhalte\.[^bible-dc5a020d-ae5f-5e1b-9d31-211e920f08e0]“ Und dieser Einzelne spricht dann bis zum Ende\.
+
+Versteh also unter der Menge die Kirche, die aus den Völkern gerufen ist, dem Rufenden gehorcht und wegen ihrer früheren Sünden sagt: „Wir wollen dir bekennen, Gott\.[^bible-e85c3743-94f0-5c6c-b10d-f63c3e485d1b]“ Weil man aber unmöglich so „den Namen des Herrn anrufen“ kann, dass sich das Wort „Jeder, der den Namen des Herrn anruft, wird gerettet werden[^bible-022f27a8-5f4d-5b71-b42b-1f1a34c3e328]“ erfüllt, ohne zuvor der Sünde abzusagen und seine früheren Sünden zu bekennen, darum steht geschrieben: „Wir wollen dir bekennen und deinen Namen anrufen[^bible-e85c3743-94f0-5c6c-b10d-f63c3e485d1b]“ – nicht „wir wollen anrufen und dir bekennen“, sondern „wir wollen dir bekennen und deinen Namen anrufen“\. Wenn also auch wir unter denen gefunden werden wollen, die ihn anrufen, und mit ihnen gerettet werden wollen – denn es steht geschrieben: „Jeder, der den Namen des Herrn anruft, wird gerettet werden[^bible-022f27a8-5f4d-5b71-b42b-1f1a34c3e328]“ –, dann lasst uns Ankläger unserer eigenen Sünde werden und sie vollständig aufgeben\!
+
+Denn wenn die Kirche sagt: „Wir wollen dir bekennen, Gott, wir wollen dir bekennen[^bible-e85c3743-94f0-5c6c-b10d-f63c3e485d1b]“ und im Bekennen beharrt – sie bekennt nicht nur einmal, sondern oft, was durch das doppelte Bekennen angedeutet wird, wenn wir ein zweites Mal „wir wollen dir bekennen“ und dann auch „und deinen Namen anrufen“ sagen –, dann antwortet mein Herr voller Dank über die Kirche und spricht die folgenden Worte: „Ich will deine Wunder erzählen, wenn ich die rechte Zeit erhalte\.[^bible-dc5a020d-ae5f-5e1b-9d31-211e920f08e0] Jetzt, solange sie noch des Bekennens bedürfen und erst herantreten und versprechen, dich, Gott, anzurufen, fassen sie die Erzählungen deiner Geheimnisse noch nicht, sondern sie brauchen noch Zeit für ihre Umkehr, ihre völlige Bekehrung, ihre Reinigung\. Doch ich verspreche: Ich will deine Wunder erzählen, wenn ich die rechte Zeit erhalte\.[^bible-dc5a020d-ae5f-5e1b-9d31-211e920f08e0]“ Wenn also jeder einzelne von uns hören will, wie Jesus die Wunder des Vaters erzählt, dann gebe er ihm in sich selbst die rechte Zeit\! Die rechte Zeit gibt ihm, wer gut lebt, während umgekehrt derjenige ihm keine Zeit gibt, der sich den Sünden hingibt\.
+
+## Bibelverweise
+
+[^bible-022f27a8-5f4d-5b71-b42b-1f1a34c3e328]: Joel 3,5
+[^bible-62df39e5-fa3c-51e5-91ba-fbe2f9aa791f]: Ps 74,1
+[^bible-dc5a020d-ae5f-5e1b-9d31-211e920f08e0]: Ps 74,2–Ps 74,3
+[^bible-e85c3743-94f0-5c6c-b10d-f63c3e485d1b]: Ps 74,2

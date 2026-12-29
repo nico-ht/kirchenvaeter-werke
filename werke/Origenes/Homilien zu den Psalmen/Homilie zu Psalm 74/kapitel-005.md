@@ -1,0 +1,17 @@
+# Homilie zu Psalm 74 – Kapitel 5: Wie ein Kelch zugleich unvermischt und voll Mischung sein kann und weshalb alle Sünder der Erde daraus trinken
+
+Autor: Origenes
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-homilie-zu-psalm-74#kapitel-cb7ea382-4dd1-4b4f-4cf1-08df64c3c1dd).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+„Ein Kelch also ist in der Hand des Herrn von unvermischtem Wein, voll Mischung, und er goss aus diesem in jenen\.[^bible-9fe8ee4b-7cda-5df8-9da3-bc48217599bc]“ Denn wir sollen nicht nur das Schlechte empfangen, sondern es muss aus diesem Kelch in jenen Kelch gegossen werden, damit wir Sünder etwas trinken, das „voll Mischung“ ist\. Schon einer vor mir hat gefragt: Wenn es voll Mischung ist, wie kann es dann unvermischt sein? Und wenn es unvermischt ist, wie kann es dann voll Mischung sein? Schau aber, ob man das Gesagte nicht so verstehen kann: Auch wir pflegen bei einem gewöhnlichen Trinkbecher zu sagen: „Du hast ihn ziemlich unvermischt gemischt“ oder „Du hast ihn stark gemischt“, wenn jemand nur wenig Wasser, aber mehr Wein hineingegossen hat – und so gibt es sehr wohl ein unvermischt Gemischtes\! Unter denen, die trinken, mischen die einen stärker, die anderen nicht so stark\. Alle Sünder also, weil sie irgendwann auch etwas Gutes getan haben, trinken nicht einfach reines Unvermischtes, sondern eine starke Mischung\. Jene aber, die mehr vom Besseren getan haben, trinken, wenn sie den Kelch ihrer Sünde trinken, keine starke Mischung, sondern – wenn man es so nennen darf – eine gut gemilderte oder schwache Mischung\. Jedenfalls entsteht diese Mischung aus nichts anderem als aus unseren Taten\. Und wie Heilmittel miteinander vermengt werden und sich nach dem Verhältnis ihrer Menge und Beschaffenheit alles zu einem einzigen verbindet und die zusammengesetzte Arznei die verschiedenen Eigenschaften erkennen lässt, so kommt notwendig in dem Kelch, den wir trinken werden, die Art jeder einzelnen unserer Sünden und jedes unnützen Wortes zum Vorschein\. Denn ganz gewiss kommt auch das unnütze Wort ins Gericht[^bible-25c1621d-409b-5790-a383-422e7a044316], ebenso üble Nachrede, Beschimpfung und alles, was immer wir tun\.
+
+„Denn ein Kelch ist in der Hand des Herrn von unvermischtem Wein, voll Mischung, und er goss aus diesem in jenen, doch seine Hefe wurde nicht ausgeleert\.[^bible-9fe8ee4b-7cda-5df8-9da3-bc48217599bc]“ Denn der Zorn ist uns nicht als fester Anteil zugeteilt: Wenn wir nicht sündigen, gibt es keine Hefe\. „Es werden alle Sünder der Erde trinken[^bible-9fe8ee4b-7cda-5df8-9da3-bc48217599bc]“ – nicht manche ja und manche nein, sondern alle Sünder\. Was hat aber hier das Wort „der Erde“ zu bedeuten? Denn er sagt nicht einfach „alle Sünder werden trinken“, sondern „der Erde“\. Vielleicht werden ja die Sünder der Erde vom Kelch des unvermischten Weins trinken, der voll Mischung ist, weil niemand auf der Erde das Unvermischte ganz ohne Beimischung hat\. Die feindliche Macht hingegen trinkt nicht mehr von unvermischtem Wein, der voll Mischung ist, sondern trinkt von der völlig unvermischten Bosheit\!
+
+## Bibelverweise
+
+[^bible-25c1621d-409b-5790-a383-422e7a044316]: Mt 12,36
+[^bible-9fe8ee4b-7cda-5df8-9da3-bc48217599bc]: Ps 74,9
