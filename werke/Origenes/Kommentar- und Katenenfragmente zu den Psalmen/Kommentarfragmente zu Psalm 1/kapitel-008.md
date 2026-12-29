@@ -1,10 +1,10 @@
-# Psalm 1 – Kapitel 8
+# Kommentarfragmente zu Psalm 1 – Kapitel 8: Gott kennt Christus als Weg der Gerechten, nicht aber das Böse, das seiner Erkenntnis unwürdig ist
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-1#kapitel-38bd97e8-5be7-4aa7-2fcd-08dd75e46160).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-1#kapitel-38bd97e8-5be7-4aa7-2fcd-08dd75e46160).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Denn der Herr kennt den Weg der Gerechten, doch der Weg der Gottlosen geht zugrunde\.“[^bible-b41b23da-7e1a-4da5-b038-b4089d90314b]

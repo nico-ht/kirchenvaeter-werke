@@ -1,10 +1,10 @@
-# Psalm 1 – Kapitel 7: Die Auferstehung bewahrt die Form des Körpers, nicht seine ursprüngliche Materie
+# Kommentarfragmente zu Psalm 1 – Kapitel 7: Die Auferstehung bewahrt die Form des Körpers, nicht seine ursprüngliche Materie
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-1#kapitel-4eb386e3-a490-4e83-2fcc-08dd75e46160).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-1#kapitel-4eb386e3-a490-4e83-2fcc-08dd75e46160).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 Als Folge dieses Abschnitts denken die einfacheren Gläubigen in ihrer Eifrigkeit, dass die Gottlosen nicht an der Auferstehung teilnehmen werden, da sie nicht in der Lage sind, klar zu erklären, was sie unter der Auferstehung verstehen und welche Art von Gericht sie sich vorstellen\. Obwohl sie sich anmaßen, zu diesen Dingen eine Meinung abzugeben, wird bei näherer Untersuchung offenbar, dass sie die nachfolgenden Konsequenzen nicht aufrechterhalten können\. Wenn wir fragen, auf welchen Teil von ihnen sich die Auferstehung bezieht, antworten sie: „auf die Körper, die wir jetzt um uns haben\.“ Wenn wir dann zusätzlich fragen, ob sich die Auferstehung auf ihr ganzes Wesen bezieht, sagen sie vor einer genauen Prüfung, dass sie sich auf das Ganze bezieht\. Doch wenn wir ihrer Unschuld entgegenkommen und eine weitere Schwierigkeit aufwerfen, nämlich ob das Blut, das in den Adern fließt, das Fleisch und die Haare, die sie jemals hatten, auferstehen werden oder nur das Fleisch und die Haare, die beim Tod betroffen sind, flüchten sie zu der Position, dass Gott tun kann, was Er will\.

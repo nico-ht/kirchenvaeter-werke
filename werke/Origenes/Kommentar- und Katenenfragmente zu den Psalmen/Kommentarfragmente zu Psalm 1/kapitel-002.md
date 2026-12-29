@@ -1,10 +1,10 @@
-# Psalm 1 – Kapitel 2
+# Kommentarfragmente zu Psalm 1 – Kapitel 2: Gottlose bekennen die Wahrheit nicht, Sünder leben ihr zuwider, Spötter halten Irrlehren für wahr
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-1#kapitel-ae4dd232-3c75-4189-2fc7-08dd75e46160).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-1#kapitel-ae4dd232-3c75-4189-2fc7-08dd75e46160).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „nicht

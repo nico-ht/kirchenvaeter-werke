@@ -1,10 +1,10 @@
-# Psalm 1 – Kapitel 4
+# Kommentarfragmente zu Psalm 1 – Kapitel 4: Christus als Baum des Lebens: Seine Früchte und Blätter nähren nach der Aufnahmefähigkeit der Menschen
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-1#kapitel-fe815df7-6722-41f9-2fc9-08dd75e46160).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-1#kapitel-fe815df7-6722-41f9-2fc9-08dd75e46160).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Und er wird sein wie der Baum, gepflanzt an den Wasserläufen, der seine Frucht gibt zur rechten Zeit, und dessen Blätter nicht verwelken, und alles, was er tut, gelingt ihm\.“[^bible-eed57d59-1f83-4153-875f-2ff20310d692]

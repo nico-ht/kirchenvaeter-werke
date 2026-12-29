@@ -1,10 +1,10 @@
-# Psalm 1 – Kapitel 1
+# Kommentarfragmente zu Psalm 1 – Kapitel 1: Wer das Böse meidet und das Gute bedenkt und tut, wird selig und dem Einziggezeugten ähnlich
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-1#kapitel-7e1d464a-bb47-40a5-2fc6-08dd75e46160).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-1#kapitel-7e1d464a-bb47-40a5-2fc6-08dd75e46160).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Glückselig der Mann, der nicht dem Rat der Gottlosen folgt\.“[^bible-181c08e9-821e-44b3-ad1f-6ff99077723b]

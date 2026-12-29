@@ -1,10 +1,10 @@
-# Psalm 1
+# Kommentarfragmente zu Psalm 1
 
 Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-1) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-1) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: Wer das Böse meidet und das Gute bedenkt und tut, wird selig und dem Einziggezeugten ähnlich](kapitel-001.md)
 - [Kapitel 2: Gottlose bekennen die Wahrheit nicht, Sünder leben ihr zuwider, Spötter halten Irrlehren für wahr](kapitel-002.md)

@@ -1,10 +1,10 @@
-# Psalm 1 – Kapitel 3
+# Kommentarfragmente zu Psalm 1 – Kapitel 3: Unablässiges Sinnen und Beten heißt, auch in Prüfungen alles nach Gottes Gesetz zu tun
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-1#kapitel-ffa7af0a-dced-4abf-2fc8-08dd75e46160).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-1#kapitel-ffa7af0a-dced-4abf-2fc8-08dd75e46160).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Sondern an dem Gesetz des Herrn hat er sein Gefallen, und
