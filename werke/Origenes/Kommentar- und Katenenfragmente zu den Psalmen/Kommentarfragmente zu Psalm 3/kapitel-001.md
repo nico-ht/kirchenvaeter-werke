@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 1: David steht für Christus; Absalom wird als Bild des Judas oder des Teufels gedeutet
+# Kommentarfragmente zu Psalm 3 – Kapitel 1: David steht für Christus; Absalom wird als Bild des Judas oder des Teufels gedeutet
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-01a4318b-9190-4561-5f6e-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-01a4318b-9190-4561-5f6e-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 Ein Psalm Davids, als er vor dem Angesicht seines Sohnes Absalom floh\.

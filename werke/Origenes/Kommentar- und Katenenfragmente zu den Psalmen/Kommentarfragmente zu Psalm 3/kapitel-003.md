@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 3: Die Ehre des Heiligen liegt nicht in irdischen Vorzügen, sondern in Gott, dem er vertraut
+# Kommentarfragmente zu Psalm 3 – Kapitel 3: Die Ehre des Heiligen liegt nicht in irdischen Vorzügen, sondern in Gott, dem er vertraut
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-73f6e7bb-a2e0-41b9-5f70-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-73f6e7bb-a2e0-41b9-5f70-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Doch du,

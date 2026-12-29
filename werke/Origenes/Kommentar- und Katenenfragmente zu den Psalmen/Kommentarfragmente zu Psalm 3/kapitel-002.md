@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 2: Davids Klage gilt Christus und den Gerechten, denen Gott durch Bedrängnis Herrlichkeit ermöglicht
+# Kommentarfragmente zu Psalm 3 – Kapitel 2: Davids Klage gilt Christus und den Gerechten, denen Gott durch Bedrängnis Herrlichkeit ermöglicht
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-64ff0c31-bdf9-4eaf-5f6f-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-64ff0c31-bdf9-4eaf-5f6f-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „O Herr,

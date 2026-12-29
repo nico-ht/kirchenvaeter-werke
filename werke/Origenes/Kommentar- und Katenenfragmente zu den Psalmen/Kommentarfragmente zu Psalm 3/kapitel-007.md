@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 7: Der vollkommene Hass auf Gottes Feinde gilt den Übeln in den Menschen, nicht den Menschen selbst
+# Kommentarfragmente zu Psalm 3 – Kapitel 7: Der vollkommene Hass auf Gottes Feinde gilt den Übeln in den Menschen, nicht den Menschen selbst
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-5649bf82-3b9d-4510-5f74-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-5649bf82-3b9d-4510-5f74-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Steh auf,

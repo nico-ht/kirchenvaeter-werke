@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 5: Christi Todesschlaf ist keine Untätigkeit seiner Seele: Er predigt den Geistern im Gefängnis
+# Kommentarfragmente zu Psalm 3 – Kapitel 5: Christi Todesschlaf ist keine Untätigkeit seiner Seele: Er predigt den Geistern im Gefängnis
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-cccab0d6-0720-407d-5f72-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-cccab0d6-0720-407d-5f72-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Ich legte mich nieder und schlief ein; ich erwachte, denn der Herr stützt mich\.“[^bible-f9c0a369-2710-41d3-8f76-7ca4261f98ab]

@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 8: Rettung kommt vom Herrn, nicht von Menschen; sein Volk empfängt geistlichen Segen in Christus
+# Kommentarfragmente zu Psalm 3 – Kapitel 8: Rettung kommt vom Herrn, nicht von Menschen; sein Volk empfängt geistlichen Segen in Christus
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-291a4f52-4a1a-44b7-5f75-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-291a4f52-4a1a-44b7-5f75-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Beim Herrn

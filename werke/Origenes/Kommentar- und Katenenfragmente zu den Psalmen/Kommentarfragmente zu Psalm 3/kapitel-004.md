@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 4: Der Gebetsruf des Psalms ist die Stimme der Seele und wird vom Himmel her erhört
+# Kommentarfragmente zu Psalm 3 – Kapitel 4: Der Gebetsruf des Psalms ist die Stimme der Seele und wird vom Himmel her erhört
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-dcac22b6-8dfb-4602-5f71-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-dcac22b6-8dfb-4602-5f71-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Mit lauter Stimme rief ich zum Herrn, und Er erhörte mich von Seinem heiligen Berg\.“[^bible-77fcddba-beb5-42ff-a3b2-dc8ef7a432eb]

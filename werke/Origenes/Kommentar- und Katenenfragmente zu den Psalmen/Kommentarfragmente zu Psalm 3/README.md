@@ -1,10 +1,10 @@
-# Psalm 3
+# Kommentarfragmente zu Psalm 3
 
 Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - [Kapitel 1: David steht für Christus; Absalom wird als Bild des Judas oder des Teufels gedeutet](kapitel-001.md)
 - [Kapitel 2: Davids Klage gilt Christus und den Gerechten, denen Gott durch Bedrängnis Herrlichkeit ermöglicht](kapitel-002.md)

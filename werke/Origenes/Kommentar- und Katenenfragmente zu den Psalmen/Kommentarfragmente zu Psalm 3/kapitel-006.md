@@ -1,10 +1,10 @@
-# Psalm 3 – Kapitel 6: Vertrauen auf Gott macht furchtlos vor feindlichen Menschen und Angriffen auf die Seele
+# Kommentarfragmente zu Psalm 3 – Kapitel 6: Vertrauen auf Gott macht furchtlos vor feindlichen Menschen und Angriffen auf die Seele
 
 Autor: Origenes
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/psalm-3#kapitel-351ed529-a860-46bf-5f73-08ddb4113b68).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/origenes/origenes-kommentarfragmente-zu-psalm-3#kapitel-351ed529-a860-46bf-5f73-08ddb4113b68).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
 „Ich werde
