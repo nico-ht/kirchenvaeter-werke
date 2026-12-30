@@ -1,0 +1,26 @@
+# Warum man Lebende und Tote nicht verfluchen soll – Kapitel 2: Das Evangelium gebietet selbstlose Nächstenliebe, während das Anathema Menschen dem Teufel ausliefert
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/pseudo-chrysostomus-warum-man-lebende-und-tote-nicht-verfluchen-soll#kapitel-10271c99-f619-42b0-5942-08df64c029e0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wehe über dieses Elend, wehe\! „Wie viele Gerechte und Propheten haben sich danach gesehnt zu sehen, was wir gesehen haben, und sahen es nicht, und zu hören, was wir gehört haben, und hörten es nicht[^bible-c81c0e09-3f3b-5e42-8ce4-5dd7887a737b]“ – und wir treiben Spott damit\! „Gebt acht auf das Gehörte[^bible-0d322f0b-96eb-5b66-ae62-e6484c905819]“, ich bitte euch, „damit wir nicht etwa vorbeitreiben\! Denn wenn schon das durch Engel gesprochene Wort feststand und jede Übertretung und jeder Ungehorsam gerechte Vergeltung empfing, wie wollen wir entkommen, wenn wir eine so große Rettung vernachlässigen?[^bible-0d322f0b-96eb-5b66-ae62-e6484c905819]“ Sag doch: Was ist das Ziel des Evangeliums der Gnade, wozu kam der Sohn Gottes im Fleisch? Etwa damit wir „einander beißen und auffressen[^bible-83ba0c62-8ce3-55bc-a8d5-04f4d45b12e8]“? Doch gerade alles, was von Christus kommt, ist vollkommener als die Ordnung des Gesetzes und fordert von uns noch größere Liebe\! Dort heißt es: „Du sollst deinen Nächsten lieben wie dich selbst[^bible-8e06615f-8470-5873-8d2e-571e098aee06]“, hier aber sogar, für den Nächsten zu sterben\. Höre Christus selbst sagen: „Ein Mensch ging von Jerusalem hinab nach Jericho und fiel unter Räuber, die ihn auszogen, zusammenschlugen und fortgingen, indem sie ihn halbtot liegen ließen\. Zufällig ging ein Priester jenen Weg hinab, sah ihn und ging vorüber\. Ebenso kam ein Levit an die Stelle, sah ihn und ging vorüber\. Ein Samariter aber kam an die Stelle, sah ihn und hatte Erbarmen\. Er trat hinzu, verband seine Wunden und goss Öl und Wein darauf\. Dann hob er ihn auf sein eigenes Tier, brachte ihn in eine Herberge und sorgte für ihn\. Am nächsten Tag zog er zwei Denare heraus, gab sie dem Wirt und sagte: ‚Sorge für ihn, und was du darüber hinaus aufwendest, werde ich dir erstatten, wenn ich zurückkomme\.‘ Wer von diesen dreien, meinst du, ist dem zum Nächsten geworden, der unter die Räuber fiel? Er antwortete: ‚Der ihm Barmherzigkeit erwies\.‘ Da sagte Jesus zu ihm: ‚Geh hin und handle ebenso\!‘[^bible-feb32107-0dc4-57a5-8f2b-4ca37a76590f]“ Welch ein Wunder\! Nicht den Priester, nicht den Leviten nannte er Nächsten, sondern jenen wegen seiner Lehre von den Judäern Ausgestoßenen – ich meine den Samariter, den Fremden, der so viel lästerte –, allein ihn nannte er Nächsten, weil bei ihm Erbarmen gefunden wurde\. Das sind die Worte des Sohnes Gottes, und als er kam, hat er sie auch durch seine eigenen Taten bewiesen: Er starb nicht nur für Freunde und die Seinen, sondern für Feinde, für Tyrannen, für Betrüger, für Hassende, für die, die ihn kreuzigten – von denen er schon vor Grundlegung der Welt wusste, wie sie sein würden, und die er trotz dieses Vorherwissens erschuf, weil seine Güte sein Vorherwissen besiegte\. Für sie vergoss er sein eigenes Blut, für sie nahm er die Schlachtung auf sich\. Denn er sagt: „Das Brot ist mein Fleisch, das ich für das Leben der Welt geben werde[^bible-9e1409cf-cd81-54fb-b9fc-2bf9a1de6a8f]\.“ Auch Paulus schreibt: „Denn wenn wir als Feinde mit Gott versöhnt wurden durch den Tod seines Sohnes[^bible-d8748768-738a-5e44-911d-1eb379d874cc]“, und im Hebräerbrief sagt er, dass er „für jeden den Tod geschmeckt hat[^bible-f20f1968-a334-5c3e-9b34-4a42845e69a8]“\.
+
+Wenn also das alles von ihm geschehen ist und die Kirche diesem Vorbild folgt, indem sie jeden Tag für alle Menschen Fürbitte darbringt – wie wagst du es dann, solche Worte auszusprechen?
+
+Sag mir doch: Was ist das überhaupt, was du „Anathema“ nennst? Bedenke, was du sagst\! Weißt du, was du aussprichst, kennst du die Tragweite dieses Wortes? Zwar findest du in der gottgehauchten Schrift über Jericho gesagt: „Und du sollst die ganze Stadt dem Herrn, deinem Gott, weihen[^bible-fc988128-a259-54d6-b77b-c026abe4b829]\.“ Und auch bei uns gilt bis heute allgemein der Sprachgebrauch: „Der und der hat dies gestiftet und die Weihegabe an diesen Ort gebracht\.“ Ist es etwa dieses Anathema? Nein, jenes steht ja im guten Sinn für das Weihen an Gott\! Was bedeutet also das Anathema, das du aussprichst, anderes als: „Dieser sei dem Teufel geweiht, habe keinen Raum mehr zur Rettung und werde von Christus geschieden“?
+
+## Bibelverweise
+
+[^bible-0d322f0b-96eb-5b66-ae62-e6484c905819]: Hebr 2,1–Hebr 2,3
+[^bible-83ba0c62-8ce3-55bc-a8d5-04f4d45b12e8]: Gal 5,15
+[^bible-8e06615f-8470-5873-8d2e-571e098aee06]: Lev 19,18
+[^bible-9e1409cf-cd81-54fb-b9fc-2bf9a1de6a8f]: Joh 6,51
+[^bible-c81c0e09-3f3b-5e42-8ce4-5dd7887a737b]: Mt 13,17
+[^bible-d8748768-738a-5e44-911d-1eb379d874cc]: Röm 5,10
+[^bible-f20f1968-a334-5c3e-9b34-4a42845e69a8]: Hebr 2,9
+[^bible-fc988128-a259-54d6-b77b-c026abe4b829]: Jos 6,17
+[^bible-feb32107-0dc4-57a5-8f2b-4ca37a76590f]: Lk 10,30–Lk 10,37
