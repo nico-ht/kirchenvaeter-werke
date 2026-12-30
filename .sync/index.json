@@ -469,6 +469,20 @@
     "contentRevision": "sha256:d34ebbe8e5431891b81670ddcd7b3071e0fdae31c1cdd32b93703db92e6cc3ae"
   },
   {
+    "workId": "3606893d-955e-4cd4-d85f-08df64c01fd2",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Über den Tod seines Bruders Satyrus, Buch 1",
+    "directory": "werke/Ambrosius von Mailand/Über den Tod seines Bruders Satyrus/Über den Tod seines Bruders Satyrus, Buch 1",
+    "contentRevision": "sha256:aab0af1325fc686d262b14cba23e7c91685e80a9a0c9a53886b60533dfa7d180"
+  },
+  {
+    "workId": "f45022e3-0ab5-4e75-d860-08df64c01fd2",
+    "authorName": "Ambrosius von Mailand",
+    "title": "Über den Tod seines Bruders Satyrus, Buch 2",
+    "directory": "werke/Ambrosius von Mailand/Über den Tod seines Bruders Satyrus/Über den Tod seines Bruders Satyrus, Buch 2",
+    "contentRevision": "sha256:a69a99192d00113d8268f0fbbac8c167943dc7f5b879a1ab0b92f9349ab7bf69"
+  },
+  {
     "workId": "a3eedf32-b5ec-4148-9d68-08df57c4ebf2",
     "authorName": "Ambrosius von Mailand",
     "title": "Über die Jungfräulichkeit (De virginitate)",
@@ -1204,11 +1218,39 @@
     "contentRevision": "sha256:23d3eddea039b3ddaa81a2d1159c3daed7c9330b936013eb38fc2a4f0bc27cf1"
   },
   {
+    "workId": "28231cb4-a730-4dc9-775a-08df6519a7f4",
+    "authorName": "Augustinus",
+    "title": "Predigt 35 – Wer trägt die Schuld?",
+    "directory": "werke/Augustinus/Predigten/Predigt 35 – Wer trägt die Schuld",
+    "contentRevision": "sha256:99a7b478825dc03cc438c16a2668c5ef8ca87ba698f8fb292c420ca4d897e61a"
+  },
+  {
     "workId": "7186a690-6a2e-47a4-ef7a-08df374b6d26",
     "authorName": "Augustinus",
     "title": "Predigt 363 – Über den Lobgesang des Exodus",
     "directory": "werke/Augustinus/Predigten/Predigt 363 – Über den Lobgesang des Exodus",
     "contentRevision": "sha256:8bf56dd86f4a0ea922b89b7a0ca15e4405b89fffaaf58b103c1786e144532bff"
+  },
+  {
+    "workId": "22f9cc42-4ac6-4b71-7757-08df6519a7f4",
+    "authorName": "Augustinus",
+    "title": "Predigt 39 – Die Umkehr nicht aufschieben",
+    "directory": "werke/Augustinus/Predigten/Predigt 39 – Die Umkehr nicht aufschieben",
+    "contentRevision": "sha256:857f131e3fd19087fc0a5ac10620e2eedab2ec442eb09795abcd261f0879458f"
+  },
+  {
+    "workId": "1a409d4b-3f2d-4d02-7759-08df6519a7f4",
+    "authorName": "Augustinus",
+    "title": "Predigt 40 – Über Verzweiflung und falsche Sicherheit",
+    "directory": "werke/Augustinus/Predigten/Predigt 40 – Über Verzweiflung und falsche Sicherheit",
+    "contentRevision": "sha256:2499e5293545cd1d4e7a345c2e6e0515f98e4fa510b393492cfc645ae136a2ec"
+  },
+  {
+    "workId": "363c3f89-f131-4958-7752-08df6519a7f4",
+    "authorName": "Augustinus",
+    "title": "Predigt 43 – Glauben und verstehen",
+    "directory": "werke/Augustinus/Predigten/Predigt 43 – Glauben und verstehen",
+    "contentRevision": "sha256:7f26f5d100a68339712b3697ddffc409501a277946f82dfdc2c0fb8ddf7f8e75"
   },
   {
     "workId": "09d6781f-263f-4f19-61a0-08df382da9a2",
@@ -5502,11 +5544,18 @@
     "contentRevision": "sha256:9e0854041fa2b51f64acb6b1ae6f480d3a1b7a7ed17535219eafbbe9a0e3c68a"
   },
   {
+    "workId": "658bcd82-ab2a-49e4-a631-cb8fa32a6898",
+    "authorName": "Gregor von Nazianz",
+    "title": "Von Nicobulus an seinen Sohn",
+    "directory": "werke/Gregor von Nazianz/Gedichte über andere/Von Nicobulus an seinen Sohn",
+    "contentRevision": "sha256:4150650727fbd0e02172b73b654ffc1be7b20f517b1a0924269fced36d7f3fbe"
+  },
+  {
     "workId": "b4296b24-037d-4a6b-eb06-08defeb9d027",
     "authorName": "Gregor von Nazianz",
     "title": "Von Nicobulus an seinen Vater",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/Von Nicobulus an seinen Vater",
-    "contentRevision": "sha256:19d4caa0f8d347f83acf4f14a65feab5c0f5ed723734f322dd82fc5c9d765fcd"
+    "contentRevision": "sha256:ac13953376ac873cdddf01e31573ad70f9dee7327dbf15a61f448737c7408070"
   },
   {
     "workId": "52be7b44-dc87-4b6c-ef03-08df6024e7d4",
@@ -5871,6 +5920,13 @@
     "title": "Verspottung der heidnischen Philosophen",
     "directory": "werke/Hermias/Verspottung der heidnischen Philosophen",
     "contentRevision": "sha256:6712434865ad2c229cb1bdc5787a71c3a92e90ab4b5efd469ee4745cfcb9399d"
+  },
+  {
+    "workId": "d9e92182-0eb3-4133-7758-08df6519a7f4",
+    "authorName": "Hesychius von Jerusalem",
+    "title": "Auslegung der Psalmenüberschriften",
+    "directory": "werke/Hesychius von Jerusalem/Auslegung der Psalmenüberschriften",
+    "contentRevision": "sha256:b9b6e0123ca7e7c65d4f2ec3a863d6e091260c0f4a04058fe04603f99b1032f2"
   },
   {
     "workId": "cabb238d-c412-457d-eefe-08df6024e7d4",
@@ -8865,8 +8921,8 @@
     "workId": "412a7110-5f74-4d4d-5552-08df639fc156",
     "authorName": "Johannes Chrysostomus",
     "title": "Denen, die Gott lieben, wirkt alles zum Guten",
-    "directory": "werke/Johannes Chrysostomus/Denen, die Gott lieben, wirkt alles zum Guten",
-    "contentRevision": "sha256:327342015048b7f05f0bff06b432cfdfb7c8bcc91894204b351b8c02f409d435"
+    "directory": "werke/Johannes Chrysostomus/Einzelne Predigten/Denen, die Gott lieben, wirkt alles zum Guten",
+    "contentRevision": "sha256:d43ac3c7d481d4221a41b3296de95a1b4757f73adb2d44e952388e1d9969f263"
   },
   {
     "workId": "29ea4b1e-ee0c-4404-5ba0-08df27871084",
@@ -8886,8 +8942,8 @@
     "workId": "0d11d498-a507-4212-5553-08df639fc156",
     "authorName": "Johannes Chrysostomus",
     "title": "Ertragt ein wenig Torheit von mir",
-    "directory": "werke/Johannes Chrysostomus/Ertragt ein wenig Torheit von mir",
-    "contentRevision": "sha256:b99fc76f90c88a521bcd5022e5abe4c1009283eea65ff24a617acf48c07efa9a"
+    "directory": "werke/Johannes Chrysostomus/Einzelne Predigten/Ertragt ein wenig Torheit von mir",
+    "contentRevision": "sha256:c55a8f4581e0634264efa0c165d4e5e57f85e4e0a13e0995ca8504edbbc5cf42"
   },
   {
     "workId": "e49f9c44-087c-4910-68b2-08dd1182264d",
@@ -8932,6 +8988,13 @@
     "contentRevision": "sha256:6537efc28e002f322e97ea6f3e455e224b9450874bfbcd789efcaec646d681c0"
   },
   {
+    "workId": "c0d6bd06-a5f4-4229-d863-08df64c01fd2",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Ich schaffe Licht und Finsternis – zu Jesaja 45,7",
+    "directory": "werke/Johannes Chrysostomus/Ich schaffe Licht und Finsternis – zu Jesaja 45,7",
+    "contentRevision": "sha256:d3d21210f3350f0a3af5ec8321ca87c5df8efd2123c33b66f998739036faba9a"
+  },
+  {
     "workId": "5b4a3468-c12e-4c7c-dfb4-08df218848c7",
     "authorName": "Johannes Chrysostomus",
     "title": "Kommentar zu Jesaja",
@@ -8944,6 +9007,13 @@
     "title": "Lobrede auf Ignatius",
     "directory": "werke/Johannes Chrysostomus/Einzelne Predigten/Lobrede auf Ignatius",
     "contentRevision": "sha256:4f678c0c5ba447d3a45bca88b4aff128aa7d8dd5529ef00c501bc4aa9de19580"
+  },
+  {
+    "workId": "8dcbb726-0a88-4e51-d865-08df64c01fd2",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Ob zum Vorwand oder in Wahrheit – zu Philipper 1,18",
+    "directory": "werke/Johannes Chrysostomus/Ob zum Vorwand oder in Wahrheit – zu Philipper 1,18",
+    "contentRevision": "sha256:05b2d3a4a85b97ec525a9eb4f566a938d576fccb3ba624ba1ec2e098b9b1b222"
   },
   {
     "workId": "30d461dd-30c6-46b5-37ae-08ddb03426f1",
@@ -12208,6 +12278,13 @@
     "contentRevision": "sha256:d4e760b3ea460bbb1e1a479d98fcb5cb9fc17a1a505e513d5d6c226459865b07"
   },
   {
+    "workId": "773ed220-3e4f-4dd0-774f-08df6519a7f4",
+    "authorName": "Petrus Chrysologus",
+    "title": "1. Predigt über den Aufbruch des jüngeren Sohnes",
+    "directory": "werke/Petrus Chrysologus/Predigten/1. Predigt über den Aufbruch des jüngeren Sohnes",
+    "contentRevision": "sha256:2269dcce640c20545e5e7229c23b27e99bc33f7734a4a59758e51a6f97893ab9"
+  },
+  {
     "workId": "49aa58ee-ab42-4e41-02ce-08df3837a918",
     "authorName": "Petrus Chrysologus",
     "title": "11. Predigt über das Fasten und die Versuchungen Christi",
@@ -12348,6 +12425,13 @@
     "contentRevision": "sha256:5e3d2ad858dbb36f02ef80d50d58d3a084d0473fbfc50be48c54889c7b49107a"
   },
   {
+    "workId": "421133cd-ecd6-43b4-7750-08df6519a7f4",
+    "authorName": "Petrus Chrysologus",
+    "title": "2. Predigt über die Umkehr des jüngeren Sohnes",
+    "directory": "werke/Petrus Chrysologus/Predigten/2. Predigt über die Umkehr des jüngeren Sohnes",
+    "contentRevision": "sha256:43fa43c7c2bf3e886beeee624c587fe982ae91d79ed0016e790b5daa08d2e9a9"
+  },
+  {
     "workId": "bfd91fa7-2e61-4000-02d4-08df3837a918",
     "authorName": "Petrus Chrysologus",
     "title": "20. Predigt über die Stillung des Sturms",
@@ -12367,6 +12451,13 @@
     "title": "29. Predigt über die Berufung des Matthäus",
     "directory": "werke/Petrus Chrysologus/Predigten/29. Predigt über die Berufung des Matthäus",
     "contentRevision": "sha256:0f30b91e11fcc465b5896a45e8345e0ace8e1fa8bdd0f8b5ad09b562ba293899"
+  },
+  {
+    "workId": "4045969f-a51d-4a00-7751-08df6519a7f4",
+    "authorName": "Petrus Chrysologus",
+    "title": "3. Predigt über die Heimkehr des jüngeren Sohnes",
+    "directory": "werke/Petrus Chrysologus/Predigten/3. Predigt über die Heimkehr des jüngeren Sohnes",
+    "contentRevision": "sha256:827c0fd5db88226d532b894332d0f5243cfb15cd29ff1fdd45656a090c670e68"
   },
   {
     "workId": "b56bbe53-6f09-4775-02d7-08df3837a918",
@@ -12404,6 +12495,13 @@
     "contentRevision": "sha256:c56664b94a5cd2c56e68e7c368eba2be350b715ca5cf4dc3683aa11330aa59be"
   },
   {
+    "workId": "40481d96-9065-4416-7753-08df6519a7f4",
+    "authorName": "Petrus Chrysologus",
+    "title": "4. Predigt über den Neid des älteren Sohnes",
+    "directory": "werke/Petrus Chrysologus/Predigten/4. Predigt über den Neid des älteren Sohnes",
+    "contentRevision": "sha256:7d488cef1d6c265e5224994d8f0ae1d4c28b5af88c93ddf5a74b0c196f4ddfbf"
+  },
+  {
     "workId": "f5efa233-de1d-49ec-6122-08df2a82baf6",
     "authorName": "Petrus Chrysologus",
     "title": "43. Predigt über Gebet, Fasten und Barmherzigkeit",
@@ -12432,6 +12530,13 @@
     "contentRevision": "sha256:c9fffe05e307722ba9c7aad936c3e4e4ab2b6fcc267697717b599e8b3377ea7c"
   },
   {
+    "workId": "c76b83d0-ba05-4a48-7754-08df6519a7f4",
+    "authorName": "Petrus Chrysologus",
+    "title": "5. Predigt über die beiden Söhne als Bild der Juden und Heiden",
+    "directory": "werke/Petrus Chrysologus/Predigten/5. Predigt über die beiden Söhne als Bild der Juden und Heiden",
+    "contentRevision": "sha256:4e862cb7341aaae068a81c868e3a3957f68f3655b08cb04f7b982e493fc6ce12"
+  },
+  {
     "workId": "c5617848-bc3f-4802-02dd-08df3837a918",
     "authorName": "Petrus Chrysologus",
     "title": "50. Predigt über die Heilung des Gelähmten",
@@ -12444,6 +12549,13 @@
     "title": "53. Predigt über den Frieden",
     "directory": "werke/Petrus Chrysologus/Predigten/53. Predigt über den Frieden",
     "contentRevision": "sha256:6674772a1cbd1abfa11d597072bea4215c2c5bff7013de6e9230d810226b4121"
+  },
+  {
+    "workId": "a8cb4381-1cc1-43c0-7755-08df6519a7f4",
+    "authorName": "Petrus Chrysologus",
+    "title": "6. Predigt über die Freude der Gemeinde zu Psalm 99",
+    "directory": "werke/Petrus Chrysologus/Predigten/6. Predigt über die Freude der Gemeinde zu Psalm 99",
+    "contentRevision": "sha256:5e765d6304aef95ccbd51b5c61bba8319793b9fe3045f886f7106c5f1f2ea8c6"
   },
   {
     "workId": "6855a9bb-4fad-442f-02df-08df3837a918",
@@ -14021,6 +14133,20 @@
     "contentRevision": "sha256:c17f8e69b3cd1fc7d7d6bb59ee9b9b2b92a7a51a29533cf9784a4bd0c891698f"
   },
   {
+    "workId": "bc816832-4e77-42e0-5f7c-08df65207dbc",
+    "authorName": "Unbekannt",
+    "title": "Dialog von Adamantius, Teil III",
+    "directory": "werke/Unbekannt/Dialog von Adamantius/Dialog von Adamantius, Teil III",
+    "contentRevision": "sha256:bb0cd1796e27e9256e1db5fa1321c74852b2b56d7a61bc8278b820ba9e62e67a"
+  },
+  {
+    "workId": "1ac72eef-9b1b-4314-5f7d-08df65207dbc",
+    "authorName": "Unbekannt",
+    "title": "Dialog von Adamantius, Teil IV",
+    "directory": "werke/Unbekannt/Dialog von Adamantius/Dialog von Adamantius, Teil IV",
+    "contentRevision": "sha256:89a5bcb0992a9f9ddc4dac15194569ec5a0cbb96e4f4f1e4c1fc7f07a6c6e2d1"
+  },
+  {
     "workId": "c6aeab39-0be4-40c6-59b7-08df5dbddcd4",
     "authorName": "Unbekannt",
     "title": "Die vierzig Hauptstücke der Apostelgeschichte",
@@ -14033,6 +14159,13 @@
     "title": "Die zwölf Missstände der Welt",
     "directory": "werke/Unbekannt/Die zwölf Missstände der Welt",
     "contentRevision": "sha256:1084655ab4b7e5134bc5415087e0a795256693269525d1696cb19d2c14c38add"
+  },
+  {
+    "workId": "629e1ff9-04b4-463c-f5b3-08df651c1d0a",
+    "authorName": "Unbekannt",
+    "title": "Erste Predigt über die Geburt des Herrn",
+    "directory": "werke/Unbekannt/Erste Predigt über die Geburt des Herrn",
+    "contentRevision": "sha256:46544fa86f6ee65962af6a999e1ac6a66f5fa18ef945e142ab745ffbcff6ed17"
   },
   {
     "workId": "bd12d583-26ab-40e6-602d-08df322325b0",
@@ -14061,6 +14194,27 @@
     "title": "Gespräch des Archelaus",
     "directory": "werke/Unbekannt/Gespräch des Archelaus",
     "contentRevision": "sha256:584704adbc53beced909733925d7eb564270b7408c333d50b2c37f547217d6b7"
+  },
+  {
+    "workId": "6dffdfa7-871d-4592-775b-08df6519a7f4",
+    "authorName": "Unbekannt",
+    "title": "Gespräche zwischen Zachäus und Apollonius, Buch 1",
+    "directory": "werke/Unbekannt/Gespräche zwischen Zachäus und Apollonius/Gespräche zwischen Zachäus und Apollonius, Buch 1",
+    "contentRevision": "sha256:60b2e5f0565c061103edf842704377d387dae3a9b55a206973939b0d15fad643"
+  },
+  {
+    "workId": "001328e0-3036-49f0-f5b1-08df651c1d0a",
+    "authorName": "Unbekannt",
+    "title": "Gespräche zwischen Zachäus und Apollonius, Buch 2",
+    "directory": "werke/Unbekannt/Gespräche zwischen Zachäus und Apollonius/Gespräche zwischen Zachäus und Apollonius, Buch 2",
+    "contentRevision": "sha256:95a1a95cc5dbf58747ded11ba8c5660799b208d617a16096bcc547d0b7b3faa8"
+  },
+  {
+    "workId": "807f0ad3-2394-4603-f5b2-08df651c1d0a",
+    "authorName": "Unbekannt",
+    "title": "Gespräche zwischen Zachäus und Apollonius, Buch 3",
+    "directory": "werke/Unbekannt/Gespräche zwischen Zachäus und Apollonius/Gespräche zwischen Zachäus und Apollonius, Buch 3",
+    "contentRevision": "sha256:06593a8219ca4a60f051e9d898ce7c029e9494905c730f6e4395b66acfd4b7af"
   },
   {
     "workId": "dc5cb18b-4051-41b1-5551-08df639fc156",
@@ -14238,6 +14392,13 @@
     "contentRevision": "sha256:82bef95cb4d47a383242f7e8fa33865891f969e12afe9bc9a7386b0b62a48159"
   },
   {
+    "workId": "da1eada1-8e7a-4a18-d864-08df64c01fd2",
+    "authorName": "Unbekannt",
+    "title": "Warum man Lebende und Tote nicht verfluchen soll",
+    "directory": "werke/Unbekannt/Warum man Lebende und Tote nicht verfluchen soll",
+    "contentRevision": "sha256:dfc1fc5ae431a65b76de8431e4c5a8d98b0b79377fbe38a89ed0fa3b31d66c4d"
+  },
+  {
     "workId": "6f3b5214-33d9-413d-eb79-08df52bb1a7c",
     "authorName": "Unbekannt",
     "title": "Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)",
@@ -14252,6 +14413,13 @@
     "contentRevision": "sha256:704d3f58d05ee6de7922273601baaa3c0ae98c0d68fdb544c9a44aafcac94cbd"
   },
   {
+    "workId": "c154dd32-abe6-4ba6-775c-08df6519a7f4",
+    "authorName": "Unbekannt",
+    "title": "Über den vollkommenen Menschen",
+    "directory": "werke/Unbekannt/Über den vollkommenen Menschen",
+    "contentRevision": "sha256:d42135d8fbc4b77671e5f65a3fee9cb2e3369ad973bb943eeabe78dd26b27cee"
+  },
+  {
     "workId": "46fced4c-e016-4e24-3b0d-08df5c89e4e3",
     "authorName": "Unbekannt",
     "title": "Über die Geduld",
@@ -14264,6 +14432,13 @@
     "title": "Über die Herrlichkeit des Martyriums",
     "directory": "werke/Unbekannt/Über die Herrlichkeit des Martyriums",
     "contentRevision": "sha256:3eab17f6225aa82a5b8199fa2a4bc18ef2bc1b53c855cb5844a8b580a9d31ada"
+  },
+  {
+    "workId": "48581ed9-cb10-4a0d-d861-08df64c01fd2",
+    "authorName": "Unbekannt",
+    "title": "Über die Natur der Dinge",
+    "directory": "werke/Unbekannt/Über die Natur der Dinge",
+    "contentRevision": "sha256:2a09188ac89f288dc3a1777cf97720687aadce72ff07359d3d1be289fc985008"
   },
   {
     "workId": "64a33060-1bd5-4f6f-8a60-08df3287fdb0",
@@ -14299,6 +14474,20 @@
     "title": "Über die Wunder der Heiligen Schrift, Buch 3",
     "directory": "werke/Unbekannt/Über die Wunder der Heiligen Schrift/Über die Wunder der Heiligen Schrift, Buch 3",
     "contentRevision": "sha256:dc359963f20734d53e04a2be93510e0ce8dec5c7e32849e2e6fc46356cdff2eb"
+  },
+  {
+    "workId": "3f5c4dbc-57d1-41bf-7756-08df6519a7f4",
+    "authorName": "Unbekannt",
+    "title": "Über die hundertfache, sechzigfache und dreißigfache Frucht",
+    "directory": "werke/Unbekannt/Über die hundertfache, sechzigfache und dreißigfache Frucht",
+    "contentRevision": "sha256:1af22ac705898d04bd2e1e049d6053256c33a53c56325e5114632fe4fd68b4d9"
+  },
+  {
+    "workId": "22b87979-6e39-4df9-d862-08df64c01fd2",
+    "authorName": "Unbekannt",
+    "title": "Über vollkommene Liebe, Vergeltung und Reue",
+    "directory": "werke/Unbekannt/Über vollkommene Liebe, Vergeltung und Reue",
+    "contentRevision": "sha256:98c39f1e9bc757e1165b4984ee446076e02a7d2b32ba7c98605f9dca6385f5aa"
   },
   {
     "workId": "54b3a6cd-5f02-49a9-eb45-08df52bb1a7c",

@@ -8,6 +8,12 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werke
 
+- [1. Predigt über den Aufbruch des jüngeren Sohnes](1.%20Predigt%20%C3%BCber%20den%20Aufbruch%20des%20j%C3%BCngeren%20Sohnes/) · 1 Kapitel
+- [2. Predigt über die Umkehr des jüngeren Sohnes](2.%20Predigt%20%C3%BCber%20die%20Umkehr%20des%20j%C3%BCngeren%20Sohnes/) · 1 Kapitel
+- [3. Predigt über die Heimkehr des jüngeren Sohnes](3.%20Predigt%20%C3%BCber%20die%20Heimkehr%20des%20j%C3%BCngeren%20Sohnes/) · 1 Kapitel
+- [4. Predigt über den Neid des älteren Sohnes](4.%20Predigt%20%C3%BCber%20den%20Neid%20des%20%C3%A4lteren%20Sohnes/) · 1 Kapitel
+- [5. Predigt über die beiden Söhne als Bild der Juden und Heiden](5.%20Predigt%20%C3%BCber%20die%20beiden%20S%C3%B6hne%20als%20Bild%20der%20Juden%20und%20Heiden/) · 1 Kapitel
+- [6. Predigt über die Freude der Gemeinde zu Psalm 99](6.%20Predigt%20%C3%BCber%20die%20Freude%20der%20Gemeinde%20zu%20Psalm%2099/) · 1 Kapitel
 - [7. Predigt über Heuchelei und Almosen](7.%20Predigt%20%C3%BCber%20Heuchelei%20und%20Almosen/) · 1 Kapitel
 - [8. Predigt über Fasten und Almosen](8.%20Predigt%20%C3%BCber%20Fasten%20und%20Almosen/) · 1 Kapitel
 - [9. Predigt über das Wort: Habt acht, eure Gerechtigkeit nicht vor den Menschen zu üben](9.%20Predigt%20%C3%BCber%20das%20Wort%20Habt%20acht%2C%20eure%20Gerechtigkeit%20nicht%20vor%20den%20Menschen%20zu%20%C3%BCben/) · 1 Kapitel

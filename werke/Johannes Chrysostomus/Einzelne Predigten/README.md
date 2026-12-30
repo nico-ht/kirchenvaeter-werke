@@ -8,7 +8,9 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werke
 
+- [Denen, die Gott lieben, wirkt alles zum Guten](Denen%2C%20die%20Gott%20lieben%2C%20wirkt%20alles%20zum%20Guten/) · 4 Kapitel
 - [Erste Lobrede auf die Märtyrerin Pelagia](Erste%20Lobrede%20auf%20die%20M%C3%A4rtyrerin%20Pelagia/) · 4 Kapitel
+- [Ertragt ein wenig Torheit von mir](Ertragt%20ein%20wenig%20Torheit%20von%20mir/) · 10 Kapitel
 - [Gegen die Bekanntmachung der Fehler von Brüdern](Gegen%20die%20Bekanntmachung%20der%20Fehler%20von%20Br%C3%BCdern/) · 12 Kapitel
 - [Homilie über das Wort: Vater, wenn es möglich ist](Homilie%20%C3%BCber%20das%20Wort%20Vater%2C%20wenn%20es%20m%C3%B6glich%20ist/) · 4 Kapitel
 - [Homilie über den Schuldner der zehntausend Talente](Homilie%20%C3%BCber%20den%20Schuldner%20der%20zehntausend%20Talente/) · 7 Kapitel

@@ -7,7 +7,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Werksammlungen
 
 - [An Stagirius](An%20Stagirius/) · 3 Werke
-- [Einzelne Predigten](Einzelne%20Predigten/) · 12 Werke
+- [Einzelne Predigten](Einzelne%20Predigten/) · 14 Werke
 - [Gegen die Gegner des Mönchslebens](Gegen%20die%20Gegner%20des%20M%C3%B6nchslebens/) · 1 Werk
 - [Homilien über Genesis](Homilien%20%C3%BCber%20Genesis/) · 67 Werke
 - [Homilien über Johannes](Homilien%20%C3%BCber%20Johannes/) · 87 Werke
@@ -28,10 +28,10 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [An dieselbe junge Witwe über die einmalige Ehe](An%20dieselbe%20junge%20Witwe%20%C3%BCber%20die%20einmalige%20Ehe/) · 6 Kapitel
 - [Brief an eine junge Witwe](Brief%20an%20eine%20junge%20Witwe/) · 7 Kapitel
 - [Dass Frauen nicht mit Männern zusammenwohnen sollen](Dass%20Frauen%20nicht%20mit%20M%C3%A4nnern%20zusammenwohnen%20sollen/) · 12 Kapitel
-- [Denen, die Gott lieben, wirkt alles zum Guten](Denen%2C%20die%20Gott%20lieben%2C%20wirkt%20alles%20zum%20Guten/) · 4 Kapitel
-- [Ertragt ein wenig Torheit von mir](Ertragt%20ein%20wenig%20Torheit%20von%20mir/) · 10 Kapitel
 - [Gegen die Zirkusspiele und das Theater](Gegen%20die%20Zirkusspiele%20und%20das%20Theater/) · 1 Kapitel
+- [Ich schaffe Licht und Finsternis – zu Jesaja 45,7](Ich%20schaffe%20Licht%20und%20Finsternis%20%E2%80%93%20zu%20Jesaja%2045%2C7/) · 7 Kapitel
 - [Kommentar zu Jesaja](Kommentar%20zu%20Jesaja/) · 9 Kapitel
+- [Ob zum Vorwand oder in Wahrheit – zu Philipper 1,18](Ob%20zum%20Vorwand%20oder%20in%20Wahrheit%20%E2%80%93%20zu%20Philipper%201%2C18/) · 13 Kapitel
 - [Zwei Ermahnungen an den gefallenen Theodor](Zwei%20Ermahnungen%20an%20den%20gefallenen%20Theodor/) · 24 Kapitel
 - [Über Eitelkeit und den richtigen Weg für Eltern, ihre Kinder zu erziehen](%C3%9Cber%20Eitelkeit%20und%20den%20richtigen%20Weg%20f%C3%BCr%20Eltern%2C%20ihre%20Kinder%20zu%20erziehen/) · 90 Kapitel
 - [Über die Kalenden des Januar](%C3%9Cber%20die%20Kalenden%20des%20Januar/) · 6 Kapitel

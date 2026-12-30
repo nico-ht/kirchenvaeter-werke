@@ -6,5 +6,5 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 
 ## Werksammlungen
 
-- [Gedichte über andere](Gedichte%20%C3%BCber%20andere/) · 6 Werke
+- [Gedichte über andere](Gedichte%20%C3%BCber%20andere/) · 7 Werke
 - [Reden](Reden/) · 17 Werke

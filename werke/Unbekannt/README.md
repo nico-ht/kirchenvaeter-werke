@@ -7,6 +7,8 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 ## Werksammlungen
 
 - [10 Predigten zu Exodus](10%20Predigten%20zu%20Exodus/) · 10 Werke
+- [Dialog von Adamantius](Dialog%20von%20Adamantius/) · 2 Werke
+- [Gespräche zwischen Zachäus und Apollonius](Gespr%C3%A4che%20zwischen%20Zach%C3%A4us%20und%20Apollonius/) · 3 Werke
 - [Vom Untergang Jerusalems](Vom%20Untergang%20Jerusalems/) · 5 Werke
 - [Über die Wunder der Heiligen Schrift](%C3%9Cber%20die%20Wunder%20der%20Heiligen%20Schrift/) · 3 Werke
 
@@ -26,6 +28,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [De spectaculis – Über die Schauspiele](De%20spectaculis%20%E2%80%93%20%C3%9Cber%20die%20Schauspiele/) · 10 Kapitel
 - [Die vierzig Hauptstücke der Apostelgeschichte](Die%20vierzig%20Hauptst%C3%BCcke%20der%20Apostelgeschichte/) · 41 Kapitel
 - [Die zwölf Missstände der Welt](Die%20zw%C3%B6lf%20Missst%C3%A4nde%20der%20Welt/) · 12 Kapitel
+- [Erste Predigt über die Geburt des Herrn](Erste%20Predigt%20%C3%BCber%20die%20Geburt%20des%20Herrn/) · 8 Kapitel
 - [Gegen Novatian](Gegen%20Novatian/) · 18 Kapitel
 - [Gegen die Häresie des Artemon (erhaltene Fragmente)](Gegen%20die%20H%C3%A4resie%20des%20Artemon%20%28erhaltene%20Fragmente%29/) · 3 Kapitel
 - [Gegen die Montanisten, an Avircius Marcellus (Fragmente)](Gegen%20die%20Montanisten%2C%20an%20Avircius%20Marcellus%20%28Fragmente%29/) · 4 Kapitel
@@ -42,9 +45,14 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Sprüche der Wüstenväter (koptische Sammlung)](Spr%C3%BCche%20der%20W%C3%BCstenv%C3%A4ter%20%28koptische%20Sammlung%29/) · 126 Kapitel
 - [Streitgespräch gegen die Juden](Streitgespr%C3%A4ch%20gegen%20die%20Juden/) · 1 Kapitel
 - [Vom Baum des Lebens](Vom%20Baum%20des%20Lebens/) · 1 Kapitel
+- [Warum man Lebende und Tote nicht verfluchen soll](Warum%20man%20Lebende%20und%20Tote%20nicht%20verfluchen%20soll/) · 4 Kapitel
 - [Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)](Zeugnisse%20%C3%BCber%20einen%20Brief%20des%20Paulinus%20von%20Tyrus%20%28Urkunde%209%29/) · 4 Kapitel
 - [Über den Tag des Herrn, Fassung A](%C3%9Cber%20den%20Tag%20des%20Herrn%2C%20Fassung%20A/) · 6 Kapitel
+- [Über den vollkommenen Menschen](%C3%9Cber%20den%20vollkommenen%20Menschen/) · 22 Kapitel
 - [Über die Geduld](%C3%9Cber%20die%20Geduld/) · 9 Kapitel
 - [Über die Herrlichkeit des Martyriums](%C3%9Cber%20die%20Herrlichkeit%20des%20Martyriums/) · 30 Kapitel
+- [Über die Natur der Dinge](%C3%9Cber%20die%20Natur%20der%20Dinge/) · 27 Kapitel
 - [Über die Osterberechnung](%C3%9Cber%20die%20Osterberechnung/) · 23 Kapitel
 - [Über die Wiedertaufe (De rebaptismate)](%C3%9Cber%20die%20Wiedertaufe%20%28De%20rebaptismate%29/) · 19 Kapitel
+- [Über die hundertfache, sechzigfache und dreißigfache Frucht](%C3%9Cber%20die%20hundertfache%2C%20sechzigfache%20und%20drei%C3%9Figfache%20Frucht/) · 1 Kapitel
+- [Über vollkommene Liebe, Vergeltung und Reue](%C3%9Cber%20vollkommene%20Liebe%2C%20Vergeltung%20und%20Reue/) · 8 Kapitel

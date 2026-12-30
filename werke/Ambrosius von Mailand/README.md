@@ -17,6 +17,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Sieben exegetische Werke](Sieben%20exegetische%20Werke/) · 5 Werke
 - [Unterweisungen an die Neugetauften](Unterweisungen%20an%20die%20Neugetauften/) · 1 Werk
 - [Über Abraham](%C3%9Cber%20Abraham/) · 2 Werke
+- [Über den Tod seines Bruders Satyrus](%C3%9Cber%20den%20Tod%20seines%20Bruders%20Satyrus/) · 2 Werke
 - [Über die Pflichten](%C3%9Cber%20die%20Pflichten/) · 3 Werke
 
 ## Einzelwerke

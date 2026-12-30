@@ -14,6 +14,10 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Predigt 7 – Über den Dornbusch, der brannte und nicht verbrannte](Predigt%207%20%E2%80%93%20%C3%9Cber%20den%20Dornbusch%2C%20der%20brannte%20und%20nicht%20verbrannte/) · 1 Kapitel
 - [Predigt 8 – Über die zehn Plagen und die zehn Gebote (Fragment)](Predigt%208%20%E2%80%93%20%C3%9Cber%20die%20zehn%20Plagen%20und%20die%20zehn%20Gebote%20%28Fragment%29/) · 11 Kapitel
 - [Predigt 9 – Über die zehn Saiten](Predigt%209%20%E2%80%93%20%C3%9Cber%20die%20zehn%20Saiten/) · 21 Kapitel
+- [Predigt 35 – Wer trägt die Schuld?](Predigt%2035%20%E2%80%93%20Wer%20tr%C3%A4gt%20die%20Schuld/) · 3 Kapitel
+- [Predigt 39 – Die Umkehr nicht aufschieben](Predigt%2039%20%E2%80%93%20Die%20Umkehr%20nicht%20aufschieben/) · 6 Kapitel
+- [Predigt 40 – Über Verzweiflung und falsche Sicherheit](Predigt%2040%20%E2%80%93%20%C3%9Cber%20Verzweiflung%20und%20falsche%20Sicherheit/) · 7 Kapitel
+- [Predigt 43 – Glauben und verstehen](Predigt%2043%20%E2%80%93%20Glauben%20und%20verstehen/) · 9 Kapitel
 - [Predigt 51 – Über die Übereinstimmung der Evangelisten Matthäus und Lukas in den Stammbäumen des Herrn](Predigt%2051%20%E2%80%93%20%C3%9Cber%20die%20%C3%9Cbereinstimmung%20der%20Evangelisten%20Matth%C3%A4us%20und%20Lukas%20in%20den%20Stammb%C3%A4umen%20des%20Herrn/) · 24 Kapitel
 - [Predigt 52 – Über die Taufe Jesu im Jordan und die Dreifaltigkeit](Predigt%2052%20%E2%80%93%20%C3%9Cber%20die%20Taufe%20Jesu%20im%20Jordan%20und%20die%20Dreifaltigkeit/) · 10 Kapitel
 - [Predigt 53 – Über die Seligpreisungen, besonders: Selig, die reinen Herzens sind](Predigt%2053%20%E2%80%93%20%C3%9Cber%20die%20Seligpreisungen%2C%20besonders%20Selig%2C%20die%20reinen%20Herzens%20sind/) · 15 Kapitel
