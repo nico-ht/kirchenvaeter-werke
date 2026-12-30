@@ -1,0 +1,83 @@
+# Auslegung der Psalmenüberschriften – Kapitel 67: Psalm 67: Gott erhebt sich und sammelt die an Christus Glaubenden
+
+Autor: Hesychius von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hesychius-von-jerusalem/hesychius-auslegung-der-psalmenueberschriften#kapitel-9c2f078e-44c3-43df-7239-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Für das Ende, ein Psalmlied für David\.[^bible-e3d40bbf-b3fa-5e6f-985d-00202901f9a4]
+
+Die vorangestellte Überschrift lautet: Für das Ende, ein Psalmlied für David\. Das heißt: Über die, die am Ende an Christus glauben werden, wird dieser Psalm für den mit der Hand Tüchtigen gesungen – denn so wird David gedeutet, und das ist der Sohn Gottes\.
+
+1\) Gott stehe auf, und seine Feinde sollen zerstreut werden,[^bible-bfc6f2c0-d66a-5e17-87d8-0ef225e99454] 2\) und die ihn hassen, sollen vor seinem Angesicht fliehen\![^bible-bfc6f2c0-d66a-5e17-87d8-0ef225e99454] 3\) Wie Rauch vergeht, sollen sie vergehen,[^bible-4dd47a8b-1744-5bb8-bc0e-ac51631f3475] 4\) wie Wachs vor dem Feuer schmilzt,[^bible-4dd47a8b-1744-5bb8-bc0e-ac51631f3475] 5\) so sollen die Sünder vor Gottes Angesicht umkommen\![^bible-4dd47a8b-1744-5bb8-bc0e-ac51631f3475] 6\) Die Gerechten aber sollen sich freuen und vor Gott jubeln,[^bible-efd8d63d-88c6-5847-9e7d-79fdf78a8102] 7\) sie sollen sich an Fröhlichkeit erfreuen\.[^bible-efd8d63d-88c6-5847-9e7d-79fdf78a8102] 8\) Singt Gott, lobsingt seinem Namen\![^bible-6ed9e6ce-e33a-55b0-826e-3230ebf95ecf] 9\) Bahnt den Weg dem, der über den Westen fährt – Herr ist sein Name –,[^bible-6ed9e6ce-e33a-55b0-826e-3230ebf95ecf] 10\) und jubelt vor ihm\![^bible-6ed9e6ce-e33a-55b0-826e-3230ebf95ecf] 11\) Sie sollen vor seinem Angesicht erschrecken,[^bible-a0cfe58b-bca3-544a-b44d-49208347ce7b] 12\) vor dem Vater der Waisen und dem Richter der Witwen\.[^bible-a0cfe58b-bca3-544a-b44d-49208347ce7b] 13\) Gott ist an seinem heiligen Ort\.[^bible-a0cfe58b-bca3-544a-b44d-49208347ce7b]
+
+1\) Der Herr wird kommen, und die Dämonen werden zerschlagen\. 2\) Dieselben Dämonen werden, wenn sie ihn sehen, schreien: Ha, was haben wir mit dir zu tun, Jesus von Nazareth?[^bible-e71f1941-b2e3-5f66-9b52-dc8a14afec95] Bist du vor der Zeit hierher gekommen, um uns zu verderben?[^bible-b87ff8c1-aff9-51de-a184-b416f501bde6] 3, 4\) Die feindlichen Mächte\. 5\) Bei seinem Kommen werden sie beim Anblick seiner Gegenwart verzehrt\. 6\) Die an ihn glauben und seinen Willen tun, werden sich freuen, wenn sie ihn sehen, 7\) des Heiligen Geistes\. 8\) Vollbringt das Werk der Engel auf der Erde\! 9\) Bereitet eure Herzen dem, der vom Himmel herabgestiegen ist\! 10\) Weil sie gewürdigt wurden, sein Kommen zu sehen\. 11\) Die Mächte des Feindes\. 12\) Der kindlichen und hilflosen Seelen\. 13\) Gott wohnt nicht nur im Himmel, sondern auch auf der Erde\.
+
+14\) Gott lässt Einsame in einem Haus wohnen,[^bible-4e35f852-91fb-57a0-b826-c2ccb773c47a] 15\) er führt Gefesselte mit Tapferkeit hinaus,[^bible-4e35f852-91fb-57a0-b826-c2ccb773c47a] 16\) ebenso die Widerspenstigen, die in Gräbern wohnen\.[^bible-4e35f852-91fb-57a0-b826-c2ccb773c47a] 17\) Gott, als du vor deinem Volk auszogst,[^bible-f1313ecf-f17b-5f1e-aee5-17ab96481523] 18\) als du durch die Wüste schrittest,[^bible-f1313ecf-f17b-5f1e-aee5-17ab96481523] bebte die Erde,[^bible-ca02522c-3a0a-542d-9e22-30964ca65d9c] 19\) ja, die Himmel troffen vor dem Gott vom Sinai,[^bible-ca02522c-3a0a-542d-9e22-30964ca65d9c] 20\) vor dem Gott Israels\.[^bible-ca02522c-3a0a-542d-9e22-30964ca65d9c] 21\) Freiwilligen Regen wirst du, Gott, für dein Erbe aussondern,[^bible-f7945b1b-3c69-5925-82d5-7476cdf55453] 22\) und es war schwach, du aber hast es gestärkt\.[^bible-f7945b1b-3c69-5925-82d5-7476cdf55453] 23\) Deine Tiere wohnen darin,[^bible-76aaed19-0e08-5794-b521-ac74b4f6e927] 24\) in deiner Güte hast du es für den Armen bereitet, Gott\.[^bible-76aaed19-0e08-5794-b521-ac74b4f6e927] 25\) Der Herr wird ein Wort geben denen, die mit großer Kraft gute Botschaft bringen,[^bible-6e06bc68-2e2e-5719-89de-3094da2fd189] 26\) der König der Heerscharen des Geliebten,[^bible-1b40ea58-4c93-53e4-bb11-1d38bdf0ab90]
+
+14\) Die nach Christi Weise als Mönche leben\. 15\) Dieselben Mönche, indem er sie aus den Fesseln der Sünden in Kraft gegen die Sünde erlöst\. 16\) Die ihn früher durch Sünden erbitterten, später aber umkehrten und in Gräbern, also in den Klöstern, wohnen, führt er mit Tapferkeit gegen den Teufel hinaus\. 17\) Gott, als du aus dem Schoß des Vaters auszogst, um auf der Erde den Menschen zu erscheinen\. 18\) Als du in der Welt umherzogst, wurden die Völker vom Götzendienst zu deiner Erkenntnis hinübergeführt\. 19\) Denn deine Apostel träufelten dein Wort in ihre Herzen 20\) von deinem Sohn her\. 21\) Die Verkündigung an die Völker\. 22\) Die Völker waren schwach, doch der Herr heilte sie und richtete sie nach seinem Willen aus\. 23\) Die Gläubigen in der Kirche\. 24\) Dem im Herzen demütigen Volk das obere Jerusalem\. 25\) Den Aposteln\. 26\) Der Heilige Geist des Sohnes\.
+
+27\) um für die Schönheit des Hauses Beute zu verteilen\.[^bible-d174b0f3-8345-586b-9886-a462e02448dc] 28\) Wenn ihr zwischen den Erbteilen ruht:[^bible-128868e9-9021-5dbd-8fcb-217125f0814c] 29\) Flügel einer Taube, mit Silber überzogen,[^bible-128868e9-9021-5dbd-8fcb-217125f0814c] 30\) und ihr Rücken im Schimmer von Gold\.[^bible-128868e9-9021-5dbd-8fcb-217125f0814c] 31\) Als der Himmlische Könige über ihr verteilte,[^bible-fcd60457-0cc8-574e-8342-0968f9681843] 32\) werden sie weiß wie Schnee auf dem Zalmon\.[^bible-fcd60457-0cc8-574e-8342-0968f9681843] 33\) Ein Berg Gottes ist ein fetter Berg,[^bible-bcbee6a1-7659-520c-8e4a-d198b0dc6935] 34\) ein geronnener Berg, ein fetter Berg\.[^bible-bcbee6a1-7659-520c-8e4a-d198b0dc6935] 35\) Warum beargwöhnt ihr geronnene Berge?[^bible-ad61f1fb-5c9e-5322-8f8b-cf4c7495a9f3] 36\) Der Berg, in dem Gott zu wohnen beschloss –[^bible-ad61f1fb-5c9e-5322-8f8b-cf4c7495a9f3] 37\) ja, der Herr wird darin wohnen bis ans Ende\![^bible-ad61f1fb-5c9e-5322-8f8b-cf4c7495a9f3] 38\) Der Wagen Gottes ist zehntausendfach,[^bible-44e291f2-e25c-5710-aef8-fc3ba19bc541] 39\) Tausende von Glücklichen,[^bible-44e291f2-e25c-5710-aef8-fc3ba19bc541] 40\) der Herr ist unter ihnen am Sinai, im Heiligtum\.[^bible-44e291f2-e25c-5710-aef8-fc3ba19bc541] 41\) Du stiegst hinauf in die Höhe, führtest Gefangene mit,[^bible-0d70b76b-5b7a-590f-975d-c9efd88d687f] 42\) du empfingst Gaben unter den Menschen,[^bible-0d70b76b-5b7a-590f-975d-c9efd88d687f]
+
+27\) Den Erwählten des Volkes verleiht der Heilige Geist verschiedene Gnadengaben\. 28\) Wenn ihr in den Geboten Gottes ruht\. 29\) Die beiden Bünde, die durch den Heiligen Geist gesprochen wurden und alle Reinheit besitzen\. 30\) Und die Erkenntnis der göttlichen Schrift strahlt wie Gold\. 31, 32\) Wenn der Herr die Apostel in den Erdkreis aussendet, werden sie mit seiner Hilfe gereinigt werden\. 33\) Er meint die Jungfrau und Gottesgebärerin, 34\) offenbar versiegelt in ihrer Jungfräulichkeit\. 35\) Das Volk der Judäer, deren Herzen verhärtet sind\. 36\) Damit ihr nicht meint, die Jungfrau habe ihre Unversehrtheit verloren\. 37\) Denn der Herr wird bei der Vollendung der Welt in ihr wohnen\. 38\) Der Neue Bund und der Glaube Gottes 39\) und die Menge der Gläubigen\. 40\) Der Sohn unter den Heiligen, die im Gebot seines Vaters stehen\. 41\) Du bist in Herrlichkeit aufgefahren und nahmst die Gefangenen mit, die vom Teufel gefangen gehalten wurden\. 42\) Du empfingst als Gaben die Menschen\.
+
+43\) ja, auch Ungehorsame, um dort zu wohnen\.[^bible-c8df47d5-9d1e-58cb-816a-df185c6c0bfa] 44\) Gepriesen sei Gott, der Herr, gepriesen sei der Herr Tag für Tag\![^bible-de48af58-4b04-5229-9e1e-ebae86e52e69] 45\) Der Gott unserer Rettung lasse es uns gelingen\![^bible-de48af58-4b04-5229-9e1e-ebae86e52e69] Diapsalma\. 46\) Unser Gott ist der Gott, der rettet,[^bible-231c8f9d-7a6f-5b13-aec3-7561ccc8e1aa] 47\) und des Herrn, des Herrn sind die Ausgänge des Todes\.[^bible-231c8f9d-7a6f-5b13-aec3-7561ccc8e1aa] 48\) Doch Gott wird die Köpfe seiner Feinde zerschmettern,[^bible-4862813f-0012-5bbb-a266-eac913bfc9aa] 49\) den behaarten Scheitel derer, die in ihren Verfehlungen umhergehen\.[^bible-4862813f-0012-5bbb-a266-eac913bfc9aa] 50\) Der Herr sprach: Aus Baschan werde ich zurückführen,[^bible-628fbcb6-e850-5c8d-a7f4-01275dfb9e7d] 51\) ich werde zurückführen aus den Tiefen des Meeres,[^bible-628fbcb6-e850-5c8d-a7f4-01275dfb9e7d] 52\) damit dein Fuß in Blut getaucht wird[^bible-3d8a87d6-53b5-59b0-9c38-8c40d571a2c0] 53\) und die Zunge deiner Hunde von den Feinden von ihm\.[^bible-3d8a87d6-53b5-59b0-9c38-8c40d571a2c0] 54\) Man sah deine Züge, Gott,[^bible-3549d1f9-fe90-517f-a5ef-928253066777] 55\) die Züge meines Gottes, des Königs im Heiligtum\.[^bible-3549d1f9-fe90-517f-a5ef-928253066777] 56\) Voran zogen Fürsten, dicht bei den Sängern,[^bible-2d5570b8-6a49-5f31-9e64-9f1dc82b2bc7]
+
+43\) Denn du hast jene, die dir früher ungehorsam waren, nun in deinen Geboten bleiben lassen\. 44\) Ewig und ohne Anfang\. 45\) Und er richte unser Herz auf seine Gebote aus\! 46\) Jesus, unser Herr\. 47\) Denn als Erster ist er aus dem Tod auferstanden und hat den Entschlafenen einen Ausgang geschaffen\. 48\) Der feindlichen Mächte\. 49\) Den Teufel, der die Bosheit zur Sünde erfand\. 50\) Der Herr sprach: Die aus der Schande werde ich zurückführen – denn Baschan bedeutet ‚Schande‘, und das ist die Welt\. 51\) Ich werde sie zur Taufe zurückführen, 52\) damit die letzten deiner Glieder, also die Völker, in deinem Blut getauft werden\. 53\) Auch die Zunge dieser Völker wurde in dein Blut, deinen Tod, getaucht, als sie sich aus den Völkern bekehrten\. 54\) Deine Satzungen wurden erkannt\. 55\) Die Gebote des Sohnes, der im Vater ist\. 56\) Die Vorsteher der Mönche kamen dem Herrn entgegen, wobei ⟨sie⟩ ihre Jünger bei sich hatten\.
+
+57\) inmitten junger Frauen, die Pauken schlagen\.[^bible-2d5570b8-6a49-5f31-9e64-9f1dc82b2bc7] 58\) In Versammlungen preist Gott,[^bible-561a3caf-aef2-58b0-b14b-706be2ce9d9e] 59\) den Herrn, aus den Quellen Israels\![^bible-561a3caf-aef2-58b0-b14b-706be2ce9d9e] 60\) Dort ist Benjamin, der Jüngste, in Verzückung,[^bible-cbf4c7f7-9d8a-5e74-a36a-7c904b823037] 61\) die Fürsten Judas, ihre Führer,[^bible-cbf4c7f7-9d8a-5e74-a36a-7c904b823037] 62\) die Fürsten Sebulons,[^bible-cbf4c7f7-9d8a-5e74-a36a-7c904b823037] 63\) die Fürsten Naftalis\.[^bible-cbf4c7f7-9d8a-5e74-a36a-7c904b823037] 64\) Entbiete, Gott, deine Kraft,[^bible-c64fb79b-a717-54c2-a866-6587658a9cf1] 65\) stärke, Gott, dies, was du in uns gewirkt hast\![^bible-c64fb79b-a717-54c2-a866-6587658a9cf1] 66\) Von deinem Tempel her über Jerusalem[^bible-8a9dddc7-fe31-53ed-9d88-87df0dd2e5fb] 67\) werden dir Könige Geschenke bringen\.[^bible-8a9dddc7-fe31-53ed-9d88-87df0dd2e5fb] 68\) Schilt die wilden Tiere im Schilf,[^bible-a2981ee2-4f17-584a-825f-498bd8fe10a2] 69\) die Rotte der Stiere unter den Kälbern der Völker,[^bible-a2981ee2-4f17-584a-825f-498bd8fe10a2] 70\) damit jene eingeschlossen werden, die im Silber geprüft wurden\![^bible-a2981ee2-4f17-584a-825f-498bd8fe10a2]
+
+57\) Inmitten der Seelen, die eben erst der Welt abgesagt haben und ihre Glieder abtöten\. 58\) Preist Gott in euren Gliedern, wie geschrieben steht: Ihr seid Gottes Tempel, und der Geist Gottes wohnt in euch\.[^bible-41fc3c1f-b2a2-5ac8-b100-00aa04392187] 59\) Verherrlicht den Herrn aus euren Herzen, denn Israel bedeutet ‚Verstand, der Gott sieht‘\. 60\) Er meint Paulus\. 61\) Die Apostel des zu lobenden Gottes, denn Juda bedeutet ‚zu lobender Gott‘\. 62, 63\) Dieselben Apostel, weil sie aus dem Stamm Sebulon und Naftali stammten\. 64\) Deine Gnade\. 65\) Deinen Glauben\. 66, 67\) Aus Seele und Leib sollen dir gerechte Gläubige im oberen Jerusalem Werke darbringen\. 68\) Die Dämonen und die Judäer\. 69\) Die Anführer und Schriftgelehrten der Judäer\. 70\) Als dieselben Judäer und Pharisäer die Apostel ins Gefängnis sperrten, wie in der Apostelgeschichte steht, weil sie das Wort Gottes verkündeten\.
+
+71\) Zerstreue die Völker, die Kriege wollen\![^bible-3470f18a-acd2-5ca5-9907-4af2ff60d423] 72\) Gesandte werden aus Ägypten kommen,[^bible-46e135f3-740c-5c7f-aef8-dd558987fb0b] 73\) Äthiopien wird eilends seine Hand zu Gott ausstrecken\.[^bible-46e135f3-740c-5c7f-aef8-dd558987fb0b] 74\) Ihr Königreiche der Erde, singt Gott, lobsingt dem Herrn,[^bible-03435f09-d28b-5e1e-bd24-73efd36b1ae7] 75\) dem, der über den Himmel der Himmel gegen Osten fährt\![^bible-b6599734-b6a5-5e47-be6c-d4766ff83eed] 76\) Sieh, er wird seiner Stimme eine Stimme der Kraft geben\.[^bible-b6599734-b6a5-5e47-be6c-d4766ff83eed] 77\) Gebt Gott die Herrlichkeit\![^bible-c4acc3c3-bb57-5512-b762-12983855b7bf] 78\) Über Israel liegt seine Pracht,[^bible-c4acc3c3-bb57-5512-b762-12983855b7bf] 79\) und seine Kraft ist in den Wolken\.[^bible-c4acc3c3-bb57-5512-b762-12983855b7bf] 80\) Wunderbar ist Gott in seinen Heiligen,[^bible-6a139f74-ddd0-5dc9-8e98-5a0ac670e4de] 81\) der Gott Israels – er selbst wird seinem Volk Kraft und Stärke geben\.[^bible-6a139f74-ddd0-5dc9-8e98-5a0ac670e4de] 82\) Gepriesen sei Gott\![^bible-6a139f74-ddd0-5dc9-8e98-5a0ac670e4de]
+
+71\) Die Mengen der Judäer, die die Lüste und Begierden des Lebens wollen\. 72\) Die Apostel werden aus dem Gefängnis herauskommen und das Wort im Tempel verkünden\. 73\) Die gläubigen Judäer an jenem Tag, etwa 5\.000 Seelen\. 74\) Die Apostel: Tretet im Tempel auf und verkündet dem Volk die Worte dieses Lebens\![^bible-dfc49292-84a6-5256-b343-14dee96e6238] 75\) Dem, der über alle Himmel aufgefahren ist\. 76\) Den Aposteln seine Verkündigung\. 77\) Dem eingeborenen Sohn Gottes\. 78\) Seine Gnade über die, die ihn im Verstand schauen\. 79\) Und sein Heiliger Geist in den Aposteln\. 80\) Gott wird in seinen Heiligen verherrlicht\. 81, 82\) Der Gott derer, die reinen Herzens sind – er selbst wird den Heiligen Geist denen geben, die ihm gehorchen[^bible-54aa0c24-361b-57bb-8822-ea22fc6e8845], denn er ist in ihnen verherrlicht\.
+
+## Bibelverweise
+
+[^bible-03435f09-d28b-5e1e-bd24-73efd36b1ae7]: Ps 67,33
+[^bible-0d70b76b-5b7a-590f-975d-c9efd88d687f]: Ps 67,19
+[^bible-128868e9-9021-5dbd-8fcb-217125f0814c]: Ps 67,14
+[^bible-1b40ea58-4c93-53e4-bb11-1d38bdf0ab90]: Ps 67,13
+[^bible-231c8f9d-7a6f-5b13-aec3-7561ccc8e1aa]: Ps 67,21
+[^bible-2d5570b8-6a49-5f31-9e64-9f1dc82b2bc7]: Ps 67,26
+[^bible-3470f18a-acd2-5ca5-9907-4af2ff60d423]: Ps 67,31
+[^bible-3549d1f9-fe90-517f-a5ef-928253066777]: Ps 67,25
+[^bible-3d8a87d6-53b5-59b0-9c38-8c40d571a2c0]: Ps 67,24
+[^bible-41fc3c1f-b2a2-5ac8-b100-00aa04392187]: 1Kor 3,16
+[^bible-44e291f2-e25c-5710-aef8-fc3ba19bc541]: Ps 67,18
+[^bible-46e135f3-740c-5c7f-aef8-dd558987fb0b]: Ps 67,32
+[^bible-4862813f-0012-5bbb-a266-eac913bfc9aa]: Ps 67,22
+[^bible-4dd47a8b-1744-5bb8-bc0e-ac51631f3475]: Ps 67,3
+[^bible-4e35f852-91fb-57a0-b826-c2ccb773c47a]: Ps 67,7
+[^bible-54aa0c24-361b-57bb-8822-ea22fc6e8845]: Apg 5,32
+[^bible-561a3caf-aef2-58b0-b14b-706be2ce9d9e]: Ps 67,27
+[^bible-628fbcb6-e850-5c8d-a7f4-01275dfb9e7d]: Ps 67,23
+[^bible-6a139f74-ddd0-5dc9-8e98-5a0ac670e4de]: Ps 67,36
+[^bible-6e06bc68-2e2e-5719-89de-3094da2fd189]: Ps 67,12
+[^bible-6ed9e6ce-e33a-55b0-826e-3230ebf95ecf]: Ps 67,5
+[^bible-76aaed19-0e08-5794-b521-ac74b4f6e927]: Ps 67,11
+[^bible-8a9dddc7-fe31-53ed-9d88-87df0dd2e5fb]: Ps 67,30
+[^bible-a0cfe58b-bca3-544a-b44d-49208347ce7b]: Ps 67,6
+[^bible-a2981ee2-4f17-584a-825f-498bd8fe10a2]: Ps 67,31
+[^bible-ad61f1fb-5c9e-5322-8f8b-cf4c7495a9f3]: Ps 67,17
+[^bible-b6599734-b6a5-5e47-be6c-d4766ff83eed]: Ps 67,34
+[^bible-b87ff8c1-aff9-51de-a184-b416f501bde6]: Mt 8,29
+[^bible-bcbee6a1-7659-520c-8e4a-d198b0dc6935]: Ps 67,16
+[^bible-bfc6f2c0-d66a-5e17-87d8-0ef225e99454]: Ps 67,2
+[^bible-c4acc3c3-bb57-5512-b762-12983855b7bf]: Ps 67,35
+[^bible-c64fb79b-a717-54c2-a866-6587658a9cf1]: Ps 67,29
+[^bible-c8df47d5-9d1e-58cb-816a-df185c6c0bfa]: Ps 67,19
+[^bible-ca02522c-3a0a-542d-9e22-30964ca65d9c]: Ps 67,9
+[^bible-cbf4c7f7-9d8a-5e74-a36a-7c904b823037]: Ps 67,28
+[^bible-d174b0f3-8345-586b-9886-a462e02448dc]: Ps 67,13
+[^bible-de48af58-4b04-5229-9e1e-ebae86e52e69]: Ps 67,20
+[^bible-dfc49292-84a6-5256-b343-14dee96e6238]: Apg 5,20
+[^bible-e3d40bbf-b3fa-5e6f-985d-00202901f9a4]: Ps 67,1
+[^bible-e71f1941-b2e3-5f66-9b52-dc8a14afec95]: Lk 4,34
+[^bible-efd8d63d-88c6-5847-9e7d-79fdf78a8102]: Ps 67,4
+[^bible-f1313ecf-f17b-5f1e-aee5-17ab96481523]: Ps 67,8
+[^bible-f7945b1b-3c69-5925-82d5-7476cdf55453]: Ps 67,10
+[^bible-fcd60457-0cc8-574e-8342-0968f9681843]: Ps 67,15

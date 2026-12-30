@@ -1,0 +1,41 @@
+# Auslegung der Psalmenüberschriften – Kapitel 142: Psalm 142: Dein guter Geist führe mich auf ebenem Weg
+
+Autor: Hesychius von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hesychius-von-jerusalem/hesychius-auslegung-der-psalmenueberschriften#kapitel-c536cb75-7f0f-42bf-72b6-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ein Psalm für David, als sein Sohn Absalom ihn verfolgte\.
+
+Die vorangestellte Überschrift lautet: ‚Ein Psalm für David, als sein Sohn Absalom ihn verfolgte‘\. David wird hier also als ‚der Ersehnte‘ gedeutet, das heißt das Volk der Judäer, das zum Herrn umkehrt\. Oder damals \[Sodann: als\] sein Sohn Absalom ihn verfolgte: Absalom wird als ‚Vater des Friedens‘ gedeutet\. Das umkehrende Volk der Judäer verfolgte also der Vater des Friedens, Jesus, gleichsam wie ein Läufer \[gleichsam der Läufer\] – Jesus kam aus den Himmeln herab, um es zur Rettung zu ergreifen\. Daran erinnernd sprach der Prophet, wobei er neben der anderen Deutung, die dem Vers des 18\. Psalms beigefügt ist, ebenso sein Herabsteigen aus den Himmeln anzeigt, wenn er sagt: ‚Er wird jubeln wie ein Riese, die Bahn zu laufen[^bible-4dd9ddb2-884c-5924-bd2e-2925d6de1d14], vom einen Ende des Himmels ist sein Ausgang, und sein Ziel reicht bis zum anderen Ende des Himmels[^bible-614f77df-cdb6-5ace-97e5-606d4c6a332f]\.‘ Dies ist also die Deutung der Überschrift: Ein Psalm für das Volk der Judäer, das zu Gott umgekehrt ist, als der Vater des Friedens, Jesus, aus den Himmeln dem Menschengeschlecht nacheilte, um sie zur Rettung zu ergreifen\. Dass aber in der Überschrift steht, der Sohn habe seinen Vater verfolgt, das wirst du leicht verstehen: Denn der Vater des Friedens, Jesus, der aus eigener Gnade zum Sohn der Judäer geworden ist, war so eifrig bestrebt, sie zur Rettung unter seine Flügel zu nehmen\.
+
+1\) Herr, erhöre mein Gebet, 2\) vernimm mein Flehen in deiner Wahrheit, 3\) erhöre mich in deiner Gerechtigkeit\![^bible-27721105-38ca-5712-a21b-75457efb2fb0] 4\) Und geh nicht ins Gericht mit deinem Knecht, 5\) denn kein Lebender wird vor dir gerechtfertigt werden\.[^bible-7831b91b-17b3-5b9f-a1bf-6ff304a6985d] 6\) Denn der Feind verfolgte meine Seele, 7\) er erniedrigte mein Leben zu Boden, 8\) er ließ mich im Finsteren sitzen wie die Toten der Vorzeit\.[^bible-6473b243-a69f-56aa-bc2a-aa8a8b02de50]
+
+1, 2\) Herr, erfülle mein Gebet und höre mein Flehen, da du in deinem Sohn bist\. 3\) Und erfülle es durch ihn\. 4\) Und wolle nicht mit mir abrechnen, das heißt eine Untersuchung meiner Gesetzlosigkeiten anstellen\! 5\) Denn es gibt keinen Gerechten, auch nicht einen einzigen\.[^bible-6d755bdc-96e0-5f16-95a6-4a2e6ece4124] Denn alle haben gesündigt und entbehren deiner Herrlichkeit[^bible-5eb4ab6e-840b-5c9e-bdec-ae9825f13a19] und werden umsonst gerechtfertigt durch deine Gnade[^bible-64f6ffb1-bb7b-5eca-baa4-c092cc679fcc]\. 6\) Der Teufel hielt meine Seele gefangen\. 7\) Er tötete meine Seele in den irdischen Begierden\. 8\) Wie man die Toten in den Gräbern einschließt und sie im Gestank ihrer Verwesung belässt, so hat auch der Teufel an mir gehandelt\. Denn er schloss mich im Gestank meiner Sünden ein, um darin zu verwesen, und es stank so sehr, dass meine Seele den Gestank dessen, was ich getan hatte, nicht ertragen konnte, sondern sich selbst verabscheute\.
+
+9\) Und mein Geist verzagte in mir, 10\) in mir wurde mein Herz verstört\.[^bible-17091ea9-d9b0-563b-9146-97eb83639ccb] 11\) Ich gedachte der alten Tage, 12\) ich sann über alle deine Werke nach, 13\) über die Geschöpfe deiner Hände sann ich nach\.[^bible-d0cb57a9-ab13-59f4-9727-9c6026426efc] 14\) Ich breitete meine Hände zu dir aus, 15\) meine Seele ist wie dürstendes Land vor dir\.[^bible-1a3aa055-be45-5776-8b71-f5dfffecd2fe] 16\) Schnell erhöre mich, Herr, 17\) mein Geist ist ermattet\! 18\) Wende dein Angesicht nicht von mir ab, 19\) sonst werde ich denen gleich, die in die Grube hinabsteigen\![^bible-2dd40db0-68ad-516d-8168-192072b4bb2e] 20\) Lass mich am Morgen dein Erbarmen hören, 21\) denn auf dich habe ich gehofft\! 22\) Tu mir, Herr, den Weg kund, auf dem ich gehen soll, 23\) denn zu dir habe ich meine Seele erhoben\![^bible-a30a1173-1887-5c60-96c3-35e4a2a9da9f] 24\) Reiß mich heraus aus meinen Feinden, Herr, 25\) zu dir habe ich meine Zuflucht genommen\![^bible-fd6d5a13-c73a-5931-9aa4-c9393a9e7013] 26\) Lehre mich, deinen Willen zu tun, denn du bist mein Gott\! 27\) Dein guter Geist wird mich in ein ebenes Land führen\.[^bible-fa3f0bc4-fdbb-582d-8c7f-5c4f94f46b9c] 28\) Um deines Namens willen, Herr, wirst du mich lebendig machen – in deiner Gerechtigkeit 29\) wirst du meine Seele aus der Bedrängnis herausführen,[^bible-ca90dda1-de66-58b0-9a38-7f6f6c7391bc] 30\) und in deinem Erbarmen wirst du meine Feinde vertilgen 31\) und alle vernichten, die meine Seele bedrängen, 32\) denn ich bin dein Knecht\.[^bible-6e8ea52e-74f7-5ab5-94db-80c421250a39]
+
+9\) Und das Gewissen meines Herzens 10\) wurde, als ich an das künftige Gericht dachte, von Furcht erfasst\. 11\) Denn ich erinnerte mich an meine früheren Tage, die in Gesetzlosigkeiten veraltet waren\. 12\) Und nachdem ich umgekehrt war, begann ich mich in den Werken der Frömmigkeit zu üben\. 13\) Und so, wie du mich am Anfang erschaffen hast, versuchte ich vor dir erfunden zu werden\. 14\) Mein Herz erhebend schrie ich unter Schmerzen zu dir auf\. 15\) Meine Seele ist unfruchtbar und abgesondert, da sie deinen Heiligen Geist nicht in sich hat\. 16\) Ich flehe dich an, Herr: Erfülle schnell, worum ich bitte\! 17\) Denn ich bin durch die Sünde ertötet\. 18\) Verabscheue mich nicht um deines Namens willen\! 19\) Damit ich nicht denen gleich werde, die dieses Licht nicht sehen und in die Grube fallen, und nicht auch ich so hineinfalle und in der Sünde bleibe\. 20, 21\) Weil ich auf dich gehofft habe, erbarme dich meiner\! 22\) Damit alle erkennen, dass du dich meiner erbarmt hast, indem dein Licht in mir aufging\. 23\) Denn dir habe ich meine Seele dargebracht, weil ich von der Finsternis meiner früheren Sünden \[verfinstert\] bin und nicht weiß, wie ich gehen soll, um dir nahe zu kommen – gib mir den Weg, der mich zu dir führt\! 24\) Reiß mich heraus aus den Dämonen, Herr\! 25\) Denn unter deiner Herrschaft will ich sein\. 26\) Und da ich in deinen Geboten noch unmündig bin, unterweise mich, was vollkommen und wohlgefällig vor dir ist[^bible-b4883c47-1551-5404-ba1f-c7e0a7facd96]\! 27\) Der gute und Heilige Geist von dir, dem Guten, wird mich ins obere Jerusalem führen\. 28\) Weil du lebst und dies dein Name ist, mach auch mich, den Ertöteten, lebendig in deinem Sohn, dem gerechten Richter\! 29\) Du wirst mich aus der Finsternis und den Fesseln herausführen, die meiner Seele aufliegen\. 30\) Und wenn du die Striemen meiner Seele siehst, die mir meine Feinde geschlagen haben, habe Erbarmen und übergib sie dem ewigen Feuer\! 31\) Und alle, die meinem Herzen die bösen Begierden des Lebens eingeben, vernichte in der Gehenna des Feuers\! 32\) Denn ich bin durch das kostbare Blut losgekauft\.
+
+## Bibelverweise
+
+[^bible-17091ea9-d9b0-563b-9146-97eb83639ccb]: Ps 142,4
+[^bible-1a3aa055-be45-5776-8b71-f5dfffecd2fe]: Ps 142,6
+[^bible-27721105-38ca-5712-a21b-75457efb2fb0]: Ps 142,1
+[^bible-2dd40db0-68ad-516d-8168-192072b4bb2e]: Ps 142,7
+[^bible-4dd9ddb2-884c-5924-bd2e-2925d6de1d14]: Ps 18,6
+[^bible-5eb4ab6e-840b-5c9e-bdec-ae9825f13a19]: Röm 3,23
+[^bible-614f77df-cdb6-5ace-97e5-606d4c6a332f]: Ps 18,7
+[^bible-6473b243-a69f-56aa-bc2a-aa8a8b02de50]: Ps 142,3
+[^bible-64f6ffb1-bb7b-5eca-baa4-c092cc679fcc]: Röm 3,24
+[^bible-6d755bdc-96e0-5f16-95a6-4a2e6ece4124]: Röm 3,10
+[^bible-6e8ea52e-74f7-5ab5-94db-80c421250a39]: Ps 142,12
+[^bible-7831b91b-17b3-5b9f-a1bf-6ff304a6985d]: Ps 142,2
+[^bible-a30a1173-1887-5c60-96c3-35e4a2a9da9f]: Ps 142,8
+[^bible-b4883c47-1551-5404-ba1f-c7e0a7facd96]: Röm 12,2
+[^bible-ca90dda1-de66-58b0-9a38-7f6f6c7391bc]: Ps 142,11
+[^bible-d0cb57a9-ab13-59f4-9727-9c6026426efc]: Ps 142,5
+[^bible-fa3f0bc4-fdbb-582d-8c7f-5c4f94f46b9c]: Ps 142,10
+[^bible-fd6d5a13-c73a-5931-9aa4-c9393a9e7013]: Ps 142,9

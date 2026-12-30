@@ -1,0 +1,61 @@
+# Auslegung der Psalmenüberschriften – Kapitel 34: Psalm 34: Der Herr tritt für den zu Unrecht Verfolgten ein
+
+Autor: Hesychius von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hesychius-von-jerusalem/hesychius-auslegung-der-psalmenueberschriften#kapitel-f08e7427-3d3a-487a-7211-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ein Psalm für David\.[^bible-59bfddd1-19d3-5d85-908d-d1eee670b99a]
+
+Die vorangestellte Überschrift lautet: Ein Psalm für David\. Das heißt, dass dieser Psalm dem Sohn Gottes gilt\. Denn David schaffte Vergeltung für die geraubten Schafe, zog für das Volk in den Kampf und errang den Sieg, indem er Goliat erschlug\. Genau das finden wir durch den Sohn vollbracht: Er schaffte Vergeltung für die von den feindlichen Mächten Bedrängten, kämpfte gegen den Teufel, warf ihn nieder und schenkte unserem Geschlecht den Sieg\. Dass dies wahr ist, zeigt dir dieser Psalm so:
+
+1\) Richte, Herr, die mir Unrecht tun,[^bible-59bfddd1-19d3-5d85-908d-d1eee670b99a] 2\) bekämpfe, die mich bekämpfen\![^bible-59bfddd1-19d3-5d85-908d-d1eee670b99a] 3\) Ergreife Waffe und Schild und steh auf zu meiner Hilfe\![^bible-7e68948d-057c-5f9b-b7ed-d96cb1f5513b] 4\) Zück das Schwert und versperre meinen Verfolgern den Weg\![^bible-e648d366-d4e5-52e9-a3c7-ef90d8285d8b] 5\) Sprich zu meiner Seele: Ich bin deine Rettung\![^bible-e648d366-d4e5-52e9-a3c7-ef90d8285d8b] 6\) Beschämt und bloßgestellt sollen die werden, die mir nach dem Leben trachten\![^bible-773345ec-0b7e-550c-930d-2b05256f9107] 7\) Zurückweichen und beschämt werden sollen die, die Böses gegen mich planen\![^bible-773345ec-0b7e-550c-930d-2b05256f9107] 8\) Sie sollen werden wie Spreu vor dem Wind,[^bible-874c2c6c-539b-5824-b387-16382b0328aa] 9\) und der Engel des Herrn dränge sie zurück\![^bible-874c2c6c-539b-5824-b387-16382b0328aa] 10\) Ihr Weg werde Finsternis und glatter Boden,[^bible-cd2b810a-2706-5895-a7eb-346aedd7613d] 11\) und der Engel des Herrn verfolge sie\![^bible-cd2b810a-2706-5895-a7eb-346aedd7613d] 12\) Denn ohne Grund versteckten sie mir das Verderben ihrer Schlinge,[^bible-be67b249-7712-5eda-b418-304f09d91016] 13\) vergeblich schmähten sie meine Seele\.[^bible-be67b249-7712-5eda-b418-304f09d91016]
+
+1\) Weil du ein gerechter Richter bist\. 2\) Die Mächte des Feindes\. 3\) Dein Kreuz, sagt er, und deinen Glauben\. 4, 5\) Und umgib meine Seele mit der Gnade des Heiligen Geistes und sag zu ihr: Fürchte dich nicht, ich bin deine Rettung\! 6\) Und so sollen dann die Mächte des Feindes beschämt und bloßgestellt werden\. 7\) Ebenso dieselben Mächte\. 8\) Dein Heiliger Geist wird die Dämonen aus meinem Herzen fortblasen\. 9\) Und deine Erleuchtung verjagt sie aus meinem Herzen\. 10\) In Ratlosigkeit sollen sie vor Furcht fallen\. 11\) Und deine Gnade wird sie verfolgen\. 12\) Obwohl ich nichts gegen sie hatte, legten sie die Lüste der Welt in mein Herz\. 13\) Sie bedrängten, sagt er, meine Seele\.
+
+14\) Über ihn komme eine Schlinge, die er nicht kennt,[^bible-2b4937fa-93e9-5635-bf95-45615a9da525] 15\) und das Fangnetz, das er versteckt hat, packe ihn,[^bible-2b4937fa-93e9-5635-bf95-45615a9da525] 16\) und in eben diese Schlinge soll er fallen\![^bible-2b4937fa-93e9-5635-bf95-45615a9da525] 17\) Meine Seele aber wird über den Herrn jubeln,[^bible-844fa87e-4660-5649-8349-83830c5a0e65] 18\) sie wird sich an seiner Rettung erfreuen\.[^bible-844fa87e-4660-5649-8349-83830c5a0e65] 19\) Alle meine Knochen werden sagen: Herr, Herr, wer ist wie du,[^bible-5688693f-9a21-5001-9b51-037599c79e57] 20\) der du den Armen aus der Hand derer rettest, die stärker sind als er,[^bible-5688693f-9a21-5001-9b51-037599c79e57] 21\) den Armen und Bedürftigen vor denen, die ihn ausrauben?[^bible-5688693f-9a21-5001-9b51-037599c79e57] 22\) Ungerechte Zeugen standen gegen mich auf, sie fragten mich nach Dingen, die ich nicht wusste,[^bible-4fe25bd6-630c-59c1-b5ca-a0ede2bc71ac] 23\) sie vergalten mir Böses für Gutes[^bible-b240fe7d-4e34-5a24-9135-9b2c5042c4b2] 24\) und brachten Kinderlosigkeit über meine Seele\.[^bible-b240fe7d-4e34-5a24-9135-9b2c5042c4b2] 25\) Ich aber zog, als sie mich belästigten, ein Trauergewand an[^bible-106066e3-b79e-58f4-82ab-75c4b8edf37d] 26\) und demütigte meine Seele durch Fasten,[^bible-106066e3-b79e-58f4-82ab-75c4b8edf37d]
+
+14\) Über den Teufel komme der Tag des Gerichts, den er nicht erwartet, 15\) und der Tod, den er selbst erfunden hat, 16\) und er wird in die Gehenna des Feuers geworfen werden\. 17\) Sie wird sich ewig über den Herrn freuen\. 18\) An seinen Satzungen\. 19\) Meine ganze Kraft, sagt er\. 20\) Er meint den im Herzen Armen, den er von den unreinen Geistern rettet\. 21\) Vor sichtbaren und unsichtbaren Feinden rettet er sie, in der jetzigen wie in der kommenden Welt\. 22\) Gedanken standen in meinem Herzen auf und warfen mir die Lüste des Lebens hinein, die ich nicht wollte\. 23, 24\) Was der Herr in mir ausgesät hatte, nahmen sie weg, schoben mir das Ihre unter und machten meine Seele unfruchtbar\. 25, 26\) Während aber die unfruchtbaren Gedanken in meinem Herzen blieben, trauerte ich unter Tränen und Fasten im Gebet, ob Gott vielleicht Mitleid hat und sich meiner erbarmt\.
+
+27\) und mein Gebet wird in meinen Schoß zurückkehren\.[^bible-a4356d24-b2a1-54c4-948c-b5cbdb6f03a6] 28\) Wie einem Nächsten, wie unserem Bruder wollte ich gefallen,[^bible-ca64556a-790f-52e4-ace2-1100d11fa285] 29\) wie ein Trauernder und Niedergeschlagener demütigte ich mich\.[^bible-ca64556a-790f-52e4-ace2-1100d11fa285] 30\) Doch gegen mich freuten sie sich und versammelten sich,[^bible-0fa1adaa-9d92-5dca-86d6-93eb8ed9f97c] 31\) Schläge sammelten sich gegen mich, und ich wusste es nicht\.[^bible-0fa1adaa-9d92-5dca-86d6-93eb8ed9f97c] 32\) Sie wurden zerrissen und empfanden keine Reue\.[^bible-0fa1adaa-9d92-5dca-86d6-93eb8ed9f97c] 33\) Sie stellten mich auf die Probe, verspotteten mich mit Hohn,[^bible-cf9f59d6-b53f-5fe1-9cca-6ca28401b587] 34\) sie knirschten mit den Zähnen gegen mich\.[^bible-cf9f59d6-b53f-5fe1-9cca-6ca28401b587] 35\) Herr, wann wirst du hersehen?[^bible-3e349cb4-86ae-565e-a226-39bd68e3e4b0] 36\) Rette meine Seele wieder vor ihrer Bosheit,[^bible-3e349cb4-86ae-565e-a226-39bd68e3e4b0] 37\) meine einzige vor den Löwen\![^bible-3e349cb4-86ae-565e-a226-39bd68e3e4b0] 38\) Ich will dich preisen in großer Gemeinde,[^bible-ee43c582-d9ce-5525-8997-7007cd48d335] 39\) vor zahlreichem Volk will ich dich loben\.[^bible-ee43c582-d9ce-5525-8997-7007cd48d335] 40\) Nicht sollen sich über mich freuen, die mir zu Unrecht feind sind,[^bible-3f396f78-5d53-5604-a65a-3a2c266269cc]
+
+27\) Und meine erhörte Bitte wird mich Werke der Gerechtigkeit empfangen lassen\. 28, 29\) Wie jemand um einen seiner Freunde oder Brüder trauert, so trauerte ich um mich selbst wegen der Sünde, die in mir wohnte, und so suchte ich durch meine Tränen zu gefallen\. 30\) Als sie mich aber trauern sahen, versammelten sie sich und freuten sich über meine Bedrängnis\. 31\) Als sie sich gegen mich versammelten, hing ich keinem von ihnen an\. 32\) Ich schnitt sie aus meinem Herzen heraus, und dennoch hörten sie nicht auf\. 33\) Sie versuchten mich und spotteten über meine Schwachheit\. 34, 35\) Sie knirschten mit den Zähnen gegen mich, ich aber sagte: Herr, wann wirst du hersehen? 36\) Erlöse meine Seele aus ihrer Bosheit\! 37\) Aus den feindlichen Mächten, die meine vereinsamte Seele rauben\. 38\) Vor deinen Heiligen werde ich die Hilfe erzählen, die du mir erwiesen hast, 39\) und vor großem Volk will ich dich loben\. 40, 41\) Die mich ohne Grund hassen und planen, mich umzubringen\.
+
+41\) die mich ohne Grund hassen und mit den Augen zwinkern\![^bible-70ac715d-df85-5535-a5d5-519740b64177] 42\) Denn zu mir redeten sie friedlich,[^bible-47d9f0c4-edb2-587f-9208-79dea3c71d82] 43\) doch im Zorn planten sie Betrug\.[^bible-47d9f0c4-edb2-587f-9208-79dea3c71d82] 44\) Sie rissen ihr Maul gegen mich auf[^bible-c5195924-fa30-5243-b363-2cad5de1c038] 45\) und sagten: Bravo, bravo, unsere Augen haben es gesehen\![^bible-c5195924-fa30-5243-b363-2cad5de1c038] 46\) Du hast es gesehen, Herr, schweig nicht\![^bible-e89dbf80-5a4e-59d4-9cb0-0a478c601e64] 47\) Herr, weiche nicht von mir\![^bible-e89dbf80-5a4e-59d4-9cb0-0a478c601e64] 48\) Wach auf, Herr, und achte auf mein Urteil,[^bible-359d8847-76bd-5d9a-aea2-24b06b5bdd22] 49\) mein Gott und mein Herr, auf meine Rechtssache\![^bible-359d8847-76bd-5d9a-aea2-24b06b5bdd22] 50\) Richte mich, Herr, nach deiner Gerechtigkeit, Herr, mein Gott, und sie sollen sich nicht über mich freuen\![^bible-00e5959c-f519-5970-829f-648d7d011c53] 51\) Sie sollen nicht in ihren Herzen sagen: Bravo, bravo für unsere Seele\![^bible-8e67d48c-6cea-5bb4-9a94-af968638f7c3] 52\) Und sie sollen nicht sagen: Wir haben ihn verschlungen\![^bible-8e67d48c-6cea-5bb4-9a94-af968638f7c3] 53\) Beschämt und bloßgestellt sollen allesamt werden, die sich über mein Unglück freuen\![^bible-118f3ba0-70ec-52d5-9750-3defda68ee1c] 54\) Mit Scham und Schande sollen sich die bekleiden, die gegen mich großsprechen\![^bible-118f3ba0-70ec-52d5-9750-3defda68ee1c] 55\) Jubeln und sich freuen sollen alle, die meine Gerechtigkeit wollen,[^bible-1a6f6149-b559-533d-9abb-c0c8c8bc00a4] 56\) und sie sollen allezeit sagen: Groß sei der Herr\!,[^bible-1a6f6149-b559-533d-9abb-c0c8c8bc00a4] 57\) die den Frieden seines Knechts wollen\.[^bible-1a6f6149-b559-533d-9abb-c0c8c8bc00a4] 58\) Und meine Zunge wird über deine Gerechtigkeit nachsinnen,[^bible-1604e559-7bef-596f-8726-df5560251ddb] 59\) den ganzen Tag über dein Lob\.[^bible-1604e559-7bef-596f-8726-df5560251ddb]
+
+42, 43\) Wie frommes Gemurmel schlichen sie sich ein und versuchten, mich zu verschlingen\. 44\) Sie wollten mich verschlingen 45\) und sagen: Ja, ja, wir sehen ihn fallen\! 46, 47\) Du hast es gesehen, Herr, lass mich nicht hilflos\! 48, 49\) Bestimme mir so zu leben, wie es dir gefällt\! 50\) Herr, mein Gott, herrsche du über mich und nicht diese Trabanten des Feindes\! 51\) Ihre Herzen sollen sich nicht über meinen Fall freuen, 52\) und sie sollen nicht prahlen: Wir haben gewonnen\! 53\) Er spricht von denselben unreinen Geistern\. 54\) Die ankündigen, mich umzubringen\. 55\) Wenn ich von den feindlichen Mächten gerettet bin, sollen deine heiligen Mächte jubeln 56\) und deinen Namen meinetwegen verherrlichen\. 57\) Die heiligen Engel Gottes\. 58\) Und dann werde ich über deine Anordnungen nachsinnen\. 59\) Im Licht werde ich dich unablässig besingen\.
+
+## Bibelverweise
+
+[^bible-00e5959c-f519-5970-829f-648d7d011c53]: Ps 34,24
+[^bible-0fa1adaa-9d92-5dca-86d6-93eb8ed9f97c]: Ps 34,15
+[^bible-106066e3-b79e-58f4-82ab-75c4b8edf37d]: Ps 34,13
+[^bible-118f3ba0-70ec-52d5-9750-3defda68ee1c]: Ps 34,26
+[^bible-1604e559-7bef-596f-8726-df5560251ddb]: Ps 34,28
+[^bible-1a6f6149-b559-533d-9abb-c0c8c8bc00a4]: Ps 34,27
+[^bible-2b4937fa-93e9-5635-bf95-45615a9da525]: Ps 34,8
+[^bible-359d8847-76bd-5d9a-aea2-24b06b5bdd22]: Ps 34,23
+[^bible-3e349cb4-86ae-565e-a226-39bd68e3e4b0]: Ps 34,17
+[^bible-3f396f78-5d53-5604-a65a-3a2c266269cc]: Ps 34,19
+[^bible-47d9f0c4-edb2-587f-9208-79dea3c71d82]: Ps 34,20
+[^bible-4fe25bd6-630c-59c1-b5ca-a0ede2bc71ac]: Ps 34,11
+[^bible-5688693f-9a21-5001-9b51-037599c79e57]: Ps 34,10
+[^bible-59bfddd1-19d3-5d85-908d-d1eee670b99a]: Ps 34,1
+[^bible-70ac715d-df85-5535-a5d5-519740b64177]: Ps 34,19
+[^bible-773345ec-0b7e-550c-930d-2b05256f9107]: Ps 34,4
+[^bible-7e68948d-057c-5f9b-b7ed-d96cb1f5513b]: Ps 34,2
+[^bible-844fa87e-4660-5649-8349-83830c5a0e65]: Ps 34,9
+[^bible-874c2c6c-539b-5824-b387-16382b0328aa]: Ps 34,5
+[^bible-8e67d48c-6cea-5bb4-9a94-af968638f7c3]: Ps 34,25
+[^bible-a4356d24-b2a1-54c4-948c-b5cbdb6f03a6]: Ps 34,13
+[^bible-b240fe7d-4e34-5a24-9135-9b2c5042c4b2]: Ps 34,12
+[^bible-be67b249-7712-5eda-b418-304f09d91016]: Ps 34,7
+[^bible-c5195924-fa30-5243-b363-2cad5de1c038]: Ps 34,21
+[^bible-ca64556a-790f-52e4-ace2-1100d11fa285]: Ps 34,14
+[^bible-cd2b810a-2706-5895-a7eb-346aedd7613d]: Ps 34,6
+[^bible-cf9f59d6-b53f-5fe1-9cca-6ca28401b587]: Ps 34,16
+[^bible-e648d366-d4e5-52e9-a3c7-ef90d8285d8b]: Ps 34,3
+[^bible-e89dbf80-5a4e-59d4-9cb0-0a478c601e64]: Ps 34,22
+[^bible-ee43c582-d9ce-5525-8997-7007cd48d335]: Ps 34,18

@@ -1,0 +1,92 @@
+# Auslegung der Psalmenüberschriften – Kapitel 104: Psalm 104: Gott hält seinen Bund von Abraham bis zum Auszug aus Ägypten
+
+Autor: Hesychius von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hesychius-von-jerusalem/hesychius-auslegung-der-psalmenueberschriften#kapitel-84795f43-5a50-4a28-7261-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Halleluja\.
+
+Die vorangestellte Überschrift lautet: Halleluja, ein Lobpreis, was gedeutet wird als ‚Preist den seienden Gott\!‘\.
+
+1\) Bekennt euch zum Herrn und ruft seinen Namen an,[^bible-9af48cc9-30c2-5961-ba54-8b5a51bfc763] 2\) verkündet unter den Völkern seine Werke\![^bible-9af48cc9-30c2-5961-ba54-8b5a51bfc763] 3\) Singt ihm und spielt ihm Psalmen,[^bible-960dfd39-a51a-5a8d-b26b-30be054dd736] 4\) erzählt all seine Wunder\![^bible-960dfd39-a51a-5a8d-b26b-30be054dd736] 5\) Rühmt euch seines heiligen \[Namens\],[^bible-fbc64b3b-0639-544c-b95d-699be6097e96] 6\) das Herz derer, die den Herrn suchen, soll sich freuen\![^bible-fbc64b3b-0639-544c-b95d-699be6097e96] 7\) Sucht den Herrn und werdet stark,[^bible-017ace10-2f52-559b-bfa0-28e78cc22136] 8\) sucht sein Angesicht allezeit\![^bible-017ace10-2f52-559b-bfa0-28e78cc22136] 9\) Gedenkt seiner Wunder, die er getan hat,[^bible-c6a87f3d-3383-5284-a51e-559c03f0d3c3] 10\) seiner Zeichen und der Rechtsordnungen seines Mundes,[^bible-c6a87f3d-3383-5284-a51e-559c03f0d3c3] 11\) ihr Nachkommen Abrahams, seine Knechte,[^bible-6b2c71ee-0fc8-5f09-bced-eb67832fc33e] 12\) ihr Söhne Jakobs, seine Auserwählten\![^bible-6b2c71ee-0fc8-5f09-bced-eb67832fc33e] 13\) Er selbst ist der Herr, unser Gott,[^bible-4d7a5840-5333-5aa4-8074-8c942c25452e] 14\) auf der ganzen Erde gelten seine Rechtsordnungen\.[^bible-4d7a5840-5333-5aa4-8074-8c942c25452e]
+
+1\) Sie bekennen \[Bekennt\] dem Herrn eure Sünden, fleht ihn an\. 2\) Verkündet den Völkern seine Anordnungen\. 3\) Verherrlicht ihn voll Jubel\. 4\) Dass er, obwohl er Gott ist, um unseretwillen Mensch geworden ist, dabei Gott blieb, gelitten hat, auferstanden und dorthin aufgefahren ist, wovon er sich, als er um unseretwillen herabstieg, nicht getrennt hatte\. 5\) Durch eure gute Umkehr werdet geehrt vor Gott und den Menschen\. 6\) Vom Geist wird das Herz derer erfüllt werden, die an den Herrn glauben\. 7\) Glaubt an Gott und werdet gestärkt\. 8\) Bittet ohne Unterlass um seine Gnade\. 9\) Erinnert euch daran, wie er umherzog, Gutes tat und alle heilte, die vom Teufel überwältigt waren[^bible-c6f286ea-fc38-5b4f-8f28-788505d23cbc]\. 10\) Die Heilungen und die Lehren des Wortes seiner Gnade\. 11\) Die Gläubigen wie Abraham\. 12\) Die Apostel wie Jakob, das heißt die im Herzen Reinen\. 13\) Derselbe, der von Anfang an ist und auf der Erde erschienen ist\. 14\) Seine Anordnungen in den Evangelien\.
+
+15\) Er gedachte auf ewig seines Bundes,[^bible-589378cf-cc99-5e76-8569-e3afb7516760] 16\) des Wortes, das er für tausend Geschlechter gebot,[^bible-589378cf-cc99-5e76-8569-e3afb7516760] 17\) den er mit Abraham schloss,[^bible-d34a769f-e285-506e-aa3d-475cde08db68] 18\) und seines Eides für Isaak\.[^bible-d34a769f-e285-506e-aa3d-475cde08db68] 19\) Er stellte ihn für Jakob als Anordnung fest[^bible-93e8c06b-4e93-570d-9972-5a8e15197b78] 20\) und für Israel als ewigen Bund,[^bible-93e8c06b-4e93-570d-9972-5a8e15197b78] 21\) indem er sprach: Dir will ich das Land Kanaan geben,[^bible-c6e0bb66-43a4-550c-85d5-bd1990d4285d] 22\) das zugemessene Los eures Erbes,[^bible-c6e0bb66-43a4-550c-85d5-bd1990d4285d] 23\) als sie gering an Zahl waren,[^bible-d201a909-b772-52ed-9cee-eb2945a4ba03] 24\) ganz wenige und Fremdlinge darin\.[^bible-d201a909-b772-52ed-9cee-eb2945a4ba03] 25\) Und er zog von Volk zu Volk[^bible-b6313143-72a2-558e-9712-468eaec41ee3] 26\) und von einem Königreich zu einem anderen Volk\.[^bible-b6313143-72a2-558e-9712-468eaec41ee3] 27\) Er ließ nicht zu, dass ein Mensch ihnen Unrecht tat,[^bible-cc3e9a76-7d20-5c54-bc2b-9234ebc44fb1] 28\) und wies ihretwegen Könige zurecht:[^bible-cc3e9a76-7d20-5c54-bc2b-9234ebc44fb1] 29\) Tastet meine Gesalbten nicht an[^bible-ed7b4f41-c9a3-5676-a494-172c77f9bef5] 30\) und tut meinen Propheten nichts Böses\![^bible-ed7b4f41-c9a3-5676-a494-172c77f9bef5]
+
+15\) Er erfüllte in der letzten Zeit das, was sein Reich betrifft\. 16\) Über sein Leiden, das er in jedem Geschlecht durch die Propheten voraussagte\. 17\) Dass er zu Abraham sprach: Deine Nachkommenschaft wird wie die Sterne des Himmels sein[^bible-1ab455a5-e573-5333-ba18-a29aa15140dd] an Menge und an Licht\. 18\) Und die Treue ihm, dem Volk der Gnade \[Freude\]\. Denn Eid bedeutet Treue, Jakob aber wird gedeutet als ‚Gnade‘\. 19\) Und er erfüllte sie unerschütterlich, die Verheißung des Glaubens, dem Volk, das die Vollendung der Judäer in Besitz nahm\. 20\) Und den Aposteln und allen Heiligen, die ihn in Menschengestalt schauen und ihn dem Wesen nach als Gott bekennen, so wie Israel, der Gott sieht\. 21\) Indem er zur Schar der Apostel sprach: Euch will ich die ganze Welt der Völker geben\. Denn Kanaan wird gedeutet als ‚der die Gesetzlosigkeit anbetet‘, und das waren die Völker\. 22\) Die unermessliche Menge eures Erbes\. 23\) Denn sie waren zwölf\. 24\) Ungebildet im Wort und arm in der Welt\. 25\) Indem sie das Reich Gottes verkündeten\. 26\) Und aus dem Volk der Judäer zogen sie verkündend zu den Völkern hinüber\. 27\) Er ließ nicht zu, dass einer der damaligen Machthaber die Apostel überwältigte\. 28\) Herodes und Nero ließ er sterben\. 29\) Der Apostel\. 30\) Denn eben diese Apostel waren auch Propheten, die voraussagten, was im Reich der Himmel kommen wird\.
+
+31\) Und er rief eine Hungersnot über das Land herbei,[^bible-ffa6f62c-b0a0-596b-a92c-43747847e90e] 32\) jede Stütze des Brotes zerbrach er\.[^bible-ffa6f62c-b0a0-596b-a92c-43747847e90e] 33\) Er sandte einen Mann vor ihnen her,[^bible-14375506-5db9-54aa-8da1-1482101fd122] 34\) als Sklave wurde Josef verkauft\.[^bible-14375506-5db9-54aa-8da1-1482101fd122] 35\) Sie zwängten seine Füße in Fesseln,[^bible-a3e3b25c-526f-553f-90c9-f42164c398c2] 36\) seine Seele ging durch Eisen,[^bible-a3e3b25c-526f-553f-90c9-f42164c398c2] 37\) bis sein Wort eintraf\.[^bible-2357fc82-69fd-5d5c-91be-15f4a0f80cee] 38\) Das Wort des Herrn läuterte ihn\.[^bible-2357fc82-69fd-5d5c-91be-15f4a0f80cee] 39\) Ein König sandte hin und löste ihn,[^bible-9de88459-cb0a-58a6-bdba-1358b3024c1c] 40\) ein Herrscher des Volkes, und ließ ihn frei\.[^bible-9de88459-cb0a-58a6-bdba-1358b3024c1c] 41\) Er setzte ihn zum Herrn seines Hauses ein[^bible-f3d748ab-00cd-52b9-9616-4c6ada09917f] 42\) und zum Herrscher über all seinen Besitz,[^bible-f3d748ab-00cd-52b9-9616-4c6ada09917f] 43\) um seine Fürsten zu erziehen wie sich selbst[^bible-30105059-c5ac-55bf-930f-07cb51c58511] 44\) und seine Ältesten Weisheit zu lehren\.[^bible-30105059-c5ac-55bf-930f-07cb51c58511] 45\) Und Israel zog nach Ägypten ein,[^bible-933c53db-bd94-509f-a8d1-02f1c41ca5a7] 46\) und Jakob wohnte als Fremdling im Land Hams\.[^bible-933c53db-bd94-509f-a8d1-02f1c41ca5a7]
+
+31\) Über die Synagoge brachte er keinen Hunger nach Brot, sondern einen Hunger, das Wort des Herrn zu hören[^bible-be257c3f-cf4f-5367-b2f5-3ef29e2f22a6]\. 32\) All ihre weltliche Lehre gab er dem Untergang preis\. 33\) Es trat ein Mensch auf, von Gott gesandt, sein Name war Johannes\.[^bible-04547af2-5240-5ac9-b6d2-c6958e4fd58a] 34\) Das Menschengeschlecht war seit Adam in die Sklaverei der Sünde verkauft\. Denn Josef wird gedeutet als ‚Ich habe hinzugefügt‘\. 35\) Feindliche Mächte bezwangen das Menschengeschlecht durch die Sünde\. 36\) In den Tod fiel die Seele des ganzen Menschengeschlechts\. 37\) Bis der eingeborene Sohn Gottes kam\. 38\) Die Lehre und das Kommen des Herrn reinigten das Menschengeschlecht\. 39\) Der Vater sandte den Sohn und löste die ganze Welt von ihren Sünden\. 40\) Er machte sie frei davon, von der Sünde beherrscht zu werden\. 41\) Der Vater erwies seinen Sohn als Herrn aller Heiligen und sprach: Dieser ist mein geliebter Sohn, auf ihn hört\![^bible-5e12bbd4-2e27-5e28-88b9-2aed6141af47] 42\) Als Herrscher und Machthaber über die ganze himmlische, irdische und unterirdische Schöpfung zugleich\. 43\) Seine Apostel\. 44\) Und Bischöfe und Presbyter in der Fülle seiner Gnade\. 45\) Die Schar der Apostel trat in die Bedrängnis der Welt ein\. Denn Israel wird gedeutet als ‚Verstand, der Gott sieht‘, und das waren die Apostel\. Ägypten aber wird gedeutet als ‚Bedrängnis‘\. 46\) Der Sohn Gottes wohnte als Fremdling in der Welt\.
+
+47\) Und er mehrte sein Volk sehr[^bible-b802fc39-2ef9-57da-8a96-ed97f083b7e2] 48\) und machte es stärker als seine Feinde\.[^bible-b802fc39-2ef9-57da-8a96-ed97f083b7e2] 49\) Er wandelte sein Herz, sodass sie sein Volk hassten,[^bible-fca17f7f-04ab-583f-bcaa-80ed6bbe4133] 50\) um an seinen Knechten hinterlistig zu handeln\.[^bible-fca17f7f-04ab-583f-bcaa-80ed6bbe4133] 51\) Er sandte Mose, seinen Knecht,[^bible-ee5d9551-4d17-513d-bdac-8f5d9646c787] 52\) und Aaron, den er sich erwählt hatte\.[^bible-ee5d9551-4d17-513d-bdac-8f5d9646c787] 53\) Er legte in sie die Worte seiner Zeichen[^bible-a43cc09a-b1c1-5111-b3a4-313fb09a01ba] 54\) und seiner Wunder im Land Hams\.[^bible-a43cc09a-b1c1-5111-b3a4-313fb09a01ba] 55\) Er sandte Finsternis und machte es finster,[^bible-61c84ebb-7585-54d5-a24e-daf1e007ede6] 56\) denn sie erbitterten seine Worte\.[^bible-61c84ebb-7585-54d5-a24e-daf1e007ede6] 57\) Er verwandelte ihre Wasser in Blut[^bible-bdb45a8b-0105-5925-abfa-b1300b066c53] 58\) und tötete ihre Fische\.[^bible-bdb45a8b-0105-5925-abfa-b1300b066c53] 59\) Ihr Land wimmelte von Fröschen[^bible-af9ff283-734a-50f9-96a6-1cd768fab3ec]
+
+47\) Und er bereitete seine Heiligen zu\. 48\) Er machte die Heiligen stärker als die feindlichen Mächte\. 49\) Er wandte sich vom Volk der Judäer ab wegen ihres Unglaubens, 50\) weil sie hinterlistig gegen seine Propheten handelten\. 51\) Er sandte die Schar der Fischer aus\. Denn Mose wird gedeutet als ‚Aufnahme aus dem Wasser‘, denn vom Meer nahm er die Apostel auf, weil sie Fischer waren\. 52\) Aaron wird gedeutet als ‚Berg der Macht‘, und das ist die Kirche der Gläubigen, die er sich durch sein eigenes Blut erworben hat[^bible-ce408897-12d0-5302-bf09-41073819d953]\. 53\) Seine Anordnungen legte er in das Volk\. 54\) Und \[die Worte\] seiner Leiden, die er in der Synagoge der verwegenen Menschen ertrug\. Denn Ham wird gedeutet als ‚verwegen‘\. 55\) In ihrer Synagoge wegen ihres Unglaubens\. 56\) Weil sie seine Anordnungen nicht bewahrten\. 57\) Er nahm seine Gnade von ihnen weg und überließ sie der Sklaverei der Sünde\. 58\) Ihre Seelen, die in der Welt schwimmen\. 59\) Ihre Herzen \[brachten\] die Begierden der Dämonen \[hervor\]\.
+
+60\) in den Gemächern ihrer Könige\.[^bible-56ddaad9-23c9-57f6-93a8-4f6827e75c6d] 61\) Er sprach, und es kamen Hundsfliegen[^bible-0b991534-bdfb-59a3-96d8-33389382d258] 62\) und Stechmücken in all ihren Gebieten\.[^bible-0b991534-bdfb-59a3-96d8-33389382d258] 63\) Er machte ihren Regen zu Hagel,[^bible-f966f3b2-9d59-5fc0-af29-65442c5546de] 64\) zu verzehrendem Feuer in ihrem Land\.[^bible-f966f3b2-9d59-5fc0-af29-65442c5546de] 65\) Er schlug ihre Weinstöcke und ihre Feigenbäume[^bible-ef3590ee-1d6f-5e33-9016-5486c3de879f] 66\) und zerbrach jeden Baum ihres Gebiets\.[^bible-ef3590ee-1d6f-5e33-9016-5486c3de879f] 67\) Er sprach, und es kamen Heuschrecken[^bible-b2bee4a6-60f5-5047-9a50-00cdc414e802] 68\) und Käfer, deren Zahl unermesslich war\.[^bible-b2bee4a6-60f5-5047-9a50-00cdc414e802] 69\) Sie fraßen alles Gras in ihrem Land auf[^bible-5ac727d5-5f3f-52d1-b43a-12fdc9a33c7f] 70\) und fraßen alle Frucht ihres Landes auf\.[^bible-5ac727d5-5f3f-52d1-b43a-12fdc9a33c7f] 71\) Er erschlug alle Erstgeburt in ihrem Land,[^bible-f13cf5db-ff9a-5e28-b746-d1d9d1a0181f] 72\) den Erstling all ihrer Mühe\.[^bible-f13cf5db-ff9a-5e28-b746-d1d9d1a0181f]
+
+60\) Im Denken ihrer Anführer\. 61\) Er ließ es zu, und die Völker kamen gegen sie\. 62\) Und ein unheilbarer Schlag traf ihre Seelen\. 63\) Er ließ sie der Lehre der Dämonen gehorchen\. 64\) Den Teufel, der ihr Volk zugrunde richtet\. 65\) Ihre Seelen, weil sie unfruchtbar blieben\. 66\) Jeden Menschen aus ihren Stämmen, der keine Frucht brachte\. 67\) Er ließ zu, dass die Völker zu ihm \[über sie\] kamen\. 68\) Das Volk der Römer, ein Volk, das sie aufreibt \[völlig aufrieb\]\. 69, 70\) Er rottete ihr ganzes Volk aus\. 71\) Und er tötete jeden Judäer in Jerusalem\. Denn genau dieses Volk nannte die Schrift früher ‚Erstgeborenen‘\. 72\) Angefangen bei ihren Ersten töteten sie ihre ganze Menge\.
+
+73\) Und er führte sie heraus mit Silber und Gold,[^bible-78a10044-719e-5ea8-a167-88f7ff4c0d54] 74\) und es gab unter ihren Stämmen keinen Schwachen\.[^bible-78a10044-719e-5ea8-a167-88f7ff4c0d54] 75\) Ägypten freute sich bei ihrem Auszug,[^bible-ae955993-b087-5814-994f-c4f943e23af3] 76\) denn die Furcht vor ihnen war auf sie gefallen\.[^bible-ae955993-b087-5814-994f-c4f943e23af3] 77\) Er breitete eine Wolke als Schutz für sie aus[^bible-cca449e5-2829-5240-869c-f7ede503e2fe] 78\) und Feuer, um ihnen die Nacht zu erleuchten\.[^bible-cca449e5-2829-5240-869c-f7ede503e2fe] 79\) Sie baten, und es kamen Wachteln,[^bible-eb2adbb0-1c1d-55a1-a0a8-3a058ca9c730] 80\) und mit Brot des Himmels sättigte er sie\.[^bible-eb2adbb0-1c1d-55a1-a0a8-3a058ca9c730] 81\) Er spaltete den Felsen, und Wasser strömten hervor,[^bible-203e25ba-5214-53df-8143-bd55c822d8b3] 82\) Ströme flossen durch wasserlose Gegenden\.[^bible-203e25ba-5214-53df-8143-bd55c822d8b3] 83\) Denn er gedachte seines heiligen Wortes,[^bible-eb99e5c0-5a04-5e2a-b3fe-6110caa86bac] 84\) das an Abraham, seinen Knecht, ergangen war\.[^bible-eb99e5c0-5a04-5e2a-b3fe-6110caa86bac] 85\) Und er führte sein Volk heraus in Jubel[^bible-cf928e57-722e-59bf-8bb8-41704a2703a3] 86\) und seine Auserwählten in Freude\.[^bible-cf928e57-722e-59bf-8bb8-41704a2703a3] 87\) Er gab ihnen die Länder der Völker,[^bible-0ead5109-cb94-5bf2-99e0-ce2f6843bcc8] 88\) und die Mühen von Völkerschaften nahmen sie in Besitz,[^bible-0ead5109-cb94-5bf2-99e0-ce2f6843bcc8] 89\) damit sie seine Satzungen bewahren[^bible-2b7b8241-ffc4-5be8-ac92-280fbd83d0a8] 90\) und nach seinem Gesetz suchen\.[^bible-2b7b8241-ffc4-5be8-ac92-280fbd83d0a8]
+
+73\) Die Judäer aber, die an ihn geglaubt hatten, führte er in seiner Gnade aus Jerusalem heraus\. 74\) Und es fand sich keiner unter den gläubigen Judäern, der im Krieg geschlagen wurde\. 75\) Über ihr Verderben\. 76\) Weil sie sich vor ihnen hüteten\. 77\) Er breitete seine Hilfe über die Gläubigen aus, 78\) seine Gnade, um die Welt zu erleuchten\. 79\) Seine Gnadengaben schenkte er den Gläubigen\. 80\) Seinen eingeborenen Sohn gab er zur Teilhabe\. 81\) Er öffnete die Seite seines Sohnes und tränkte die Welt\. 82\) Die Evangelisten zogen unter die Völker hinaus\. 83, 84\) Das er verheißen hatte, als er zu Abraham sprach: In deinem Glauben werden alle Völker gesegnet werden\.[^bible-3aeb926e-2851-513a-b6ec-e5d8f27346ed] 85\) Aus dieser Welt rettete er seine Gläubigen 86\) und seine Heiligen in Freude\. 87\) Die ewigen \[Länder\] dagegen\. 88\) Die Wohnungen der Heiligen\. 89\) Dass sie ohne Ende in der Taufe Gottes bleiben 90\) und sie werden sein Gesetz genau erforschen und erfüllen\.
+
+## Bibelverweise
+
+[^bible-017ace10-2f52-559b-bfa0-28e78cc22136]: Ps 104,4
+[^bible-04547af2-5240-5ac9-b6d2-c6958e4fd58a]: Joh 1,6
+[^bible-0b991534-bdfb-59a3-96d8-33389382d258]: Ps 104,31
+[^bible-0ead5109-cb94-5bf2-99e0-ce2f6843bcc8]: Ps 104,44
+[^bible-14375506-5db9-54aa-8da1-1482101fd122]: Ps 104,17
+[^bible-1ab455a5-e573-5333-ba18-a29aa15140dd]: Gen 22,17
+[^bible-203e25ba-5214-53df-8143-bd55c822d8b3]: Ps 104,41
+[^bible-2357fc82-69fd-5d5c-91be-15f4a0f80cee]: Ps 104,19
+[^bible-2b7b8241-ffc4-5be8-ac92-280fbd83d0a8]: Ps 104,45
+[^bible-30105059-c5ac-55bf-930f-07cb51c58511]: Ps 104,22
+[^bible-3aeb926e-2851-513a-b6ec-e5d8f27346ed]: Gal 3,8
+[^bible-4d7a5840-5333-5aa4-8074-8c942c25452e]: Ps 104,7
+[^bible-56ddaad9-23c9-57f6-93a8-4f6827e75c6d]: Ps 104,30
+[^bible-589378cf-cc99-5e76-8569-e3afb7516760]: Ps 104,8
+[^bible-5ac727d5-5f3f-52d1-b43a-12fdc9a33c7f]: Ps 104,35
+[^bible-5e12bbd4-2e27-5e28-88b9-2aed6141af47]: Mt 17,5
+[^bible-61c84ebb-7585-54d5-a24e-daf1e007ede6]: Ps 104,28
+[^bible-6b2c71ee-0fc8-5f09-bced-eb67832fc33e]: Ps 104,6
+[^bible-78a10044-719e-5ea8-a167-88f7ff4c0d54]: Ps 104,37
+[^bible-933c53db-bd94-509f-a8d1-02f1c41ca5a7]: Ps 104,23
+[^bible-93e8c06b-4e93-570d-9972-5a8e15197b78]: Ps 104,10
+[^bible-960dfd39-a51a-5a8d-b26b-30be054dd736]: Ps 104,2
+[^bible-9af48cc9-30c2-5961-ba54-8b5a51bfc763]: Ps 104,1
+[^bible-9de88459-cb0a-58a6-bdba-1358b3024c1c]: Ps 104,20
+[^bible-a3e3b25c-526f-553f-90c9-f42164c398c2]: Ps 104,18
+[^bible-a43cc09a-b1c1-5111-b3a4-313fb09a01ba]: Ps 104,27
+[^bible-ae955993-b087-5814-994f-c4f943e23af3]: Ps 104,38
+[^bible-af9ff283-734a-50f9-96a6-1cd768fab3ec]: Ps 104,30
+[^bible-b2bee4a6-60f5-5047-9a50-00cdc414e802]: Ps 104,34
+[^bible-b6313143-72a2-558e-9712-468eaec41ee3]: Ps 104,13
+[^bible-b802fc39-2ef9-57da-8a96-ed97f083b7e2]: Ps 104,24
+[^bible-bdb45a8b-0105-5925-abfa-b1300b066c53]: Ps 104,29
+[^bible-be257c3f-cf4f-5367-b2f5-3ef29e2f22a6]: Am 8,11
+[^bible-c6a87f3d-3383-5284-a51e-559c03f0d3c3]: Ps 104,5
+[^bible-c6e0bb66-43a4-550c-85d5-bd1990d4285d]: Ps 104,11
+[^bible-c6f286ea-fc38-5b4f-8f28-788505d23cbc]: Apg 10,38
+[^bible-cc3e9a76-7d20-5c54-bc2b-9234ebc44fb1]: Ps 104,14
+[^bible-cca449e5-2829-5240-869c-f7ede503e2fe]: Ps 104,39
+[^bible-ce408897-12d0-5302-bf09-41073819d953]: Apg 20,28
+[^bible-cf928e57-722e-59bf-8bb8-41704a2703a3]: Ps 104,43
+[^bible-d201a909-b772-52ed-9cee-eb2945a4ba03]: Ps 104,12
+[^bible-d34a769f-e285-506e-aa3d-475cde08db68]: Ps 104,9
+[^bible-eb2adbb0-1c1d-55a1-a0a8-3a058ca9c730]: Ps 104,40
+[^bible-eb99e5c0-5a04-5e2a-b3fe-6110caa86bac]: Ps 104,42
+[^bible-ed7b4f41-c9a3-5676-a494-172c77f9bef5]: Ps 104,15
+[^bible-ee5d9551-4d17-513d-bdac-8f5d9646c787]: Ps 104,26
+[^bible-ef3590ee-1d6f-5e33-9016-5486c3de879f]: Ps 104,33
+[^bible-f13cf5db-ff9a-5e28-b746-d1d9d1a0181f]: Ps 104,36
+[^bible-f3d748ab-00cd-52b9-9616-4c6ada09917f]: Ps 104,21
+[^bible-f966f3b2-9d59-5fc0-af29-65442c5546de]: Ps 104,32
+[^bible-fbc64b3b-0639-544c-b95d-699be6097e96]: Ps 104,3
+[^bible-fca17f7f-04ab-583f-bcaa-80ed6bbe4133]: Ps 104,25
+[^bible-ffa6f62c-b0a0-596b-a92c-43747847e90e]: Ps 104,16

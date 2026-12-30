@@ -1,0 +1,52 @@
+# Auslegung der Psalmenüberschriften – Kapitel 148: Psalm 148: Himmel und Erde stimmen gemeinsam in Gottes Lob ein
+
+Autor: Hesychius von Jerusalem
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/hesychius-von-jerusalem/hesychius-auslegung-der-psalmenueberschriften#kapitel-3ecd7fda-3044-436d-72bc-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Halleluja\. Von Haggai und Sacharja\.
+
+Die vorangestellte Überschrift lautet: ‚Halleluja, von Haggai und Sacharja‘\. Ich habe aber oft gesagt, dass ‚Halleluja‘ als ‚Preist Gott\!‘ gedeutet wird, ‚von Haggai‘ als ‚des Feiernden‘, ‚von Sacharja‘ als ‚die des Herrn gedenkt‘ \[‚des Herrn, dessen man gedenkt‘\] und wiederum als ‚Sieg des Löwen‘\. Also ein Lobpreis Gottes von denen, die das Gedächtnis und den Sieg des Löwen feiern, das heißt das Kommen und das Leiden unseres Herrn Jesus Christus\.
+
+1\) Preist den Herrn von den Himmeln her, 2\) preist ihn in den Höhen\![^bible-13c7dace-d9bb-53fe-8608-85a12dc9c0a7] 3\) Preist ihn, alle seine Engel, 4\) preist ihn, alle seine Mächte\![^bible-d5c07d61-803d-524e-aa1e-e275e5235379] 5\) Preist ihn, Sonne und Mond, 6\) preist ihn, alle Sterne und das Licht\![^bible-4bf71cac-2d82-593c-ac77-a3a9ee1b552c] 7\) Preist ihn, ihr Himmel der Himmel, 8\) und das Wasser, das über den Himmeln ist\![^bible-ca4b4549-d79e-5373-818f-2de1e4d3098b]
+
+1\-4\) Als nämlich Gott um unserer Rettung willen auf der Erde geboren wurde, riefen aus den Himmeln und aus den Höhen alle himmlischen Heerscharen: ‚Ehre sei Gott in den Höhen und Friede auf Erden, bei den Menschen Wohlgefallen\![^bible-e36b39fe-b72a-579c-99c6-8580acc61ee3]‘ Ebenso besingen sie ihn auch Tag für Tag\. Was der Prophet nun sagt, ist durch die Schrift klar erwiesen: dass er uns hier den Lobpreis der himmlischen Heerschar bei seinem Kommen angezeigt hat, wie es geschrieben steht\. 5, 6\) Der eigentliche Sinn ist klar, dass sie durch ihren Anblick und indem sie die ihnen aufgetragene Bahn vollenden, ihn verherrlichen, der sie geschaffen hat: ‚damit sie eure guten Werke sehen und euren Vater in den Himmeln verherrlichen[^bible-07dbe73a-0907-560d-a3f2-28c062dd68d4]‘\. Dennoch lässt sich das hier Gesagte, wie man an der Überschrift erkennen kann, so verstehen, dass er uns das Lob angezeigt hat, das ihm bei seinem Leiden von den Himmelslichtern und dem Licht dargebracht wurde: Als er nämlich ans Kreuz geheftet war, verfinsterten sie sich und bezeugten damit jenen, der ihr Wesen als Licht erschaffen hat\. 7\) Klar priesen ihn auch die Himmel der Himmel, indem sie sich bei seinem Kommen zu uns durch seine Macht neigten und sich ihm wiederum öffneten, als er von uns dorthin auffuhr, von wo er herabgestiegen war, ohne je davon getrennt zu sein\. Doch will ich dir noch eine andere Deutung dazu geben, Geliebter: ‚Preist ihn, ihr Himmel der Himmel‘, das heißt: Ihr Apostel, die ihr höher steht als alle Heiligen, preist ihn durch eure Verkündigung\! 8, 9\) Das Wasser über den Himmeln pries ihn zwar zur Zeit Noahs und erwies klar die Macht des Schöpfers, da es auf sein Gebot sowohl auf die Erde herabkam – von wo es bei der Weltschöpfung emporgeführt worden war – als auch nach der Sintflut wieder dorthin aufstieg, von wo es herabgekommen war, nämlich aus den Himmeln\. Doch wirst du wohl auch erkennen, dass das Wasser über den Himmeln nun das Wasser der Taufe \[bezeichnet\], das sich über dem Haupt der Himmel, gleichsam der Gläubigen, befindet, die sich wiederum selbst ausgießen \[das aber über sie ausgegossen wird\]\. Wie nämlich das Wasser über den Himmeln alle Feinde Gottes überflutete und vernichtete, so überflutet und vernichtet auch das Wasser der Taufe, das sich über dem Haupt der Gläubigen befindet, die feindlichen Mächte – so wie es in der Sintflut das Wasser über den Himmeln an den Gesetzlosen getan hat\.
+
+9\) Sie sollen den Namen des Herrn preisen, 10\) denn er selbst sprach, und sie entstanden, 11\) er selbst gebot, und sie wurden erschaffen\.[^bible-f4df50d1-bbaf-5e0b-91ee-10a0cd7101b7] 12\) Er stellte sie hin auf ewig 13\) und in alle Ewigkeit, 14\) eine Anordnung setzte er fest, und sie wird nicht vergehen\.[^bible-89112c84-1ed8-524e-9ffb-cca5a22c1c0f] 15\) Preist den Herrn von der Erde her, 16\) ihr Drachen und alle Tiefen,[^bible-5a62ced4-613c-54d3-8e2c-72c8bf8cdeb5] 17\) Feuer, Hagel, Schnee, Eis, Sturmwind,[^bible-71796421-06e0-5bbe-a6fe-1dc2357d0c19]
+
+10\) Denn er selbst sagte, dass sie aus Wasser und Geist wiedergeboren werden[^bible-b30fd5fa-1b12-566e-81a4-eb064af2d9ca]\. 11\) Denn er selbst gebot seinen Aposteln mit den Worten: ‚Geht hin und macht alle Völker zu Jüngern, indem ihr sie tauft auf den Namen des Vaters und des Sohnes und des Heiligen Geistes[^bible-153d3238-f001-5524-8158-2a7e559f88c2]‘, und so wurden sie in der Taufe erneuert\. 12, 13\) Was den eigentlichen Sinn betrifft, ist klar\. Die Weissagung aber, von der wir sprechen, zeigt an, dass der Herr denen, die in der Taufe sind, gebot, ohne Ende zu leben, wie er im Evangelium sagte: ‚Wer an mich glaubt, wird leben, auch wenn er stirbt\.[^bible-386c8823-ad62-536d-9a52-6fcf27877ea9]‘ 14\) Den Tag der gerechten Vergeltung\. 15, 16\) Die Mächte des Feindes, die auf der Erde kriechen, wurden von ihm zerschmettert und rufen, obwohl sie die Hoheit und Macht seiner ewigen Gottheit nicht bekennen wollen: ‚Lass ab, was haben wir mit dir zu tun, Jesus Christus, Sohn Gottes? Bist du vor der Zeit gekommen, um uns zu vernichten?[^bible-fa06d097-4a24-53e9-81e4-3bee29804cc3]‘ Und so bekennen sie ihn als Richter der Zukunft, auch wenn sie es nicht wollen, wie wir zuvor sagten\. 17, 18\) Offensichtlich gleichen die heiligen Apostel dem Feuer, da sie die feindlichen Mächte verbrennen, weil sie auch aus dem alles verzehrenden Feuer, das heißt dem Heiligen Geist, eingesetzt und erfüllt wurden\. Ebenso sind dieselben Apostel auch Hagel: Denn indem sie über Schlangen und Skorpione und die ganze Macht des Feindes[^bible-3076f072-4fdb-59fb-b10d-df2b1bc24bc4] herfielen, zertraten sie sie und ihre Macht\. Schnee wiederum sind sie wegen der Reinheit ihres Herzens, und Eis wegen der Klarheit und Stärke ihres Glaubens\. Also sind Feuer, Hagel, Schnee und Eis hier die Apostel, wie erwiesen wurde\. Als ‚Sturmwind‘ aber wirst du jenen finden, der ihm im Seesturm gehorchte, als die Apostel sagten: ‚Wer ist dieser, dass selbst die Winde und das Meer ihm gehorchen?[^bible-7033a192-63cd-59a0-b2f7-e5226f98cc56]‘ Darüber sprach auch der Prophet im Buch der Psalmen: ‚Und er gebot dem Sturm, und er legte sich zu einem sanften Wehen, und seine Wogen verstummten\.[^bible-22f65fe4-6379-5b89-afd0-b56e01215555]‘ Die Apostel also und der Wind waren damals zugleich bei ihm \[beisammen\]: die Apostel, die das Wunder sahen, und der Wind, der vor dem Wort des Gebots erschrak\. Darum fügt er über die Apostel und den Sturmwind hinzu: ‚die sein Wort tun‘\.
+
+18\) die sein Wort tun,[^bible-de3e0f8a-a91e-5bdd-8262-7fb8047ca25c] 19\) ihr Berge und alle Hügel, 20\) ihr fruchttragenden Bäume und alle Zedern,[^bible-350bbbf4-d3c5-58c1-aad9-30c81803bb4d] 21\) ihr wilden Tiere und alles Vieh, 22\) ihr Kriechtiere und geflügelten Vögel,[^bible-794ff70f-a1ae-5034-82b1-fde3f0d36dcc] 23\) ihr Könige der Erde und alle Völker, 24\) ihr Fürsten und alle Richter der Erde,[^bible-b76df93f-3ae2-5701-bdc2-07cf7c8c7542] 25\) ihr jungen Männer und Jungfrauen, 26\) ihr Ältesten samt den Jüngeren –[^bible-f4526e28-a31f-552d-8ff6-75d60aeb228a] 27\) sie sollen den Namen des Herrn preisen, 28\) denn erhöht ist allein sein Name\! 29\) Sein Lobpreis geht über Erde und Himmel,[^bible-2e2dcf26-cc67-5e5d-aee3-6277c85a3280] 30\) und er wird das Horn seines Volkes erhöhen\. 31\) Ein Lobgesang für alle seine Frommen, 32\) für die Söhne Israels, das Volk, das ihm naht\![^bible-32a27964-fb6e-53c9-bdef-298095a01364]
+
+19, 20\) Die hoch stehen in den Geboten und demütig sind im Herzen, die Frucht der Gerechtigkeit bringen und unverdorben bleiben\. 21\) Die in den Wüsten leben und sanftmütig im Herzen sind\. 22\) Die Leiber und Seelen der Heiligen\. 23\) Die Bischöfe und alle gläubigen Völker\. 24\) Die Ältesten und die der Welt entsagt haben\. 25\) Die dem Bösen widerstehen und ein reines Herz haben\. 26\) Die zuvor auf Christus gehofft haben und in der Erkenntnis vollkommen voranschreiten, sowie die im Glauben Blühenden\. 27\) Einmütig mit einem Mund und einem Herzen werden alle den Namen des Herrn besingen\. 28\) Denn sein Name hat sich als der über alles Herrschende erwiesen\. 29\) Denn solange wir auf der Erde sind, bekennen wir ihm unsere Sünden, und im Himmel wiederum müssen wir alle vor dem Richterstuhl Christi erscheinen[^bible-32d948c9-b1a3-52fd-96c7-354e719b14b9], wie der Apostel sagte\. 30\) Und die Königsherrschaft des Volkes wird er endlos machen\. 31\) Ein Lob für alle Frommen\. 32\) Für die Söhne der heiligen Apostel, die ihn im Verstand schauen\. Denn so wird Israel gedeutet: ‚ein Mann, der Gott schaut‘\.
+
+## Bibelverweise
+
+[^bible-07dbe73a-0907-560d-a3f2-28c062dd68d4]: Mt 5,16
+[^bible-13c7dace-d9bb-53fe-8608-85a12dc9c0a7]: Ps 148,1
+[^bible-153d3238-f001-5524-8158-2a7e559f88c2]: Mt 28,19
+[^bible-22f65fe4-6379-5b89-afd0-b56e01215555]: Ps 106,29
+[^bible-2e2dcf26-cc67-5e5d-aee3-6277c85a3280]: Ps 148,13
+[^bible-3076f072-4fdb-59fb-b10d-df2b1bc24bc4]: Lk 10,19
+[^bible-32a27964-fb6e-53c9-bdef-298095a01364]: Ps 148,14
+[^bible-32d948c9-b1a3-52fd-96c7-354e719b14b9]: 2Kor 5,10
+[^bible-350bbbf4-d3c5-58c1-aad9-30c81803bb4d]: Ps 148,9
+[^bible-386c8823-ad62-536d-9a52-6fcf27877ea9]: Joh 11,25
+[^bible-4bf71cac-2d82-593c-ac77-a3a9ee1b552c]: Ps 148,3
+[^bible-5a62ced4-613c-54d3-8e2c-72c8bf8cdeb5]: Ps 148,7
+[^bible-7033a192-63cd-59a0-b2f7-e5226f98cc56]: Mt 8,27
+[^bible-71796421-06e0-5bbe-a6fe-1dc2357d0c19]: Ps 148,8
+[^bible-794ff70f-a1ae-5034-82b1-fde3f0d36dcc]: Ps 148,10
+[^bible-89112c84-1ed8-524e-9ffb-cca5a22c1c0f]: Ps 148,6
+[^bible-b30fd5fa-1b12-566e-81a4-eb064af2d9ca]: Joh 3,5
+[^bible-b76df93f-3ae2-5701-bdc2-07cf7c8c7542]: Ps 148,11
+[^bible-ca4b4549-d79e-5373-818f-2de1e4d3098b]: Ps 148,4
+[^bible-d5c07d61-803d-524e-aa1e-e275e5235379]: Ps 148,2
+[^bible-de3e0f8a-a91e-5bdd-8262-7fb8047ca25c]: Ps 148,8
+[^bible-e36b39fe-b72a-579c-99c6-8580acc61ee3]: Lk 2,14
+[^bible-f4526e28-a31f-552d-8ff6-75d60aeb228a]: Ps 148,12
+[^bible-f4df50d1-bbaf-5e0b-91ee-10a0cd7101b7]: Ps 148,5
+[^bible-fa06d097-4a24-53e9-81e4-3bee29804cc3]: Mt 8,29
