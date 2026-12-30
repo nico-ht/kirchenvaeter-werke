@@ -1,0 +1,10 @@
+# Über die Natur der Dinge – Kapitel 4: Die Vielfalt der Schöpfung verlangt keine vielen Götter, sondern den einen Schöpfer
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/pseudo-marius-victorinus-ueber-die-natur-der-dinge#kapitel-e2d701c8-d4e5-47e0-5921-08df64c029e0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Und dass nicht zahlreiche Götter, sondern ein einziger sie gemacht hat, lässt sich klar erkennen\. Denn die Vernunft erlaubt es nicht, wegen der Verschiedenheit der Dinge oder Kräfte viele Götter anzunehmen: Auch aus der einen Erde wachsen die verschiedensten Arten von Kräutern, Feldfrüchten und Bäumen, mit ganz unterschiedlichen Körpern, geschmückt mit verschiedenen Farben und gestärkt durch verschiedene Kräfte\. Selbst unsere Seele, obwohl sie eine einzige ist, bringt die verschiedensten Kunstfertigkeiten, wissenschaftliche Lehren, Formen von Einrichtungen, die Zahl der Maße, den Aufschwung der Klänge, mannigfache Werke, Gedanken und Vernunfturteile hervor\. Wenn schon bei so kleinen Dingen einem einzigen Wesen die Wirkung so vieler Dinge zugestanden wird, wie viel mehr erkennt man dann jene Gottheit, die all diese Dinge hervorbringt, als eine einzige, da einer so großen Majestät die Vielfalt der Dinge weder Gewalt antun noch die Macht nehmen kann\! Weiterhin muss man fragen, in welcher Weise sie zahlreiche Götter einführen: Sollen alle Schöpfer von allem sein oder jeweils nur von einzelnen Dingen? Schöpfer von allem können sie nicht sein, weil, wie gesagt, ein einziger genügt\. Nimmt man aber an, dass viele Götter dies bewirken, dann muss jeder einzelne den einzelnen Dingen das beisteuern, was er gibt\. Folglich ist das, was von einem einzelnen eingebracht wird, unvollkommen, und der Materie fehlt der Beitrag der übrigen, weil das, was sie von einem empfangen hat, nicht ausreicht\. Und schon wäre die Materie besser als sie, da sie allein die Kräfte aller in sich aufgenommen hätte\.

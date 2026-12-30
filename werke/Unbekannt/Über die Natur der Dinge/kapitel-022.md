@@ -1,0 +1,16 @@
+# Über die Natur der Dinge – Kapitel 22: Der außergewöhnliche Stern, die Gaben der Magier und die Weisheit des Zwölfjährigen bezeugen Christus
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/pseudo-marius-victorinus-ueber-die-natur-der-dinge#kapitel-fba9ebb6-e92a-48dd-5933-08df64c029e0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ist es denn verwunderlich, dass Engel einen König verkündeten, den auch die Magier in einem fernen Land erkannten? Als ihnen ein Zeichen vom Himmel erschien, verstanden sie, dass er geboren war, fanden den lange Gesuchten und beteten ihn an, als sie ihn gefunden hatten\. Das Zeichen dieses Sterns überragte alle anderen Himmelszeichen\. Denn der Stern, der die Geburt des Herrn anzeigte, leuchtete nicht wie die übrigen nur in der Finsternis, sondern strahlte am helllichten Tag neben der Sonne und übertraf Sonne und Tag an Glanz\. Er war auch nicht wie die anderen am Himmel befestigt, sondern zog auf wunderbare Weise voraus und wies den Magiern, die zur Suche nach dem Herrn aufgebrochen waren, den Weg auf ihrer Reise\. Schließlich blieb er genau über dem Haus stehen und zeigte an, wo der war, den er ankündigte\. Das bezeugt die Schrift: „Als aber Jesus in Bethlehem in Judäa geboren war in den Tagen des Königs Herodes, siehe, da kamen Magier aus dem Osten nach Jerusalem und fragten: ‚Wo ist der neugeborene König der Judäer? Denn wir haben seinen Stern im Osten gesehen und sind gekommen, ihn anzubeten\.‘[^bible-f835d1e6-1335-59fa-ad4d-db2dd7dc8a7c]“ Als die Magier dieses kleine Kind sahen, beteten sie es als König, als Mensch und als Gott an und brachten Gaben dar, durch die sogar sein künftiges Leiden angekündigt wurde\. Weihrauch brachten sie ihm dar als Gott, Gold als König und Myrrhe für den, der leiden sollte\. So göttlich zeigt sich diese Kindheit – er wird genährt und aufgezogen, und weiß doch ohne jeden Lehrer alles\! Darüber staunten die Judäer, als sie sahen, dass er die Schriften ohne Unterricht kannte, und sagten: „Wie kennt dieser die Schriften, wo er sie doch nie gelernt hat?[^bible-c0af638c-31f3-5967-bca6-e2e5647811dd]“ Dass er sie kannte, gaben sie zu, und dass er sie nicht gelernt hatte, leugneten sie nicht – doch woher er dieses Wissen hatte, begriffen sie nicht\. Wenn er mit den Lehrern der Judäer spricht, erweist er sich als Lehrer der Lehrer\. Als er noch als kleiner Junge von ungefähr zwölf Jahren mitten unter den Meistern saß, staunten die Lehrer fassungslos über seine Lehre\. Denn so sagt die Schrift: „Und alle, die ihn hörten, bewunderten seine Klugheit und seine Antworten[^bible-1d8f2ba5-edc6-592d-aceb-51ec8343c6a5]\.“ Dies wird durch die Schriften bewiesen, durch natürliche Vernunftgründe aber noch klarer erkannt: Denn Gott, als Mensch geboren, musste solche Zeichen seiner Kindheit offenbaren\.
+
+## Bibelverweise
+
+[^bible-1d8f2ba5-edc6-592d-aceb-51ec8343c6a5]: Lk 2,47
+[^bible-c0af638c-31f3-5967-bca6-e2e5647811dd]: Joh 7,15
+[^bible-f835d1e6-1335-59fa-ad4d-db2dd7dc8a7c]: Mt 2,1–Mt 2,2
