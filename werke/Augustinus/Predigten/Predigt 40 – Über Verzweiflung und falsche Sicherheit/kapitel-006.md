@@ -1,0 +1,10 @@
+# Predigt 40 – Über Verzweiflung und falsche Sicherheit – Kapitel 6: Wie ein Sohn den schlafsüchtigen Vater wachhält, ruft der Herr den Menschen aus tödlichem Schlaf zum Leben
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-predigt-40-ueber-verzweiflung-und-falsche-sicherheit#kapitel-beae7100-4ea9-4ea7-7227-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich will nicht, dass du mir sagst: „Ich will zugrunde gehen“, denn ich will es nicht\. Darum ist mein „Ich will nicht“ besser als dein „Ich will“\. Stell dir vor, dein schlafsüchtiger Vater läge krank unter deinen Händen, und du stündest als junger Mann bei dem kranken alten Mann, und der Arzt sagte: „Dein Vater ist in Lebensgefahr – dieser Schlaf ist eine tödliche Benommenheit\. Beobachte ihn, lass ihn nicht schlafen\! Wenn du siehst, dass er einschläft, wecke ihn auf\. Wenn Wecken nicht reicht, kneife ihn\. Wenn auch das nicht reicht, stich ihn, damit dein Vater nicht stirbt\.“ Da wärst du als junger Mann dem alten Mann lästig\. Er sänke erschlafft in die süße Krankheit hinein und schlösse die Augen unter jener drückenden Benommenheit, du aber riefest deinem Vater entgegen: „Schlaf nicht\!“ Und er: „Lass mich, ich will schlafen\.“ Und du: „Aber der Arzt hat gesagt: ‚Wenn er schlafen will, darf er nicht schlafen\.‘“ Und er: „Bitte, lass mich, ich will sterben\.“ „Aber ich will es nicht“, sagt der Sohn zum Vater\. Zu wem? Zu einem, der sich den Tod wünscht\! Und trotzdem willst du den Tod deines Vaters hinausschieben und noch ein wenig länger mit deinem alten Vater zusammenleben, der doch bald sterben muss\. Der Herr ruft dir zu: „Schlaf nicht, damit du nicht für ewig schläfst\! Wach auf, damit du mit mir lebst und einen Vater hast, den du nie zu Grabe tragen musst\.“ Du hörst es – und bist taub\.

@@ -1,0 +1,14 @@
+# Predigt 40 – Über Verzweiflung und falsche Sicherheit – Kapitel 7: Die Zusage eines Verwalters gilt nichts, darum sollen wir auf Gottes Gebote hören und um Gerechtigkeit beten
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-predigt-40-ueber-verzweiflung-und-falsche-sicherheit#kapitel-14651727-a3be-4aff-7228-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Was habe ich als Wächter getan? Ich bin frei, ich belaste euch nicht\. Ich weiß, manche werden sagen: „Was wollte er uns eigentlich sagen? Er hat uns erschreckt, er hat uns bedrückt, er hat uns zu Schuldigen gemacht\.“ Nein, im Gegenteil: Von der Schuld wollte ich euch befreien\! Es ist hässlich, es ist schändlich – ich will nicht erst sagen schlecht, nicht erst sagen gefährlich, nicht erst sagen verderblich –, es ist schändlich, wenn ich euch täusche, während Gott mich nicht täuscht\. Der Herr droht den Gottlosen mit dem Tod, den völlig Verdorbenen, Betrügern, Verbrechern, Ehebrechern, den Jägern nach Vergnügungen, seinen Verächtern, denen, die über die Zeiten murren und ihr eigenes Verhalten nicht ändern – der Herr droht ihnen mit dem Tod, droht mit der Hölle, droht mit dem ewigen Untergang\. Was wollen sie denn? Dass ich verspreche, was er nicht verspricht? Sieh mal, der Verwalter verspricht dir Sicherheit – was nützt es dir, wenn der Hausherr das nicht anerkennt? Ich bin Verwalter, ich bin Diener\. Willst du, dass ich dir sage: „Lebe, wie du willst, der Herr wird dich nicht verderben“? Dann hat dir der Verwalter Sicherheit gegeben – aber die Sicherheit des Verwalters gilt nichts\! Ach, gäbe doch der Herr sie dir, selbst wenn ich dich beunruhigen würde\! Denn die Sicherheit des Herrn gilt, auch wenn ich es nicht wollte, meine aber gilt nichts, wenn er es nicht will\. Worin besteht aber unsere Sicherheit, Brüder, meine wie eure, wenn nicht darin, dass wir aufmerksam und sorgfältig auf die Gebote des Herrn hören und seine Verheißungen treu erwarten? Dabei ermüden wir, weil wir Menschen sind – lasst uns seine Hilfe anflehen, lasst uns zu ihm seufzen\. Unsere Gebete sollen nicht weltlichen Dingen gelten, die vorübergehen, vergänglich sind und wie ein Hauch verfliegen[^bible-0260385b-e7ed-573c-a8d6-1100a45c30b0], sondern unsere Gebete sollen der Erfüllung der Gerechtigkeit selbst gelten und der Heiligung um des Namens Gottes willen – nicht dem Sieg über den Nachbarn, sondern dem Sieg über die Begierde, nicht der Heilung des Fleisches, sondern der Bändigung der Habgier\. Darauf sollen unsere Gebete gerichtet sein: Im Innern sollen sie uns im Kampf beistehen, damit sie uns als Sieger krönen\.
+
+## Bibelverweise
+
+[^bible-0260385b-e7ed-573c-a8d6-1100a45c30b0]: Jak 4,14
