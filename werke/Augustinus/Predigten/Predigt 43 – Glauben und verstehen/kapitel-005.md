@@ -1,0 +1,16 @@
+# Predigt 43 – Glauben und verstehen – Kapitel 5: Petrus nennt das prophetische Wort noch verlässlicher als die Himmelsstimme, um Ungläubige zu überführen
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-predigt-43-glauben-und-verstehen#kapitel-32ae8856-ee3c-4d7c-71dc-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der selige Apostel Petrus war mit zwei anderen Jüngern Christi, des Herrn, mit Jakobus und Johannes, zusammen mit dem Herrn selbst auf dem Berg und hörte eine Stimme vom Himmel herab ergehen: „Dies ist mein geliebter Sohn, an dem ich Wohlgefallen gefunden habe, auf ihn sollt ihr hören\.[^bible-5f3b48a5-54dd-5632-b1cb-070729ffe76a]“ Als der erwähnte Apostel dies in seinem Brief hervorhob, sagte er: „Diese Stimme haben wir vom Himmel herab gehört, als wir mit ihm auf dem heiligen Berg waren\.[^bible-ee7a139f-2b70-522f-b3b6-7a9f9eaf4417]“ Und nachdem er gesagt hatte: „Diese Stimme haben wir vom Himmel herab gehört[^bible-ee7a139f-2b70-522f-b3b6-7a9f9eaf4417]“, fügte er hinzu und sprach: „Und wir haben das noch zuverlässigere prophetische Wort\.[^bible-038a325f-30d5-5897-8ef8-6007e312f7a3]“ Jene Stimme erklang vom Himmel, und doch ist das prophetische Wort noch zuverlässiger\! Gebt acht, Geliebte, der Herr helfe meinem Wollen und eurer Erwartung, damit ich sage, was ich will, und so, wie ich es will\. Denn wer von uns müsste nicht staunen, dass der Apostel nach der Stimme vom Himmel das prophetische Wort noch zuverlässiger[^bible-038a325f-30d5-5897-8ef8-6007e312f7a3] genannt hat? Zuverlässiger freilich hat er es genannt: zuverlässiger, nicht besser, nicht wahrer\. Denn jenes Wort vom Himmel ist ebenso wahr wie das prophetische Wort, ebenso gut, ebenso hilfreich\. Was heißt also „zuverlässiger“, wenn nicht das, wodurch der Hörer noch stärker gefestigt wird? Warum das? Weil es ungläubige Menschen gibt, die Christus so verleumden, dass sie behaupten, er habe durch magische Künste getan, was er tat\. Ungläubige könnten also durch menschliche Mutmaßungen und unerlaubte Neugier sogar jene Stimme vom Himmel auf magische Künste zurückführen\. Doch die Propheten waren vorher da – ich sage nicht nur vor jener Stimme, sondern vor der Menschwerdung Christi\. Christus war noch nicht Mensch, als er die Propheten sandte\. Wer auch immer ihn einen Magier nennt: Wenn er also durch magische Künste erreicht hätte, dass man ihn sogar nach seinem Tod verehrt, war er etwa schon ein Magier, bevor er geboren wurde? Sieh, darum sagt der Apostel Petrus: „Wir haben das noch zuverlässigere prophetische Wort\.[^bible-038a325f-30d5-5897-8ef8-6007e312f7a3]“ Eine Stimme vom Himmel, um die Gläubigen zu ermahnen, das prophetische Wort, um die Ungläubigen zu überführen\. Soweit ich sehe, Geliebte, haben wir verstanden, warum der Apostel Petrus nach der Stimme vom Himmel gesagt hat: „Wir haben das noch zuverlässigere prophetische Wort\.[^bible-038a325f-30d5-5897-8ef8-6007e312f7a3]“
+
+## Bibelverweise
+
+[^bible-038a325f-30d5-5897-8ef8-6007e312f7a3]: 2Petr 1,19
+[^bible-5f3b48a5-54dd-5632-b1cb-070729ffe76a]: Mt 17,5
+[^bible-ee7a139f-2b70-522f-b3b6-7a9f9eaf4417]: 2Petr 1,18

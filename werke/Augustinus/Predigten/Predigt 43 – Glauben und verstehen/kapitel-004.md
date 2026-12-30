@@ -1,0 +1,10 @@
+# Predigt 43 – Glauben und verstehen – Kapitel 4: Im Streit zwischen Glauben und Verstehen ruft Augustinus den Propheten, durch den Gott spricht, als Richter an
+
+Autor: Augustinus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/augustinus/augustinus-predigt-43-glauben-und-verstehen#kapitel-c1d5380e-23d2-41e4-71db-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Genau das also, wodurch wir die Tiere überragen, müssen wir an uns am meisten pflegen und gewissermaßen neu herausarbeiten und neu gestalten\. Doch wer vermag das, wenn nicht der Meister, der es geformt hat? Das Bild Gottes in uns konnten wir entstellen, neu gestalten können wir es nicht\. Um alles kurz zusammenzufassen: Das bloße Sein haben wir mit Holz und Steinen gemeinsam, das Leben mit den Bäumen, das Wahrnehmen mit den Tieren, das Verstehen mit den Engeln\. Wir unterscheiden also mit den Augen Farben, mit den Ohren Töne, mit der Nase Düfte, mit dem Geschmack Aromen, mit dem Tastsinn Wärme, mit dem Verstand die Sitten\. Verstehe\! Jeder Mensch will verstehen, es gibt niemanden, der das nicht wollte\. Glauben aber wollen nicht alle\. Da sagt mir jemand: „Ich will verstehen, um zu glauben\.“ Ich antworte: „Glaube, um zu verstehen\.“ Da nun gewissermaßen ein solcher Streit zwischen uns entstanden ist, dass jener mir sagt: „Ich will verstehen, um zu glauben“, ich ihm aber antworte: „Nein, glaube, um zu verstehen“, lasst uns mit diesem Streit vor einen Richter treten, und keiner von uns nehme das Urteil zu seinen Gunsten vorweg\. Welchen Richter werden wir finden? Wenn wir alle Menschen durchgehen, weiß ich nicht, ob wir einen besseren Richter finden können als einen Menschen, durch den Gott spricht\. Wenden wir uns also in dieser Sache und in diesem Streit nicht an die weltliche Literatur\! Nicht ein Dichter richte zwischen uns, sondern ein Prophet\.
