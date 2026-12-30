@@ -1,0 +1,15 @@
+# Ob zum Vorwand oder in Wahrheit – zu Philipper 1,18 – Kapitel 8: Die Kette schmückte Paulus heller als ein Diadem und lehrte die Jünger geistliche Kühnheit
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/ob-zum-vorwand-oder-in-wahrheit-zu-philipper-1-18#kapitel-b8d9dbec-c7ae-4f80-594c-08df64c029e0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wer hat je gesehen, wer je gehört, dass Schüler im Unglück ihrer Lehrer noch reicheren Trost empfangen? Wie kam es, dass sie nicht erschraken, keine Furcht bekamen und nicht zu Paulus sagten: „Arzt, heile dich selbst\![^bible-ab2bc7ac-ccf1-5cd4-9d96-f329e2bbb6cd] Befreie dich erst einmal aus diesen verwickelten Nöten, dann magst du uns tausend Güter verschaffen“? Warum sagten sie das nicht? Weil sie durch die Gnade des Geistes belehrt waren, dass dies nicht aus Schwäche geschah, sondern durch Christi Zulassung, damit die Wahrheit umso heller erstrahle, indem sie durch Fesseln, Gefängnisse, Bedrängnisse und Nöte wuchs und zu noch größerer Höhe emporstieg\. So wird „die Kraft Christi in der Schwachheit vollendet[^bible-e719cd4a-a498-59fd-84fd-3a2a5c3bf6cd]“\. Denn hätten die Fesseln Paulus zu Fall gebracht und ihn mutloser gemacht, hätten er selbst oder die Seinen Grund zur Ratlosigkeit gehabt\. Wenn sie aber im Gegenteil Mut schufen und zu noch größerer Herrlichkeit führten, muss man staunen und bewundern, wie durch etwas scheinbar Schimpfliches dem Jünger Ehre bereitet und durch etwas Furchteinflößendes allen Mut und Trost geschenkt wurde\. Wer staunte damals nicht über ihn, wenn er ihn in Ketten sah? Gerade da ergriffen Dämonen erst recht die Flucht, als sie ihn im Gefängnis sahen\! Ein Diadem schmückt ein königliches Haupt nicht so glänzend wie die Kette seine Hände – nicht aus ihrer eigenen Natur, sondern durch die Gnade, die darauf erblühte\. Darum empfingen die Schüler reichen Trost\. Sie sahen ja den Leib gefesselt, die Zunge aber ungefesselt – die Hände gebunden, das Wort aber frei, wie es schneller als ein Sonnenstrahl den ganzen Erdkreis durcheilte\. Und gerade das tröstete sie, da sie an den Taten selbst lernten, dass nichts von dem Gegenwärtigen furchtbar ist\. Denn wenn eine Seele echt von göttlicher Sehnsucht und Liebe durchdrungen ist, kehrt sie sich an nichts Gegenwärtiges mehr\. Wie Rasende sich gegen Feuer, Eisen, wilde Tiere, das Meer und alles stürzen, so wurden auch jene von einer herrlichen, zutiefst geistlichen Raserei ergriffen – einer Raserei, die aus Besonnenheit entspringt – und lachten über alles Sichtbare\. Deshalb hüpften sie vor Freude und jubelten erst recht, als sie ihren Lehrer gefesselt sahen, und gaben den Gegnern durch die Tat den Beweis, dass sie von keiner Seite her einzunehmen oder zu bezwingen sind\.
+
+## Bibelverweise
+
+[^bible-ab2bc7ac-ccf1-5cd4-9d96-f329e2bbb6cd]: Lk 4,23
+[^bible-e719cd4a-a498-59fd-84fd-3a2a5c3bf6cd]: 2Kor 12,9

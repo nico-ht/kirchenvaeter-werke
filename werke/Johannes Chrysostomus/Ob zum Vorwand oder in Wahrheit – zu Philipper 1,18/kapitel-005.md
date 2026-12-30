@@ -1,0 +1,16 @@
+# Ob zum Vorwand oder in Wahrheit – zu Philipper 1,18 – Kapitel 5: Christi Tod verleiht jedem Menschen höchsten Wert und verbindet Lehrer und Schüler in Liebe
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/ob-zum-vorwand-oder-in-wahrheit-zu-philipper-1-18#kapitel-30897a4b-735d-42f8-5949-08df64c029e0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Sag mir also nicht: „Der da ist ein entlaufener Sklave, ein Räuber und Dieb, voll zahlloser Übel“ oder „Er ist bettelarm, verstoßen, unbedeutend und keiner Rede wert“ – bedenke vielmehr, dass Christus auch für ihn gestorben ist, und das genügt dir als Grund für jede nur denkbare Fürsorge\! Bedenke, was für ein Mensch das sein muss, den Christus so hoch schätzte, dass er nicht einmal sein eigenes Blut schonte\! Denn wenn ein König sich entschlösse, sich selbst für jemanden zu opfern, würden wir da noch einen weiteren Beweis dafür suchen, dass jener für den König bedeutend und äußerst wertvoll ist? Ich glaube kaum – schon der Tod allein genügte, um die Liebe des Gestorbenen zu ihm zu zeigen\. Hier aber war es kein Mensch, kein Engel, kein Erzengel, sondern der Herr der Himmel selbst, der eingeborene Sohn Gottes selbst, der Fleisch annahm und sich für uns hingab\. Sollten wir also nicht alles daransetzen, damit Menschen, die so hoch geehrt wurden, unsere ganze Fürsorge erfahren? Welche Entschuldigung hätten wir sonst, welche Nachsicht? Genau das zeigt auch Paulus, wenn er sagt: „Richte durch deine Speise nicht den zugrunde, für den Christus gestorben ist\![^bible-2c55e97c-e1b1-5414-b6f7-044da3a86f07]“ Denn um jene zu beschämen, die ihre Brüder verachten und auf sie als Schwache herabsehen, um sie anzuspornen und zur Sorge für den Nächsten zu bewegen, führte er statt aller anderen Gründe den Tod des Herrn an\. So saß er im Gefängnis und schrieb aus so weiter Ferne an die Philipper\. Denn so ist die Liebe nach Gott: Kein menschliches Hindernis zerreißt sie, da sie ihre Wurzeln oben im Himmel hat und von dort auch ihren Lohn empfängt\. Und was sagt er? „Ich will aber, dass ihr wisst, Brüder[^bible-7776d3b5-0035-5ae9-b6b7-dc33367cbfc3]\.“ Hast du die Fürsorge für die Schüler gesehen, die Hingabe des Lehrers? Hör nun auch von der innigen Liebe der Schüler zu ihrem Lehrer, damit du erkennst, was jene stark und unbesiegbar machte: dass sie fest miteinander verbunden waren\! Denn wenn schon gilt: „Ein Bruder, dem ein Bruder hilft, ist wie eine feste Stadt[^bible-d71dabd3-0a3d-573e-b0a6-cd0b89880dc5]“, wie viel mehr vermögen dann so viele, die durch die Bande der Liebe verbunden sind, jeden Anschlag des bösen Dämons abzuwehren\! Dass Paulus mit seinen Schülern verbunden war, bedarf ja keines Beweises und keiner Worte mehr, da er selbst in Ketten für sie sorgte und vor brennender Sehnsucht täglich für sie starb\.
+
+## Bibelverweise
+
+[^bible-2c55e97c-e1b1-5414-b6f7-044da3a86f07]: Röm 14,15
+[^bible-7776d3b5-0035-5ae9-b6b7-dc33367cbfc3]: Phil 1,12
+[^bible-d71dabd3-0a3d-573e-b0a6-cd0b89880dc5]: Spr 18,19
