@@ -1,0 +1,10 @@
+# Über den Tod seines Bruders Satyrus, Buch 2 – Kapitel 59: Der Vogel Phönix in Arabien dient als Naturbeispiel für die Auferstehung aus dem Tod
+
+Autor: Ambrosius von Mailand
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/ambrosius-von-mailand/ambrosius-ueber-den-tod-seines-bruders-satyrus-buch-2#kapitel-5254a377-5830-48b7-58ca-08df64c029e0).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+In der Gegend Arabiens gibt es einen Vogel namens Phönix, der aus der wiederbelebten Feuchtigkeit seines Fleisches erneuert wird und nach dem Tod wieder auflebt – und nur bei den Menschen glauben wir nicht, dass sie auferweckt werden? Dabei wissen wir aus zahlreichen Berichten und dem Zeugnis von Schriften, dass diesem Vogel eine Lebensspanne von 500 Jahren vorgegeben ist\. Wenn er durch eine vorausschauende Einschätzung seiner Natur erkennt, dass sein Lebensende naht, richtet er sich ein Gehäuse aus Weihrauch, Myrrhe und anderen Wohlgerüchen her\. Sind Werk und Zeit gleichermaßen vollendet, steigt er hinein und stirbt\. Aus seiner Feuchtigkeit entsteht ein Wurm, der allmählich wieder zur Gestalt desselben Vogels heranwächst und seine Fähigkeiten zurückgewinnt, bis er, getragen vom Ruderschlag seiner Flügel, die Aufgaben des erneuerten Lebens mit einem Werk der Pietät beginnt\. Denn jenes Gehäuse – zugleich Grab seines Körpers und Wiege des Auferstehenden, in dem er vergehend stirbt und sterbend aufersteht – trägt er von Äthiopien nach Lykaonien\. Und so erkennen die Bewohner jener Gegenden an der Auferstehung dieses Vogels, dass die Zeit von 500 Jahren vollendet ist\. Für diesen Vogel ist also das fünfhundertste Jahr das Jahr der Auferstehung, für uns das tausendste – für ihn in dieser Weltzeit, für uns bei der Vollendung der Welt\. Viele meinen sogar, dieser Vogel entzünde sich selbst seinen Scheiterhaufen und lebe aus seiner eigenen Glut und Asche wieder auf\.
