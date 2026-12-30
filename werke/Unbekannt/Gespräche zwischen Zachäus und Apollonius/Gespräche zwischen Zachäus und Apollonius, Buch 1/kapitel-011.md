@@ -1,0 +1,10 @@
+# Gespräche zwischen Zachäus und Apollonius, Buch 1 – Kapitel 11: Die jungfräuliche Geburt und die Unversehrtheit der Mutter
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/gespraeche-zwischen-zachaeus-und-apollonius-buch-1#kapitel-31f41997-6250-4353-727d-08df6519b571).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Apollonius: Bezeugt ihr etwa auch, dass eine Jungfrau geboren habe? Denn wie überschritt ein Geschöpf, das – wie du behauptest – nicht aus dem unvergänglichen Gott, sondern aus vergänglichem Stoff gebildet wurde, das Maß seiner eigenen Gebrechlichkeit? Zachäus: O Weisheit der Welt, die in ihrer Überzeugung nichts Göttliches verspürt\! Du hörst, dass durch Gottes Werk im Menschen das Heil aller geschieht, und während du verstehst, dass er ohne Störung des Leibes empfangen wurde, glaubst du nicht, dass er ohne dessen Verletzung hervorgegangen ist\! Wo bleibt denn die Wohltat oder Macht Gottes, wenn die heilige Verbindung der menschlichen Schwachheit nur den Namen mitteilt, nicht aber die Ehre? Du glaubst gerade deshalb am wenigsten, dass Christus Gott ist, weil verkündet wird, dass er gegen die Gewohnheit menschlicher Geburt aus einer Jungfrau geboren wurde\. Ich hingegen glaube gerade deshalb umso mehr, dass er in die Herrlichkeit Gottes eingegangen ist, weil er unserer Verfassung sogar als Mensch in etwas unähnlich war, die Ordnung der Geburt geziemend erfüllte und doch die Unversehrtheit des mütterlichen Leibes durch die Notwendigkeit des Geborenwerdens nicht verletzte\. Es besteht also kein Zweifel: Da die Bildung aus dem Geist des unvergänglichen Gottes geschah, war auch die Geburt unvergänglich, und was am Menschen gebrechlich war, wurde eher durch die Kraft der Gottheit bewahrt, als dass das, was Gottes war, durch die Gebrechlichkeit des Menschen gemindert worden wäre\.

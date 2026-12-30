@@ -1,0 +1,47 @@
+# Gespräche zwischen Zachäus und Apollonius, Buch 1
+
+Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/gespraeche-zwischen-zachaeus-und-apollonius-buch-1) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Einleitung: Vorrede: Absicht und Aufbau des Gesprächs](kapitel-000.md)
+- [Kapitel 1: Apollonius’ Einwände gegen den christlichen Glauben und Zachäus’ Entgegnung](kapitel-001.md)
+- [Kapitel 2: Die Frage nach Gottheit und Menschheit Christi](kapitel-002.md)
+- [Kapitel 3: Über den Sinn des Streitgesprächs](kapitel-003.md)
+- [Kapitel 4: Zeugnisse heidnischer Autoren für Christus und das Kreuz](kapitel-004.md)
+- [Kapitel 5: Das erzwungene Bekenntnis der Dämonen](kapitel-005.md)
+- [Kapitel 6: Die Wunder und Heilungen im Namen Christi](kapitel-006.md)
+- [Kapitel 7: Freiheit Gottes und Vorrang des Glaubens vor dem Verstehen](kapitel-007.md)
+- [Kapitel 8: Der Heilswille Gottes als Grund der Menschwerdung](kapitel-008.md)
+- [Kapitel 9: Warum Christus einen wirklichen menschlichen Leib annahm](kapitel-009.md)
+- [Kapitel 10: Die Empfängnis im Schoß der Jungfrau durch den Geist Gottes](kapitel-010.md)
+- [Kapitel 11: Die jungfräuliche Geburt und die Unversehrtheit der Mutter](kapitel-011.md)
+- [Kapitel 12: Kindheit, Wachstum und menschliche Regungen Christi](kapitel-012.md)
+- [Kapitel 13: Christi Wunder im Vergleich zu Magie und Heilkunst](kapitel-013.md)
+- [Kapitel 14: Warum Christus das Kreuz auf sich nahm](kapitel-014.md)
+- [Kapitel 15: Der Sündenfall des ersten Menschen und seine Folgen](kapitel-015.md)
+- [Kapitel 16: Gottes Zorn und Gerechtigkeit ohne Leidenschaft](kapitel-016.md)
+- [Kapitel 17: Sintflut, Turmbau zu Babel und Ursprung des Götzendienstes](kapitel-017.md)
+- [Kapitel 18: Abraham, der Aufenthalt in Ägypten und der Auszug unter Mose](kapitel-018.md)
+- [Kapitel 19: Der Zug durch die Wüste, das Manna und die Gesetzgebung am Sinai](kapitel-019.md)
+- [Kapitel 20: Inhalt des Gesetzes des Mose und Sendung der Propheten](kapitel-020.md)
+- [Kapitel 21: Warum Christus erst in der Fülle der Zeiten erschien](kapitel-021.md)
+- [Kapitel 22: Ursprung der Seele und das künftige Gericht Christi](kapitel-022.md)
+- [Kapitel 23: Die Auferstehung der Leiber im Spiegel der Natur](kapitel-023.md)
+- [Kapitel 24: Die Wiederherstellung der im Meer oder von Tieren verzehrten Leiber](kapitel-024.md)
+- [Kapitel 25: Erschaffung der Welt aus dem Nichts und Vergänglichkeit der Elemente](kapitel-025.md)
+- [Kapitel 26: Der neue Himmel, die neue Erde und die Seligkeit der Gerechten](kapitel-026.md)
+- [Kapitel 27: Nichtigkeit der heidnischen Orakel, Dämonen und Götzenbilder](kapitel-027.md)
+- [Kapitel 28: Der Vorwurf der Bilderverehrung bei Kaisern und Vorbildern](kapitel-028.md)
+- [Kapitel 29: Widerlegung des Schicksalsglaubens und der Sterndeuterei](kapitel-029.md)
+- [Kapitel 30: Die Unhaltbarkeit der Astrologie und das Wirken der Dämonen](kapitel-030.md)
+- [Kapitel 31: Erschaffung der Engel und der Fall des Teufels aus Hochmut](kapitel-031.md)
+- [Kapitel 32: Gottes Güte bei der Erschaffung freier Wesen](kapitel-032.md)
+- [Kapitel 33: Warum Gott den Teufel nicht sofort vernichtete](kapitel-033.md)
+- [Kapitel 34: Warum der Sohn Gottes selbst und kein Engel zur Rettung kam](kapitel-034.md)
+- [Kapitel 35: Warum es den Ungerechten oft gut und den Gerechten schlecht geht](kapitel-035.md)
+- [Kapitel 36: Das Leiden unschuldiger Kinder und der Sinn früher Heimsuchung](kapitel-036.md)
+- [Kapitel 37: Zusammenfassung des christlichen Gesetzes](kapitel-037.md)
+- [Kapitel 38: Glaubensbekenntnis und Bekehrung des Apollonius](kapitel-038.md)

@@ -1,0 +1,14 @@
+# Gespräche zwischen Zachäus und Apollonius, Buch 1 – Kapitel 37: Zusammenfassung des christlichen Gesetzes
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/gespraeche-zwischen-zachaeus-und-apollonius-buch-1#kapitel-c2c66eaa-d05d-4148-c85a-08df651c1627).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Apollonius: Schon längst ist der Wille bereit, den du forderst\. Doch wie Bauplätze, die mit Schutt angefüllt sind, geräumt werden müssen, so musste mein Geist von Zweifeln gereinigt und meine Unwissenheit mit Erkenntnis durchtränkt werden, damit eine gründliche Reinigung vom Alten dem Glauben einen offenen Zugang schaffe\. Weil aber vorhin die volle Offenbarung des Gesetzes in meinem noch beschäftigten Geist nicht haften bleiben konnte, wiederhole sie nun in wenige Worte zusammengefasst, damit ich das, was ich zuvor beinahe unwillig gehört hatte, nun vielfach geprüft mit Ehrfurcht annehme\. Zachäus: Ich will es gern wiederholen und in kürzeren Worten aussprechen, damit es sich dem Innersten deiner Seele einpräge\. Für Christen ist die Unversehrtheit des Glaubens die Fülle der Gerechtigkeit – das heißt: Gott kennen, verehren, fürchten und lieben, von Menschenhand Gemachtes weder anbeten noch verehren und keine unheiligen Götzenopferspeisen essen\. Siehe: Nicht mehr das Blut zahlreicher Opfertiere noch der Rauch eines verunreinigten Feuers wird gefordert\. Eifrig wirst du Gott verehren, wenn du dich Gott ein für alle Mal statt aller Opfer hingibst und die zwei vornehmsten unter allen Geboten hältst: Gott mehr als dich selbst, den Menschen aber wie dich selbst zu lieben[^bible-54b2704e-0df3-5edd-9e7a-722f787b4a2d]\. Denn niemand kann sich selbst aus eigener Kraft so viel nützen wie Gott allen gemeinsam oder jedem Einzelnen nützt\. Was aber wäre gerechter, als den Menschen wie dich selbst zu lieben, von dem du ebenso geliebt werden möchtest, wenn du Trost ersehnst? So gilt es, Gutes zu erweisen, wie man es auch begehrt, und gewiss nicht um einer hinfälligen Lust allzu kurzer Zeit willen die Hoffnung auf die seligste Ewigkeit auszuschließen, noch die Nichtigkeit der Gegenwart zu bewahren und den Glauben an die Zukunft zu zerstören\. Denn es ist klar – ich will nicht sagen: nach Gottes, sondern schon nach jedes rechtschaffenen Menschen Urteil –, welches von beidem vorteilhafter ist: seine Hoffnung auf das Kommende zu setzen und, weil man dieses wählt, das Gegenwärtige gering zu achten, oder wegen des vergänglichen Gebrauchs der Gegenwart das Bleibende zu versäumen\.
+
+## Bibelverweise
+
+[^bible-54b2704e-0df3-5edd-9e7a-722f787b4a2d]: Mt 22,37–Mt 22,39
