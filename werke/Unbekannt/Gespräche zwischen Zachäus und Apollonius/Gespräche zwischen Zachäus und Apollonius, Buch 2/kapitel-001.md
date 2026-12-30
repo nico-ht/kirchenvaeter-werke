@@ -1,0 +1,10 @@
+# Gespräche zwischen Zachäus und Apollonius, Buch 2 – Kapitel 1: Apollonius bittet um Lehre über den Heiligen Geist und Zachäus verweist auf ältere Werke
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/gespraeche-zwischen-zachaeus-und-apollonius-buch-2#kapitel-d53f71a1-c8ae-41bb-c85d-08df651c1627).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Apollonius: Denk also an dein Versprechen und erkläre mir, ob der Heilige Geist eine dritte Person in der Verehrung unseres Glaubens ist oder ein Name, der aus vielfältiger Ehrfurcht und nicht als eigene Bezeichnung verwendet wird\. Wenn du mir diese Geheimnisse himmlischer Weisheit aufschließt, wird alles, was bei der Annahme des neuen Glaubens gut gelang, vollendet und durch tiefere Erkenntnis gefestigt\. Danach kannst du auf meine Fragen hin auch die Lehren der Häretiker und alle Verkehrtheiten der Spaltungen darlegen, damit man sie rascher meiden kann – wenn du zuvor zeigst, wie das bereits Empfangene geglaubt werden muss\. Zachäus: Wer für den geistlichen Kriegsdienst gerüstet ist, muss sich zwar wie vor drohenden Kämpfen stets durch Unterweisung üben und Trägheit verabscheuen\. Doch was du verlangst, haben schon viele ausführlich und erhaben dargelegt, sodass es keines neuen Lehrwerks bedarf\. Jede Unklarheit ist längst so deutlich erörtert worden, dass heute nicht nur neue Einsichten bei der Auslegung fehlen, sondern sogar kaum noch ein Wort bleibt, das nicht schon oft eingeschärft wurde\. Außerdem ruft es bei jeder Schrift bekanntlich Überdruss hervor, längst Bekanntes wieder aufzuwärmen oder aus berühmteren Werken zu übernehmen und deren Verfasser zu verschweigen\. Deshalb wäre es vielleicht für uns beide besser, zu den Schriften der Alten zu greifen und solche Lehre aus den Büchern bedeutender Männer zu schöpfen\. Denn für dich ist es zweifellos nützlicher, Vollkommenes von Gelehrteren zu lernen, und für mich sicherer, über die höchsten Dinge zu schweigen\.
