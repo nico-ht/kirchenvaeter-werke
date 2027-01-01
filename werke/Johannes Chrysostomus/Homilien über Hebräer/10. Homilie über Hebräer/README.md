@@ -1,0 +1,9 @@
+# 10. Homilie über Hebräer
+
+Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/10-homilie-ueber-hebraeer) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Wer Gottes Wort empfängt, bringt Frucht oder Dornen, und Barmherzigkeit hilft jedem in Not, ohne zu richten](kapitel-001.md)
