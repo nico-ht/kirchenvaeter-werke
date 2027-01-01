@@ -1,0 +1,15 @@
+# Erhaltene Auslegungen zum Judasbrief – Kapitel 2: Didymus zeigt an Michaels Streit mit dem Teufel, dass der Teufel nicht von Natur aus böse ist
+
+Autor: Didymus der Blinde
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/didymus-der-blinde/didymus-erhaltene-auslegungen-zum-judasbrief#kapitel-650138bc-10c1-4b7c-2687-08df6739a0e2).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Der Erzengel Michael aber wagte es, als er mit dem Teufel über den Leib des Mose stritt, nicht, ein Lästerungsurteil auszusprechen, sondern sagte: Gott weise dich in die Schranken[^bible-e4fbc1ae-4259-5085-8cbb-d430942f21c0]\. Wenn der Teufel seinem Wesen nach böse ist, wie jene meinen, die irdische Naturen einführen, dann gilt das, was man gegen ihn sagt, als Vorwurf, nicht als Lästerung gegen das Wesen\. Und auch der Herr weist ihn nicht vernünftigerweise zurecht, wenn er keine Natur besitzt, um für ein schlechtes Werk eine Zurechtweisung anzunehmen … Doch nun wird er vom Schöpfer und Herrn aller Dinge zurechtgewiesen, als könne daraus irgendein Nutzen entstehen, und der höchste Erzengel hielt es für Lästerung, irgendetwas gegen ihn vorzubringen, obwohl er um den Leib des Mose stritt\. Der Teufel hat also kein irdisches Wesen\. Denn er besaß einst göttliche Herrlichkeit und heilige Erkenntnis Gottes, auch wenn er sich abwandte und aus so großer Höhe fiel\. So ergibt sich aus dem allgemeinen Verständnis, das wir von allen Vernunftwesen haben: Da sie einen freien Willen besitzen und der Teufel sich abgewandt hat, ist keines von ihnen von Natur aus böse — ebenso wenig wie selbst der, der alle an Bosheit übertrifft, von solcher Art ist, selbst wenn Gegner dieser Betrachtung den vorliegenden Brief und die Himmelfahrt des Mose wegen jener Stelle anfechten, an der das Wort des Erzengels an den Teufel über den Leib des Mose erwähnt wird\. Denn nicht nur dort, sondern in der ganzen göttlichen Schrift wird sein Fall gezeigt, und es geht hier um ein und dieselbe Sache, weshalb er auch Teufel genannt wurde\. Der Name „Teufel“ bezeichnet nämlich seinen Willen, nicht sein Wesen, wie schon oft gesagt wurde\. Wie man bei Judas, wenn man sein Wesen meint, ihn Mensch nennt, wenn man aber sein Verhalten meint, ihn Teufel nennt — was wir vom Retter wissen, der zu den Jüngern sagte: Einer von euch ist ein Teufel[^bible-1bff220a-ba3c-544e-ab2d-7970dac43b9f] —, so bezeichnet auch bei diesem der Name Teufel seinen bösen Willen, während vielleicht ein anderer Name auf sein Wesen hinweist\. Ich sagte „vielleicht“, weil wir in der göttlichen Schrift keine klar genannten Eigennamen der Vernunftwesen haben\. Doch selbst wenn dem nicht so ist, wird sein Wesen dennoch durch den allgemeinen Namen „Engel“ angezeigt, als etwas, das neben seinem bösen Handeln besteht — und weil er dieses böse Handeln beging, wurde er Teufel genannt\.
+
+## Bibelverweise
+
+[^bible-1bff220a-ba3c-544e-ab2d-7970dac43b9f]: Joh 6,70
+[^bible-e4fbc1ae-4259-5085-8cbb-d430942f21c0]: Jud 1,9
