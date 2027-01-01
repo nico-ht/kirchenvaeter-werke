@@ -1,0 +1,14 @@
+# Kurzauslegung der Offenbarung – Kapitel 3: Johannes schaut auf Patmos den Menschensohn unter den sieben Leuchtern in geheimnisvollen Sinnbildern
+
+Autor: Cassiodor
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/cassiodor/cassiodor-kurzauslegung-der-offenbarung#kapitel-ec702fd6-f6e8-417e-2667-08df6739a0e2).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich, Johannes, euer Bruder und Gefährte in der Bedrängnis[^bible-25d40279-d632-5914-ac1b-7d77468626b7] und so weiter\. Als er auf der Insel Patmos war, von Kaiser Domitian wegen des Wortes des Herrn glücklich in die Verbannung geschickt, wurde er, wie der Apostel sagt, am Tag des Herrn von einer lauten Stimme ermahnt und hörte den Auftrag, aufzuschreiben, was er sah, und es an die sieben Gemeinden zu senden, deren Namen dort geschrieben stehen\. Als er sich plötzlich nach der Stimme des Herrn umwandte, sah er sieben leuchtende Leuchter und in ihrer Mitte Christus den Herrn, dessen Gestalt er in geheimnisvollen Sinnbildern darlegt\. Er war nämlich mit einem langen Gewand bekleidet, was zweifellos zum Priestertum gehört\. Gegürtet war er über den Brüsten mit einem goldenen Gürtel, weil die Lauterkeit seiner Taten strahlte\. Dass sein Haupt und seine Haare weiß waren, zeigt den Uralten an Tagen\. Seine Augen waren wie eine Feuerflamme, weil er alles mit seinem Blick durchdringt und sich niemand vor seiner Glut verbergen kann\. Seine Füße glichen Golderz, weil er sich in seinen Verkündigungen als überaus stark und glänzend erweist\. Seine Stimme war wie das Rauschen vieler Wasser, weil von ihm die Ströme der Weisheit ausgehen\. Über die sieben Sterne spricht er selbst weiter unten\. Aus seinem Mund ging ein zweischneidiges Schwert hervor, das die Geheimnisse des Neuen und des Alten Testaments bezeichnet\. Sein Angesicht leuchtete wie die Sonne, denn alles, worauf er nicht blickt, versinkt im Schatten\. Von dieser Vision erschrocken, fiel er, wie er bezeugt, sogleich vor seine Füße nieder\. Der Herr aber sagte zu ihm: „Steh auf, fürchte dich nicht\!“, bestätigte, dass er der Erste und der Letzte ist, und bezeugte, dass er die Schlüssel des Todes und der Unterwelt hat\. Bedenke aber, dass diese und andere derartige Visionen, die der Herr seinen Knechten zu zeigen geruhte, jeweils zeitweilig entsprechend der Art der Sache geformt sind, während die Natur der Gottheit in ihrer Erhabenheit bleibt\. Denn die Natur der Gottheit selbst, wie sie ist, wurde nachweislich noch keinem lebenden Menschen gezeigt — er verheißt vielmehr, sie nach der Auferstehung den reinen Herzen so zu enthüllen, wie sie ist\.
+
+## Bibelverweise
+
+[^bible-25d40279-d632-5914-ac1b-7d77468626b7]: Offb 1,9
