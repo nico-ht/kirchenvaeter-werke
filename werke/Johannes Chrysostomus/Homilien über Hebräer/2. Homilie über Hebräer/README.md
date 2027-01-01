@@ -1,0 +1,9 @@
+# 2. Homilie über Hebräer
+
+Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/2-homilie-ueber-hebraeer) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- [Kapitel 1: Chrysostomus legt Christi Wesensgleichheit gegen Häretiker aus und warnt vor Hochmut und Reichtum](kapitel-001.md)
