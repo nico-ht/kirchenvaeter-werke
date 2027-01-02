@@ -4,267 +4,743 @@ Autor: Gregor von Nazianz
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/an-vitalianus-von-seinen-soehnen#kapitel-68d839d2-deaa-47d4-7385-08defeaf339d).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/gregor-von-nazianz-an-vitalianus-von-seinen-soehnen#kapitel-68d839d2-deaa-47d4-7385-08defeaf339d).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-O Vater, den Gott, selbst ungeworden und unvergänglich, mir hier als gewordenen und vergänglichen Gott gegeben hat, damit er den Erdenbewohnern Ehre und Ruhm verleiht\!
+Vater, den Gott selbst mir hier als einen Gott gegeben hat –
 
-Denn wie Christus, der König, der Vater aller und erhabenste Lenker, mit mächtigen Gedanken die Welt bewegt, so ist auch ein Vater seinen Kindern ein Gott\. Doch höre meine Bitte, das Beste, was mein gottbewegtes Herz hervorbringt, und höre auch das Wort des großen Gottes: Gott verschmäht den Sterblichen nicht, für den er starb, den er mit sich auferweckte und zu dem Gott wiederkommen wird\.
+der Ungewordene dich Gewordenen, der Unvergängliche dich Vergänglichen –,
 
-Er wird in den letzten Tagen kommen und alle Menschen richten\.[^bible-525ca28e-25ff-428c-a9b6-086f41a3ee7a]
+um uns Irdischen damit Ehre und Glanz zu schenken:
 
-Warum hast du gegen deine Kinder so heftig die Zähne gefletscht?
+Denn wie Christus, der König, aller gemeinsamer Vater und höchster Lenker,
 
-Wie konnte eine Strafe, die sich am Bösen freut, in dein Haus eindringen?
+mit großen Gedanken die Welt in ihrer Bahn bewegt,
 
-Welche vermessene Furie hat solches Glück zerschlagen?
+so ist auch der Vater seinen Kindern ein Gott\. Doch höre
 
-Du stammst von edlen Vätern ab und zählst auch selbst nicht zu den Geringen unter den Sterblichen\. Ja, Gott liegt viel an dir, denn er liebt, die ihn lieben, und hasst die Schlimmsten\.
+mein bestes Wort in deinem göttlichen Herzen an –
 
-Das ist von jeher Gottes Gesetz\.
+und auch das Wort des großen Gottes\! Gott verachtet keinen Sterblichen,
 
- Doch ich staune, dass du Leiden wie die Gottesfeinde ertragen hast und, wie es heißt, durch Schläge von deiner eigenen Hand bezwungen wurdest\.
+für den er starb, den er mitauferweckte und zu dem Gott wiederkommt,
 
-Für andere hat die Natur des Lebens unvorhergesehenes Leid ersonnen und treibt das Geschlecht der Sterblichen bald hierhin, bald dorthin\. Niemand weiß, wo die große Woge dieses unsteten Lebens enden oder welcher Hafen sein schwarzes Schiff aufnehmen wird\.
+ja wiederkommt an den letzten Tagen, um alle zur Rechenschaft zu ziehen\.
 
-Den einen hat das grenzenlose Meer vernichtet oder lebend ans Ufer gespült, ohne Nahrung und Kleidung, als erbarmungswürdigen Irrfahrer, der zuvor sehr reich gewesen war; doch alles, was er mit sich führte, liegt in der Salzflut verborgen\.
+Warum hast du in deine eigenen Kinder so schwer deine Zähne hineingeschlagen?
 
-Einen anderen erschlug das Kampfgetümmel, während er stritt, oder lieferte ihn den Händen mörderischer Häscher zu bitterer Gefangenschaft aus\.
+Wie sprang eine schadenfrohe Rache in dein Haus hinein?
 
-Wieder einen anderen beraubten Könige seines Besitzes und machten ihn noch am selben Tag aus einem reichen Mann zu einem Armen\.
+Welcher frevlerische Rachegeist hat so viel Glück zerschlagen?
 
-Manchen überfielen grausame Räuber oder Diebe bei frevelhaftem Treiben am hellen Tag und mit nächtlichen Listen\.
+Du stammst doch von edlen Vätern ab, und kein geringer Mann
 
-Andere fraß eine Krankheit auf und zerriss ihnen die Glieder\.
+bist du selbst unter den Sterblichen, und Gott liegt sehr an dir,
 
-Dir aber gewährte Gott Ruhe vor all dem, was ich aufgezählt habe\. Möge er sie dir auch weiterhin mit gütigem Blick gewähren und alles schützen, was drinnen und draußen ist\. Wo aber Not bestand, verlieh er dir Kraft\.
+der die liebt, die ihn lieben[^bible-77e87682-a19b-5242-a081-1ab1f5ef779c], die Schlechtesten aber hasst\.
 
-Nur eines hat er dir nicht gewährt: deinen Kindern beizustehen und sie zu behüten wie den Augapfel unter wohlgerundeten Lidern, damit niemand nach vollendeter Fahrt durchs Leben sagen kann: „Ich allein bin der Bosheit und dem Leid des Lebens entronnen\.“
+Das ist seit jeher Gottes Gesetz\.
 
-O Polykrates, einst Herrscher über Samos, was hast du dir nur ausgedacht?
+Doch ich staune,
 
-Aus Furcht vor dem unaufhaltsamen Lauf deines Glücks warfst du einen Ring, der dir lieb war, in die Salzflut, um den Neid zu versöhnen\.
+wie du Leid ertragen musstest wie Menschen, die Gott hasst,
 
-Den Ring bekamst du zurück, deinem Tod aber entgingst du nicht\.
+niedergeschlagen – wie man sagt – von deinen eigenen Schlägen\!
 
-Von uns hat der Neid kein Geschenk zur Besänftigung erhalten\. Es ist kein großes Wunder, wenn er auch unser Haus ein wenig überschattet hat\.
+Anderen hat die Natur des Lebens unvorhersehbare Schmerzen ersonnen
 
-Denn wahrlich, dies ist ein Nebel oder eine Finsternis, die sich zwischen die Kinder und ihren vortrefflichen Vater geschoben hat\.
+und wirft das Geschlecht der Sterblichen hin und her\. Niemand weiß,
 
-Welcher im Klagen erfahrene Sänger könnte dies beweinen?
+wohin die große Woge dieses irrenden Lebens treibt
 
-Wie haben wir durch unser Leid den Alten Stoff für eine Erzählung geliefert?
+oder welcher Hafen sein dunkles Schiff aufnehmen wird\.
 
-Einst verliebte sich einer in sein eigenes Spiegelbild, sprang in die Quelle, und so brachte ihn das Spiegelbild seiner schönen Gestalt um\.
+Den einen verschlang das endlose Meer oder spülte ihn ans Land,
 
-Doch sein eigenes Fleisch hat noch nie jemand gehasst[^bible-8a2c5705-bd99-4279-b336-05bd4b437c97]\.
+lebend zwar, doch ohne Mantel und Kleid, als elenden Wanderer,
 
-Doch diese Geschichte habe ich gehört: Eine Mutter tötete in rasender Verblendung ihren geliebten Sohn\. Sie tötete, was sie sah, als wäre es ein wildes Tier; als sie aber erkannte, was sie getan hatte, beweinte sie nicht länger ein Tier, sondern ihr Kind, das durch ihre Hände gefallen war\.
+ihn, der zuvor überreich war – seine Fracht verbirgt die Salzflut\.
 
-Auch stieß eine Mutter das Schwert in ihre eigenen Kinder, aus Zorn über ihr Ehebett und die Liebe ihres Vaters\.
+Einen anderen erschlug das Getümmel der Schlacht oder lieferte ihn aus
 
-Und auf einem Berg zerrissen schnelle Hunde einen Jäger, der sie geliebt hatte, weil sie ihn für einen flinken Hirsch hielten\.
+als Kriegsgefangenen in die mörderischen Hände der Sieger\.
 
-Vater, möge dich kein Sänger zu diesen zählen, wenn er die Bosheit von Vätern schildert und vom Leid des Bürgerkriegs und vom Blutvergießen unter Verwandten singt\.
+Wieder einen beraubten Könige dessen, was er besaß,
 
-Ich scheue mich\. Die Schuld liegt bei mir, doch auch bei meinem Vater, ja mehr noch bei meinem Vater, weil er mir sowohl an grauem Haar als auch an ruhmvollem Charakter überlegen ist\. Wenn es überhaupt Schuld ist und nicht vielmehr ein schmerzlicher schlechter Ruf, der schon oft selbst einen edlen Mann zu Boden geworfen hat\.
+und machten an ein und demselben Tag den Reichen zum Niedrigen\.
 
-Denn viele kennen die Wahrheit, doch nicht wenige achten nur auf den Ruf\. Ich bitte dich, das zu bedenken\.
+Manchen plünderten grausame Räuber, manchen auch Diebe
 
-Ich will ja, dass mein Vater in jeder Hinsicht über allen steht, so sehr ich auch zürne, denn so gebietet es die Natur; und da er unter den Menschen einen guten Ruf besitzt, soll er hoch erhoben werden\.
+durch Bosheit am hellen Tag und durch nächtliche List\.
 
-Wie, Vater, soll dich jemand für gütig zu einem Fremden halten, wenn du den von dir gezeugten Kindern so sehr zürnst, die du einst vom Herrn erbeten hast, um sie auf deine Knie zu setzen, und die du nach ihrer Geburt mit ruhmvollen Namen geehrt hast? Ich bin Petrus, mein Bruder ist Phokas: Namen von Jüngern Christi\. Doch dann kommt der Zorn, und alles ist vergessen\.
+Wieder anderen zehrte eine fressende Krankheit die Glieder auf\.
 
-Wer, Vater, war wie du, vortrefflichster Mann, so sanft zu seinen neugeborenen Kindern und so hart zu ihnen, als sie heranwuchsen?
+Dir aber hat Gott vor all dem, was ich aufgezählt habe, Ruhe gewährt –
 
- Wenn ein Sterblicher mit Gott oder Kinder mit ihren Eltern wetteifern dürften, fände ich vielleicht ein Wort, das uns in unserem Leid helfen könnte\. Nun aber wird nur dieses eine Wort aus unserem Mund hervorbrechen: Ob wir dir, Vater, als die Schlechtesten oder als Gute gelten, die Ähre soll der Saat entsprechen\.
+und möge er sie dir weiter mit gütigen Augen gewähren
 
-Ich bin dein Ruhm, glückseligster Vater, und auch deine Schande, ob ich gut oder der Schlechteste bin\. Dies ist allen offenbar: Einen guten Menschen zu lieben ist edel; einem schlechten aber soll man die Hand reichen\.
+und alles ringsum beschützen, was drinnen ist und was
 
-Denn Ärzte bringen die Heilmittel nicht zu den Gesunden, sondern zu denen, die von Krankheit geplagt werden[^bible-d4f8944b-049e-4ae5-996e-7e6a77fab60d]\. Auch erbarmt man sich nicht eines Vogels, der auf einem Zweig sitzt und seine Schwingen in die Luft schlägt, sondern eines, der fern von seinem geliebten Nest zu Boden gefallen ist oder den ein fleischfressender Habicht mit seinen gekrümmten Klauen durchbohrt hat, sodass er kläglich unter seinen Fängen wimmert\.
+draußen liegt, und wo eine Not aufkommt, gab er dir auch Kraft\.
 
-Deine Gnade zeigt sich darin, selbst den Schlechtesten in dein Herz zu schließen\.
+Nur dies eine hat er nicht gewährt: deine Kinder zu behüten
 
-Bin ich aber gut, verdanke ich das meinem Vater\. Denn die Besten begegnen auch Fremden freundlich\. Auch Gottes Gnade besteht nicht darin, den Besten bei sich zu haben, sondern darin, dem Schlechtesten gnädig zu sein und ihn mit seinen Händen vom Boden aufzuheben\.
+wie den Augapfel unter schön gewölbten Lidern,
 
-Denn Gott starb nicht für Menschen, die niemals gefallen waren, als er auf die Erde kam und den Menschen, den er angenommen hatte, fest mit seiner Gottheit verband, sondern für die Gefallenen und für alle, die seit Adam gestorben waren[^bible-18d7d989-bc2a-46de-962e-6bfdd7751604]\.
+damit niemand auf der Seefahrt des Lebens so sprechen kann:
 
-Hast du nicht vom jüngeren Sohn gehört, wie er vom Vater fortirrte, in Ausschweifungen sein ganzes väterliches Erbe verschlang und dann auf seiner Irrfahrt vom Hunger gequält wurde? Als er aber umkehrte, zum Haus seines Vaters ging und auf die Knie sank, erbarmte sich der Vater sogleich seines elenden Sohnes, schlang die Arme um seinen Hals, vergoss Tränen und ehrte ihn mit einem Festmahl\.[^bible-3965405f-1207-4392-b528-eb571ee8385d]
+„Ich allein bin dem Unglück und dem Leid des Lebens entkommen\.“
 
-Und wenn einem guten Hirten auch nur eines seiner Schafe verloren geht[^bible-85128ab9-8275-4158-a526-cc8c65066259], lässt er alle anderen zurück und folgt seinen Spuren\. Findet er es fernab an den Berghängen oder in den Wäldern umherirrend, hebt er es auf seine Schultern und reiht es jubelnd wieder in die vertrauten Zehnerschaften ein\.[^bible-fa95da73-d50d-46d7-a256-31f97608fc22]
+Polykrates, einst Herrscher von Samos, was hast du dir ausgedacht?
 
-So lautet das große Gesetz meines Christus: Allen Niedrigen ist er gnädig, die Hochmütigen aber verwirft er\.[^bible-ef961477-cd5b-4f7d-94a8-ea0a3aa35509]
+Aus Angst vor dem unaufhaltsamen Lauf des Glücks warfst du ins Meer
 
-Oft hat allein das Bekenntnis einer Sünde einen Menschen gerettet, seine Leiden mit bitteren Tränen abgewaschen und seine von Bosheit geschwärzte Seele gereinigt\.
+deinen geliebten Ring, um den Neid zu versöhnen –
 
-Siebenmal siebzigmal[^bible-54ee9569-50cf-4005-a779-8b03f370c8f4] lässt sich der Herr gegenüber Sündern besänftigen\. So habe ich es aus Gottes Worten vernommen und so hat es der Geist gelehrt\.
+du bekamst ihn wieder zurück, doch dem Verderben entgingst du nicht\.
 
-Wer unter den Menschen war schlimmer als König Manasse?[^bible-8d39d9a1-f60c-4d70-a18c-12822624bf8d] Welche Stadt war schlimmer als die Stadt des großen Ninus?[^bible-cdda22a7-6b3d-4fa2-9877-3febf2361a51] Wer war schlimmer als die maßlos raffende Hand des Zöllners? Doch selbst über sie erbarmte sich Christus, der Herr, als sie ihre Bosheit beklagten\.[^bible-a217bb25-3290-4b56-909d-5037a228e06a]
+Bei uns aber nimmt der Neid kein Lösegeld\. Kein großes Wunder,
 
-Doch was soll ich noch von Christus sprechen oder von der Liebe, die die sterbliche Natur den Eltern für ihre Kinder ins Herz gepflanzt hat?
+wenn auch ein leichter Schatten auf unser Haus gefallen ist\.
 
-Auch wilde Tiere lieben ihre Jungen\. Oder hast du nie gehört, wie Leoparden und Wildschweine und Herden von Rindern mit rollenden Augen um sie zittern und welche Kämpfe sie um ihretwillen führen, wenn sie feindlichen Tieren und Menschen entgegentreten?
+Denn ein Nebel ist es wirklich oder eine Finsternis,
 
-Dein Herz aber hat sich als verderblicher erwiesen als das der Tiere und der Menschen\. Bezwinge deinen gewaltigen Zorn\! Oder haben dich unzugängliche Felsen aufgezogen, lieber Vater, oder das Meer, dass du im Herzen einen Groll trägst, härter als Stahl?
+die sich zwischen die Kinder und den besten Vater stellt\.
 
-Andere, Fremde wie Einheimische, Gottesfürchtige wie Gedankenlose, genießen deine Güter\. Denn dein Haus ist für alle Bedürftigen ein gemeinsamer Hafen\. Dein Tisch ist noch köstlicher als der Hain des Alkinoos, voll von Freunden und voll von Speisen, von allem, was in der Luft und auf der Erde lebt und im Wasser schwimmt\.
+Welcher klagekundige Sänger könnte dieses Elend beweinen?
 
-Wir aber irren Tag für Tag vor fremden Türen umher, ausgedörrt, frierend und unbekleidet\. Nirgends finden wir ein Mittel gegen unsere Not und dürfen seit deinem Zorn nicht einmal dein Angesicht sehen, Vater, so sehr wir uns auch danach sehnen\. Selbst deinen Sklaven gewährst du das oft, auch wenn du zornig bist\. Gerade das ist unser Leid\. Unglücklich sitzen wir an fremden Tischen, und davon nicht einmal an wenigen\. Wie jener [^bible-38b0516f-19d3-4d26-ba1c-a58aa4b2ee40]Lazarus schnappen wir die Brocken vom Tisch eines Hochmütigen auf und teilen unser Mahl mit den Hunden\.[^bible-38b0516f-19d3-4d26-ba1c-a58aa4b2ee40]
+Wie wurden wir mit unserem Leid zu einem Seitenstück alter Sagen\!
 
-Viele verabscheuen deine Gnade, doch nicht wenige ehren sie\.
+Einer verliebte sich einst in seine eigene Gestalt, sprang in eine Quelle,
 
-Welch großes Wunder: Söhne ohne Ehre sind die Ehre ihres Vaters\. Ein dürftiger Becher wird ihren Jammer lindern, denn es schmerzt die Höherstehenden, Geringere zu Helfern zu haben\.
+und das Spiegelbild seiner schönen Erscheinung brachte ihm den Tod –
 
-Andere wiederum wissen nicht einmal, wer wir sind und wessen Söhne\. Denn ich schäme mich, auch nur unseren Vater zu nennen\. Doch zwei sind uns wohlgesinnt, damit sie entweder dem Elend entkommen oder in ihrer eigenen Not einen Schutz haben, wenn das Schicksal gegen sie aufbrandet\. Im Leid von Fremden ehren sie ihr eigenes\.
+doch sein eigenes Fleisch hat noch niemand gehasst[^bible-8a2c5705-bd99-4279-b336-05bd4b437c97]\!
 
-Ich will etwas Schwerwiegenderes sagen\. Doch sei mir gnädig, Vater\. Gewähre uns ein so großes Heilmittel für unsere Leiden und halte meine Worte nicht zurück\.
+Wohl hörte ich davon,
 
-Deinen anderen Kindern bist du ein sanfter Vater, wie es sich für einen Nachkommen Gottes, des Vaters, gehört\.
+wie eine Mutter im Wahnsinn ihren lieben Sohn erschlug:
 
-Ich beneide sie nicht, denn Geschwister sollen einander nichts missgönnen\.
+Sie tötete ihn, wie sie meinte, als wildes Tier, doch als sie zur Besinnung kam,
 
-Deine Töchter zogst du in deinen Gemächern auf, zart wie der Tau\. Durch die Hände einer edlen Frau, eines weiblichen Chiron, lehrtest du sie die Arbeiten der Frauen und formtest ihren trefflichen Charakter\. Noch ehe ihre Füße die Schwelle zur Ehe überschritten, gabst du ihnen treffliche Männer, ehrtest sie in den Städten und teiltest ihnen mit großzügiger Hand einen Anteil an deinem Besitz zu\.
+beweinte sie kein Tier mehr, sondern den Sohn, der unter ihren Händen fiel\.
 
-Uns aber, die du mit ein und derselben hervorragenden, frommen und von allen Menschen bewunderten Mutter gezeugt hast, um die ich dich noch immer oft weinen sehe, lieber Vater, uns erstgeborene Söhne, den größten Schatz eines Vaters, hasst du so sehr und treibst uns aus deinem Haus, wie du jenen Töchtern dein gütiges Herz gezeigt hast\.
+Und eine andere Mutter stieß das Schwert in ihre eigenen Kinder,
 
-Ich werde sprechen, obwohl ich es nicht will, und das Wort aus mir hervorbrechen lassen, damit es nicht, in meiner Brust eingeschlossen, mich zerreißt\.
+rasend vor Wut um das Ehebett und die Liebe des Vaters\.
 
-Da war das Brautgemach und das Hochzeitsmahl, und alles jubelte: Brautgaben, Gespräche über die Hochzeit und die reizvollen Freuden der Vermählung\.
+Und einen Jäger auf dem Berg zerrissen statt eines schnellen Hirsches
 
-Viele blühende Blutsverwandte und nicht wenige Nachbarn, darunter hoch angesehene Männer am Hof des Herrschers, ehrten das Hochzeitsmahl\. Berühmte Priester verbanden das Paar durch Gebete und Kränze\.
+die eigenen flinken Hunde, die er doch geliebt hatte\.
 
-Die Gefährten tanzten um den schönen jungen Mann und priesen den Bräutigam, der einem prächtigen Spross glich\.
+Möge dich, Vater, kein Sänger zu solchen zählen,
 
-Die Frauen aber bereiteten die schönäugige Jungfrau auf die ersehnte Ehe vor, und der Vater freute sich an seinen Kindern\.
+wenn er an die Bosheit von Vätern erinnert und das Elend besingt
 
-Wir dagegen waren, als glichen wir wilden Tieren oder Schweinen oder hätten durch ein hartes Schicksal unsere menschliche Gestalt verloren, im Haus eingeschlossen, fern von unserer Schwester\. Wir fragten, warum wir in die leidvolle Flut des Lebens geraten waren: Wären wir doch nie im Leib unserer Mutter gebildet worden oder unvollendet in ihren Geburtswehen gestorben\! Wenn ich aber schon durch ihre Pforte dringen und den todgeweihten Atem einziehen musste, dann hätte mein erstes Weinen eine Träne über meinen eigenen Tod sein sollen\! So wäre ich nicht in so großes Unglück geraten\. Doch über eines klage ich noch mehr\.
+eines Krieges im eigenen Haus und feindlichen Blutes\!
 
-Denn obwohl ich die Dichtkunst beherrschte und mich danach sehnte, die Hochzeit und das Brautgemach meiner eigenen Schwester zu besingen, du verderblichstes aller Schicksale, und mit den Liedern des Brautgemachs den Zorn meines Vaters zu besänftigen, ging auch dies mir verloren wie einem Sünder\. Ein anderer besang die Schönheit meiner Schwester: die dunkle Braue, die unter goldblonden Locken über silbernen Wangen hervortrat\.
+Ich schäme mich dafür\. Eine Schande ist es für mich, eine Schande auch für den Vater –
 
-Einer ließ den Abendstern aufziehen, ein anderer besang den Morgenstern, doch keiner war ein guter Sänger\. Ich aber lag ungeehrt und stumm da, in eine Wolke des Leids gehüllt\. Nicht einmal so viel wie Echo ließ ich meine Stimme von den hohen Felsen als letzte Antwort erschallen, als Pan in den Bergen seine Hirtenlieder sang\.
+für den Vater sogar noch mehr, da er überlegen ist
 
-Ich werde den Tod meiner erstgeborenen Verse beweinen und nie mehr singen\.
+sowohl an grauem Haar als auch an ruhmvollem Charakter\.
 
-Fort mit euch, klangvollen Büchern\! Fort mit euch, Musen\!
+Und wenn es auch keine Bosheit ist, dann doch ein schmerzlicher schlechter Ruf,
 
-Was nützt es, wenn mein Lied nicht in den Ohren meines Vaters ruhen wird, selbst wenn ein orphisches Lied von mir auf den odrysischen Felsen Steine, Tiere aus der Ferne und Vögel hinter sich herzöge?
+der schon oft selbst einen edlen Mann zu Boden warf\.
 
-Auch dies gestehe ich dir zu, leidbringender Neid\. Schweigt, meine Lieder\!
+Denn viele kennen die Wahrheit, doch nicht wenige
 
-Möge Gott dir, vortrefflichster Vater, solches niemals auferlegen und kein Freund dir dergleichen als Gegengewicht zumessen\. Doch auch diese Furcht beunruhigt mich: Du liebst weder uns, allerbester Vater, noch deine Töchter, die du jetzt auf Händen trägst und hoch erhebst\.
+schauen auf das Gerede – und das, bitte ich dich, bedenke\!
 
-Uns hast du dein Haus und deinen geliebten Anblick verschlossen, sie aber allen verhasst gemacht\. Denn Christus, der Herr, will nicht, dass ein Vater dem einen Kind gegenüber sanft, dem anderen aber hartherzig ist\. Mit gegenwägender Schale beschwert der Sohn des Anfanglosen vielmehr oft gerade die geliebten Kinder mit Unheil, indem er den Zorn vom Vater auf die Kinder überträgt\.
+Ich will ja, dass der Vater in allem über alle siegt,
 
-Möge dies in die Tiefe des Meeres sinken und unserem Haus fernbleiben, damit nicht Leid auf Leid folgt\. Diese Erinys ist für die ersten Kinder schon mehr als genug\.
+selbst wenn er heftig zürnt, weil die Natur es so gebietet,
 
-Dir aber, Vater, zürnen alle Eltern und alle Kinder, weil du ein unerbittliches Herz hast\.
+und mit gutem Ruhm unter den Menschen hoch erhoben wird\.
 
-Denn der Streit eines Vaters zerreißt das Leben, das Ehe und Liebe verbunden haben und die grausame Enyo nun auseinandergerissen hat\.
+Wie soll dich, Vater, ein Fremder für einen milden Mann halten,
 
-Alle tragen deshalb tiefes Mitgefühl im Herzen, ob sie nun etwas Gottes Würdiges getan oder erlitten haben\.
+wenn du so sehr deinen eigenen Kindern grollst, die du gezeugt hast,
 
-Vor allem aber die Priester, die du mit Gaben ehrst und in deinen Hallen hochachtest, während du sie in ihrer Abwesenheit missachtest und oft sogar in ihrer Gegenwart\. Denn sie ermahnen dich nicht nur mit sanftem Zureden und freundlichen Mienen, sondern dringen auch mit strengen Worten auf dich ein: allen voran Gregor, der seinem Namen wie seinem Leben entspricht und mit seinem Mund die wesensgleiche Gottheit verkündet; dann Bosporius und Amphilochius, beide hochherzig\. Ihre Gebete, ihre Verehrung der Dreifaltigkeit und ihre Opfer haben selbst die verhasste Qual der Krankheiten bezwungen\.
+die du einst vom Herrn erfleht hast, um sie auf deine Knie zu setzen,
 
-Doch weder Gebet noch Opfer beugen dein Herz\.
+und bei ihrer Geburt mit berühmten Namen geehrt hast?
 
-Auch den siegreichen Märtyrern erweist du keine Gunst\. Jahr für Jahr ehrst du sie mit großer und freigebiger Hand, mit Tribünen und Gaben, mit festlichen Tänzen und Gelagen, mit vielen Mischkrügen voll süßen, berauschenden Weines und mit prächtigen Lagern, und missachtest dabei so Gottes Gesetz\.
+Petrus heiße ich, mein Bruder Phokas – Namen von Jüngern
 
-Besser ist es, Gott das Herz als Opfer darzubringen, auch wenn man nur wenig mitbringt, als ihn mit allen Opfern zu ehren, während der Sinn beschmutzt bleibt\.
+Christi\! Und dann kam der Zorn, und alles ist vergessen\.
 
-Denn nichts ist Gottes würdig, auch nicht alles, was diese Erde den Sterblichen trägt, noch Himmel oder Meer\.
+Wer, bester Vater, war wie du zu seinen eigenen Kindern
 
-Alles gehört ja Gott; was könnte ein Sterblicher außerhalb von ihm finden?
+so sanft, als sie eben geboren waren, und so hart, als sie heranwuchsen?
 
-Nur die Seele ist ein reines Opfer\. Mit ihr hat ein Armer oft den reich Gesegneten übersprungen und hinter sich gelassen\.
+Wenn es Recht wäre, dass ein Sterblicher gegen Gott aufbegehrt
 
-Auch vor deinem hochherzigen Entschluss, Vater, habe ich Achtung: Durch ihn hast du nach Gottes Ratschlüssen viele übertroffen\.
+oder Kinder gegen ihre Eltern, hätte ich vielleicht ein Wort gefunden,
 
-Nicht nur eine Geburt kommt den elenden Sterblichen zu\. Die erste stammt aus Fleisch und Blut, wie es bei den Menschen ist, die hier geboren werden und schnell sterben\. Das ist die erste; danach folgt die Geburt aus dem Heiligen Geist, wenn denen, die im Wasser gebadet worden sind, sein Glanz aufleuchtet[^bible-e6b78570-78d9-4116-9dd3-4743f869d0e2]\. Die dritte kommt aus Tränen und unserem Leid und schabt das Bild wieder frei, das durch Bosheit geschwärzt wurde\.
+das unserem Leid hilft\. Jetzt aber wollen wir nur dies eine Wort
 
-Die eine dieser Geburten hast du von deinen Eltern, die andere von Gott; die dritte aber hast du selbst hervorgebracht und damit dem Leben ein herrliches Licht geschenkt\.
+über unsere Lippen bringen: Ob wir nun ganz schlecht sind
 
-Du hast die Fesseln des Lebens zerrissen, deinen Fuß aus dem Schlamm gezogen und bist der feurigen Drohung Sodoms entkommen\.[^bible-8c92cfc4-6da6-4447-a803-23132e011798]
+für dich, Vater, oder gut – die Ähre gehört zum Samen\!
 
-Das geliebte Zoar in der Ebene nahm dich auf, und du schautest nicht mehr zurück zu den Städten, die zu Asche geworden waren\.[^bible-8c92cfc4-6da6-4447-a803-23132e011798]
+Dein Ruhm bin ich, du Hochgepriesener, und deine Schande,
 
-Statt aller Schätze hast du an der Grenze eine einzige kostbare Perle empfangen[^bible-47c93992-2a71-4ca6-a6dd-cb087a7617be], indem du Christus mit deinem reinen Sinn vereint hast\.
+ob ich nun edel bin oder ganz schlecht\. Das leuchtet allen ein:
 
-Auch hast du dich in eine Wolke von oben gehüllt, dich gänzlich von der irdischen Welt geschieden und eine Mauer dazwischen errichtet\.
+Den Guten soll man lieben, dem Schlechten aber unter die Arme greifen\!
 
-Du hast die Anmaßung des Bauches gebändigt, dieses unersättlichen Abgrunds, hochragende Ehrensitze verschmäht und die aufgeblähte, prahlerische Masse des Hochmuts zu Boden geworfen\.
+Denn nicht den Gesunden bringen die Ärzte Arznei, sondern denen,
 
-Dein einziger Ruhm ist der große Gott; die Frommen sind dir viel mehr wert als menschliche Abstammung\. Alles wich vor dem Kreuz, an das du die räuberische Welt geheftet hast, als du sie gefangen wegführtest\.
+die von Krankheit gequält werden[^bible-9d5506b4-4acf-590d-a1b6-5a41b275927f]\. Und niemand bemitleidet einen Vogel,
 
-Mit Hymnen die ganze Nacht hindurch und Liedern am Tag besingst du den dreifach strahlenden Glanz des himmlischen Geistes\.
+der auf dem Ast sitzt und seine Schwingen in die Luft breitet,
 
-Diese Taten sind edel, Vater, und dem höchsten Ziel nahe\.
+sondern den, der weit weg aus seinem vertrauten Nest gefallen ist
 
-Mein Ziel aber ist Gott, erkannt nicht länger in einem Spiegel[^bible-bf91a689-627a-4ff9-810c-54d78eda12e9]\.
+oder von den krummen Krallen eines fleischfressenden Habichts
 
-Nur der Zorn blieb in deinem Innern, ein süßer Untergang, der dich im Verborgenen verzehrt wie Rost das unbeugsame Eisen oder wie das todbringende Gift der treulosesten Schlange, die unsere Stammeltern, als sie ein wenig kosteten, aus dem Paradies stürzte und sie der Göttlichkeit beraubte, aus der sie selbst gefallen war[^bible-fd483e51-1aaf-44c8-a44c-19debcc319ef]\.
+gepackt wird und kläglich unter dessen Füßen piepst\.
 
-Doch Vater, bezwinge diesen schrecklichen Zorn\! Auch wir haben Christus zum König, und du selbst bedarfst seines Wohlwollens\. Erweise dich deinen unverständigen Kindern gegenüber so, Vater, wie du dir wünschen würdest, dass Gott sich dir in deinen Leiden erweist, wenn dir je ein schwerer, zornentbrannter Schmerz begegnete\.
+Deine Gnade wäre es, auch den Schlechtesten in deinem Herzen zu ehren –
 
-Du bist nicht der einzige Vater unter den Sterblichen, und nicht nur dir bereiten ungehorsame Kinder Kummer\. Ich selbst habe oft einen Vater gesehen, der sich trotz der schweren Übel, die ihm ein vermessener Sohn zufügte, erweichen ließ\. Der eine kannte beim Würfelspiel kein Maß, ein anderer nicht bei verderblichem Trinken und brennenden Leidenschaften, durch die das Haus ausgeplündert wurde\. Ein anderer wiederum ging sogar mit feindseligen Worten gegen seinen Vater los, und die Erinnys erhob gegen ihn die Hände\.
+bin ich aber gut, dann ist es mein Recht beim Vater\! Denn die Besten
 
-Doch selbst solchen Söhnen gegenüber zügelt ein guter Vater seinen Zorn\. Denn die angeborene Macht, die über den geschriebenen Gesetzen steht, erwärmt auch den Eltern das Herz für ihre Söhne\.
+sind sogar Fremden freundlich\. Auch Gottes Gnade ist es nicht,
 
-Vieles, was sie sehen, lassen sie bewusst ungesehen; vieles, was an ihre Ohren dringt, lassen sie ungehört\.
+den Besten in seiner Nähe zu haben, sondern dem Schlechtesten
 
-Denn die Zurechtweisung soll keine wilde Frechheit hervorrufen, indem sie die Scham zerstört, jene edle Verbündete der Eltern\. Übermut nämlich erzeugt Kühnheit, Güte dagegen Schonung, besonders bei Kindern: Da ihnen die Ehre so nahe liegt, weichen sie nicht der Gewalt der Hand, wohl aber den Fesseln der Überzeugung\.
+gütig zu sein und ihn mit seinen Händen vom Boden hochzuheben\.
 
-Der Zorn eines Vaters gegen seine Kinder ist eine Flamme im Stroh, die sofort erlischt\.
+Denn nicht für die, die nie gefallen sind, starb Gott, als er auf die Erde
 
-Der Zorn entzündet seine Zunge, doch das Mitleid kommt ihm zuvor und löscht das Feuer\.
+kam und sein sterbliches Menschsein ringsum mit der Gottheit zusammenfügte,
 
-Er stößt einen Fluch aus, doch sein Herz spricht Segen\.
+sondern für die am Boden Liegenden und die durch Adam Gestorbenen[^bible-1ac78b3a-6e7c-53ea-b35a-ee9ae985a70c]\!
 
-In seinem Kummer hebt er die Hände; dann überwältigt ihn der Schmerz, und er weint\.
+Hörst du nicht vom jüngeren Sohn[^bible-5075f539-3cd7-507f-bebc-2c5b248f075b], wie er vom Vater
 
-David, der unter den Königen aus Abrahams Geschlecht hervorragte, war zu allen milde, zu seinen eigenen Kindern aber so sehr, dass er selbst mörderische Anschläge gegen ihren Vater mit beherrschtem Zorn und Schmerz ertrug\.[^bible-3cc0aedd-a296-4806-a64c-d230bd48137b]
+fortzog, in Ausschweifungen das ganze väterliche Erbe verprasste
 
-Erkenne es an dem, der sich gegen den König bewaffnete und doch unter dem schattigen Wald an einem Zweig und einem Maultier hängend starb: [^bible-3cc0aedd-a296-4806-a64c-d230bd48137b]David beweinte ihn nicht nur mit Klagen, als wäre er ein ganz vortrefflicher Mann gewesen[^bible-3cc0aedd-a296-4806-a64c-d230bd48137b], sondern [^bible-3cc0aedd-a296-4806-a64c-d230bd48137b]bestrafte auch den Überbringer der Nachricht als Mörder[^bible-3cc0aedd-a296-4806-a64c-d230bd48137b]\.[^bible-3cc0aedd-a296-4806-a64c-d230bd48137b]
+und wie der Hunger ihn als Heimatlosen quälte? Doch als er zum Haus
 
- Du aber, schlecht beratener Mann, welches große Unrecht hast du erlitten, was ist dir widerfahren, dass du einen so unbezähmbaren Zorn in deinem Herzen nährst?
+seines Vaters wieder umkehrte und auf die Knie sank,
 
-Wir haben dir, mein Herr, deine väterliche Ehre nicht genommen\.
+erbarmte sich der Vater sogleich des bösen Sohnes, schlang die Arme
 
-Wir haben weder das Korn deines Landes beansprucht noch deine Rinderherden, deine Schafe oder deine Pferde\. Wir haben kein Bett betreten, das uns nicht zustand, und uns nicht in unserem Unverstand mit feindlich gesinnten Männern zu einer List verschworen\.
+um seinen Hals, vergoss Tränen und ehrte ihn mit einem Festmahl\!
 
-Wenn etwas davon Zorn hervorruft, Vater, wäre das nicht zu verurteilen\.
+Und ein guter Schafhirte ließ, als ein einziges Schaf sich verirrte[^bible-85128ab9-8275-4158-a526-cc8c65066259],
 
-Doch ein einziges, höchst schlimmes Vergehen haben deine Söhne begangen: Wir haben uns als schlechter erwiesen als unser trefflicher Vater\. Denn du stehst keinem nach an Gestalt und Größe\. Unsere Rede aber fließt nicht leicht, und unsere Zunge ist gebunden\. Was haben wir verbrochen? Oder hast du, edelster Vater, deinen Kindern absichtlich eine schwächere Natur gegeben?
+alle anderen zurück und ging seiner Spur nach –
 
-Hier wollen wir unsere Rede beenden\. Herrscher, Vater, erhabener Sohn, reiche uns deine Hand und bestimme, dass unser Vater uns gnädig ist\.
+und wenn er es fern auf den Bergkuppen oder in den Wäldern
 
-Sieh, wir umfassen seinen Bart mit unseren Händen, sieh, wir berühren seine Knie wie die eines Gottes\. Möge uns Gottes Stimme begegnen\!
+umherirrend findet, hebt er es auf seine Schultern
 
-Wir bitten weder um eine passende Ehe noch um Reichtum oder ein prächtiges Haus\. Reiche uns deine Hand und schenke uns einen wohlwollenden Blick\.
+und zählt es jubelnd wieder zu seinen geliebten Herden\.
 
-Meine Mutter, tritt du mir zuliebe auch in nächtlichen Träumen zu meinem Vater, besänftige seinen Zorn mit deinen Bitten, erinnere ihn an euer Ehebett und eure liebliche Gemeinschaft und flehe deinen Mann an, deinen Kindern gnädig zu sein\.
+So ist das große Gesetz meines Christus, der allen Niedrigen[^bible-856b99ed-f955-57fd-8d48-354939dd2b0a]
 
-Auch an Gesang tritt Sättigung ein, ebenso an einem leidvollen Krieg\. Wenn ich Gehör fände, wäre des Unglücks genug\. Wenn du aber nicht hören willst, so haben auch die Kinder einen Gott\. Wir werden umherirren wie zuvor\.
+gnädig ist und die Hochmütigen abweist[^bible-856b99ed-f955-57fd-8d48-354939dd2b0a]\.
 
-Dein ist der Ruhm, ob wir ohne Fürsorge zurückbleiben oder sterben\. Mögen wir später die Tränen eines Vaters erfahren, der uns wieder wohlgesinnt ist\.
+Oft hat schon das bloße Bekenntnis einer Sünde einen Menschen gerettet,
+
+mit bitteren Tränen das Leid abgewaschen
+
+und eine von Bosheit geschwärzte Seele gereinigt\.
+
+Siebenmal und noch vielfach öfter[^bible-4d13cc88-fcff-500a-9fca-ba3b85cdd22d] lässt sich der Herr gegenüber Sündern erweichen,
+
+wie ich aus Gottes Aussprüchen hörte und der Geist es lehrte\.
+
+Wer unter den Menschen war schlimmer als König Manasse[^bible-7706c58d-e39d-5ebd-8ef4-c5a023e6a4e9]?
+
+Wer unter den Städten schlimmer als die große Stadt Ninive[^bible-6ce45f92-e230-5c12-95e0-88b74becda74]?
+
+Wer schlimmer als die maßlose Hand eines Zöllners[^bible-48941f82-731e-53ad-8ad7-7052b9aed09e]? Doch auch ihrer
+
+erbarmte sich König Christus, als sie ihre Bosheit beklagten\!
+
+Aber was rede ich von Christus, was von der menschlichen Sehnsucht,
+
+die die Natur den Eltern für ihre Nachkommen eingepflanzt hat?
+
+Selbst wilde Tiere lieben ihre Jungen – wenn du je gehört hast
+
+von Panthern, Wildschweinen und glänzenden Rinderherden,
+
+wie sie vor Sorge zittern und sich in den Kampf werfen,
+
+wenn sie wilden Tieren und feindseligen Menschen entgegentreten\!
+
+Du aber hast ein grausameres Herz als wilde Tiere
+
+und Menschen\! Bändige deinen großen Zorn\! Haben dich denn steile Felsen
+
+aufgezogen, lieber Vater, oder das Meer,
+
+dass du einen härteren Groll als Stahl im Herzen trägst?
+
+Andere genießen deinen Reichtum –
+
+Fremde wie Einheimische, Gottesfürchtige wie Unvernünftige\.
+
+Denn ein gemeinsamer Hafen für alle Bedürftigen ist
+
+dein Haus, und deine Tafel ist herrlicher als der Garten des Alkinoos,
+
+voll von Freunden und voll von Speisen
+
+aus der Luft, vom Land und allem, was im Wasser schwimmt\.
+
+Wir aber irren Tag für Tag vor fremden Türen umher,
+
+ausgezehrt, frierend und ohne Kleidung, hin und her,
+
+und es gibt kein Heilmittel für unsere Not\. Schon lange sehen wir
+
+dein Gesicht nicht mehr, Vater, seit du in Zorn geraten bist,
+
+obwohl wir uns danach sehnen – was du sogar deinen Sklaven oft
+
+gewährst, selbst wenn du zürnst, und gerade das tut so weh\! Stattdessen sitzen wir
+
+Unglücklichen an dürftigen Tischen und können nicht einmal wenige Brosamen –
+
+wie jener Lazarus[^bible-c6b2819b-4b20-52c0-b578-9a1ec829d551] – von der hochmütigen Tafel
+
+aufschnappen, teilen mit den Hunden das Mahl\.
+
+Viele hassen uns dir zuliebe, doch nicht wenige
+
+ehren uns\.
+
+Welch großes Wunder: Des Vaters Ehre sind entehrte Söhne,
+
+die ein winziger Becher in ihrem Weinen erquicken kann\!
+
+Denn für Bessere ist es schmerzlich, geringere Helfer zu haben\.
+
+Andere wissen nicht einmal, wer wir sind und wessen Söhne – ich schäme mich ja,
+
+auch nur meinen Vater zu nennen\! Zwei jedoch sind uns freundlich gesinnt,
+
+um entweder selbst der Not zu entgehen oder einen Schutz zu haben
+
+in eigenem Unglück, wenn das Schicksal gegen sie anbrandet,
+
+indem sie im fremden Elend das eigene ehren\.
+
+Ich will ein noch kühneres Wort sagen – doch sei mir gnädig, Vater\!
+
+Schenke unserem Leid wenigstens so viel Linderung und unterdrücke mein Wort nicht\!
+
+Für andere Kinder bist du ein milder Vater,
+
+so sehr, wie es sich für einen geziemt, der aus Gott dem Vater geboren ist\.
+
+Kein Neid – es gehört sich ja nicht, den Schwestern etwas zu missgönnen\!
+
+Du hast sie taufrisch in den Gemächern großgezogen, sie edle Arbeiten gelehrt
+
+mit deinen eigenen Händen und ihren trefflichen Charakter geformt,
+
+ein Cheiron für das weibliche Geschlecht\. An der Schwelle der Ehe
+
+gabst du ihnen treffliche Männer und ehrtest sie in den Städten,
+
+mit voller Hand teiltest du ihnen einen Teil deines Besitzes zu\.
+
+Uns aber, die du mit derselben besten Mutter gezeugt hast –
+
+um die ich dich, lieber Vater, noch oft Tränen vergießen sehe,
+
+die fromme, von allen Menschen auf Erden bewunderte –,
+
+uns, deine erstgeborenen Söhne, was für Väter doch das Größte ist,
+
+hasst du so sehr und jagst uns aus dem Haus,
+
+wie du jenen ein freundliches Herz gezeigt hast\!
+
+Ich werde es aussprechen, obwohl ich es nicht will, ich lasse das Wort herausbrechen,
+
+damit es mir nicht, eingeschlossen in der Brust, das Herz zerreißt\!
+
+Da war das Brautgemach, da war das Hochzeitsmahl, alles jubelte –
+
+Brautgaben, Festreden fürs Brautgemach und frohe Hochzeitsfreuden\.
+
+Viele blühende Verwandte und nicht wenige
+
+Nachbarn und Männer von Ansehen am Hof des Kaisers
+
+ehrten das Hochzeitsmahl, und hochberühmte Priester
+
+führten das Paar mit Gebeten und Kränzen in den Ehebund\.
+
+Die jungen Gefährten tanzten um den schönen Jüngling
+
+und besangen den Bräutigam, der einem herrlichen Spross glich,
+
+die Frauen schmückten das munter blickende Mädchen
+
+für die ersehnte Hochzeit, und der Vater freute sich an seinen Kindern\!
+
+Wir aber, wie wilde Tiere oder Schweine
+
+oder als hätten wir durch grausames Schicksal unsere Gestalt verloren,
+
+waren im Haus fern von der Schwester weggesperrt
+
+und verfluchten, dass wir in diese elende Woge des Lebens kamen\!
+
+Ach, wäre ich doch nie im Leib meiner Mutter geformt worden
+
+oder unvollendet in den Wehen der Gebärenden gestorben\!
+
+Und wenn ich schon die Tore durchschritt und den Hauch des Todes einatmete,
+
+hätte mein erstes Weinen die Träne meines Todes sein sollen\!
+
+Dann wäre ich nie in so viel Unglück geraten\.
+
+Doch eines beklage ich über alles Maß:
+
+Denn obwohl ich mich auf den Gesang
+
+verstehe und mich danach sehnte, Hochzeit und Brautbett zu besingen
+
+meiner leiblichen Schwester – du grausamster Dämon von allen\! –
+
+und mit Liedern fürs Brautgemach den Zorn des Vaters zu heilen,
+
+wurde ich wie ein Verbrecher sogar darum gebracht\! Ein anderer besang
+
+die Schönheit, die mein Thema war: unter blonden Locken die dunkle
+
+Braue, die sich über silberhellen Wangen wölbt\.
+
+Ein anderer rief den Abendstern herbei, ein anderer besang den Morgenstern –
+
+und nicht einmal ein guter Sänger\! Ich aber lag ungeehrt und stumm,
+
+gehüllt in eine Wolke der Trauer\. Nicht einmal so viel wie Echo,
+
+wenn Pan in den Bergen seine Hirtenlieder singt,
+
+ließ ich als nachhallende Stimme von hohen Felsen strömen\.
+
+Ich werde den Tod meiner erstgeborenen Verse beweinen und nicht mehr singen\!
+
+Fahrt hin, ihr klangreichen Bücher, fahrt hin, ihr Musen\!
+
+Was nützt ein Lied, wenn es nicht in den Ohren des Vaters ruht –
+
+selbst wenn mein orphischer Gesang auf thrakischen Felsen
+
+Steine, wilde Tiere aus der Ferne und Vögel herbeizöge?
+
+Auch das gebe ich dir noch hin, elender Neid: Verstummt, ihr Gesänge\!
+
+Möge Gott dir so etwas nicht heimzahlen, Bester, und auch kein Freund\!
+
+Doch auch diese Furcht treibt mich um:
+
+Weder uns liebst du, hochverehrter Vater, noch deine Töchter,
+
+die du jetzt auf Händen trägst und hochhebst\!
+
+Uns hast du dein Haus und deinen lieben Anblick verschlossen,
+
+sie aber hast du allen verhasst gemacht\. Denn es will nicht
+
+Christus, der König, dass ein Vater dem einen Kind sanft ist
+
+und gegen das andere hart gesinnt – mit umschlagender Waage
+
+legt er, der Sohn des Anfangslosen, oft schweres Unglück auf die Geliebten
+
+und bringt so den Zorn von den Vätern auf die Kinder[^bible-e75f2178-75a4-575b-bd1d-5376db6fc921]\!
+
+Möge das in die Tiefe des Meeres fallen und unserem
+
+Haus fernbleiben, und möge nicht Leid auf Leid folgen\!
+
+Es genügt schon dieser Rachegeist über den erstgeborenen Kindern\.
+
+Dir aber, Vater, grollen alle, die Eltern sind
+
+und Kinder, weil du ein unerbittliches Herz hast\.
+
+Denn ein Bruch im Leben ist der Streit eines Vaters – das Band, das
+
+Ehe und Liebe geknüpft haben und böse Zwietracht zerrissen hat\.
+
+Alle tragen tiefes Mitleid im Herzen,
+
+die etwas Gottes Würdiges getan oder erlitten haben –
+
+ganz besonders aber die Priester, die du mit Geschenken ehrst
+
+und in deinen Hallen hochhältst, aber missachtest, wenn sie abwesend sind,
+
+ja oft auch, wenn sie da sind, weil sie dir zusetzen –
+
+nicht nur mit sanftem Zureden und freundlicher Miene,
+
+sondern auch mit strengen Worten:
+
+Allen voran Gregor, seinem Namen wie seinem Leben nach wachsam,
+
+der aus seinem Mund die verbundene Gottheit verkündet,
+
+danach Bosporios und der hochherzige Amphilochios,
+
+vor denen sogar die grässliche Qual von Krankheiten weicht
+
+durch Gebete, Verehrung der Dreieinigkeit und Opfer\!
+
+Dir aber beugt weder Gebet noch Opfergabe den Sinn\.
+
+Nicht einmal den Märtyrern gibst du nach, die du doch ehrst
+
+Jahr für Jahr mit großer, unermesslicher Hand –
+
+mit Altären, Geschenken, festlichen Gelagen und Reigen,
+
+mit vielen Mischkrügen süßen Weins
+
+und großen Lagerstätten –, während du Gottes Gesetz so missachtest\!
+
+Besser ist es, wenig zu bringen und Gott ein reines Herz zu opfern,
+
+als ihn mit allen Opfern bei beflecktem Sinn zu ehren\!
+
+Denn nichts ist Gottes würdig, nicht einmal alles, was diese Erde
+
+den Menschen trägt, samt Himmel und Meer\.
+
+Alles gehört ja Gott – was könnte ein Sterblicher außerhalb davon finden?
+
+Allein das reine Opfer der Seele zählt, mit dem ein Armer
+
+oft sogar einen Reichen im Lauf überholt hat\!
+
+Ich verehre auch diesen hochherzigen Entschluss von dir, Vater,
+
+mit dem du auf Gottes Eingebung hin viele übertroffen hast\.
+
+Nicht nur eine einzige Geburt gibt es für die armen Sterblichen,
+
+die aus Fleisch und Blut kommt, wie Menschen
+
+hier geboren werden und rasch wieder vergehen\.
+
+Das ist die erste – danach kommt die aus dem Heiligen Geist,
+
+wenn den durch das Wasser Gewaschenen der Glanz aufstrahlt\.
+
+Die dritte aber ist die aus unseren Tränen und unserem Schmerz,
+
+die das von Bosheit geschwärzte Bild wieder reinschabt\.
+
+Von diesen hast du die erste von deinen Eltern, die zweite von Gott,
+
+und der dritten bist du selbst der Vater, indem du deinem Leben herrliches Licht schenkst\!
+
+Du hast die Fesseln des Lebens zerbrochen, deinen Fuß aus dem Schlamm gezogen
+
+und bist der feurigen Drohung Sodoms entflohen[^bible-5b66b496-dda8-5980-885b-fe6a226d430b] –
+
+und das liebe Zoar[^bible-8bef9524-1af7-5f56-9f9c-5bbb4f8f2f50] in den niedrigen Ebenen nahm dich auf,
+
+da du nicht mehr zurückblicktest[^bible-cfa7cc1e-7753-5b59-8088-af2dddb6a9ba] auf die eingeäscherten Städte\.
+
+Von allen Schätzen hast du die eine kostbare Perle[^bible-47c93992-2a71-4ca6-a6dd-cb087a7617be] erworben
+
+an deinem Lebensabend, Christus, und deinen reinen Sinn gesammelt\.
+
+Und eine Wolke hast du über dich gelegt, getrennt von der irdischen
+
+Welt, und eine Mauer dazwischen errichtet\.
+
+Dem Übermut des Bauches hast du ein Ende gesetzt, jenem unersättlichen Schlund,
+
+stolze Ehrenplätze hast du ausgespuckt und den aufgeblähten
+
+Prunk eitler Prahlerei zu Boden geworfen\.
+
+Dein einziger Ruhm ist der große Gott, und die Frommen gelten dir
+
+weit mehr als menschliche Blutsverwandtschaft\. Alles wich
+
+vor dem Kreuz, an das du die räuberische Welt genagelt hast[^bible-22b3fb92-98f1-5b6c-abe2-24780ad204fb]\.
+
+Mit nächtlichen Hymnen und Gesängen am Tag
+
+preist du den dreifach leuchtenden Glanz des himmlischen Geistes\.
+
+Das alles ist gut, Vater, und nah am höchsten Ziel –
+
+\(mein Ziel ist Gott, unmittelbar erkannt, nicht mehr im Spiegel[^bible-bf91a689-627a-4ff9-810c-54d78eda12e9]\) –
+
+nur eines blieb drinnen zurück: der Zorn, ein süßes Verderben,
+
+das wie heimlicher Rost zähes Eisen zerfrisst
+
+oder wie der unheilvolle Groll jener treulosen Schlange,
+
+die auch die Erstgeschaffenen durch einen kleinen Bissen[^bible-3013a5f3-e608-5a9f-a5d9-3085778ed8cc] aus dem Paradies warf[^bible-6652a390-2fef-5a99-9353-154ab849106b]
+
+und der Gottähnlichkeit beraubte, aus der sie selbst gefallen war\.
+
+Doch, Vater, bändige diesen schrecklichen Zorn\! Auch wir haben
+
+Christus, den Herrn, und auch du selbst brauchst einen gnädigen Gott\!
+
+Sei deinen unverständigen Kindern ein solcher Vater,
+
+wie du dir Gott in deinem eigenen Leid wünschen würdest,
+
+falls dir einmal schweres, zürnendes Unheil begegnete\!
+
+Du bist ja nicht der einzige Vater unter den Menschen, und nicht dir allein
+
+machen ungehorsame Kinder Kummer\. Ich selbst sah
+
+oft, wie ein Vater sogar den schweren Verfehlungen eines zügellosen Sohnes
+
+nachgab: Der eine verlor sich maßlos im Würfelspiel,
+
+der andere in verderblichen Trinkgelagen und brennenden Liebschaften,
+
+mit denen sie das Haus zugrunde richteten, wieder ein anderer trat sogar gegen den Vater auf
+
+mit feindseligen Worten, und ein Rachegeist hob seine Hände gegen ihn\!
+
+Und dennoch schluckte ein guter Vater selbst bei solchen den Zorn hinunter\!
+
+Denn die ungelehrte Notwendigkeit der Natur ist Königin über alle geschriebenen Gesetze
+
+und erwärmt den Eltern das Herz für ihre Söhne\.
+
+Vieles von dem, was sie sehen, übersehen sie, weil sie es wollen,
+
+vieles überhören sie, obwohl es in ihre Ohren dringt,
+
+damit ein Tadel nicht furchtbare Frechheit ausbrechen lässt,
+
+wenn er die Scham zerbricht, diese gute Helferin der Eltern\!
+
+Denn Kränkung erzeugt Frechheit, Milde aber Zurückhaltung –
+
+besonders bei Kindern, weil sie, da sie der Ehre nahestehen,
+
+nicht der Gewalt der Hand weichen, sondern den Banden der Überzeugung\.
+
+Ein Strohfeuer ist der Zorn eines Vaters auf seine Kinder, das sogleich erlischt:
+
+Der Groll entflammte die Zunge, doch das Mitleid kam zuvor und löschte ihn aus\.
+
+Er schleuderte einen Fluch hinaus, doch sein Herz sprach schon Hilfe,
+
+im Unmut hob er die Hand, und im Schmerz weinte er und schloss sie in die Arme\!
+
+David, der unter den Königen aus Abrahams Stamm hervorragte,
+
+war gegen alle mild, so sehr aber gegen seine eigenen Kinder,
+
+dass er selbst gegenüber Vatermördern Zorn und Kummer hinunterschluckte\!
+
+Nimm dir ein Beispiel am König: Den, der gegen ihn die Waffen erhob
+
+und durch Ast und Maultier[^bible-7533c5ae-f0ec-5993-b568-0e283ae68b7e] im schattigen Wald den Tod fand,
+
+beweinte er nicht nur mit Klageliedern[^bible-b2ea149a-a8c0-5dd3-bf02-80b06e046e59] wie einen der Besten,
+
+sondern er verhängte sogar über den Boten die Strafe eines Mörders\!
+
+Du aber, schlecht Beratener – welches große Unrecht oder was hast du erlitten,
+
+dass du solch unbändigen Zorn in deinem Herzen nährst?
+
+Wir haben dich weder der väterlichen Ehre beraubt, Herr,
+
+noch sind wir über die Ähren deiner Felder hergefallen,
+
+noch über deine Rinderherden, Schafe oder Pferde,
+
+noch haben wir unbesonnen ein Ehebett bestiegen, das uns nicht zusteht,
+
+noch haben wir mit feindseligen Männern List geschmiedet\.
+
+Denn wenn so etwas Zorn weckt, Vater, wäre das nicht zu tadeln\.
+
+Nur eines ist das Schlimmste an deinen Kindern: Wir haben uns als geringer erwiesen
+
+als du, unser überlegener Vater, der du keinem den ersten Platz überließt
+
+an Gestalt und Größe\. Unsere Rede fließt nicht leicht dahin,
+
+unsere Zunge liegt in Fesseln\. Was habe ich gesündigt? Oder warst du es, Bester,
+
+der seinen Kindern keine bessere Natur mitgeben wollte?
+
+Hier wollen wir unsere Rede beenden\. Herrscher, Vater, und du, erhabenster Sohn,
+
+reich uns die Hand und gewähre mir, dass mein Vater mir gnädig ist\!
+
+Sieh, mit unseren Händen berühren wir deinen Bart, sieh, wir umfassen
+
+deine Knie wie die eines Gottes – mögen wir doch Gottes Stimme vernehmen\!
+
+Wir bitten nicht um eine Hochzeit, nicht um angemessenen Reichtum, nicht um ein hohes Haus:
+
+Reich uns die Hand und einen freundlichen Blick\!
+
+Und du, meine Mutter, tritt auch im nächtlichen Traum
+
+an die Seite des Vaters, mildere mit Bitten seinen Zorn,
+
+erinnere ihn an euer Ehebett und eure liebliche Gemeinschaft
+
+und flehe deinen Mann an, deinen Kindern gnädig zu sein\!
+
+Auch des Gesangs wird man einmal satt und des leidvollen Krieges\.
+
+Wenn ich dich überzeuge, ist es genug des Unheils – bleibst du aber unerbittlich,
+
+dann gibt es auch für Kinder einen Gott, und wir werden umherirren wie zuvor\.
+
+Dein Ruhm wird es sein, ob wir schutzlos zurückbleiben oder sterben –
+
+mögen wir wenigstens später die Tränen eines versöhnten Vaters haben\!
 
 ## Bibelverweise
 
-[^bible-18d7d989-bc2a-46de-962e-6bfdd7751604]: Röm 5,8
-[^bible-38b0516f-19d3-4d26-ba1c-a58aa4b2ee40]: Lk 16,20–Lk 16,21
-[^bible-3965405f-1207-4392-b528-eb571ee8385d]: Lk 15,11–Lk 15,24
-[^bible-3cc0aedd-a296-4806-a64c-d230bd48137b]: 2Sam 15,1–2Sam 15,18
+[^bible-1ac78b3a-6e7c-53ea-b35a-ee9ae985a70c]: 1Kor 15,22
+[^bible-22b3fb92-98f1-5b6c-abe2-24780ad204fb]: Gal 6,14
+[^bible-3013a5f3-e608-5a9f-a5d9-3085778ed8cc]: Gen 3,1–Gen 3,6
 [^bible-47c93992-2a71-4ca6-a6dd-cb087a7617be]: Mt 13,46
-[^bible-525ca28e-25ff-428c-a9b6-086f41a3ee7a]: Mt 25,31–Mt 25,32
-[^bible-54ee9569-50cf-4005-a779-8b03f370c8f4]: Mt 18,21–Mt 18,22
+[^bible-48941f82-731e-53ad-8ad7-7052b9aed09e]: Lk 18,13
+[^bible-4d13cc88-fcff-500a-9fca-ba3b85cdd22d]: Mt 18,22
+[^bible-5075f539-3cd7-507f-bebc-2c5b248f075b]: Lk 15,12
+[^bible-5b66b496-dda8-5980-885b-fe6a226d430b]: Gen 19,24
+[^bible-6652a390-2fef-5a99-9353-154ab849106b]: Gen 3,23–Gen 3,24
+[^bible-6ce45f92-e230-5c12-95e0-88b74becda74]: Jona 3,5–Jona 3,10
+[^bible-7533c5ae-f0ec-5993-b568-0e283ae68b7e]: 2Sam 18,9–2Sam 18,15
+[^bible-7706c58d-e39d-5ebd-8ef4-c5a023e6a4e9]: 2Chr 33,12–2Chr 33,13
+[^bible-77e87682-a19b-5242-a081-1ab1f5ef779c]: Spr 8,17
 [^bible-85128ab9-8275-4158-a526-cc8c65066259]: Lk 15,4
+[^bible-856b99ed-f955-57fd-8d48-354939dd2b0a]: Spr 3,34
 [^bible-8a2c5705-bd99-4279-b336-05bd4b437c97]: Eph 5,29
-[^bible-8c92cfc4-6da6-4447-a803-23132e011798]: Gen 19,15–Gen 19,23
-[^bible-8d39d9a1-f60c-4d70-a18c-12822624bf8d]: 2Chr 33,1–2Chr 33,13
-[^bible-a217bb25-3290-4b56-909d-5037a228e06a]: Lk 19,1–Lk 19,10
+[^bible-8bef9524-1af7-5f56-9f9c-5bbb4f8f2f50]: Gen 19,22
+[^bible-9d5506b4-4acf-590d-a1b6-5a41b275927f]: Mt 9,12
+[^bible-b2ea149a-a8c0-5dd3-bf02-80b06e046e59]: 2Sam 19,1
 [^bible-bf91a689-627a-4ff9-810c-54d78eda12e9]: 1Kor 13,12
-[^bible-cdda22a7-6b3d-4fa2-9877-3febf2361a51]: Jona 1,1–Jona 3,10
-[^bible-d4f8944b-049e-4ae5-996e-7e6a77fab60d]: Mk 2,17
-[^bible-e6b78570-78d9-4116-9dd3-4743f869d0e2]: Joh 3,5
-[^bible-ef961477-cd5b-4f7d-94a8-ea0a3aa35509]: Jak 4,6
-[^bible-fa95da73-d50d-46d7-a256-31f97608fc22]: Lk 15,4–Lk 15,6
-[^bible-fd483e51-1aaf-44c8-a44c-19debcc319ef]: Gen 3,1–Gen 3,24
+[^bible-c6b2819b-4b20-52c0-b578-9a1ec829d551]: Lk 16,20
+[^bible-cfa7cc1e-7753-5b59-8088-af2dddb6a9ba]: Gen 19,17
+[^bible-e75f2178-75a4-575b-bd1d-5376db6fc921]: Ex 20,5
