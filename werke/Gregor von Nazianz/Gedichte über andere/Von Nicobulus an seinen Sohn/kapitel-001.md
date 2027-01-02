@@ -4,238 +4,580 @@ Autor: Gregor von Nazianz
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/von-nicobulus-an-seinen-sohn#kapitel-9b861caa-6e15-4669-8c26-dca383009018).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/gregor-von-nazianz-von-nicobulus-an-seinen-sohn#kapitel-9b861caa-6e15-4669-8c26-dca383009018).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
- Von Nicobulus an seinen Sohn\.
+Von Nicobulus an seinen Sohn\.
 
-Mein Kind, wenn du nach Worten verlangst, verlangst du nach dem Besten\.
+Mein Kind, wenn du nach Worten verlangst, verlangst du nach dem Besten,
 
-Denn auch ich erfreue mich an den Worten, die Christus, der Herr, den Sterblichen als Licht des Lebens[^bible-1dcde62e-b32c-4ac9-91e6-60b9e3118ad7] gegeben hat, eine Gabe vom Himmelsgewölbe, wie keine andere\. Denn obwohl er selbst durch viele Namen erhöht wird, freut er sich, vor allem anderen das Wort genannt zu werden[^bible-7a799166-466e-4b70-ad22-ebc43639f697]\. Doch höre auf meinen Rat\. Die Ermahnung eines Vaters ist die beste, und graues Haar hat der Jugend etwas voraus\. Denn die Zeit zeugt Erfahrung, und die Erfahrung wiederum zeugt geflügelte Weisheit\.
+denn auch ich selbst erfreue mich an den Worten, die Christus, der Herr,
 
-Darum achte auf meine Worte; das ist besser\.
+den Menschen als Licht des Lebens gab – einzig unter allem
 
-Mein Kind, in allem anderen sollst du deinen Vater übertreffen\.
+als Geschenk vom himmlischen Bogen\. Denn auch er selbst,
 
-Denn ein Vater freut sich, wenn sein tüchtiger Sohn ihn übertrifft, und zwar mehr, als wenn er alle beherrschte\. So entspricht es den göttlichen Gesetzen, mit denen der große Vater dieses ganze All zusammengefügt hat\. Durch das Wort gab er ihm festen Bestand und umfängt sein Eigentum mit Liebe\.
+obwohl er mit vielen Namen gepriesen wird, freut sich über keinen Namen
 
-Doch dies eine, mein Kind, wünsche ich, dass du als väterliche Haltung besitzt: größere Ehrfurcht, als du sie jetzt deinen Eltern erwiesen hast\.
+lieber als darüber, Wort genannt zu werden\. Doch höre
 
-Auch ich war der Sohn eines guten Vaters; doch ein solches Wort kam nie über meine Lippen, ja, es lag mir nicht einmal hinter den Zähnen\.
+mein Wort: Der Zuspruch eines Vaters ist das Beste,
 
-Denn auch Gott ist diese Rede nicht wohlgefällig: „Vater, wenn du mich gezeugt hast, gebührt dir dafür nur geringer Dank\. Denn nicht um meinetwillen hast du mich gezeugt, sondern um dein eigenes Verlangen und dein Fleisch zu befriedigen\. Doch danach hast du mich aufgezogen\. Warum also hast du mich gezeugt?“ Welch undankbare Äußerung\! Welch eine Auflösung der Welt und der großen Folge der Geschlechter\!
+und das graue Haar hat mehr als die Jugend\. Denn die Zeit
 
-Die Natur hat Eltern und Nachkommen durch Liebe miteinander verbunden, damit die Mühe um ihre Kinder die Eltern nicht von ihnen entfremde und damit wir nicht für den Tod zeugen, ohne uns um die zu kümmern, die wir gezeugt haben\.
+bringt Erfahrung hervor, und Erfahrung gebiert beflügelte Weisheit\.
 
-Darum stellen sich Eltern für ihre eigenen Kinder selbst dem schrecklichen Kampf, und zwar, wie du wahrhaft gesagt hast, bis zum Tod: Wespen, Leoparden, Rinder, Schweine, Fische und Vögel, vor allen aber das Geschlecht der Sterblichen\. Würden wir uns jedoch so vielen Gesetzen unterwerfen, so verschwände das ganze Leben spurlos\.
+Darum achte auf meine Worte, denn das ist besser für dich\.
 
-Denn wer würde dann noch seinen Sohn umarmen, für ihn das Beste erbitten, ihm, wenn er danach verlangt, Worte gewähren oder ihm sonst etwas zugestehen? Wer würde ihm, wie es sich gehört, einen Anteil an seinem Besitz zuteilen, wenn das, was ein Sohn von seinem Vater empfängt, eine Schuld und keine Gunst wäre, wenn er, solange er nichts besitzt, das Gesetz der Ehrfurcht verwirft und, nachdem ihm Gutes erwiesen wurde, mit Zunge und Sinn undankbar bleibt?
+Mein Kind, in allem anderen magst du sogar deinen Vater übertreffen,
 
-Erwäge auch, ob dir ein Verständiger so entgegnen könnte: „Wir stammen nicht nur von Sterblichen ab, sondern schon vor ihnen von Gott\. Die Väter aber sind für ihre Kinder die nachgeordneten Werkzeuge jener Geburt, die ihren Ursprung in Christus, dem großen Gott, hat\.“
+denn ein Vater freut sich, wenn er von einem tüchtigen Sohn besiegt wird –
 
-Er nahm Erde und gab ihr Geist; aus beiden ließ er ein einziges, gemischtes Geschlecht hervorgehen, einen König auf Erden: dem Leib nach zum Bösen geneigt, ein Gott durch verliehenes Gottsein, wenn er fromm lebt, und hierhin und dorthin von vielen Übeln umhergetrieben, damit wir inmitten so vieler Übel einen unbeugsamen Mut bewahren\.
+mehr noch, als wenn er alle besiegt –, nach den göttlichen Gesetzen,
 
-Doch noch nie ist jemand so weit von gesundem Sinn abgeirrt oder im Blut erbarmungsloser Jugend so heftig aufgekocht, dass er gegen Gott diese böse Rede aus seinem Mund hervorbrechen ließ:
+mit denen der große Vater dieses All zusammenband und durch das Wort
 
-„Gegen meinen Willen hast du mich geschaffen; doch nachdem du mich geschaffen hast, hast du mir Ehre erwiesen\.
+fest gründete, voller Liebe zu seinem Eigentum\.
 
-Wenn du mich aber, nachdem du mich geformt hast, im Stich lässt, hast du ein Tier statt eines Sterblichen geformt\.
+Eines aber wünsche ich mir, mein Kind: dass du größere Ehrfurcht
 
-Gib mir Weisheit, gib mir Reichtum, da du ihn so vielen gegeben hast\.
+nach Väterart bewahrst, als du sie deinen Eltern jetzt gezeigt hast\.
 
-Gib mir Größe und Schönheit, lass mich in den Städten den ersten Rang einnehmen, einen kampfbereiten Speer führen und einen Leib besitzen, der keiner Krankheit weicht; gib mir auch alles andere, woran unter den Menschen großes Glück gemessen wird\.
+Auch ich war Sohn eines guten Vaters, doch niemals kam mir
 
-Sonst werde ich aufhören, dich mit Opfern und Gebeten zu ehren\.
+solch ein Wort über die Lippen, nicht einmal zwischen den Zähnen hervor\.
 
-Nicht um mir etwas zu gewähren, hast du Seele und Leib verbunden und mich wie alles andere hervorgebracht, sondern aus Verlangen nach Ruhm, damit du auch unter den Erdenbewohnern besungen würdest, o Seliger\.“
+Denn auch Gott gefällt eine solche Rede nicht:
 
-Überlass solche Gedanken den Gotteshassern und Unverständigen, deren Gott der Reichtum ist und die einem bösen Schöpfer folgen\.
+„Vater, dass du mich gezeugt hast, dafür gebührt dir nur kleiner Dank, denn nicht mir,
 
-Wir aber wollen den großen Gott in allem preisen, im Guten wie im Schlimmen; denn so handeln Kinder, die ihre Eltern lieben\.
+sondern deinem Verlangen und deinem Fleisch zuliebe hast du mich gezeugt\.
 
-Und nach dem ersten Herrscher wollen wir unsere irdischen Eltern preisen, die mich mit Licht erfüllten: Von ihnen her schritt die Dreiheit zur Einheit, leuchtete in meinem Geist auf und wurde allen offenbar\.
+Aber danach hast du mich aufgezogen – wozu hättest du mich denn sonst gezeugt?“ Welch undankbare
 
-Schweigend übergehen will ich den großen Kreis der Welt, den weiten Himmel, der mit seinen hellen Augen in vollem Glanz erstrahlt, und den Rücken des Meeres, ob es strömt oder stillsteht, was auch mich in Staunen versetzt; ebenso die Erde, den Lauf der Flüsse, die Luft zum Atmen, die Jahreszeiten, die lieblichen Blumen, die Natur der Sterblichen und der Wesen in der Luft, alles, was Gott meinen Augen als Mahl bereitet hat\.
+Stimme\! Sie zerstört die Weltordnung und das große Geschlecht\!
 
-Dies alles gab mir mein Vater vom großen Vater her\.
+Mit Liebe hat die Natur Eltern und Kinder zusammengebunden,
 
-Darum erkühne dich nicht, mein Kind, deinem Vater so zu antworten; denn Kühnheit wird zur Frechheit, sobald sie das Maß überschreitet\.
+damit die Mühe um die Kinder die Eltern nicht losreißt
 
-Möge, mein Kind, auch kein solches Wort, das dein hitzigerer Vater zu hören bekam, zu dir gelangen\.
+und wir nicht dem Tod Kinder gebären, gleichgültig gegen die, die wir zeugten\.
 
-Wenn die Natur den Kindern Liebe zu ihren Eltern eingepflanzt hat, so hält sie auch davon ab, Menschen zu lieben, die keine Gegenliebe erweisen\.
+Darum bestehen Eltern um ihrer Kinder willen einen furchtbaren Kampf
 
-Besser ist es, einen Vater zu ertragen, auch wenn er sich vergeht, als von anderen Gutes zu erfahren; unter den Sterblichen gilt der Blick allein der Hand des Vaters\.
+bis in den Tod – darin hast du ja die Wahrheit gesagt –,
 
-Wenn ich aber arm, wahnsinnig und an meinen Gliedern gelähmt bin, was wirst du tun? Wirst du mir nicht deine Hand als Stütze reichen?
+Wespen, Panther, Rinder, Eber, Fische, Vögel
 
-Wirst du mich nicht auf deine Schultern heben und weit forttragen, wie der Sohn des Anchises seinen Vater aus dem Krieg?
+und vor allem anderen das Menschengeschlecht\. Wenn wir aber so große Gesetze
 
-Oder wirst du sagen: „Warum hast du mich gezeugt, und warum verlangst du von mir, dir zu dienen?“
+auflösen, dann vergeht das ganze Leben spurlos\.
 
-Gib den Geschöpfen der Tiefe eine Stimme, den Vögeln in der Luft und allem, was auf der Erde atmet und kriecht\.
+Wer wird dann noch seinen Sohn umarmen oder ihm das Beste
 
-Der Delfin wird nicht sagen: „Warum hast du mich zu einem Kind des Meeres gemacht, Herr? Ich wollte mein Leben nicht durch salzige Fluten bahnen, ewig umherirren, feuchten Dunst ausstoßen und in eine nasse, sternlose Luft blicken\.
+wünschen, oder ihm zustimmen, wenn er nach Bildung verlangt oder nach etwas anderem?
 
-Ich sehne mich nach der Arbeit des Ochsen, nach den Bergen und breiten Schultern\.
+Wer wird ihm einen Anteil am Besitz geben, wie es sich gehört,
 
-Ich möchte wie das schnelle Pferd dasselbe Leben führen wie die Menschen oder über alle schlüpfrigen Geschöpfe der Tiefe herrschen\.“
+wenn das, was ein Sohn vom Vater empfängt, nur eine Schuldigkeit sein soll und kein Geschenk,
 
-Auch die Ochsen ärgern sich nicht aus Sehnsucht nach einem Weg durch das Meer\.
+und wenn er, solange er nichts hat, das Gesetz der Ehrfurcht über Bord wirft,
 
-Ebenso wenig wird die bittere Schlange, die sich mühsam auf den gewundenen Ringen ihres Bauches fortbewegt, sagen: „Warum hast du mich auf die Erde geworfen, damit ich Erde fresse? Ich wollte aufrecht stehen, doch du lässt mich auf dem Bauch kriechen\.[^bible-fd2a760f-6ea6-437b-a77d-f0d545af921e]“
+sobald ihm aber Gutes widerfährt, eine undankbare Zunge und einen undankbaren Sinn behält?
 
-Auch der Rabe verlangt nicht danach, wie die Adler seine Kreise zu ziehen und seine Gestalt gegen die königlichste von allen einzutauschen\.
+Bedenke, was dir wohl ein besonnener Mensch erwidern würde:
 
-Jedes Geschöpf ist vielmehr mit dem Lebensweg zufrieden, den es hat\.
+Wir stammen nicht allein von Menschen ab, sondern von Gott
 
-Auch ein Werk des Töpfers wird niemals zu seinem Schöpfer sagen: „Warum hast du, Sünder, für mich diese hässliche Scheibe kreisen lassen?[^bible-8c494a7f-550f-4b9d-a20e-e3322a756af4]“
+noch vor ihnen\. Die Väter aber sind für ihre Kinder die zweiten
 
-Dies sage ich, um deinen Sinn zu beugen, du liebstes meiner Kinder\.
+Werkzeuge der großen Schöpfung Christi, unseres Gottes\.
 
-Du sollst lernen, deine Rede abzuwägen und ihre Schnur anzuziehen, das Überflüssige fortzuwerfen und das Nötige festzuhalten\.
+Er nahm Erde, gab ihr Geist und formte
 
-Gib dich nicht dem Strom der Jugend hin, sondern halte ihn zurück\.
+ein einziges gemischtes Geschlecht aus beiden – einen König auf Erden,
 
-Es ist weit besser, wenn das meiste von dem, was man sagen könnte, im Innern bleibt, als wenn ein unaussprechliches Wort den Weg in die Luft findet\.
+bloßer Leib, wenn er böse denkt, doch angenommener Gott, wenn er fromm lebt –,
 
-Denn es kostet keine Mühe, ein Wort hinter den Lippen zu behalten\.
+umhergeworfen hierhin und dorthin von vielen Übeln,
 
-Es ist ja keine Natterbrut, die den Leib ihrer Mutter zerreißt, indem sie ihn von innen auffrisst, als Vergeltung für den Tod ihres Vaters\.
+damit wir in vielem einen unbeugsamen Mut bewahren\.
 
-Nun will ich dein Verlangen wieder mit der Güte eines Vaters freundlich in Worten aufnehmen und die Frechheit des Sohnes in die Luft zerstreuen\.
+Doch noch nie kam jemand so sehr von gutem Verstand ab,
 
-Es gibt nicht nur einen Lebensweg, mein Kind, wahrhaftig nicht\.
+noch geriet jemand so sehr durch das hitzige Blut harter Jugend in Wallung,
 
-Denn auch die Natur ist nicht bei allen dieselbe\. Die eine ist gut, die andere schlechter und den vernunftlosen Tieren ähnlich; eine weitere ist wiederum verflochten und aus beiden gemischt\.
+dass er ein solches böses Wort gegen Gott hervorgestoßen hätte:
 
-So kennt auch der Bauer drei Arten von Erdboden: Der eine trägt reiche Ähren, der andere keine Frucht, der dritte mit dem Weizen zugleich Dornen\.[^bible-e2a5c11e-0bb2-402b-b92e-4b85d5891054]
+„Ohne mein Wollen hast du mich geschaffen, und da du mich geschaffen hast, hast du mich geehrt –
 
-Drei Wege gibt es also und drei Ziele\.
+wenn du mich aber nach der Erschaffung mir selbst überlässt, hast du ein Stück Vieh geformt statt eines Menschen\!
 
-Der eine ist niedrig gelegen, breit und leicht zu begehen, von den Schritten vieler ausgetreten\.[^bible-26e4ac33-1dab-43bb-b774-7f6b1dbeaf71] Doch er führt zu einem erbärmlichen Ende: zu finsteren Abgründen und düsteren Tiefen, zum schrecklichen Tartaros, wo Feuerströme fließen und Dämonen mit wildem Herzen hausen, wo die verlorenen Seelen Strafe und endlose Vergeltung erwarten\.
+Gib mir Weisheit, gib mir Reichtum, da du es vielen gegeben hast,
 
-Der zweite Weg ist rau, steil und ausgedörrt, eng und gewunden, rings von Abgründen umgeben\.
+gib mir Größe und Schönheit, um in den Städten den ersten Platz einzunehmen,
 
-Für viele ist er schwer begehbar, doch er führt zu einem herrlichen Ziel: zum sternenreichen Himmel, zu großer Ehre und körperloser Schönheit, zur reinen Wahrheit selbst und zum ungetrübten Gut, bis hinauf zum höchsten Licht, das keine Grenze kennt\.
+einen stürmischen Speer zu führen, einen Leib, der keiner Krankheit weicht,
 
-Der dritte Weg liegt in der Mitte, und auch sein Lohn ist mittelmäßig\. Er ist weder allzu mühsam noch mit besonders großer Ehre gekrönt\.
+und alles andere, woran unter Menschen großes Glück gemessen wird –
 
-Er gleicht dem Licht, das sich mit schwarzer Nacht vermischt; die Weisen nennen diese Mischung Dämmerung\.
+sonst höre ich auf, dich mit Opfern und Gebeten zu ehren\!
 
-Den ebenen Weg gehen diejenigen, deren Sinn durch und durch verdorben ist: Lügner, Mörder, Ehebrecher, Meineidige, verweichlichte Männer, Menschen, die ihre Eltern zugrunde richten, Räuber und Bauchdiener, unersättlichen Seen gleich\.
+Denn nicht mir zum Gefallen hast du Seele und Leib zusammengebunden,
 
-Sie leben im Tod und heißen ihr eigenes Verderben willkommen\.
+sondern aus Sehnsucht nach Ruhm hast du mich hervorgebracht wie alles andere,
 
-Ein solches Leben möge meine Feinde treffen\!
+damit du auch unter Erdenbewohnern besungen wirst, du Seliger\.“
 
-Den guten Weg aber gehen diejenigen, deren Leben nicht auf der Erde ist: dreifach Selige, die zwar auf dem Erdboden leben, sich aber über das Fleisch erheben; Unverheiratete, die die Welt verachten, Himmelsbürger ohne Besitz, Trauernde, die auf dem Boden schlafen, nur ein Gewand tragen, kaum Atem schöpfen, fasten und kein Obdach haben\.
+Das überlass den Gotteshassern und Dummen,
 
-Ihre einzige Ehre besteht darin, hier jede Ehre zu verachten, Reichtum wie Armut, und allein auf Gott zu schauen\.
+denen der Reichtum Gott ist, den Anhängern des bösen Bildners\.
 
-Vor ihnen zittere ich und stehe voll Ehrfurcht, wenn ich von unten zu ihnen aufblicke wie zu Gott, der in der Höhe herrscht und den Menschen naht\.
+Wir aber wollen den großen Gott in allem preisen,
 
-Denn sie haben sich weit über alle Menschen erhoben\.
+im Guten wie im Schweren, denn so handeln liebevolle Kinder –
 
-Wir dagegen gehen den mittleren Weg\. Wir haben keine Freude am Bösen, erfassen aber auch nur wenig von Gott\.
+und nach dem ersten Herrn unsere irdischen Eltern,
 
-Uns kümmern Frau und schöner Ruhm, Kinder und Besitz, und wir hängen an allem, was uns in die Hände kommt\.
+die mich mit dem Licht des Lebens erfüllten und durch die die Dreieinigkeit, die in eins zusammengeht,
 
-An erster Stelle in diesem Leben steht für mich die Sprache, denn sie besitzt unraubbaren Reichtum, einen Schatz, den kein Dieb stehlen kann, ein hohes Gut\.
+in meinem Herzen aufleuchtete und allen erschienen ist\.
 
-Auch wenn ich nicht alle Gebiete durchlaufen habe, wie ich es wünschte, und nicht unter vollen Segeln über das ganze Meer der Sprache gefahren bin, vertraue ich dabei nicht auf dein Urteil, und das Lob über mich wird mich nicht täuschen; denn Lob aus der eigenen Familie ist unglaubwürdig\.
+Ich will schweigen vom großen Kreis der Welt, vom weiten Himmel,
 
-Dennoch schätze ich den Ruhm der Worte, der anderen Ruhm überragt\.
+der mit klaren Augen funkelt, vom Rücken des Meeres,
 
-Worte sind das Fundament des Lebens: Sie haben mich von den Tieren geschieden; mit ihnen habe ich Städte errichtet und Gesetze aufgefunden\. Durch sie besinge ich den Gott von großer Herrlichkeit, erhebe den Ruhm der leuchtenden Tugend und bezwinge die bittere Macht des verhassten Bösen\. Durch sie unterscheide ich die Welten, die himmlische und diejenige hier, die ihrer Auflösung entgegengeht, und die Seele vom Körper\.
+das zugleich flutet und stillsteht – was mich immer wieder staunen lässt –,
 
-Wie ich mit Worten die Abbilder von den Gestalten unterscheide, so unterscheide ich auch die Eigenart der Lebensweisen und die beiden unterschiedlichen Enden der Lebenden und derer, die zugrunde gehen\. Denn Gott hat dies gelehrt, das Wort der Weisen hat es bekräftigt und der Glaube gefestigt: wie die Zeit in den letzten Tagen die Tugend der Guten ans Licht zieht und deren schriftlich festgehaltenen Ruhm als Beleg mit sich führt und ebenso die Schande der Schlechtesten auf unvergängliche Säulen eingräbt\.
+ferner von der Erde, vom Lauf der Flüsse, von der Luft zum Atmen,
 
-Worte bewirken, dass es auch dem, der allein lebt, an nichts fehlt, und verleihen dem noch Atmenden einen großen, strahlenden Kranz\. Dieser gleicht keineswegs den Frühlingsblumen, die mit dem Morgengrauen abgeschnitten werden und dann sterben, noch ehe der Tag vergeht\.
+von den Jahreszeiten, den lieblichen Blumen, der Natur der Menschen und der Vögel in der Luft –
 
-Worte sind auch ein mächtiges Heilmittel gegen Leiden\. Mit ihnen bezwinge ich den überschäumenden Zorn, der den Geist umwölkt; mit ihnen wiege ich den Kummer in den Schlaf und setze der Freude ein Maß\.
+all dem, was Gott meinen Augen als Tafel aufgedeckt hat:
 
-So verliere ich weder in Nöten alle Besinnung noch überhebe ich mich im Glück, sondern wäge einen Schutz gegen den anderen ab: Hoffnung in der Bedrängnis und Furcht in guten Zeiten\.
+Das alles hat mein Vater mir vom großen Vater her geschenkt\.
 
-Das Wort lenkt Könige und zieht das Volk mit sich;
+Darum erwidere deinem Vater nicht so
 
-auf Versammlungen blüht es, bei Festgelagen herrscht es\.
+dreist, denn Kühnheit wird leicht zu Frechheit, wenn sie jedes Maß sprengt,
 
-Es führt im Kampf und macht den Menschen sanft; mit zarten, gewinnenden Worten erweicht es selbst den Starken, wie die Glut des Feuers das Eisen\.
+damit dich nicht – fern sei es von meinen Ohren –
 
-Das Wort ist, wie ich meine, die Leier des Orpheus: Mit seinen Melodien führt es alle gleichermaßen, Gute wie Böse\.
+von einem hitzigeren Vater, mein Kind, ein ebenso hartes Wort trifft\.
 
-Und wie die Leier des Amphion selbst Steine überzeugte, so überzeugt es steinerne, unnachgiebige Seelen\. Ich weiß auch, dass das Heilmittel des Führers ein Wort war\. Der Führer gab es dem Sohn des Laertes als Geschenk, als dieser sich zu Kirke aufmachte, damit er seinen zu Schweinen gewordenen Gefährten helfe, ohne selbst von der Nahrung zu essen, mit der Schweine gemästet werden\.
+Wenn schon die Natur den Kindern Liebe zu den Eltern eingepflanzt hat,
 
-Auch Polydamna, die ägyptische Gemahlin Thons, mischte das Wort als Trank und gab es Helena als kostbares Gastgeschenk: ein Mittel, das Kummer stillt, vom Zorn befreit und alles Übel vergessen lässt\.
+dann hält sie auch davon ab, jene zu lieben, die selbst nicht lieben\.
 
-Oft ist einer, wenn Gott ihm gnädig war, einem schmerzlichen Kampf und der wilden Brandung des Meeres entronnen und hat zugleich mit sich selbst diesen Schatz gerettet, der ihm vor allem anderen Besitz lieb ist\.
+Besser ist es, einen übermütigen Vater zu ertragen, als von Fremden
 
-Darüber freut er sich mehr als ein anderer über seine vielen Güter; denn das Wort verschafft einem Menschen Ansehen unter den Sterblichen\.
+Gutes zu empfangen – für Sterbliche gilt es, allein auf die Hand des Vaters zu schauen\.
 
-Nimm Odysseus als Beweis: Dem Meer entronnen, nackt, an den Gliedern erschöpft und ein leidgeprüfter Wanderer, begegnete er ihr mit klugen Worten als Schutzflehender\. Obwohl sie Jungfrau und Königstochter war, erwies sie ihm Achtung und stellte ihn den Phäaken und König Alkinoos vor: einen Fremden und Schiffbrüchigen, doch höher geehrt als alle anderen\.
+Wenn ich aber arm bin, verwirrt im Geist und schwach in den Gliedern,
 
-Worte erweisen sich auch dem Neid überlegen, selbst wenn er seinen bitteren Blick auf viele richtet\. Denn der Neid weiß nicht mit den Besten zu ringen, sondern mit denen, die ein unverhoffter Dünkel erfasst hat\.
+was wirst du dann tun? Wirst du mir nicht deine Hand als Stab reichen?
 
-O Worte, denen es an Worten fehlt\! Wie sehr sehnte ich mich danach, meine Darlegung euren trefflichen Worten ebenbürtig zu machen\!
+Wirst du mich nicht auf deine Schultern heben und weit forttragen,
 
-Einiges erreichte ich, für anderes reichte meine Kraft nicht aus; wieder anderes schilderte die geliebte Zunge meines Sohnes, angetrieben von den drängenden Wünschen meiner grauhaarigen Jugendlichkeit\. Das erregt mein Herz noch stärker\.
+wie der Sohn des Anchises seinen Vater aus dem Krieg trug?
 
-So geh nun, bereitwillig den Bitten deiner Eltern wie deinen eigenen folgend, wohlbehalten und von den schönsten Hoffnungen begleitet, wohin es dich verlangt\. Möge dich der edle Führer deiner Väter geleiten\.
+Oder wirst du sagen: „Warum hast du mich gemacht, und was forderst du Sklavendienst von mir?“
 
-Denn Gott richtet seinen Blick auch auf unser Leben\.
+Gib den Fischen eine Stimme und den Vögeln der Luft
 
-Ob dich nun die attische Nachtigall erfreut hat oder die berühmte Stadt des lieblichen Phönizien, der Sitz ausonischer Gesetze, oder die weite Ebene Alexanders, wo einer sein Frachtschiff mit vielerlei Waren belädt und zum eigenen Haus zurückführt:
+und allem, was auf der Erde atmet und kriecht\!
 
-Möge jedes Land deinen eilenden Füßen eben sein und schöne Blumen hervorbringen; mögen die Flüsse freundlich rauschen und jedes Meer dein Schiff mit sanftesten Winden in den Hafen tragen\.
+Der Delphin wird nicht sagen: „Warum hast du mich zum Kind des Meeres gemacht, Herr?
 
-Über der ruhigen See möge sich ein Delfin winden, seine hintere Rückenpartie in leuchtenden, geschmeidigen Bogen krümmen und, auf den Wellen spielend, deinen Lebensweg weisen, wie einst ein Delfin auf seinem Rücken den berühmten Sänger geleitete\.
+Ich wollte kein salziges Leben durchschneiden, immer umherirrend,
 
-Den Führern im Reich des Wortes mögest du ein Licht sein\. Sie sollen meinen Sohn sogleich zu den Ersten zählen und ihn wie ihre eigenen Kinder ehren\. Aus dem Mischkrug der Worte mögen dürstende Sinne bis auf den Grund ungemischten Wein schöpfen\.
+Wasser schnaubend und in einen sternenlosen Himmel blickend\.
 
-Goldene Buchstaben möge deine Hand auf zusammengefaltete Tafeln schreiben, und aus dem Buch möge Honigseim träufeln\.
+Ich sehne mich nach der Arbeit des Rindes, nach Bergen und breiten Schultern
 
-Wenn du aber im Frühling unter Zweigen sitzt, zu jener Zeit, da die Lüfte den Sterblichen süßer sind, als wenn die Sonne ihre feurigen Strahlen über ihre Häupter wirft, und dich mit Worten mühst, ganz auf deinen gesammelten Geist gestützt, dann mögen die schwirrenden Zikaden zusammen mit den Singvögeln deinen Leib durch ihre süßtönenden Lieder erquicken und dich zum Sängerwettstreit mit deinen Gefährten rufen\.
+und danach, wie ein schnelles Pferd mit den Menschen zu leben,
 
-Ich aber will dich wie ein schnelles Fohlen, das freundliche Pfiffe anspornen, obwohl du schon voller Eifer bist, noch schneller in die Rennbahn schicken, weil dich nach ruhmreichem Sieg verlangt\. Oder ich will, einem alten Ringer gleich, der großen Wettkämpfern am staubigen Kampfplatz von Pisa mit erfahrenen Worten Mut zuspricht, dich anfeuern\. Ich bete darum, meinen Sohn in ihrer Mitte zu sehen, bekränzt mit wilden Ölzweigen\.
+statt über alle glatten Fische zu herrschen\.“
 
-Wie du verlangst, werde ich weder irgendwelchen Besitz schonen noch Mühe, wie sie Eltern auf sich nehmen, noch irgendetwas anderes, wodurch große Tugend unter den Sterblichen wächst\.
+Auch die Rinder klagen nicht vor Sehnsucht nach den Pfaden des Meeres\.
 
-Denn verständige Armut ist besser als verderblicher Reichtum\.
+Die bittere Schlange, die sich in krummen Windungen des Bauches abmüht, wird nicht sagen:
 
-Ich werde keine Quelle verschließen, die einen mächtigen Strom in sich birgt;
+„Warum hast du mich auf die Erde geworfen, damit ich Erde fresse[^bible-fd2a760f-6ea6-437b-a77d-f0d545af921e]?
 
-auch soll das Licht der Lampe nicht erlöschen, wenn das Öl ausgeht,
+Ich wollte aufrecht gehen, doch du lässt mich auf dem Bauch kriechen\.“
 
-und der junge Trieb möge an immer fließenden Wassern wachsen\.
+Und der Rabe begehrt nicht, gleich den Adlern zu kreisen
 
-Dieses Lied sei mein Abschiedsgeschenk an dich\.
+und seine Gestalt gegen die königlichste von allen einzutauschen –
 
-Christus sei der Führer deiner Worte und deines Lebens, dein Logos, der alle Worte überragt\.
+nein, jedes Wesen liebt den Lebensweg, den es hat\.
 
-Nimm dir keinen bösen und nichtswürdigen Freund zum Gefährten; das Verderben greift selbst starke Glieder an\.
+Und niemals wird ein Tongefäß zu seinem Töpfer sagen[^bible-c276f1f5-e7ec-5613-9c51-e6006aadccfc]:
 
-Du wirst ihm keine Tugend vermitteln und selbst in Schande geraten\.
+„Warum hast du die Scheibe für mich so hässlich gedreht, du Frevler?“
 
-Die Besonnenheit sei deine Gefährtin im Wirken, und an ihr allein erfreue dich\.
+Dies sage ich, um deinen Sinn zu beugen, mein liebstes Kind,
 
-Keine sündige Begierde soll die edelste Begierde vertreiben\.
+damit du lernst, Waagschale und Richtschnur der Rede zu gebrauchen,
 
-Eines halte fest: Ein weiser Lebenswandel ist besser als Rede\.
+das Überflüssige abzuwerfen und festzuhalten, was genügt,
 
-Wenn du aber deinen heiligen Sinn mit dem erfüllt hast, was du erhoffst, dann kehre wieder zurück; und derselbe Führer, der dich auf dem Hinweg begleitete, möge dich vor aller Augen ruhmreich zurückführen\.
+und dich nicht der Strömung der Jugend zu überlassen, sondern sie zu zügeln\.
 
-Der Lohn für deine Eltern aber sei Dankbarkeit und der beste Name\.
+Es ist weit besser, dass das meiste, was man sagen könnte, im Innern bleibt,
 
-Dies gebe ich dir mit, geliebtes Kind\. Wenn du jedoch noch über Gades hinausfahren willst, möge Gott dich auch dorthin führen\.
+als dass ein unbedachtes Wort hinaus in die Luft entweicht\.
 
-Es ist keineswegs unglaublich, dass ein Weiser das äußerste Ziel des Guten erreicht, der stets unter den besten Führern die Tiefen des Wortes erforscht, unter solchen, geliebtes Kind, wie jenem aus unserem Geschlecht, den du genannt hast\.
+Denn es tut nicht weh, wenn ein Wort hinter den Lippen bleibt –
+
+es ist ja keine Vipernbrut, die den Bauch der Mutter durchbricht
+
+und sich hinausfrisst zur Rache für den getöteten Vater\.
+
+Jetzt aber will ich deine Sehnsucht nach Worten mit väterlicher Güte
+
+aufnehmen und die Dreistigkeit des Kindes in den Wind streuen\.
+
+Es gibt nicht nur einen Pfad des Lebens, mein Kind, nein, nicht nur einen,
+
+denn es gibt auch nicht eine einzige Natur für alle: Die eine ist gut,
+
+die andere geringer, den vernunftlosen Tieren gleich,
+
+und eine dritte ist verflochten und aus beiden gemischt\.
+
+So kennt auch der Bauer dreierlei Kraft des Bodens:
+
+ertragreich, unfruchtbar und dornentragend zugleich mit dem Korn\.
+
+Drei Wege gibt es also und drei Ziele:
+
+Der eine ist niedrig und ausgetreten von den Spuren vieler,
+
+breit, bequem und führt zu einem kläglichen Ende[^bible-26e4ac33-1dab-43bb-b774-7f6b1dbeaf71] –
+
+zu Abgründen, finsteren Schlünden und dem schrecklichen Tartaros,
+
+wo Feuerströme fließen und grimmige Dämonen hausen,
+
+zur Strafe verlorener Seelen und zu nie endender Vergeltung\.
+
+Der zweite Weg ist rau, steil und trocken,
+
+schmal, gewunden und überall von Abgründen gesäumt,[^bible-a57e7156-ce04-5174-8e3d-e64382949ce3]
+
+nur für wenige begehbar, und führt zu einem guten Ziel[^bible-a57e7156-ce04-5174-8e3d-e64382949ce3]:
+
+zum sternenübersäten Himmel, zu großem Ruhm, körperlosen Schönheiten,
+
+zur reinen Wahrheit selbst und zum schattenlosen Guten,
+
+bis hin zum höchsten Licht, das keine Grenze kennt\.
+
+Der dritte aber ist der mittlere Weg und bringt auch einen mittleren Lohn –
+
+nicht allzu mühsam, doch auch ohne gar zu großen Ruhm,
+
+wie wenn Licht sich mit schwarzer Nacht mischt:
+
+Dämmerung nennen die Weisen diese Mischung\.
+
+Auf dem glatten Weg ziehen jene, deren Sinn der schlechteste ist:
+
+Lügner, Mörder, Ehebrecher, Meineidige,
+
+verweichlichte Männer, Quäler ihrer Eltern, Räuber,
+
+Bauchdiener, unersättlichen Seen gleich,
+
+die im Tod leben und ihr eigenes Verderben lieben –
+
+über die Köpfe unserer Feinde komme ein solches Leben\!
+
+Den guten Weg aber beschreiten jene, deren Leben nicht auf der Erde liegt,
+
+dreimal selig, auf Erden lebend über dem Fleisch:
+
+Ehelose, Verächter der Welt, Himmelswanderer,
+
+Besitzlose, Klagende, auf nacktem Boden Liegende, in einem einzigen Gewand,
+
+kaum atmend, fastend, ausgedörrt,
+
+deren einziger Ruhm darin besteht, jeden Ruhm hier unten gering zu achten,
+
+Reichtum und Armut gleich zu nehmen und allein auf Gott zu blicken\.
+
+Vor ihnen zittere ich und scheue mich, von unten aufblickend
+
+wie vor dem hochthronenden Gott, wenn er den Menschen naht –
+
+denn sie schreiten weit über alle Sterblichen hinaus\.
+
+Wir aber gehen den mittleren Weg, ohne am Bösen
+
+Freude zu haben und doch Gott ein wenig berührend –
+
+wir, die wir für Ehefrauen sorgen, für lieblichen guten Ruf,
+
+für Kinder und Besitz, und froh über alles sind, was unsere Hände erreichen\.
+
+Für dieses Leben aber ist mir das Wort das Erste –
+
+ein unraubbarer Reichtum, ein Gut, das kein Dieb stiehlt, ein edler Besitz\.
+
+Wenn ich auch nicht alles durchmessen habe, wie ich es mir wünschte,
+
+und nicht die ganze Weite der Rede mit vollen Segeln durchfahren habe
+
+\(denn deinen Worten traue ich nicht, und das Lob auf mich täuscht mich nicht –
+
+Lob aus dem eigenen Blut ist ja unzuverlässig\),
+
+so ehre ich dennoch den Ruhm der Worte vor allem anderen\.
+
+Denn Worte sind das Fundament des Lebens: Sie schieden mich von den wilden Tieren,
+
+mit ihnen baute ich Städte und fand Gesetze,
+
+mit ihnen preise ich den ruhmreichen Gott, mit ihnen erhebe ich
+
+hoch den Ruhm der strahlenden Tugend, mit ihnen bezwinge ich
+
+die bittere Macht verhasster Bosheit, mit ihnen scheide ich
+
+die Welten – die himmlische und jene, die hier unten der Auflösung entgegengeht –
+
+und trenne die Seele vom Leib,
+
+wie man Bilder von bloßen Gestalten scheidet,
+
+wie man die Arten der Lebenswege unterscheidet und die beiden Endziele
+
+der Lebenden und der Verlorenen\. Denn das hat Gott gelehrt,
+
+das Wort der Weisen gestützt und der Glaube gefestigt,
+
+ebenso wie die Zeit die Tugend der Guten bis in die letzten Tage
+
+hinüberträgt und geschriebenen Ruhm als Beispiel bewahrt, und ebenso die Schande
+
+der Schlechtesten, eingemeißelt in unsterbliche Säulen\.
+
+Worte sind selbst dem Einsamen ein Leben ohne Mangel
+
+und für den, der in vollem Glanz lebt, ein großer Kranz – gar nicht ähnlich
+
+den Frühlingsblumen, die am Morgen gepflückt werden
+
+und noch vor Ende des Tages verwelken\.
+
+Worte sind auch ein großes Heilmittel gegen die Leidenschaften: Mit ihnen zähme ich
+
+den überkochenden Zorn, diese Wolke des Geistes, mit ihnen beschwichtige ich
+
+den Kummer und setze der Freude ein Maß,
+
+weder von Mühsal allzu sehr geschlagen noch vom Glück
+
+überhoben, indem ich das eine gegen das andere als Schutz abwäge –
+
+Hoffnung in der Not und heilsame Scheu im Glück\.
+
+Das Wort führt sogar Könige und zieht das Volk an,
+
+es blüht auf öffentlichen Plätzen und herrscht bei Festmahlen,
+
+es schwingt die Lanze im Kampf und macht den Mann zugleich sanft,
+
+indem es ihn mit zarten, freundlichen Worten erweicht,
+
+selbst wenn er hart ist, wie die Gewalt des Feuers das Eisen schmilzt\.
+
+Die Kithara des Orpheus war das Wort, wie ich meine,
+
+das mit seinen Klängen alle anzog, Gute wie Böse gleichermaßen\.
+
+Und wie Amphions Leier sogar Steine überredete,
+
+so überredet das Wort harte, steinerne Seelen\. Ich kenne auch des Geleiters
+
+Zauberkraut, das nichts anderes war als das Wort, das er auf dem Weg zu Kirke
+
+dem Sohn des Laertes schenkte, damit er seinen in Schweine verwandelten
+
+Gefährten helfen konnte und nicht selbst Schweinefutter aß\.
+
+Das Wort war auch der Trank, den die Ägypterin Polydamna, die Frau des Thon,
+
+mischte und Helena als edles Gastgeschenk gab –
+
+ohne Kummer, ohne Groll, alles Böse vergessen machend\.
+
+Oft hat auch einer, der dem jammervollen Kampfgetümmel und den wilden Wogen des Meeres
+
+entkam, wenn Gott ihm gnädig war,
+
+einzig dieses liebe Gut vor allem anderen mitgerettet,
+
+über das er sich mehr freut als ein anderer über viele Schätze –
+
+denn das Wort macht einen Mann unter Menschen ehrwürdig\.
+
+Schau auf Odysseus: Als er dem Meer entkam,
+
+nackt, an allen Gliedern zerschunden, ein gestrandeter Irrfahrer,
+
+und mit klugen Worten bittflehend vor sie trat,
+
+da erwies ihm selbst die junge Königstochter Achtung,
+
+zeigte ihn den Phäaken und dem König Alkinoos –
+
+den Fremdling, den Schiffbrüchigen, ehrwürdiger als alle anderen\.
+
+Worte sind auch stärker als die Missgunst, die auf viele bittere Blicke
+
+wirft, denn der Neid ringt nicht mit den wahrhaft Besten,
+
+sondern mit jenen, die unverhoffter Dünkel befiel\.
+
+O Worte, die ihr selbst nach Worten verlangt, wie sehr wünschte ich,
+
+mit meiner Rede deinen guten Versen ebenbürtig zu sein\!
+
+Doch manches habe ich ergriffen, zu anderem reicht die Kraft nicht, und anderes hat meines Kindes
+
+liebe Zunge mit stürmischem Verlangen vorgetragen
+
+aus frühreifer Jugend, was mein Herz erst recht entflammt\.
+
+So geh denn hin, folgend den Bitten deiner Eltern wie deinen eigenen,
+
+mutig, unversehrt und voller bester Hoffnungen,
+
+wohin es dich zieht – ein guter väterlicher Geleitsmann führe dich,
+
+denn Gott richtet seine Augen auf unser Leben\.
+
+Ob dich nun die attische Nachtigall erfreut oder die berühmte Stadt
+
+des lieblichen Phönizien, der Sitz der römischen Gesetze,
+
+oder die große Ebene Alexanders, wo man sein
+
+Frachtschiff mit vielen Schätzen füllt und heimwärts segelt:
+
+Jedes Land sei deinen eilenden Füßen
+
+eben, schöne Blumen mögen dir blühen,
+
+die Flüsse freundlich murmeln, und jedes Meer
+
+trage dein Schiff mit sanftesten Winden in den Hafen\.
+
+Über der ruhigen See krümme der Delphin seinen Rücken in glänzenden,
+
+geschmeidigen Bögen bis zur Schwanzflosse
+
+und springe durch die Wellen als Wegweiser deines Lebens,
+
+wie er einst den vielbesungenen Sänger auf seinem Rücken trug\.
+
+Den Meistern der Rede sollst du ein Licht sein, und unter den Besten
+
+sollen sie mein Kind sogleich zählen und wie eigene Kinder
+
+ehren\. Der Mischkrug der Worte werde bis auf den Grund
+
+rein geschöpft für deinen dürstenden Geist\.
+
+Goldene Buchstaben mögen in gefaltete Tafeln geschrieben werden
+
+von deiner Hand, und Honigwaben mögen von deinem Buch tropfen\.
+
+Und wenn du unter Zweigen sitzt zur Frühlingszeit,
+
+wenn die Lüfte den Menschen süßer wehen,
+
+als wenn die Sonne feurig über dem Haupt brennt,
+
+und dich an deinen Studien abmühst, indem du deinen ganzen klugen Sinn darauf richtest,
+
+dann mögen plaudernde Zikaden samt Singvögeln
+
+deinen Leib mit süßtönenden Liedern erfrischen
+
+und dich im Wettstreit der Gefährten zu Gesängen rufen\.
+
+Ich aber will dich wie ein schnelles Fohlen mit vertrautem Zuruf,
+
+so feurig du auch bist, noch rascher in den Lauf schicken,
+
+nach ruhmreichem Sieg verlangend, oder wie ein alter
+
+Ringkämpfer, der großen Wettkämpfern mit kundigen Worten
+
+im Staub von Pisa zuruft –
+
+und ich bete darum, mein Kind mitten auf dem Platz mit dem Kranz vom wilden Ölbaum gekrönt zu sehen\!
+
+Weder am Besitz will ich sparen, wie du es forderst,
+
+noch an elterlicher Mühe, noch an irgendetwas anderem
+
+von dem, was den Sterblichen große Tugend verschafft\.
+
+Denn kluge Armut ist besser als der schlimmste Reichtum\.
+
+Ich werde keine Quelle verstopfen, die einen großen Fluss in sich trägt,
+
+das Licht der Lampe soll nicht erlöschen, weil das Öl ausgeht,
+
+und der Spross soll unter immer frischen Güssen wachsen\.
+
+Dies aber sei dir von mir ein Geleitlied zum Abschied:
+
+Halte Christus als Führer deiner Worte und als das rettende Wort
+
+deines Lebens, das alle Worte weit überragt\.
+
+Schließe dich keinem schlechten und üblen Gefährten an –
+
+die Pest befällt selbst starke Glieder,
+
+du wirst ihm keine Tugend geben und dir nur Schande zuziehen\.
+
+Nimm die Besonnenheit als Gefährtin und freue dich allein an ihr,
+
+damit keine frevlerische Begierde das beste Verlangen verdrängt\.
+
+Eines halte für noch besser als die Rede: eine weise Lebensart\.
+
+Wenn du aber deinen reinen Geist mit allem erfüllt hast, was du erhoffst,
+
+dann komm zurück, und ein guter Geleiter bringe dich heim, geachtet von allen –
+
+derselbe Geleiter, der beim Aufbruch dein Weggefährte war\.
+
+Der Lohn der Eltern aber ist Dankbarkeit und ein bester Name\.
+
+Dies gebe ich dir von mir mit, geliebtes Kind\. Und wolltest du gar über Gadeira
+
+hinausfahren, so möge Gott dich auch dorthin führen\.
+
+Es ist nicht unglaublich, dass einer, der weise ist und den Tiefen der Worte
+
+stets unter besten Führern nachspürt –
+
+solchen, wie du einen aus unserem eigenen Blut genannt hast –,
+
+mein Kind, bis an das äußerste Ziel des höchsten Guten gelangt\.
 
 ## Bibelverweise
 
-[^bible-1dcde62e-b32c-4ac9-91e6-60b9e3118ad7]: Joh 1,4
 [^bible-26e4ac33-1dab-43bb-b774-7f6b1dbeaf71]: Mt 7,13
-[^bible-7a799166-466e-4b70-ad22-ebc43639f697]: Joh 1,1
-[^bible-8c494a7f-550f-4b9d-a20e-e3322a756af4]: Jes 45,9
-[^bible-e2a5c11e-0bb2-402b-b92e-4b85d5891054]: Mt 13,3–Mt 13,8
+[^bible-a57e7156-ce04-5174-8e3d-e64382949ce3]: Mt 7,14
+[^bible-c276f1f5-e7ec-5613-9c51-e6006aadccfc]: Röm 9,20
 [^bible-fd2a760f-6ea6-437b-a77d-f0d545af921e]: Gen 3,14
