@@ -1,0 +1,16 @@
+# 1\. Über den Vater – Kapitel 1: Gregor ruft den Heiligen Geist an und bekennt den anfangslosen Vater, den Sohn und den Geist als einen Gott
+
+Autor: Gregor von Nazianz
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/gregor-von-nazianz-1-ueber-den-vater#kapitel-e2b9d709-d344-4b1d-7390-08df65a272c4).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Ich weiß wohl, dass wir auf einem Floß eine weite Seefahrt wagen oder mit winzigen Flügeln zum sternenübersäten Himmel eilen, wenn sich unser Geist erhebt, die Gottheit zu verkünden – sie, die nicht einmal die Himmlischen so ehren können, wie es ihr gebührt –, oder die Ordnungen der großen Gottheit und das Steuer des Alls\. Und dennoch – denn oft gefiel Gott eine Gabe aus voller Hand nicht so sehr wie eine kleine aus Liebe – will ich mutig das Wort ergreifen\. Doch flieht weit fort, wer gottlos ist\! Dieses mein Wort gilt entweder den Reinen oder denen, die sich reinigen\. Die Unheiligen aber mögen wie wilde Tiere, als Christus auf dem steilen Berg erglänzte und Mose das Gesetz auf Tafeln schrieb, sogleich unter berstenden Felsen zerschmettert werden[^bible-0a68b46f-a929-5293-ad78-854218628f3c]\. So gehe es jenen, so wie das Wort die Schlimmsten mit gottfeindlichem Herzen aus unserem Chor hinausgestoßen hat\. Ich aber will als Eingang auf diese Seiten jenen Ruf setzen, den einst zwei gottverbundene Männer anstimmten, um einem harten Volk Ehrfurcht einzuflößen als Zeugen ihrer Worte – Mose und Jesaja \(ich spreche ja zu Kundigen\), der eine, als er das frisch gegebene Gesetz übergab, der andere, als es gebrochen war: „Höre, Himmel,[^bible-defa8ea3-ef01-56a6-ab48-a94ec96d1232] und du, Erde, vernimm meine Worte\![^bible-969f1fc9-4f99-59af-ae64-3417ba28b58d]“ Geist Gottes, wecke du mir Sinn und Zunge als laut schallende Posaune der Wahrheit, damit alle im Herzen froh werden, vereint mit der ganzen Gottheit\. Es ist ein einziger Gott, ohne Anfang, ohne Ursache, nicht eingegrenzt durch etwas, das vorher war oder danach sein wird, der die Ewigkeit umschließt und unermesslich ist – der große Vater des edlen, einziggeborenen, großen Sohnes, der beim Zeugen des Sohnes nichts von dem erlitt, was zum Fleisch gehört, denn er ist Geist\. Ein anderer ist Gott – doch nicht ein anderer an Gottheit –, das Wort Gottes: Er ist das lebendige väterliche Siegel jenes einen, der einzige Sohn des Anfangslosen, des Einzigen Allereinziger, ihm vollkommen gleich, sodass der eine ganz Erzeuger bleibt, der Sohn aber Weltschöpfer und Lenker ist, Kraft und Gedanke des Vaters\. Ein Geist ist Gott aus dem guten Gott\. Hinweg mit euch allen, die der Geist nicht geprägt hat, seine eigene Gottheit zu verkünden, sondern sie entweder zu Unrecht in der Tiefe verschlossen halten oder eine unreine Zunge haben – halb erleuchtet, neidisch, selbsternannte Kluge, eine verschüttete Quelle, eine Lampe in finsteren Schlünden\!
+
+## Bibelverweise
+
+[^bible-0a68b46f-a929-5293-ad78-854218628f3c]: Ex 19,12–Ex 19,13
+[^bible-969f1fc9-4f99-59af-ae64-3417ba28b58d]: Dtn 32,1
+[^bible-defa8ea3-ef01-56a6-ab48-a94ec96d1232]: Jes 1,2
