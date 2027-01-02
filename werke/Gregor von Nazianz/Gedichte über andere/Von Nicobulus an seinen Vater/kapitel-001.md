@@ -4,172 +4,425 @@ Autor: Gregor von Nazianz
 
 **Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
 
-Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/von-nicobulus-an-seinen-vater#kapitel-612ad677-61da-4748-3ca8-08defeba60ff).
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/gregor-von-nazianz/gregor-von-nazianz-von-nicobulus-an-seinen-vater#kapitel-612ad677-61da-4748-3ca8-08defeba60ff).
 Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
 
-O Vater, wenn du mich gezeugt hast, ist der Dank dafür gering\. Denn von oben gilt dieses eine Gesetz für alle gleichermaßen, für vernünftige Menschen wie für vernunftlose Tiere: Sie beugen sich der Liebe\. Nach dem Willen weiser Vernunft ziehen die Erzeugten wie die Erzeuger ihr flüchtiges Leben dahin und leben, während sie vergehen, in ihrer eigenen Saat weiter\.
+Vater, dass du mich gezeugt hast, dafür gebührt dir nur kleiner Dank, denn für alle gilt
 
-Doch danach hast du mich aufgezogen\. Aber auch Kälber stoßen mit kräftigen Köpfen von unten gegen die Euter der Kühe und drängen sie zurück; die Kühe ertragen die Mühe unter dem süßen Zwang der Natur\.
+von oben her dieses eine Gesetz, für Menschen ebenso wie für vernunftlose Tiere:
 
-Ein Vogel umflattert zwitschernd seine ungefiederten Jungen im geliebten Nest und verzehrt sich dabei\. Auf der Suche nach Futter irrt er hierhin und dorthin, ein ausgehungerter Ernährer mit leerem Schnabel\.
+sich der Liebe zu beugen und nach dem Willen des weisen Wortes
 
-Denn die Natur hat Eltern und Nachwuchs durch Liebe verbunden und dieses Heilmittel für die Eltern ersonnen: Die leichteste Sehnsucht soll ihre schweren Schmerzen lindern\.
+geboren zu werden, selbst zu zeugen, dieses kurze Leben weiterzuziehen
 
-Darum kämpft selbst die grimmige Mutterkuh für ihr junges Kalb, wie die Hündin für ihre kleinen Welpen und die Vögel für ihre Nestlinge\. Der gefleckte, wildherzige Leopard springt aus dem Dickicht hervor, und die Kraft der Wildschweine rast: Ihre Mähne gleicht einem Wald, ihre Augen lodern, Dampf steigt von den laut knirschenden Zähnen auf, und die Kiefer spritzen Schaum\.
+und selbst im Vergehen noch in den eigenen Ähren fortzuleben\.
 
-Sie stürmen los, um ihre Jungen zu verteidigen oder sich töten zu lassen\.
+Doch du hast mich danach auch ernährt – nun, selbst Kälber stoßen hüpfend
 
-Denn der Trieb hat sie durch Gesetze, die sie nie gelernt haben, dazu bewegt\.
+mit kräftigen Köpfen von unten an die Euter der Kühe,
 
-Auch Wespen, die in Felsen nisten, strömen in geschlossener Schar aus dem Gestein, sobald sie jemanden in der Nähe sehen, selbst wenn er ihren neugeborenen Jungen nichts Böses antut\. Sie umschwirren sein Gesicht und stechen den Wanderer mit ihren schmerzhaften Stacheln\.
+und diese ertragen die Mühe unter süßem Zwang\.
 
-Auch in den Tiefen gilt ein Gesetz der Liebe, wenn es denn wahr ist, dass der Delfin, der König der Meerestiere, beim Anblick eines Meerestiers, das zu seinen hilflosen Jungen heranschwimmt, den Rachen weit öffnet und sein Junges wieder in sich aufnimmt\.
+Ein Vogel zwitschert rings um seine federlosen Jungen über dem geliebten Nest
 
-Er verschlingt es wie Nahrung, damit es nicht den Raubtieren zum Fraß fällt\.
+und müht sich hin und her,
 
-Diese unglaubliche Last gibt er erst aus seinem Versteck frei, nachdem er der schrecklichen Bedrohung durch das mächtige Tier entkommen ist\.
+auf der Suche nach einem Bissen – eine hungernde, ungesättigte Ernährerin\.
 
-Dann stößt er aus seinen Flanken eine leichte Geburtswehe hervor\.
+Denn mit Liebe hat die Natur Eltern und Kinder zusammengebunden
 
- Halte mir also nicht meine Geburt und das wenige Essen vor, das du auch deinen Sklaven und Rindern gibst\.
+und dieses Heilmittel für Eltern ersonnen, damit sie schwere Mühen
 
-Ich verlange, bester Vater, etwas, das über all dies hinausgeht, weil ich ein Mensch und der Sohn eines guten Vaters bin\. Doch gewähre mir Gehör, wenn ich nun ein Wort sage, das dir vielleicht ins Herz schneidet; ich werde es nicht verbergen\.
+mit leichter Sehnsucht erträglich machen\.
 
-Du hast mich gegen meinen Willen gezeugt und nach meiner Geburt aus Notwendigkeit aufgezogen\.
+Darum kämpft grimmig die Mutterkuh für ihr junges Kalb,
 
-Wenn du mich aber nach meiner Geburt im Stich lässt, hast du statt eines Menschen ein Stück Vieh gezeugt\.
+die Hündin für die jungen Welpen und die Vögel für ihre Küken\.
 
-Ich verlange weder Gold noch Silber noch die Fäden der Seidenraupen und das Leuchten, das im Innern von Steinen eingeschlossen ist\.
+Der gefleckte, wildherzige Panther stürzt
 
-Ich verlange kein weithin ausgedehntes Land, das wie die ährenreichen Ebenen Ägyptens wogt, keine Scharen von Dienern und kein Vieh\. Andere mögen sich um eine vornehme Ehe bemühen, die ihnen eine Herrin ins Haus bringt, eine geehrte Last\.
+aus dem Dickicht hervor, die Kraft der Eber rast –
 
-Andere mögen einen Thron begehren, der wenige niedertritt, aber von noch mehr Menschen, oft von Geringeren, mit Füßen getreten wird; gerade das empört das Herz umso mehr\.
+struppige Mähne wie ein Wald, Funkeln der Augen, Dampf von Hauern,
 
-Jeder bläht sich über etwas anderes auf, doch alle sind niedrig\.
+die knirschend gewetzt werden, und Schaum fliegt von den Kiefern,
 
-Nichts haben sie sicher bis zum nächsten Tag und brüsten sich mit fremden Freuden, die im Nu davonfliegen\.
+wenn sie danach drängen, ihre Jungen zu verteidigen oder selbst zu fallen\.
 
-Fort mit allem, was der bittere Sturm des Lebens bringt, der seinen trügerischen Staub bald hierhin, bald dorthin über alle hinwegwirbelt\.
+Denn ein innerer Stachel hat sie dazu getrieben, nach Gesetzen, die niemand lehren muss\.
 
-All dies habe ich schon mit unreifem Verstand dennoch erkannt und von Verständigen gehört\. Die Zeit wird noch mehr Erkenntnis bringen, sie, die alle die Lehrerin der Sterblichen nennen\.
+Auch Wespen, die in Felsen hausen, wenn sie jemanden
 
-O Vater, nur eines verlange ich statt all dessen: die Macht der Worte\.
+in der Nähe sehen, selbst wenn er ihren neugeborenen Jungen nichts Böses will,
 
-Schön ist die feurige Kraft der Beredsamkeit, auf öffentlichen Plätzen, vor Gericht und in wohlklingenden Reden\.
+strömen aus dem Fels als dichter Schwarm, summen ums Gesicht
 
-Schön ist auch ein Geist voller Wissen; denn Wissen ist gesammelte Weisheit, die Einsicht vieler\. Nicht gering ist auch die Grammatik: Sie feilt an der Rede, beseitigt fremdartigen Klang und ist die beste Beschützerin der edlen griechischen Sprache\.
+und stechen den Wanderer mit bitteren Stacheln\.
 
-Hinzu kommen die Ringkämpfe der logischen Kunst: Unter ihnen liegt die Wahrheit verborgen, doch die durch Übung geschärfte Vernunft bringt sie deutlich ans Licht\.
+Sogar in den Tiefen des Meeres gilt das Gesetz der Liebe, wenn es wirklich stimmt,
 
-Ebenso schön sind all die Lehren, mit denen die Besten einen guten Charakter formen, wie Käse in geflochtenen Körben seine Gestalt annimmt,
+dass der Delphin, der königlichste aller Meeresbewohner, sobald er ein
 
-und alles, was weise Männer mit geflügeltem Geist und feinsinnigem Forschen in den Tiefen suchten, der eine dies, der andere jenes, was sie betrachteten und in Büchern niederlegten\.
+Seeungeheuer auf seine schwachen Jungen zuschwimmen sieht,
 
-Sie fanden die Natur dessen, was in der Luft, auf der Erde und im Meer ist, und vor allem die der himmlischen Dinge sowie den Geist des unaussprechlichen Gottes: wie er diesen ganzen Kosmos lenkt, wohin er ihn führt und wann er an sein Ende gelangt, diesen Kosmos, der in seinem Innern mit vielen Welten geschmückt ist\.
+seinen Rachen öffnet und die eigene Brut wieder in sich aufnimmt,
 
-Entweder lernten sie dies, oder sie erfassten im Denken, was kein Sterblicher zu denken vermag\.
+sie verschlingend wie Nahrung, damit sie nicht den Ungeheuern zur Beute wird\.
 
-Wenn ich all diese Gebiete in meiner Jugend durchschritten habe, werde ich meinen Sinn dem göttlicheren Geist hingeben, das Schöne aufspüren, das dieser geboten hat, und stets zum Licht hin wandern\.
+Und nicht eher speit er diese unglaubliche Last aus dem Versteck wieder aus,
 
-Von göttlichen Regungen bewegt, werde ich die Richtschnur des Lebens mit mir führen, damit ich mich von hier in froher Hoffnung erhebe, mit Christus als Helfer, Weggefährten und Führer, und ein reines, unvergängliches Leben erlange\.
+bis er der jammervollen Drohung des starken Ungeheuers entkommen ist –
 
-Dann werde ich nicht mehr aus der Ferne Bilder der Wahrheit schauen, wie durch einen Spiegel und in reglosem Wasser[^bible-a5cf6a7f-5eb7-4aa7-9a8e-405e8fae85d9], sondern mit reinen Augen die Wahrheit selbst betrachten\.
+dann erst bringt er aus seinen Flanken eine leichte Geburt wieder hervor\.
 
-Ihr Anfang und Ende ist die Dreiheit, die allein anbetungswürdige Gottheit, ein Licht in drei gleich göttlichen Strahlen\.
+Halte mir also nicht meine Geburt vor und ein bisschen Nahrung,
 
-Sieh auf den großen Onkel meiner Mutter: Vor allen zeichnete er sich durch gedankenreiche Worte aus, die er aus den fernsten Gegenden zusammentrug, und war in mehreren Sprachen heimisch\.
+die du ja auch deinen Knechten und Rindern gibst\.
 
-Zuletzt machte er Christus und das erhabene Leben zum Schlussstein seiner Worte\. Auf ihn, Vater, richte ich meinen Blick, wenn auch von etwas weiter unten\. Doch mein Leben soll sich am großen Maß eines verständigen Mannes messen\.
+Etwas darüber hinaus begehre ich, mein Allerbester,
 
-Besser, unter den Großen den zweiten als unter den Geringen den ersten Rang einzunehmen, wie unter einem Adler zu fliegen, der hoch über einem rauschend dahinschwebt, statt über niedrig flatternden Lerchen die Luft zu durchschneiden\.
+als Mensch und als Sohn eines guten Vaters\. Doch erlaube mir,
 
-Danach, Vater, sehne ich mich; erfülle mir diesen Wunsch\.
+auch ein Wort zu sagen, das ins Herz sticht, und nichts zu verhehlen:
 
-Ja, ich flehe dich an und fasse dich beim Bart\.
+Ohne mein Wollen hast du mich gezeugt, und nach der Zeugung hast du mich aus Zwang ernährt\.
 
-Ja, ich flehe dich an: Ergreifen wir den günstigen Augenblick\! Solange er sich nähert, lässt er sich fassen; ist er aber vorübergeeilt, sucht man ihn vergebens\.
+Wenn du mich aber nach der Zeugung mir selbst überlässt, hast du ein Stück Vieh gezeugt statt eines Menschen\.
 
-Es gibt eine Zeit zum Pflanzen und eine Zeit, die Erde zu pflügen[^bible-9a536be1-fa26-4e94-bbf0-20ddbc14d6b4]; eine Zeit für die Seefahrer, die Hecktaue ihrer Schiffe zu lösen; eine Zeit für die Jäger, in den Bergen wilde Tiere zu erlegen; und auch eine Zeit für den Krieg\. Die Blumen aber bringt die Frühlingszeit hervor\. Ebenso gibt es für die Menschen eine rechte Zeit, sich der Bildung zu widmen: wenn das Streben ihrer Seele noch heißer strömt, ihr Herz noch nicht von vielen Eindrücken geprägt ist, sondern nur von schönen, frisch eingezeichneten Zügen blüht, und die jungen Menschen die Wurzel ihres Lebens in die Erde schlagen, sei sie gut oder verwerflich\. Darüber sollte man gründlich nachdenken\.
+Ich sehne mich nicht nach Gold noch nach Silber, nicht nach den feinen Fäden
 
-Überzeuge ich dich, oder soll ich noch ein stärkeres Argument hinzufügen?
+der Seidenraupen noch nach dem Glanz, der tief in Edelsteinen funkelt,
 
-Ich habe Ehrfurcht vor deiner Beredsamkeit, Vater\. Mit ihr hast du dich als der Beste erwiesen und Zunge, Ohren und schnellen Verstand gleichermaßen durch jede Art der Rede geführt, durch ungebundene wie gebundene, und das ohne große Mühe\. Das ist ein außerordentliches Wunder\.
+nicht nach weiten Ländereien, die wie Ägyptens
 
-Ich weiß, dass du mächtigen Kaisern zur Seite standest und unter den Vornehmsten geehrt wurdest wie kaum ein anderer, als du gegen die Achämeniden deinen stürmischen Speer schwangst\.
+Ebenen voller Ähren wogen, nicht nach einer Schar
 
-Reich an Vermögen, Herkunft und Weisheit, an Schönheit und Größe, glichst du den Aiakiden der alten Zeit oder dem Ätolier Meleager\.
+von Dienern und Vierbeinern\. Eine vornehme Heirat möge anderen am Herzen liegen,
 
-Doch mehr als alles andere haben deine Worte dir Ruhm gebracht, beständig, unerschütterlich, unvergänglich, unveränderlich und edel, einen Ruhm, der mit jedem kommenden Jahr noch wachsen wird\.
+die eine Herrin ins Haus führt – eine hochgeehrte Last –,
 
-Ich sehne mich danach, das väterliche Erbe zu empfangen, wie einst die Spartaner den Speer, das Geschlecht des Pelops dessen Schulter und die Söhne das Zepter ihrer Väter, das stets von einer Generation zur nächsten weiterging\.
+und ein Thron, der wenige mit Füßen tritt und selbst von mehr Leuten getreten wird,
 
-So trugen auch die erdgeborenen Kekropiden über ihren Locken die Zikade als Zeichen dafür, dass sie Söhne des Landes waren\. Und auch die väterliche Gestalt zu besitzen, gilt als Ruhm\.
+oft sogar von schlechteren, was das Herz erst recht aufwühlt\.
 
- Achte meine Sehnsucht\! Ich habe selbst einen untadeligen Vater gesehen, der wie ein Arzt sogar den verwerflichen Wünschen seiner Kinder nachgab und Angenehmes mit Gutem verband, damit das Angenehme ihnen das Bessere schmackhaft machte und ein geringeres Übel die Krankheit vertrieb\.
+Jeder hat seinen eigenen Dünkel, und doch sind alle niedrig,
 
-Oft habe ich auch einen Mann gesehen, der von Weisheit nichts verstand und doch seinem Sohn folgte, weil dieser sich nach Bildung sehnte\. Er gab den guten Wünschen eines anderen nach, um seinem Kind Freude zu machen\.
+haben nichts Festes bis morgen und blähen sich mit fremden
 
-Ich aber bitte dich, Vater: Folge mir, da ich mich nach dem Schönsten sehne, und reiche mir die Hand\. Sollte ich jedoch am Schlechten Gefallen finden, dann wirf mich weit fort von deinen Kindern wie einen unehelichen Sohn, der in den Wassern des edlen Rheins geprüft wurde, oder wie die vermeintliche Brut reinblütiger Adler im Sonnenlicht\.
+Genüssen auf, die im Nu verfliegen\.
 
-Erweise mir diese Gunst, edler Vater, obgleich sie mehr dem Vater als dem Kind gilt, da sie vom Sohn zum Vater zurückkehrt\.
+Fort mit allem, was der bittere Sturm des Lebens mit sich reißt,
 
-Denn der Ruhm der Kinder gereicht den Eltern zur Ehre, wie der Ruhm der Eltern den Kindern; gemeinsam ist die Gunst und gemeinsam die Schande\.
+der hierhin und dorthin Staub wirbelt, dem niemand trauen kann\.
 
-Manche haben bereits ihr ganzes Leben auf den Rennbahnen vergeudet: Hohlköpfe, die frevelhafte Sprünge, das Töten von Menschen und den Tod von Tieren ehrten, um ihren Mitbürgern Freude zu bereiten und einen Ruhm zu erlangen, der den anderer übertraf und, wenn auch nicht lange, aus aller Munde erscholl\.
+Das habe ich zwar mit noch schwachem Verstand, aber doch schon erkannt
 
-Andere gaben Lebensunterhalt und Reichtum für Athleten hin, die sich vergeblich im Staub abmühten, und für Wagenlenker, die vor den Augen gegnerischer Zuschauer unbesonnen miteinander wetteiferten, während die Zuschauer auf beiden Seiten in die Luft sprangen\. Wieder andere ergötzten sich auf vielfache Weise an den Ausschweifungen verweichlichter Männer und an den schattenhaften Possen der Mimen: Unter deren Schlägen wird die Schläfe entblößt und hallt von Gelächter statt von Wehklagen wider\.
+und von Klugen gehört – die Zeit wird noch mehr bringen,
 
-In solcher Torheit treiben sie vor aller Augen ihr Leben dahin und wirken Böses; denn was sie gelernt haben, lehrten sie weiter\.
+sie, die alle die Lehrerin der Sterblichen nennen\.
 
-Und allein ihnen gilt als Lohn für ihre Übeltaten nicht das scharfe Schwert, sondern Wohlstand und Reichtum, weil sie den Leidenschaften zu Diensten sind\.
+Vater, eines begehre ich statt allem anderen: die Macht des Wortes\.
 
-Unter Toren tun sich die Schlechtesten leicht hervor\.
+Schön ist die feurige Kraft der Rede auf öffentlichen Plätzen,
 
-So handelten jene; und was sie auf schlimmste Weise erworben hatten, verschleuderten sie noch schändlicher\. Doch die gerade Gerechtigkeit trat heran\.
+vor Gericht und in wohlgesetzten Vorträgen\.
 
-Dir aber gewähre Gott, was du begehrst, denn stets bist du vortrefflich darin, deinen Kindern die Hand zu reichen und deinen Besitz mit denen zu teilen, mit denen es besser ist\.
+Schön ist ein Geist voller Geschichte, denn Geschichte ist
 
-Gib anderen den Überfluss, uns aber gewähre, was zum Glück führt\.
+gesammelte Weisheit, der Verstand vieler\. Nicht gering ist auch
 
-Denn ich verlange nicht viel, will aber selbst viel wert sein, sodass ich nicht weit hinter der Vätergeneration zurückbleibe\.
+die Sprachkunst, die das Wort glättet und rohe Klänge abträgt,
 
-Welchen Wert hat es für dich, wenn du einen Affen besitzt, dieses menschengestaltige Schandbild, dessen Hals rings von goldenen Ketten umwunden ist?
+die beste Helferin der edlen griechischen Sprache\.
 
-Schmuck verwandelt seine lächerliche, nichtige Gestalt nicht\.
+Dazu die Ringkämpfe der Logik, unter denen die Wahrheit
 
-Und welchen Wert hat es für einen Esel, Goldtalente zu tragen?
+verborgen liegt, die erst das geübte Wort hell hervortreten lässt,
 
-Auch reich mit Gold beladen lässt der Esel sein Iah hören\.
+und alles, womit die Besten edle Sitten formen
 
-Ebenso wenig hat es Wert, Schwerter aus Blei, die im Krieg nichts taugen, in silbernen Scheiden zu bergen\.
+wie Käse in geflochtenen Körben\.
 
-So ist ein Mensch, wenn er nur äußerlich erhöht wird\.
+Dazu alles, was weise Männer mit beflügeltem Geist und feinem Nachsinnen
 
-Höre nun den Schluss meiner Rede, und Gott sei Zeuge\.
+in den Tiefen erforschten – der eine dies, ein anderer jenes –,
 
-Denn Gott ist auch das Wort, das über die Sterblichen herrscht\.
+was sie schauten und in Büchern niederlegten:
 
-Dies, Vater, kommt von mir: Naturanlage, Charakter und unermüdliche Anstrengung; Tag und Nacht führe ich sie unablässig zu einem Ganzen zusammen\.
+Sie ergründeten die Natur der Wesen in Luft, auf Erden und im Meer,
 
-Das Übrige aber kommt mir von dir, von Gott, von der Zeit und von besserer Hoffnung\. Du sollst nicht aufhören, mich durch die Ermahnungen meiner Gefährten zu schärfen; denn auch dem Holzfäller ist die Axt die beste Kraft\.
+die Natur der himmlischen Wesen und über allem den Sinn des unaussprechlichen Gottes –
 
-Fürchte weder das Meer noch die Länge des Weges\. Schone weder Besitz noch irgendetwas anderes, was unter den Sterblichen große Tugend fördert\.
+wie er dies lenkt, wohin er es führt und wann diese ganze
 
-Ich rühme mich, dir mehr wert zu sein als reicher Besitz: dein Erstgeborener, der dir als Erster den Namen Vater gegeben hat, wenn dies den Eltern überhaupt Freude bereitet, wie ich glaube\.
+Welt endet, die in sich aus vielen Welten gefügt ist –,
 
-Wenn dich aber die Sehnsucht nach Besitz hinreißt oder eine weibische, weiche, mütterliche Sehnsucht nach deinem Kind dein Herz erfasst, eine Flamme, die aus Stroh auflodert und ebenso schnell wieder erlischt, dann werde ich sprechen, obwohl ich es nicht will; doch du selbst befiehlst es mir: Niemals, Vater, werde ich dir den Namen eines kinderliebenden Mannes geben\.
+ob sie es nun lernten oder dachten, was kein Sterblicher je ganz erfassen kann\.
 
-Vielmehr sei deinem Sohn ein Gott statt eines Sterblichen\.
+Wenn ich dies aber in meiner Jugend durchmessen habe,
 
-Verschließe nicht die Quelle, die einen mächtigen Strom gebären will\.
+will ich meinen Sinn einem göttlicheren Geist übergeben, allem Guten, das er gebot,
 
-Lass das Licht der Lampe nicht erlöschen, wenn das Öl versiegt, und die Pflanze nicht eingehen, weil erfrischende Wasserläufe sie nicht nähren\.
+nachspüren und stets ins Licht schreiten,
 
-Öffne den Weg, nähre und bewässere mich, damit ich als Strom, Licht und Spross wachse\.
+mein Leben nach göttlichen Regungen ausrichten,
 
-Und du, meine Mutter, unterstütze meine Bitten, damit ich euch beiden einen Hymnus des Dankes singe und euch nicht nur Eltern des Lehms nennen kann, wie manche es gern ausdrücken, weil sie sehen, dass Eltern um das Fleisch zittern, sondern auch Eltern unsterblicher Seelen\.
+damit ich mit Christus als Helfer, Weggefährten und Führer
+
+voll leichter Hoffnung von hier emporgehoben werde
+
+und ein reines, nie endendes Leben erlange –
+
+nicht mehr fernhin Schattenbilder der Wahrheit schauend,
+
+die wie durch einen Spiegel[^bible-a5cf6a7f-5eb7-4aa7-9a8e-405e8fae85d9] und im Wasser verschwimmen,
+
+sondern die Wahrheit selbst mit reinen Augen betrachtend,
+
+deren Anfang und Ende die allein verehrungswürdige Gottheit der Dreieinigkeit ist:
+
+ein einziges Licht in dreifachem, wesensgleichem Glanz\.
+
+Blick auf den großen Großonkel mütterlicherseits, der alle
+
+an gedankendichten Worten überragt, die er von den Enden der Erde
+
+zusammentrug, unter vielen Sprachen verweilend,
+
+und als letzten Schlussstein seiner Worte Christus
+
+und ein steiles Leben wählte\. Zu ihm, Vater, richte ich meinen Blick –
+
+mag ich auch etwas niedriger stehen, so misst sich doch
+
+das Leben eines klugen Mannes an großen Maßen\.
+
+Besser ist es, den zweiten Rang im Großen zu halten als den ersten im Ärmlichen,
+
+so wie es besser ist, unterhalb eines hoch oben rauschenden Adlers zu fliegen,
+
+als über niedrig fliegenden Haubenlerchen die Luft zu durchschneiden\.
+
+Danach, Vater, sehne ich mich – erfüll du mir meinen Wunsch\!
+
+Ja, ich flehe dich an und berühre bittend deinen Bart\!
+
+Ja, ich flehe dich an: Lasst uns die rechte Zeit ergreifen, die sich fassen lässt,
+
+wenn sie naht, während es vergeblich ist, sie zu suchen, wenn sie vorübergeeilt ist\.
+
+Es gibt eine Zeit zum Pflanzen und eine Zeit, die Erde zu pflügen,
+
+eine Zeit für Seefahrer, die Hecktaue der Schiffe zu lösen,
+
+eine Zeit für Jäger, in den Bergen das Wild zu erlegen,
+
+und auch eine Zeit für den Krieg – die Blumen bringt die Frühlingszeit
+
+hervor\. So gibt es für Männer auch eine reife Zeit für die Bildung,
+
+wenn die heißeren Leidenschaften der Seele aufkommen,
+
+das Herz innen noch nicht von vielen Prägungen gezeichnet ist,
+
+sondern allein von frisch eingeschriebenen edlen Eindrücken blüht,
+
+und die Jungen die Wurzel ihres Lebens in die Erde senken –
+
+sei sie gut oder verhasst, was wohl zu bedenken besser ist\.
+
+Überzeuge ich dich, oder soll ich noch ein besseres Wort hinzufügen?
+
+Ich achte deine eigene Redekunst, Vater, in der du ein Meister bist,
+
+gewandt an Zunge, Ohr und schnellem Geist
+
+in allen Gattungen gleichermaßen, in ungebundener Rede wie im Versmaß,
+
+und das ohne viel Mühe, was ein umso größeres Wunder ist\.
+
+Ich weiß, dass du vor großen Kaisern standest
+
+und unter den Edelsten geehrt wurdest – wenn es je so war –,
+
+als du den stürmischen Speer gegen die Perser schwangst,
+
+stolz auf Reichtum, Herkunft und Geist,
+
+auf Gestalt und Größe – den ältesten
+
+Äakiden warst du gleich oder dem Ätoler Meleager\.
+
+Und dennoch haben dich deine Worte mehr berühmt gemacht als alles andere:
+
+ein festes, unerschütterliches, nie alterndes, unwandelbares, edles Gut,
+
+das mit den kommenden Jahren immer noch wächst\.
+
+Das väterliche Erbe will ich tragen, wie einst die Spartaner
+
+das Lanzenmal, das Geschlecht des Pelops das Schultermal des Pelops,
+
+und wie das Zepter der Väter stets auf die Söhne übergeht,
+
+und wie die erdgeborenen Kekropiden die Zikade, das Kind der Erde, über ihren Locken tragen\.
+
+Auch die Gestalt des Vaters zu tragen, ist ein Ruhm\.
+
+Achte meine Sehnsucht\! Ich habe selbst gesehen, wie ein tadelloser Vater
+
+sogar schlimmen Wünschen seiner Kinder nachgab
+
+wie ein Helfer in der Krankheit und Angenehmes
+
+unter das Gute mischte, um das Bessere durch Süßes
+
+schmackhaft zu machen und durch ein kleines Übel die Krankheit zu vertreiben\.
+
+Und manchen, der selbst von Weisheit nichts verstand, sah ich oft einem Sohn
+
+folgen, der nach Bildung verlangte, und fremden edlen Wünschen
+
+nachgeben, um Freude an seinem Kind zu haben\.
+
+Ich aber bitte dich, mir zu folgen, da ich nach dem Schönsten verlange,
+
+und mir die Hand zu reichen, Vater\. Sollte ich aber je am Bösen
+
+Gefallen finden, dann wirf mich weit weg von deinen Kindern
+
+wie einen Bastard, den die Fluten des edlen Rheins gerichtet haben,
+
+oder wie ein unechtes Junges reiner Adler vor den Strahlen der Sonne\.
+
+Schenke mir diese Gunst, mein Bester – sie ehrt den Vater noch mehr als den Sohn,
+
+denn sie strahlt vom Sohn auf den Vater zurück\.
+
+Der Ruhm der Kinder ist ja der Stolz der Eltern, wie der der Eltern
+
+für die Kinder – gemeinsam ist die Ehre, gemeinsam die Schande\.
+
+Manche haben schon ihr ganzes Vermögen in Arenen verschleudert,
+
+weil sie in ihrer Eitelkeit widerwärtige Sprünge, das Morden von Männern
+
+und das Abschlachten wilder Tiere bezahlten, um den Bürgern
+
+zu gefallen und einen Ruhm zu erlangen, der andere überragt –
+
+ausgerufen von der ganzen Stadt, doch nicht für lange\.
+
+Andere schöpften Besitz und Reichtum für Wettkämpfer aus,
+
+die sich umsonst im Staub abmühen, und für Wagenlenker,
+
+die gegeneinander rasen unter streitenden Zuschauern,
+
+die auf beiden Seiten in die Luft springen\. Wieder andere finden
+
+verdrehte Lust an den Ausschweifungen verweichlichter Männer
+
+und an den Schatten\-Ohrfeigen der Mimen, unter denen der kahlgeschorene Kopf
+
+entblößt wird und lächerlich schallt statt zu jammern\.
+
+Solche Dummheiten treiben sie und spielen ihr verwerfliches Leben
+
+mitten vor allen ab – denn was sie lernten, lehren sie weiter\.
+
+Und der Lohn für Übeltäter allein ist kein scharfes Schwert,
+
+sondern Überfluss und Reichtum, weil sie den Leidenschaften dienen\.
+
+Leicht gewinnen unter Dummen die Schlechtesten den ersten Preis\.
+
+So treiben es jene – und was sie aufs Schlimmste erwarben,
+
+haben sie noch schlimmer weggeworfen, doch das gerade Recht steht schon bereit\.
+
+Dir aber schenke Gott, was du dir wünschst, da du der Beste darin bist,
+
+deinen Kindern die Hand zu reichen und jenen, denen man besser etwas abgibt\.
+
+Überlass anderen den Überfluss, uns aber schenke das wahrhaft Glückbringende\.
+
+Denn ich will nicht viel, sondern selbst viel wert sein,
+
+damit ich nicht weit hinter meinen Vätern zurückbleibe\.
+
+Was nützt es, wenn du einen Affen hast – ein menschenähnliches Scheusal –,
+
+dem goldene Ketten um den Hals gelegt sind?
+
+Kein Schmuck verwandelt seine lächerliche, haltlose Gestalt\.
+
+Was nützt es einem Esel, Talente Goldes zu tragen?
+
+Ein Esel stimmt, selbst schwer mit Gold beladen, nur sein Geschrei an\.
+
+Und es nützt nichts, Schwerter aus Blei in silbernen Scheiden
+
+zu bergen, die im Krieg keinen Nutzen bringen\.
+
+Genauso ist ein Mensch, wenn er nur äußerlich herausgeputzt ist\.
+
+Hör nun das Schlusswort – Gott sei dafür Zeuge,
+
+denn auch das Wort ist Gott und herrscht über die Sterblichen:
+
+Dies, Vater, kommt von mir – Begabung, Charakter, endloser Schweiß,
+
+Tag und Nacht unermüdlich alles zusammenzutragen\.
+
+Das Übrige erhoffe ich von dir: Gott, Zeit, bessere Hoffnung,
+
+und dass du nicht aufhörst, mich mit dem Zuspruch deiner Gefährten anzuspornen –
+
+denn auch für den Holzfäller ist die Axt die beste Kraft\.
+
+Fürchte nicht das Meer, fürchte nicht die Länge
+
+des Weges, spare nicht am Besitz noch an irgendetwas anderem
+
+von dem, was den Sterblichen große Tugend mehrt\.
+
+Ich darf mich rühmen, mehr wert zu sein als viele Güter –
+
+als Erstgeborener, der dich zuerst zum Namen eines Vaters erhob,
+
+wenn auch das bei Eltern eine gewisse Gunst besitzt, wie ich glaube\.
+
+Wenn dich aber entweder die Gier nach Besitz packt oder eine weibische,
+
+weiche, mütterliche Sehnsucht nach dem Sohn in deiner Nähe –
+
+eine Strohflamme, die auflodert und rasch wieder erlischt –,
+
+dann sage ich, zwar ungern, doch du selbst zwingst mich dazu:
+
+Niemals, Vater, werde ich dir den Namen eines kinderliebenden Vaters beilegen\!
+
+Nein, Vater, sei deinem Kind ein Gott statt eines Sterblichen\!
+
+Verstopfe keine Quelle, die einen großen Fluss gebären will,
+
+lass das Licht der Lampe nicht sterben, weil das Öl ausgeht,
+
+noch eine Pflanze verdorren, die nicht von frischen Güssen genährt wird\.
+
+Öffne, nähre, begieße – lass Strom, Licht und Spross wachsen\!
+
+Und du, meine Mutter, steh auch du selbst meinen Bitten bei,
+
+damit ich euch beiden ein Danklied singen kann
+
+und euch nicht nur Erzeuger meines Lehms nenne \(wie manche gern sagen,
+
+wenn sie merken, dass Eltern nur um das Fleisch zittern\),
+
+sondern euch Erzeuger unsterblicher Seelen nennen darf\.
 
 ## Bibelverweise
 
-[^bible-9a536be1-fa26-4e94-bbf0-20ddbc14d6b4]: Pred 3,2
 [^bible-a5cf6a7f-5eb7-4aa7-9a8e-405e8fae85d9]: 1Kor 13,12
