@@ -1,0 +1,17 @@
+# Über Abend und Morgen des ersten Tages – Kapitel 1: Der Verfasser greift die Frage nach den Tagesstunden auf und begründet die Notwendigkeit der Auslegung
+
+Autor: Unbekannt
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/unbekannt/ueber-abend-und-morgen-des-ersten-tages#kapitel-efda6b20-367a-4f8b-738b-08df659784b3).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Wenn die göttlichen Schriften einfach gelesen würden, würde kein Abschnitt jemals von jemandem falsch verstanden, sondern fromm und recht so angenommen, wie er lautet, und zwar einmütig\. Dann hätte streitsüchtiges Disputieren ein Ende, ein Ende hätte das spitzfindige Folgern, ein Ende jede abergläubische Erfindung, und bei keinem Menschen fände sich jemals eine finstere Wortklauberei\. Alle wären eines Sinnes, stimmten einander zu und bekannten dasselbe, so wie der sonnenklare Schrifttext sich selbst erklärt\. Denn unser lieber Freund hat uns die Frage gestellt, ob die ganze Welt jeweils die ihr zukommenden Stunden habe oder nicht: „Schließlich“, sagte er, „behaupte ich: Wenn hier die erste Stunde ist, dann gilt auf der ganzen Welt die erste Stunde\. Es scheint mir nämlich widersinnig zu hören, dass über die vier Teile der Erde hin verschiedene Stunden gelten sollen\. Ich sage aber: Da sie alle bewohnbar sind, wie lässt sich mir beweisen, dass nicht alle Menschen dieselbe Stunde haben? Und weiter sage ich: Wenn hier Tag ist, zeigt mir, in welchem Teil der Welt ihr behauptet, dass Nacht sei, wo doch alle Gegenden des Himmels am Tag erleuchtet werden\. Auch Mose hat uns im Buch Genesis nichts anderes gelehrt, als dass der Tag auf der ganzen Welt Tag sei und die Nacht den ganzen Erdkreis mit Finsternis bedecke\.“ Wenn also, Freund, das, was du gesagt hast, für deine Frage ausreicht, bitte ich dich, geduldig zuzuhören und von uns zu vernehmen, was wahr ist — nicht damit du menschliche Erfindungen aufspürst, sondern damit du vielmehr anerkennst, was göttlich gesagt ist\. Wenn sich daher ein Schrifttext von Gewicht findet, musst du uns Raum zum Sprechen lassen, damit du deutlicher lernen kannst, wie der hochselige Mose in Kürze über Tag und Nacht Auskunft gegeben hat\. Denn auch Salomo lehrt uns und sagt: „Dein guter Geist ist in allem\. Darum weist du alle, die irren, stückweise zurecht, und worin sie sündigen, daran mahnst du sie durch Zuspruch, damit sie ihre Unwissenheit ablegen und an Gottes Worte glauben\.[^bible-314e15a7-c88b-5941-a77a-dcaaeba12610]“ Denn „jede Schrift ist von Gottes Geist eingegeben[^bible-6905f6fd-b362-5ad9-8794-0d77b6c5c36b]“, sagt der Apostel Paulus, und darum bedarf sie der Auslegung\. Auch Apollos war überaus mächtig in den Schriften und glühte im Geist, und dennoch nahmen Aquila und Priszilla ihn zu sich und legten ihm den Weg des Herrn noch genauer dar[^bible-a75e7319-0578-5188-90f9-eb8f97a1a589]\. Denn Weise lassen sich leicht zurechtweisen: „Denn der Herr kennt die Gedanken der Weisen, dass sie nichtig sind\.[^bible-6de5793b-d156-59f1-875f-024f84931daa]“
+
+## Bibelverweise
+
+[^bible-314e15a7-c88b-5941-a77a-dcaaeba12610]: Weish 12,1–Weish 12,2
+[^bible-6905f6fd-b362-5ad9-8794-0d77b6c5c36b]: 2Tim 3,16
+[^bible-6de5793b-d156-59f1-875f-024f84931daa]: 1Kor 3,20
+[^bible-a75e7319-0578-5188-90f9-eb8f97a1a589]: Apg 18,24–Apg 18,26

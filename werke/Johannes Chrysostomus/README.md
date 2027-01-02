@@ -14,7 +14,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Homilien über 2. Thessalonicher](Homilien%20%C3%BCber%202.%20Thessalonicher/) · 5 Werke
 - [Homilien über 2. Timotheus](Homilien%20%C3%BCber%202.%20Timotheus/) · 10 Werke
 - [Homilien über Genesis](Homilien%20%C3%BCber%20Genesis/) · 67 Werke
-- [Homilien über Hebräer](Homilien%20%C3%BCber%20Hebr%C3%A4er/) · 13 Werke
+- [Homilien über Hebräer](Homilien%20%C3%BCber%20Hebr%C3%A4er/) · 34 Werke
 - [Homilien über Johannes](Homilien%20%C3%BCber%20Johannes/) · 87 Werke
 - [Homilien über Kolosser](Homilien%20%C3%BCber%20Kolosser/) · 12 Werke
 - [Homilien über Matthäus](Homilien%20%C3%BCber%20Matth%C3%A4us/) · 90 Werke
@@ -34,6 +34,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [An dieselbe junge Witwe über die einmalige Ehe](An%20dieselbe%20junge%20Witwe%20%C3%BCber%20die%20einmalige%20Ehe/) · 6 Kapitel
 - [Brief an eine junge Witwe](Brief%20an%20eine%20junge%20Witwe/) · 7 Kapitel
 - [Dass Frauen nicht mit Männern zusammenwohnen sollen](Dass%20Frauen%20nicht%20mit%20M%C3%A4nnern%20zusammenwohnen%20sollen/) · 12 Kapitel
+- [Fragmente zu den katholischen Briefen](Fragmente%20zu%20den%20katholischen%20Briefen/) · 4 Kapitel
 - [Gegen die Zirkusspiele und das Theater](Gegen%20die%20Zirkusspiele%20und%20das%20Theater/) · 1 Kapitel
 - [Kommentar zu Jesaja](Kommentar%20zu%20Jesaja/) · 9 Kapitel
 - [Zwei Ermahnungen an den gefallenen Theodor](Zwei%20Ermahnungen%20an%20den%20gefallenen%20Theodor/) · 24 Kapitel

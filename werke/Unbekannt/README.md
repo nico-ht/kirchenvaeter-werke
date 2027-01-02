@@ -26,6 +26,9 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Das Martyrium des Polykarp](Das%20Martyrium%20des%20Polykarp/) · 22 Kapitel
 - [Das Protoevangelium von Jakobus](Das%20Protoevangelium%20von%20Jakobus/) · 25 Kapitel
 - [De spectaculis – Über die Schauspiele](De%20spectaculis%20%E2%80%93%20%C3%9Cber%20die%20Schauspiele/) · 10 Kapitel
+- [Die Passion des Bischofs Irenäus von Sirmium](Die%20Passion%20des%20Bischofs%20Iren%C3%A4us%20von%20Sirmium/) · 6 Kapitel
+- [Die Passion des Fahnenträgers Fabius](Die%20Passion%20des%20Fahnentr%C3%A4gers%20Fabius/) · 11 Kapitel
+- [Die Sprüche des Sextus](Die%20Spr%C3%BCche%20des%20Sextus/) · 444 Kapitel
 - [Die vierzig Hauptstücke der Apostelgeschichte](Die%20vierzig%20Hauptst%C3%BCcke%20der%20Apostelgeschichte/) · 41 Kapitel
 - [Die zwölf Missstände der Welt](Die%20zw%C3%B6lf%20Missst%C3%A4nde%20der%20Welt/) · 12 Kapitel
 - [Erste Predigt über die Geburt des Herrn](Erste%20Predigt%20%C3%BCber%20die%20Geburt%20des%20Herrn/) · 8 Kapitel
@@ -47,6 +50,7 @@ Deutsche Übersetzungen von [Die ersten Christen](https://www.erste-christen.de)
 - [Vom Baum des Lebens](Vom%20Baum%20des%20Lebens/) · 1 Kapitel
 - [Warum man Lebende und Tote nicht verfluchen soll](Warum%20man%20Lebende%20und%20Tote%20nicht%20verfluchen%20soll/) · 4 Kapitel
 - [Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)](Zeugnisse%20%C3%BCber%20einen%20Brief%20des%20Paulinus%20von%20Tyrus%20%28Urkunde%209%29/) · 4 Kapitel
+- [Über Abend und Morgen des ersten Tages](%C3%9Cber%20Abend%20und%20Morgen%20des%20ersten%20Tages/) · 7 Kapitel
 - [Über den Tag des Herrn, Fassung A](%C3%9Cber%20den%20Tag%20des%20Herrn%2C%20Fassung%20A/) · 6 Kapitel
 - [Über den vollkommenen Menschen](%C3%9Cber%20den%20vollkommenen%20Menschen/) · 22 Kapitel
 - [Über die Geduld](%C3%9Cber%20die%20Geduld/) · 9 Kapitel

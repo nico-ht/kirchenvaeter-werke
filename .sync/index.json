@@ -795,7 +795,7 @@
     "authorName": "Apostolische Werke",
     "title": "Didache",
     "directory": "werke/Apostolische Werke/Didache",
-    "contentRevision": "sha256:2587779594d1c4f832b0d0f241ab4e77dd018e2c75f9e19e38c6de6283cd3c0d"
+    "contentRevision": "sha256:3e87a943d466107e7d36eea885bfcc40225c814e2f8d148089948696f082dd65"
   },
   {
     "workId": "ef3ef0f4-cdf8-43f7-6f2c-08deb5b3884d",
@@ -2930,7 +2930,7 @@
     "authorName": "Clemens von Rom",
     "title": "1. Clemensbrief",
     "directory": "werke/Clemens von Rom/1. Clemensbrief",
-    "contentRevision": "sha256:bd97b73808fb85d7c347f0656a10536af044d4b72944931ec8fbfca6e9c28c7d"
+    "contentRevision": "sha256:291c52b6b12d244e2216fca5caa20fe7764efb4fd91d3f7ad944cb32105a01f6"
   },
   {
     "workId": "46aa14d1-4733-4b8d-fdf9-08df549df7f4",
@@ -5446,11 +5446,74 @@
     "contentRevision": "sha256:e86dffc3b01166548bf3f1415aa9fce7f26578afd01901b76f1140e533415fa9"
   },
   {
+    "workId": "d1edb10a-354b-4e56-52e7-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "1. Auf Johannes und Theodosius",
+    "directory": "werke/Gregor von Nazianz/Grabgedichte und Epigramme/1. Auf Johannes und Theodosius",
+    "contentRevision": "sha256:b5bd19ffbf75d56a0b545a3df75b1365994549d336198d185076f6f7d72f446b"
+  },
+  {
+    "workId": "1d83c1fc-a924-4050-52d6-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "1. Lob der Jungfräulichkeit",
+    "directory": "werke/Gregor von Nazianz/Moralische Gedichte/1. Lob der Jungfräulichkeit",
+    "contentRevision": "sha256:0ac0b010e8bd548d44e51094f5ddbd8ff2458d7a83e3dd0b456b06382daae70e"
+  },
+  {
     "workId": "feb4be0a-cb3c-4fec-ef76-08df374b6d26",
     "authorName": "Gregor von Nazianz",
     "title": "1. Rede",
     "directory": "werke/Gregor von Nazianz/Reden/1. Rede",
     "contentRevision": "sha256:56e6b0a7b27f761e0e8e3dec8dc4b445214ef1c9209f3ab43a1950eda8aedc0a"
+  },
+  {
+    "workId": "3c8050d4-b7e2-4e8f-52cf-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "1. Über den Vater",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/1. Über den Vater",
+    "contentRevision": "sha256:ac5d6e2fd1ded76d544961e032033fef936aaf5348f6e30c6a930a5bb04750ef"
+  },
+  {
+    "workId": "56d7cf11-0df1-46b7-52da-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "1. Über meine eigenen Erlebnisse",
+    "directory": "werke/Gregor von Nazianz/Gedichte über sich selbst/1. Über meine eigenen Erlebnisse",
+    "contentRevision": "sha256:b4f57b1d088adc438d65e87e3742ac7d6d5f0df7ddee5bd4fbd243741ef8f0a2"
+  },
+  {
+    "workId": "f51634af-53d4-43b0-52d9-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "10. Gegen Apollinarius über die Menschwerdung",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/10. Gegen Apollinarius über die Menschwerdung",
+    "contentRevision": "sha256:0060493dfaf64cd7d8f5c2aaffc5e68a35662051039f71a5b38b9fcf5419ff42"
+  },
+  {
+    "workId": "6c05ade5-a55f-4ac1-52db-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "11. Über die Menschwerdung",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/11. Über die Menschwerdung",
+    "contentRevision": "sha256:16fa4ae614e877fa610e2dd3f00084141d0e1a7c4ddcf367f4a6d8920276bece"
+  },
+  {
+    "workId": "097e95a1-5cad-4eb8-52dc-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "12. Über die echten Bücher der von Gott eingegebenen Schrift",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/12. Über die echten Bücher der von Gott eingegebenen Schrift",
+    "contentRevision": "sha256:a7a8800cfd0fbd0ead203a8541898181adf6f7507a64e444b84f96ef6fdd1ca5"
+  },
+  {
+    "workId": "f5b8d059-f649-466a-52de-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "13. Die Patriarchen, die Söhne Jakobs",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/13. Die Patriarchen, die Söhne Jakobs",
+    "contentRevision": "sha256:afebf5be451fc5c7cd4c816b80a4fff8039586b5a12576d279715f4fcde4a771"
+  },
+  {
+    "workId": "1cd47e08-8d43-46a9-52e0-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "14. Die Plagen Ägyptens",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/14. Die Plagen Ägyptens",
+    "contentRevision": "sha256:49766ae3d9d8390aabf4a10387098e0dc7c2fd47dae1b65da93569f0bbb583e8"
   },
   {
     "workId": "c1aaab83-c0ec-40e6-92b9-08df1b60c991",
@@ -5460,11 +5523,25 @@
     "contentRevision": "sha256:bcdd5ab088deda7cecd83a2b303ce7be7123783877f2dec0ed503627aab61f84"
   },
   {
+    "workId": "5d4e0ca0-ec3b-4175-52e2-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "15. Die Zehn Gebote des Mose",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/15. Die Zehn Gebote des Mose",
+    "contentRevision": "sha256:8eb3138d06ddee770d482e84df1186d579bf043172b3547a92a1ebf08ee00767"
+  },
+  {
     "workId": "742fcf39-2572-4a2c-3b0f-08df5c89e4e3",
     "authorName": "Gregor von Nazianz",
     "title": "15. Rede – Über die Makkabäer",
     "directory": "werke/Gregor von Nazianz/Reden/15. Rede – Über die Makkabäer",
     "contentRevision": "sha256:be9f6129d1393f47bc292cb048bac0504848a7cbaf88eb17f726206a9faec082"
+  },
+  {
+    "workId": "be336861-e807-4cd8-52e4-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "16. Die Wunder der Propheten Elija und Elischa",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/16. Die Wunder der Propheten Elija und Elischa",
+    "contentRevision": "sha256:f97d88b51801f32c3d8dde4e38d5daca1daa99822aa04c0e3272e1b1e10414ca"
   },
   {
     "workId": "5b2cccde-8d46-423b-fffc-08df5c2ef1b1",
@@ -5474,6 +5551,13 @@
     "contentRevision": "sha256:6aa40cee38a63a64e70792c792f0458cfb45d8f5ac995036f3d7c1fefbfdf25e"
   },
   {
+    "workId": "240198e3-8e2b-4302-52e6-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "17. Auf die Gedenkstätte des Elija, genannt Chereion",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/17. Auf die Gedenkstätte des Elija, genannt Chereion",
+    "contentRevision": "sha256:3092208fa003aef22e5c84401b842007ab760bc7f6cc5427f3ca491b41ddc7b5"
+  },
+  {
     "workId": "2bb43485-101c-49f5-3b0e-08df5c89e4e3",
     "authorName": "Gregor von Nazianz",
     "title": "17. Rede – An die Ratsherren von Nazianz und den erzürnten Statthalter",
@@ -5481,11 +5565,74 @@
     "contentRevision": "sha256:19dccae4060e9db3e61f9048372d8489572cece64a7d5939b01a5da4b938c401"
   },
   {
+    "workId": "0da7bb37-6128-4e5c-52e9-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "18. Über den Stammbaum Christi",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/18. Über den Stammbaum Christi",
+    "contentRevision": "sha256:1c41f195362fe44a1df021b822eefa6c7c8d22a0c804ffa78435fb34b0f3bd3c"
+  },
+  {
+    "workId": "24c6da78-565e-48cc-52ed-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "19. Die zwölf Jünger Christi",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/19. Die zwölf Jünger Christi",
+    "contentRevision": "sha256:029f0c4e34839979098c5a8c7db0cb88691e9b19bfac90bcbfdd69e163fa9116"
+  },
+  {
+    "workId": "de548ab7-9e68-408a-52df-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "2. Gregors Schwüre",
+    "directory": "werke/Gregor von Nazianz/Gedichte über sich selbst/2. Gregors Schwüre",
+    "contentRevision": "sha256:71f33133fdd0a3761b49087990a86dc3d620df049ff63992682c8b4c406dfc6f"
+  },
+  {
+    "workId": "a4b9adf7-9b0e-476e-52dd-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "2. Ratschläge für Jungfrauen",
+    "directory": "werke/Gregor von Nazianz/Moralische Gedichte/2. Ratschläge für Jungfrauen",
+    "contentRevision": "sha256:70c4d5eca9688cd317fb7854664a3008bc31977db004adf30689b45c691ba746"
+  },
+  {
+    "workId": "1f4dcabf-e4d7-4bcb-52d0-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "2. Über den Sohn",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/2. Über den Sohn",
+    "contentRevision": "sha256:46a1095e45151be8c5a0e0a393d88e7d43fb9da2f61b8f4cf9407885cc3c08b2"
+  },
+  {
     "workId": "0afe8018-9d88-4129-fffd-08df5c2ef1b1",
     "authorName": "Gregor von Nazianz",
     "title": "20. Rede – Über die Lehre und die Einsetzung von Bischöfen",
     "directory": "werke/Gregor von Nazianz/Reden/20. Rede – Über die Lehre und die Einsetzung von Bischöfen",
     "contentRevision": "sha256:6b9c697cfd4926b9e5b33b566471e40172c3f8b35a10cbf0121151c42fd59b7d"
+  },
+  {
+    "workId": "449b268e-da91-45e0-52ea-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "3. Auf Basilius",
+    "directory": "werke/Gregor von Nazianz/Grabgedichte und Epigramme/3. Auf Basilius",
+    "contentRevision": "sha256:3e7206119f26095624e40e5d2f99d071b8a7a361a06627d7125047e9a85b6a0b"
+  },
+  {
+    "workId": "447a36cc-b56e-4824-52e1-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "3. Auf dem Weg nach Konstantinopel",
+    "directory": "werke/Gregor von Nazianz/Gedichte über sich selbst/3. Auf dem Weg nach Konstantinopel",
+    "contentRevision": "sha256:65d1c42e9e7e76c163c15de2dda8c7f53234493718445dc0307e1283a36c1676"
+  },
+  {
+    "workId": "846af7ef-9b5b-42ff-52eb-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "3. Ermahnung an Jungfrauen",
+    "directory": "werke/Gregor von Nazianz/Moralische Gedichte/3. Ermahnung an Jungfrauen",
+    "contentRevision": "sha256:36e9388cb202f2273e06be091c25dad2e887bad33b308083857cf8cc715fff61"
+  },
+  {
+    "workId": "ed2b7d7e-42ff-4487-52d1-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "3. Über den Heiligen Geist",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/3. Über den Heiligen Geist",
+    "contentRevision": "sha256:424a8f4bd8586531abf1b2c435be6e55a9edb81aa5c2760caea05a7030f673b6"
   },
   {
     "workId": "cdfa6f69-c030-481c-615c-08df5b539839",
@@ -5516,11 +5663,25 @@
     "contentRevision": "sha256:ee31215dc685ffb5d320b017b6dd7b1e4cab7a65a362d4335c0966343c4df606"
   },
   {
+    "workId": "dddd89a2-9f98-4c50-fdc9-08df65a1ca86",
+    "authorName": "Gregor von Nazianz",
+    "title": "36. Gebet auf der Reise",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/36. Gebet auf der Reise",
+    "contentRevision": "sha256:25132c307a26c089ad6d7dc7e4d3929c38e39aa001a0f3026abb97daff7e6c96"
+  },
+  {
     "workId": "52c45f99-2634-468c-3e67-08df5a88e06d",
     "authorName": "Gregor von Nazianz",
     "title": "36. Rede – Gegen den Vorwurf, nach dem Bischofsstuhl von Konstantinopel zu streben",
     "directory": "werke/Gregor von Nazianz/Reden/36. Rede – Gegen den Vorwurf, nach dem Bischofsstuhl von Konstantinopel zu streben",
     "contentRevision": "sha256:ae4a13561b4644c72a7a83fa38748aeeef83dce8e9f245f1b6c827cca740a539"
+  },
+  {
+    "workId": "40bf8cfc-0a8f-44ac-52cc-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "37. Ein weiteres Gebet für eine gute Reise",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/37. Ein weiteres Gebet für eine gute Reise",
+    "contentRevision": "sha256:f0c8942663dda47594fc7f3ae234036fa83170f749d6cf439ce83d769c0f461a"
   },
   {
     "workId": "82e85a5f-8f05-4e40-737c-08df59085f94",
@@ -5530,11 +5691,39 @@
     "contentRevision": "sha256:b233f538a48acb66d28216a7e3b9840d3a0681e91efb38b8e540cb97b3cb2e9a"
   },
   {
+    "workId": "4da778f2-563a-4de1-52ce-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "38. Bitte um Christi Begleitung auf der Reise",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/38. Bitte um Christi Begleitung auf der Reise",
+    "contentRevision": "sha256:75029bf8d9dcaba7a7c37a7493e134817fcaae8e3dca878497111419c2004fac"
+  },
+  {
     "workId": "b4a12767-6fcf-4e16-6a3f-08df595a1194",
     "authorName": "Gregor von Nazianz",
     "title": "38. Rede – Über die Geburt des Erlösers",
     "directory": "werke/Gregor von Nazianz/Reden/38. Rede – Über die Geburt des Erlösers",
     "contentRevision": "sha256:32d83a3952e5337f0e3402ddbc3c1ff6284d1e364bac175a005393d6c295c143"
+  },
+  {
+    "workId": "a5275b9f-351f-4b08-52e3-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "4. An eine Jungfrau",
+    "directory": "werke/Gregor von Nazianz/Moralische Gedichte/4. An eine Jungfrau",
+    "contentRevision": "sha256:e31a8d438b6491107ce5bfa0f92cf3deb5489c143140d3df44a7b8d53231d334"
+  },
+  {
+    "workId": "d1c762ff-bd5a-422c-52e5-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "4. An sich selbst",
+    "directory": "werke/Gregor von Nazianz/Gedichte über sich selbst/4. An sich selbst",
+    "contentRevision": "sha256:43d50512c03a98b7fecdac95f396ca1f3a9d2c9dc63a7c26b63fb95996f02db4"
+  },
+  {
+    "workId": "711a0afe-6191-477d-52d2-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "4. Über die Welt",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/4. Über die Welt",
+    "contentRevision": "sha256:915829ec0c35a6749d79f7e81e7878e85cb680aeeaa311eb59ca84bc343a4079"
   },
   {
     "workId": "0ee8be11-baa4-4c8f-7378-08df59085f94",
@@ -5551,11 +5740,53 @@
     "contentRevision": "sha256:acdc564fdd69d5abef12ffc2477db9f8abe3889b32de6407191b6ecee4a5a323"
   },
   {
+    "workId": "82232f3e-02d9-467c-52ec-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "5. An die Gemeinde der Anastasia",
+    "directory": "werke/Gregor von Nazianz/Gedichte über sich selbst/5. An die Gemeinde der Anastasia",
+    "contentRevision": "sha256:975e86bc9b90dc5844f984563c421d34d134f4a56420aeaddd8b82cac5f23f4e"
+  },
+  {
+    "workId": "91b8a4ee-defb-48c4-52e8-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "5. An die Mönche in gemeinsamer Lebensführung",
+    "directory": "werke/Gregor von Nazianz/Moralische Gedichte/5. An die Mönche in gemeinsamer Lebensführung",
+    "contentRevision": "sha256:956559b410db44e548f975c94e00e73600670a5683862329b94022850298e209"
+  },
+  {
+    "workId": "dc395bd6-b9af-4901-52ee-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "5. Auf Basilius",
+    "directory": "werke/Gregor von Nazianz/Grabgedichte und Epigramme/5. Auf Basilius",
+    "contentRevision": "sha256:47cf1956808b496c37064d1ddf31b82a569bb9d4c7b42634d0b262d049bf5874"
+  },
+  {
+    "workId": "32596ba2-78db-4159-52d3-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "5. Über die Vorsehung",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/5. Über die Vorsehung",
+    "contentRevision": "sha256:7e43143a94a07a149b6527695d687017f7d94b3243544f2bd03a38bba2130788"
+  },
+  {
+    "workId": "f57ef173-99db-4e84-52d4-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "6. Noch einmal über die Vorsehung",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/6. Noch einmal über die Vorsehung",
+    "contentRevision": "sha256:258785787b172e00f227263e9f17c9e31016c807c50481af6c7cc519b6bd02ae"
+  },
+  {
     "workId": "832b95d6-b77c-424c-62df-08df58618a09",
     "authorName": "Gregor von Nazianz",
     "title": "7. Rede – Zum Tod seines Bruders Kaisarios",
     "directory": "werke/Gregor von Nazianz/Reden/7. Rede – Zum Tod seines Bruders Kaisarios",
     "contentRevision": "sha256:113d3f62344778584818407c8874399e291549bdd217de59b2333e581073fc04"
+  },
+  {
+    "workId": "6f145f1a-73b9-43aa-52d5-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "7. Über die geistigen Wesen",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/7. Über die geistigen Wesen",
+    "contentRevision": "sha256:b05c7e4ef6bb6d75d3a042d94110fa02d2d6d71ae0366dcfc728cd0d2f201732"
   },
   {
     "workId": "eba84a49-9f25-4a74-59b6-08df5dbddcd4",
@@ -5565,53 +5796,74 @@
     "contentRevision": "sha256:d03b88c63d1c0770d254a58aaef685dd04555f84f50486c7dc17d8c2d26fab8c"
   },
   {
+    "workId": "9044095a-8a66-486c-52d7-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "8. Über die Seele",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/8. Über die Seele",
+    "contentRevision": "sha256:96fc321b7d373ae868ee0ec4abd5bf04f317ab76328ae75a60e9fc57a6616982"
+  },
+  {
+    "workId": "30f85020-dbf8-454f-52d8-08df65a27148",
+    "authorName": "Gregor von Nazianz",
+    "title": "9. Über die Bundesschlüsse und das Erscheinen Christi",
+    "directory": "werke/Gregor von Nazianz/Dogmatische Gedichte/9. Über die Bundesschlüsse und das Erscheinen Christi",
+    "contentRevision": "sha256:bf9c119b2479b6ab1e9abfd0d65426318d1230e67eb813e0f01f0e8a75a3f35f"
+  },
+  {
     "workId": "834c85f9-3876-4433-b0da-08defd4c3bc2",
     "authorName": "Gregor von Nazianz",
     "title": "An Hellenius - Mahnung zugunsten der Mönche",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/An Hellenius - Mahnung zugunsten der Mönche",
-    "contentRevision": "sha256:ec7b59dc06e1e42c81b52717a5378caf62abb70b9020e84c08ca4f51faa35c63"
+    "contentRevision": "sha256:927933675f5b9b7cc69a801c005ef605db187cd4858e5d6cca56acc3cf5e3d48"
   },
   {
     "workId": "6ee28243-8c4b-47ae-b0db-08defd4c3bc2",
     "authorName": "Gregor von Nazianz",
     "title": "An Julian",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/An Julian",
-    "contentRevision": "sha256:d54e46f223584c75c449ff8148dd5b61a3834f0b9f6d5bc5828b55adc6a25f3e"
+    "contentRevision": "sha256:ef607f2a67945b7f81335d9420035f51344b79c9c6cfd30a91ac4636467f460b"
   },
   {
     "workId": "4ff58880-b1c8-41cc-ddf4-08defeba7d78",
     "authorName": "Gregor von Nazianz",
     "title": "An Nemesius",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/An Nemesius",
-    "contentRevision": "sha256:5cc6273d18774be2e3c4605fca1ac26688df8294515ea9ed17b28776df8a6e30"
+    "contentRevision": "sha256:3faec8ea030b397f0e5566e434a7c9ded14b8fa0bbea1042661e684ce533b94a"
   },
   {
     "workId": "7f6c6571-9165-4e7d-ea50-08defeaf27c3",
     "authorName": "Gregor von Nazianz",
     "title": "An Vitalianus, von seinen Söhnen",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/An Vitalianus, von seinen Söhnen",
-    "contentRevision": "sha256:5be7147f08913b13a847d72c0273d78f86c0fc301701452acc3276f430b003bb"
+    "contentRevision": "sha256:f56510a7aeb3bbd17824f291090ec1eb0e09354b249ce867971e6b27070cfc05"
   },
   {
     "workId": "9e9522a8-3a38-4bea-ddf3-08defeba7d78",
     "authorName": "Gregor von Nazianz",
     "title": "Ermahnung an Olympias",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/Ermahnung an Olympias",
-    "contentRevision": "sha256:9e0854041fa2b51f64acb6b1ae6f480d3a1b7a7ed17535219eafbbe9a0e3c68a"
+    "contentRevision": "sha256:30d5b7cb1e74a435a8beadd8a807a82bd8cb903b48039fd3e7c9fde729a025c2"
+  },
+  {
+    "workId": "f2b60166-e57b-4c58-a2e2-08df26c2cd69",
+    "authorName": "Gregor von Nazianz",
+    "title": "Gegen Frauen, die sich übermäßig schmücken",
+    "directory": "werke/Gregor von Nazianz/Moralische Gedichte/Gegen Frauen, die sich übermäßig schmücken",
+    "contentRevision": "sha256:4f04379f806fc911f15eb10b9e3b041020e14eaffdce387b8614b9dd576845da"
   },
   {
     "workId": "658bcd82-ab2a-49e4-a631-cb8fa32a6898",
     "authorName": "Gregor von Nazianz",
     "title": "Von Nicobulus an seinen Sohn",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/Von Nicobulus an seinen Sohn",
-    "contentRevision": "sha256:4150650727fbd0e02172b73b654ffc1be7b20f517b1a0924269fced36d7f3fbe"
+    "contentRevision": "sha256:098513e9b7f00e4306b3e043a9ba84904e81873a6375d5bc2bc1c2d7fda52ddd"
   },
   {
     "workId": "b4296b24-037d-4a6b-eb06-08defeb9d027",
     "authorName": "Gregor von Nazianz",
     "title": "Von Nicobulus an seinen Vater",
     "directory": "werke/Gregor von Nazianz/Gedichte über andere/Von Nicobulus an seinen Vater",
-    "contentRevision": "sha256:ac13953376ac873cdddf01e31573ad70f9dee7327dbf15a61f448737c7408070"
+    "contentRevision": "sha256:b1aa24452b2c4f8a08847bb14df4a15f5a8156c9d4e8630df034a5fcd4a96afb"
   },
   {
     "workId": "52be7b44-dc87-4b6c-ef03-08df6024e7d4",
@@ -5954,21 +6206,21 @@
     "authorName": "Hermas",
     "title": "Der Hirte des Hermas, Buch 1",
     "directory": "werke/Hermas/Der Hirte des Hermas, Buch 1",
-    "contentRevision": "sha256:33ee97720ba17f82f270f0009e064f5dec4c4f5be6c730ec882e91cb8be64a6f"
+    "contentRevision": "sha256:29c0460cf3b18a69bcfb78b49d1d96e4ed16626a7f8810c56da74707bdacf6d9"
   },
   {
     "workId": "c7ca71c3-d792-4592-e4c9-08dd0635942f",
     "authorName": "Hermas",
     "title": "Der Hirte des Hermas, Buch 2",
     "directory": "werke/Hermas/Der Hirte des Hermas, Buch 2",
-    "contentRevision": "sha256:d3aa1a3479609ebd845d6cb45dfe731eafb1b9b8a7cb338db88b7e48345c1a59"
+    "contentRevision": "sha256:06cde5e732ce5169d4716657c7389b5756074fa705203f23cb1df4ac77bd0d9a"
   },
   {
     "workId": "b2cd7efe-72c8-4db5-e4ca-08dd0635942f",
     "authorName": "Hermas",
     "title": "Der Hirte des Hermas, Buch 3",
     "directory": "werke/Hermas/Der Hirte des Hermas, Buch 3",
-    "contentRevision": "sha256:e50f54185085587ee79fa3c0976767a369c06bd5169199040a5fdf56a0f7e35a"
+    "contentRevision": "sha256:3fc58c2f3cb50f1d62884f324fbfe41dc1c1dbe1e66c3f94224c4fe9d953804f"
   },
   {
     "workId": "31ddbc25-9dd5-40fd-dd5e-08df2b9ee8d8",
@@ -6776,6 +7028,13 @@
     "contentRevision": "sha256:57404c7b9bb57d7dfb46b632d4a8c50245673164d7403a249d8c59766e2a401e"
   },
   {
+    "workId": "600fc2ee-b7fa-45b9-1566-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "14. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/14. Homilie über Hebräer",
+    "contentRevision": "sha256:8b465013b8fc6d07b539ff2faf521ffd7c114d6f7c00f1b801faacde0970bfea"
+  },
+  {
     "workId": "b6373559-8637-4eba-27ca-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "14. Homilie über Johannes",
@@ -6816,6 +7075,13 @@
     "title": "15. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/15. Homilie über Genesis",
     "contentRevision": "sha256:a9eb61b4dbcd85bdddfb6e03b2e9ed0ae1af7ecd305fc0f29d3f179ce344051f"
+  },
+  {
+    "workId": "561140d1-7018-41ea-97e3-08df1efbfc61",
+    "authorName": "Johannes Chrysostomus",
+    "title": "15. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/15. Homilie über Hebräer",
+    "contentRevision": "sha256:317d1b2ea33edf80375ede3800b255fe9848e8f6a7de80db7cdf98e0c7e1375c"
   },
   {
     "workId": "836dd480-22b3-497f-bcd4-08df20c6ce7a",
@@ -6860,6 +7126,13 @@
     "contentRevision": "sha256:9b8f943daa34a63db8e007079e6adf7fe543d9d6a6fb1b6a41acd62ecbdfa18f"
   },
   {
+    "workId": "1dbf5e85-504c-4458-a190-08df239ccd94",
+    "authorName": "Johannes Chrysostomus",
+    "title": "16. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/16. Homilie über Hebräer",
+    "contentRevision": "sha256:521b70c7533c7d218173d48f9ec980e563e52e6beb498b007c256d81de25c698"
+  },
+  {
     "workId": "5080ca70-04bd-4dc6-27cb-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "16. Homilie über Johannes",
@@ -6900,6 +7173,13 @@
     "title": "17. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/17. Homilie über Genesis",
     "contentRevision": "sha256:1b1d3833e6fda171651e621b5a2d1d9e731bfb510f9cc1441e257ff3705a814c"
+  },
+  {
+    "workId": "1c78a5bc-d695-49de-1567-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "17. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/17. Homilie über Hebräer",
+    "contentRevision": "sha256:eef1ae12c492601176d131f0ba3601ac8f7b42ab91d32848c80f17845ded84e9"
   },
   {
     "workId": "d0855891-4bf7-4e17-27cc-08df4f301067",
@@ -6944,6 +7224,13 @@
     "contentRevision": "sha256:dea5f968068f8c791ce225fcb41290c15f9f19120e0cef821f61adfdfc9cfbed"
   },
   {
+    "workId": "087c290b-e0b4-4347-1568-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "18. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/18. Homilie über Hebräer",
+    "contentRevision": "sha256:c13c85e3cb6a99c890f692110877aa1641fdfadcdfb42e55e928d47ded0e2929"
+  },
+  {
     "workId": "28bedbff-c459-4591-27cd-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "18. Homilie über Johannes",
@@ -6977,6 +7264,13 @@
     "title": "19. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/19. Homilie über Genesis",
     "contentRevision": "sha256:84498f660dfe38ba568e73f740169bad1dfe4c6adbe0250c494446e58fe59f26"
+  },
+  {
+    "workId": "50a51d17-18fa-4300-9c23-08defab33004",
+    "authorName": "Johannes Chrysostomus",
+    "title": "19. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/19. Homilie über Hebräer",
+    "contentRevision": "sha256:69267d2838bfb9acbe8b007b59db830351b8ea852b79a87160836598bf934866"
   },
   {
     "workId": "fa62e554-9d4d-43f9-27ce-08df4f301067",
@@ -7126,6 +7420,13 @@
     "contentRevision": "sha256:380e46e31cbc5ebccf7f149a635c04da843e192e82a152caee5946a401f3c247"
   },
   {
+    "workId": "348de119-a4e3-4736-f24b-08df3b74dd5b",
+    "authorName": "Johannes Chrysostomus",
+    "title": "20. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/20. Homilie über Hebräer",
+    "contentRevision": "sha256:120e0d339362f80c5319b4cb36bc353d70c7e5372c12916d8bcf5097bd3b2c82"
+  },
+  {
     "workId": "08296655-936f-4a48-27cf-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "20. Homilie über Johannes",
@@ -7159,6 +7460,13 @@
     "title": "21. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/21. Homilie über Genesis",
     "contentRevision": "sha256:bb17acc69df03817833a409c581631341ed1c30406e65599c23ca9b971988c27"
+  },
+  {
+    "workId": "edb49456-33ce-465d-1569-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "21. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/21. Homilie über Hebräer",
+    "contentRevision": "sha256:38f19a68e5d2969ea58001127fd12c16eb8322d7d06b3bb1043542416ad1d687"
   },
   {
     "workId": "9dbfa023-1188-451b-60d1-08deaec1b344",
@@ -7196,6 +7504,13 @@
     "contentRevision": "sha256:1160549c981f9ada46be4aa8e393cbbcd4653f5ce8d63d41f6e228f4e6c6d22e"
   },
   {
+    "workId": "520da7ec-b0e1-45c1-156a-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "22. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/22. Homilie über Hebräer",
+    "contentRevision": "sha256:039abecf14914fa87ee703a11055ded521e640a3bf984a6b921bb3af66dae663"
+  },
+  {
     "workId": "ee330bf9-29e3-452e-27d0-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "22. Homilie über Johannes",
@@ -7229,6 +7544,13 @@
     "title": "23. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/23. Homilie über Genesis",
     "contentRevision": "sha256:16fa70624701a18c1c3d724301f78beb6b4524ff95bbab5ac005c2af4dc572b0"
+  },
+  {
+    "workId": "8efc707a-2e15-4560-156b-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "23. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/23. Homilie über Hebräer",
+    "contentRevision": "sha256:6df33778a0cf171a1b9fcda55c6cbfa9f3513c3ce948695219aec022db5ac37e"
   },
   {
     "workId": "c75a239b-51de-4289-27d1-08df4f301067",
@@ -7266,6 +7588,13 @@
     "contentRevision": "sha256:d2b7bd1cc8791e2c455b9e6d972ee17b3a38b056b4a14ce0ed9f4cf1ec94fcbc"
   },
   {
+    "workId": "d12b64a3-c729-42cb-159f-08df23a78072",
+    "authorName": "Johannes Chrysostomus",
+    "title": "24. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/24. Homilie über Hebräer",
+    "contentRevision": "sha256:c353d60035059324513d3761f2805a61e8b56d02d608d8cf870fa0c280606b2f"
+  },
+  {
     "workId": "c6fa5790-13d8-42d6-27d2-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "24. Homilie über Johannes",
@@ -7299,6 +7628,13 @@
     "title": "25. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/25. Homilie über Genesis",
     "contentRevision": "sha256:f1a811b73f608d1b8d4da7f021a10ba97a3f5d137be4368509cc4cc1c7ea75bf"
+  },
+  {
+    "workId": "8777f835-3bc0-46d1-fbff-08df22cebdea",
+    "authorName": "Johannes Chrysostomus",
+    "title": "25. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/25. Homilie über Hebräer",
+    "contentRevision": "sha256:265181cb904a1b58797b6851ac0f2dca44dd58a4ab94398ad835125a9fee4c06"
   },
   {
     "workId": "83fa414b-d378-4014-a29f-08dee664dc0b",
@@ -7336,6 +7672,13 @@
     "contentRevision": "sha256:0cc5244d22cfdb7c751e94de6c7f3aa0c90caaed01a70d03c455df88b7b43d3a"
   },
   {
+    "workId": "8adfdcc5-3a4a-4b95-156c-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "26. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/26. Homilie über Hebräer",
+    "contentRevision": "sha256:79d0e378e8b7f62a5c29c10b5d9fef01e2590323259f17d165e849158d70945b"
+  },
+  {
     "workId": "ce4a526a-08ac-4c74-9187-08df200aaa32",
     "authorName": "Johannes Chrysostomus",
     "title": "26. Homilie über Johannes",
@@ -7369,6 +7712,13 @@
     "title": "27. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/27. Homilie über Genesis",
     "contentRevision": "sha256:b2999e73e07895bc2668759cf286ea84454be53c038201e55b9bf9f360852708"
+  },
+  {
+    "workId": "5c91b946-520b-4822-156d-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "27. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/27. Homilie über Hebräer",
+    "contentRevision": "sha256:2a875fac5048086dccadd505fa12e88ef7d2eb380701924d2141d5dbf32c2ccc"
   },
   {
     "workId": "d996d88b-899f-4ffc-27d3-08df4f301067",
@@ -7406,6 +7756,13 @@
     "contentRevision": "sha256:43a091d2b66abcfafb88ca4eb09099cca47c7cd286db8e00feb313ff729c36df"
   },
   {
+    "workId": "c5ff4b0f-d4b5-4f2b-156e-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "28. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/28. Homilie über Hebräer",
+    "contentRevision": "sha256:b883111e93938cae903da385a27ca73d2fdefb0b88d45efeeb3c20c35edc9280"
+  },
+  {
     "workId": "14ac9ede-0c23-4d4f-27d4-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "28. Homilie über Johannes",
@@ -7439,6 +7796,13 @@
     "title": "29. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/29. Homilie über Genesis",
     "contentRevision": "sha256:894b2009afd446e615c3a59e3941e4407b30bfe3cbe4c4e555c5d1a7291a8729"
+  },
+  {
+    "workId": "c888ac2e-0a74-4030-97e5-08df1efbfc61",
+    "authorName": "Johannes Chrysostomus",
+    "title": "29. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/29. Homilie über Hebräer",
+    "contentRevision": "sha256:d2e621ba6d701bf0275d9b62805eebd1cc190f8345407a634ac9951ca5d106e6"
   },
   {
     "workId": "be43448d-e913-43ac-27d5-08df4f301067",
@@ -7588,6 +7952,13 @@
     "contentRevision": "sha256:bf72c500999ad0a28e41713c59462c13ca7132e4e677d421b0cf6274d670760f"
   },
   {
+    "workId": "264336ee-d8ab-4fad-15a0-08df23a78072",
+    "authorName": "Johannes Chrysostomus",
+    "title": "30. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/30. Homilie über Hebräer",
+    "contentRevision": "sha256:0f99330d0bee6aed9b731757e56e92df787aff9ba5fde11ceea41601ad68dc80"
+  },
+  {
     "workId": "1dc1e891-ae91-4ca4-27d6-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "30. Homilie über Johannes",
@@ -7621,6 +7992,13 @@
     "title": "31. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/31. Homilie über Genesis",
     "contentRevision": "sha256:7dd9ef54f43b2878856c6f2692bb0b90cdaaed6885e93e82f5c2aec90ec86fbf"
+  },
+  {
+    "workId": "7c8c99ee-6e04-40cd-156f-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "31. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/31. Homilie über Hebräer",
+    "contentRevision": "sha256:c0fa42abeb60faf2c718586087b8d81e4e48979fda1dcfb2d0c2f1e1998afb83"
   },
   {
     "workId": "7eb77894-34c5-4873-9c28-08defab33004",
@@ -7658,6 +8036,13 @@
     "contentRevision": "sha256:6fb2e4c8570bb46cdab98c10f61549757957c6e653f813c69f6aab21f03f13d1"
   },
   {
+    "workId": "60532f67-4142-46e5-1570-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "32. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/32. Homilie über Hebräer",
+    "contentRevision": "sha256:dd3b15769d8d00457fb9ef91b3f9a9d24371bf2237cb23e995004fa16feb9def"
+  },
+  {
     "workId": "4c88231d-f736-4cd4-27d7-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "32. Homilie über Johannes",
@@ -7693,6 +8078,13 @@
     "contentRevision": "sha256:0e7d1a9abfa34e9cf182082d36866de6e55ee701c65a06c4ed09d3b22fa30b4c"
   },
   {
+    "workId": "5f481d0e-8cb5-43ff-1571-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "33. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/33. Homilie über Hebräer",
+    "contentRevision": "sha256:a3a16c09a8f5353b0f679fe3dbe162953c1bf90661798474a1f2da2894924780"
+  },
+  {
     "workId": "f49fe765-656e-414a-27d8-08df4f301067",
     "authorName": "Johannes Chrysostomus",
     "title": "33. Homilie über Johannes",
@@ -7712,6 +8104,13 @@
     "title": "34. Homilie über Genesis",
     "directory": "werke/Johannes Chrysostomus/Homilien über Genesis/34. Homilie über Genesis",
     "contentRevision": "sha256:67581a4f2c275eef49a61a3a720e0587ffd58682c68e30af404f492b8c453ac5"
+  },
+  {
+    "workId": "40907a38-d4c5-4201-1572-08df667796da",
+    "authorName": "Johannes Chrysostomus",
+    "title": "34. Homilie über Hebräer",
+    "directory": "werke/Johannes Chrysostomus/Homilien über Hebräer/34. Homilie über Hebräer",
+    "contentRevision": "sha256:2ec5e02a7eab1b018490c297d869fe01ee5061a489896acece0430fe997b7e0c"
   },
   {
     "workId": "2aeec844-7b09-4500-27d9-08df4f301067",
@@ -9485,6 +9884,13 @@
     "contentRevision": "sha256:c55a8f4581e0634264efa0c165d4e5e57f85e4e0a13e0995ca8504edbbc5cf42"
   },
   {
+    "workId": "8a378885-bec2-4c55-3f13-08df209fac6c",
+    "authorName": "Johannes Chrysostomus",
+    "title": "Fragmente zu den katholischen Briefen",
+    "directory": "werke/Johannes Chrysostomus/Fragmente zu den katholischen Briefen",
+    "contentRevision": "sha256:69eded74900cec7680dcee9b94ed93071ed8a176e72cb5b95a2bce95ad88c19b"
+  },
+  {
     "workId": "e49f9c44-087c-4910-68b2-08dd1182264d",
     "authorName": "Johannes Chrysostomus",
     "title": "Gegen die Bekanntmachung der Fehler von Brüdern",
@@ -10519,6 +10925,13 @@
     "title": "Der Basar des Herakleides, Buch 2",
     "directory": "werke/Nestorius/Der Basar des Herakleides/Der Basar des Herakleides, Buch 2",
     "contentRevision": "sha256:0922bd8f320b8f53fc75a541406520b09f5b51f0c6c9accfa3dddefb298f5792"
+  },
+  {
+    "workId": "adcdb9bc-f820-43b4-12fe-08df65976a80",
+    "authorName": "Nicetas von Remesiana",
+    "title": "Die verschiedenen Namen des Herrn",
+    "directory": "werke/Nicetas von Remesiana/Die verschiedenen Namen des Herrn",
+    "contentRevision": "sha256:49ca44690d6a1af9bd3dc2bf6ae824de4a5dfd6ddab82a6af657812814e6544e"
   },
   {
     "workId": "4ce1955b-9151-4e16-2949-08df34102cbd",
@@ -14305,7 +14718,7 @@
     "authorName": "Tertullian",
     "title": "Über die Auferstehung des Fleisches",
     "directory": "werke/Tertullian/Über die Auferstehung des Fleisches",
-    "contentRevision": "sha256:92210e83723e4777aae70f507c629d98751a47ad553afa889d8c6aa3c44a8e3d"
+    "contentRevision": "sha256:91e656aed14b29eb07f1868da682139fff7bac1d14392f3924b1ead167d102dd"
   },
   {
     "workId": "9d88f5a2-b305-4a91-1751-08ddab223eaf",
@@ -14707,6 +15120,27 @@
     "contentRevision": "sha256:1b65f6e9af3691f2cff5a7147a464c561a38feafa5ce1be9c871d0da8c815cb1"
   },
   {
+    "workId": "d1421a9c-c8ad-44de-1301-08df65976a80",
+    "authorName": "Unbekannt",
+    "title": "Die Passion des Bischofs Irenäus von Sirmium",
+    "directory": "werke/Unbekannt/Die Passion des Bischofs Irenäus von Sirmium",
+    "contentRevision": "sha256:69d475b2061b14b1cc70c4a4d2cd0b9448066c0f5d727faf301f9078586b2372"
+  },
+  {
+    "workId": "c5092ab6-bcfe-4e09-12ff-08df65976a80",
+    "authorName": "Unbekannt",
+    "title": "Die Passion des Fahnenträgers Fabius",
+    "directory": "werke/Unbekannt/Die Passion des Fahnenträgers Fabius",
+    "contentRevision": "sha256:86bb26d4c493f55e8541b0819f202d51868db70a229945f67e9a000e3745f7c3"
+  },
+  {
+    "workId": "a99daf38-2387-4c4f-37b2-08df68413698",
+    "authorName": "Unbekannt",
+    "title": "Die Sprüche des Sextus",
+    "directory": "werke/Unbekannt/Die Sprüche des Sextus",
+    "contentRevision": "sha256:da579d765e64c10d042ae9267a13ddef48a646dc5068b32f8813a286517cfc7d"
+  },
+  {
     "workId": "c6aeab39-0be4-40c6-59b7-08df5dbddcd4",
     "authorName": "Unbekannt",
     "title": "Die vierzig Hauptstücke der Apostelgeschichte",
@@ -14964,6 +15398,13 @@
     "title": "Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)",
     "directory": "werke/Unbekannt/Zeugnisse über einen Brief des Paulinus von Tyrus (Urkunde 9)",
     "contentRevision": "sha256:c18e3494f1274745c1f7c9a26a2dc672cd2e6d9c634083dbf11caa5a6a92c6bb"
+  },
+  {
+    "workId": "68d9f5d6-6341-450b-1300-08df65976a80",
+    "authorName": "Unbekannt",
+    "title": "Über Abend und Morgen des ersten Tages",
+    "directory": "werke/Unbekannt/Über Abend und Morgen des ersten Tages",
+    "contentRevision": "sha256:b9f9aa2c4799e41c9b5e24fe87377d94104ff62fb8a302128b9015313b2c179f"
   },
   {
     "workId": "1b10a810-b053-4977-9bac-08df505d1c19",
