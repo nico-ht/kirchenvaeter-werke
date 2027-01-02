@@ -1,0 +1,22 @@
+# Fragmente zu den katholischen Briefen – Kapitel 3: Die Fragmente zum zweiten Petrusbrief preisen den Frieden, die Tugendkette und warnen am Beispiel Sodoms
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/chrysostomus-fragmente-katholische-briefe#kapitel-843c929f-5466-4d07-345a-08df6677a039).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Erstes Kapitel\. Gnade und Friede mögen sich bei euch mehren in der Erkenntnis Gottes und unseres Herrn Jesus Christus\.[^bible-a024af48-60ff-5dfa-b519-6adb7636f53e] Denn nichts kommt dem Frieden gleich\. Deshalb beten wir und bitten um den Engel des Friedens, und überall erbitten wir Frieden in den Kirchen, Frieden in den Gebeten, in den Fürbitten und in den Begrüßungen\. Und nicht nur einmal, sondern zweimal, dreimal und viele Male spricht ihn der Vorsteher der Kirche zu: „Friede sei mit euch\!“ Warum? Weil er die Mutter aller Güter ist, er ist die Grundlage der Freude\. Deshalb befahl auch Christus den Aposteln, beim Betreten der Häuser dies sogleich wie ein Zeichen alles Guten auszusprechen: „Wenn ihr in ein Haus eintretet[^bible-d31903c4-6c4e-58b0-921e-c3a008eb900c]“, sagt er, „sprecht: Friede sei mit euch\![^bible-d31903c4-6c4e-58b0-921e-c3a008eb900c]“ Denn wo er fehlt, ist alles umsonst\. Auch Christus sagte zu den Jüngern: „Meinen Frieden gebe ich euch\.[^bible-26289ea7-bcd4-5e9b-88a9-9528a6c8174c]“ Er bahnt der Liebe den Weg\. Eben deshalb setzt allen Eifer daran und reicht in eurem Glauben die Tugend dar, in der Tugend aber die Erkenntnis, in der Erkenntnis die Selbstbeherrschung, in der Selbstbeherrschung die Ausdauer, in der Ausdauer die Frömmigkeit, in der Frömmigkeit die Bruderliebe und in der Bruderliebe die Liebe\.[^bible-12a06744-3ff0-5169-bcdb-07b9815c0ad5] Welche Dinge sind das anders als die eben genannten? Tugend, Erkenntnis, Selbstbeherrschung, Ausdauer, Frömmigkeit, Bruderliebe und Liebe — sie dürfen bei uns nicht nur vorhanden sein, sondern müssen im Überfluss wachsen\. Denn wenn schon ihr Vorhandensein nützt, wie viel mehr dann ihr Überfluss\! Und was ist ihr Nutzen anderes, als Freimut zu haben am Tag unseres Herrn Jesus Christus? Er meint damit seine zweite Ankunft, wenn er kommt, die Lebenden und die Toten zu richten\. Wahrhaft ein großes und überragendes Gut ist es, vor dem göttlichen und furchterregenden Richterstuhl Freimut zu haben\! Denn wem dies fehlt, der ist blind und kurzsichtig\.[^bible-01fec3c0-4ab8-50be-be25-66d086402914] Wenn wir das also hören, wollen wir uns von allen Seiten ummauern, auf das Gesagte achten und uns vom Weltlichen reinigen\. Wenn wir aber das eine tun und das andere vernachlässigen, haben wir keinen Vorteil, denn gehen wir nicht auf die eine Weise zugrunde, dann auf die andere\. Welchen Unterschied macht es, ob wir nicht durch Reichtum, sondern durch Nachlässigkeit, oder nicht durch Nachlässigkeit, sondern durch Feigheit verdorben werden? Auch der Bauer trauert ja in gleicher Weise, ob er seine Saat nun so oder anders verliert\.
+
+Zweites Kapitel\. Und die Städte Sodom und Gomorra äscherte er ein und verurteilte sie zum Untergang, womit er ein warnendes Beispiel für die künftigen Gottlosen aufstellte\.[^bible-0627aabd-b6bd-5e88-8bea-c24d3154278d] Willst du den Grund erfahren, weshalb das damals geschah? Es war eine einzige schwere und verfluchte Sünde: Die Menschen damals rasten in Begierde nach Knaben, und dafür erlitten sie diese Strafe\. Er aber erhielt eine Zurechtweisung für seine eigene Gesetzlosigkeit: Ein stummes Lasttier sprach mit menschlicher Stimme und wehrte dem Wahnsinn des Propheten\.[^bible-36383f71-1bee-58e5-ab3a-119c938c08e8] Wenn die Gnade Gottes in einem Esel und in einem Wahrsager wirkte, aus weiser Fügung und zum Nutzen der Israeliten, dann wird sie es offenkundig nicht ablehnen, in uns zu wirken, sondern auch dies um unsertwillen auf sich nehmen\.
+
+## Bibelverweise
+
+[^bible-01fec3c0-4ab8-50be-be25-66d086402914]: 2Petr 1,9
+[^bible-0627aabd-b6bd-5e88-8bea-c24d3154278d]: 2Petr 2,6
+[^bible-12a06744-3ff0-5169-bcdb-07b9815c0ad5]: 2Petr 1,5–2Petr 1,7
+[^bible-26289ea7-bcd4-5e9b-88a9-9528a6c8174c]: Joh 14,27
+[^bible-36383f71-1bee-58e5-ab3a-119c938c08e8]: 2Petr 2,16
+[^bible-a024af48-60ff-5dfa-b519-6adb7636f53e]: 2Petr 1,2
+[^bible-d31903c4-6c4e-58b0-921e-c3a008eb900c]: Lk 10,5

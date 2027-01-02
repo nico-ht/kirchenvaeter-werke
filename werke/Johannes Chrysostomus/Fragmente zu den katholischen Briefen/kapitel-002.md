@@ -1,0 +1,44 @@
+# Fragmente zu den katholischen Briefen – Kapitel 2: Im ersten Petrusbrief stehen Loskauf durch Christi Blut, Gastfreundschaft und Demut im Mittelpunkt
+
+Autor: Johannes Chrysostomus
+
+**Nicht kommerziell · Quelle nennen · Bearbeitungen unter gleicher Lizenz**
+
+Deutsche Übersetzung: [Die ersten Christen](https://erste-christen.de/werke/chrysostomos/chrysostomus-fragmente-katholische-briefe#kapitel-0f37d078-bbfb-4fde-3459-08df6677a039).
+Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Änderungen gegenüber dieser Fassung bitte kennzeichnen.
+
+Erstes Kapitel\. Wenn es sein muss, seid ihr jetzt für kurze Zeit in allerlei Prüfungen betrübt, damit die Bewährung eures Glaubens — viel kostbarer als vergängliches Gold, das doch im Feuer geprüft wird — Lob, Herrlichkeit und Ehre findet bei der Offenbarung Jesu Christi, den ihr liebt, ohne ihn gesehen zu haben\.[^bible-60c114ac-9153-5ebd-bf5a-9963f3194027] Die Gerechten werden bedrängt, damit sie gekrönt werden, die Sünder, damit sie für ihre Sünden büßen\. Doch nicht alle Sünder büßen schon hier, damit die Menge nicht den Glauben an die Auferstehung verliert, und nicht alle Gerechten werden bedrängt, damit du die Bosheit nicht für lobenswert hältst und die Tugend hasst\. Denn ihr wisst, dass ihr nicht mit vergänglichen Dingen, mit Silber oder Gold, aus eurem nichtigen, von den Vätern ererbten Lebenswandel losgekauft wurdet, sondern mit dem kostbaren Blut Christi als eines fehlerlosen und unbefleckten Lammes, der vor Grundlegung der Welt vorausgesehen, am Ende der Zeiten aber offenbart wurde um euretwillen, die ihr durch ihn an Gott glaubt\.[^bible-a51eb0ed-34b7-5be9-b177-b85e75663372] Wir sind ein Geschöpf Gottes, durch die Sünde aber wurden wir Eigentum des Teufels\. Dann, als wir dem Teufel gehörten, kauft uns der Retter mit seinem eigenen Blut frei — das meint das Wort: „Ihr seid teuer erkauft worden\.[^bible-ac7c2205-f88d-51fb-9742-a457c4aac907]“ Denn wir wurden mit kostbarem Blut erkauft\. Es ist wie bei einem rechtschaffenen und gütigen Hausherrn, der einen verdorbenen Sklaven mit vielen Vergehen seines guten Hauses und seines Lebenskreises nicht für würdig hält und ihn jemandem verkauft, damit dieser ihn zur Vernunft bringt\. Wenn er dann sieht, dass jener unter einem bösen Herrn gezüchtigt wird und sagt: „Ich gehe zurück zu meinem früheren Herrn, denn damals ging es mir besser als jetzt[^bible-2bf916b0-1b46-52f4-be19-bb1c0b10281c]“, zahlt er erneut den Preis für ihn und kauft ihn frei, damit er zu seinem Eigentumsvolk wird\. Genauso erwirbt auch Gott uns zurück\. Und wie sind wir sein Eigentum und doch nicht sein Eigentum? Als Geschöpfe sind wir sein Eigentum, als solche aber, die durch die Sünde entfremdet wurden, nicht sein Eigentum\. Bilde dir nicht ein, du gehörtest Gott, wenn du ein Sünder bist, denn der Teufel erwirbt dich — ihm gehörst du\! Der „Mensch der Sünde, der Sohn des Verderbens[^bible-a8743f60-174c-5d36-b9c9-98de0830c13e]“ — er kauft dich, nicht mit kostbarem, sondern mit verächtlichem Blut, denn er kauft mit Sünde\. Er kauft mit Hurerei, denn er ist unrein\. Er kauft mit Mord, denn er ist blutbefleckt, denn „er war ein Menschenmörder von Anfang an und steht nicht in der Wahrheit[^bible-2cf59d56-5871-5b60-9508-896e45988e4c]“, und das sind seine Münzen\.
+
+Zweites Kapitel\. Für die Ungehorsamen aber ist der Stein, den die Bauleute verworfen haben, zum Eckstein geworden und zu einem Stein des Anstoßes und einem Felsen des Ärgernisses\.[^bible-a91390d3-73d5-58d4-bafa-71ef7c3ad5ae] Dieses Wort bezieht sich auf Christus, denn er selbst führt in den Evangelien diese Weissagung an und sagt: „Habt ihr nie gelesen: Der Stein, den die Bauleute verworfen haben, ist zum Eckstein geworden?[^bible-bafabe72-e8ea-5fdf-b58d-5f532cd21d39]“ Und wenig später: „Der Stein, den die Bauleute verworfen haben[^bible-f3982afc-027b-5a75-a72e-fe8363b39552]“ — damit meint er die Judäer, die Schriftgelehrten und die Pharisäer, weil sie ihn verwarfen und sagten: „Du bist ein Samariter und hast einen Dämon[^bible-1842a58f-510c-5f91-87a2-ca48ea05fc7b]“, und wiederum: „Dieser ist nicht von Gott[^bible-9b1d904f-c271-5e41-b39b-5b603632b9d9]“, sondern „er verführt die Menge[^bible-64f24657-1bc9-57ae-854a-f732d6459be3]“\.
+
+Drittes Kapitel\. Und seine Lippen, dass sie keine Arglist sprechen\.[^bible-df6fd99b-e360-581a-ada5-dfe867a9bf09] Arglist aber ist Lüge, Täuschung, falsche Anklage und Verleumdungen ohne Wahrheit\. All das ist dem Feind der Wahrheit lieb, also dem Satan, dem Vater der Lüge, denn „er ist ein Lügner[^bible-1e0dd7a5-ee71-5db0-8918-3b5f29876baa]“, wie der Retter sagt, „und steht nicht in der Wahrheit\.[^bible-1e0dd7a5-ee71-5db0-8918-3b5f29876baa]“ Die Heiligen aber müssen sein Raubgut meiden und sich vielmehr an das halten, was von Gott kommt, der die Wahrheit ist\. Er wende sich ab vom Bösen und tue Gutes\.[^bible-5c1dd8f3-56ce-5d78-b93c-1cdb80671a9a] Denn es liegt nicht in unserer Macht, überhaupt nichts dergleichen in den Sinn kommen zu lassen, da dem Verstand solche Gedanken sehr oft zustoßen\. Wenn aber jemand weise ist, wendet er sich von ihnen ab und schenkt seine Neigung dem Besseren, das überaus nützlich ist — das bedeutet, meine ich, das Wort: „Wende dich ab vom Bösen\.[^bible-4cbf9b9b-b62b-57f9-8818-694052f5bc21]“
+
+Viertes Kapitel\. Seid gastfreundlich gegeneinander ohne Murren\.[^bible-0efa89d4-02e4-53a0-b911-47c8647dc23c] Wenn du den Gast wie Christus aufnimmst, dann murre nicht und schäme dich nicht, sondern sei vielmehr stolz darauf\. Wenn du ihn aber nicht wie Christus aufnimmst, dann nimm ihn gar nicht erst auf\! „Wer euch aufnimmt[^bible-64c75beb-792f-5123-976d-210749e54bc4]“, sagt er, „nimmt mich auf\.[^bible-64c75beb-792f-5123-976d-210749e54bc4]“ Wenn du nicht so aufnimmst, hast du auch keinen Lohn\. Vorübergehende Wanderer, wie er meinte, nahm Abraham auf, und er überließ nicht alles den Dienern, sondern trug auch seiner Frau auf, das Mehl zu kneten, obwohl er 318 im Haus geborene Sklaven hatte\. Er wollte selbst den Lohn zusammen mit seiner Frau erhalten — nicht nur für die Ausgaben, sondern auch für den persönlichen Dienst\. So muss man Gastfreundschaft zeigen, indem man alles selbst tut, damit wir geheiligt werden\.
+
+Fünftes Kapitel\. Weidet die Herde Gottes bei euch, und nicht, als wärt ihr Herren über die euch Zugeteilten\.[^bible-a1f8d982-5091-5b31-9693-46168377d5fe] Denn Christus sagt: „Wer unter euch der Erste sein will, soll euer Diener sein[^bible-d5630c5d-135a-59cd-9369-1661513356fa]“, denn „wer sich selbst erniedrigt, wird erhöht werden\.[^bible-6e8eace7-6b95-58a5-9a81-d0d122f7dab2]“ Was sagst du? Wenn ich mich erniedrige, werde ich dann groß sein? Ja, sagt er, denn so ist meine Macht: Ich bin erfinderisch und fähig genug, durch das Gegenteil das Gegenteil zu schenken\. Fürchte dich nicht\! Meinem Willen folgt die Natur der Dinge, nicht ich folge der Natur\. Demütigt euch also unter die mächtige Hand Gottes, damit er euch zur rechten Zeit erhöht\.[^bible-494b5bfd-d759-58ed-b7ec-b3fa6af6abbf] Er sagte nicht einfach „er wird erhöhen“, sondern fügte „zur rechten Zeit“ hinzu, um sie zu lehren, jene wahrhaftige Erhöhung in der kommenden Weltzeit zu erwarten\. Friede sei mit euch allen, die in Christus sind\. Amen\.[^bible-15deb7b7-2fec-5757-8d9a-21bc728ac569] Sieh, wie er, wenn er vorschreibt, was zu tun ist, es mit dem Gebet besiegelt und den Frieden wie ein Siegel auf das Hinterlegte drückt\.
+
+## Bibelverweise
+
+[^bible-0efa89d4-02e4-53a0-b911-47c8647dc23c]: 1Petr 4,9
+[^bible-15deb7b7-2fec-5757-8d9a-21bc728ac569]: 1Petr 5,14
+[^bible-1842a58f-510c-5f91-87a2-ca48ea05fc7b]: Joh 8,48
+[^bible-1e0dd7a5-ee71-5db0-8918-3b5f29876baa]: Joh 8,44
+[^bible-2bf916b0-1b46-52f4-be19-bb1c0b10281c]: Hos 2,9
+[^bible-2cf59d56-5871-5b60-9508-896e45988e4c]: Joh 8,44
+[^bible-494b5bfd-d759-58ed-b7ec-b3fa6af6abbf]: 1Petr 5,6
+[^bible-4cbf9b9b-b62b-57f9-8818-694052f5bc21]: Ps 33,15
+[^bible-5c1dd8f3-56ce-5d78-b93c-1cdb80671a9a]: 1Petr 3,11
+[^bible-60c114ac-9153-5ebd-bf5a-9963f3194027]: 1Petr 1,6–1Petr 1,8
+[^bible-64c75beb-792f-5123-976d-210749e54bc4]: Mt 10,40
+[^bible-64f24657-1bc9-57ae-854a-f732d6459be3]: Joh 7,12
+[^bible-6e8eace7-6b95-58a5-9a81-d0d122f7dab2]: Mt 23,12
+[^bible-9b1d904f-c271-5e41-b39b-5b603632b9d9]: Joh 9,16
+[^bible-a1f8d982-5091-5b31-9693-46168377d5fe]: 1Petr 5,2–1Petr 5,3
+[^bible-a51eb0ed-34b7-5be9-b177-b85e75663372]: 1Petr 1,18–1Petr 1,21
+[^bible-a8743f60-174c-5d36-b9c9-98de0830c13e]: 2Thess 2,3
+[^bible-a91390d3-73d5-58d4-bafa-71ef7c3ad5ae]: 1Petr 2,7–1Petr 2,8
+[^bible-ac7c2205-f88d-51fb-9742-a457c4aac907]: 1Kor 6,20
+[^bible-bafabe72-e8ea-5fdf-b58d-5f532cd21d39]: Mt 21,42
+[^bible-d5630c5d-135a-59cd-9369-1661513356fa]: Mt 20,26–Mt 20,27
+[^bible-df6fd99b-e360-581a-ada5-dfe867a9bf09]: 1Petr 3,10
+[^bible-f3982afc-027b-5a75-a72e-fe8363b39552]: Ps 117,22
